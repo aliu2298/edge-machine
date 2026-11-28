@@ -15,8 +15,8 @@ import production_live as PL
 GROUPS = ("NBA", "Soccer", "Crypto · Econ · S&P")
 EARLY_N = 10                         # under this many settled bets a return is grey ("too early")
 # The own-state lanes the follower runs from its own state files, and the lane a Production pair's live bets are read from.
-OWN_RUNNING = ("nba_wm_yes", "nba_wm_nofade", "arg_dip")
-OWN_RETIRED = ("o35_cheap_no", "top5_dip")
+OWN_RUNNING = ("arg_dip",)           # nba_wm_yes and nba_wm_nofade went back to the Sandbox 2026-11-28: their live fills are Retired lines
+OWN_RETIRED = ("o35_cheap_no", "top5_dip", "nba_wm_yes", "nba_wm_nofade")
 OWN_GROUP = {"nba_wm_yes": "NBA", "nba_wm_nofade": "NBA", "arg_dip": "Soccer", "o35_cheap_no": "Soccer", "top5_dip": "Soccer"}
 OWN_RULE = {
     "nba_wm_yes": "Backs the Yes side of an NBA win-margin bracket and sells in two parts on the way up.",
@@ -216,6 +216,13 @@ def build(live_blob, pairs, now=None):
             name += f" · from {_day(PL.OWN_FROM[lane])}"
         retired.append(dict(key=lane, name=name, group=OWN_GROUP[lane], own=True, rows=rows, live=tally(rows, True),
                             paper=None, notes=[], rule=OWN_RULE.get(lane, ""), clv=None, market=None, since=_span(rows)[0], last=_span(rows)[1]))
+    # A pair back in the Sandbox whose own feed still names it keeps its fills under `pairs` (not `pulled`): its record is a Retired line too.
+    for key in PL.HISTORY_PAIRS:
+        rows = list((lp.get(key) or {}).get("orders") or [])
+        if key in pairs or key in pulled or not rows:
+            continue
+        retired.append(dict(key=key, name=plain(_pulled_name(key)), group=group_of(key), own=False, rows=rows, live=tally(rows, False), paper=None,
+                            notes=[], rule="", clv=None, market=_pulled_market(key), since=_span(rows)[0], last=_span(rows)[1]))
     retired += history
     retired = [r for r in retired if r["live"]["n"] or r["rows"]]
     key = lambda l: (-(l["live"]["n"]), l["name"])
