@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-11-28T19:10:37.894356+00:00",
+ "last_run": "2026-11-28T20:00:33.643820+00:00",
  "matches": [
   {
    "day": "2026-11-19",
@@ -4597,6 +4597,174 @@
    "logged": "2026-11-28T19:00:35.060595+00:00",
    "timed": 2,
    "title": "Torino v Lazio",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-11-28",
+   "entries": [
+    {
+     "ask": 0.47,
+     "bid": 0.46,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.465,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Stuttgart",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.49,
+      "depth": 0,
+      "filled": false,
+      "roi": 1.0408
+     },
+     "team": "home",
+     "ticker": "KXBUNDESLIGAGAME-26NOV28VFBSGE-VFB",
+     "ts": 1795883400,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401884726",
+   "event": "KXBUNDESLIGAGAME-26NOV28VFBSGE",
+   "goals": 4,
+   "ht": 1795889988,
+   "ko": 1795887000,
+   "labels": {
+    "away": "O-D+",
+    "home": "O-D-"
+   },
+   "league": "BUNDESLIGA",
+   "logged": "2026-11-28T20:00:33.643820+00:00",
+   "timed": 4,
+   "title": "VfB Stuttgart v Eintracht Frankfurt",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-11-28",
+   "entries": [
+    {
+     "ask": 0.53,
+     "bid": 0.52,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.53,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Aston Villa",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.55,
+      "depth": 2977.37,
+      "filled": true,
+      "roi": 0.8182
+     },
+     "team": "away",
+     "ticker": "KXEPLGAME-26NOV28IPSAVL-AVL",
+     "ts": 1795883400,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401878752",
+   "event": "KXEPLGAME-26NOV28IPSAVL",
+   "goals": 4,
+   "ht": 1795890633,
+   "ko": 1795887000,
+   "labels": {
+    "away": "O+D+",
+    "home": "O-D+"
+   },
+   "league": "EPL",
+   "logged": "2026-11-28T20:00:33.643820+00:00",
+   "timed": 2,
+   "title": "Ipswich Town v Aston Villa",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-11-28",
+   "entries": [],
+   "espn_id": "401882793",
+   "event": "KXLALIGAGAME-26NOV28ELCATM",
+   "goals": 5,
+   "ht": 1795889990,
+   "ko": 1795887000,
+   "labels": {
+    "away": null,
+    "home": null
+   },
+   "league": "LALIGA",
+   "logged": "2026-11-28T20:00:33.643820+00:00",
+   "timed": 3,
+   "title": "Elche v Atl\u00e9tico Madrid",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-11-28",
+   "entries": [
+    {
+     "ask": 0.61,
+     "bid": 0.6,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.61,
+      "filled": true,
+      "roi": 0.6393
+     },
+     "mom": "pre",
+     "name": "Chicago Fire",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.63,
+      "depth": 17811.64,
+      "filled": true,
+      "roi": 0.5873
+     },
+     "team": "away",
+     "ticker": "KXMLSGAME-26NOV28CLTCHI-CHI",
+     "ts": 1795883400,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401933737",
+   "event": "KXMLSGAME-26NOV28CLTCHI",
+   "goals": 3,
+   "ht": 1795890636,
+   "ko": 1795887000,
+   "labels": {
+    "away": "O+D+",
+    "home": "O+D-"
+   },
+   "league": "MLS",
+   "logged": "2026-11-28T20:00:33.643820+00:00",
+   "timed": 3,
+   "title": "Charlotte FC v Chicago Fire FC",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-11-28",
+   "entries": [],
+   "espn_id": "401875531",
+   "event": "KXEREDIVISIEGAME-26NOV28PSVGAE",
+   "goals": 4,
+   "ht": 1795890891,
+   "ko": 1795887900,
+   "labels": {
+    "away": null,
+    "home": null
+   },
+   "league": "EREDIVISIE",
+   "logged": "2026-11-28T20:00:33.643820+00:00",
+   "timed": 4,
+   "title": "PSV Eindhoven v Go Ahead Eagles",
    "version": "soccerp4-v1"
   }
  ],
