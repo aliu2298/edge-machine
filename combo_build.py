@@ -37,7 +37,8 @@ HAND_RULES = ("Hand picks are two-leg combos placed by hand in NBA 1Q totals, 1H
               "Its return is the settled value over the price paid plus the fee. A pick that returned more than it cost counts as won, even at part "
               "value. Context picks (a three-leg combo, singles) are listed and never counted. Prices are as placed.")
 LADDER = ("The verdict is the site's ladder: Too early under 10 settled, Collecting n/30 from 10, then Working, No edge or Proven at 30 settled. "
-          "The return is after fees; the same legs as singles is each leg bought alone at its ask, with the taker fee.")
+          "The return is after fees; the same legs as singles is each leg bought alone at its ask, with the taker fee, over the same days and picks "
+          "as the line itself (so the paper combo's singles cover only its own days, not the single lanes' full record).")
 READ = CL.READ_AT
 
 
