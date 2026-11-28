@@ -24,16 +24,16 @@
    },
    {
     "median": 1.5,
-    "n": 18,
+    "n": 19,
     "name": "Real Madrid",
-    "rate": 0.8333,
-    "safe": 1.5
+    "rate": 0.7895,
+    "safe": 0.5
    },
    {
     "median": 1.0,
-    "n": 16,
-    "name": "Paris Saint-Germain",
-    "rate": 0.8125,
+    "n": 18,
+    "name": "Internazionale",
+    "rate": 0.7778,
     "safe": 0.5
    },
    {
@@ -143,13 +143,6 @@
    },
    {
     "median": 0.5,
-    "n": 17,
-    "name": "Internazionale",
-    "rate": 0.7647,
-    "safe": 0.5
-   },
-   {
-    "median": 0.5,
     "n": 12,
     "name": "Ipswich Town",
     "rate": 0.5833,
@@ -199,10 +192,17 @@
    },
    {
     "median": 0.5,
-    "n": 11,
+    "n": 12,
     "name": "Nice",
-    "rate": 0.5455,
+    "rate": 0.5833,
     "safe": null
+   },
+   {
+    "median": 0.5,
+    "n": 17,
+    "name": "Paris Saint-Germain",
+    "rate": 0.8235,
+    "safe": 1.5
    },
    {
     "median": 0.5,
@@ -291,6 +291,13 @@
    {
     "median": 0.0,
     "n": 12,
+    "name": "Le Mans",
+    "rate": 0.5,
+    "safe": 0.5
+   },
+   {
+    "median": 0.0,
+    "n": 12,
     "name": "Monza",
     "rate": 0.5,
     "safe": 0.5
@@ -339,9 +346,9 @@
    },
    {
     "median": -0.5,
-    "n": 13,
+    "n": 14,
     "name": "Alav\u00e9s",
-    "rate": 0.2308,
+    "rate": 0.2857,
     "safe": null
    },
    {
@@ -465,9 +472,9 @@
    },
    {
     "median": -0.5,
-    "n": 12,
+    "n": 13,
     "name": "Genoa",
-    "rate": 0.3333,
+    "rate": 0.3077,
     "safe": null
    },
    {
@@ -479,17 +486,10 @@
    },
    {
     "median": -0.5,
-    "n": 11,
+    "n": 12,
     "name": "Le Havre AC",
-    "rate": 0.1818,
+    "rate": 0.1667,
     "safe": null
-   },
-   {
-    "median": -0.5,
-    "n": 11,
-    "name": "Le Mans",
-    "rate": 0.4545,
-    "safe": 0.5
    },
    {
     "median": -0.5,
@@ -521,16 +521,16 @@
    },
    {
     "median": -0.5,
-    "n": 16,
+    "n": 17,
     "name": "Lille",
-    "rate": 0.4375,
-    "safe": null
+    "rate": 0.4118,
+    "safe": 0.5
    },
    {
     "median": -0.5,
-    "n": 11,
+    "n": 12,
     "name": "Lorient",
-    "rate": 0.1818,
+    "rate": 0.1667,
     "safe": null
    },
    {
@@ -633,9 +633,9 @@
    },
    {
     "median": -0.5,
-    "n": 11,
+    "n": 12,
     "name": "Strasbourg",
-    "rate": 0.2727,
+    "rate": 0.3333,
     "safe": null
    },
    {
@@ -709,6 +709,13 @@
     "safe": null
    },
    {
+    "median": -1.0,
+    "n": 12,
+    "name": "Troyes",
+    "rate": 0.3333,
+    "safe": null
+   },
+   {
     "median": -1.5,
     "n": 13,
     "name": "Celta Vigo",
@@ -762,13 +769,6 @@
     "n": 5,
     "name": "Slovan Bratislava",
     "rate": 0.0,
-    "safe": null
-   },
-   {
-    "median": -1.5,
-    "n": 11,
-    "name": "Troyes",
-    "rate": 0.3636,
     "safe": null
    },
    {
@@ -880,9 +880,9 @@
    },
    {
     "median": 1.5,
-    "n": 12,
+    "n": 13,
     "name": "Genoa",
-    "rate": 0.9167,
+    "rate": 0.8462,
     "safe": 3.5
    },
    {
@@ -915,16 +915,16 @@
    },
    {
     "median": 1.5,
-    "n": 16,
+    "n": 17,
     "name": "Lille",
-    "rate": 0.8125,
-    "safe": 4.5
+    "rate": 0.8235,
+    "safe": 3.5
    },
    {
     "median": 1.5,
-    "n": 11,
+    "n": 12,
     "name": "Lorient",
-    "rate": 0.9091,
+    "rate": 0.9167,
     "safe": 3.5
    },
    {
@@ -992,9 +992,9 @@
    },
    {
     "median": 1.5,
-    "n": 11,
+    "n": 12,
     "name": "Troyes",
-    "rate": 0.7273,
+    "rate": 0.6667,
     "safe": 4.5
    },
    {
@@ -1062,9 +1062,9 @@
    },
    {
     "median": 0.5,
-    "n": 13,
+    "n": 14,
     "name": "Alav\u00e9s",
-    "rate": 0.7692,
+    "rate": 0.7857,
     "safe": 4.5
    },
    {
@@ -1139,13 +1139,6 @@
    },
    {
     "median": 0.5,
-    "n": 17,
-    "name": "Internazionale",
-    "rate": 0.5294,
-    "safe": 5.5
-   },
-   {
-    "median": 0.5,
     "n": 12,
     "name": "Ipswich Town",
     "rate": 0.5833,
@@ -1160,16 +1153,9 @@
    },
    {
     "median": 0.5,
-    "n": 11,
-    "name": "Le Havre AC",
-    "rate": 0.5455,
-    "safe": 5.5
-   },
-   {
-    "median": 0.5,
-    "n": 11,
+    "n": 12,
     "name": "Le Mans",
-    "rate": 0.5455,
+    "rate": 0.5833,
     "safe": 4.5
    },
    {
@@ -1223,10 +1209,10 @@
    },
    {
     "median": 0.5,
-    "n": 11,
+    "n": 12,
     "name": "Nice",
-    "rate": 0.8182,
-    "safe": 3.5
+    "rate": 0.75,
+    "safe": 5.5
    },
    {
     "median": 0.5,
@@ -1247,6 +1233,13 @@
     "n": 13,
     "name": "Rayo Vallecano",
     "rate": 0.7692,
+    "safe": 5.5
+   },
+   {
+    "median": 0.5,
+    "n": 19,
+    "name": "Real Madrid",
+    "rate": 0.5263,
     "safe": 5.5
    },
    {
@@ -1290,13 +1283,6 @@
     "name": "Slavia Prague",
     "rate": 0.6,
     "safe": null
-   },
-   {
-    "median": 0.5,
-    "n": 11,
-    "name": "Strasbourg",
-    "rate": 0.5455,
-    "safe": 4.5
    },
    {
     "median": 0.5,
@@ -1349,6 +1335,20 @@
    },
    {
     "median": 0.0,
+    "n": 18,
+    "name": "Internazionale",
+    "rate": 0.5,
+    "safe": 5.5
+   },
+   {
+    "median": 0.0,
+    "n": 12,
+    "name": "Le Havre AC",
+    "rate": 0.5,
+    "safe": 5.5
+   },
+   {
+    "median": 0.0,
     "n": 16,
     "name": "Manchester City",
     "rate": 0.5,
@@ -1356,10 +1356,10 @@
    },
    {
     "median": 0.0,
-    "n": 18,
-    "name": "Real Madrid",
+    "n": 12,
+    "name": "Strasbourg",
     "rate": 0.5,
-    "safe": 5.5
+    "safe": 4.5
    },
    {
     "median": -0.5,
@@ -1475,9 +1475,9 @@
    },
    {
     "median": -0.5,
-    "n": 16,
+    "n": 17,
     "name": "Paris Saint-Germain",
-    "rate": 0.3125,
+    "rate": 0.3529,
     "safe": 6.5
    },
    {
@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-11-28",
- "last_run": "2026-11-28T21:00:29.549992+00:00",
+ "last_run": "2026-11-28T22:00:30.153074+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -1707,7 +1707,9 @@
      "match": "Real Madrid v Alav\u00e9s",
      "matches": "club82_tt15_blind:KXLALIGATEAMTOTAL-26NOV28RMAALA:home",
      "opponent": "Alav\u00e9s",
+     "payout": 0.0,
      "price": 0.84,
+     "profit": -100.0,
      "qualifying_teams": [
       "Real Madrid"
      ],
@@ -1716,9 +1718,10 @@
       "home": "15/18"
      },
      "rule": "club82_tt15",
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "yes",
      "start": "2026-11-28T20:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Real Madrid",
      "team_side": "home",
      "ticker": "KXLALIGATEAMTOTAL-26NOV28RMAALA-RMA2"
@@ -3885,16 +3888,19 @@
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Real Madrid v Alav\u00e9s",
      "opponent": "Alav\u00e9s",
+     "payout": 0.0,
      "price": 0.84,
+     "profit": -100.0,
      "qualifying": true,
      "rates": {
       "away": "3/13",
       "home": "15/18"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "yes",
      "start": "2026-11-28T20:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Real Madrid",
      "team_side": "home",
      "ticker": "KXLALIGATEAMTOTAL-26NOV28RMAALA-RMA2"
@@ -3911,16 +3917,19 @@
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Real Madrid v Alav\u00e9s",
      "opponent": "Real Madrid",
+     "payout": 1.0,
      "price": 0.16,
+     "profit": 490.29,
      "qualifying": false,
      "rates": {
       "away": "3/13",
       "home": "15/18"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "yes",
      "start": "2026-11-28T20:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Alav\u00e9s",
      "team_side": "away",
      "ticker": "KXLALIGATEAMTOTAL-26NOV28RMAALA-ALA2"
@@ -3937,16 +3946,19 @@
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Internazionale v Genoa",
      "opponent": "Genoa",
+     "payout": 1.0,
      "price": 0.76,
+     "profit": 29.4,
      "qualifying": false,
      "rates": {
       "away": "4/12",
       "home": "13/17"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "yes",
      "start": "2026-11-28T19:45Z",
-     "status": "open",
+     "status": "won",
      "team": "Internazionale",
      "team_side": "home",
      "ticker": "KXSERIEATEAMTOTAL-26NOV28INTGEN-INT2"
@@ -3963,16 +3975,19 @@
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Internazionale v Genoa",
      "opponent": "Internazionale",
+     "payout": 0.0,
      "price": 0.19,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "4/12",
       "home": "13/17"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "yes",
      "start": "2026-11-28T19:45Z",
-     "status": "open",
+     "status": "lost",
      "team": "Genoa",
      "team_side": "away",
      "ticker": "KXSERIEATEAMTOTAL-26NOV28INTGEN-GEN2"
@@ -3989,16 +4004,19 @@
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Le Havre AC v Strasbourg",
      "opponent": "Strasbourg",
+     "payout": 0.0,
      "price": 0.35,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "3/11",
       "home": "2/11"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "yes",
      "start": "2026-11-28T19:45Z",
-     "status": "open",
+     "status": "lost",
      "team": "Le Havre AC",
      "team_side": "home",
      "ticker": "KXLIGUE1TEAMTOTAL-26NOV28HACRCS-HAC2"
@@ -4015,16 +4033,19 @@
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Le Havre AC v Strasbourg",
      "opponent": "Le Havre AC",
+     "payout": 1.0,
      "price": 0.48,
+     "profit": 101.02,
      "qualifying": false,
      "rates": {
       "away": "3/11",
       "home": "2/11"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "yes",
      "start": "2026-11-28T19:45Z",
-     "status": "open",
+     "status": "won",
      "team": "Strasbourg",
      "team_side": "away",
      "ticker": "KXLIGUE1TEAMTOTAL-26NOV28HACRCS-RCS2"
@@ -4041,16 +4062,19 @@
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Le Mans v Lille",
      "opponent": "Lille",
+     "payout": 1.0,
      "price": 0.29,
+     "profit": 228.5,
      "qualifying": false,
      "rates": {
       "away": "7/16",
       "home": "5/11"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "yes",
      "start": "2026-11-28T19:45Z",
-     "status": "open",
+     "status": "won",
      "team": "Le Mans",
      "team_side": "home",
      "ticker": "KXLIGUE1TEAMTOTAL-26NOV28MANLIL-MAN2"
@@ -4067,16 +4091,19 @@
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Le Mans v Lille",
      "opponent": "Le Mans",
+     "payout": 0.0,
      "price": 0.45,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "7/16",
       "home": "5/11"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "yes",
      "start": "2026-11-28T19:45Z",
-     "status": "open",
+     "status": "lost",
      "team": "Lille",
      "team_side": "away",
      "ticker": "KXLIGUE1TEAMTOTAL-26NOV28MANLIL-LIL2"
@@ -4093,16 +4120,19 @@
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Nice v Troyes",
      "opponent": "Troyes",
+     "payout": 1.0,
      "price": 0.56,
+     "profit": 73.24,
      "qualifying": false,
      "rates": {
       "away": "4/11",
       "home": "6/11"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "yes",
      "start": "2026-11-28T19:45Z",
-     "status": "open",
+     "status": "won",
      "team": "Nice",
      "team_side": "home",
      "ticker": "KXLIGUE1TEAMTOTAL-26NOV28NICEST-NIC2"
@@ -4119,16 +4149,19 @@
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Nice v Troyes",
      "opponent": "Nice",
+     "payout": 0.0,
      "price": 0.28,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "4/11",
       "home": "6/11"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "yes",
      "start": "2026-11-28T19:45Z",
-     "status": "open",
+     "status": "lost",
      "team": "Troyes",
      "team_side": "away",
      "ticker": "KXLIGUE1TEAMTOTAL-26NOV28NICEST-EST2"
@@ -4145,16 +4178,19 @@
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Paris Saint-Germain v Lorient",
      "opponent": "Lorient",
+     "payout": 1.0,
      "price": 0.78,
+     "profit": 26.26,
      "qualifying": false,
      "rates": {
       "away": "2/11",
       "home": "13/16"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "yes",
      "start": "2026-11-28T19:45Z",
-     "status": "open",
+     "status": "won",
      "team": "Paris Saint-Germain",
      "team_side": "home",
      "ticker": "KXLIGUE1TEAMTOTAL-26NOV28PSGFCL-PSG2"
@@ -4171,16 +4207,19 @@
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Paris Saint-Germain v Lorient",
      "opponent": "Paris Saint-Germain",
+     "payout": 0.0,
      "price": 0.14,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "2/11",
       "home": "13/16"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "yes",
      "start": "2026-11-28T19:45Z",
-     "status": "open",
+     "status": "lost",
      "team": "Lorient",
      "team_side": "away",
      "ticker": "KXLIGUE1TEAMTOTAL-26NOV28PSGFCL-FCL2"
@@ -4404,7 +4443,9 @@
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Internazionale v Genoa",
      "matches": "club82_u35_blind:KXSERIEATOTAL-26NOV28INTGEN",
+     "payout": 0.0,
      "price": 0.57,
+     "profit": -100.0,
      "qualifying_teams": [
       "Genoa"
      ],
@@ -4413,9 +4454,10 @@
       "home": "9/17"
      },
      "rule": "club82_u35",
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "no",
      "start": "2026-11-28T19:45Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXSERIEATOTAL-26NOV28INTGEN-4"
     },
     {
@@ -4430,7 +4472,9 @@
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Nice v Troyes",
      "matches": "club82_u35_blind:KXLIGUE1TOTAL-26NOV28NICEST",
+     "payout": 0.0,
      "price": 0.68,
+     "profit": -100.0,
      "qualifying_teams": [
       "Nice"
      ],
@@ -4439,9 +4483,10 @@
       "home": "9/11"
      },
      "rule": "club82_u35",
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "no",
      "start": "2026-11-28T19:45Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXLIGUE1TOTAL-26NOV28NICEST-4"
     },
     {
@@ -4456,7 +4501,9 @@
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Paris Saint-Germain v Lorient",
      "matches": "club82_u35_blind:KXLIGUE1TOTAL-26NOV28PSGFCL",
+     "payout": 1.0,
      "price": 0.59,
+     "profit": 64.76,
      "qualifying_teams": [
       "Lorient"
      ],
@@ -4465,9 +4512,10 @@
       "home": "5/16"
      },
      "rule": "club82_u35",
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "no",
      "start": "2026-11-28T19:45Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLIGUE1TOTAL-26NOV28PSGFCL-4"
     }
    ]
@@ -5447,16 +5495,19 @@
      "line": 3.5,
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Real Madrid v Alav\u00e9s",
+     "payout": 1.0,
      "price": 0.46,
+     "profit": 109.47,
      "qualifying": false,
      "rates": {
       "away": "10/13",
       "home": "9/18"
      },
      "rule": "club82_u35_blind",
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "no",
      "start": "2026-11-28T20:00Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLALIGATOTAL-26NOV28RMAALA-4"
     },
     {
@@ -5470,16 +5521,19 @@
      "line": 3.5,
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Internazionale v Genoa",
+     "payout": 0.0,
      "price": 0.57,
+     "profit": -100.0,
      "qualifying": true,
      "rates": {
       "away": "11/12",
       "home": "9/17"
      },
      "rule": "club82_u35_blind",
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "no",
      "start": "2026-11-28T19:45Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXSERIEATOTAL-26NOV28INTGEN-4"
     },
     {
@@ -5493,16 +5547,19 @@
      "line": 3.5,
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Le Havre AC v Strasbourg",
+     "payout": 0.0,
      "price": 0.68,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "6/11",
       "home": "6/11"
      },
      "rule": "club82_u35_blind",
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "no",
      "start": "2026-11-28T19:45Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXLIGUE1TOTAL-26NOV28HACRCS-4"
     },
     {
@@ -5516,16 +5573,19 @@
      "line": 3.5,
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Le Mans v Lille",
+     "payout": 1.0,
      "price": 0.73,
+     "profit": 34.45,
      "qualifying": false,
      "rates": {
       "away": "13/16",
       "home": "6/11"
      },
      "rule": "club82_u35_blind",
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "no",
      "start": "2026-11-28T19:45Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLIGUE1TOTAL-26NOV28MANLIL-4"
     },
     {
@@ -5539,16 +5599,19 @@
      "line": 3.5,
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Nice v Troyes",
+     "payout": 0.0,
      "price": 0.68,
+     "profit": -100.0,
      "qualifying": true,
      "rates": {
       "away": "8/11",
       "home": "9/11"
      },
      "rule": "club82_u35_blind",
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "no",
      "start": "2026-11-28T19:45Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXLIGUE1TOTAL-26NOV28NICEST-4"
     },
     {
@@ -5562,16 +5625,19 @@
      "line": 3.5,
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Paris Saint-Germain v Lorient",
+     "payout": 1.0,
      "price": 0.59,
+     "profit": 64.76,
      "qualifying": true,
      "rates": {
       "away": "10/11",
       "home": "5/16"
      },
      "rule": "club82_u35_blind",
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "no",
      "start": "2026-11-28T19:45Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLIGUE1TOTAL-26NOV28PSGFCL-4"
     }
    ]
@@ -5592,7 +5658,9 @@
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Real Madrid v Alav\u00e9s",
      "opponent": "Alav\u00e9s",
+     "payout": 0.0,
      "price": 0.84,
+     "profit": -100.0,
      "qualifying_teams": [
       "Real Madrid"
      ],
@@ -5600,9 +5668,10 @@
      "rated_team": "Real Madrid",
      "rule": "club82_v2_tt15_cushion",
      "rung": 1.5,
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "yes",
      "start": "2026-11-28T20:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Real Madrid",
      "team_side": "home",
      "ticker": "KXLALIGATEAMTOTAL-26NOV28RMAALA-RMA2",
@@ -5784,7 +5853,9 @@
      "line": 3.5,
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Internazionale v Genoa",
+     "payout": 0.0,
      "price": 0.57,
+     "profit": -100.0,
      "qualifying_teams": [
       "Genoa"
      ],
@@ -5792,9 +5863,10 @@
      "rated_team": "Genoa",
      "rule": "club82_v2_u35_cushion",
      "rung": 3.5,
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "no",
      "start": "2026-11-28T19:45Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXSERIEATOTAL-26NOV28INTGEN-4",
      "v1_line": 3.5,
      "value": 0.3295
@@ -5812,7 +5884,9 @@
      "line": 3.5,
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Nice v Troyes",
+     "payout": 0.0,
      "price": 0.68,
+     "profit": -100.0,
      "qualifying_teams": [
       "Nice"
      ],
@@ -5820,9 +5894,10 @@
      "rated_team": "Nice",
      "rule": "club82_v2_u35_cushion",
      "rung": 3.5,
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "no",
      "start": "2026-11-28T19:45Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXLIGUE1TOTAL-26NOV28NICEST-4",
      "v1_line": 3.5,
      "value": 0.1229
@@ -5840,7 +5915,9 @@
      "line": 3.5,
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Paris Saint-Germain v Lorient",
+     "payout": 1.0,
      "price": 0.59,
+     "profit": 64.76,
      "qualifying_teams": [
       "Lorient"
      ],
@@ -5848,9 +5925,10 @@
      "rated_team": "Lorient",
      "rule": "club82_v2_u35_cushion",
      "rung": 3.5,
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "no",
      "start": "2026-11-28T19:45Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLIGUE1TOTAL-26NOV28PSGFCL-4",
      "v1_line": 3.5,
      "value": 0.3021
@@ -6027,7 +6105,9 @@
      "line": 3.5,
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Internazionale v Genoa",
+     "payout": 0.0,
      "price": 0.57,
+     "profit": -100.0,
      "qualifying_teams": [
       "Genoa"
      ],
@@ -6035,9 +6115,10 @@
      "rated_team": "Genoa",
      "rule": "club82_v2_u35_value",
      "rung": 3.5,
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "no",
      "start": "2026-11-28T19:45Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXSERIEATOTAL-26NOV28INTGEN-4",
      "v1_line": 3.5,
      "value": 0.3295
@@ -6055,7 +6136,9 @@
      "line": 3.5,
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Nice v Troyes",
+     "payout": 0.0,
      "price": 0.68,
+     "profit": -100.0,
      "qualifying_teams": [
       "Nice"
      ],
@@ -6063,9 +6146,10 @@
      "rated_team": "Nice",
      "rule": "club82_v2_u35_value",
      "rung": 3.5,
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "no",
      "start": "2026-11-28T19:45Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXLIGUE1TOTAL-26NOV28NICEST-4",
      "v1_line": 3.5,
      "value": 0.1229
@@ -6083,7 +6167,9 @@
      "line": 3.5,
      "logged": "2026-11-28T19:00:32.530202+00:00",
      "match": "Paris Saint-Germain v Lorient",
+     "payout": 1.0,
      "price": 0.59,
+     "profit": 64.76,
      "qualifying_teams": [
       "Lorient"
      ],
@@ -6091,9 +6177,10 @@
      "rated_team": "Lorient",
      "rule": "club82_v2_u35_value",
      "rung": 3.5,
+     "settled": "2026-11-28T22:00:30.153074+00:00",
      "side": "no",
      "start": "2026-11-28T19:45Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLIGUE1TOTAL-26NOV28PSGFCL-4",
      "v1_line": 3.5,
      "value": 0.3021
@@ -6102,11 +6189,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-11-24T19:15:34.861012+00:00",
-   "due": 7,
-   "new": 23
-  },
   {
    "at": "2026-11-24T20:00:32.833596+00:00",
    "due": 0,
@@ -6356,6 +6438,11 @@
    "at": "2026-11-28T21:00:29.549992+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-11-28T22:00:30.153074+00:00",
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
@@ -6378,11 +6465,11 @@
  "tracker": {
   "tt15": [
    {
-    "hits": 3,
-    "n": 13,
+    "hits": 4,
+    "n": 14,
     "name": "Alav\u00e9s",
     "qualifies": false,
-    "rate": 0.23076923076923078,
+    "rate": 0.2857142857142857,
     "since": null
    },
    {
@@ -6482,11 +6569,11 @@
     "since": null
    },
    {
-    "hits": 3,
-    "n": 11,
+    "hits": 4,
+    "n": 12,
     "name": "Strasbourg",
     "qualifies": false,
-    "rate": 0.2727272727272727,
+    "rate": 0.3333333333333333,
     "since": null
    },
    {
@@ -6626,11 +6713,11 @@
     "since": null
    },
    {
-    "hits": 13,
-    "n": 17,
+    "hits": 14,
+    "n": 18,
     "name": "Internazionale",
     "qualifies": false,
-    "rate": 0.7647058823529411,
+    "rate": 0.7777777777777778,
     "since": null
    },
    {
@@ -6675,10 +6762,10 @@
    },
    {
     "hits": 4,
-    "n": 12,
+    "n": 13,
     "name": "Genoa",
     "qualifies": false,
-    "rate": 0.3333333333333333,
+    "rate": 0.3076923076923077,
     "since": null
    },
    {
@@ -6690,11 +6777,11 @@
     "since": null
    },
    {
-    "hits": 5,
-    "n": 11,
+    "hits": 6,
+    "n": 12,
     "name": "Le Mans",
     "qualifies": false,
-    "rate": 0.45454545454545453,
+    "rate": 0.5,
     "since": null
    },
    {
@@ -6706,19 +6793,19 @@
     "since": null
    },
    {
-    "hits": 6,
-    "n": 11,
+    "hits": 7,
+    "n": 12,
     "name": "Nice",
     "qualifies": false,
-    "rate": 0.5454545454545454,
+    "rate": 0.5833333333333334,
     "since": null
    },
    {
     "hits": 2,
-    "n": 11,
+    "n": 12,
     "name": "Lorient",
     "qualifies": false,
-    "rate": 0.18181818181818182,
+    "rate": 0.16666666666666666,
     "since": null
    },
    {
@@ -6755,10 +6842,10 @@
    },
    {
     "hits": 4,
-    "n": 11,
+    "n": 12,
     "name": "Troyes",
     "qualifies": false,
-    "rate": 0.36363636363636365,
+    "rate": 0.3333333333333333,
     "since": null
    },
    {
@@ -6771,11 +6858,11 @@
    },
    {
     "hits": 15,
-    "n": 18,
+    "n": 19,
     "name": "Real Madrid",
-    "qualifies": true,
-    "rate": 0.8333333333333334,
-    "since": "2026-11-21"
+    "qualifies": false,
+    "rate": 0.7894736842105263,
+    "since": null
    },
    {
     "hits": 4,
@@ -6787,10 +6874,10 @@
    },
    {
     "hits": 7,
-    "n": 16,
+    "n": 17,
     "name": "Lille",
     "qualifies": false,
-    "rate": 0.4375,
+    "rate": 0.4117647058823529,
     "since": null
    },
    {
@@ -6827,10 +6914,10 @@
    },
    {
     "hits": 2,
-    "n": 11,
+    "n": 12,
     "name": "Le Havre AC",
     "qualifies": false,
-    "rate": 0.18181818181818182,
+    "rate": 0.16666666666666666,
     "since": null
    },
    {
@@ -6914,12 +7001,12 @@
     "since": null
    },
    {
-    "hits": 13,
-    "n": 16,
+    "hits": 14,
+    "n": 17,
     "name": "Paris Saint-Germain",
-    "qualifies": false,
-    "rate": 0.8125,
-    "since": null
+    "qualifies": true,
+    "rate": 0.8235294117647058,
+    "since": "2026-11-28"
    },
    {
     "hits": 4,
@@ -7268,11 +7355,11 @@
   ],
   "u35": [
    {
-    "hits": 10,
-    "n": 13,
+    "hits": 11,
+    "n": 14,
     "name": "Alav\u00e9s",
     "qualifies": false,
-    "rate": 0.7692307692307693,
+    "rate": 0.7857142857142857,
     "since": null
    },
    {
@@ -7373,10 +7460,10 @@
    },
    {
     "hits": 6,
-    "n": 11,
+    "n": 12,
     "name": "Strasbourg",
     "qualifies": false,
-    "rate": 0.5454545454545454,
+    "rate": 0.5,
     "since": null
    },
    {
@@ -7517,10 +7604,10 @@
    },
    {
     "hits": 9,
-    "n": 17,
+    "n": 18,
     "name": "Internazionale",
     "qualifies": false,
-    "rate": 0.5294117647058824,
+    "rate": 0.5,
     "since": null
    },
    {
@@ -7565,10 +7652,10 @@
    },
    {
     "hits": 11,
-    "n": 12,
+    "n": 13,
     "name": "Genoa",
     "qualifies": true,
-    "rate": 0.9166666666666666,
+    "rate": 0.8461538461538461,
     "since": "2026-10-25"
    },
    {
@@ -7580,11 +7667,11 @@
     "since": null
    },
    {
-    "hits": 6,
-    "n": 11,
+    "hits": 7,
+    "n": 12,
     "name": "Le Mans",
     "qualifies": false,
-    "rate": 0.5454545454545454,
+    "rate": 0.5833333333333334,
     "since": null
    },
    {
@@ -7597,18 +7684,18 @@
    },
    {
     "hits": 9,
-    "n": 11,
+    "n": 12,
     "name": "Nice",
-    "qualifies": true,
-    "rate": 0.8181818181818182,
-    "since": "2026-10-23"
+    "qualifies": false,
+    "rate": 0.75,
+    "since": null
    },
    {
-    "hits": 10,
-    "n": 11,
+    "hits": 11,
+    "n": 12,
     "name": "Lorient",
     "qualifies": true,
-    "rate": 0.9090909090909091,
+    "rate": 0.9166666666666666,
     "since": "2026-10-25"
    },
    {
@@ -7645,10 +7732,10 @@
    },
    {
     "hits": 8,
-    "n": 11,
+    "n": 12,
     "name": "Troyes",
     "qualifies": false,
-    "rate": 0.7272727272727273,
+    "rate": 0.6666666666666666,
     "since": null
    },
    {
@@ -7660,11 +7747,11 @@
     "since": null
    },
    {
-    "hits": 9,
-    "n": 18,
+    "hits": 10,
+    "n": 19,
     "name": "Real Madrid",
     "qualifies": false,
-    "rate": 0.5,
+    "rate": 0.5263157894736842,
     "since": null
    },
    {
@@ -7676,12 +7763,12 @@
     "since": null
    },
    {
-    "hits": 13,
-    "n": 16,
+    "hits": 14,
+    "n": 17,
     "name": "Lille",
-    "qualifies": false,
-    "rate": 0.8125,
-    "since": null
+    "qualifies": true,
+    "rate": 0.8235294117647058,
+    "since": "2026-11-28"
    },
    {
     "hits": 7,
@@ -7717,10 +7804,10 @@
    },
    {
     "hits": 6,
-    "n": 11,
+    "n": 12,
     "name": "Le Havre AC",
     "qualifies": false,
-    "rate": 0.5454545454545454,
+    "rate": 0.5,
     "since": null
    },
    {
@@ -7804,11 +7891,11 @@
     "since": null
    },
    {
-    "hits": 5,
-    "n": 16,
+    "hits": 6,
+    "n": 17,
     "name": "Paris Saint-Germain",
     "qualifies": false,
-    "rate": 0.3125,
+    "rate": 0.35294117647058826,
     "since": null
    },
    {
