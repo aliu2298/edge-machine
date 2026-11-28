@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T22:07Z",
+ "generated": "2026-11-28T23:07Z",
  "lane_note": "own-state lanes: each entry as a trade after fees (the lane's own fill, the sells it logged, the unsold remainder at the market's settled result); a bet is flat when exited at cost (within +-2% before or after fees), won above +2% after fees, else lost. Entries with a tip before 2026-11-06 18:07Z are reconstructed from the exchange order list; later ones use the sell fills the follower logged",
  "lanes": {
   "arg_dip": [],
@@ -7299,13 +7299,10 @@
     "crypto_fav_band_below:KXETHD-26NOV2217-T1719.99": "outside the price band",
     "crypto_fav_band_below:KXETHD-26NOV2517-T1689.99": "outside the price band",
     "crypto_fav_band_below:KXHYPED-26NOV2317-T65.9999": "wide spread",
-    "crypto_fav_band_below:KXHYPED-26NOV2817-T62.9999": "outside the price band",
-    "crypto_fav_band_below:KXSOLD-26NOV2117-T70.9999": "already held by another lane",
     "crypto_fav_band_below:KXSOLD-26NOV2417-T69.9999": "outside the price band",
     "crypto_fav_band_below:KXSOLD-26NOV2517-T69.9999": "outside the price band",
     "crypto_fav_band_below:KXXRPD-26NOV2517-T0.9399": "thin book",
-    "crypto_fav_band_below:KXXRPD-26NOV2717-T0.9599": "outside the price band",
-    "crypto_fav_band_below:KXXRPD-26NOV2817-T0.9399": "outside the price band"
+    "crypto_fav_band_below:KXXRPD-26NOV2717-T0.9599": "outside the price band"
    }
   },
   "econ_nc_yes|econ_daily": {
@@ -7517,204 +7514,6 @@
      "side": "no",
      "st": "open",
      "w": 1.0
-    }
-   ],
-   "refused": {}
-  },
-  "mls_fade_home|soccer_p05": {
-   "entered": "2026-10-16T17:17:38+00:00",
-   "orders": [
-    {
-     "id": "mls_fade_home:KXMLSGAME-26OCT17MINSTL-MIN",
-     "ko": "2026-10-17T20:30",
-     "r": -1.0,
-     "side": "no",
-     "st": "lost",
-     "w": 1.03
-    },
-    {
-     "id": "mls_fade_home:KXMLSGAME-26OCT17NECHI-NE",
-     "ko": "2026-10-17T23:30",
-     "r": -1.0,
-     "side": "no",
-     "st": "lost",
-     "w": 1.0
-    },
-    {
-     "id": "mls_fade_home:KXMLSGAME-26OCT17HOUDAL-HOU",
-     "ko": "2026-10-18T00:30",
-     "r": 0.6748,
-     "side": "no",
-     "st": "won",
-     "w": 0.97
-    },
-    {
-     "id": "mls_fade_home:KXMLSGAME-26OCT17LAGSD-LAG",
-     "ko": "2026-10-18T02:30",
-     "r": 0.7624,
-     "side": "no",
-     "st": "won",
-     "w": 0.92
-    },
-    {
-     "id": "mls_fade_home:KXMLSGAME-26OCT17PORCOL-POR",
-     "ko": "2026-10-18T02:30",
-     "r": 0.7624,
-     "side": "no",
-     "st": "won",
-     "w": 0.92
-    },
-    {
-     "id": "mls_fade_home:KXMLSGAME-26OCT18CINCLB-CIN",
-     "ko": "2026-10-18T21:00",
-     "r": 0.6213,
-     "side": "no",
-     "st": "won",
-     "w": 1.0
-    },
-    {
-     "id": "mls_fade_home:KXMLSGAME-26OCT24ORLNYC-ORL",
-     "ko": "2026-10-24T23:30",
-     "r": 0.6748,
-     "side": "no",
-     "st": "won",
-     "w": 0.97
-    },
-    {
-     "id": "mls_fade_home:KXMLSGAME-26OCT24HOUMIN-HOU",
-     "ko": "2026-10-25T00:30",
-     "r": 0.7322,
-     "side": "no",
-     "st": "won",
-     "w": 0.94
-    },
-    {
-     "id": "mls_fade_home:KXMLSGAME-26OCT24SKCATX-SKC",
-     "ko": "2026-10-25T00:30",
-     "r": 0.7322,
-     "side": "no",
-     "st": "won",
-     "w": 0.94
-    },
-    {
-     "id": "mls_fade_home:KXMLSGAME-26OCT24RSLSTL-RSL",
-     "ko": "2026-10-25T01:30",
-     "r": -1.0,
-     "side": "no",
-     "st": "lost",
-     "w": 1.0
-    },
-    {
-     "id": "mls_fade_home:KXMLSGAME-26OCT24SDSEA-SD",
-     "ko": "2026-10-25T02:30",
-     "r": 0.703,
-     "side": "no",
-     "st": "won",
-     "w": 0.95
-    },
-    {
-     "id": "mls_fade_home:KXMLSGAME-26OCT28DALCLB-DAL",
-     "ko": "2026-10-29T00:30",
-     "r": 0.8605,
-     "side": "no",
-     "st": "won",
-     "w": 0.87
-    },
-    {
-     "id": "mls_fade_home:KXMLSGAME-26OCT28SJCOL-SJ",
-     "ko": "2026-10-29T02:30",
-     "r": 0.7322,
-     "side": "no",
-     "st": "won",
-     "w": 0.94
-    },
-    {
-     "id": "mls_fade_home:KXMLSGAME-26OCT31CINPHI-CIN",
-     "ko": "2026-10-31T18:00",
-     "r": -1.0,
-     "side": "no",
-     "st": "lost",
-     "w": 1.0
-    },
-    {
-     "id": "mls_fade_home:KXMLSGAME-26OCT31SJRSL-SJ",
-     "ko": "2026-10-31T21:00",
-     "r": -1.0,
-     "side": "no",
-     "st": "lost",
-     "w": 0.98
-    },
-    {
-     "id": "mls_fade_home:KXMLSGAME-26OCT31COLCHI-COL",
-     "ko": "2026-11-01T01:30",
-     "r": 0.6474,
-     "side": "no",
-     "st": "won",
-     "w": 0.98
-    },
-    {
-     "id": "mls_fade_home:KXMLSGAME-26NOV01ATLTOR-ATL",
-     "ko": "2026-11-01T21:30",
-     "r": -1.0,
-     "side": "no",
-     "st": "lost",
-     "w": 0.95
-    },
-    {
-     "id": "mls_fade_home:KXMLSGAME-26NOV07HOUSTL-HOU",
-     "ko": "2026-11-08T00:00",
-     "r": 0.6213,
-     "side": "no",
-     "st": "won",
-     "w": 16.0
-    },
-    {
-     "id": "mls_fade_home:KXMLSGAME-26NOV19ORLCIN-ORL",
-     "ko": "2026-11-20T00:30",
-     "r": 0.5959,
-     "side": "no",
-     "st": "won",
-     "w": 15.24
-    },
-    {
-     "id": "mls_fade_home:KXMLSGAME-26NOV23STLLAFC-STL",
-     "ko": "2026-11-24T01:00",
-     "r": -1.0,
-     "side": "no",
-     "st": "lost",
-     "w": 16.0
-    },
-    {
-     "id": "mls_fade_home:KXMLSGAME-26NOV24SJHOU-SJ",
-     "ko": "2026-11-25T03:00",
-     "r": -1.0,
-     "side": "no",
-     "st": "lost",
-     "w": 15.64
-    },
-    {
-     "id": "mls_fade_home:KXMLSGAME-26NOV27CLBMIA-CLB",
-     "ko": "2026-11-28T01:00",
-     "r": -1.0,
-     "side": "no",
-     "st": "lost",
-     "w": 15.49
-    },
-    {
-     "id": "mls_fade_home:KXMLSGAME-26NOV28HOUSJ-HOU",
-     "ko": "2026-11-28T19:30",
-     "r": -1.0,
-     "side": "no",
-     "st": "lost",
-     "w": 15.91
-    },
-    {
-     "id": "mls_fade_home:KXMLSGAME-26NOV28PORDAL-POR",
-     "ko": "2026-11-29T03:30",
-     "r": null,
-     "side": "no",
-     "st": "open",
-     "w": 15.91
     }
    ],
    "refused": {}
@@ -10024,6 +9823,177 @@
     "r": -1.0,
     "side": "no",
     "st": "lost"
+   }
+  ],
+  "mls_fade_home|soccer_p05": [
+   {
+    "id": "mls_fade_home:KXMLSGAME-26OCT17MINSTL-MIN",
+    "ko": "2026-10-17T20:30",
+    "r": -1.0,
+    "side": "no",
+    "st": "lost"
+   },
+   {
+    "id": "mls_fade_home:KXMLSGAME-26OCT17NECHI-NE",
+    "ko": "2026-10-17T23:30",
+    "r": -1.0,
+    "side": "no",
+    "st": "lost"
+   },
+   {
+    "id": "mls_fade_home:KXMLSGAME-26OCT17HOUDAL-HOU",
+    "ko": "2026-10-18T00:30",
+    "r": 0.6748,
+    "side": "no",
+    "st": "won"
+   },
+   {
+    "id": "mls_fade_home:KXMLSGAME-26OCT17LAGSD-LAG",
+    "ko": "2026-10-18T02:30",
+    "r": 0.7624,
+    "side": "no",
+    "st": "won"
+   },
+   {
+    "id": "mls_fade_home:KXMLSGAME-26OCT17PORCOL-POR",
+    "ko": "2026-10-18T02:30",
+    "r": 0.7624,
+    "side": "no",
+    "st": "won"
+   },
+   {
+    "id": "mls_fade_home:KXMLSGAME-26OCT18CINCLB-CIN",
+    "ko": "2026-10-18T21:00",
+    "r": 0.6213,
+    "side": "no",
+    "st": "won"
+   },
+   {
+    "id": "mls_fade_home:KXMLSGAME-26OCT24ORLNYC-ORL",
+    "ko": "2026-10-24T23:30",
+    "r": 0.6748,
+    "side": "no",
+    "st": "won"
+   },
+   {
+    "id": "mls_fade_home:KXMLSGAME-26OCT24HOUMIN-HOU",
+    "ko": "2026-10-25T00:30",
+    "r": 0.7322,
+    "side": "no",
+    "st": "won"
+   },
+   {
+    "id": "mls_fade_home:KXMLSGAME-26OCT24SKCATX-SKC",
+    "ko": "2026-10-25T00:30",
+    "r": 0.7322,
+    "side": "no",
+    "st": "won"
+   },
+   {
+    "id": "mls_fade_home:KXMLSGAME-26OCT24RSLSTL-RSL",
+    "ko": "2026-10-25T01:30",
+    "r": -1.0,
+    "side": "no",
+    "st": "lost"
+   },
+   {
+    "id": "mls_fade_home:KXMLSGAME-26OCT24SDSEA-SD",
+    "ko": "2026-10-25T02:30",
+    "r": 0.703,
+    "side": "no",
+    "st": "won"
+   },
+   {
+    "id": "mls_fade_home:KXMLSGAME-26OCT28DALCLB-DAL",
+    "ko": "2026-10-29T00:30",
+    "r": 0.8605,
+    "side": "no",
+    "st": "won"
+   },
+   {
+    "id": "mls_fade_home:KXMLSGAME-26OCT28SJCOL-SJ",
+    "ko": "2026-10-29T02:30",
+    "r": 0.7322,
+    "side": "no",
+    "st": "won"
+   },
+   {
+    "id": "mls_fade_home:KXMLSGAME-26OCT31CINPHI-CIN",
+    "ko": "2026-10-31T18:00",
+    "r": -1.0,
+    "side": "no",
+    "st": "lost"
+   },
+   {
+    "id": "mls_fade_home:KXMLSGAME-26OCT31SJRSL-SJ",
+    "ko": "2026-10-31T21:00",
+    "r": -1.0,
+    "side": "no",
+    "st": "lost"
+   },
+   {
+    "id": "mls_fade_home:KXMLSGAME-26OCT31COLCHI-COL",
+    "ko": "2026-11-01T01:30",
+    "r": 0.6474,
+    "side": "no",
+    "st": "won"
+   },
+   {
+    "id": "mls_fade_home:KXMLSGAME-26NOV01ATLTOR-ATL",
+    "ko": "2026-11-01T21:30",
+    "r": -1.0,
+    "side": "no",
+    "st": "lost"
+   },
+   {
+    "id": "mls_fade_home:KXMLSGAME-26NOV07HOUSTL-HOU",
+    "ko": "2026-11-08T00:00",
+    "r": 0.6213,
+    "side": "no",
+    "st": "won"
+   },
+   {
+    "id": "mls_fade_home:KXMLSGAME-26NOV19ORLCIN-ORL",
+    "ko": "2026-11-20T00:30",
+    "r": 0.5959,
+    "side": "no",
+    "st": "won"
+   },
+   {
+    "id": "mls_fade_home:KXMLSGAME-26NOV23STLLAFC-STL",
+    "ko": "2026-11-24T01:00",
+    "r": -1.0,
+    "side": "no",
+    "st": "lost"
+   },
+   {
+    "id": "mls_fade_home:KXMLSGAME-26NOV24SJHOU-SJ",
+    "ko": "2026-11-25T03:00",
+    "r": -1.0,
+    "side": "no",
+    "st": "lost"
+   },
+   {
+    "id": "mls_fade_home:KXMLSGAME-26NOV27CLBMIA-CLB",
+    "ko": "2026-11-28T01:00",
+    "r": -1.0,
+    "side": "no",
+    "st": "lost"
+   },
+   {
+    "id": "mls_fade_home:KXMLSGAME-26NOV28HOUSJ-HOU",
+    "ko": "2026-11-28T19:30",
+    "r": -1.0,
+    "side": "no",
+    "st": "lost"
+   },
+   {
+    "id": "mls_fade_home:KXMLSGAME-26NOV28PORDAL-POR",
+    "ko": "2026-11-29T03:30",
+    "r": null,
+    "side": "no",
+    "st": "open",
+    "w": null
    }
   ],
   "mma_fav_band|mma": [
