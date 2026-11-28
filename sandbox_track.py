@@ -505,7 +505,7 @@ PAIR_OVERRIDES = {
     #   price of 0.38, -2.2% after fees, z +0.03: exactly the price, no edge, and 1-7 live on
     #   2026-10-17. Live $1 bets stop; it keeps its whole record (PAIR_REMOVALS), no reset,
     #   no retune.
-    "mls_fade_home|soccer_p05": dict(moved_on="2026-10-16", production_at=None),
+    # (mls_fade_home|soccer_p05: listed 2026-10-16, OUT 2026-11-28, as asked (Olu); see PAIR_REMOVALS. Its 2 open live positions settle on their own.)
     # (ftts_no_70_80|soccer_ftts: listed 2026-10-16, OUT 2026-11-25, as asked (Olu); see PAIR_REMOVALS.)
     # Congestion under 2.5, CLUBS scope: moved by hand on 2026-10-18 (30 settled, +16.4% after
     # fees, z +1.11, below the stamp) and OUT again the same week, as asked (Olu, 2026-10-19):
@@ -587,6 +587,9 @@ PAIR_REMOVALS = {
     # The UCL rule (soccer_rules_production A7) is out of that adapter's PAIRS. Open live positions settle on their own; the follower refuses all three by name.
     "team2_ranked|soccer_team2": dict(removed_on="2026-11-25", keep_record=True),
     "ftts_no_70_80|soccer_ftts": dict(removed_on="2026-11-25", keep_record=True),
+    # 2026-11-28, as asked (Olu, typed in the Production Moves session): MLS fade the home side priced 0.40-0.45 back to the Sandbox on its whole record, paper and still collecting.
+    # Its live fills stay on the Production page as history; the follower refuses the pair by name and its two open positions settle on their own.
+    "mls_fade_home|soccer_p05": dict(removed_on="2026-11-28", keep_record=True),
 }
 
 

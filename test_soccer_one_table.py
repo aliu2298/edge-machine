@@ -108,8 +108,8 @@ check("the dips' folds carry the buy levels and the in-sample research",
 check("a label rule's fold lists every entry", "<b>Entries</b>" in main, True)
 
 print("\nraised stake: a badge, no amount")
-check("mls_fade_home carries it", bool(re.search(r'data-source="mls_fade_home" data-sport="soccer_p05"[^>]*data-stage="production">'
-                                                 r'.*?Raised stake</span>', main[:main.find("</summary>", main.find('data-source="mls_fade_home"'))], re.S)), True)
+check("a listed pair (sr_a6) carries it", bool(re.search(r'data-source="sr_a6" data-sport="soccer_o25"[^>]*data-stage="production">'
+                                                 r'.*?Raised stake</span>', main[:main.find("</summary>", main.find('data-source="sr_a6"'))], re.S)), True)
 check("only listed pairs carry it", main.count(">Raised stake<"),
       sum(1 for s_, sp, stg in set(in_rules) if stg == "production" and raised_stakes.raised(f"{s_}|{sp}")))
 check("no guarded phrase or dollar amount in the badge or the method note",

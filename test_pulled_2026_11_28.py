@@ -33,5 +33,13 @@ with tempfile.TemporaryDirectory() as tmp:
     st = T.load_stages(path)
     check("read with a stale stage file, the corners fade is a Sandbox pair on the removal day, record kept",
           (st["pairs"][K]["stage"], st["pairs"][K]["demoted_at"][:10], K in P.production_pairs(st)), ("sandbox", "2026-11-28", False))
+M = "mls_fade_home|soccer_p05"
+check("MLS fade the home side went back 2026-11-28: off the live list, removal dated then, record kept", (M in T.PAIR_OVERRIDES, T.PAIR_REMOVALS[M]), (False, dict(removed_on="2026-11-28", keep_record=True)))
+stale_m = {"pairs": {M: dict(stage="production", promoted_at="2026-10-16T00:00:00+00:00", entry_since="2026-10-16T00:00:00+00:00", by_hand="2026-10-16")}, "events": []}
+with tempfile.TemporaryDirectory() as tmp:
+    path = os.path.join(tmp, "stages.json")
+    json.dump(stale_m, open(path, "w"))
+    st = T.load_stages(path)
+    check("read with a stale stage file, the MLS fade is a Sandbox pair on the removal day", (st["pairs"][M]["stage"], st["pairs"][M]["demoted_at"][:10], M in P.production_pairs(st)), ("sandbox", "2026-11-28", False))
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 raise SystemExit(1 if FAILS else 0)
