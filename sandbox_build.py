@@ -2483,6 +2483,7 @@ def trading_page(now=None):
     import market_track as MT
     import earnings_news_build
     import nasdaq_orb_build
+    import momentum_rot_build
     import trading_layout as L
     now_dt = now or datetime.now(timezone.utc)
     if now_dt.tzinfo is None:
@@ -2495,6 +2496,12 @@ def trading_page(now=None):
     trade_n = sum(r["trades"] for r in trade_rules)
     invest, inv_rules, inv_settled, inv_open = invest_html()
     run_rules, run_settled = _running_counts()
+    try:
+        import momentum_rot_build
+        mom_rules, mom_closed = momentum_rot_build.counts()
+    except Exception:                                           # noqa: BLE001
+        mom_rules = mom_closed = 0
+    run_rules, run_settled = run_rules + mom_rules, run_settled + mom_closed
     try:
         _h, en_rules, en_settled, en_open = earnings_news_build.section_and_counts()
     except Exception:                                           # noqa: BLE001
@@ -2540,6 +2547,7 @@ with its lean, <i>Promising</i> or <i>Behind</i>; under {MT.EARLY_N} a rule is o
 </div>
 {invest}
 {earnings_news_build.safe_section()}
+{momentum_rot_build.safe_section()}
 {retired}
 <footer>Read-only static export · rebuilt by GitHub Actions · research, not betting advice.</footer>
 """
@@ -2547,7 +2555,7 @@ with its lean, <i>Promising</i> or <i>Behind</i>; under {MT.EARLY_N} a rule is o
         "Edge Machine · Trading",
         "Paper trading lanes: earnings and news calls on Kalshi Invest stocks; retired lanes and stock rules kept at the bottom.",
         "trading",
-        (("invest", "Invest"), (earnings_news_build.SECTION_ID, "Earnings & news"), ("gold-orb", "Gold breakout"),
+        (("invest", "Invest"), (earnings_news_build.SECTION_ID, "Earnings & news"), (momentum_rot_build.SECTION_ID, "Momentum rotation"), ("gold-orb", "Gold breakout"),
          (nasdaq_orb_build.SECTION_ID, "Nasdaq breakout"), ("retired", "Retired")),
         site_chrome.stamp(now_dt),
         body,

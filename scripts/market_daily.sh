@@ -208,7 +208,15 @@ publish_ledger() {
     echo "market_exec --reconcile failed — continuing to publish the ledger"
   fi
   live_pass
+  # The momentum rotation paper lanes (momentum_rot.py): a replay of a paper record, no order. Non-fatal for the same
+  # reason as the orders: a failed read costs a day of that record, never the trading ledger.
+  if ! python3 momentum_rot.py; then
+    echo "momentum_rot failed — continuing to publish the ledger"
+  fi
   git add -- data/market_ledger.json
+  if [ -f data/momentum_rot_ledger.json ]; then
+    git add -- data/momentum_rot_ledger.json
+  fi
   if [ -f data/sp500.json ]; then
     git add -- data/sp500.json
   fi
@@ -333,7 +341,7 @@ staged_only_ledger() {
     [ -z "$f" ] && continue
     any=1
     case "$f" in
-      data/market_ledger.json|data/sp500.json|data/market_fills.json) ;;
+      data/market_ledger.json|data/sp500.json|data/market_fills.json|data/momentum_rot_ledger.json) ;;
       *)
         echo "refusing: staged path ${f} is not ledger data"
         return 1
@@ -373,7 +381,7 @@ ledger_files_are_pushable() {
       # :oldmode newmode oldsha newsha status
       read -r oldmode newmode _ _ status <<< "${meta#:}"
       case "$path" in
-        data/market_ledger.json|data/sp500.json|data/market_fills.json) ;;
+        data/market_ledger.json|data/sp500.json|data/market_fills.json|data/momentum_rot_ledger.json) ;;
         *)
           echo "refusing: commit ${c} touches ${path}, not only ledger data"
           return 1
@@ -444,7 +452,7 @@ ahead_is_ledger_only() {
     while IFS= read -r f; do
       [ -z "$f" ] && continue
       case "$f" in
-        data/market_ledger.json|data/sp500.json|data/market_fills.json) ;;
+        data/market_ledger.json|data/sp500.json|data/market_fills.json|data/momentum_rot_ledger.json) ;;
         *)
           echo "refusing: commit ${c} touches ${f}, not only ledger data"
           return 1
