@@ -8,9 +8,9 @@
  },
  "error": null,
  "games_through": "2026-11-27",
- "last_live_read": "2026-11-28T21:30:28.151602+00:00",
- "last_run": "2026-11-28T22:01:58.186186+00:00",
- "last_settle": "2026-11-28T22:01:58.186186+00:00",
+ "last_live_read": "2026-11-28T22:30:34.768657+00:00",
+ "last_run": "2026-11-28T22:30:34.768657+00:00",
+ "last_settle": "2026-11-28T22:30:34.768657+00:00",
  "looks": {
   "401909314": {
    "at": "2026-11-24T23:30:33.063986+00:00",
@@ -863,6 +863,30 @@
     "2H under: wide": 1,
     "4Q over: wide": 1
    }
+  },
+  "401910047": {
+   "at": "2026-11-28T22:30:34.768657+00:00",
+   "entered": {
+    "1H over blind": 1,
+    "1H under blind": 1,
+    "1Q over blind": 1,
+    "1Q under blind": 1,
+    "2H over blind": 1,
+    "2H under": 1,
+    "2H under blind": 1,
+    "2Q over blind": 1,
+    "2Q under blind": 1,
+    "3Q over blind": 1,
+    "3Q under blind": 1,
+    "4Q under blind": 1
+   },
+   "game": "BKN @ CHA",
+   "lead_min": 29.4,
+   "night": "2026-11-28",
+   "priced": 11,
+   "skipped": {
+    "4Q over: wide": 1
+   }
   }
  },
  "registered": "2026-11-23",
@@ -1636,9 +1660,11 @@
   "qlines_1H_over": {
    "picks": [
     {
+     "actual": 107,
      "ask": 0.79,
      "backfilled": true,
      "bid": 0.75,
+     "cleared": 2.5,
      "direction": "over",
      "entered": "2026-11-24T00:00:00+00:00",
      "fee_in": 0.0117,
@@ -1672,9 +1698,11 @@
      "ticker": "KXNBA1HTOTAL-26NOV23OKCIND-105"
     },
     {
+     "actual": 122,
      "ask": 0.87,
      "backfilled": true,
      "bid": 0.83,
+     "cleared": 17.5,
      "direction": "over",
      "entered": "2026-11-24T00:30:00+00:00",
      "fee_in": 0.008,
@@ -1708,9 +1736,11 @@
      "ticker": "KXNBA1HTOTAL-26NOV23CLECHI-105"
     },
     {
+     "actual": 110,
      "ask": 0.91,
      "backfilled": true,
      "bid": 0.89,
+     "cleared": 5.5,
      "direction": "over",
      "entered": "2026-11-24T00:30:00+00:00",
      "fee_in": 0.0058,
@@ -1744,9 +1774,11 @@
      "ticker": "KXNBA1HTOTAL-26NOV23PHXNOP-105"
     },
     {
+     "actual": 95,
      "ask": 0.63,
      "backfilled": true,
      "bid": 0.61,
+     "cleared": -10.5,
      "direction": "over",
      "entered": "2026-11-24T02:30:00+00:00",
      "fee_in": 0.0164,
@@ -1780,9 +1812,11 @@
      "ticker": "KXNBA1HTOTAL-26NOV23UTALAL-106"
     },
     {
+     "actual": 111,
      "ask": 0.82,
      "backfilled": true,
      "bid": 0.78,
+     "cleared": 5.5,
      "direction": "over",
      "entered": "2026-11-24T02:30:00+00:00",
      "fee_in": 0.0104,
@@ -1817,8 +1851,10 @@
      "ticker": "KXNBA1HTOTAL-26NOV23SASSAC-106"
     },
     {
+     "actual": 115,
      "ask": 0.95,
      "bid": 0.92,
+     "cleared": 10.5,
      "direction": "over",
      "entered": "2026-11-25T21:30:30.412929+00:00",
      "fee_in": 0.0034,
@@ -1851,8 +1887,10 @@
      "ticker": "KXNBA1HTOTAL-26NOV25MIAPHI-105"
     },
     {
+     "actual": 94,
      "ask": 0.52,
      "bid": 0.51,
+     "cleared": -11.5,
      "direction": "over",
      "entered": "2026-11-25T23:28:21.499409+00:00",
      "fee_in": 0.0175,
@@ -1885,8 +1923,10 @@
      "ticker": "KXNBA1HTOTAL-26NOV25CHICHA-106"
     },
     {
+     "actual": 122,
      "ask": 0.78,
      "bid": 0.76,
+     "cleared": 16.5,
      "direction": "over",
      "entered": "2026-11-26T01:00:29.102528+00:00",
      "fee_in": 0.0121,
@@ -1919,8 +1959,10 @@
      "ticker": "KXNBA1HTOTAL-26NOV25PHXHOU-106"
     },
     {
+     "actual": 125,
      "ask": 0.71,
      "bid": 0.68,
+     "cleared": 20.5,
      "direction": "over",
      "entered": "2026-11-26T02:30:28.189122+00:00",
      "fee_in": 0.0145,
@@ -1953,8 +1995,10 @@
      "ticker": "KXNBA1HTOTAL-26NOV25SACGSW-105"
     },
     {
+     "actual": 117,
      "ask": 0.82,
      "bid": 0.8,
+     "cleared": 11.5,
      "direction": "over",
      "entered": "2026-11-26T02:30:28.189122+00:00",
      "fee_in": 0.0104,
@@ -1987,8 +2031,10 @@
      "ticker": "KXNBA1HTOTAL-26NOV25SASPOR-106"
     },
     {
+     "actual": 104,
      "ask": 0.78,
      "bid": 0.75,
+     "cleared": -1.5,
      "direction": "over",
      "entered": "2026-11-27T23:30:29.035599+00:00",
      "fee_in": 0.0121,
@@ -2021,8 +2067,10 @@
      "ticker": "KXNBA1HTOTAL-26NOV27MIANYK-106"
     },
     {
+     "actual": 99,
      "ask": 0.88,
      "bid": 0.84,
+     "cleared": -5.5,
      "direction": "over",
      "entered": "2026-11-28T00:00:34.690727+00:00",
      "fee_in": 0.0074,
@@ -2055,8 +2103,10 @@
      "ticker": "KXNBA1HTOTAL-26NOV27PHIIND-105"
     },
     {
+     "actual": 116,
      "ask": 0.8,
      "bid": 0.77,
+     "cleared": 10.5,
      "direction": "over",
      "entered": "2026-11-28T01:30:28.673898+00:00",
      "fee_in": 0.0112,
@@ -2089,8 +2139,10 @@
      "ticker": "KXNBA1HTOTAL-26NOV27DALPHX-106"
     },
     {
+     "actual": 92,
      "ask": 0.84,
      "bid": 0.82,
+     "cleared": -12.5,
      "direction": "over",
      "entered": "2026-11-28T02:00:30.449153+00:00",
      "fee_in": 0.0095,
@@ -3160,14 +3212,41 @@
       "WSH": "15/19"
      },
      "ticker": "KXNBA1HTOTAL-26NOV28ORLWAS-105"
+    },
+    {
+     "ask": 0.63,
+     "bid": 0.62,
+     "direction": "over",
+     "entered": "2026-11-28T22:30:34.768657+00:00",
+     "game": "BKN @ CHA",
+     "game_id": "401910047",
+     "id": "qlines_1H_over_blind:KXNBA1HTOTAL-26NOV28BKNCHA-106",
+     "lead_min": 29.4,
+     "line": 104.5,
+     "night": "2026-11-28",
+     "offset": 1,
+     "price": 0.63,
+     "rule": "qlines_1H_over_blind",
+     "rung": 105.5,
+     "section": "1H",
+     "side": "yes",
+     "start": "2026-11-28T23:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "14/18",
+      "CHA": "11/17"
+     },
+     "ticker": "KXNBA1HTOTAL-26NOV28BKNCHA-106"
     }
    ]
   },
   "qlines_1H_under": {
    "picks": [
     {
+     "actual": 117,
      "ask": 0.19,
      "bid": 0.18,
+     "cleared": 1.5,
      "direction": "under",
      "entered": "2026-11-26T00:01:59.505850+00:00",
      "fee_in": 0.0104,
@@ -3200,8 +3279,10 @@
      "ticker": "KXNBA1HTOTAL-26NOV25CLENYK-119"
     },
     {
+     "actual": 125,
      "ask": 0.28,
      "bid": 0.25,
+     "cleared": -6.5,
      "direction": "under",
      "entered": "2026-11-26T02:30:28.189122+00:00",
      "fee_in": 0.0132,
@@ -3234,8 +3315,10 @@
      "ticker": "KXNBA1HTOTAL-26NOV25SACGSW-119"
     },
     {
+     "actual": 104,
      "ask": 0.35,
      "bid": 0.32,
+     "cleared": 15.5,
      "direction": "under",
      "entered": "2026-11-27T23:30:29.035599+00:00",
      "fee_in": 0.0153,
@@ -4305,14 +4388,41 @@
       "WSH": "11/19"
      },
      "ticker": "KXNBA1HTOTAL-26NOV28ORLWAS-119"
+    },
+    {
+     "ask": 0.21,
+     "bid": 0.19,
+     "direction": "under",
+     "entered": "2026-11-28T22:30:34.768657+00:00",
+     "game": "BKN @ CHA",
+     "game_id": "401910047",
+     "id": "qlines_1H_under_blind:KXNBA1HTOTAL-26NOV28BKNCHA-120",
+     "lead_min": 29.4,
+     "line": 119.5,
+     "night": "2026-11-28",
+     "offset": 0,
+     "price": 0.81,
+     "rule": "qlines_1H_under_blind",
+     "rung": 119.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-11-28T23:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "9/18",
+      "CHA": "13/17"
+     },
+     "ticker": "KXNBA1HTOTAL-26NOV28BKNCHA-120"
     }
    ]
   },
   "qlines_1Q_over": {
    "picks": [
     {
+     "actual": 43,
      "ask": 0.8,
      "bid": 0.77,
+     "cleared": -8.5,
      "direction": "over",
      "entered": "2026-11-28T00:30:30.475823+00:00",
      "fee_in": 0.0112,
@@ -5382,15 +5492,42 @@
       "WSH": "13/19"
      },
      "ticker": "KXNBA1QTOTAL-26NOV28ORLWAS-53"
+    },
+    {
+     "ask": 0.68,
+     "bid": 0.66,
+     "direction": "over",
+     "entered": "2026-11-28T22:30:34.768657+00:00",
+     "game": "BKN @ CHA",
+     "game_id": "401910047",
+     "id": "qlines_1Q_over_blind:KXNBA1QTOTAL-26NOV28BKNCHA-52",
+     "lead_min": 29.4,
+     "line": 51.5,
+     "night": "2026-11-28",
+     "offset": 0,
+     "price": 0.68,
+     "rule": "qlines_1Q_over_blind",
+     "rung": 51.5,
+     "section": "1Q",
+     "side": "yes",
+     "start": "2026-11-28T23:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "12/18",
+      "CHA": "8/17"
+     },
+     "ticker": "KXNBA1QTOTAL-26NOV28BKNCHA-52"
     }
    ]
   },
   "qlines_1Q_under": {
    "picks": [
     {
+     "actual": 56,
      "ask": 0.3,
      "backfilled": true,
      "bid": 0.28,
+     "cleared": 3.5,
      "direction": "under",
      "entered": "2026-11-24T00:00:00+00:00",
      "fee_in": 0.0142,
@@ -5424,8 +5561,10 @@
      "ticker": "KXNBA1QTOTAL-26NOV23MILTOR-60"
     },
     {
+     "actual": 52,
      "ask": 0.59,
      "bid": 0.58,
+     "cleared": 6.5,
      "direction": "under",
      "entered": "2026-11-26T00:30:28.068751+00:00",
      "fee_in": 0.0171,
@@ -5458,8 +5597,10 @@
      "ticker": "KXNBA1QTOTAL-26NOV25BKNMIL-59"
     },
     {
+     "actual": 53,
      "ask": 0.32,
      "bid": 0.29,
+     "cleared": 5.5,
      "direction": "under",
      "entered": "2026-11-28T00:00:34.690727+00:00",
      "fee_in": 0.0145,
@@ -6529,15 +6670,42 @@
       "WSH": "10/19"
      },
      "ticker": "KXNBA1QTOTAL-26NOV28ORLWAS-59"
+    },
+    {
+     "ask": 0.32,
+     "bid": 0.3,
+     "direction": "under",
+     "entered": "2026-11-28T22:30:34.768657+00:00",
+     "game": "BKN @ CHA",
+     "game_id": "401910047",
+     "id": "qlines_1Q_under_blind:KXNBA1QTOTAL-26NOV28BKNCHA-60",
+     "lead_min": 29.4,
+     "line": 59.5,
+     "night": "2026-11-28",
+     "offset": 0,
+     "price": 0.7,
+     "rule": "qlines_1Q_under_blind",
+     "rung": 59.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-11-28T23:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "12/18",
+      "CHA": "12/17"
+     },
+     "ticker": "KXNBA1QTOTAL-26NOV28BKNCHA-60"
     }
    ]
   },
   "qlines_2H_over": {
    "picks": [
     {
+     "actual": 106,
      "ask": 0.55,
      "backfilled": true,
      "bid": 0.52,
+     "cleared": 4.5,
      "direction": "over",
      "entered": "2026-11-23T23:30:00+00:00",
      "fee_in": 0.0174,
@@ -6571,9 +6739,11 @@
      "ticker": "KXNBA2HTOTAL-26NOV23MEMCHA-102"
     },
     {
+     "actual": 125,
      "ask": 0.87,
      "backfilled": true,
      "bid": 0.82,
+     "cleared": 23.5,
      "direction": "over",
      "entered": "2026-11-24T00:00:00+00:00",
      "fee_in": 0.008,
@@ -6608,9 +6778,11 @@
      "ticker": "KXNBA2HTOTAL-26NOV23MILTOR-102"
     },
     {
+     "actual": 130,
      "ask": 0.88,
      "backfilled": true,
      "bid": 0.83,
+     "cleared": 29.5,
      "direction": "over",
      "entered": "2026-11-24T01:00:00+00:00",
      "fee_in": 0.0074,
@@ -6895,15 +7067,42 @@
       "SAC": "12/17"
      },
      "ticker": "KXNBA2HTOTAL-26NOV25SACGSW-101"
+    },
+    {
+     "ask": 0.6,
+     "bid": 0.55,
+     "direction": "over",
+     "entered": "2026-11-28T22:30:34.768657+00:00",
+     "game": "BKN @ CHA",
+     "game_id": "401910047",
+     "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26NOV28BKNCHA-101",
+     "lead_min": 29.4,
+     "line": 100.5,
+     "night": "2026-11-28",
+     "offset": 0,
+     "price": 0.6,
+     "rule": "qlines_2H_over_blind",
+     "rung": 100.5,
+     "section": "2H",
+     "side": "yes",
+     "start": "2026-11-28T23:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "16/18",
+      "CHA": "10/17"
+     },
+     "ticker": "KXNBA2HTOTAL-26NOV28BKNCHA-101"
     }
    ]
   },
   "qlines_2H_under": {
    "picks": [
     {
+     "actual": 106,
      "ask": 0.18,
      "backfilled": true,
      "bid": 0.15,
+     "cleared": 9.5,
      "direction": "under",
      "entered": "2026-11-23T23:30:00+00:00",
      "fee_in": 0.009,
@@ -6935,6 +7134,35 @@
       "MEM": "11/17"
      },
      "ticker": "KXNBA2HTOTAL-26NOV23MEMCHA-116"
+    },
+    {
+     "ask": 0.2,
+     "bid": 0.15,
+     "direction": "under",
+     "entered": "2026-11-28T22:30:34.768657+00:00",
+     "game": "BKN @ CHA",
+     "game_id": "401910047",
+     "id": "qlines_2H_under:KXNBA2HTOTAL-26NOV28BKNCHA-115",
+     "lead_min": 29.4,
+     "line": 115.5,
+     "matches": "qlines_2H_under_blind:KXNBA2HTOTAL-26NOV28BKNCHA-115",
+     "night": "2026-11-28",
+     "offset": 1,
+     "price": 0.85,
+     "qualifying": [
+      "CHA"
+     ],
+     "rule": "qlines_2H_under",
+     "rung": 114.5,
+     "section": "2H",
+     "side": "no",
+     "start": "2026-11-28T23:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "12/18",
+      "CHA": "16/17"
+     },
+     "ticker": "KXNBA2HTOTAL-26NOV28BKNCHA-115"
     }
    ]
   },
@@ -7367,15 +7595,42 @@
       "POR": "12/18"
      },
      "ticker": "KXNBA2HTOTAL-26NOV27GSWPOR-116"
+    },
+    {
+     "ask": 0.2,
+     "bid": 0.15,
+     "direction": "under",
+     "entered": "2026-11-28T22:30:34.768657+00:00",
+     "game": "BKN @ CHA",
+     "game_id": "401910047",
+     "id": "qlines_2H_under_blind:KXNBA2HTOTAL-26NOV28BKNCHA-115",
+     "lead_min": 29.4,
+     "line": 115.5,
+     "night": "2026-11-28",
+     "offset": 1,
+     "price": 0.85,
+     "rule": "qlines_2H_under_blind",
+     "rung": 114.5,
+     "section": "2H",
+     "side": "no",
+     "start": "2026-11-28T23:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "12/18",
+      "CHA": "16/17"
+     },
+     "ticker": "KXNBA2HTOTAL-26NOV28BKNCHA-115"
     }
    ]
   },
   "qlines_2Q_over": {
    "picks": [
     {
+     "actual": 44,
      "ask": 0.83,
      "backfilled": true,
      "bid": 0.79,
+     "cleared": -7.5,
      "direction": "over",
      "entered": "2026-11-24T00:30:00+00:00",
      "fee_in": 0.0099,
@@ -7409,8 +7664,10 @@
      "ticker": "KXNBA2QTOTAL-26NOV23PHXNOP-52"
     },
     {
+     "actual": 54,
      "ask": 0.92,
      "bid": 0.87,
+     "cleared": 3.5,
      "direction": "over",
      "entered": "2026-11-25T21:30:30.412929+00:00",
      "fee_in": 0.0052,
@@ -8420,15 +8677,42 @@
       "WSH": "16/19"
      },
      "ticker": "KXNBA2QTOTAL-26NOV28ORLWAS-52"
+    },
+    {
+     "ask": 0.66,
+     "bid": 0.64,
+     "direction": "over",
+     "entered": "2026-11-28T22:30:34.768657+00:00",
+     "game": "BKN @ CHA",
+     "game_id": "401910047",
+     "id": "qlines_2Q_over_blind:KXNBA2QTOTAL-26NOV28BKNCHA-51",
+     "lead_min": 29.4,
+     "line": 50.5,
+     "night": "2026-11-28",
+     "offset": 0,
+     "price": 0.66,
+     "rule": "qlines_2Q_over_blind",
+     "rung": 50.5,
+     "section": "2Q",
+     "side": "yes",
+     "start": "2026-11-28T23:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "15/18",
+      "CHA": "13/17"
+     },
+     "ticker": "KXNBA2QTOTAL-26NOV28BKNCHA-51"
     }
    ]
   },
   "qlines_2Q_under": {
    "picks": [
     {
+     "actual": 53,
      "ask": 0.19,
      "backfilled": true,
      "bid": 0.17,
+     "cleared": 9.5,
      "direction": "under",
      "entered": "2026-11-24T00:00:00+00:00",
      "fee_in": 0.0099,
@@ -8462,9 +8746,11 @@
      "ticker": "KXNBA2QTOTAL-26NOV23OKCIND-63"
     },
     {
+     "actual": 46,
      "ask": 0.13,
      "backfilled": true,
      "bid": 0.08,
+     "cleared": 17.5,
      "direction": "under",
      "entered": "2026-11-24T00:00:00+00:00",
      "fee_in": 0.0052,
@@ -8498,9 +8784,11 @@
      "ticker": "KXNBA2QTOTAL-26NOV23MILTOR-64"
     },
     {
+     "actual": 66,
      "ask": 0.26,
      "backfilled": true,
      "bid": 0.24,
+     "cleared": -3.5,
      "direction": "under",
      "entered": "2026-11-24T00:00:00+00:00",
      "fee_in": 0.0128,
@@ -8534,9 +8822,11 @@
      "ticker": "KXNBA2QTOTAL-26NOV23BKNMIN-63"
     },
     {
+     "actual": 50,
      "ask": 0.13,
      "backfilled": true,
      "bid": 0.09,
+     "cleared": 13.5,
      "direction": "under",
      "entered": "2026-11-24T01:00:00+00:00",
      "fee_in": 0.0058,
@@ -8570,8 +8860,10 @@
      "ticker": "KXNBA2QTOTAL-26NOV23LACHOU-64"
     },
     {
+     "actual": 67,
      "ask": 0.19,
      "bid": 0.14,
+     "cleared": -3.5,
      "direction": "under",
      "entered": "2026-11-25T00:30:31.661487+00:00",
      "fee_in": 0.0085,
@@ -8604,8 +8896,10 @@
      "ticker": "KXNBA2QTOTAL-26NOV24BOSWAS-64"
     },
     {
+     "actual": 58,
      "ask": 0.11,
      "bid": 0.08,
+     "cleared": 5.5,
      "direction": "under",
      "entered": "2026-11-26T00:01:59.505850+00:00",
      "fee_in": 0.0052,
@@ -8638,8 +8932,10 @@
      "ticker": "KXNBA2QTOTAL-26NOV25MINOKC-64"
     },
     {
+     "actual": 60,
      "ask": 0.26,
      "bid": 0.24,
+     "cleared": 2.5,
      "direction": "under",
      "entered": "2026-11-26T01:00:29.102528+00:00",
      "fee_in": 0.0128,
@@ -8672,8 +8968,10 @@
      "ticker": "KXNBA2QTOTAL-26NOV25PHXHOU-63"
     },
     {
+     "actual": 60,
      "ask": 0.17,
      "bid": 0.12,
+     "cleared": 3.5,
      "direction": "under",
      "entered": "2026-11-28T00:00:34.690727+00:00",
      "fee_in": 0.0074,
@@ -9593,15 +9891,42 @@
       "WSH": "16/19"
      },
      "ticker": "KXNBA2QTOTAL-26NOV28ORLWAS-64"
+    },
+    {
+     "ask": 0.15,
+     "bid": 0.14,
+     "direction": "under",
+     "entered": "2026-11-28T22:30:34.768657+00:00",
+     "game": "BKN @ CHA",
+     "game_id": "401910047",
+     "id": "qlines_2Q_under_blind:KXNBA2QTOTAL-26NOV28BKNCHA-63",
+     "lead_min": 29.4,
+     "line": 63.5,
+     "night": "2026-11-28",
+     "offset": 1,
+     "price": 0.86,
+     "rule": "qlines_2Q_under_blind",
+     "rung": 62.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-11-28T23:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "11/18",
+      "CHA": "15/17"
+     },
+     "ticker": "KXNBA2QTOTAL-26NOV28BKNCHA-63"
     }
    ]
   },
   "qlines_3Q_over": {
    "picks": [
     {
+     "actual": 49,
      "ask": 0.45,
      "backfilled": true,
      "bid": 0.41,
+     "cleared": -5.5,
      "direction": "over",
      "entered": "2026-11-23T23:30:00+00:00",
      "fee_in": 0.0174,
@@ -9635,9 +9960,11 @@
      "ticker": "KXNBA3QTOTAL-26NOV23MEMCHA-55"
     },
     {
+     "actual": 63,
      "ask": 0.65,
      "backfilled": true,
      "bid": 0.63,
+     "cleared": 8.5,
      "direction": "over",
      "entered": "2026-11-24T00:00:00+00:00",
      "fee_in": 0.016,
@@ -9671,9 +9998,11 @@
      "ticker": "KXNBA3QTOTAL-26NOV23MILTOR-55"
     },
     {
+     "actual": 52,
      "ask": 0.67,
      "backfilled": true,
      "bid": 0.62,
+     "cleared": -1.5,
      "direction": "over",
      "entered": "2026-11-24T00:30:00+00:00",
      "fee_in": 0.0155,
@@ -9707,8 +10036,10 @@
      "ticker": "KXNBA3QTOTAL-26NOV23PHXNOP-54"
     },
     {
+     "actual": 50,
      "ask": 0.66,
      "bid": 0.61,
+     "cleared": -4.5,
      "direction": "over",
      "entered": "2026-11-26T00:30:28.068751+00:00",
      "fee_in": 0.0158,
@@ -9741,8 +10072,10 @@
      "ticker": "KXNBA3QTOTAL-26NOV25BKNMIL-55"
     },
     {
+     "actual": 68,
      "ask": 0.63,
      "bid": 0.58,
+     "cleared": 13.5,
      "direction": "over",
      "entered": "2026-11-28T00:00:34.690727+00:00",
      "fee_in": 0.0164,
@@ -10722,15 +11055,42 @@
       "WSH": "12/19"
      },
      "ticker": "KXNBA3QTOTAL-26NOV28ORLWAS-54"
+    },
+    {
+     "ask": 0.46,
+     "bid": 0.41,
+     "direction": "over",
+     "entered": "2026-11-28T22:30:34.768657+00:00",
+     "game": "BKN @ CHA",
+     "game_id": "401910047",
+     "id": "qlines_3Q_over_blind:KXNBA3QTOTAL-26NOV28BKNCHA-54",
+     "lead_min": 29.4,
+     "line": 53.5,
+     "night": "2026-11-28",
+     "offset": 0,
+     "price": 0.46,
+     "rule": "qlines_3Q_over_blind",
+     "rung": 53.5,
+     "section": "3Q",
+     "side": "yes",
+     "start": "2026-11-28T23:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "11/18",
+      "CHA": "4/17"
+     },
+     "ticker": "KXNBA3QTOTAL-26NOV28BKNCHA-54"
     }
    ]
   },
   "qlines_3Q_under": {
    "picks": [
     {
+     "actual": 71,
      "ask": 0.17,
      "backfilled": true,
      "bid": 0.12,
+     "cleared": -7.5,
      "direction": "under",
      "entered": "2026-11-24T00:00:00+00:00",
      "fee_in": 0.0074,
@@ -11712,15 +12072,42 @@
       "WSH": "16/19"
      },
      "ticker": "KXNBA3QTOTAL-26NOV28ORLWAS-64"
+    },
+    {
+     "ask": 0.1,
+     "bid": 0.05,
+     "direction": "under",
+     "entered": "2026-11-28T22:30:34.768657+00:00",
+     "game": "BKN @ CHA",
+     "game_id": "401910047",
+     "id": "qlines_3Q_under_blind:KXNBA3QTOTAL-26NOV28BKNCHA-64",
+     "lead_min": 29.4,
+     "line": 64.5,
+     "night": "2026-11-28",
+     "offset": 1,
+     "price": 0.95,
+     "rule": "qlines_3Q_under_blind",
+     "rung": 63.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-11-28T23:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "16/18",
+      "CHA": "15/17"
+     },
+     "ticker": "KXNBA3QTOTAL-26NOV28BKNCHA-64"
     }
    ]
   },
   "qlines_4Q_over": {
    "picks": [
     {
+     "actual": 60,
      "ask": 0.82,
      "backfilled": true,
      "bid": 0.77,
+     "cleared": 11.5,
      "direction": "over",
      "entered": "2026-11-24T01:00:00+00:00",
      "fee_in": 0.0104,
@@ -11755,8 +12142,10 @@
      "ticker": "KXNBA4QTOTAL-26NOV23LACHOU-49"
     },
     {
+     "actual": 44,
      "ask": 0.85,
      "bid": 0.8,
+     "cleared": -4.5,
      "direction": "over",
      "entered": "2026-11-25T21:30:30.412929+00:00",
      "fee_in": 0.009,
@@ -11789,8 +12178,10 @@
      "ticker": "KXNBA4QTOTAL-26NOV25MIAPHI-49"
     },
     {
+     "actual": 61,
      "ask": 0.81,
      "bid": 0.78,
+     "cleared": 11.5,
      "direction": "over",
      "entered": "2026-11-26T00:30:28.068751+00:00",
      "fee_in": 0.0108,
@@ -11823,8 +12214,10 @@
      "ticker": "KXNBA4QTOTAL-26NOV25LACMEM-50"
     },
     {
+     "actual": 47,
      "ask": 0.67,
      "bid": 0.65,
+     "cleared": -2.5,
      "direction": "over",
      "entered": "2026-11-26T01:00:29.102528+00:00",
      "fee_in": 0.0155,
@@ -11857,8 +12250,10 @@
      "ticker": "KXNBA4QTOTAL-26NOV25PHXHOU-50"
     },
     {
+     "actual": 52,
      "ask": 0.81,
      "bid": 0.76,
+     "cleared": 3.5,
      "direction": "over",
      "entered": "2026-11-28T02:00:30.449153+00:00",
      "fee_in": 0.0108,
@@ -12605,9 +13000,11 @@
   "qlines_4Q_under": {
    "picks": [
     {
+     "actual": 57,
      "ask": 0.12,
      "backfilled": true,
      "bid": 0.09,
+     "cleared": 4.5,
      "direction": "under",
      "entered": "2026-11-23T23:30:00+00:00",
      "fee_in": 0.0058,
@@ -12642,9 +13039,11 @@
      "ticker": "KXNBA4QTOTAL-26NOV23MEMCHA-62"
     },
     {
+     "actual": 46,
      "ask": 0.21,
      "backfilled": true,
      "bid": 0.17,
+     "cleared": 16.5,
      "direction": "under",
      "entered": "2026-11-23T23:30:00+00:00",
      "fee_in": 0.0099,
@@ -12678,9 +13077,11 @@
      "ticker": "KXNBA4QTOTAL-26NOV23PORPHI-63"
     },
     {
+     "actual": 52,
      "ask": 0.18,
      "backfilled": true,
      "bid": 0.13,
+     "cleared": 9.5,
      "direction": "under",
      "entered": "2026-11-24T00:00:00+00:00",
      "fee_in": 0.008,
@@ -12714,9 +13115,11 @@
      "ticker": "KXNBA4QTOTAL-26NOV23BKNMIN-62"
     },
     {
+     "actual": 64,
      "ask": 0.18,
      "backfilled": true,
      "bid": 0.14,
+     "cleared": -2.5,
      "direction": "under",
      "entered": "2026-11-24T02:30:00+00:00",
      "fee_in": 0.0085,
@@ -12751,8 +13154,10 @@
      "ticker": "KXNBA4QTOTAL-26NOV23SASSAC-62"
     },
     {
+     "actual": 68,
      "ask": 0.22,
      "bid": 0.17,
+     "cleared": -6.5,
      "direction": "under",
      "entered": "2026-11-25T23:28:21.499409+00:00",
      "fee_in": 0.0099,
@@ -12785,8 +13190,10 @@
      "ticker": "KXNBA4QTOTAL-26NOV25CHICHA-62"
     },
     {
+     "actual": 49,
      "ask": 0.22,
      "bid": 0.2,
+     "cleared": 13.5,
      "direction": "under",
      "entered": "2026-11-26T00:01:59.505850+00:00",
      "fee_in": 0.0112,
@@ -12819,8 +13226,10 @@
      "ticker": "KXNBA4QTOTAL-26NOV25MINOKC-63"
     },
     {
+     "actual": 61,
      "ask": 0.29,
      "bid": 0.27,
+     "cleared": 0.5,
      "direction": "under",
      "entered": "2026-11-26T00:30:28.068751+00:00",
      "fee_in": 0.0138,
@@ -12853,8 +13262,10 @@
      "ticker": "KXNBA4QTOTAL-26NOV25LACMEM-62"
     },
     {
+     "actual": 49,
      "ask": 0.14,
      "bid": 0.09,
+     "cleared": 12.5,
      "direction": "under",
      "entered": "2026-11-26T02:30:28.189122+00:00",
      "fee_in": 0.0058,
@@ -13774,17 +14185,36 @@
       "WSH": "15/19"
      },
      "ticker": "KXNBA4QTOTAL-26NOV28ORLWAS-63"
+    },
+    {
+     "ask": 0.09,
+     "bid": 0.04,
+     "direction": "under",
+     "entered": "2026-11-28T22:30:34.768657+00:00",
+     "game": "BKN @ CHA",
+     "game_id": "401910047",
+     "id": "qlines_4Q_under_blind:KXNBA4QTOTAL-26NOV28BKNCHA-63",
+     "lead_min": 29.4,
+     "line": 62.5,
+     "night": "2026-11-28",
+     "offset": 0,
+     "price": 0.96,
+     "rule": "qlines_4Q_under_blind",
+     "rung": 62.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2026-11-28T23:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "14/18",
+      "CHA": "15/17"
+     },
+     "ticker": "KXNBA4QTOTAL-26NOV28BKNCHA-63"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-11-24T23:45:50.545121+00:00",
-   "due": 0,
-   "games": 0,
-   "new": 0
-  },
   {
    "at": "2026-11-25T00:00:41.940254+00:00",
    "due": 0,
@@ -14084,10 +14514,15 @@
    "due": 0,
    "games": 0,
    "new": 0
+  },
+  {
+   "at": "2026-11-28T22:30:34.768657+00:00",
+   "due": 1,
+   "games": 0,
+   "new": 12
   }
  ],
  "schedule": [
-  "2026-11-28T22:00:00+00:00",
   "2026-11-28T23:00:00+00:00",
   "2026-11-29T01:00:00+00:00",
   "2026-11-29T01:00:00+00:00",
