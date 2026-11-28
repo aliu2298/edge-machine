@@ -32,6 +32,10 @@
    "at": "2026-11-25T22:43:10.267445+00:00",
    "pool": "opposite"
   },
+  "[\"btts_sa_ledger.json\", \"NO\", [\"NO:KXARGPREMDIVBTTS-26NOV28IACCRIV\", \"no\"]]": {
+   "at": "2026-11-28T23:36:21.647036+00:00",
+   "pool": "opposite"
+  },
   "[\"btts_sa_ledger.json\", \"NO\", [\"NO:KXARGPREMDIVBTTS-26NOV28VELCAI\", \"no\"]]": {
    "at": "2026-11-28T21:49:05.548463+00:00",
    "pool": "opposite"
@@ -158,6 +162,10 @@
   },
   "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXARGPREMDIVBTTS-26NOV25BOCIRM\", \"yes\"]]": {
    "at": "2026-11-25T22:43:10.267445+00:00",
+   "pool": "opposite"
+  },
+  "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXARGPREMDIVBTTS-26NOV28IACCRIV\", \"yes\"]]": {
+   "at": "2026-11-28T23:36:21.647036+00:00",
    "pool": "opposite"
   },
   "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXARGPREMDIVBTTS-26NOV28VELCAI\", \"yes\"]]": {
@@ -7758,7 +7766,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-11-28T23:29:56.056539+00:00",
+ "last_run": "2026-11-28T23:36:21.647036+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -24220,6 +24228,24 @@
    "list": "pool",
    "logged": "2026-11-28T22:31:35.645307+00:00",
    "pid": "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXBRASILEIROBTTS-26NOV28BOTBAH\", \"yes\"]]",
+   "side": "yes",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-11-28T23:36:21.647036+00:00",
+   "contract": "KXARGPREMDIVBTTS-26NOV28IACCRIV-BTTS",
+   "list": "pool",
+   "logged": "2026-11-28T23:31:42.928528+00:00",
+   "pid": "[\"btts_sa_ledger.json\", \"NO\", [\"NO:KXARGPREMDIVBTTS-26NOV28IACCRIV\", \"no\"]]",
+   "side": "no",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-11-28T23:36:21.647036+00:00",
+   "contract": "KXARGPREMDIVBTTS-26NOV28IACCRIV-BTTS",
+   "list": "pool",
+   "logged": "2026-11-28T23:31:42.928528+00:00",
+   "pid": "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXARGPREMDIVBTTS-26NOV28IACCRIV\", \"yes\"]]",
    "side": "yes",
    "why": "active lanes are on both sides of this contract"
   }
