@@ -143,13 +143,13 @@ d = T.load()
 check("the three new lanes start with no bets from before the split",
       [q["id"] for q in T.all_bets(d) if q.get("source") in ("corners_total_under", "corners_ucl_fade", "corners_team_fade")
        and str(q.get("logged") or "") < "2026-10-15T06:29"], [])
-check("the three new lanes went to Production by hand on 2026-10-15; corners_team_fade came out on 2026-10-20, corners_ucl_fade on 2026-10-21, corners_total_under on 2026-10-27",
+check("the three new lanes went to Production by hand on 2026-10-15; corners_team_fade came out on 2026-10-20, corners_ucl_fade on 2026-10-21, corners_total_under on 2026-10-27; corners_ucl_fade back in 2026-11-08 and out again 2026-11-28",
       (sorted((k, v["moved_on"]) for k, v in T.PAIR_OVERRIDES.items()
               if k.split("|")[0] in ("corners_total_under", "corners_ucl_fade", "corners_team_fade")),
        T.PAIR_REMOVALS["corners_team_fade|soccer_corners"], T.PAIR_REMOVALS["corners_ucl_fade|soccer_corners"],
        T.PAIR_REMOVALS["corners_total_under|soccer_corners"]),
-      ([("corners_ucl_fade|soccer_corners", "2026-11-08")],        # back in Production 2026-11-08 (Olu: promote all four), the removal above stands as the record it left on
-       dict(removed_on="2026-10-20", keep_record=True), dict(removed_on="2026-10-21", keep_record=True),
+      ([],        # back in Production 2026-11-08 (Olu: promote all four), out again 2026-11-28 (Olu: live 1-2, -45.3%): the removal is dated then
+       dict(removed_on="2026-10-20", keep_record=True), dict(removed_on="2026-11-28", keep_record=True),
        dict(removed_on="2026-10-27", keep_record=True)))
 print("\nthe feed: a fade is the YES of the exact rung, the under the NO")
 q = dict(id="corners_team_fade:KXEPLTCORNERS-26OCT17ARSCHE-ARS5", source="corners_team_fade", sport="soccer_corners",

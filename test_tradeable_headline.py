@@ -66,10 +66,10 @@ import soccer_team_rules as TR
 import soccer_team_rules_production as TRP
 state = TR.load()
 live, gone, quotes = L.team_rows(state)
-r7 = next(r for r in live if r["name"] == "st_t7")
+r7 = next(r for r in (live + gone) if r["name"] == "st_t7")
 all7 = L.pick_record((state["rules"].get("T7") or {}).get("picks") or [])
-check("T7's headline drops the legs above the cap and its fold shows both records",
-      (r7["a"]["n"] < all7["n"], "All paper legs" in r7["legs_html"], f'{all7["n"]}' in r7["legs_html"]), (True, True, True))
+check("T7 went back to the Sandbox 2026-11-28: its headline is its whole paper record and it has no above-the-cap fold",
+      (r7["a"]["n"] == all7["n"], "All paper legs" in r7["legs_html"]), (True, False))
 
 print("\nthe since-Production record and the header tile count the legs the follower can take")
 import datetime as dt

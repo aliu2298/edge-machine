@@ -56,12 +56,14 @@ T1M_PULLED = ("2026-11-08", "2026-11-12")
 SIBLING_PAIRS = {
     "T1H": ("st_t1h", "soccer_team2", "T1 matches · home team 2+ goals"),
 }
+# T7 (st_t7, O+D+ v O+D+ · team 3+ goals · NO, MLS, La Liga, Bundesliga, EPL) went back to the Sandbox 2026-11-28 (Olu: live 5-1, -14.4% after fees; paper 13-2, +12.2%); still
+# logged by soccer_team_rules.py as paper on its whole record, its live bets stay on the Production page as history.
+T7_PULLED = ("2026-10-28", "2026-11-28")
 PAIRS = {
-    "T7": ("st_t7", "soccer_team3", "O+D+ v O+D+ · team 3+ goals · NO"),
     **SIBLING_PAIRS,
 }
-PROMOTED_AT = {"T7": PROMOTED, **{k: SIBLING_PROMOTED for k in SIBLING_PAIRS}}
-MOVED = {"T7": MOVED_ON, **{k: SIBLING_MOVED_ON for k in SIBLING_PAIRS}}
+PROMOTED_AT = {**{k: SIBLING_PROMOTED for k in SIBLING_PAIRS}}
+MOVED = {**{k: SIBLING_MOVED_ON for k in SIBLING_PAIRS}}
 LABELS = {src: name for src, _sport, name in PAIRS.values()}
 BAND = (TR.PRICE_LO, TR.PRICE_HI)
 TITLE_RE = re.compile(r"^Will (.+?) score over (\d+(?:\.\d+)?) goals\??$", re.I)

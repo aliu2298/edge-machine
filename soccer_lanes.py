@@ -283,6 +283,8 @@ def team_rows(state=None):
             history.append(f"Production {TRP.T5_PULLED[0]} to {TRP.T5_PULLED[1]}, back in the Sandbox")
         elif key == "T4":
             history.append(f"Production {TRP.T4_PULLED[0]} to {TRP.T4_PULLED[1]}, back in the Sandbox")
+        elif key == "T7":
+            history.append(f"Production {TRP.T7_PULLED[0]} to {TRP.T7_PULLED[1]}, back in the Sandbox on its whole record")
         elif key in TRP.PAIRS:
             history.append(f"Production since {TRP.MOVED[key]} (moved by hand)")
         gone = TR.RETIRED.get(key)

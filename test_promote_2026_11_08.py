@@ -37,6 +37,6 @@ f = TRP.feed(st)
 check("the feed's band for both is the rule's 3-97c", f["bands"]["st_t1h|soccer_team2"] == f["bands"]["st_t1m|soccer_u35"] == [0.03, 0.97])
 
 K = "corners_ucl_fade|soccer_corners"
-check("the corners fade is listed again with a date after its 2026-10-21 removal, the removal kept as its history",
-      T.PAIR_OVERRIDES[K] == dict(moved_on="2026-11-08", production_at=None) and T.PAIR_REMOVALS[K]["removed_on"] == "2026-10-21")
+check("the corners fade was listed again 2026-11-08 and is out again since 2026-11-28 (Olu): off the live list, the removal dated then",
+      K not in T.PAIR_OVERRIDES and T.PAIR_REMOVALS[K]["removed_on"] == "2026-11-28")
 raise SystemExit(1 if fails else print("PASS promotions 2026-11-08") or 0)

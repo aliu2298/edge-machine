@@ -111,7 +111,8 @@ def production_lanes(today=None):
     if not _ended(AP, today):
         out[AP.LANE] = AP.NAME
     import challenger_production as CHP
-    out[CHP.PAIR] = CHP.NAME
+    if not _ended(CHP, today):
+        out[CHP.PAIR] = CHP.NAME
     import gas_week_production as GWP
     out[GWP.PAIR] = GWP.NAME
     out["nba_winmargin_live"] = "NBA win margin YES split"

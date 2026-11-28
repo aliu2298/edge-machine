@@ -32,6 +32,7 @@ SPORT = "tennis"
 PAIR = f"{LANE}|{SPORT}"
 NAME = "Challenger underdog who has won here (live)"
 MOVED_ON = "2026-11-20"
+ENDED_ON = "2026-11-28"                 # Olu: back to the Sandbox (live 1-5, -41.8%; paper 16-30, -38.5%). Empty = running. The feed stays for grading what is held; the follower refuses new leads by name
 PROMOTED = "2026-11-21T00:00:00+00:00"       # the live record counts from here; the follower starts buying with the first listing after it
 BAND = (0.15, 0.30)
 MAX_SPREAD = 0.05
@@ -155,8 +156,14 @@ def healthy(state, now):
     return stamp is not None and not state.get("error") and dt.timedelta(0) <= now - stamp <= dt.timedelta(hours=HEALTHY_HOURS)
 
 
-def pairs():
+def _feed_pairs():
+    """The pair as the feed still publishes it: the live book GRADES positions it already holds off this file, though it refuses new ones."""
     return {PAIR: dict(stage="production", ready_at=PROMOTED, promoted_at=PROMOTED, by_hand=MOVED_ON)}
+
+
+def pairs():
+    """No Production pair since 2026-11-28: the lane is Sandbox paper again, its live run history."""
+    return {} if ENDED_ON else _feed_pairs()
 
 
 def quotes(state):
@@ -169,7 +176,7 @@ def feed(state, now=None, previous=None, heartbeat=False):
     ok = healthy(state, now)
     rows = [q for q in quotes(state) if q["status"] != "open" or ok]
     built = now if heartbeat else (D.instant(state.get("last_run")) or now)
-    blob = P.build_feed({"quotes": rows}, {"pairs": pairs()}, now=built, previous=previous)
+    blob = P.build_feed({"quotes": rows}, {"pairs": _feed_pairs()}, now=built, previous=previous)
     blob["collector_healthy"] = {LANE: ok}
     blob["collector_error"] = state.get("error")
     blob["bands"] = {PAIR: list(BAND)}
@@ -178,6 +185,8 @@ def feed(state, now=None, previous=None, heartbeat=False):
 
 def page_inputs(d, st, blob, state, now=None):
     """Augment page inputs in memory; the ledger, stage and feed objects are untouched."""
+    if ENDED_ON:                        # Sandbox paper: the quotes stay on the Sandbox side; nothing joins the Production stage or feed read
+        return dict(d, quotes=list(d.get("quotes") or []) + quotes(state)), st, blob
     current = feed(state, now=now)
     return (dict(d, quotes=list(d.get("quotes") or []) + quotes(state)),
             dict(st, pairs={**(st.get("pairs") or {}), **pairs()}),
