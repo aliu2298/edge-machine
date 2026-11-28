@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T18:07Z",
+ "generated": "2026-11-28T19:07Z",
  "lane_note": "own-state lanes: each entry as a trade after fees (the lane's own fill, the sells it logged, the unsold remainder at the market's settled result); a bet is flat when exited at cost (within +-2% before or after fees), won above +2% after fees, else lost. Entries with a tip before 2026-11-06 18:07Z are reconstructed from the exchange order list; later ones use the sell fills the follower logged",
  "lanes": {
   "arg_dip": [],
@@ -6992,38 +6992,6 @@
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV25ZANSTO-ZAN": "outside the price band"
    }
   },
-  "corners_ucl_fade|soccer_corners": {
-   "entered": "2026-11-08T08:37:32+00:00",
-   "orders": [
-    {
-     "id": "corners_ucl_fade:KXUCLCORNERS-26OCT20MCIAEK-10",
-     "ko": "2026-10-20T19:00",
-     "r": 0.794,
-     "side": "yes",
-     "st": "won",
-     "w": 0.89
-    },
-    {
-     "id": "corners_ucl_fade:KXUCLCORNERS-26OCT20PSGBAR-9",
-     "ko": "2026-10-20T19:00",
-     "r": -1.0,
-     "side": "yes",
-     "st": "lost",
-     "w": 1.03
-    },
-    {
-     "id": "corners_ucl_fade:KXUCLCORNERS-26NOV24RMAPSV-10",
-     "ko": "2026-11-24T20:00",
-     "r": -1.0,
-     "side": "yes",
-     "st": "lost",
-     "w": 1.0
-    }
-   ],
-   "refused": {
-    "corners_ucl_fade:KXUCLCORNERS-26NOV25SPOMUN-7": "price above the cap"
-   }
-  },
   "crypto_fav_band_below|crypto_fav": {
    "entered": "2026-10-21T00:47:16+00:00",
    "orders": [
@@ -7306,6 +7274,14 @@
      "side": "no",
      "st": "unfilled",
      "w": null
+    },
+    {
+     "id": "crypto_fav_band_below:KXHYPED-26NOV2817-T62.9999",
+     "ko": "2026-11-28T22:05",
+     "r": null,
+     "side": "no",
+     "st": "unfilled",
+     "w": null
     }
    ],
    "refused": {
@@ -7315,6 +7291,7 @@
     "crypto_fav_band_below:KXETHD-26NOV2217-T1719.99": "outside the price band",
     "crypto_fav_band_below:KXETHD-26NOV2517-T1689.99": "outside the price band",
     "crypto_fav_band_below:KXHYPED-26NOV2317-T65.9999": "wide spread",
+    "crypto_fav_band_below:KXHYPED-26NOV2817-T62.9999": "outside the price band",
     "crypto_fav_band_below:KXSOLD-26NOV2117-T70.9999": "already held by another lane",
     "crypto_fav_band_below:KXSOLD-26NOV2417-T69.9999": "outside the price band",
     "crypto_fav_band_below:KXSOLD-26NOV2517-T69.9999": "outside the price band",
@@ -7952,9 +7929,9 @@
     {
      "id": "sr_c4:KXSERIEATOTAL-26NOV28TORLAZ-3",
      "ko": "2026-11-28T17:00",
-     "r": null,
+     "r": 0.8957,
      "side": "yes",
-     "st": "open",
+     "st": "won",
      "w": 0.96
     }
    ],
@@ -8030,71 +8007,6 @@
    ],
    "refused": {
     "st_t1h:KXUCLTEAMTOTAL-26NOV24RMAPSV-RMA2": "price above the cap"
-   }
-  },
-  "st_t7|soccer_team3": {
-   "entered": "2026-10-29T00:59:00+00:00",
-   "orders": [
-    {
-     "id": "st_t7:KXBUNDESLIGATEAMTOTAL-26OCT31SVWTSG-SVW3",
-     "ko": "2026-10-31T14:30",
-     "r": 0.3271,
-     "side": "no",
-     "st": "won",
-     "w": 0.99
-    },
-    {
-     "id": "st_t7:KXBUNDESLIGATEAMTOTAL-26OCT31SVWTSG-TSG3",
-     "ko": "2026-10-31T14:30",
-     "r": 0.3103,
-     "side": "no",
-     "st": "won",
-     "w": 1.0
-    },
-    {
-     "id": "st_t7:KXEPLTEAMTOTAL-26OCT31TOTCRY-TOT3",
-     "ko": "2026-10-31T17:30",
-     "r": 0.3803,
-     "side": "no",
-     "st": "won",
-     "w": 0.95
-    },
-    {
-     "id": "st_t7:KXLALIGATEAMTOTAL-26NOV08RSORVC-RSO3",
-     "ko": "2026-11-08T15:15",
-     "r": 0.3803,
-     "side": "no",
-     "st": "won",
-     "w": 0.95
-    },
-    {
-     "id": "st_t7:KXBUNDESLIGATEAMTOTAL-26NOV22FCAM05-FCA3",
-     "ko": "2026-11-22T14:30",
-     "r": -1.0,
-     "side": "no",
-     "st": "lost",
-     "w": 12.7
-    },
-    {
-     "id": "st_t7:KXMLSTEAMTOTAL-26NOV22CHICLT-CHI3",
-     "ko": "2026-11-22T23:30",
-     "r": 0.5713,
-     "side": "no",
-     "st": "won",
-     "w": 12.51
-    },
-    {
-     "id": "st_t7:KXEPLTEAMTOTAL-26NOV28LEECOV-LEE3",
-     "ko": "2026-11-28T15:00",
-     "r": -1.0,
-     "side": "no",
-     "st": "lost",
-     "w": 12.93
-    }
-   ],
-   "refused": {
-    "st_t7:KXEPLTEAMTOTAL-26NOV28LEECOV-COV3": "price above the cap",
-    "st_t7:KXMLSTEAMTOTAL-26NOV22CHICLT-CLT3": "price above the cap"
    }
   },
   "team1_form_l5|soccer_team1_intl": {
@@ -8902,6 +8814,29 @@
     "ko": "2026-10-26T20:00",
     "r": -1.0,
     "side": "no",
+    "st": "lost"
+   }
+  ],
+  "corners_ucl_fade|soccer_corners": [
+   {
+    "id": "corners_ucl_fade:KXUCLCORNERS-26OCT20MCIAEK-10",
+    "ko": "2026-10-20T19:00",
+    "r": 0.794,
+    "side": "yes",
+    "st": "won"
+   },
+   {
+    "id": "corners_ucl_fade:KXUCLCORNERS-26OCT20PSGBAR-9",
+    "ko": "2026-10-20T19:00",
+    "r": -1.0,
+    "side": "yes",
+    "st": "lost"
+   },
+   {
+    "id": "corners_ucl_fade:KXUCLCORNERS-26NOV24RMAPSV-10",
+    "ko": "2026-11-24T20:00",
+    "r": -1.0,
+    "side": "yes",
     "st": "lost"
    }
   ],
@@ -11299,6 +11234,57 @@
     "r": 0.6213,
     "side": "yes",
     "st": "won"
+   }
+  ],
+  "st_t7|soccer_team3": [
+   {
+    "id": "st_t7:KXBUNDESLIGATEAMTOTAL-26OCT31SVWTSG-SVW3",
+    "ko": "2026-10-31T14:30",
+    "r": 0.3271,
+    "side": "no",
+    "st": "won"
+   },
+   {
+    "id": "st_t7:KXBUNDESLIGATEAMTOTAL-26OCT31SVWTSG-TSG3",
+    "ko": "2026-10-31T14:30",
+    "r": 0.3103,
+    "side": "no",
+    "st": "won"
+   },
+   {
+    "id": "st_t7:KXEPLTEAMTOTAL-26OCT31TOTCRY-TOT3",
+    "ko": "2026-10-31T17:30",
+    "r": 0.3803,
+    "side": "no",
+    "st": "won"
+   },
+   {
+    "id": "st_t7:KXLALIGATEAMTOTAL-26NOV08RSORVC-RSO3",
+    "ko": "2026-11-08T15:15",
+    "r": 0.3803,
+    "side": "no",
+    "st": "won"
+   },
+   {
+    "id": "st_t7:KXBUNDESLIGATEAMTOTAL-26NOV22FCAM05-FCA3",
+    "ko": "2026-11-22T14:30",
+    "r": -1.0,
+    "side": "no",
+    "st": "lost"
+   },
+   {
+    "id": "st_t7:KXMLSTEAMTOTAL-26NOV22CHICLT-CHI3",
+    "ko": "2026-11-22T23:30",
+    "r": 0.5713,
+    "side": "no",
+    "st": "won"
+   },
+   {
+    "id": "st_t7:KXEPLTEAMTOTAL-26NOV28LEECOV-LEE3",
+    "ko": "2026-11-28T15:00",
+    "r": -1.0,
+    "side": "no",
+    "st": "lost"
    }
   ],
   "team1_form_l5|soccer_team1": [

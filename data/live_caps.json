@@ -21,11 +21,6 @@
    "cap": 0.85,
    "max_ask": 0.84
   },
-  "corners_ucl_fade|soccer_corners": {
-   "band": null,
-   "cap": 0.85,
-   "max_ask": 0.84
-  },
   "crypto_fav_band_below|crypto_fav": {
    "band": [
     0.7,
@@ -123,15 +118,6 @@
    "max_ask": 0.84,
    "raised_at": "2026-11-21T00:07:09+00:00"
   },
-  "st_t7|soccer_team3": {
-   "band": [
-    0.03,
-    0.97
-   ],
-   "cap": 0.85,
-   "max_ask": 0.84,
-   "raised_at": "2026-11-21T00:07:09+00:00"
-  },
   "team1_form_l5|soccer_team1_intl": {
    "band": null,
    "cap": 0.88,
@@ -155,5 +141,5 @@
    "raised_at": "2026-11-08T08:07:13+00:00"
   }
  },
- "generated": "2026-11-28T18:07Z"
+ "generated": "2026-11-28T19:07Z"
 }
