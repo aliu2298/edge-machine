@@ -5069,6 +5069,256 @@
    "result": "no",
    "title": "Will over 1.5 goals be scored?",
    "version": "top5dip-v1"
+  },
+  {
+   "buys": {
+    "55": {
+     "counted": true,
+     "fill_at": 1795878841,
+     "fill_print": 0.48,
+     "fill_volume": 99035.8,
+     "held": true,
+     "limit": 0.49,
+     "payout": 0.0,
+     "sold": false,
+     "sold_at": null
+    },
+    "65": {
+     "counted": true,
+     "fill_at": 1795878648,
+     "fill_print": 0.58,
+     "fill_volume": 92041.2,
+     "held": true,
+     "limit": 0.58,
+     "payout": 0.0,
+     "sold": false,
+     "sold_at": null
+    }
+   },
+   "event": "KXBUNDESLIGATOTAL-26NOV28HSVBMU",
+   "id": "KXBUNDESLIGATOTAL-26NOV28HSVBMU-2",
+   "kickoff": 1795876200,
+   "league": "Bundesliga",
+   "logged": "2026-11-28T19:10:39.327865+00:00",
+   "matchday": "2026-11-28",
+   "p": 0.89,
+   "p_at": 1795872360,
+   "p_bid": 0.88,
+   "p_check": {
+    "how": "print",
+    "last_trade": 0.89,
+    "printed": 910.53,
+    "status": "verified"
+   },
+   "prints": 910,
+   "result": "no",
+   "title": "Will over 1.5 goals be scored?",
+   "version": "top5dip-v1"
+  },
+  {
+   "buys": {
+    "55": {
+     "counted": true,
+     "fill_at": 1795882222,
+     "fill_print": 0.47,
+     "fill_volume": 5517.4,
+     "held": true,
+     "limit": 0.47,
+     "payout": 1.0,
+     "sold": true,
+     "sold_at": 1795882459
+    },
+    "65": {
+     "counted": true,
+     "fill_at": 1795881994,
+     "fill_print": 0.54,
+     "fill_volume": 9391.83,
+     "held": true,
+     "limit": 0.55,
+     "payout": 1.0,
+     "sold": true,
+     "sold_at": 1795882459
+    }
+   },
+   "event": "KXBUNDESLIGATOTAL-26NOV28M05UNI",
+   "id": "KXBUNDESLIGATOTAL-26NOV28M05UNI-2",
+   "kickoff": 1795876200,
+   "league": "Bundesliga",
+   "logged": "2026-11-28T19:10:39.327865+00:00",
+   "matchday": "2026-11-28",
+   "p": 0.85,
+   "p_at": 1795872240,
+   "p_bid": 0.84,
+   "p_check": {
+    "how": "print",
+    "last_trade": null,
+    "printed": 7093.41,
+    "status": "verified"
+   },
+   "prints": 443,
+   "result": "yes",
+   "title": "Will over 1.5 goals be scored?",
+   "version": "top5dip-v1"
+  },
+  {
+   "buys": {
+    "55": null,
+    "65": null
+   },
+   "event": "KXEPLTOTAL-26NOV28LEECOV",
+   "id": "KXEPLTOTAL-26NOV28LEECOV-2",
+   "kickoff": 1795878000,
+   "league": "EPL",
+   "logged": "2026-11-28T19:10:39.327865+00:00",
+   "matchday": "2026-11-28",
+   "p": 0.78,
+   "p_at": 1795874340,
+   "p_bid": 0.77,
+   "p_check": {
+    "how": "print",
+    "last_trade": null,
+    "printed": 101.51,
+    "status": "verified"
+   },
+   "prints": 183,
+   "result": "yes",
+   "title": "Will over 1.5 goals be scored?",
+   "version": "top5dip-v1"
+  },
+  {
+   "buys": {
+    "55": null,
+    "65": null
+   },
+   "event": "KXEPLTOTAL-26NOV28MUNBRE",
+   "id": "KXEPLTOTAL-26NOV28MUNBRE-2",
+   "kickoff": 1795878000,
+   "league": "EPL",
+   "logged": "2026-11-28T19:10:39.327865+00:00",
+   "matchday": "2026-11-28",
+   "p": 0.83,
+   "p_at": 1795874460,
+   "p_bid": 0.82,
+   "p_check": {
+    "how": "print",
+    "last_trade": 0.83,
+    "printed": 5509.48,
+    "status": "verified"
+   },
+   "prints": 234,
+   "result": "yes",
+   "title": "Will over 1.5 goals be scored?",
+   "version": "top5dip-v1"
+  },
+  {
+   "buys": {
+    "55": null,
+    "65": null
+   },
+   "event": "KXLALIGATOTAL-26NOV28MCFATH",
+   "id": "KXLALIGATOTAL-26NOV28MCFATH-2",
+   "kickoff": 1795878900,
+   "league": "La Liga",
+   "logged": "2026-11-28T19:10:39.327865+00:00",
+   "matchday": "2026-11-28",
+   "p": 0.76,
+   "p_at": 1795875360,
+   "p_bid": 0.75,
+   "p_check": {
+    "how": "print",
+    "last_trade": 0.76,
+    "printed": 64.7,
+    "status": "verified"
+   },
+   "prints": 131,
+   "result": "yes",
+   "title": "Will over 1.5 goals be scored?",
+   "version": "top5dip-v1"
+  },
+  {
+   "buys": {
+    "55": null,
+    "65": null
+   },
+   "event": "KXLIGUE1TOTAL-26NOV28ANGRCL",
+   "id": "KXLIGUE1TOTAL-26NOV28ANGRCL-2",
+   "kickoff": 1795882500,
+   "league": "Ligue 1",
+   "logged": "2026-11-28T19:10:39.327865+00:00",
+   "matchday": "2026-11-28",
+   "p": 0.79,
+   "p_at": 1795878900,
+   "p_bid": 0.78,
+   "p_check": {
+    "how": "print",
+    "last_trade": null,
+    "printed": 62.99,
+    "status": "verified"
+   },
+   "prints": 117,
+   "result": "yes",
+   "title": "Will over 1.5 goals be scored?",
+   "version": "top5dip-v1"
+  },
+  {
+   "buys": {
+    "55": null,
+    "65": {
+     "counted": true,
+     "fill_at": 1795878514,
+     "fill_print": 0.58,
+     "fill_volume": 3011.36,
+     "held": true,
+     "limit": 0.58,
+     "payout": 1.0,
+     "sold": true,
+     "sold_at": 1795879021
+    }
+   },
+   "event": "KXSERIEATOTAL-26NOV28FROPAR",
+   "id": "KXSERIEATOTAL-26NOV28FROPAR-2",
+   "kickoff": 1795874400,
+   "league": "Serie A",
+   "logged": "2026-11-28T19:10:39.327865+00:00",
+   "matchday": "2026-11-28",
+   "p": 0.89,
+   "p_at": 1795870860,
+   "p_bid": 0.88,
+   "p_check": {
+    "how": "print",
+    "last_trade": null,
+    "printed": 3087.9,
+    "status": "verified"
+   },
+   "prints": 411,
+   "result": "yes",
+   "title": "Will over 1.5 goals be scored?",
+   "version": "top5dip-v1"
+  },
+  {
+   "buys": {
+    "55": null,
+    "65": null
+   },
+   "event": "KXSERIEATOTAL-26NOV28TORLAZ",
+   "id": "KXSERIEATOTAL-26NOV28TORLAZ-2",
+   "kickoff": 1795885200,
+   "league": "Serie A",
+   "logged": "2026-11-28T19:10:39.327865+00:00",
+   "matchday": "2026-11-28",
+   "p": 0.76,
+   "p_at": 1795881660,
+   "p_bid": 0.75,
+   "p_check": {
+    "how": "print",
+    "last_trade": null,
+    "printed": 98.9,
+    "status": "verified"
+   },
+   "prints": 318,
+   "result": "yes",
+   "title": "Will over 1.5 goals be scored?",
+   "version": "top5dip-v1"
   }
  ],
  "error": null,
@@ -19123,12 +19373,12 @@
   ]
  },
  "lane": "top5_goalless_dip",
- "last_run": "2026-11-28T10:57:23.111735+00:00",
+ "last_run": "2026-11-28T19:10:39.327865+00:00",
  "observations": {
-  "at": "2026-11-28T10:57:23.111735+00:00",
+  "at": "2026-11-28T19:10:39.327865+00:00",
   "errors": [],
-  "new": 0,
-  "skipped": 0,
+  "new": 8,
+  "skipped": 3,
   "waiting": 0
  },
  "seen": {},
@@ -19141,12 +19391,15 @@
   "KXBUNDESLIGATOTAL-26NOV08TSGSCH": "pregame ask unverified: 0 contracts traded at or through the ask within 60 minutes (under 10)",
   "KXBUNDESLIGATOTAL-26NOV20BMUKOE": "pregame ask 0.96 outside 10-95c",
   "KXBUNDESLIGATOTAL-26NOV21SVESCF": "pregame ask unverified: 4.13 contracts traded at or through the ask within 60 minutes (under 10)",
+  "KXBUNDESLIGATOTAL-26NOV28KOESVE": "pregame ask unverified: 1.25 contracts traded at or through the ask within 60 minutes (under 10)",
+  "KXBUNDESLIGATOTAL-26NOV28PADSCH": "pregame ask unverified: 0 contracts traded at or through the ask within 60 minutes (under 10)",
   "KXBUNDESLIGATOTAL-26OCT31BMGPAD": "pregame ask unverified: 0 contracts traded at or through the ask within 60 minutes (under 10)",
   "KXBUNDESLIGATOTAL-26OCT31FCASCF": "pregame ask unverified: 0 contracts traded at or through the ask within 60 minutes (under 10)",
   "KXEPLTOTAL-26NOV21CFCLEE": "pregame ask unverified: 1 contracts traded at or through the ask within 60 minutes (under 10)",
   "KXLALIGATOTAL-26NOV01ELCVCF": "pregame ask unverified: 4.64 contracts traded at or through the ask within 60 minutes (under 10)",
   "KXLALIGATOTAL-26NOV21ALADEP": "pregame ask unverified: 0 contracts traded at or through the ask within 60 minutes (under 10)",
   "KXLALIGATOTAL-26NOV22BARVIL": "pregame ask 0.96 outside 10-95c",
+  "KXLALIGATOTAL-26NOV28RBBRVC": "pregame ask unverified: 0 contracts traded at or through the ask within 60 minutes (under 10)",
   "KXLIGUE1TOTAL-26NOV01PARASM": "pregame ask unverified: 6.3 contracts traded at or through the ask within 60 minutes (under 10)",
   "KXLIGUE1TOTAL-26NOV01RCSAUX": "pregame ask unverified: 5.95 contracts traded at or through the ask within 60 minutes (under 10)",
   "KXLIGUE1TOTAL-26NOV07AUXPAR": "pregame ask unverified: 0 contracts traded at or through the ask within 60 minutes (under 10)",
@@ -19164,54 +19417,54 @@
  },
  "upcoming": [
   {
-   "event": "KXLALIGATOTAL-26NOV28RBBRVC",
-   "kickoff": 1795870800,
-   "title": "Real Betis vs Vallecano: Total Goals"
+   "event": "KXEPLTOTAL-26NOV28IPSAVL",
+   "kickoff": 1795887000,
+   "title": "Ipswich Town vs Aston Villa: Total Goals"
   },
   {
-   "event": "KXSERIEATOTAL-26NOV28FROPAR",
-   "kickoff": 1795874400,
-   "title": "Frosinone vs Parma Calcio: Total Goals"
+   "event": "KXLALIGATOTAL-26NOV28ELCATM",
+   "kickoff": 1795887000,
+   "title": "Elche vs Atletico: Total Goals"
   },
   {
-   "event": "KXBUNDESLIGATOTAL-26NOV28HSVBMU",
-   "kickoff": 1795876200,
-   "title": "Hamburg vs Bayern Munich: Total Goals"
+   "event": "KXBUNDESLIGATOTAL-26NOV28VFBSGE",
+   "kickoff": 1795887000,
+   "title": "Stuttgart vs Frankfurt: Total Goals"
   },
   {
-   "event": "KXBUNDESLIGATOTAL-26NOV28KOESVE",
-   "kickoff": 1795876200,
-   "title": "FC K\u00f6ln vs Elversberg: Total Goals"
+   "event": "KXSERIEATOTAL-26NOV28INTGEN",
+   "kickoff": 1795895100,
+   "title": "Inter vs Genoa: Total Goals"
   },
   {
-   "event": "KXBUNDESLIGATOTAL-26NOV28M05UNI",
-   "kickoff": 1795876200,
-   "title": "Mainz vs Union Berlin: Total Goals"
+   "event": "KXLIGUE1TOTAL-26NOV28HACRCS",
+   "kickoff": 1795895100,
+   "title": "Le Havre vs Strasbourg Alsace: Total Goals"
   },
   {
-   "event": "KXBUNDESLIGATOTAL-26NOV28PADSCH",
-   "kickoff": 1795876200,
-   "title": "Paderborn vs Schalke: Total Goals"
+   "event": "KXLIGUE1TOTAL-26NOV28MANLIL",
+   "kickoff": 1795895100,
+   "title": "Le Mans vs Lille: Total Goals"
   },
   {
-   "event": "KXEPLTOTAL-26NOV28LEECOV",
-   "kickoff": 1795878000,
-   "title": "Leeds United vs Coventry: Total Goals"
+   "event": "KXLIGUE1TOTAL-26NOV28NICEST",
+   "kickoff": 1795895100,
+   "title": "Nice vs Troyes: Total Goals"
   },
   {
-   "event": "KXEPLTOTAL-26NOV28MUNBRE",
-   "kickoff": 1795878000,
-   "title": "Manchester United vs Brentford: Total Goals"
+   "event": "KXLIGUE1TOTAL-26NOV28PSGFCL",
+   "kickoff": 1795895100,
+   "title": "PSG vs Lorient: Total Goals"
   },
   {
-   "event": "KXLALIGATOTAL-26NOV28MCFATH",
-   "kickoff": 1795878900,
-   "title": "Malaga vs Bilbao: Total Goals"
+   "event": "KXLALIGATOTAL-26NOV28RMAALA",
+   "kickoff": 1795896000,
+   "title": "Real Madrid vs Alaves: Total Goals"
   },
   {
-   "event": "KXLIGUE1TOTAL-26NOV28ANGRCL",
-   "kickoff": 1795882500,
-   "title": "Angers vs Lens: Total Goals"
+   "event": "KXSERIEATOTAL-26NOV29UDIFIO",
+   "kickoff": 1795951800,
+   "title": "Udinese vs Fiorentina: Total Goals"
   }
  ],
  "version": "top5dip-v1"
