@@ -58,11 +58,14 @@ def when(iso):
     return t.astimezone(D.ET).strftime("%H:%M ET") if t else "—"
 
 
-def ret_html(v):
-    """A return as signed text with a direction mark: never colour alone."""
+def ret_html(v, early=False):
+    """A return as signed text with a direction mark: never colour alone. Under the site's too-early count it is greyed, as every page does."""
     if v is None:
         return '<span class="mut">—</span>'
     shown = pct(v)
+    mark = "▲" if v > 0 else "▼"
+    if early:
+        return f'<span class="mut">{mark} {shown}</span>'
     if shown.lstrip("+−").strip("%") in ("0.0",):
         return f'<span class="mut">{shown}</span>'
     return f'<span class="pos">▲ {shown}</span>' if v > 0 else f'<span class="neg">▼ {shown}</span>'
@@ -120,7 +123,7 @@ def sp_line():
 
 def hand_lines(picks_state):
     counted = [p for p in picks_state["picks"] if HP.is_counted(p)]
-    out = [dict(HP.line_stats(counted), key="hand", name="Hand picks, all counted", floor=READ)]
+    out = [dict(HP.line_stats(counted), key="hand", name="Hand picks · all counted", floor=READ)]
     groups = (("hand_1q", "Hand picks · 1Q totals", "1Q"), ("hand_1h", "Hand picks · 1H totals", "1H"), ("hand_pra", "Hand picks · player PRA", "PRA"))
     for key, name, mk in groups:
         ps = [p for p in counted if {HP.market_of(l) for l in p["legs"]} == {mk}]
@@ -153,18 +156,21 @@ def verdict_html(x):
 
 
 def settled_cell(x):
-    return f'<td class="num">{x["n"]} of {x["floor"]}</td>' if x["n"] < x["floor"] else f'<td class="num">{x["n"]}, past the read point</td>'
+    unit = x.get("unit") or ("combos" if x["key"] == "combo" else "picks")
+    return (f'<td class="num">{x["n"]} of {x["floor"]} {unit}</td>' if x["n"] < x["floor"]
+            else f'<td class="num">{x["n"]} {unit}, past the read point</td>')
 
 
 def scoreboard(lines):
     rows = []
     for x in sort_lines(lines):
         wl = f'{x["won"]}–{x["lost"]}' if x["n"] else "—"
+        early = x["n"] < SP.TOO_EARLY_N
         rows.append(f'<tr><td><b>{x["name"] if x["key"] == "sp" else esc(x["name"])}</b></td>'
-                    f'{settled_cell(x)}<td class="num">{wl}</td><td class="num">{ret_html(x["ret"])}</td>'
-                    f'<td class="num">{ret_html(x["singles"])}</td><td>{verdict_html(x)}</td></tr>')
-    table = ('<div class="tbl"><table><tr><th>Line</th><th>Settled, read at</th><th>Won–lost</th><th>Return after fees</th>'
-             f'<th>Same legs as singles</th><th>Verdict</th></tr>{"".join(rows)}</table></div>')
+                    f'{settled_cell(x)}<td class="num">{wl}</td><td class="num">{ret_html(x["ret"], early)}</td>'
+                    f'<td class="num">{ret_html(x["singles"], early)}</td><td>{verdict_html(x)}</td></tr>')
+    table = ('<div class="tbl"><table><tr><th>Line</th><th>Settled, read at 30</th><th>Won–lost</th><th>Return after fees</th>'
+             f'<th>The same legs as singles</th><th>Verdict</th></tr>{"".join(rows)}</table></div>')
     return ('<section id="board"><h1>Combo</h1>'
             '<p class="lede">Which lines make money and which do not. Profitable first, losing next.</p>'
             f'{table}<p class="sm mut">{esc(LADDER)}</p></section>')
@@ -239,7 +245,9 @@ def crypto_fold(x):
         w = sum(q["status"] == "won" for q in es)
         rows.append(f'<tr><td>{esc(day)}</td><td>{legs}</td><td class="num">{w}–{len(es) - w}</td><td class="num">{ret_html(sum(rets) / len(rets))}</td></tr>')
     body = table(["Day", "Legs, price and result", "Won–lost", "Return"], rows) if rows else "<p class=\"sm\">Nothing settled yet.</p>"
-    return fold("crypto_line", esc(x["name"]), x, '<p class="sm">The lane buys the No on crypto price ladders at 70c to 80c. A day with several picks is one row here; the count above is per market-day.</p>' + body)
+    note = (f'<p class="sm">The lane buys the No on crypto price ladders at 70c to 80c. The scoreboard counts market-days (one result per coin per day, {x["n"]} so far); '
+            f'this table lists the {len(qs)} picks behind them, so its won\u2013lost counts picks.</p>')
+    return fold("crypto_line", esc(x["name"]), x, note + body)
 
 
 def sp_fold(x):
@@ -275,7 +283,8 @@ def hand_folds(picks_state, lines):
     counted = [p for p in picks_state["picks"] if HP.is_counted(p)]
     context = [p for p in picks_state["picks"] if not HP.is_counted(p)]
     x = by_key["hand"]
-    inner = ('<p class="sm">Every counted two-leg combo, then the context picks (not counted).</p>'
+    inner = ('<p class="sm">Every counted two-leg combo, then the context picks (not counted). A leg with no price shown had its price '
+             'not recorded at the time.</p>'
              + picks_table(counted + context))
     out = [fold("hand_line", esc(x["name"]), x, inner)]
     for key in ("hand_1q", "hand_1h", "hand_pra", "hand_mixed"):

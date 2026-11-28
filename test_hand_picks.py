@@ -71,7 +71,7 @@ check("split by leg: PRA 2 legs 1 won 1 lost, hit rate 50%", (bm["PRA"]["legs"],
 
 print("\nthe page")
 html = B.build(CL.empty(), picks_state=st)
-check("the scoreboard names the hand picks line and its count", ("Hand picks, all counted" in html, "3 of 30" in html), (True, True))
+check("the scoreboard names the hand picks line and its count", ("Hand picks · all counted" in html, "3 of 30" in html), (True, True))
 check("each leg's result and price at placement", ("T2 · No at 70c · won" in html, "T3 · Yes at 80c · lost" in html), (True, True))
 check("a context pick is listed and flagged, not counted", "context, not counted" in html, True)
 check("percentages and multiples only: no dollar sign", "$" in html.replace("S&amp;P", ""), False)
