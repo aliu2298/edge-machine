@@ -899,7 +899,7 @@ def leadswap_block(state, parts=False):
     med = "—" if b["median_swing"] is None else "%gc" % b["median_swing"]
     f14 = "—" if b["fav14_won"] is None else "%.0f%%" % (b["fav14_won"] * 100)
     p2, p24 = b["past2h"], b["past24h"]
-    board = (f'<details class="fold" open><summary>Board · last 2 hours (8 windows) and last 24 hours</summary>'
+    board = (f'<details class="fold"><summary>Board · last 2 hours (8 windows) and last 24 hours</summary>'
              f'{picks_line}'
              f'<p class="sm">Most swaps, last 2 hours</p>{_table(rh, [_rank_tr(r) for r in p2[:5]])}'
              f'<p class="sm">Most stable, last 2 hours</p>{_table(rh, [_rank_tr(r) for r in p2[::-1][:5]])}'
@@ -951,8 +951,22 @@ def leadswap_block(state, parts=False):
             + ranks)
 
 
+# 2026-11-28: the two v1 baselines (S2 Favourite at start, S3 Favourite at 5 minutes left) are past their read and
+# retired. Their records are kept, final over the windows that opened before this instant; the grader still reads the
+# windows (C v2 shares the same window state), it just no longer adds to S2 and S3.
+V1_RETIRED_AT = "2026-11-28T22:00:00+00:00"
+V1_RETIRED_STATUS = '<span class="sig x" data-verdict="retired">Retired</span>'
+
+
+def v1_final_state(state):
+    """`state` with only the windows that opened before the v1 baselines retired: their final record."""
+    cut = W._ts(V1_RETIRED_AT)
+    return dict(state, windows={k: w for k, w in (state.get("windows") or {}).items() if W._ts(w["open"]) < cut})
+
+
 def _v1_block(state, allc, n_w):
-    """v1, the full collector on every series: the baseline, collapsed. S2 and S3 rows with their per-market split."""
+    """v1, the full collector on every series: the baseline, collapsed. S2 and S3 rows with their per-market split.
+    Retired 2026-11-28: `state` here is v1_final_state(state), so each row is its final record."""
     defs = {
         "swing15_s2": ("S2 Favourite at start",
                        "At minute 2, buy the side above 50c (by the mid) at its ask, filled only on a print at or through "
@@ -966,6 +980,8 @@ def _v1_block(state, allc, n_w):
         per = _per_series(state, ck)
         body = (f'<p class="sp-details-name"><b>{esc(label)}</b> · Kalshi 15-minute windows · paper · {esc(W.VERSION)}</p>'
                 f'<p class="sp-def">{esc(text)}</p>'
+                f'<p class="sm mut">Retired {esc(V1_RETIRED_AT[:10])}: a baseline past its read. Final record: windows '
+                f'opening before {esc(_start(V1_RETIRED_AT))}; nothing is added after.</p>'
                 '<dl class="sp-params"><dt>Scope</dt><dd>Every Kalshi 15-minute series in Crypto, Commodities and '
                 f'Financials (scanned {len(state.get("series") or [])} / with windows '
                 f'{len({w["series"] for w in (state.get("windows") or {}).values()})})</dd>'
@@ -974,7 +990,7 @@ def _v1_block(state, allc, n_w):
                 'clustered by day</dd></dl>'
                 f'<details class="fold"><summary>Splits: group and hours</summary>{_splits(state, ck)}</details>')
         good, bad, mk = _v1_markets(state, ck)
-        cards.append(_card(_row(key, label, allc.get(ck), per, body, anchor=f"sw15-{key}"), count_line(good, bad) + mk))
+        cards.append(_card(_row(key, label, allc.get(ck), per, body, anchor=f"sw15-{key}", status=V1_RETIRED_STATUS), count_line(good, bad) + mk))
     last = state.get("last_run")
     method = (f'<section class="sp-method"><details><summary><b>Method</b><small>registration · fills · fees</small></summary><div>'
               f'<p class="sm">Pre-registered {esc(W.REGISTERED)} as {esc(W.VERSION)}, frozen before any window was graded: '
@@ -1272,7 +1288,7 @@ def section(state=None):
                + "".join(n if n.startswith("<") else f'<p class="sm">{esc(n)}</p>' for n in notes)
                + f'<p class="sm mut">{SORT_LINE}</p></details>')
         return (f'<h2 class="dm-title">15-Minute</h2><div class="sw15-lane">{intro}{_list(cards)}{how}</div>'
-                + f'<div class="sw15-lane">{_archive(state, s1_final, v1=_v1_block(state, allc, n_w))}</div>')
+                + f'<div class="sw15-lane">{_archive(state, s1_final, v1=_v1_block(v1_final_state(state), W.cells(v1_final_state(state)), n_w))}</div>')
     before = (lambda: lossreader_block(state), lambda: s3v2_block(state), lambda: steadyfav_block(state),
               lambda: leadswap_block(state), lambda: swing_v3_block(state), lambda: flip_block(state))
     for fn in before:
@@ -1284,9 +1300,9 @@ def section(state=None):
     # Each lane in its own div: tables.js opens a #swing15 link's first direct-child <details>, which must not be a fold.
     if not NARROWED:
         return (f'<h2 class="dm-title">15-Minute</h2>' + "".join(f'<div class="sw15-lane">{b}</div>' for b in blocks)
-                + f'<div class="sw15-lane">{_v1_block(state, allc, n_w)}{_archive(state, s1_final)}</div>')
+                + f'<div class="sw15-lane">{_v1_block(v1_final_state(state), W.cells(v1_final_state(state)), n_w)}{_archive(state, s1_final)}</div>')
     return (f'<h2 class="dm-title">15-Minute</h2>' + "".join(f'<div class="sw15-lane">{b}</div>' for b in blocks)
-            + f'<div class="sw15-lane">{_archive(state, s1_final, v1=_v1_block(state, allc, n_w))}</div>')
+            + f'<div class="sw15-lane">{_archive(state, s1_final, v1=_v1_block(v1_final_state(state), W.cells(v1_final_state(state)), n_w))}</div>')
 
 
 def index_rows(state=None):

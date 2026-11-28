@@ -74,7 +74,7 @@ def scoped_body(page_html, group):
 # closed fold whose line carries its record; inside, the running rules come first, the Completed list folds behind a count line, an
 # empty Next 24h / In progress tab is left out, and the page opens with one tile per section (percentages only).
 TILE_RE = re.compile(r'<div class="tile"><b(?: class="[^"]*")?>(.*?)</b><span>(.*?)</span></div>', re.S)
-WL_RE = re.compile(r"^(\d+)–(\d+)$")
+WL_RE = re.compile(r"^(\d+)–(\d+)(?: wks)?$")
 PCT_RE = re.compile(r"^[+−-]?\d+(?:\.\d+)?%$")
 
 
@@ -113,29 +113,42 @@ def group_stats(body):
 
 def rules_stats(body, group):
     """The section's running rules added up AS THEIR ROWS COUNT THEM (Production and Sandbox lists together): W–L summed, the return
-    weighted by bets. A row in another unit (a weekly rule, '2–0 wks') is left out. None when the section has no such row."""
+    weighted by bets. A weekly rule ('4–0 wks') counts weeks: it is the tile only when no market-day or event rule has settled. None when nothing has."""
     a = body.find(f'<section id="{group}-rules"')
     if a < 0:
         return None
     sec = body[a:_close(body, a)]
     won = lost = rows = 0
     num = den = 0.0
+    wk = dict(won=0, lost=0, rows=0, num=0.0, den=0.0)       # a weekly rule ("4–0 wks") counts weeks: kept apart from market-days and events
     for m in re.finditer(r'<details class="sp-rule[^"]*".*?</summary>', sec, re.S):
         cells = {k: _text(v) for k, v in re.findall(r'data-l="([^"]+)">(.*?)</span>(?=<span class="sp-cell|</summary>)', m.group(0), re.S)}
         rec = WL_RE.match(cells.get("Record", ""))
-        if not rec:
-            continue
+        if not rec or re.search(r'data-verdict="retired"|class="badge[^"]*"[^>]*>Retired<', m.group(0)):
+            continue                                            # a retired row is in the Retired block, not in the running tile (2026-11-28)
         w, l = int(rec.group(1)), int(rec.group(2))
-        won += w
-        lost += l
-        rows += 1
+        t = wk if cells.get("Record", "").endswith("wks") else None
         r = re.match(r"^([+−-]?\d+(?:\.\d+)?)%", cells.get("ROI after fees", ""))
-        if r and w + l:
-            num += (w + l) * float(r.group(1).replace("−", "-"))
-            den += w + l
+        if t is None:
+            won += w
+            lost += l
+            rows += 1
+            if r and w + l:
+                num += (w + l) * float(r.group(1).replace("−", "-"))
+                den += w + l
+        else:
+            t["won"] += w
+            t["lost"] += l
+            t["rows"] += 1
+            if r and w + l:
+                t["num"] += (w + l) * float(r.group(1).replace("−", "-"))
+                t["den"] += w + l
+    unit = ""
+    if not won + lost and wk["won"] + wk["lost"]:           # the section's only settled rule is weekly: its weeks are the tile (2026-11-28)
+        won, lost, rows, num, den, unit = wk["won"], wk["lost"], wk["rows"], wk["num"], wk["den"], " wks"
     if not won + lost:
         return None
-    return dict(won=won, lost=lost, wl=f"{won}–{lost}", rules=str(rows), roi=(f"{num / den:+.1f}%".replace("-", "−") if den else None))
+    return dict(won=won, lost=lost, wl=f"{won}–{lost}{unit}", rules=str(rows), roi=(f"{num / den:+.1f}%".replace("-", "−") if den else None))
 
 
 def win_pct(won, lost):
@@ -295,7 +308,14 @@ def econ_weekly_html():
                 f'<p class="sm mut">This block could not be built ({esc(type(exc).__name__)}).</p></section>')
 
 
+def _drop_v1(html):
+    """The 15-Minute archive's v1 fold once its two baseline rows are lifted to the scoreboard / Retired block."""
+    a = html.find('<details class="fold sw15-v1"')
+    return html if a < 0 else html[:a] + html[_close(html, a, "details"):]
+
+
 def body_html(parts):
+    import daily_scoreboard as SB
     links = " · ".join(f'<a href="#{g}">{esc(label)}</a>' for g, label, _f in GROUPS)
     sw = swing15_html()
     wx = weather_html()
@@ -310,11 +330,22 @@ def body_html(parts):
         if rs:
             stats.update(won=rs["won"], lost=rs["lost"], wl=rs["wl"], roi=rs["roi"], rules=rs["rules"], label="together")
         entries.append((g, label, stats))
-        shells.append(f'<section id="{g}" class="dm-group" data-sp-group="{g}">\n{section_shell(g, label, parts[g], stats)}\n</section>')
-    out = [f'<h1>{TITLE}</h1>\n<p class="lede">Kalshi daily-close ladders, one closed section per group: {links}. '
-           f'Each tile adds up the section\'s running rules, Production and Sandbox, as their rows below count them (a market-day or an event is one bet); '
+        shells.append((g, label, f'<section id="{g}" class="dm-group" data-sp-group="{g}">\n{section_shell(g, label, parts[g], stats)}\n</section>'))
+    # 2026-11-28: every lane in ONE scoreboard, every retired lane in ONE closed block; the sections keep their events and method.
+    running, retired = [], []
+
+    def lift(html, label, group=None):
+        html, rows = SB.lift(html)
+        for r in rows:
+            (retired if SB.classify(r) == "retired" else running).append((r, label))
+        return SB.drop_lists(SB.drop_empty(html, group) if group else html)
+    wx = lift(wx, "Weather")
+    sw = _drop_v1(lift(sw, "15-Minute"))
+    shells = [lift(h, label, g) for g, label, h in shells]
+    out = [f'<h1>{TITLE}</h1>\n<p class="lede">Kalshi daily-close ladders and the 15-minute and weather lanes: {links}. '
+           f'Each tile adds up the section\'s running rules, Production and Sandbox, as their rows count them (a market-day, an event or a week is one bet); '
            f'the return is the average per bet after fees. Paper unless a row says Production.</p>',
-           summary_tiles(entries), wx, sw] + shells
+           summary_tiles(entries), SB.scoreboard(running), wx, sw] + shells + [SB.retired_block(retired)]
     out.append(f"<footer>{esc(_foot())}</footer>")
     return "\n".join(out) + "\n"
 
