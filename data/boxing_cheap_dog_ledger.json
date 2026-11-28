@@ -1771,18 +1771,24 @@
     },
     {
      "multiple": 3.0,
+     "settled_px": 0.0,
      "share": 0.5,
      "target": 0.45
     }
    ],
    "logged": "2026-11-27T21:00:44.048353+00:00",
    "minutes_to_start": 58.0,
-   "payout": null,
+   "payout": 0.0,
+   "pnl": -0.0108,
    "price": 0.15,
+   "roi": -0.0677,
+   "roi_2x": 0.8646,
+   "roi_held": -1.0,
+   "settled": "2026-11-28T23:00:45.972585+00:00",
    "side": "yes",
    "spread": 0.03,
    "spread_cost": 0.03,
-   "status": "open",
+   "status": "settled",
    "traded_to_entry": 256.85,
    "word": "Mike Perez"
   },
@@ -1823,15 +1829,17 @@
    ],
    "logged": "2026-11-27T22:00:39.508248+00:00",
    "minutes_to_start": 53.0,
-   "payout": null,
+   "payout": 0.0,
    "pnl": 0.0557,
    "price": 0.04,
    "roi": 1.3058,
    "roi_2x": 0.8439,
+   "roi_held": -1.0,
+   "settled": "2026-11-28T23:00:45.972585+00:00",
    "side": "yes",
    "spread": 0.04,
    "spread_cost": 0.0,
-   "status": "filled",
+   "status": "settled",
    "traded_to_entry": 75.0,
    "word": "Eduardo Giustini"
   },
@@ -2084,24 +2092,33 @@
    "last_trade_at": "2026-11-28T19:01:00+00:00",
    "legs": [
     {
+     "fill_px": 0.26,
+     "fill_volume": 4996.65,
+     "filled_at": "2026-11-28T22:22:00+00:00",
      "multiple": 2.0,
      "share": 0.5,
      "target": 0.26
     },
     {
      "multiple": 3.0,
+     "settled_px": 0.0,
      "share": 0.5,
      "target": 0.39
     }
    ],
    "logged": "2026-11-28T20:00:46.199963+00:00",
    "minutes_to_start": 59.0,
-   "payout": null,
+   "payout": 0.0,
+   "pnl": -0.0096,
    "price": 0.13,
+   "roi": -0.0696,
+   "roi_2x": 0.8608,
+   "roi_held": -1.0,
+   "settled": "2026-11-28T23:00:45.972585+00:00",
    "side": "yes",
    "spread": 0.04,
    "spread_cost": 0.0,
-   "status": "open",
+   "status": "settled",
    "traded_to_entry": 36.25,
    "word": "Nelson Hysa"
   }
@@ -2227,12 +2244,12 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-11-28T22:00:46.708284+00:00",
+ "last_success": "2026-11-28T23:00:45.972585+00:00",
  "observations": {
-  "at": "2026-11-28T22:00:46.708284+00:00",
+  "at": "2026-11-28T23:00:45.972585+00:00",
   "entered": 0,
   "events": 4,
-  "filled": 0,
+  "filled": 1,
   "no_start": 0,
   "skipped": 0,
   "unverified": 1,
