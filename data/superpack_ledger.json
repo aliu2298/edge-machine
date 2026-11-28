@@ -7579,9 +7579,9 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"C1\", [\"C1:KXMLSTOTAL-26NOV28CLTCHI\", \"yes\"]]",
    "price": 0.48,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-11-28T20:02:05.004161+00:00",
    "side": "yes",
    "snapshot": {
     "as_of": "2026-11-28T16:01:59.118838+00:00",
@@ -7650,7 +7650,7 @@
    },
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXBTCD-26NOV2817-T59499.99",
@@ -7742,7 +7742,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-11-28T20:04:51.521990+00:00",
+ "last_run": "2026-11-28T20:12:04.792676+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -22798,14 +22798,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"C1\", [\"C1:KXMLSTOTAL-26NOV28CLTCHI\", \"yes\"]]",
    "price": 0.48,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-11-28T20:02:05.004161+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXLALIGATOTAL-26NOV28ELCATM-3",
@@ -22848,14 +22848,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"B4\", [\"B4:KXSCOTTISHPREMTOTAL-26NOV28MOTHIB\", \"no\"]]",
    "price": 0.68,
-   "profit": null,
+   "profit": 0.4384,
    "scope": null,
-   "settled": null,
+   "settled": "2026-11-28T20:02:05.004161+00:00",
    "side": "no",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXMLSGAME-26NOV28HOUSJ-HOU",
