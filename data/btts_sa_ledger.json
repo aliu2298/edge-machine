@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-11-28T23:01:38.833674+00:00",
+ "last_run": "2026-11-28T23:31:42.928528+00:00",
  "rules": {
   "NO": {
    "picks": [
@@ -637,6 +637,23 @@
      "status": "open",
      "ticker": "KXBRASILEIROBTTS-26NOV28BOTBAH-BTTS",
      "why": "Brazil BTTS NO 0.37"
+    },
+    {
+     "ask": 0.58,
+     "bid": 0.57,
+     "event": "KXARGPREMDIVBTTS-26NOV28IACCRIV",
+     "id": "NO:KXARGPREMDIVBTTS-26NOV28IACCRIV",
+     "league": "Liga Profesional",
+     "league_key": "ARG",
+     "logged": "2026-11-28T23:31:42.928528+00:00",
+     "match": "Instituto (C\u00f3rdoba) v River Plate",
+     "price": 0.58,
+     "rule": "NO",
+     "side": "no",
+     "start": "2026-11-29T01:00Z",
+     "status": "open",
+     "ticker": "KXARGPREMDIVBTTS-26NOV28IACCRIV-BTTS",
+     "why": "Argentina BTTS NO 0.58"
     }
    ]
   },
@@ -1275,18 +1292,28 @@
      "status": "open",
      "ticker": "KXBRASILEIROBTTS-26NOV28BOTBAH-BTTS",
      "why": "Brazil BTTS YES 0.65"
+    },
+    {
+     "ask": 0.43,
+     "bid": 0.42,
+     "event": "KXARGPREMDIVBTTS-26NOV28IACCRIV",
+     "id": "YES:KXARGPREMDIVBTTS-26NOV28IACCRIV",
+     "league": "Liga Profesional",
+     "league_key": "ARG",
+     "logged": "2026-11-28T23:31:42.928528+00:00",
+     "match": "Instituto (C\u00f3rdoba) v River Plate",
+     "price": 0.43,
+     "rule": "YES",
+     "side": "yes",
+     "start": "2026-11-29T01:00Z",
+     "status": "open",
+     "ticker": "KXARGPREMDIVBTTS-26NOV28IACCRIV-BTTS",
+     "why": "Argentina BTTS YES 0.43"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-11-27T18:17:03.309236+00:00",
-   "due": 0,
-   "matched": 0,
-   "new": 0,
-   "quoted": 0
-  },
   {
    "at": "2026-11-27T18:31:39.373896+00:00",
    "due": 0,
@@ -1636,6 +1663,13 @@
    "matched": 1,
    "new": 0,
    "quoted": 1
+  },
+  {
+   "at": "2026-11-28T23:31:42.928528+00:00",
+   "due": 2,
+   "matched": 2,
+   "new": 2,
+   "quoted": 2
   }
  ],
  "schedule": [
