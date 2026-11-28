@@ -1,7 +1,7 @@
 {
  "box_through": "2026-11-28",
  "error": null,
- "last_run": "2026-11-28T23:30:31.651226+00:00",
+ "last_run": "2026-11-28T23:45:26.989131+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -1354,6 +1354,42 @@
    },
    "spread": -6.5,
    "usable": 131
+  },
+  "401910048": {
+   "at": "2026-11-28T23:45:26.989131+00:00",
+   "batch": 2,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_hold": 4,
+    "spotter_spike": 0
+   },
+   "game": "IND @ CHI",
+   "night": "2026-11-28",
+   "out": 64,
+   "skipped": {
+    "no quote": 7,
+    "outside 5-60c": 71,
+    "wide": 22
+   },
+   "spread": 2.5,
+   "usable": 143
+  },
+  "401910049": {
+   "at": "2026-11-28T23:45:26.989131+00:00",
+   "batch": 2,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_hold": 4,
+    "spotter_spike": 0
+   },
+   "game": "OKC @ MIL",
+   "night": "2026-11-28",
+   "out": 64,
+   "skipped": {
+    "outside 5-60c": 71
+   },
+   "spread": 13.5,
+   "usable": 132
   }
  },
  "nights": {
@@ -2356,8 +2392,41 @@
     ]
    },
    "spotter_hold": {
-    "n": 0,
-    "players": []
+    "n": 8,
+    "players": [
+     [
+      "3133603",
+      "m3"
+     ],
+     [
+      "4591725",
+      "reb"
+     ],
+     [
+      "4591725",
+      "m3"
+     ],
+     [
+      "4396909",
+      "m3"
+     ],
+     [
+      "4395712",
+      "m3"
+     ],
+     [
+      "4591725",
+      "pts"
+     ],
+     [
+      "3149673",
+      "m3"
+     ],
+     [
+      "4591725",
+      "ast"
+     ]
+    ]
    },
    "spotter_spike": {
     "n": 8,
@@ -8931,6 +9000,218 @@
      "ticker": "KXNBAREB-26NOV27MILDET-DETJCOLLINS20-6",
      "unit": "rebounds",
      "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.43,
+     "edge": 0.1151,
+     "entered": "2026-11-28T23:45:26.989131+00:00",
+     "game": "IND @ CHI",
+     "game_id": "401910048",
+     "id": "spotter_hold:KXNBA3PT-26NOV28INDCHI-INDKOUBRE10-2",
+     "lead_min": 74.6,
+     "night": "2026-11-28",
+     "outs": [
+      "Tyrese Haliburton"
+     ],
+     "p": 0.5551,
+     "pid": "3133603",
+     "player": "Kelly Oubre Jr.",
+     "price": 0.44,
+     "rule": "spotter_hold",
+     "rung": 2,
+     "start": "2026-11-29T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "IND",
+     "ticker": "KXNBA3PT-26NOV28INDCHI-INDKOUBRE10-2",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.34,
+     "edge": 0.1113,
+     "entered": "2026-11-28T23:45:26.989131+00:00",
+     "game": "OKC @ MIL",
+     "game_id": "401910049",
+     "id": "spotter_hold:KXNBAREB-26NOV28OKCMIL-MILRROLLINS13-6",
+     "lead_min": 74.6,
+     "night": "2026-11-28",
+     "outs": [
+      "Tyler Herro",
+      "Jaime Jaquez Jr."
+     ],
+     "p": 0.4613,
+     "pid": "4591725",
+     "player": "Ryan Rollins",
+     "price": 0.35,
+     "rule": "spotter_hold",
+     "rung": 6,
+     "start": "2026-11-29T01:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "MIL",
+     "ticker": "KXNBAREB-26NOV28OKCMIL-MILRROLLINS13-6",
+     "unit": "rebounds",
+     "why": "teammates out"
+    },
+    {
+     "bid": 0.31,
+     "edge": 0.0967,
+     "entered": "2026-11-28T23:45:26.989131+00:00",
+     "game": "OKC @ MIL",
+     "game_id": "401910049",
+     "id": "spotter_hold:KXNBA3PT-26NOV28OKCMIL-MILRROLLINS13-3",
+     "lead_min": 74.6,
+     "night": "2026-11-28",
+     "outs": [
+      "Tyler Herro",
+      "Jaime Jaquez Jr."
+     ],
+     "p": 0.4167,
+     "pid": "4591725",
+     "player": "Ryan Rollins",
+     "price": 0.32,
+     "rule": "spotter_hold",
+     "rung": 3,
+     "start": "2026-11-29T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "MIL",
+     "ticker": "KXNBA3PT-26NOV28OKCMIL-MILRROLLINS13-3",
+     "unit": "threes",
+     "why": "teammates out"
+    },
+    {
+     "bid": 0.54,
+     "edge": 0.0956,
+     "entered": "2026-11-28T23:45:26.989131+00:00",
+     "game": "IND @ CHI",
+     "game_id": "401910048",
+     "id": "spotter_hold:KXNBA3PT-26NOV28INDCHI-INDANESMITH23-2",
+     "lead_min": 74.6,
+     "night": "2026-11-28",
+     "outs": [
+      "Tyrese Haliburton"
+     ],
+     "p": 0.6456,
+     "pid": "4396909",
+     "player": "Aaron Nesmith",
+     "price": 0.55,
+     "rule": "spotter_hold",
+     "rung": 2,
+     "start": "2026-11-29T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "IND",
+     "ticker": "KXNBA3PT-26NOV28INDCHI-INDANESMITH23-2",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.3,
+     "edge": 0.0876,
+     "entered": "2026-11-28T23:45:26.989131+00:00",
+     "game": "IND @ CHI",
+     "game_id": "401910048",
+     "id": "spotter_hold:KXNBA3PT-26NOV28INDCHI-INDANEMBHARD2-3",
+     "lead_min": 74.6,
+     "night": "2026-11-28",
+     "outs": [
+      "Tyrese Haliburton"
+     ],
+     "p": 0.3976,
+     "pid": "4395712",
+     "player": "Andrew Nembhard",
+     "price": 0.31,
+     "rule": "spotter_hold",
+     "rung": 3,
+     "start": "2026-11-29T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "IND",
+     "ticker": "KXNBA3PT-26NOV28INDCHI-INDANEMBHARD2-3",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.3,
+     "edge": 0.0864,
+     "entered": "2026-11-28T23:45:26.989131+00:00",
+     "game": "OKC @ MIL",
+     "game_id": "401910049",
+     "id": "spotter_hold:KXNBAPTS-26NOV28OKCMIL-MILRROLLINS13-20",
+     "lead_min": 74.6,
+     "night": "2026-11-28",
+     "outs": [
+      "Tyler Herro",
+      "Jaime Jaquez Jr."
+     ],
+     "p": 0.3964,
+     "pid": "4591725",
+     "player": "Ryan Rollins",
+     "price": 0.31,
+     "rule": "spotter_hold",
+     "rung": 20,
+     "start": "2026-11-29T01:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "MIL",
+     "ticker": "KXNBAPTS-26NOV28OKCMIL-MILRROLLINS13-20",
+     "unit": "points",
+     "why": "teammates out"
+    },
+    {
+     "bid": 0.53,
+     "edge": 0.0855,
+     "entered": "2026-11-28T23:45:26.989131+00:00",
+     "game": "IND @ CHI",
+     "game_id": "401910048",
+     "id": "spotter_hold:KXNBA3PT-26NOV28INDCHI-INDPSIAKAM43-2",
+     "lead_min": 74.6,
+     "night": "2026-11-28",
+     "outs": [
+      "Tyrese Haliburton"
+     ],
+     "p": 0.6255,
+     "pid": "3149673",
+     "player": "Pascal Siakam",
+     "price": 0.54,
+     "rule": "spotter_hold",
+     "rung": 2,
+     "start": "2026-11-29T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "IND",
+     "ticker": "KXNBA3PT-26NOV28INDCHI-INDPSIAKAM43-2",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.42,
+     "edge": 0.0819,
+     "entered": "2026-11-28T23:45:26.989131+00:00",
+     "game": "OKC @ MIL",
+     "game_id": "401910049",
+     "id": "spotter_hold:KXNBAAST-26NOV28OKCMIL-MILRROLLINS13-6",
+     "lead_min": 74.6,
+     "night": "2026-11-28",
+     "outs": [
+      "Tyler Herro",
+      "Jaime Jaquez Jr."
+     ],
+     "p": 0.5319,
+     "pid": "4591725",
+     "player": "Ryan Rollins",
+     "price": 0.45,
+     "rule": "spotter_hold",
+     "rung": 6,
+     "start": "2026-11-29T01:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "MIL",
+     "ticker": "KXNBAAST-26NOV28OKCMIL-MILRROLLINS13-6",
+     "unit": "assists",
+     "why": "teammates out"
     }
    ]
   },
@@ -11005,6 +11286,216 @@
      "team": "DET",
      "ticker": "KXNBAPRA-26NOV27MILDET-DETDJENKINS24-30",
      "unit": "points+rebounds+assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.46,
+     "entered": "2026-11-28T23:45:26.989131+00:00",
+     "game": "IND @ CHI",
+     "game_id": "401910048",
+     "id": "spotter_hold_blind:KXNBA3PT-26NOV28INDCHI-CHIMBUZELIS14-3",
+     "lead_min": 74.6,
+     "matches": "spotter_hold:KXNBA3PT-26NOV28INDCHI-INDKOUBRE10-2",
+     "night": "2026-11-28",
+     "outs": [
+      "Norman Powell",
+      "Caleb Wilson"
+     ],
+     "p": null,
+     "pid": "4711294",
+     "player": "Matas Buzelis",
+     "price": 0.47,
+     "rule": "spotter_hold_blind",
+     "rung": 3,
+     "start": "2026-11-29T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "CHI",
+     "ticker": "KXNBA3PT-26NOV28INDCHI-CHIMBUZELIS14-3",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.33,
+     "entered": "2026-11-28T23:45:26.989131+00:00",
+     "game": "OKC @ MIL",
+     "game_id": "401910049",
+     "id": "spotter_hold_blind:KXNBAPTS-26NOV28OKCMIL-MILNAMENT15-15",
+     "lead_min": 74.6,
+     "matches": "spotter_hold:KXNBAREB-26NOV28OKCMIL-MILRROLLINS13-6",
+     "night": "2026-11-28",
+     "outs": [
+      "Tyler Herro",
+      "Jaime Jaquez Jr."
+     ],
+     "p": null,
+     "pid": "5164559",
+     "player": "Nate Ament",
+     "price": 0.35,
+     "rule": "spotter_hold_blind",
+     "rung": 15,
+     "start": "2026-11-29T01:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "MIL",
+     "ticker": "KXNBAPTS-26NOV28OKCMIL-MILNAMENT15-15",
+     "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.3,
+     "entered": "2026-11-28T23:45:26.989131+00:00",
+     "game": "OKC @ MIL",
+     "game_id": "401910049",
+     "id": "spotter_hold_blind:KXNBAREB-26NOV28OKCMIL-MILMTURNER3-8",
+     "lead_min": 74.6,
+     "matches": "spotter_hold:KXNBA3PT-26NOV28OKCMIL-MILRROLLINS13-3",
+     "night": "2026-11-28",
+     "outs": [
+      "Tyler Herro",
+      "Jaime Jaquez Jr."
+     ],
+     "p": null,
+     "pid": "3133628",
+     "player": "Myles Turner",
+     "price": 0.33,
+     "rule": "spotter_hold_blind",
+     "rung": 8,
+     "start": "2026-11-29T01:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "MIL",
+     "ticker": "KXNBAREB-26NOV28OKCMIL-MILMTURNER3-8",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.56,
+     "entered": "2026-11-28T23:45:26.989131+00:00",
+     "game": "IND @ CHI",
+     "game_id": "401910048",
+     "id": "spotter_hold_blind:KXNBAPTS-26NOV28INDCHI-CHIIOKORO35-10",
+     "lead_min": 74.6,
+     "matches": "spotter_hold:KXNBA3PT-26NOV28INDCHI-INDANESMITH23-2",
+     "night": "2026-11-28",
+     "outs": [
+      "Norman Powell",
+      "Caleb Wilson"
+     ],
+     "p": null,
+     "pid": "4432822",
+     "player": "Isaac Okoro",
+     "price": 0.57,
+     "rule": "spotter_hold_blind",
+     "rung": 10,
+     "start": "2026-11-29T01:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "CHI",
+     "ticker": "KXNBAPTS-26NOV28INDCHI-CHIIOKORO35-10",
+     "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.32,
+     "entered": "2026-11-28T23:45:26.989131+00:00",
+     "game": "IND @ CHI",
+     "game_id": "401910048",
+     "id": "spotter_hold_blind:KXNBAPTS-26NOV28INDCHI-INDANESMITH23-15",
+     "lead_min": 74.6,
+     "matches": "spotter_hold:KXNBA3PT-26NOV28INDCHI-INDANEMBHARD2-3",
+     "night": "2026-11-28",
+     "outs": [
+      "Tyrese Haliburton"
+     ],
+     "p": null,
+     "pid": "4396909",
+     "player": "Aaron Nesmith",
+     "price": 0.33,
+     "rule": "spotter_hold_blind",
+     "rung": 15,
+     "start": "2026-11-29T01:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "IND",
+     "ticker": "KXNBAPTS-26NOV28INDCHI-INDANESMITH23-15",
+     "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.31,
+     "entered": "2026-11-28T23:45:26.989131+00:00",
+     "game": "OKC @ MIL",
+     "game_id": "401910049",
+     "id": "spotter_hold_blind:KXNBAPRA-26NOV28OKCMIL-OKCAMITCHELL25-30",
+     "lead_min": 74.6,
+     "matches": "spotter_hold:KXNBAPTS-26NOV28OKCMIL-MILRROLLINS13-20",
+     "night": "2026-11-28",
+     "p": null,
+     "pid": "4900671",
+     "player": "Ajay Mitchell",
+     "price": 0.33,
+     "rule": "spotter_hold_blind",
+     "rung": 30,
+     "start": "2026-11-29T01:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "OKC",
+     "ticker": "KXNBAPRA-26NOV28OKCMIL-OKCAMITCHELL25-30",
+     "unit": "points+rebounds+assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.55,
+     "entered": "2026-11-28T23:45:26.989131+00:00",
+     "game": "IND @ CHI",
+     "game_id": "401910048",
+     "id": "spotter_hold_blind:KXNBAAST-26NOV28INDCHI-INDANEMBHARD2-8",
+     "lead_min": 74.6,
+     "matches": "spotter_hold:KXNBA3PT-26NOV28INDCHI-INDPSIAKAM43-2",
+     "night": "2026-11-28",
+     "outs": [
+      "Tyrese Haliburton"
+     ],
+     "p": null,
+     "pid": "4395712",
+     "player": "Andrew Nembhard",
+     "price": 0.57,
+     "rule": "spotter_hold_blind",
+     "rung": 8,
+     "start": "2026-11-29T01:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "IND",
+     "ticker": "KXNBAAST-26NOV28INDCHI-INDANEMBHARD2-8",
+     "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.47,
+     "entered": "2026-11-28T23:45:26.989131+00:00",
+     "game": "OKC @ MIL",
+     "game_id": "401910049",
+     "id": "spotter_hold_blind:KXNBAAST-26NOV28OKCMIL-MILBBURRIES0-4",
+     "lead_min": 74.6,
+     "matches": "spotter_hold:KXNBAAST-26NOV28OKCMIL-MILRROLLINS13-6",
+     "night": "2026-11-28",
+     "outs": [
+      "Tyler Herro",
+      "Jaime Jaquez Jr."
+     ],
+     "p": null,
+     "pid": "5082206",
+     "player": "Brayden Burries",
+     "price": 0.48,
+     "rule": "spotter_hold_blind",
+     "rung": 4,
+     "start": "2026-11-29T01:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "MIL",
+     "ticker": "KXNBAAST-26NOV28OKCMIL-MILBBURRIES0-4",
+     "unit": "assists",
      "why": "drawn at random from this game's rungs at about the pick's price"
     }
    ]
@@ -16021,12 +16512,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-27T05:30:29.332381+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-11-27T06:00:28.714517+00:00",
    "box": 0,
    "due": 0,
@@ -16325,6 +16810,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-11-28T23:45:26.989131+00:00",
+   "box": 0,
+   "due": 2,
+   "new": 16
   }
  ],
  "schedule": [
