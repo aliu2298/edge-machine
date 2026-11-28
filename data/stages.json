@@ -2142,6 +2142,12 @@
    "pair": "corners_ucl_fade|soccer_corners",
    "reason": "taken off the Production list by hand, record kept",
    "to": "sandbox"
+  },
+  {
+   "at": "2026-11-28T00:00:00+00:00",
+   "pair": "mls_fade_home|soccer_p05",
+   "reason": "taken off the Production list by hand, record kept",
+   "to": "sandbox"
   }
  ],
  "pairs": {
@@ -2266,24 +2272,9 @@
    "stage": "sandbox"
   },
   "mls_fade_home|soccer_p05": {
-   "by_hand": "2026-10-16",
-   "entry": {
-    "base_roi": -0.0272,
-    "clv": 0.001,
-    "clv_n": 10,
-    "n": 10,
-    "own_roi": 0.3685,
-    "roi": 0.3685,
-    "roi_fee": 0.3299,
-    "span_days": 4.125,
-    "weeks": 0,
-    "z": 1.3924
-   },
-   "entry_since": null,
-   "promoted_at": "2026-10-16T17:17:38+00:00",
-   "ready_at": "2026-10-16T17:17:38+00:00",
-   "ready_since": "2026-10-16T17:17:38+00:00",
-   "stage": "production"
+   "demoted_at": "2026-11-28T00:00:00+00:00",
+   "since": null,
+   "stage": "sandbox"
   },
   "mma_fav_band|mma": {
    "demoted_at": "2026-10-04T11:09:14+00:00",
@@ -2515,5 +2506,5 @@
    "stage": "production"
   }
  },
- "updated": "2026-11-28T22:09:33+00:00"
+ "updated": "2026-11-28T22:16:33+00:00"
 }
