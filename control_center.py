@@ -684,7 +684,8 @@ def model(d, st, blob, now, nba=None, market=None, closes=None, runs=None, statu
         sr_names.append(arg_dip_production.NAME)
     if challenger is not None:
         import challenger_production
-        sr_names.append(challenger_production.NAME)
+        if not challenger_production.ENDED_ON:         # back in the Sandbox 2026-11-28
+            sr_names.append(challenger_production.NAME)
     if gasweek is not None:
         import gas_week_production
         sr_names.append(gas_week_production.NAME)

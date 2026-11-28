@@ -437,7 +437,7 @@ PAIR_OVERRIDES = {
     # rule's gates at logging; the feed publishes only what the rule logged.
     # 2026-11-08, as asked (Olu: "promote all four"): the Champions League corners fade back into Production on a fresh Production record,
     # its Sandbox paper (6 settled) still running. Re-listed with a date after its 2026-10-21 removal, which stands as the record it left on.
-    "corners_ucl_fade|soccer_corners": dict(moved_on="2026-11-08", production_at=None),
+    # (corners_ucl_fade|soccer_corners: back in Production 2026-11-08, OUT again 2026-11-28, as asked (Olu: live 1-2, -45.3%); see PAIR_REMOVALS.)
     # 2026-11-12, as asked (Olu): the commodities favourite band (3h to the close) back into Production for a $1 TRIAL, on a FRESH live record
     # (the Production page counts it from the first bet after this date; its Oct 9 - Nov 8 live run, 21-4 +11.5%, stays on the page as history). Gate:
     # honest +8.2% on 64 (the promotion gate); Olu's waiver of the evidence test is on the lane's gate record. Re-listed with a date after its
@@ -537,7 +537,8 @@ PAIR_REMOVALS = {
     # 2026-10-21, as asked (Olu): the Champions League corners total fade, out on its whole
     # record (1/2, -10.3% after fees). Its override is gone, so nothing re-promotes it on the
     # removal's own day (#176). corners_total_under stays in Production.
-    "corners_ucl_fade|soccer_corners": dict(removed_on="2026-10-21", keep_record=True),
+    "corners_ucl_fade|soccer_corners": dict(removed_on="2026-11-28", keep_record=True),
+    # (The 2026-10-21 removal above was replaced by this one: the pair was relisted 2026-11-08 and is removed again.)
     # 2026-10-27, as asked (Olu: "pull from production"): seven more lanes back to the Sandbox on their
     # whole records, paper and still collecting, not retired. No override is left for any of them, so
     # nothing re-promotes them on the removal's own day (#176). u35_low_scoring|soccer_u35 is the Clubs

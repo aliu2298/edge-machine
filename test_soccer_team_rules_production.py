@@ -23,6 +23,11 @@ assert "T1M" not in TP.PAIRS and TP.T1M_PULLED == ("2026-11-08", "2026-11-12"), 
 TP.PAIRS["T1M"] = ("st_t1m", "soccer_u35", "T1 matches · match over 3.5 goals")
 TP.PROMOTED_AT["T1M"], TP.MOVED["T1M"] = TP.SIBLING_PROMOTED, TP.SIBLING_MOVED_ON
 TP.LABELS["st_t1m"] = TP.PAIRS["T1M"][2]
+# T7 went back to the Sandbox on 2026-11-28 (T7_PULLED). Its machinery is checked below on its 2026-10-28 to 2026-11-28 Production era, listed again for this run.
+assert "T7" not in TP.PAIRS and TP.T7_PULLED == ("2026-10-28", "2026-11-28"), "T7 is back in the Sandbox"
+TP.PAIRS["T7"] = ("st_t7", "soccer_team3", "O+D+ v O+D+ · team 3+ goals · NO")
+TP.PROMOTED_AT["T7"], TP.MOVED["T7"] = TP.PROMOTED, TP.MOVED_ON
+TP.LABELS["st_t7"] = TP.PAIRS["T7"][2]
 # T1 went back to the Sandbox on 2026-10-28. The checks below replay its Production era
 # (2026-10-24 to 2026-10-28) by listing it again for this run; the real state is checked first.
 _NOW_PAIRS = sorted(TP.PAIRS)
@@ -162,7 +167,7 @@ check("the Control Center counts it once and names it", (m1["tiles"]["pairs"] - 
 sec = TB.section(state)
 check("the Soccer page says T1 was in Production 2026-10-24 to 2026-10-28 and is back in the Sandbox",
       (sec.count("Production 2026-10-24 to 2026-10-28, back in the Sandbox") >= 1,
-       "T7 in Production since 2026-10-28; T1 (2026-10-24 to 2026-10-28), T5 (2026-10-28 to 2026-11-02) and T4 (2026-11-04 to 2026-11-08) back in the Sandbox" in sec), (True, True))
+       "T1 (2026-10-24 to 2026-10-28), T5 (2026-10-28 to 2026-11-02), T4 (2026-11-04 to 2026-11-08) and T7 (2026-10-28 to 2026-11-28) back in the Sandbox" in sec), (True, True))
 check("no guarded public phrase in the leads or the section",
       sandbox_audit.COPY_RE.findall(" ".join(l["headline"] + " " + l["id"] for l in f["leads"].values()) + sec), [])
 

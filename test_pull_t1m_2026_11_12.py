@@ -15,9 +15,9 @@ def check(name, ok):
         fails.append(name)
 
 
-check("T1-M is not a Production pair; T1-H and T7 still are", sorted(TRP.PAIRS) == ["T1H", "T7"])
+check("T1-M is not a Production pair; T1-H still is (T7 went back 2026-11-28)", sorted(TRP.PAIRS) == ["T1H"])
 check("no pair for st_t1m is published", not any(k.startswith("st_t1m|") for k in TRP.pairs()))
-check("the other T-family pairs are unchanged", {"st_t1h|soccer_team2", "st_t7|soccer_team3"} <= set(TRP.pairs()))
+check("the other T-family pairs are unchanged", {"st_t1h|soccer_team2"} <= set(TRP.pairs()) and "st_t7|soccer_team3" not in TRP.pairs())
 check("the pull is dated", TRP.T1M_PULLED == ("2026-11-08", "2026-11-12"))
 check("T1-M is still a logged paper rule", "T1M" in TR.SIBLINGS and "T1M" in TR.LANES)
 live, _gone, _q = L.team_rows({"rules": {"T1M": {"picks": []}, "T1H": {"picks": []}}})
