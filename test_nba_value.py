@@ -521,7 +521,7 @@ empty_html = VB.section(V.empty(), T.empty())
 check("an empty ledger renders", "No tracked game yet" in empty_html and "No entries yet" in empty_html, True)
 import nba_pace_build
 page = nba_pace_build.build(json.load(open(nba_pace_build.SRC)), now=TIP)
-check("the NBA page keeps the ladder tracker, folded in Research, and its nav", all(x in page for x in ('id="ladder"', 'href="#research"')), True)
+check("the NBA page keeps the ladder tracker, folded in the Observation group, and its nav", all(x in page for x in ('id="ladder"', 'href="#observation"')), True)
 import re
 ret_i = page.index('<section id="retired">')
 ret_part = page[ret_i:page.index("</section>", ret_i)]

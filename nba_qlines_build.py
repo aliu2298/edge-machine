@@ -208,6 +208,7 @@ def section_html(state, games, sec):
 
 
 def section(state=None, games_doc=None, now=None):
+    """One clean block (2026-11-28): the header, one line a version and the category table are open; the bets list, the team cushions and the rule details are collapsed."""
     state = state if state is not None else Q.load()
     games = (games_doc if games_doc is not None else Q.load_games())["games"]
     last, settled = last_live_read(state), state.get("last_settle")
@@ -218,10 +219,15 @@ def section(state=None, games_doc=None, now=None):
     backfilled = f" ({nb} backfilled)" if nb else ""
     entries = sum(len(_picks(state, Q.lane(sec, d))) for sec in Q.SECTIONS for d in Q.DIRS)
     through = max((g["day"] for g in games), default=None) or "not yet"
+    n_live = sum(1 for sec in Q.SECTIONS for d in Q.DIRS for p in _picks(state, Q.lane(sec, d)) if not p.get("backfilled"))
+    rules = (f'<p class="sm">Paper only, on Kalshi\'s game-total lines for each quarter and half. A team qualifies on a line when its season hit rate on games before tonight is {Q.THRESHOLD * 100:.0f}% or better over {Q.MIN_GAMES}+ games; a game with a qualifying team is one entry. Over: the YES ask. Under: the NO price. The ask is read 15 to 40 minutes before the tip (spread 5c or less), held to settlement. If the line itself is not listed, the nearest rung 1 to 3 points harder is used. Each lane has a blind control: the same line bet in every game that night. v2 uses the same gate and read: v2 cushion bets the hardest rung the team still clears at the club rate over 10+ games; v2 value bets the rung with the biggest hit rate minus cost, 5 points or more. Read at {Q.REVIEW_AT[0]} settled, then {Q.REVIEW_AT[1]}, against the control.</p>'
+             f'{overall_line(state)}{backfill_note(state)}')
     return f"""<section id="qlines" class="sp-section">
 <div class="sp-section-head"><h2>Club 90 · quarter &amp; half lines</h2><span class="sm mut">paper · {entries} entr{"y" if entries == 1 else "ies"}{backfilled} · tracker through {esc(through)}</span></div>
-<p class="sm">Paper only, on Kalshi's game-total lines for each quarter and half. A team qualifies on a line when its season hit rate on games before tonight is {Q.THRESHOLD * 100:.0f}% or better over {Q.MIN_GAMES}+ games; a game with a qualifying team is one entry. Over: the YES ask. Under: the NO price. The ask is read 15 to 40 minutes before the tip (spread 5c or less), held to settlement. If the line itself is not listed, the nearest rung 1 to 3 points harder is used. Each lane has a blind control: the same line bet in every game that night. Read at {Q.REVIEW_AT[0]} settled, then {Q.REVIEW_AT[1]}, against the control.</p>
-{overall_line(state)}{backfill_note(state)}{P.version_lines(groups_for(state), Q.cost)}{cats}{bets_html(state)}{sections}
+{P.version_lines(groups_for(state), Q.cost)}{cats}
+<details class="fold nba-qline" id="qlines-bets"><summary><h3>Bets</h3><span class="sm mut">{n_live} live{f" · {nb} backfilled" if nb else ""} · newest first, with the actual and cleared by</span></summary>{bets_html(state)}</details>
+{sections}
+<details class="fold nba-qline" id="qlines-rules"><summary><h3>Rule details</h3><span class="sm mut">how a team qualifies, the rung, the read, v2</span></summary>{rules}</details>
 <p class="sm mut">Last live read {esc(fmt.when(last) if last else "none yet")} · Last settle {esc(fmt.when(settled) if settled else "none yet")}{err}. Registered {esc(Q.REGISTERED)}.</p>
 </section>"""
 

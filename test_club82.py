@@ -161,7 +161,7 @@ check("status text reads n of 10, then 30", (C.status_text(2), C.status_text(10)
 # ---- the page
 print("\npage")
 html = B.section(st8, fixtures)
-check("one collapsed fold, two lanes", (html.count('id="club82-fold"'), bool(re.search(r"<details[^>]*\bopen\b", html)), html.count('class="club82-teams"')), (1, False, 1))
+check("one clean block: bets, a fold a lane and the rule details, all collapsed", (html.count('class="fold nba-qline"'), bool(re.search(r"<details[^>]*\bopen\b", html)), html.count('class="club82-teams"')), (4, False, 1))
 check("header: entries and the tracker through date", ("1 entry · tracker through" in html), True)
 check("each lane: teams at 82%+ now, the 75-81% watch fold, recent picks", all(x in html for x in ("Teams at 82%+ now", "Watch · 75-81%", "Bets · newest first", "Team cushions", "Skipped reads")), True)
 check("the cells are named for their columns (the sport page's own label pass runs before the block goes in)", all(f'data-l="{c}"' in html for c in ("Category", "v1", "v2 cushion", "v2 value", "control", "Hits/games")), True)

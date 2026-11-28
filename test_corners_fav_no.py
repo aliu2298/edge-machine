@@ -182,8 +182,9 @@ import soccer_build as SBLD
 html = SBLD.build()
 rules = html[html.find('<section id="rules"'):html.find('<section id="events"')]
 names = re.findall(r'data-source="([^"]+)"', rules)
-i = names.index("corners_total_under")
-check("Corners total under, then this lane", names[i:i + 2], ["corners_total_under", "corners_fav_no"])
+# 2026-11-28: the rules are grouped (in Production, being read, too early) and a retired rule leaves for the Retired block, so "right under Corners total under" no longer holds;
+# the lane is one row, listed once, in the group its evidence puts it in.
+check("the maker-bid lane is one row on the Soccer page, listed once", names.count("corners_fav_no"), 1)
 check("one row", names.count("corners_fav_no"), 1)
 check("not listed among the idle lanes", "Corners total · favourite-side NO (v2)" in html[html.find('<section id="method"'):], False)
 r = CB.row(d, [], st)

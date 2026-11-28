@@ -58,8 +58,8 @@ if os.path.exists(nba_pace_build.SRC):
     pages["nba"] = nba_pace_build.build(json.load(open(nba_pace_build.SRC)))
 for page, html in pages.items():
     first = re.search(r'<(?:section|details)[^>]*id="([^"]+)"', html[html.find("<main"):])
-    check(f"{page}: the cheap-side section is the first section of the page (the NBA page opens on its Rules, 2026-11-05)",
-          first and first.group(1), "rules" if page == "nba" or not CB.has_live(page) else "cheap-side")
+    check(f"{page}: the cheap-side section is the first section of the page (the NBA page opens on its Rules index, 2026-11-28)",
+          first and first.group(1), "rules" if (page == "nba" or not CB.has_live(page)) else "cheap-side")
     for lane in CB.HOMES[page]:
         L = next(x for x in chaos_lanes.LANES if x["id"] == lane)
         if L.get("retired"):
@@ -121,11 +121,13 @@ check("nba_tt_cheap_tp30 retired 2026-10-27 with its record", (tt["retired"]["on
 check("the NBA page folds nba_ml_dog_tp50 (retired 2026-11-01) and nba_tt_cheap_tp30 into Retired, no baseline block",
       (folded(pages["nba"], '<li data-lane="nba_ml_dog_tp50"'), folded(pages["nba"], '<li data-lane="nba_tt_cheap_tp30"'),
        'id="baseline-nba_ml_dog_tp50"' in pages["nba"]), (True, True, False))
-rules = pages["nba"][pages["nba"].find('<section id="rules"'):pages["nba"].find('<section id="research"')]
+rules = pages["nba"][pages["nba"].find('<section id="rules"'):pages["nba"].find('<section id="observation"')]
 _ids = re.findall(r'<details class="sp-rule[^"]*" id="([^"]+)"', rules)
-check("NBA: the Rules table lists no Production lane since 2026-11-28 (both win margin lanes went back to the Sandbox): the six paper lanes, each its own row "
-      "(rows are ranked by sample size, so their order moves with the data)",
-      sorted(_ids), ["wm-no", "wm-no-75-row", "wm-no-v5-row", "wm-yes", "wm-yes-v3-paper-row", "wm-yes-v5-row"])
+_ret = pages["nba"][pages["nba"].find('<section id="retired"'):pages["nba"].find('<section id="method"')]
+_cmp = ["wm-no-75-row", "wm-no-v5-row", "wm-yes-v3-paper-row", "wm-yes-v5-row"]
+check("NBA: the Rules table lists no Production lane since 2026-11-28 (both win margin lanes went back to the Sandbox) and its rows are #wm-yes and #wm-no; the four paper comparison rows "
+      "(version 3, 75%, version 5) are in the Retired block, each its own row (rows are ranked by sample size, so their order moves with the data)",
+      (sorted(i for i in _ids if i not in _cmp), sorted(re.findall(r'<details class="sp-rule[^"]*" id="([^"]+)"', _ret)), [i for i in _ids if i in _cmp]), (["wm-no", "wm-yes"], _cmp, []))
 
 print("\nblind lanes demoted to baselines (2026-11-01, Olu: a lane needs a team or matchup filter)")
 cfg = next(x for x in chaos_lanes.LANES if x["id"] == "cfb_dog_tp50")

@@ -53,14 +53,15 @@ def version_lines(groups, cost):
     return out
 
 
-def category_table(cats, cost):
-    """cats: [(label, {version key: [picks]})]. Rows = category, columns = version."""
+def category_table(cats, cost, read=True):
+    """cats: [(label, {version key: [picks]})]. Rows = category, columns = version, then the v1 read status (n of 10, then 30)."""
     rows = ""
     for label, groups in cats:
         cells = "".join(f'<td class="num">{esc(cell_text(stats(groups.get(k) or [], cost)))}</td>' for k, _ in VERSIONS)
-        rows += f'<tr><td><b>{esc(label)}</b></td>{cells}</tr>'
+        status = f'<td>{esc(read_text(stats(groups.get("v1") or [], cost)["n"]))}</td>' if read else ""
+        rows += f'<tr><td><b>{esc(label)}</b></td>{cells}{status}</tr>'
     head = "".join(f'<th class="num">{esc(l)}</th>' for _, l in VERSIONS)
-    return f'<div class="tbl"><table class="club-cats"><tr><th>Category</th>{head}</tr>{rows}</table></div>'
+    return f'<div class="tbl"><table class="club-cats"><tr><th>Category</th>{head}{"<th>Read</th>" if read else ""}</tr>{rows}</table></div>'
 
 
 def bet_row(p, name_game, bet_text, ret_of):

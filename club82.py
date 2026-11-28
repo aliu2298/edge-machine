@@ -267,7 +267,7 @@ def v2_entries(state, f, ev, kind, team, qual_sides, values, now, seen):
 def fill_actuals(state, fixtures):
     """The v2 rows' actual (match total goals, or the team's goals) and 'cleared by' (positive is a win), from the played games."""
     res = {(f["kickoff"], f"{f['home']} v {f['away']}"): f for f in fixtures if f.get("played") and f.get("home_goals") is not None}
-    for ln in V2_LANES:
+    for ln in ("club82_u35", "club82_tt15") + V2_LANES:
         for p in state["rules"].get(ln, {}).get("picks", []):
             if p.get("actual") is not None or p.get("status") not in ("won", "lost"):
                 continue
@@ -276,7 +276,8 @@ def fill_actuals(state, fixtures):
                 continue
             act = (f["home_goals"] + f["away_goals"]) if p["kind"] == "u35" else f[f"{p['team_side']}_goals"]
             p["actual"] = act
-            p["cleared"] = round((p["rung"] - act) if p["kind"] == "u35" else (act - p["rung"]), 1)
+            rung = p.get("rung", p["line"])                      # a v1 row bet its line
+            p["cleared"] = round((rung - act) if p["kind"] == "u35" else (act - rung), 1)
 
 
 def read_game(state, f, events, rows_by_kind, now, seen, values_by_kind=None):

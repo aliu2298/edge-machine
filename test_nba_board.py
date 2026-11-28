@@ -447,9 +447,9 @@ ok(nba_tab is not None and 'aria-current="page"' in nba_tab.group(0)
    and main_nav.count('aria-current="page"') == 1 and HTML.count('<nav class="main"') == 1,
    "only the NBA pill is current")
 ok('<script src="./sports.js"></script>' in HTML, "the NBA page still loads sports.js")
-ok('<nav class="toc" aria-label="On this page"><a href="#rules">Rules</a><a href="#spotter">Spotter</a><a href="#qlines">Club 90</a><a href="#research">Research</a><a href="#games">Games</a><a href="#retired">Retired</a><a href="#method">Method</a></nav>' in HTML
+ok('<nav class="toc" aria-label="On this page"><a href="#rules">Rules</a><a href="#qlines">Club 90</a><a href="#observation">Observation</a><a href="#retired">Retired</a><a href="#method">Method</a></nav>' in HTML
    and "nba-local-nav" not in HTML,
-   "the Rules / Spotter / Club 90 / Research / Games / Retired / Method jump pills are the shared sub-nav, not a local pill bar (2026-11-05)")
+   "the Rules / Club 90 / Observation / Retired / Method jump pills are the shared sub-nav, not a local pill bar (2026-11-05)")
 head = HTML.split('<div class="tiles', 1)[0]
 games = HTML[HTML.find('<section id="games"'):HTML.find('<section id="matchups">')]
 ok("<h1>NBA</h1>" in head and '<p class="eyebrow">Rules under test</p>' in head
@@ -546,6 +546,9 @@ STATE = r"""
 """
 
 
+OPEN_OBS = "document.querySelectorAll('#observation > details, #obs-games').forEach(d => { d.open = true; })"     # the games sit in the collapsed Observation group (2026-11-28)
+
+
 def browser_checks():
     print("\nbrowser")
     from require_browser import require_browser
@@ -565,6 +568,7 @@ def browser_checks():
             page = browser.new_page(viewport={"width": 1280, "height": 800})
             page.goto(base, wait_until="load")
             page.wait_for_timeout(40)
+            page.evaluate(OPEN_OBS)
             wide = page.evaluate(STATE)
             ok(not wide["detailShown"] and wide["expanded"] == "false",
                "desktop starts with every detail row closed")
@@ -597,6 +601,7 @@ def browser_checks():
             page.set_viewport_size({"width": 390, "height": 800})
             page.reload(wait_until="load")
             page.wait_for_timeout(40)
+            page.evaluate(OPEN_OBS)
             narrow = page.evaluate(STATE)
             ok(narrow["tableDisplay"] == "block" and not narrow["detailShown"] and not narrow["overflow"],
                f"at 390px the table is the phone cards, the detail stays hidden, and nothing scrolls sideways "

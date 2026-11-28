@@ -362,7 +362,7 @@ check("it says nothing is bought during the event, and no in-play entry rules re
 check("tables are header-row tables (the Sandbox labels them for a phone)", ("<thead>" not in html, "<tr><th>Entry · exit</th>" in html), (True, True))
 check("public copy passes the guard", sandbox_audit.COPY_RE.search(html), None)
 import sandbox_build as SB
-check("the Sandbox page carries the section and its nav link", ("chaos" in SB.chaos_html(), '("chaos", "Chaos")' in open("sandbox_build.py").read()), (True, True))
+check("the Sandbox page carries the Chaos line and its nav link (the Paper lanes section, 2026-11-28)", ('id="chaos"' in SB.chaos_html(), '("paper-lanes", "Paper lanes")' in open("sandbox_build.py").read()), (True, True))
 
 print("\nlane windows: a nightly replay read")
 at = lambda h, m: dt.datetime(2026, 10, 25, h, m, tzinfo=UTC)
