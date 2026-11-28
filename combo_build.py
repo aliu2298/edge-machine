@@ -1,8 +1,12 @@
-"""combo.html (2026-11-21, Olu: "convert the leadership page to combo"): the paper crypto No + S&P No combo, one a trading day.
+"""combo.html (2026-11-21, redesigned 2026-11-28): the combo lines on one scoreboard, so one glance says what makes money and what does not.
 
-Reads data/combo_ledger.json (combo_lane.py) and the two lanes' own single records. Percentages only. No inline style or SVG;
-header-row tables, labelled for the phone cards by sandbox_build.label_cells.
+Top: one table, one row per line (the paper crypto No + S&P No combo, its two legs as singles, the hand picks and the hand picks by
+market), profitable first, each with its settled count against the read point, won-lost, return after fees, the same legs as singles and the
+site's verdict ladder. Below it: one closed section per line (day by day, each leg with its price and result, and why a day had no combo).
+At the bottom: one closed Rules fold. Percentages only. No inline style or SVG; header-row tables, labelled for the phone cards by
+sandbox_build.label_cells.
 """
+import collections
 import datetime as dt
 import html as _h
 import os
@@ -11,11 +15,13 @@ import combo_lane as CL
 import hand_picks as HP
 import daily_track as D
 import site_chrome as C
+import sport_page as SP
 
 KEY = "combo"
 TITLE = "Edge Machine · Combo"
-DESCRIPTION = ("One paper two-leg combo a trading day, crypto No with S&P No, both read at the same minute, against the same two legs as singles.")
-SECTIONS = (("today", "Today"), ("record", "Record"), ("days", "Days"), ("hand", "Hand picks"), ("prereg", "Pre-registration"))
+DESCRIPTION = ("What makes money and what does not across the combo lines: the paper crypto No with S&P No combo, its legs as singles, "
+               "and the hand picks, with the site's verdict on each.")
+SECTIONS = (("board", "Scoreboard"), ("lines", "Lines"), ("rules", "Rules"))
 PREREG_DOC = "docs/prereg_combo_crypto_sp_2026-11-21.md"
 TEXT = ("Crypto NO with S&P NO, one two-leg paper combo a trading day. Both legs are chosen at the minute the crypto NO lane logs its pick: "
         "the crypto pick, and the cheapest S&P 16:00 ET rung with a NO ask of 90c to 98c, a spread of 3c or less and 25 or more contracts at "
@@ -26,6 +32,13 @@ RULE = ("Keep only if the return is above zero and the break-even markup is abov
         "lane's own singles go under zero.")
 NOTE = ("A combo leg is bought at the ask, at one minute. A lane that rests a bid or sells to a target cannot be a leg, because the combo "
         "has no resting order and cannot be sold early.")
+HAND_RULES = ("Hand picks are two-leg combos placed by hand in NBA 1Q totals, 1H totals and player PRA, kept while the rule behind them is worked out. "
+              "Each is settled leg by leg from the market results; a combo lands only if every leg wins, and a void leg counts at its settled value. "
+              "Its return is the settled value over the price paid plus the fee. A pick that returned more than it cost counts as won, even at part "
+              "value. Context picks (a three-leg combo, singles) are listed and never counted. Prices are as placed.")
+LADDER = ("The verdict is the site's ladder: Too early under 10 settled, Collecting n/30 from 10, then Working, No edge or Proven at 30 settled. "
+          "The return is after fees; the same legs as singles is each leg bought alone at its ask, with the taker fee.")
+READ = CL.READ_AT
 
 
 def esc(x):
@@ -33,7 +46,7 @@ def esc(x):
 
 
 def pct(v, sign=True):
-    return "—" if v is None else f"{v * 100:+.1f}%" if sign else f"{v * 100:.1f}%"
+    return "—" if v is None else f"{v * 100:+.1f}%".replace("-", "−") if sign else f"{v * 100:.1f}%"
 
 
 def cents(v):
@@ -45,141 +58,256 @@ def when(iso):
     return t.astimezone(D.ET).strftime("%H:%M ET") if t else "—"
 
 
-def leg_text(r):
-    c, s = r["crypto"], r["sp"]
-    return (f"{esc(c.get('label') or c['ticker'])} No at {cents(c['ask'])} · S&amp;P {esc(s.get('title') or s['ticker'])} No at {cents(s['ask'])}")
+def ret_html(v):
+    """A return as signed text with a direction mark: never colour alone."""
+    if v is None:
+        return '<span class="mut">—</span>'
+    shown = pct(v)
+    if shown.lstrip("+−").strip("%") in ("0.0",):
+        return f'<span class="mut">{shown}</span>'
+    return f'<span class="pos">▲ {shown}</span>' if v > 0 else f'<span class="neg">▼ {shown}</span>'
 
 
-def today_section(state, now):
-    today = now.astimezone(D.ET).date().isoformat()
-    r = next((x for x in state["days"] if x["day"] == today), None)
-    if r is None:
-        what = ("<p>No combo yet today. Both legs are read in one minute, about 13:35 ET on a weekday, right after the crypto No lane logs its pick."
-                if now.astimezone(D.ET).weekday() < 5 else "<p>No combo at weekends: the S&amp;P does not trade.")
-        return f'<section id="today"><h2>Today</h2>{what}</p></section>'
-    if r["status"] == "no_combo":
-        return f'<section id="today"><h2>Today</h2><p><b>No combo.</b> {esc(r["reason"])}.</p></section>'
-    return ('<section id="today"><h2>Today</h2>'
-            f'<p><b>{leg_text(r)}</b></p>'
-            f'<p class="sm">Read at {esc(when(r["read_at"]))} (asks {cents(r["crypto"]["ask"])} and {cents(r["sp"]["ask"])}, so the price can be re-worked). Combo price {cents(r["price"])} plus the fee, {cents(r["cost"])} in all, pays 100c '
-            f'only if both legs win ({r["payout"] / r["cost"]:.2f}x). The two legs as singles would cost {cents(r["singles"]["crypto"])} and '
-            f'{cents(r["singles"]["sp"])}. Status: {esc(r["status"])}.</p></section>')
+def stat_a(rois, n=None):
+    """The grading dict sandbox_build.verdict() reads, from a list of returns."""
+    k = len(rois)
+    m = sum(rois) / k if k else 0.0
+    return dict(n=k if n is None else n, z=HP.z_of(rois), roi_fee=m)
 
 
-def record_section(state):
+# ------------------------------------------------------------------ the lines
+def combo_line(state):
+    done = [r for r in state["days"] if r["status"] in ("won", "lost", "no_result")]
+    rois = [r["roi"] for r in done]
     rec = CL.record(state)
-    rows = [
-        ("Settled combos", f'{rec["n"]} of {CL.READ_AT} for the read'),
-        ("Landed", f'{rec["landed"]} of {rec["n"]}' if rec["n"] else "—"),
-        ("Pays when it lands", f'{rec["pays"]:.2f}x' if rec["pays"] else "—"),
-        ("Return a combo", pct(rec["mean_roi"])),
-        ("The same two legs as singles", pct(rec["single_both"])),
-        ("— crypto leg alone", pct(rec["single_crypto"])),
-        ("— S&amp;P leg alone", pct(rec["single_sp"])),
-        ("Break-even markup", f'{rec["break_even"]:.2f}' if rec["break_even"] else "—"),
-        ("Longest losing run", str(rec["run"])),
-        ("Open combos", str(rec["open"])),
-        ("Days with no combo", str(rec["no_combo"])),
-        ("Read", esc(CL.verdict(rec, [roi for _k, _n, _w, roi in own_rows()]))),
-    ]
-    body = "".join(f"<tr><td>{k}</td><td>{v}</td></tr>" for k, v in rows)
-    own = own_singles()
-    return ('<section id="record"><h2>Record</h2>'
-            '<p class="sm">The record starts at zero on the first combo day; the 19 days of research do not count. Return is after the taker fee.</p>'
-            f'<div class="tbl"><table><thead><tr><th>Line</th><th>Value</th></tr></thead><tbody>{body}</tbody></table></div>'
-            f'<h3>Each lane\'s own single record</h3>{own}</section>')
+    return dict(key="combo", name="Crypto No + S&P No paper combo", n=len(done), floor=READ, won=sum(r > 0 for r in rois), lost=sum(r <= 0 for r in rois),
+                ret=rec["mean_roi"], singles=rec["single_both"], a=stat_a(rois))
 
 
-def own_rows():
-    """[(lane, settled, won, return)] for the two lanes' own ledgers (all days), for comparison with the combo's legs."""
-    out = []
+def crypto_quotes():
     try:
         import sandbox_track as T
-        qs = [q for q in (T.load().get("quotes") or []) if q.get("source") == CL.CRYPTO_LANE and q.get("bet") and q.get("status") in ("won", "lost")]
-        n = len(qs)
-        out.append(("Crypto No 70-80c", n, sum(q["status"] == "won" for q in qs), (sum(q["pnl"] for q in qs) / (n * T.STAKE)) if n else None))
+        return [q for q in (T.load().get("quotes") or []) if q.get("source") == CL.CRYPTO_LANE and q.get("bet") and q.get("status") in ("won", "lost")], T
     except Exception:                                           # noqa: BLE001
-        out.append(("Crypto No 70-80c", 0, 0, None))
+        return [], None
+
+
+def crypto_line():
+    qs, T = crypto_quotes()
+    try:
+        a = T.assess(T.load(), CL.CRYPTO_LANE)
+        return dict(key="crypto", name="Crypto No single", n=a["n"], floor=READ, won=a["won"], lost=a["n"] - a["won"], ret=a["roi_fee"], singles=None,
+                    a=dict(n=a["n"], z=a["z"], roi_fee=a["roi_fee"] or 0.0), unit="market-days")
+    except Exception:                                           # noqa: BLE001
+        return dict(key="crypto", name="Crypto No single", n=0, floor=READ, won=0, lost=0, ret=None, singles=None, a=dict(n=0, z=0.0, roi_fee=0.0))
+
+
+def sp_rows():
     try:
         import finance_nc as FN
-        r = FN.record(FN.load().get("picks") or [])
-        out.append(("S&amp;P No 90-98c", r["n_bets"], r["won"], r["roi_fee"]))
+        return [r for r in (FN.load().get("picks") or []) if r.get("status") in ("won", "lost", "settled")]
     except Exception:                                           # noqa: BLE001
-        out.append(("S&amp;P No 90-98c", 0, 0, None))
+        return []
+
+
+def sp_line():
+    rows = sp_rows()
+    rois = [r.get("profit", 0) / 100 for r in rows]
+    n = len(rows)
+    return dict(key="sp", name="S&amp;P No single", n=n, floor=READ, won=sum(r["status"] == "won" for r in rows), lost=sum(r["status"] != "won" for r in rows),
+                ret=(sum(rois) / n) if n else None, singles=None, a=stat_a(rois), unit="market-days")
+
+
+def hand_lines(picks_state):
+    counted = [p for p in picks_state["picks"] if HP.is_counted(p)]
+    out = [dict(HP.line_stats(counted), key="hand", name="Hand picks, all counted", floor=READ)]
+    groups = (("hand_1q", "Hand picks · 1Q totals", "1Q"), ("hand_1h", "Hand picks · 1H totals", "1H"), ("hand_pra", "Hand picks · player PRA", "PRA"))
+    for key, name, mk in groups:
+        ps = [p for p in counted if {HP.market_of(l) for l in p["legs"]} == {mk}]
+        out.append(dict(HP.line_stats(ps), key=key, name=name, floor=READ, picks=ps))
+    mixed = [p for p in counted if len({HP.market_of(l) for l in p["legs"]}) > 1]
+    if mixed:
+        out.append(dict(HP.line_stats(mixed), key="hand_mixed", name="Hand picks · mixed markets", floor=READ, picks=mixed))
     return out
 
 
-def own_singles():
-    out = own_rows()
-    body = "".join(f"<tr><td>{k}</td><td class=\"num\">{n}</td><td class=\"num\">{w}</td><td class=\"num\">{pct(roi)}</td></tr>" for k, n, w, roi in out)
-    return f'<div class="tbl"><table><thead><tr><th>Lane</th><th>Settled</th><th>Won</th><th>Return</th></tr></thead><tbody>{body}</tbody></table></div>'
+def all_lines(state, picks_state):
+    return [combo_line(state), crypto_line(), sp_line()] + hand_lines(picks_state)
 
 
-def days_section(state):
+def sort_lines(lines):
+    """Profitable first, then losing, then lines with nothing settled. Inside each group a line with a readable record (10 or more settled)
+    goes above a too-early one, then the best return."""
+    def k(x):
+        r = x["ret"]
+        if r is None or not x["n"]:
+            return (2, 1, 0)
+        return (0 if r > 0 else 1, 0 if x["n"] >= SP.TOO_EARLY_N else 1, -r)
+    return sorted(lines, key=k)
+
+
+def verdict_html(x):
+    import sandbox_build as B
+    row = dict(v=B.verdict(x["a"]), a=x["a"])
+    return SP.verdict_badge(row, x["floor"])
+
+
+def settled_cell(x):
+    return f'<td class="num">{x["n"]} of {x["floor"]}</td>' if x["n"] < x["floor"] else f'<td class="num">{x["n"]}, past the read point</td>'
+
+
+def scoreboard(lines):
     rows = []
-    for r in sorted(state["days"], key=lambda r: r["day"], reverse=True):
-        if r["status"] == "no_combo":
-            rows.append(f'<tr><td>{esc(r["day"])}</td><td colspan="5">No combo: {esc(r["reason"])}</td></tr>')
-            continue
-        res = "—" if r["status"] == "open" else {"won": "Landed", "lost": "Missed"}.get(r["status"], "Part value")
-        rows.append(f'<tr><td>{esc(r["day"])}</td><td>{leg_text(r)}</td><td>{esc(when(r["read_at"]))}</td>'
-                    f'<td class="num">{cents(r["cost"])}{(" (real quote " + cents(r["real_quote"]) + ")") if r.get("real_quote") else ""}</td><td>{res}</td>'
-                    f'<td class="num">{pct(r.get("roi"))}</td></tr>')
-    table = ('<div class="tbl"><table><thead><tr><th>Day</th><th>Legs</th><th>Priced at</th><th>Cost</th><th>Result</th><th>Return</th></tr></thead>'
-             f'<tbody>{"".join(rows)}</tbody></table></div>') if rows else "<p>No days yet.</p>"
-    return f'<section id="days"><h2>Days</h2>{table}</section>'
+    for x in sort_lines(lines):
+        wl = f'{x["won"]}–{x["lost"]}' if x["n"] else "—"
+        rows.append(f'<tr><td><b>{x["name"] if x["key"] == "sp" else esc(x["name"])}</b></td>'
+                    f'{settled_cell(x)}<td class="num">{wl}</td><td class="num">{ret_html(x["ret"])}</td>'
+                    f'<td class="num">{ret_html(x["singles"])}</td><td>{verdict_html(x)}</td></tr>')
+    table = ('<div class="tbl"><table><tr><th>Line</th><th>Settled, read at</th><th>Won–lost</th><th>Return after fees</th>'
+             f'<th>Same legs as singles</th><th>Verdict</th></tr>{"".join(rows)}</table></div>')
+    return ('<section id="board"><h1>Combo</h1>'
+            '<p class="lede">Which lines make money and which do not. Profitable first, losing next.</p>'
+            f'{table}<p class="sm mut">{esc(LADDER)}</p></section>')
 
 
-def hand_section(picks_state=None):
-    """Hand picks · learning log: counted picks make the record, context picks are listed and not counted. Percentages and multiples only."""
-    st = picks_state if picks_state is not None else HP.load()
-    rec = HP.record(st)
-    lines = [
-        ("Picks so far", f'{rec["n"]} of {rec["target"]}'),
-        ("Landed / lost / open", f'{rec["landed"]} / {rec["lost"]} / {rec["open"]}'),
-        ("Land rate", pct(rec["land_rate"], sign=False)),
-        ("Average payout multiple", f'{rec["avg_multiple"]:.2f}x' if rec["avg_multiple"] else "—"),
-        ("Return per pick", pct(rec["return"])),
-    ]
-    head = "".join(f"<tr><td>{k}</td><td>{v}</td></tr>" for k, v in lines)
-    msplit = "".join(f'<tr><td>{esc(m["name"])}</td><td class="num">{m["legs"]}</td><td class="num">{m["won"]}</td><td class="num">{m["lost"]}</td>'
-                     f'<td class="num">{m["open"]}</td><td class="num">{pct(m["rate"], sign=False)}</td></tr>' for m in rec["by_market"].values())
-    split_table = ('<h3>By market, leg by leg</h3><div class="tbl"><table><thead><tr><th>Market</th><th>Legs</th><th>Won</th><th>Lost</th><th>Open</th>'
-                   f'<th>Leg hit rate</th></tr></thead><tbody>{msplit}</tbody></table></div>')
-    rows = []
-    for p in sorted(st["picks"], key=lambda p: p.get("placed_at") or "", reverse=True):
-        legs = "<br>".join(
-            f'{esc(l.get("label") or l["ticker"])} · {esc(str(l.get("side", "")).capitalize())} at {cents(l["ask"]) if l.get("ask") is not None else "—"}'
-            f' · {_leg_result(l)}' for l in p.get("legs") or [])
-        res = {"won": "Landed", "lost": "Missed", "no_result": "Part value"}.get(p.get("result"), "Open")
-        mult = f'{p["payout_multiple"]:.2f}x' if p.get("payout_multiple") is not None else "—"
-        rows.append(f'<tr><td>{esc(str(p.get("placed_at", ""))[:10])}</td><td>{esc(p.get("kind", ""))}</td><td>{legs}</td>'
-                    f'<td class="num">{mult}</td><td>{res}</td><td>{"Counted" if HP.is_counted(p) else "Context, not counted"}</td></tr>')
-    table = ('<div class="tbl"><table><thead><tr><th>Placed</th><th>Kind</th><th>Legs</th><th>Pays</th><th>Result</th><th>Counted</th></tr></thead>'
-             f'<tbody>{"".join(rows)}</tbody></table></div>') if rows else "<p>No hand picks logged yet.</p>"
-    return ('<section id="hand"><h2>Hand picks · learning log</h2>'
-            '<p class="sm">Two-leg combos placed by hand in NBA 1Q totals, 1H totals and player PRA, kept here while the rule behind them is worked out. Settled leg by leg from the market results; a combo '
-            'lands only if every leg wins, and a void leg counts at its settled value. '
-            f'The {rec["context"]} context picks are shown but not counted; the record is the picks marked Counted. Prices are as placed.</p>'
-            f'<div class="tbl"><table><thead><tr><th>Line</th><th>Value</th></tr></thead><tbody>{head}</tbody></table></div>{split_table}{table}</section>')
+# ------------------------------------------------------------------ one section per line
+def fold(fid, name, x, inner):
+    """A closed section: the line's name, then its count and return in the summary."""
+    tail = f' <span class="sm mut">· {x["n"]} settled · {pct(x["ret"])}</span>' if x else ""
+    return f'<details class="sec" id="{esc(fid)}"><summary><h2>{name}</h2>{tail}</summary>{inner}</details>'
 
 
-def _leg_result(leg):
-    v = leg.get("value")
+def table(head, rows):
+    h = "".join(f"<th>{c}</th>" for c in head)
+    return f'<div class="tbl"><table><tr>{h}</tr>{"".join(rows)}</table></div>'
+
+
+def res_word(v):
     return "open" if v is None else "won" if v == 1 else "lost" if v == 0 else f"part value {v:.2f}"
 
 
-def prereg_section():
-    return (f'<section id="prereg"><h2>Pre-registration</h2><p>{esc(TEXT)}</p><p class="sm">{esc(RULE)}</p><p class="sm">{esc(NOTE)}</p>'
-            f'<p class="sm mut">Written before the first entry, in {esc(PREREG_DOC)} in the repository.</p></section>')
+def combo_fold(state, now, x):
+    today = now.astimezone(D.ET).date().isoformat()
+    r0 = next((r for r in state["days"] if r["day"] == today), None)
+    if r0 is None:
+        head = ("<p class=\"sm\">No combo yet today. Both legs are read in one minute, about 13:35 ET on a weekday, right after the crypto No lane logs its pick.</p>"
+                if now.astimezone(D.ET).weekday() < 5 else "<p class=\"sm\">No combo at weekends: the S&amp;P does not trade.</p>")
+    elif r0["status"] == "no_combo":
+        head = f'<p class="sm"><b>Today: no combo.</b> {esc(r0["reason"])}.</p>'
+    else:
+        head = (f'<p class="sm"><b>Today:</b> {esc(r0["crypto"].get("label") or r0["crypto"]["ticker"])} No at {cents(r0["crypto"]["ask"])} with S&amp;P '
+                f'{esc(r0["sp"].get("title") or r0["sp"]["ticker"])} at {cents(r0["sp"]["ask"])}, read at {esc(when(r0["read_at"]))}. Combo price '
+                f'{cents(r0["price"])} plus the fee, {cents(r0["cost"])} in all; status {esc(r0["status"])}.</p>')
+    rows = []
+    for r in sorted((r for r in state["days"] if r["status"] != "no_combo"), key=lambda r: r["day"], reverse=True):
+        c, s = r["crypto"], r["sp"]
+        legs = (f'{esc(c.get("label") or c["ticker"])} · No at {cents(c["ask"])} · {res_word(r.get("value_crypto"))}<br>'
+                f'S&amp;P {esc(s.get("title") or s["ticker"])} · No at {cents(s["ask"])} · {res_word(r.get("value_sp"))}')
+        res = "Open" if r["status"] == "open" else {"won": "Landed", "lost": "Missed"}.get(r["status"], "Part value")
+        rows.append(f'<tr><td>{esc(r["day"])}</td><td>{legs}</td><td class="num">{cents(r["cost"])}</td><td>{res}</td>'
+                    f'<td class="num">{ret_html(r.get("roi"))}</td><td class="num">{ret_html(_single_pair(r))}</td></tr>')
+    body = table(["Day", "Legs, price and result", "Cost", "Result", "Return", "Same legs as singles"], rows) if rows else "<p class=\"sm\">No combo days yet.</p>"
+    return fold("combo_line", esc(x["name"]), x, head + body + no_combo_note(state))
 
 
-def build(state=None, now=None):
+def _single_pair(r):
+    a, b = r.get("roi_crypto"), r.get("roi_sp")
+    return None if a is None or b is None else (a + b) / 2
+
+
+def no_combo_note(state):
+    """Why a day had no combo, once per reason."""
+    by = collections.OrderedDict()
+    for r in sorted((r for r in state["days"] if r["status"] == "no_combo"), key=lambda r: r["day"]):
+        by.setdefault(r["reason"], []).append(r["day"][5:])
+    if not by:
+        return ""
+    lines = "".join(f'<li>{esc(", ".join(days))}: {esc(why)}</li>' for why, days in by.items())
+    return f'<p class="sm mut">Days with no combo ({sum(len(v) for v in by.values())}):</p><ul class="sm">{lines}</ul>'
+
+
+def crypto_fold(x):
+    qs, T = crypto_quotes()
+    days = collections.defaultdict(list)
+    for q in qs:
+        days[q.get("date") or str(q.get("logged", ""))[:10]].append(q)
+    rows = []
+    for day in sorted(days, reverse=True):
+        es = days[day]
+        legs = "<br>".join(f'{esc(q.get("label") or q["market_id"])} · No at {cents(q["price"])} · {q["status"]}' for q in es)
+        rets = [q["pnl"] / T.STAKE for q in es]
+        w = sum(q["status"] == "won" for q in es)
+        rows.append(f'<tr><td>{esc(day)}</td><td>{legs}</td><td class="num">{w}–{len(es) - w}</td><td class="num">{ret_html(sum(rets) / len(rets))}</td></tr>')
+    body = table(["Day", "Legs, price and result", "Won–lost", "Return"], rows) if rows else "<p class=\"sm\">Nothing settled yet.</p>"
+    return fold("crypto_line", esc(x["name"]), x, '<p class="sm">The lane buys the No on crypto price ladders at 70c to 80c. A day with several picks is one row here; the count above is per market-day.</p>' + body)
+
+
+def sp_fold(x):
+    rows = []
+    for r in sorted(sp_rows(), key=lambda r: str(r.get("logged")), reverse=True):
+        rows.append(f'<tr><td>{esc(str(r.get("logged", ""))[:10])}</td><td>{esc(r.get("title") or r["id"])} · No at {cents(r["price"])} · {esc(r["status"])}</td>'
+                    f'<td class="num">{ret_html(r.get("profit", 0) / 100)}</td></tr>')
+    body = table(["Day", "Leg, price and result", "Return"], rows) if rows else "<p class=\"sm\">Nothing settled yet.</p>"
+    return fold("sp_line", x["name"], x, '<p class="sm">One S&amp;P 500 No rung a day, 90c to 98c.</p>' + body)
+
+
+def _stamp(p):
+    t = D.instant(str(p.get("placed_at") or "")) if "T" in str(p.get("placed_at") or "") else D.instant(str(p.get("placed_at") or "") + "T00:00:00Z")
+    return t.timestamp() if t else 0.0
+
+
+def picks_table(picks):
+    rows = []
+    for p in sorted(picks, key=lambda p: (not HP.is_counted(p), -_stamp(p))):
+        legs = "<br>".join(
+            f'{esc(l.get("label") or l["ticker"])} · {esc(str(l.get("side", "")).capitalize())}{(" at " + cents(l["ask"])) if l.get("ask") is not None else ""} · {res_word(l.get("value"))}'
+            for l in p.get("legs") or [])
+        res = {"won": "Landed", "lost": "Missed", "no_result": "Part value"}.get(p.get("result"), "Open")
+        mult = f'{p["payout_multiple"]:.2f}x' if p.get("payout_multiple") is not None else "—"
+        flag = "" if HP.is_counted(p) else " · context, not counted"
+        rows.append(f'<tr><td>{esc(str(p.get("placed_at", ""))[:10])}</td><td>{legs}</td><td class="num">{mult}</td><td>{res}{flag}</td>'
+                    f'<td class="num">{ret_html(HP.pick_return(p))}</td></tr>')
+    return table(["Placed", "Legs, price and result", "Pays", "Result", "Return"], rows) if rows else "<p class=\"sm\">No hand picks logged yet.</p>"
+
+
+def hand_folds(picks_state, lines):
+    by_key = {x["key"]: x for x in lines}
+    counted = [p for p in picks_state["picks"] if HP.is_counted(p)]
+    context = [p for p in picks_state["picks"] if not HP.is_counted(p)]
+    x = by_key["hand"]
+    inner = ('<p class="sm">Every counted two-leg combo, then the context picks (not counted).</p>'
+             + picks_table(counted + context))
+    out = [fold("hand_line", esc(x["name"]), x, inner)]
+    for key in ("hand_1q", "hand_1h", "hand_pra", "hand_mixed"):
+        y = by_key.get(key)
+        if y is None:
+            continue
+        out.append(fold(key + "_line", esc(y["name"]), y, '<p class="sm">Counted combos whose legs are all in this market.</p>' + picks_table(y.get("picks") or [])
+                        if key != "hand_mixed" else '<p class="sm">Counted combos with legs in two markets.</p>' + picks_table(y.get("picks") or [])))
+    return out
+
+
+def rules_fold():
+    inner = (f'<h3>Verdict</h3><p class="sm">{esc(LADDER)}</p>'
+             f'<h3>Paper combo: pre-registration</h3><p class="sm">{esc(TEXT)}</p><p class="sm">{esc(RULE)}</p><p class="sm">{esc(NOTE)}</p>'
+             f'<p class="sm mut">Written before the first entry, in {esc(PREREG_DOC)} in the repository.</p>'
+             f'<h3>Hand picks</h3><p class="sm">{esc(HAND_RULES)}</p>')
+    return fold("rules", "Rules", None, inner)
+
+
+def build(state=None, now=None, picks_state=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     state = state if state is not None else CL.load()
-    body = ('<section id="lede"><h1>Combo</h1><p class="lede">One paper two-leg combo a trading day: the crypto No lane\'s pick with the S&amp;P No rung, '
-            'both read at the same minute. It pays only if both win.</p></section>'
-            + today_section(state, now) + record_section(state) + days_section(state) + hand_section() + prereg_section())
+    picks_state = picks_state if picks_state is not None else HP.load()
+    lines = all_lines(state, picks_state)
+    by = {x["key"]: x for x in lines}
+    order = sort_lines(lines)
+    folds = {"combo": combo_fold(state, now, by["combo"]), "crypto": crypto_fold(by["crypto"]), "sp": sp_fold(by["sp"])}
+    hand = hand_folds(picks_state, lines)
+    for f in hand:
+        folds[f.split('id="', 1)[1].split("_line", 1)[0]] = f
+    sections = "".join(folds[x["key"]] for x in order if x["key"] in folds)
+    body = scoreboard(lines) + f'<section id="lines"><h2 class="grp">Each line, day by day</h2>{sections}</section>' + f'<section>{rules_fold()}</section>'
     html = C.document(TITLE, DESCRIPTION, KEY, SECTIONS, C.stamp(now), body, script_src="./site.js", scripts=("./tables.js",))
     import sandbox_build
     return sandbox_build.label_cells(html)

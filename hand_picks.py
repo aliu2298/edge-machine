@@ -83,10 +83,62 @@ def settle(state, fetch=D.get):
 
 
 def cost_of(p):
+    """What one unit of the pick costs: the quoted price plus its fee. A pick may carry "fee", the fee as a share of its price (0.04 = 4%)."""
     c = p.get("combo_price")
     if c is None and p.get("legs"):
         c = p["legs"][0].get("ask")
-    return c
+    if c is None:
+        return None
+    return c * (1 + (p.get("fee") or 0))
+
+
+def pick_return(p):
+    """A settled pick's return after fees, or None while it is open: its settled value over its cost, less one."""
+    c = cost_of(p)
+    if c is None or p.get("value") is None or p.get("result") in (None, "open"):
+        return None
+    return p["value"] / (p.get("combo_price") if p.get("combo_price") is not None else c) / (1 + (p.get("fee") or 0)) - 1
+
+
+def paid(p):
+    """"won" when the pick returned more than it cost (a part-value combo that paid counts), "lost" when it did not, None while open."""
+    r = pick_return(p)
+    return None if r is None else "won" if r > 0 else "lost"
+
+
+def kalshi_fee(price):
+    return 0.07 * price * (1 - price)
+
+
+def leg_return(leg):
+    """The same leg bought alone at its ask, after the Kalshi taker fee, or None while it is open or has no price."""
+    a, v = leg.get("ask"), leg.get("value")
+    if a is None or v is None:
+        return None
+    return v / (a + kalshi_fee(a)) - 1
+
+
+def z_of(xs):
+    """The mean over its standard error; 0 when there is nothing to divide by."""
+    n = len(xs)
+    if n < 2:
+        return 0.0
+    m = sum(xs) / n
+    sd = (sum((x - m) ** 2 for x in xs) / (n - 1)) ** 0.5
+    return m / (sd / n ** 0.5) if sd else 0.0
+
+
+def line_stats(picks):
+    """One scoreboard line over a set of picks: settled n, won and lost by money, return after fees, the same legs as singles, and the grading dict."""
+    done = [p for p in picks if paid(p) is not None]
+    rois = [pick_return(p) for p in done]
+    legs = [leg_return(l) for p in done for l in p.get("legs") or []]
+    legs = [x for x in legs if x is not None]
+    n = len(done)
+    ret = sum(rois) / n if n else None
+    return dict(n=n, open=sum(paid(p) is None for p in picks), won=sum(paid(p) == "won" for p in done), lost=sum(paid(p) == "lost" for p in done),
+                ret=ret, singles=(sum(legs) / len(legs)) if legs else None, rois=rois,
+                a=dict(n=n, z=z_of(rois), roi_fee=ret or 0.0))
 
 
 def record(state):
@@ -96,6 +148,8 @@ def record(state):
     out = dict(n=len(counted), target=TARGET, landed=sum(p["result"] == "won" for p in done), lost=sum(p["result"] == "lost" for p in done),
                open=sum(p.get("result") in (None, "open") for p in counted), context=sum(not is_counted(p) for p in state["picks"]))
     out["settled"] = len(done)
+    out["won"] = sum(paid(p) == "won" for p in counted)           # by money: a part-value combo that paid counts
+    out["lost_money"] = sum(paid(p) == "lost" for p in counted)
     out["land_rate"] = out["landed"] / len(done) if done else None
     mult = [p["payout_multiple"] for p in counted if p.get("payout_multiple") is not None]
     out["avg_multiple"] = sum(mult) / len(mult) if mult else None
