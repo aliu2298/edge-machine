@@ -3,17 +3,12 @@
   "st_t1h|soccer_team2": [
    0.03,
    0.97
-  ],
-  "st_t7|soccer_team3": [
-   0.03,
-   0.97
   ]
  },
- "board_built_at": "2026-11-28T18:47:12+00:00",
+ "board_built_at": "2026-11-28T19:01:53+00:00",
  "collector_error": null,
  "collector_healthy": {
-  "st_t1h": true,
-  "st_t7": true
+  "st_t1h": true
  },
  "corners_selections": {},
  "first_publish_min": 45,
@@ -54,114 +49,6 @@
    "source": "st_t1h",
    "sport": "soccer_team2",
    "status": "hit"
-  },
-  "2026-11-22|Chicago Fire FC|Charlotte FC|Charlotte FC to score under 2.5 \u00b7 O+D+ v O+D+ \u00b7 team 3+ goals \u00b7 NO": {
-   "away": "Charlotte FC",
-   "bet": {
-    "kind": "team_lte",
-    "n": 2,
-    "team": "Charlotte FC"
-   },
-   "date": "2026-11-22",
-   "edge_at_log": null,
-   "first_seen": "2026-11-22",
-   "headline": "Charlotte FC to score under 2.5",
-   "home": "Chicago Fire FC",
-   "id": "2026-11-22|Chicago Fire FC|Charlotte FC|Charlotte FC to score under 2.5 \u00b7 O+D+ v O+D+ \u00b7 team 3+ goals \u00b7 NO",
-   "kickoff": "2026-11-22T23:30Z",
-   "lane": "production",
-   "league": "MLS",
-   "match": "Chicago Fire FC v Charlotte FC",
-   "pair": "st_t7|soccer_team3",
-   "price_at_log": 0.87,
-   "published_at": "2026-11-23T02:02:09+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "Charlotte FC to score under 2.5",
-    "event": "KXMLSTEAMTOTAL-26NOV22CHICLT",
-    "market": "KXMLSTEAMTOTAL-26NOV22CHICLT-CLT3",
-    "outcome": "Charlotte over 2.5 goals",
-    "outcome_side": "no",
-    "price_at_log": 0.87,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "st_t7:KXMLSTEAMTOTAL-26NOV22CHICLT-CLT3",
-   "source": "st_t7",
-   "sport": "soccer_team3",
-   "status": "hit"
-  },
-  "2026-11-22|Chicago Fire FC|Charlotte FC|Chicago Fire FC to score under 2.5 \u00b7 O+D+ v O+D+ \u00b7 team 3+ goals \u00b7 NO": {
-   "away": "Charlotte FC",
-   "bet": {
-    "kind": "team_lte",
-    "n": 2,
-    "team": "Chicago Fire FC"
-   },
-   "date": "2026-11-22",
-   "edge_at_log": null,
-   "first_seen": "2026-11-22",
-   "headline": "Chicago Fire FC to score under 2.5",
-   "home": "Chicago Fire FC",
-   "id": "2026-11-22|Chicago Fire FC|Charlotte FC|Chicago Fire FC to score under 2.5 \u00b7 O+D+ v O+D+ \u00b7 team 3+ goals \u00b7 NO",
-   "kickoff": "2026-11-22T23:30Z",
-   "lane": "production",
-   "league": "MLS",
-   "match": "Chicago Fire FC v Charlotte FC",
-   "pair": "st_t7|soccer_team3",
-   "price_at_log": 0.62,
-   "published_at": "2026-11-23T02:02:09+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "Chicago Fire FC to score under 2.5",
-    "event": "KXMLSTEAMTOTAL-26NOV22CHICLT",
-    "market": "KXMLSTEAMTOTAL-26NOV22CHICLT-CHI3",
-    "outcome": "Chicago Fire over 2.5 goals",
-    "outcome_side": "no",
-    "price_at_log": 0.62,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "st_t7:KXMLSTEAMTOTAL-26NOV22CHICLT-CHI3",
-   "source": "st_t7",
-   "sport": "soccer_team3",
-   "status": "hit"
-  },
-  "2026-11-22|FC Augsburg|Mainz|FC Augsburg to score under 2.5 \u00b7 O+D+ v O+D+ \u00b7 team 3+ goals \u00b7 NO": {
-   "away": "Mainz",
-   "bet": {
-    "kind": "team_lte",
-    "n": 2,
-    "team": "FC Augsburg"
-   },
-   "date": "2026-11-22",
-   "edge_at_log": null,
-   "first_seen": "2026-11-22",
-   "headline": "FC Augsburg to score under 2.5",
-   "home": "FC Augsburg",
-   "id": "2026-11-22|FC Augsburg|Mainz|FC Augsburg to score under 2.5 \u00b7 O+D+ v O+D+ \u00b7 team 3+ goals \u00b7 NO",
-   "kickoff": "2026-11-22T14:30Z",
-   "lane": "production",
-   "league": "Bundesliga",
-   "match": "FC Augsburg v Mainz",
-   "pair": "st_t7|soccer_team3",
-   "price_at_log": 0.78,
-   "published_at": "2026-11-22T16:31:56+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "FC Augsburg to score under 2.5",
-    "event": "KXBUNDESLIGATEAMTOTAL-26NOV22FCAM05",
-    "market": "KXBUNDESLIGATEAMTOTAL-26NOV22FCAM05-FCA3",
-    "outcome": "Augsburg over 2.5 goals",
-    "outcome_side": "no",
-    "price_at_log": 0.78,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "st_t7:KXBUNDESLIGATEAMTOTAL-26NOV22FCAM05-FCA3",
-   "source": "st_t7",
-   "sport": "soccer_team3",
-   "status": "miss"
   },
   "2026-11-24|Feyenoord Rotterdam|FC Porto|Feyenoord Rotterdam to score 2+ \u00b7 T1 matches \u00b7 home team 2+ goals": {
    "away": "FC Porto",
@@ -342,78 +229,6 @@
    "source": "st_t1h",
    "sport": "soccer_team2",
    "status": "miss"
-  },
-  "2026-11-28|Leeds United|Coventry City|Coventry City to score under 2.5 \u00b7 O+D+ v O+D+ \u00b7 team 3+ goals \u00b7 NO": {
-   "away": "Coventry City",
-   "bet": {
-    "kind": "team_lte",
-    "n": 2,
-    "team": "Coventry City"
-   },
-   "date": "2026-11-28",
-   "edge_at_log": null,
-   "first_seen": "2026-11-28",
-   "headline": "Coventry City to score under 2.5",
-   "home": "Leeds United",
-   "id": "2026-11-28|Leeds United|Coventry City|Coventry City to score under 2.5 \u00b7 O+D+ v O+D+ \u00b7 team 3+ goals \u00b7 NO",
-   "kickoff": "2026-11-28T15:00Z",
-   "lane": "production",
-   "league": "Premier League",
-   "match": "Leeds United v Coventry City",
-   "pair": "st_t7|soccer_team3",
-   "price_at_log": 0.96,
-   "published_at": "2026-11-28T17:17:16+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "Coventry City to score under 2.5",
-    "event": "KXEPLTEAMTOTAL-26NOV28LEECOV",
-    "market": "KXEPLTEAMTOTAL-26NOV28LEECOV-COV3",
-    "outcome": "Coventry over 2.5 goals",
-    "outcome_side": "no",
-    "price_at_log": 0.96,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "st_t7:KXEPLTEAMTOTAL-26NOV28LEECOV-COV3",
-   "source": "st_t7",
-   "sport": "soccer_team3",
-   "status": "hit"
-  },
-  "2026-11-28|Leeds United|Coventry City|Leeds United to score under 2.5 \u00b7 O+D+ v O+D+ \u00b7 team 3+ goals \u00b7 NO": {
-   "away": "Coventry City",
-   "bet": {
-    "kind": "team_lte",
-    "n": 2,
-    "team": "Leeds United"
-   },
-   "date": "2026-11-28",
-   "edge_at_log": null,
-   "first_seen": "2026-11-28",
-   "headline": "Leeds United to score under 2.5",
-   "home": "Leeds United",
-   "id": "2026-11-28|Leeds United|Coventry City|Leeds United to score under 2.5 \u00b7 O+D+ v O+D+ \u00b7 team 3+ goals \u00b7 NO",
-   "kickoff": "2026-11-28T15:00Z",
-   "lane": "production",
-   "league": "Premier League",
-   "match": "Leeds United v Coventry City",
-   "pair": "st_t7|soccer_team3",
-   "price_at_log": 0.69,
-   "published_at": "2026-11-28T17:17:16+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "Leeds United to score under 2.5",
-    "event": "KXEPLTEAMTOTAL-26NOV28LEECOV",
-    "market": "KXEPLTEAMTOTAL-26NOV28LEECOV-LEE3",
-    "outcome": "Leeds United over 2.5 goals",
-    "outcome_side": "no",
-    "price_at_log": 0.69,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "st_t7:KXEPLTEAMTOTAL-26NOV28LEECOV-LEE3",
-   "source": "st_t7",
-   "sport": "soccer_team3",
-   "status": "miss"
   }
  },
  "pairs": {
@@ -441,36 +256,11 @@
     "timed": 0,
     "under_target": 0
    }
-  },
-  "st_t7|soccer_team3": {
-   "by_hand": "2026-10-28",
-   "entered_at": "2026-10-29T00:59:00+00:00",
-   "promoted_at": "2026-10-29T00:59:00+00:00",
-   "ready_at": "2026-10-29T00:59:00+00:00",
-   "route": "moved by hand on 2026-10-28",
-   "routing": {
-    "leads": 5,
-    "problem": null,
-    "routed": 5,
-    "unlisted": 0,
-    "unrouted": 0,
-    "unverified": 0,
-    "why": []
-   },
-   "sandbox_clv": null,
-   "sandbox_n": 11,
-   "sandbox_roi": 0.0307,
-   "sandbox_roi_fee": 0.0307,
-   "timing": {
-    "late": [],
-    "timed": 0,
-    "under_target": 0
-   }
   }
  },
  "publication_withheld": {},
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-11-28T18:47:12+00:00"
+ "updated_at": "2026-11-28T19:01:53+00:00"
 }
