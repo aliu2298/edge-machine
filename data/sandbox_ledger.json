@@ -33,7 +33,7 @@
    "kalshi_venue": 275
   },
   "economics": {
-   "kalshi_venue": 36
+   "kalshi_venue": 30
   },
   "finance": {
    "kalshi_venue": 30
@@ -58,20 +58,20 @@
   },
   "soccer": {
    "ere_draw_home": {
-    "offered": 7,
+    "offered": 6,
     "picked": 2
    },
-   "kalshi_venue": 213,
+   "kalshi_venue": 150,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
   },
   "soccer_btts": {
    "btts_market": {
-    "offered": 51,
-    "picked": 51
+    "offered": 49,
+    "picked": 49
    },
-   "kalshi_venue": 51,
+   "kalshi_venue": 49,
    "liga_btts_even": {
     "offered": 6,
     "picked": 1
@@ -141,14 +141,14 @@
   },
   "soccer_o15": {
    "ere_o15": {
-    "offered": 7,
+    "offered": 6,
     "picked": 0
    },
    "goals_market": {
-    "offered": 51,
-    "picked": 51
+    "offered": 49,
+    "picked": 49
    },
-   "kalshi_venue": 51,
+   "kalshi_venue": 49,
    "liga_u15_dog_24h": {
     "offered": 6,
     "picked": 2
@@ -174,10 +174,10 @@
   },
   "soccer_o25": {
    "goals_market": {
-    "offered": 51,
-    "picked": 51
+    "offered": 49,
+    "picked": 49
    },
-   "kalshi_venue": 51
+   "kalshi_venue": 49
   },
   "soccer_o25_cup": {
    "goals_market": {
@@ -195,10 +195,10 @@
   },
   "soccer_p05": {
    "goals_market": {
-    "offered": 106,
-    "picked": 106
+    "offered": 102,
+    "picked": 102
    },
-   "kalshi_venue": 106,
+   "kalshi_venue": 102,
    "mls_fade_home": {
     "offered": 10,
     "picked": 0
@@ -206,10 +206,10 @@
   },
   "soccer_p05_cup": {
    "goals_market": {
-    "offered": 79,
-    "picked": 79
+    "offered": 81,
+    "picked": 81
    },
-   "kalshi_venue": 79
+   "kalshi_venue": 81
   },
   "soccer_p05_intl": {
    "goals_market": {
@@ -292,10 +292,10 @@
   },
   "soccer_u35": {
    "goals_market": {
-    "offered": 51,
-    "picked": 51
+    "offered": 49,
+    "picked": 49
    },
-   "kalshi_venue": 51
+   "kalshi_venue": 49
   },
   "soccer_u35_cup": {
    "goals_market": {
@@ -322,59 +322,59 @@
   "tennis": {
    "kalshi_venue": 0,
    "polymarket_us": 40,
-   "polymarket_us_listed": 324,
-   "polymarket_us_priced": 38
+   "polymarket_us_listed": 323,
+   "polymarket_us_priced": 37
   },
   "tennis_combo": {
    "combo": 0,
    "legs": 0
   },
   "tennis_pmcombo": {
-   "combo": 10,
-   "legs": 12
+   "combo": 9,
+   "legs": 10
   }
  },
  "feed_status": {},
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-11-28T17:41:53+00:00",
-   "commodities": "2026-11-28T17:41:53+00:00",
-   "commodities_fav": "2026-11-28T17:41:53+00:00",
-   "cricket": "2026-11-28T17:41:53+00:00",
-   "crypto": "2026-11-28T17:41:53+00:00",
-   "crypto_fav": "2026-11-28T17:41:53+00:00",
-   "economics": "2026-11-28T17:41:53+00:00",
-   "finance": "2026-11-28T17:41:53+00:00",
+   "boxing": "2026-11-28T17:48:10+00:00",
+   "commodities": "2026-11-28T17:48:10+00:00",
+   "commodities_fav": "2026-11-28T17:48:10+00:00",
+   "cricket": "2026-11-28T17:48:10+00:00",
+   "crypto": "2026-11-28T17:48:10+00:00",
+   "crypto_fav": "2026-11-28T17:48:10+00:00",
+   "economics": "2026-11-28T17:48:10+00:00",
+   "finance": "2026-11-28T17:48:10+00:00",
    "mma": "2026-11-21T20:10:14+00:00",
-   "nfl": "2026-11-28T17:41:53+00:00",
-   "nhl_pl": "2026-11-28T17:41:53+00:00",
-   "nhl_rest": "2026-11-28T17:41:53+00:00",
-   "soccer": "2026-11-28T17:41:53+00:00",
-   "soccer_btts": "2026-11-28T17:41:53+00:00",
-   "soccer_btts_cup": "2026-11-28T17:41:53+00:00",
+   "nfl": "2026-11-28T17:48:10+00:00",
+   "nhl_pl": "2026-11-28T17:48:10+00:00",
+   "nhl_rest": "2026-11-28T17:48:10+00:00",
+   "soccer": "2026-11-28T17:48:10+00:00",
+   "soccer_btts": "2026-11-28T17:48:10+00:00",
+   "soccer_btts_cup": "2026-11-28T17:48:10+00:00",
    "soccer_btts_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_corners": "2026-11-28T17:41:53+00:00",
-   "soccer_ftts": "2026-11-28T17:41:53+00:00",
-   "soccer_o15": "2026-11-28T17:41:53+00:00",
-   "soccer_o15_cup": "2026-11-28T17:41:53+00:00",
+   "soccer_corners": "2026-11-28T17:48:10+00:00",
+   "soccer_ftts": "2026-11-28T17:48:10+00:00",
+   "soccer_o15": "2026-11-28T17:48:10+00:00",
+   "soccer_o15_cup": "2026-11-28T17:48:10+00:00",
    "soccer_o15_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_o25": "2026-11-28T17:41:53+00:00",
-   "soccer_o25_cup": "2026-11-28T17:41:53+00:00",
+   "soccer_o25": "2026-11-28T17:48:10+00:00",
+   "soccer_o25_cup": "2026-11-28T17:48:10+00:00",
    "soccer_o25_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_p05": "2026-11-28T17:41:53+00:00",
-   "soccer_p05_cup": "2026-11-28T17:41:53+00:00",
+   "soccer_p05": "2026-11-28T17:48:10+00:00",
+   "soccer_p05_cup": "2026-11-28T17:48:10+00:00",
    "soccer_p05_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_team1": "2026-11-28T17:41:53+00:00",
+   "soccer_team1": "2026-11-28T17:48:10+00:00",
    "soccer_team1_cup": "2026-11-26T19:54:07+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-11-28T17:41:53+00:00",
+   "soccer_team2": "2026-11-28T17:48:10+00:00",
    "soccer_team2_cup": "2026-11-26T19:54:07+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-11-28T17:41:53+00:00",
-   "soccer_u35_cup": "2026-11-28T17:41:53+00:00",
+   "soccer_u35": "2026-11-28T17:48:10+00:00",
+   "soccer_u35_cup": "2026-11-28T17:48:10+00:00",
    "soccer_u35_intl": "2026-11-17T23:27:07+00:00",
-   "tennis": "2026-11-28T17:41:53+00:00",
+   "tennis": "2026-11-28T17:48:10+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -732,7 +732,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-11-28T17:41:53+00:00",
+   "at": "2026-11-28T17:48:10+00:00",
    "remaining": 175,
    "used": 325
   },
@@ -753,7 +753,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 3189,
+  "runs": 3190,
   "tennis_shortlist": {
    "audit": [
     {
@@ -765,7 +765,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-11-28T17:42:10+00:00"
+  "updated": "2026-11-28T17:48:27+00:00"
  },
  "quotes": [
   {
@@ -385069,7 +385069,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-28T17:41:53+00:00",
+   "close_at": "2026-11-28T17:48:10+00:00",
    "close_price": 0.57,
    "date": "2026-11-29",
    "edge": null,
@@ -427004,7 +427004,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-28T17:41:53+00:00",
+   "close_at": "2026-11-28T17:48:10+00:00",
    "close_price": 0.47,
    "date": "2026-11-30",
    "edge": null,
@@ -447336,7 +447336,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-28T17:41:53+00:00",
+   "close_at": "2026-11-28T17:48:10+00:00",
    "close_price": 0.61,
    "date": "2026-12-01",
    "edge": null,
@@ -451273,7 +451273,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-28T17:41:53+00:00",
+   "close_at": "2026-11-28T17:48:10+00:00",
    "close_price": 0.23,
    "date": "2026-11-28",
    "edge": null,
@@ -451394,7 +451394,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-28T17:41:53+00:00",
+   "close_at": "2026-11-28T17:48:10+00:00",
    "close_price": 0.1,
    "date": "2026-11-28",
    "edge": null,
@@ -458792,7 +458792,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-28T17:41:53+00:00",
+   "close_at": "2026-11-28T17:48:10+00:00",
    "close_price": 0.23,
    "date": "2026-11-29",
    "edge": null,
@@ -459313,7 +459313,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-28T17:41:53+00:00",
+   "close_at": "2026-11-28T17:48:10+00:00",
    "close_price": 0.79,
    "date": "2026-11-28",
    "edge": null,
@@ -459556,7 +459556,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-28T17:41:53+00:00",
+   "close_at": "2026-11-28T17:48:10+00:00",
    "close_price": 0.09,
    "date": "2026-11-29",
    "edge": null,
@@ -459734,7 +459734,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-28T17:41:53+00:00",
+   "close_at": "2026-11-28T17:48:10+00:00",
    "close_price": 0.68,
    "date": "2026-11-28",
    "edge": null,
@@ -459982,7 +459982,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-28T17:41:53+00:00",
+   "close_at": "2026-11-28T17:48:10+00:00",
    "close_price": 0.56,
    "date": "2026-11-28",
    "edge": null,
