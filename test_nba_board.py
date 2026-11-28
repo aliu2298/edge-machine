@@ -546,6 +546,9 @@ STATE = r"""
 """
 
 
+OPEN_OBS = "document.querySelectorAll('#observation > details, #obs-games').forEach(d => { d.open = true; })"     # the games sit in the collapsed Observation group (2026-11-28)
+
+
 def browser_checks():
     print("\nbrowser")
     from require_browser import require_browser
@@ -565,6 +568,7 @@ def browser_checks():
             page = browser.new_page(viewport={"width": 1280, "height": 800})
             page.goto(base, wait_until="load")
             page.wait_for_timeout(40)
+            page.evaluate(OPEN_OBS)
             wide = page.evaluate(STATE)
             ok(not wide["detailShown"] and wide["expanded"] == "false",
                "desktop starts with every detail row closed")
@@ -597,6 +601,7 @@ def browser_checks():
             page.set_viewport_size({"width": 390, "height": 800})
             page.reload(wait_until="load")
             page.wait_for_timeout(40)
+            page.evaluate(OPEN_OBS)
             narrow = page.evaluate(STATE)
             ok(narrow["tableDisplay"] == "block" and not narrow["detailShown"] and not narrow["overflow"],
                f"at 390px the table is the phone cards, the detail stays hidden, and nothing scrolls sideways "
