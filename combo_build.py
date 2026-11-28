@@ -179,7 +179,7 @@ def scoreboard(lines):
 # ------------------------------------------------------------------ one section per line
 def fold(fid, name, x, inner):
     """A closed section: the line's name, then its count and return in the summary."""
-    tail = f' <span class="sm mut">· {x["n"]} settled · {pct(x["ret"])}</span>' if x else ""
+    tail = f' <span class="sm mut">· {x["n"]} {x.get("unit") or ("combos" if x["key"] == "combo" else "picks")} · {pct(x["ret"])}</span>' if x else ""
     return f'<details class="sec" id="{esc(fid)}"><summary><h2>{name}</h2>{tail}</summary>{inner}</details>'
 
 
