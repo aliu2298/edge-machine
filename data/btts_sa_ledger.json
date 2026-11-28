@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-11-28T21:16:39.962838+00:00",
+ "last_run": "2026-11-28T21:31:37.754346+00:00",
  "rules": {
   "NO": {
    "picks": [
@@ -603,6 +603,23 @@
      "status": "won",
      "ticker": "KXBRASILEIROBTTS-26NOV27FLUCRU-BTTS",
      "why": "Brazil BTTS NO 0.45"
+    },
+    {
+     "ask": 0.53,
+     "bid": 0.52,
+     "event": "KXARGPREMDIVBTTS-26NOV28VELCAI",
+     "id": "NO:KXARGPREMDIVBTTS-26NOV28VELCAI",
+     "league": "Liga Profesional",
+     "league_key": "ARG",
+     "logged": "2026-11-28T21:31:37.754346+00:00",
+     "match": "V\u00e9lez Sarsfield v Independiente",
+     "price": 0.53,
+     "rule": "NO",
+     "side": "no",
+     "start": "2026-11-28T23:00Z",
+     "status": "open",
+     "ticker": "KXARGPREMDIVBTTS-26NOV28VELCAI-BTTS",
+     "why": "Argentina BTTS NO 0.53"
     }
    ]
   },
@@ -1207,18 +1224,28 @@
      "status": "lost",
      "ticker": "KXBRASILEIROBTTS-26NOV27FLUCRU-BTTS",
      "why": "Brazil BTTS YES 0.56"
+    },
+    {
+     "ask": 0.48,
+     "bid": 0.47,
+     "event": "KXARGPREMDIVBTTS-26NOV28VELCAI",
+     "id": "YES:KXARGPREMDIVBTTS-26NOV28VELCAI",
+     "league": "Liga Profesional",
+     "league_key": "ARG",
+     "logged": "2026-11-28T21:31:37.754346+00:00",
+     "match": "V\u00e9lez Sarsfield v Independiente",
+     "price": 0.48,
+     "rule": "YES",
+     "side": "yes",
+     "start": "2026-11-28T23:00Z",
+     "status": "open",
+     "ticker": "KXARGPREMDIVBTTS-26NOV28VELCAI-BTTS",
+     "why": "Argentina BTTS YES 0.48"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-11-27T15:31:54.845446+00:00",
-   "due": 0,
-   "matched": 0,
-   "new": 0,
-   "quoted": 0
-  },
   {
    "at": "2026-11-27T16:01:43.288712+00:00",
    "due": 0,
@@ -1568,6 +1595,13 @@
    "matched": 0,
    "new": 0,
    "quoted": 0
+  },
+  {
+   "at": "2026-11-28T21:31:37.754346+00:00",
+   "due": 1,
+   "matched": 1,
+   "new": 2,
+   "quoted": 1
   }
  ],
  "schedule": [
