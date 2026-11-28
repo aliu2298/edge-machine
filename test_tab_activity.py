@@ -51,8 +51,18 @@ import site_chrome as _SC
 _SC._ARCHIVED = None
 check("NFL leaves the nav on every other page", "nfl" in [k for k, _l, _h in _SC.shown_pages("nba")], False)
 check("no guarded phrase in the NFL entry", __import__("sandbox_audit").COPY_RE.search(hf), None)
-for tab in ("nba", "soccer", "tennis", "crypto", "commodities", "econ_daily", "finance_daily", "culture"):
+for tab in ("nba", "soccer", "tennis", "crypto", "commodities", "econ_daily", "finance_daily"):
     check(f"{tab} stays: it has an active lane", real[tab]["archived"], False)
+# Culture closed down by hand 2026-11-28 (Olu): archived on every check, its lanes kept with their final records.
+check("culture is archived by hand since 2026-11-28", (real["culture"]["archived"], A.RETIRED_TABS.get("culture")), (True, "2026-11-28"))
+hc = A.archive_html({"tabs": {"culture": {"archived": True, "since": "2026-11-28"}}})
+check("its Archives entry carries the close-down note and every Culture lane",
+      all(x in hc for x in ('id="archived-culture"', "Archived 2026-11-28 (Olu: close down Culture)", "Trump mentions · 10c dip bid, hold",
+                            "15c dip bid", "Rotten Tomatoes model", "Mentions · dump bid · paper watch",
+                            "Attendance and performers · dump bid · paper watch", "./culture.html")), True)
+check("no guarded phrase in the Culture entry", __import__("sandbox_audit").COPY_RE.search(hc), None)
+_SC._ARCHIVED = None
+check("Culture leaves the nav on every other page", "culture" in [k for k, _l, _h in _SC.shown_pages("nba")], False)
 saved = A.ADAPTERS["soccer"]
 A.ADAPTERS["soccer"] = lambda d, st, now: 1 / 0
 try:
@@ -74,7 +84,7 @@ try:
     C._ARCHIVED = frozenset({"cricket", "fights"})
     links = lambda key: re.findall(r"<a [^>]*>([^<]+)</a>", C.nav(key))   # noqa: E731
     check("an archived tab leaves the top nav", ("Cricket" in links("soccer"), "Fights" in links("soccer")), (False, False))
-    check("the other market tabs stay in the menu", all(x in links("soccer") for x in ("NBA", "NFL", "Soccer", "Tennis", "Daily Markets", "Culture")), True)
+    check("the other market tabs stay in the menu", all(x in links("soccer") for x in ("NBA", "NFL", "Soccer", "Tennis", "Daily Markets")), True)
     check("its own page (still built, linked from Archives) keeps its link, current",
           bool(re.search(r'href="\./cricket\.html" aria-current="page">Cricket<', C.nav("cricket"))), True)
     C._ARCHIVED = frozenset()

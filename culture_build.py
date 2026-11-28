@@ -280,7 +280,8 @@ def lanes_section(rows, details):
     sp = SP.spec(family="Culture", key="culture", title=TITLE, scoped=False, rule_name=lambda r: r["label"], market=lambda d, r: r.get("market") or "",
                  definition=lambda d, r: details.get(r["name"], ""), recent=None, record_head="Record (events)",
                  extra_cols=(("record", "Entries", lambda r: str(r.get("entries", 0))), ("roi", "Comparison", lambda r: e_(r.get("comparison") or "—"))))
-    body_ = "".join(SP.rule_row(sp, {}, r, None, False) for r in rows)
+    # Culture closed down 2026-11-28 (Olu): every row reads Retired, whatever its evidence count.
+    body_ = "".join(SP.rule_row(sp, {}, dict(r, v="retired"), None, False) for r in rows)
     return (f'<section id="lanes" class="sp-section"><div class="sp-section-head"><h2>Lanes</h2><span class="sm mut">{len(rows)} retired 2026-11-28 · '
             f'final records, open picks still settle</span></div>'
             f'<div class="sp-rules-list" data-list="sandbox">{SP.list_head(False, "Lane", sp)}{body_}</div></section>')
@@ -289,11 +290,21 @@ def lanes_section(rows, details):
 e_ = C.esc
 
 
+RETIRED_NOTE = ('<p class="sm"><b>Retired 2026-11-28</b> with the rest of Culture: no new event is read, and the record below '
+                'is final.</p>')
+
+
+def _retired_note(section):
+    """A dump-bid section with the close-down line right under its heading."""
+    i = section.find("</h2>")
+    return section if i < 0 else section[:i + 5] + RETIRED_NOTE + section[i + 5:]
+
+
 def _dump_bid():
     """The mentions dump bid paper watch (2026-11-14). Never breaks the page: a failure is printed, and the page keeps the section with a note."""
     try:
         import mentions_dump_build as DBB
-        return DBB.section()
+        return _retired_note(DBB.section())
     except Exception:                                           # noqa: BLE001
         print("culture_build: the Dump bid section failed to build:", file=sys.stderr)
         traceback.print_exc()
@@ -305,7 +316,7 @@ def _attendance_dump():
     """The attendance and performers dump bid paper watch (2026-11-15). Never breaks the page."""
     try:
         import attendance_dump_build as ADB
-        return ADB.section()
+        return _retired_note(ADB.section())
     except Exception:                                           # noqa: BLE001
         print("culture_build: the Attendance dump section failed to build:", file=sys.stderr)
         traceback.print_exc()

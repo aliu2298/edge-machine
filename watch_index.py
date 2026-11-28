@@ -10,8 +10,6 @@ import html as _html
 
 import bs_bid as B
 import ko_bid as K
-import attendance_dump as AD
-import mentions_dump as MD
 
 
 def esc(x):
