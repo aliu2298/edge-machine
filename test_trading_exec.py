@@ -200,7 +200,7 @@ ok(html.find('id="invest"') < html.find('id="earnings-news"') < html.find('id="r
 print("\nthe VPS publishes the report")
 script = open(os.path.join(ROOT, "scripts", "market_daily.sh")).read()
 ok("git add -- data/market_fills.json" in script, "market_daily.sh stages data/market_fills.json")
-eq(script.count("data/market_ledger.json|data/sp500.json|data/market_fills.json) ;;"), 3,
+eq(script.count("data/market_ledger.json|data/sp500.json|data/market_fills.json|data/momentum_rot_ledger.json) ;;"), 3,
    "and all three publish guards accept it")
 ignored = subprocess.run(["git", "check-ignore", "-q", "data/market_fills.json"], cwd=ROOT).returncode
 eq(ignored, 1, "data/market_fills.json is no longer git-ignored")
