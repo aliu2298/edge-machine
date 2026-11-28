@@ -16,7 +16,7 @@
 #   data/ftts_window/**                                -> sandbox-tracker.yml
 #   data/daily_window/**                               -> daily-research.yml
 #   data/nba_window/**                                 -> nba-rules.yml (2026-10-17)
-#   data/culture_window/**                             -> culture.yml (2026-10-17)
+#   (data/culture_window/** -> culture.yml, 2026-10-17 to 2026-11-28: Culture closed down, no stamp)
 #   data/soccer_rules_window/**                        -> soccer-rules.yml (2026-10-17)
 #   data/soccer_team_rules_window/**                   -> soccer-team-rules.yml (2026-10-17)
 #   data/tennis_totals_window/**                       -> tennis-totals.yml (2026-10-21)
@@ -67,7 +67,7 @@ stamp() { date -u +%Y-%m-%dT%H:%M:%SZ; }
 
 allowed_path() {
   case "$1" in
-    data/crypto_window/request.txt|data/commodities_window/request.txt|data/daily_window/request.txt|data/ftts_window/request.txt|data/nba_window/request.txt|data/culture_window/request.txt|data/soccer_rules_window/request.txt|data/soccer_team_rules_window/request.txt|data/tennis_totals_window/request.txt|data/nba_value_window/request.txt|data/chaos_window/request.txt|data/fights_window/request.txt|data/soccer_p4_window/request.txt|data/swing15_window/request.txt|data/earnings_news_window/request.txt|data/climate_window/request.txt|data/soccer_rules_settle_window/request.txt|data/soccer_team_rules_settle_window/request.txt|data/nba_rules_settle_window/request.txt|data/nba_value_settle_window/request.txt|data/climate_settle_window/request.txt|data/club_eighty_two_window/request.txt|data/club_eighty_two_settle_window/request.txt|data/nba_qlines_window/request.txt|data/nba_qlines_settle_window/request.txt|data/jobless_window/request.txt) return 0 ;;
+    data/crypto_window/request.txt|data/commodities_window/request.txt|data/daily_window/request.txt|data/ftts_window/request.txt|data/nba_window/request.txt|data/soccer_rules_window/request.txt|data/soccer_team_rules_window/request.txt|data/tennis_totals_window/request.txt|data/nba_value_window/request.txt|data/chaos_window/request.txt|data/fights_window/request.txt|data/soccer_p4_window/request.txt|data/swing15_window/request.txt|data/earnings_news_window/request.txt|data/climate_window/request.txt|data/soccer_rules_settle_window/request.txt|data/soccer_team_rules_settle_window/request.txt|data/nba_rules_settle_window/request.txt|data/nba_value_settle_window/request.txt|data/climate_settle_window/request.txt|data/club_eighty_two_window/request.txt|data/club_eighty_two_settle_window/request.txt|data/nba_qlines_window/request.txt|data/nba_qlines_settle_window/request.txt|data/jobless_window/request.txt) return 0 ;;
   esac
   return 1
 }

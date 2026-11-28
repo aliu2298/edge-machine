@@ -82,7 +82,7 @@ STAMP = {
     # 2026-10-17: GitHub's cron never fired either lane on its own (culture.yml's hourly
     # schedule missed five hours in a row; the NBA rules need a read 20-90 min before each tip).
     "nba_rules": "data/nba_window/request.txt",
-    "culture": "data/culture_window/request.txt",
+    # 2026-10-17 to 2026-11-28: "culture" (culture.yml, hourly). Culture was closed down 2026-11-28; no request.
     # 2026-10-17: the 21 soccer total-goals label rules (soccer_rules.py), 90-20 min before kickoff.
     "soccer_rules": "data/soccer_rules_window/request.txt",
     # 2026-10-17: the 8 soccer team-scoring label rules (soccer_team_rules.py), same timing.
@@ -444,13 +444,6 @@ def soccer_team_windows(now, fixtures=None, ledger=None):
                  every=READ_EVERY) for t in soccer_kickoffs(now, fixtures, ledger, SOCCER_TEAM_SERIES)]
 
 
-def culture_windows(now):
-    """The culture lanes read once an hour, every hour (culture.yml)."""
-    h = now.replace(minute=0, second=0, microsecond=0)
-    return [dict(lane="culture", label=f"Culture {h:%H}:00Z", series=(), close=h + dt.timedelta(hours=1),
-                 start=h, end=h + dt.timedelta(hours=1), every=dt.timedelta(hours=1), last_ask=dt.timedelta(0))]
-
-
 def fights_windows(now):
     """The fights lanes read once an hour, every hour (fights.yml)."""
     h = now.replace(minute=0, second=0, microsecond=0)
@@ -718,7 +711,6 @@ def windows(now, ledger=None, games=None, fixtures=None, tennis=None, nfl=None, 
     out += nba_windows(now, games)
     out += soccer_windows(now, fixtures, ledger)
     out += soccer_team_windows(now, fixtures, ledger)
-    out += culture_windows(now)
     out += fights_windows(now)
     out += soccer_p4_windows(now)
     out += swing15_windows(now)

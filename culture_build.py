@@ -269,7 +269,7 @@ def tiles(rows):
     entries = sum(r.get("entries", 0) for r in rows)
     done = sum(r["a"]["n"] for r in rows)
     return ('<div class="tiles sp-tiles">'
-            f'<div class="tile"><b>{len(rows)}</b><span>active lanes</span></div>'
+            f'<div class="tile"><b>{len(rows)}</b><span>retired lanes</span></div>'
             f'<div class="tile"><b>{entries}</b><span>entries</span></div>'
             f'<div class="tile"><b>{open_n}</b><span>open</span></div>'
             f'<div class="tile"><b>{done}</b><span>settled events</span></div></div>')
@@ -281,8 +281,8 @@ def lanes_section(rows, details):
                  definition=lambda d, r: details.get(r["name"], ""), recent=None, record_head="Record (events)",
                  extra_cols=(("record", "Entries", lambda r: str(r.get("entries", 0))), ("roi", "Comparison", lambda r: e_(r.get("comparison") or "—"))))
     body_ = "".join(SP.rule_row(sp, {}, r, None, False) for r in rows)
-    return (f'<section id="lanes" class="sp-section"><div class="sp-section-head"><h2>Lanes</h2><span class="sm mut">{len(rows)} active · '
-            f'review at 10 events, decide at 30</span></div>'
+    return (f'<section id="lanes" class="sp-section"><div class="sp-section-head"><h2>Lanes</h2><span class="sm mut">{len(rows)} retired 2026-11-28 · '
+            f'final records, open picks still settle</span></div>'
             f'<div class="sp-rules-list" data-list="sandbox">{SP.list_head(False, "Lane", sp)}{body_}</div></section>')
 
 
@@ -327,6 +327,8 @@ def build(state=None, now=None, split_state=None, wide_state=None, month_state=N
             f'{retired_cheap(states, e)}{retired_album(states, e)}{archive(state, now, e)}</details></section>')
     body = ('<section id="standard"><h1>Culture</h1>'
             '<p class="lede">Kalshi culture markets, paper only.</p>'
+            '<p class="sm"><b>Closed down 2026-11-28.</b> Every Culture lane is retired and takes no new entry; each record is frozen as shown, '
+            'and the few picks still open settle on their own. The tab is out of the top menu and listed on the Archives page.</p>'
             + _fold("How it works", "", '<ul class="sm"><li>Each lane enters at the real price and is judged after Kalshi\'s fees.</li>'
                     '<li>A fill counts only on a traded print.</li><li>Each row\'s rule sits in its fold.</li></ul>'
                     '<p class="sm mut">Each lane starts a fresh record at its first entry: review at 10 settled events, decide at 30. '
@@ -336,7 +338,7 @@ def build(state=None, now=None, split_state=None, wide_state=None, month_state=N
             + _dump_bid()
             + _attendance_dump()
             + gone
-            + _fold("Method", "where the data comes from", '<p class="sm mut">Read hourly by GitHub Actions (culture.yml) from Kalshi public market data and '
+            + _fold("Method", "where the data comes from", '<p class="sm mut">Read once a day, settlement only, by GitHub Actions (culture.yml; closed down 2026-11-28) from Kalshi public market data and '
                     'candles, Rotten Tomatoes and Roll Call Factbase. Paper entries at the ask with Kalshi\'s fees.</p>'))
     html = C.document(TITLE, DESCRIPTION, KEY, SECTIONS, C.stamp(now), body,
                       script_src="./site.js", scripts=("./tables.js",))
