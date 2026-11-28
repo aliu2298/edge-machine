@@ -28,7 +28,7 @@ print("the summary tiles")
 tiles = re.findall(r'<a class="tile" href="#(\w+)"><b>(.*?)</b><span>(.*?)</span><span class="sub sm">(.*?)</span></a>', main)
 check("one tile per section, in page order", [t[0] for t in tiles], ["temps", "swing15", "crypto", "commodities", "econ", "finance"])
 check("each tile is a win % (or a dash before a first settled bet)", all(re.fullmatch(r"\d+%|—", t[1]) for t in tiles), True)
-check("each tile's sub-line is a W–L and a return, in percentages", all(re.search(r"\d+–\d+ · [+−-]?\d+(\.\d+)?% return|no settled bets yet", t[3]) for t in tiles), True)
+check("each tile's sub-line is a W–L and a return, in percentages", all(re.search(r"\d+–\d+(?: wks)? · [+−-]?\d+(\.\d+)?% return|no settled bets yet", t[3]) for t in tiles), True)
 check("the tile names are the section names", [t[2] for t in tiles], ["Weather", "15-Minute", "Crypto", "Commodities", "Econ", "Finance (S&amp;P)"])
 
 print("\nevery section is a closed fold with its record on the line")
@@ -44,8 +44,8 @@ for g in ("crypto", "commodities", "econ", "finance"):
     ev = ev[:D._close(ev, 0)]
     check(f"{g}: Completed is one closed fold with a count line", re.search(r'<details class="fold dm-done"><summary>Completed · 14 days · <span class="sp-count">\d+</span> bets</summary>', ev) is not None, True)
     check(f"{g}: a tab with nothing in it is left out", ('data-tab="next"' in ev) == bool(re.search(r'data-tab="next"[^>]*>Next 24h <span class="sp-count">[1-9]', ev)), True)
-    check(f"{g}: the section's rules come before its events", main.index(f'id="{g}-rules"') < main.index(f'id="{g}-events"'), True)
-    check(f"{g}: the filters and event wiring ids are untouched", all(f'id="{g}-{x}"' in main for x in ("rules", "events")) and 'data-sp-role="events"' in ev, True)
+    check(f"{g}: its rules are on the scoreboard, not repeated here (no empty Rules section)", (f'id="{g}-rules"' in main, f'id="{g}-retired"' in main), (False, False))
+    check(f"{g}: the event wiring ids are untouched", f'id="{g}-events"' in main and 'data-sp-role="events"' in ev, True)
 check("the Econ weekly block is folded and closed", '<details class="fold dm-weekly"><summary>Econ weekly</summary>' in main, True)
 
 print("\nfolding only, on synthetic markup")
@@ -72,15 +72,49 @@ row = lambda stage, rec, roi: (f'<details class="sp-rule" data-stage="{stage}"><
 sec = ('<section id="z-rules"><div class="sp-rules-list">' + row("production", "9–0", "+4.4%") + row("sandbox", "18–5", "+3.8%")
        + row("sandbox", "2–0 wks", "+145.3% held") + '</div></section><section id="z-events"></section>')
 rs = D.rules_stats(sec, "z")
-check("Production and Sandbox rows are added; a weekly row (another unit) is left out", (rs["wl"], rs["rules"]), ("27–5", "2"))
+check("Production and Sandbox rows are added; a weekly row (another unit) is left out beside them", (rs["wl"], rs["rules"]), ("27–5", "2"))
+wk = D.rules_stats('<section id="z-rules"><div class="sp-rules-list">' + row("production", "4–0 wks", "+97.1% held") + '</div></section><section id="z-events"></section>', "z")
+check("a section whose only settled rule is weekly counts its weeks (Commodities, 2026-11-28)", (wk["wl"], wk["roi"]), ("4–0 wks", "+97.1%"))
 check("the return is the average per bet", rs["roi"], f"{(9 * 4.4 + 23 * 3.8) / 32:+.1f}%")
 check("a section with no row says so", D.rules_stats('<section id="z-rules"></section>', "z"), None)
+import daily_scoreboard as SB
+board = main[main.index('<section id="scoreboard"'):]
+board = board[:D._close(board, 0)]
+lane_rows = [SB.parse(b) for b in re.findall(r'<details class="sp-rule.*?</summary>', board, re.S) if b]
+label_of = {"Crypto": "crypto", "Commodities": "commodities", "Econ": "econ", "Finance (S&amp;P)": "finance"}
+def _sum(recs):
+    day = [r for r in recs if "wks" not in r] or recs
+    w = sum(int(r.split("–")[0]) for r in day)
+    l = sum(int(re.match(r"\d+–(\d+)", r).group(1)) for r in day)
+    return f"{w}–{l}" + (" wks" if all("wks" in r for r in day) else "")
 for g in ("crypto", "commodities", "econ", "finance"):
-    a = main.index(f'<section id="{g}-rules"')
-    got = D.rules_stats(main[a:], g)
+    word = [k for k, v in label_of.items() if v == g][0]
+    mine = [m for m in re.findall(r'<summary class="sp-line is-board">.*?</summary>', board, re.S) if f'data-l="Section">{word}<' in m]
+    recs = [re.search(r'data-l="Record">(.*?)</span>', m).group(1) for m in mine]
     tile = [t for t in tiles if t[0] == g][0]
-    check(f"{g}: the tile is its rule rows added up ({got['wl'] if got else '—'})", tile[3].startswith(got["wl"]) if got else tile[3] == "no settled bets yet", True)
+    check(f"{g}: the tile is the scoreboard rows added up ({recs})", tile[3].startswith(_sum(recs)) if recs else tile[3] == "no settled bets yet", True)
 check("the page says what a tile counts, in a few words", "adds up the section" in main and "Production and Sandbox" in main, True)
+
+print("\nthe scoreboard (2026-11-28): every running lane in one table, every retired lane in one closed block")
+check("the scoreboard comes right after the tiles, before the section folds", main.index('id="dm-summary"') < main.index('id="scoreboard"') < main.index('<details class="fold sec dm-sec">'), True)
+groups = re.findall(r'<h3 class="db-group">(.*?) <span', board)
+check("grouped In Production, then Sandbox being read, then Too early", groups, [g for g in ("In Production", "Sandbox being read", "Too early") if g in groups])
+check("its columns: lane, section, stage, record, return, v control, settled / read at, verdict",
+      re.findall(r'<span class="sp-cell[^"]*">([^<]*)</span>', re.search(r'<div class="sp-line sp-head-line is-board".*?</div>', board, re.S).group(0)),
+      ["Lane", "Section", "Stage", "Record", "Return after fees", "v control", "Settled / read at", "Verdict"])
+check("a row expands in place: each is a closed fold with its detail inside", all(m.count("sp-details-body") >= 1 for m in re.findall(r'<details class="sp-rule.*?</details>', board, re.S)), True)
+names = " ".join(r["name"] for r in lane_rows)
+check("the retired 15-minute baselines and every retired lane are off the scoreboard", [n for n in ("S2 Favourite at start", "S3 Favourite at 5 minutes left", "WTI oil", "SOL favourite") if n in names], [])
+check("the C v2 S&P opening sweep still runs on it", "C v2" in names, True)
+ret = main[main.index('<section id="retired"'):]
+ret = ret[:D._close(ret, 0)]
+check("one Retired block, closed, holding S2 and S3 with their records", ('<details class="fold sp-retired">' in ret, "S2 Favourite at start" in ret, "S3 Favourite at 5 minutes left" in ret), (True, True, True))
+check("no second Retired rules section anywhere", main.count('id="retired"'), 1)
+check("Commodities reads its AAA gas weeks, not 'no settled bets yet'", [t[3] for t in tiles if t[0] == "commodities"][0].startswith("4–0 wks") or "wks" in [t[3] for t in tiles if t[0] == "commodities"][0], True)
+
+import swing15_build as SW
+fin = SW.v1_final_state({"windows": {"a": {"open": "2026-11-28T21:45:00+00:00"}, "b": {"open": "2026-11-28T22:00:00+00:00"}}, "series": []})
+check("the retired baselines' record keeps only windows that opened before the retirement", sorted(fin["windows"]), ["a"])
 
 print("\nold URLs and anchors")
 for g, label, old in D.GROUPS:
