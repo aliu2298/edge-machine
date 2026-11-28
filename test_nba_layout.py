@@ -55,14 +55,14 @@ check("the Spotter's records table, open picks and graded picks all sit inside t
 print("\nthe Rules table")
 r = main[main.find('<section id="rules"'):main.find('<section id="spotter"')]
 rule_rows = re.findall(r'<details class="sp-rule[^"]*" id="([^"]+)" data-source="([^"]+)"[^>]*data-stage="(\w+)"', r)
-check("one Production row per lane, linked as #wm-yes and #wm-no",
-      sorted(x for x in rule_rows if x[2] == "production"),      # ranked by sample size, so the pair's order moves with the data
-      [("wm-no", "nba_wm_nofade", "production"), ("wm-yes", "nba_winmargin_live", "production")])
-check("two Sandbox rows (2026-11-08): the comparison, the version 3 YES rule and the 75% NO bid on paper",
-      sorted((x[1], x[2]) for x in rule_rows if x[2] == "sandbox"), [("nba_wm_nofade_75", "sandbox"), ("nba_wm_nofade_v5", "sandbox"), ("nba_wm_yes_v3", "sandbox"), ("nba_wm_yes_v5", "sandbox")])
+check("no Production row: both win margin lanes went back to the Sandbox 2026-11-28 (their rows keep #wm-yes and #wm-no)",
+      (sorted(x for x in rule_rows if x[2] == "production"), sorted(x[0] for x in rule_rows if x[0] in ("wm-yes", "wm-no"))), ([], ["wm-no", "wm-yes"]))
+check("six Sandbox rows: the two lanes that were live until 2026-11-28, the version 3 YES rule, the 75% NO bid and the two version 5 lanes, all paper",
+      sorted((x[1], x[2]) for x in rule_rows if x[2] == "sandbox"),
+      sorted([("nba_wm_nofade", "sandbox"), ("nba_wm_nofade_75", "sandbox"), ("nba_wm_nofade_v5", "sandbox"), ("nba_winmargin_live", "sandbox"), ("nba_wm_yes_v3", "sandbox"), ("nba_wm_yes_v5", "sandbox")]))
 check("columns: lane, market, record (games), entries won, ROI after fees, live fills, won v priced, evidence, verdict",
       [re.sub(r"<[^>]+>", "", c) for c in re.findall(r'<span class="sp-cell[^"]*">(.*?)</span>', r[r.find("sp-head-line"):r.find("</div>", r.find("sp-head-line"))])],
-      ["Production rule", "Market", "Record (games)", "Entries won", "ROI after fees", "Live fills", "Won v priced", "Evidence", "Verdict"])
+      ["Rule", "Market", "Record (games)", "Entries won", "ROI after fees", "Live fills", "Won v priced", "Evidence", "Verdict"])
 check("the Sandbox fold lists the two paper lanes", ("No NBA rule is in the Sandbox." in r, "Sandbox rules" in r), (False, True))
 v3 = V3.load()
 _v4p = V4P.load()

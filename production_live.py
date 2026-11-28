@@ -370,16 +370,22 @@ def gap_section(rows, paper_by_pair, in_feed=None, feed_from=None, horizon=None)
 
 # Non-soccer pairs whose live fills stay listed after the pair went back to the Sandbox (2026-11-08: the commodities favourite band).
 HISTORY_SPORTS = ("commodities_fav",)
-ENDED_LANES = {"o35_cheap_no": "Nov 6", "top5_dip": "Nov 16"}      # own-state lanes back in the Sandbox: their live fills stay as history
+HISTORY_PAIRS = ("challenger_won_here|tennis",)       # the tennis Challenger underdog, back in the Sandbox 2026-11-28: its live fills stay as history
+ENDED_LANES = {"o35_cheap_no": "Nov 6", "top5_dip": "Nov 16", "nba_wm_yes": "Nov 28", "nba_wm_nofade": "Nov 28"}      # own-state lanes back in the Sandbox: their live fills stay as history
 
 
 def pulled_table(live_blob, name):
     """Live fills on pairs that are no longer in Production (their own pair, never another scope's), one fold under the lanes table.
     `name(pair)` words the pair as the page does. Settled fills only: won, lost; the rest is counted open or unfilled."""
     import sandbox_sources as S
-    pulled = (live_blob or {}).get("pulled") or {}
+    pulled = dict((live_blob or {}).get("pulled") or {})
+    # A pair back in the Sandbox whose own feed still names it (to grade what is held) keeps its fills under `pairs`: read from there (2026-11-28).
+    for p in HISTORY_PAIRS:
+        orders = (((live_blob or {}).get("pairs") or {}).get(p) or {}).get("orders")
+        if orders and p not in pulled:
+            pulled[p] = orders
     # Soccer pairs that left Production, never a removed lane (removed lanes render nowhere).
-    pulled = {p: o for p, o in pulled.items() if (p.split("|")[-1].startswith("soccer") or p.split("|")[-1] in HISTORY_SPORTS)
+    pulled = {p: o for p, o in pulled.items() if (p.split("|")[-1].startswith("soccer") or p.split("|")[-1] in HISTORY_SPORTS or p in HISTORY_PAIRS)
               and not S.lane_removed(*p.split("|", 1))}
     rows = [(p, record(o)) for p, o in pulled.items() if o]
     rows = [(p, r) for p, r in rows if r["won"] or r["lost"] or r["open"]]

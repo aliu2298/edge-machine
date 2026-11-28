@@ -42,10 +42,10 @@ LIVE_KEY = {YES_ID: "nba_wm_yes", NO_ID: "nba_wm_nofade"}
 RULE_LINES = {
     YES_ID: ("Entry: buy YES on a 1-5 or 6-10 win margin bucket (either team) at the ask, 10-20c, an hour before the tip.",
              "Exit: rest a sell for half at 2x and half at 3x, filled only by prints strictly through the target from the tip on; "
-             "the rest is held to settlement. Production: traded live."),
+             "the rest is held to settlement. Traded live until 2026-11-28; Sandbox paper since."),
     NO_ID: ("Entry: after the tip, rest a post-only NO bid at 75% of a bucket's pregame NO price (10-95c); a bucket already at "
             "or under the bid at the tip is no entry. From 2026-11-11 the 21+ rung is not entered at all.",
-            "Exit: sell it back at the pregame price on a print strictly above it, else hold to settlement. Production: traded live."),
+            "Exit: sell it back at the pregame price on a print strictly above it, else hold to settlement. Traded live until 2026-11-28; Sandbox paper since."),
 }
 
 
@@ -53,11 +53,11 @@ RULE_LINES_V4 = {
     YES_ID: ("Entry: buy YES on a 1-5, 6-10 or 11-20 win margin bucket (either team) at the ask, 10-20c, an hour before the tip; "
              "skip a game whose favourite's pregame win share is 70% or more.",
              "Exit: rest half at 2x and half at 2.5x of the ask, filled only by prints strictly through the target from the tip on; "
-             "the rest is held to settlement. Production: traded live, version 4 from the night of 2026-11-08."),
+             "the rest is held to settlement. Traded live from the night of 2026-11-08 (version 4) until 2026-11-28; Sandbox paper since."),
     NO_ID: ("Entry: after the tip, rest a post-only NO bid at 65% of a bucket's pregame NO price (10-95c); a bucket already at "
             "or under the bid at the tip is no entry.",
             "Exit: sell it back at the pregame price on a print strictly above it, else hold to settlement. "
-            "Production: traded live, version 4 from the night of 2026-11-08."),
+            "Traded live from the night of 2026-11-08 (version 4) until 2026-11-28; Sandbox paper since."),
 }
 RULE_LINES_PAPER = {
     YES3P_ID: ("Entry: buy YES on a 1-5 or 6-10 win margin bucket (either team) at the ask, 10-20c, an hour before the tip; no matchup skip.",
@@ -251,7 +251,7 @@ def rows(chaos, nofade, v3, live, v4=None, v4p=None, v3p=None, v5y=None):
     for lane, a, n_e, w_e, pair, label, market in (
             (YES_ID, ya, yn, yw, yes_pair, "Win margin · YES split" + tag, "Win margin · YES"),
             (NO_ID, na, nn, nw, no_pair, "Win margin · NO fade" + tag, "Win margin · NO")):
-        out.append(dict(name=lane, sport="nba_wm", meta=dict(label=label, kind="Rule"), a=a, prod=True, pair=pair, open=0,
+        out.append(dict(name=lane, sport="nba_wm", meta=dict(label=label, kind="Rule"), a=a, prod=not P.ENDED_ON, pair=None if P.ENDED_ON else pair, open=0,
                         # z by night needs 3 nights (chaos_replay.MIN_NIGHTS_Z): until then the record cannot be read either way.
                         since=since4 or since, v=B.verdict(a) if a.get("z_known") or not a["n"] else "early", anchor=("wm-yes" if lane == YES_ID else "wm-no"),
                         entries=n_e, entries_won=w_e, live=live_cell(lane, live, pair, since, since4), market=market, label=label))

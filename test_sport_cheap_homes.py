@@ -123,9 +123,9 @@ check("the NBA page folds nba_ml_dog_tp50 (retired 2026-11-01) and nba_tt_cheap_
        'id="baseline-nba_ml_dog_tp50"' in pages["nba"]), (True, True, False))
 rules = pages["nba"][pages["nba"].find('<section id="rules"'):pages["nba"].find('<section id="research"')]
 _ids = re.findall(r'<details class="sp-rule[^"]*" id="([^"]+)"', rules)
-check("NBA: the Rules table lists the two Production lanes first, then the two Sandbox paper lanes (2026-11-08, the version 3 comparison), each its own row "
-      "(rows within each pair are ranked by sample size, so their order moves with the data)",
-      (sorted(_ids[:2]), sorted(_ids[2:])), (["wm-no", "wm-yes"], ["wm-no-75-row", "wm-no-v5-row", "wm-yes-v3-paper-row", "wm-yes-v5-row"]))
+check("NBA: the Rules table lists no Production lane since 2026-11-28 (both win margin lanes went back to the Sandbox): the six paper lanes, each its own row "
+      "(rows are ranked by sample size, so their order moves with the data)",
+      sorted(_ids), ["wm-no", "wm-no-75-row", "wm-no-v5-row", "wm-yes", "wm-yes-v3-paper-row", "wm-yes-v5-row"])
 
 print("\nblind lanes demoted to baselines (2026-11-01, Olu: a lane needs a team or matchup filter)")
 cfg = next(x for x in chaos_lanes.LANES if x["id"] == "cfb_dog_tp50")

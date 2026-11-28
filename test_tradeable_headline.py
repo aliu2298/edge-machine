@@ -49,7 +49,7 @@ print("\nthe committed caps file")
 blob = json.load(open(LC.PATH))
 caps = blob["caps"]
 check("every pair has a cap in (0, 1) and a max_ask under it", all(0 < c["cap"] < 1 and c["max_ask"] is not None and c["max_ask"] < c["cap"] for c in caps.values()), True)
-check("the soccer team 3+ NO pair is guarded", "st_t7|soccer_team3" in caps, True)
+# st_t7|soccer_team3 (the soccer team 3+ NO pair) went back to the Sandbox 2026-11-28: the caps file drops it on the next tracker run, so it is not asserted either way
 check("no dollar figure or key in the file", "$" in json.dumps(blob), False)
 
 print("\nthe record table and a T7-shaped row")
