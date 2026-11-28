@@ -688,13 +688,15 @@ def build(blob=None, now=None):
 <h1>NBA</h1>
 <p class="scope">Win margin and quarter-line lanes on Kalshi · All times Central</p>
 </div>
-{_qlines_section()}
 {head_html}
 {rules_html}
-{_spotter_section()}
-{_research_section()}
+{_club90_summary()}
+<section id="observation" class="sp-section"><details class="fold nba-observation"><summary><h3>Observation</h3><span class="sm mut">· no buying or selling rule · the Spotter, the win margin tracker, the ladder tracker, the games</span></summary>
+<details class="section-disclosure" id="obs-spotter"><summary><b>NBA Spotter</b><span>{_spotter_line()}</span></summary>{_spotter_section()}</details>
+<details class="section-disclosure" id="obs-tracker"><summary><b>Win margin tracker</b><span>observation only · the comeback underdog spread line</span></summary>{_tracker_html()}</details>
+<details class="section-disclosure" id="obs-ladder"><summary><b>Ladder tracker</b><span>reference · every rung, every game</span></summary>{_ladder_section()}</details>
+<details class="section-disclosure" id="obs-games"><summary><b>Games</b><span>{n_up} next 24h · {len(graded)} graded · results and the team reference</span></summary>
 <section id="games" class="sp-section">
-<div class="sp-section-head"><h2>Games</h2><span class="sm mut">{n_up} next 24h · {len(graded)} graded</span></div>
 {fresh_html}
 <section id="matchups">
 <details class="section-disclosure nba-upcoming"><summary><b>Next 24h</b><span>{n_up} game{"s" if n_up != 1 else ""} · expected combined points · the mark is the board's highest in that column</span></summary>
@@ -711,7 +713,8 @@ def build(blob=None, now=None):
 <details class="section-disclosure nba-teams"><summary><b>Team reference</b><span>last-{window_txt} scoring and allowing rates, labelled against the league means</span></summary>
 {team_table(blob)}</details>
 </section>
-</section>
+</section></details>
+</details></section>
 {_retired_block()}
 <section id="method" class="sp-method"><details><summary><b>Method</b><small>how these lanes are read · the board</small></summary><div>
 {_how_read()}
@@ -724,7 +727,7 @@ def build(blob=None, now=None):
         "Edge Machine · NBA",
         "NBA win margin lanes on Kalshi, their records and the games they trade. Research, not betting advice.",
         "nba",
-        (("qlines", "Club 90"), ("rules", "Rules"), ("spotter", "Spotter"), ("research", "Research"), ("games", "Games"), ("retired", "Retired"), ("method", "Method")),
+        (("rules", "Rules"), ("qlines", "Club 90"), ("observation", "Observation"), ("retired", "Retired"), ("method", "Method")),
         C.stamp(clock),
         body,
         script_src="./site.js",
@@ -761,6 +764,33 @@ def _qlines_section():
         return nba_qlines_build.section()
     except Exception as exc:                                    # noqa: BLE001
         return f'<section id="qlines" class="sp-section"><p class="sm mut">Club 90 unavailable ({esc(type(exc).__name__)}).</p></section>'
+
+
+def _club90_summary():
+    """Club 90's section x direction summary, kept as one collapsed fold under the index (the rows above carry every lane)."""
+    try:
+        import nba_qlines_build
+        return ('<details class="fold nba-qline-summary" id="qlines-summary"><summary><h3>Club 90 · section × direction summary</h3>'
+                '<span class="sm mut">v1, v2 cushion, v2 value and the control, the bets, the team cushions</span></summary>'
+                + nba_qlines_build.section() + '</details>')
+    except Exception as exc:                                    # noqa: BLE001
+        return f'<p class="sm mut" id="qlines">Club 90 summary unavailable ({esc(type(exc).__name__)}).</p>'
+
+
+def _spotter_line():
+    try:
+        import nba_spotter_build
+        return esc(nba_spotter_build.summary_line(__import__("nba_spotter").load()))
+    except Exception:                                           # noqa: BLE001
+        return "paper boards on Kalshi player props"
+
+
+def _tracker_html():
+    try:
+        import nba_winmargin_build
+        return nba_winmargin_build.section()
+    except Exception as exc:                                    # noqa: BLE001
+        return f'<p class="sm mut" id="tracker">Win margin tracker unavailable ({esc(type(exc).__name__)}).</p>'
 
 
 def _research_section():

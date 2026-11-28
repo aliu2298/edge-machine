@@ -35,17 +35,17 @@ page = NB.build(json.load(open(NB.SRC)))
 main = page[page.find("<main"):]
 ids = re.findall(r'<section id="([^"]+)"', main)
 print("order")
-check("Club 90 first (2026-11-28), then rules, spotter, research (tracker, ladder), games (next 24h, results, teams), retired, method",
-      ids, ["qlines", "rules", "spotter", "research", "tracker", "ladder", "games", "matchups", "graded", "teams", "retired", "method"])
-check("the jump pills: Club 90, Rules, Spotter, Research, Games, Retired, Method",
-      re.findall(r'href="#([^"]+)"', re.findall(r'<nav class="toc".*?</nav>', page, re.S)[0]), ["qlines", "rules", "spotter", "research", "games", "retired", "method"])
+check("one index (2026-11-28): the rules table of every lane, the Club 90 summary, one Observation group (spotter, tracker, ladder, games), retired, method",
+      ids, ["rules", "qlines", "observation", "spotter", "tracker", "ladder", "games", "matchups", "graded", "teams", "retired", "method"])
+check("the jump pills: Rules, Club 90, Observation, Retired, Method",
+      re.findall(r'href="#([^"]+)"', re.findall(r'<nav class="toc".*?</nav>', page, re.S)[0]), ["rules", "qlines", "observation", "retired", "method"])
 check("five tiles: open bets, active lanes, since-Production record and ROI, live record",
       [re.sub(r"<[^>]+>", "", t) for t in re.findall(r'<div class="tile"><b[^>]*>.*?</b><span>(.*?)</span>', main)][:5],
       ["open bets · live", "active lanes", "since Production · entries", "ROI after fees · since Production",
        [x for x in re.findall(r'<div class="tile"><b[^>]*>.*?</b><span>(.*?)</span>', main)][4]])
 check("a stage filter (no scope chips)", ('data-filter="stage"' in main, 'data-filter="scope"' in main), (True, False))
 
-sp = main[main.find('<section id="spotter"'):main.find('<section id="research"')]
+sp = main[main.find('<section id="spotter"'):main.find('<section id="tracker"')]
 check("the Spotter is one collapsed fold (2026-11-22): closed by default, its summary line names the three boards against their blind controls",
       (sp.count("<details"), "<details class=\"fold nba-spotter\" id=\"spotter-fold\">" in sp, " open" in sp[:sp.find("</summary>")],
        re.sub(r"<[^>]+>", "", sp[sp.find("<summary>"):sp.find("</summary>")]).count(" v blind ")),
@@ -61,11 +61,12 @@ check("one Production row per lane, linked as #wm-yes and #wm-no",
       sorted(x for x in rule_rows if x[2] == "production"),      # ranked by sample size, so the pair's order moves with the data
       [("wm-no", "nba_wm_nofade", "production"), ("wm-yes", "nba_winmargin_live", "production")])
 check("the four paper comparison rows (version 3 YES, 75% NO bid, version 5 YES and NO) are in the Retired block, not the Rules section",
-      (sorted((x[1], x[2]) for x in rule_rows if x[2] == "sandbox"), 'id="wm-comparisons"' in ret_block, "data-stage=\"sandbox\"" in r_prod), ([("nba_wm_nofade_75", "sandbox"), ("nba_wm_nofade_v5", "sandbox"), ("nba_wm_yes_v3", "sandbox"), ("nba_wm_yes_v5", "sandbox")], True, False))
-check("columns: lane, market, record (games), entries won, ROI after fees, live fills, won v priced, evidence, verdict",
+      (sorted((x[1], x[2]) for x in rule_rows if x[2] == "sandbox" and x[1].startswith("nba_wm")), 'id="wm-comparisons"' in ret_block, any(x in r_prod for x in ("wm-yes-v3-paper-row", "wm-no-75-row", "wm-no-v5-row", "wm-yes-v5-row"))), ([("nba_wm_nofade_75", "sandbox"), ("nba_wm_nofade_v5", "sandbox"), ("nba_wm_yes_v3", "sandbox"), ("nba_wm_yes_v5", "sandbox")], True, False))
+check("columns (2026-11-28): lane, market, stage, record, ROI after fees, v control, settled n / read point, verdict",
       [re.sub(r"<[^>]+>", "", c) for c in re.findall(r'<span class="sp-cell[^"]*">(.*?)</span>', r[r.find("sp-head-line"):r.find("</div>", r.find("sp-head-line"))])],
-      ["Production rule", "Market", "Record (games)", "Entries won", "ROI after fees", "Live fills", "Won v priced", "Evidence", "Verdict"])
-check("the Rules section has no Sandbox fold left (its rows moved to Retired)", ("No NBA rule is in the Sandbox." in r_prod, "Sandbox rules" in r_prod), (True, False))
+      ["Production rule", "Market", "Stage", "Record", "ROI after fees", "v control", "Settled · read", "Verdict"])
+check("the Rules section groups every lane: In Production, the Sandbox rules being read (10+), too early (under 10); Club 90's 48 lanes are rows of the same table",
+      ("Sandbox rules being read" in r_prod, "Too early to read" in r_prod, len(re.findall(r'data-sport="nba_qlines"', r_prod))), (True, True, 48))
 v3 = V3.load()
 _v4p = V4P.load()
 cur = _v4p if _v4p.get("since") else v3     # the record the page headlines: version 4 once it has a first night, else version 3
@@ -77,7 +78,7 @@ if cur.get("since"):
         return r[a:b if b > 0 else len(r)]
     yes = _row("wm-yes")
     check("YES: the version 3 record the card headlined (entries won, ROI, games for evidence)",
-          (re.search(r'data-l="Entries won">([^<]*)<', yes).group(1), f'{s["won"]}/{s["n"]}',
+          (re.search(r'Entries won <b>([^<]*)</b>', yes).group(1), f'{s["won"]}/{s["n"]}',
            f'{len({x["event"] for x in yr})}/30' in yes), (f'{s["won"]}/{s["n"]}', f'{s["won"]}/{s["n"]}', True))
     g = V3.no_games(cur)
     no = _row("wm-no")
@@ -113,10 +114,10 @@ check("stale_tag: none inside the window, one past it",
       ("", True))
 
 print("\nresearch, games, retired, method")
-res = main[main.find('<section id="research"'):main.find('<section id="games"')]
-check("Research is one collapsed block, observation only, holding the tracker, the comeback line and the ladder",
-      (res.split(">", 2)[1].startswith('<details class="fold nba-research"'), "observation only" in res, 'id="tracker"' in res,
-       'id="comeback-spread"' in res, 'id="ladder"' in res), (True, True, True, True, True))
+res = main[main.find('<section id="observation"'):main.find('<section id="retired"')]
+check("Observation is one collapsed group (2026-11-28), one line each: the Spotter, the win margin tracker (with the comeback line), the ladder tracker, the games",
+      (res.split(">", 2)[1].startswith('<details class="fold nba-observation"'), "no buying or selling rule" in res, 'id="obs-spotter"' in res, 'id="tracker"' in res,
+       'id="comeback-spread"' in res, 'id="ladder"' in res, 'id="obs-games"' in res), (True, True, True, True, True, True, True))
 gm = main[main.find('<section id="games"'):main.find('<section id="retired"')]
 check("Games: Next 24h, Results and the team reference, each folded (Upcoming starts collapsed, 2026-10-28)",
       ("<summary><b>Next 24h</b>" in gm, '<details class="section-disclosure nba-upcoming">' in gm,

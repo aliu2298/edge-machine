@@ -20,6 +20,7 @@ import os
 
 import chaos_build as CB
 import chaos_replay as C
+import nba_index as NI
 import nba_layout as NL
 import nba_wm_bucket_priority as CP
 import nba_wm_nofade as N
@@ -506,13 +507,40 @@ def tiles(rows_, d, st, live, v3=None, v4p=None):
 
 
 # ------------------------------------------------------------------ the section
+def apply_stages(rows_, st):
+    """A win margin lane is in Production only while its stage says so: a lane pulled back to the Sandbox lands in the Sandbox groups by itself."""
+    for r in rows_:
+        stage = ((st.get("pairs") or {}).get(f"{r['name']}|nba_wm") or {}).get("stage")
+        if r["name"] in (YES_ID, NO_ID) and stage:
+            r["prod"] = stage == "production"
+    return rows_
+
+
+def figures_line(r):
+    """The figures the old columns carried (entries won, games for evidence, live fills) now open with the row."""
+    if r.get("entries") is None and not r.get("live"):
+        return ""
+    n = int((r.get("a") or {}).get("n") or 0)
+    return (f'<p class="sm mut" data-l="Entries won">Entries won <b>{entries_cell(r)}</b> · games <b>{n}/30</b> to read'
+            f'{" · live fills " + str(r["live"]) if r.get("live") else ""}</p>')
+
+
+def stage_cell(r):
+    return esc(r.get("stage_text") or ("Production" if r.get("prod") else "Sandbox · paper"))
+
+
+def read_cell(r):
+    return esc(r.get("read") or NI.read_text(int((r.get("a") or {}).get("n") or 0)))
+
+
 def spec(rows_, details):
+    """One table of every NBA lane (2026-11-28): lane, market, stage, record, ROI after fees, v control, settled n / read point, verdict; a row opens in place to its details."""
     return SP.spec(
         family="NBA", key="nba", title="Edge Machine · NBA", scoped=False,
         rule_name=lambda r: r.get("label") or r["name"], market=lambda d, r: r.get("market") or "",
-        definition=lambda d, r: details.get(r["name"], ""), recent=None,
-        record_head="Record (games)",
-        extra_cols=(("record", "Entries won", entries_cell), ("roi", "Live fills", lambda r: r.get("live") or "—")))
+        definition=lambda d, r: r.get("detail_html") or (figures_line(r) + details.get(r["name"], "")), recent=None,
+        record_head="Record", compact=True, grid="index", group_sandbox=True,
+        extra_cols=(("market", "Stage", stage_cell), ("roi", "v control", NI.control_cell), ("roi", "Settled · read", read_cell)))
 
 
 def rules_section(chaos=None, nofade=None, v3=None, live=None, now=None, v4=None, v4p=None, v3p=None, v5y=None, moved_out=None):
@@ -540,11 +568,23 @@ def rules_section(chaos=None, nofade=None, v3=None, live=None, now=None, v4=None
     import nba_wm_production as P
     d, st, _blob = P.page_inputs({"quotes": []}, {"pairs": {}}, {"leads": {}, "pairs": {}}, chaos, nofade, now=now, v3=v3, v4=v4p)
     if moved_out is not None:
+        # The stage comes from the stages (2026-11-28), so a win margin lane pulled back to the Sandbox lands in the Sandbox groups by itself.
+        apply_stages(rows_, st)
+        # The comparison lanes (version 3, 75%, version 5 paper) are no-edge comparisons: the Retired group.
+        for r in rows_:
+            if r["name"] in (YES3P_ID, NO75_ID, YES5_ID, NO5_ID):
+                r["v"], r["gone"] = "retired", "Paper comparison lane: no edge; its record stays"
+        try:
+            import nba_qlines as _Q
+            rows_ = rows_ + NI.rows(_Q.load())
+        except Exception:                                       # noqa: BLE001
+            pass
+    if moved_out is not None:
         # 2026-11-28 (Olu): the version 3, 75% and version 5 paper rows are comparisons with no edge: they go to the page's Retired block, records and details intact.
         cmp_ids = {YES3P_ID, NO75_ID, YES5_ID, NO5_ID}
         moved = [r for r in rows_ if r["name"] in cmp_ids]
         keep = [r for r in rows_ if r["name"] not in cmp_ids]
-        head = tiles(keep, d, st, live, v3, v4p) + SP.filters_html(sp, keep)
+        head = tiles([r for r in keep if r["sport"] == "nba_wm"], d, st, live, v3, v4p) + SP.filters_html(sp, keep)
         moved_out.append(f'<div class="sp-rules-list" data-list="retired">{SP.list_head(False, sp=sp)}' + "".join(SP.rule_row(sp, d, r, now, False, []) for r in moved) + "</div>" if moved else "")
         return head, SP.rules_html(sp, d, keep, now, []), rows_
     head = tiles(rows_, d, st, live, v3, v4p) + SP.filters_html(sp, rows_)

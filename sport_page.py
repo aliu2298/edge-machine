@@ -116,6 +116,8 @@ def spec(**kw):
         # group_sandbox (2026-11-28, Soccer): the Sandbox list becomes two folds, the rules being read (10+ settled) and the ones too early (under 10); a retired
         # row leaves it for the Retired block, so no rule is listed twice.
         group_sandbox=False,
+        # grid (2026-11-28, NBA): a named column grid for the rows (is-<grid>); extra_cols may sit after "market" as well.
+        grid="",
         # retired_extra: html listed under the retired rows (lanes kept outside the tracker, e.g. the NFL page's
         # retired college football cheap-side lanes, 2026-11-11), each its final record and dated reason.
         retired_extra="",
@@ -539,7 +541,7 @@ def rule_row(sp, d, row, now, scoped, ev_list=()):
                   if scoped else "")
     badges = row_badges(row)
     extra = _extra_cells(sp, row)
-    wide = " is-wide" if sp.get("extra_cols") else (" is-compact" if sp.get("compact") else "")
+    wide = f" is-{sp['grid']}" if sp.get("grid") else (" is-wide" if sp.get("extra_cols") else (" is-compact" if sp.get("compact") else ""))
     record_cell, roi_cell = record_compact(a), roi_html(row)
     rec_label, roi_label = sp.get("record_head") or "Record", "ROI after fees"
     if sp.get("live") and row.get("prod"):
@@ -562,7 +564,7 @@ def rule_row(sp, d, row, now, scoped, ev_list=()):
         f'<b class="sp-name" title="{esc(name)}">{esc(shown_name)}</b>'
         f'{f"<span class=\"sp-badges\">{badges}</span>" if badges else ""}'
         f'<span class="sr-only"> · Rule details</span></span>'
-        f'<span class="sp-cell sp-c-market" data-l="Market">{esc(market) or "—"}</span>{scope_cell}'
+        f'<span class="sp-cell sp-c-market" data-l="Market">{esc(market) or "—"}</span>{scope_cell}{extra["market"]}'
         f'<span class="sp-cell num" data-l="{esc(rec_label)}">{record_cell}</span>{extra["record"]}'
         f'<span class="sp-cell num" data-l="{esc(roi_label)}">{roi_cell}</span>{extra["roi"]}'
         f'{figures}'
@@ -572,22 +574,22 @@ def rule_row(sp, d, row, now, scoped, ev_list=()):
 
 def _extra_cells(sp, row):
     """{"record": html, "roi": html}: a page's extra cells (spec extra_cols), each labelled for the phone cards."""
-    out = {"record": "", "roi": ""}
+    out = {"market": "", "record": "", "roi": ""}
     for after, head, fn in sp.get("extra_cols") or ():
-        out[after] += f'<span class="sp-cell num" data-l="{esc(head)}">{fn(row)}</span>'
+        out[after] += f'<span class="sp-cell {"sp-c-stage" if after == "market" else "num"}" data-l="{esc(head)}">{fn(row)}</span>'
     return out
 
 
 def list_head(scoped, first="Rule", sp=None):
     sp = sp or {}
     scope = '<span class="sp-cell sp-c-scope">Scope</span>' if scoped else ""
-    extra = {"record": "", "roi": ""}
+    extra = {"market": "", "record": "", "roi": ""}
     for after, head, _fn in sp.get("extra_cols") or ():
-        extra[after] += f'<span class="sp-cell num">{esc(head)}</span>'
-    wide = " is-wide" if sp.get("extra_cols") else (" is-compact" if sp.get("compact") else "")
+        extra[after] += f'<span class="sp-cell {"sp-c-stage" if after == "market" else "num"}">{esc(head)}</span>'
+    wide = f" is-{sp['grid']}" if sp.get("grid") else (" is-wide" if sp.get("extra_cols") else (" is-compact" if sp.get("compact") else ""))
     figures = "" if sp.get("compact") else '<span class="sp-cell num">Won v priced</span><span class="sp-cell num">Evidence</span>'
     return (f'<div class="sp-line sp-head-line{" is-scoped" if scoped else ""}{wide}" aria-hidden="true">'
-            f'<span class="sp-cell sp-c-name">{esc(first)}</span><span class="sp-cell sp-c-market">Market</span>{scope}'
+            f'<span class="sp-cell sp-c-name">{esc(first)}</span><span class="sp-cell sp-c-market">Market</span>{scope}{extra["market"]}'
             f'<span class="sp-cell num">{esc(sp.get("record_head") or "Record")}</span>{extra["record"]}'
             f'<span class="sp-cell num">ROI after fees</span>{extra["roi"]}'
             f'{figures}'
