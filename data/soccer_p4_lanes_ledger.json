@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-11-28T21:00:40.203055+00:00",
+ "last_run": "2026-11-28T22:00:36.933359+00:00",
  "matches": [
   {
    "day": "2026-11-19",
@@ -4809,6 +4809,280 @@
    "logged": "2026-11-28T21:00:40.203055+00:00",
    "timed": 3,
    "title": "Acad\u00e9mico de Viseu v Alverca",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-11-28",
+   "entries": [
+    {
+     "ask": 0.56,
+     "bid": 0.55,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.56,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Houston",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.58,
+      "depth": 823.46,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": "home",
+     "ticker": "KXMLSGAME-26NOV28HOUSJ-HOU",
+     "ts": 1795890600,
+     "v2": true,
+     "won": false
+    }
+   ],
+   "espn_id": "401933724",
+   "event": "KXMLSGAME-26NOV28HOUSJ",
+   "goals": 5,
+   "ht": 1795897830,
+   "ko": 1795894200,
+   "labels": {
+    "away": "O-D-",
+    "home": "O-D+"
+   },
+   "league": "MLS",
+   "logged": "2026-11-28T22:00:36.933359+00:00",
+   "timed": 5,
+   "title": "Houston Dynamo FC v San Jose Earthquakes",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-11-28",
+   "entries": [
+    {
+     "ask": 0.56,
+     "bid": 0.55,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.56,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Strasbourg Alsace",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.58,
+      "depth": 106.99,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": "away",
+     "ticker": "KXLIGUE1GAME-26NOV28HACRCS-RCS",
+     "ts": 1795891500,
+     "v2": true,
+     "won": false
+    }
+   ],
+   "espn_id": "401876391",
+   "event": "KXLIGUE1GAME-26NOV28HACRCS",
+   "goals": 4,
+   "ht": 1795898406,
+   "ko": 1795895100,
+   "labels": {
+    "away": "O+D+",
+    "home": "O-D+"
+   },
+   "league": "LIGUE1",
+   "logged": "2026-11-28T22:00:36.933359+00:00",
+   "timed": 3,
+   "title": "Le Havre AC v Strasbourg",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-11-28",
+   "entries": [
+    {
+     "ask": 0.53,
+     "bid": 0.52,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.53,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Lille",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.55,
+      "depth": 48.24,
+      "filled": false,
+      "roi": 0.8182
+     },
+     "team": "away",
+     "ticker": "KXLIGUE1GAME-26NOV28MANLIL-LIL",
+     "ts": 1795891500,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401876390",
+   "event": "KXLIGUE1GAME-26NOV28MANLIL",
+   "goals": 3,
+   "ht": 1795898407,
+   "ko": 1795895100,
+   "labels": {
+    "away": "O-D-",
+    "home": "O-D+"
+   },
+   "league": "LIGUE1",
+   "logged": "2026-11-28T22:00:36.933359+00:00",
+   "timed": 2,
+   "title": "Le Mans v Lille",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-11-28",
+   "entries": [
+    {
+     "ask": 0.45,
+     "bid": 0.44,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.445,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Nice",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.47,
+      "depth": 0,
+      "filled": false,
+      "roi": -1.0
+     },
+     "team": "home",
+     "ticker": "KXLIGUE1GAME-26NOV28NICEST-NIC",
+     "ts": 1795891500,
+     "v2": true,
+     "won": false
+    }
+   ],
+   "espn_id": "401876388",
+   "event": "KXLIGUE1GAME-26NOV28NICEST",
+   "goals": 5,
+   "ht": 1795898407,
+   "ko": 1795895100,
+   "labels": {
+    "away": "O-D+",
+    "home": "O+D+"
+   },
+   "league": "LIGUE1",
+   "logged": "2026-11-28T22:00:36.933359+00:00",
+   "timed": 5,
+   "title": "Nice v Troyes",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-11-28",
+   "entries": [],
+   "espn_id": "401876387",
+   "event": "KXLIGUE1GAME-26NOV28PSGFCL",
+   "goals": 2,
+   "ht": 1795898408,
+   "ko": 1795895100,
+   "labels": {
+    "away": null,
+    "home": null
+   },
+   "league": "LIGUE1",
+   "logged": "2026-11-28T22:00:36.933359+00:00",
+   "timed": 2,
+   "title": "Paris Saint-Germain v Lorient",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-11-28",
+   "entries": [],
+   "espn_id": "401874977",
+   "event": "KXSERIEAGAME-26NOV28INTGEN",
+   "goals": 4,
+   "ht": 1795898410,
+   "ko": 1795895100,
+   "labels": {
+    "away": null,
+    "home": null
+   },
+   "league": "SERIEA",
+   "logged": "2026-11-28T22:00:36.933359+00:00",
+   "timed": 4,
+   "title": "Internazionale v Genoa",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-11-28",
+   "entries": [
+    {
+     "ask": 0.48,
+     "bid": 0.47,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.475,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Cambuur",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.5,
+      "depth": 10.95,
+      "filled": false,
+      "roi": 1.0
+     },
+     "team": "home",
+     "ticker": "KXEREDIVISIEGAME-26NOV28CAMSPA-CAM",
+     "ts": 1795892400,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401875530",
+   "event": "KXEREDIVISIEGAME-26NOV28CAMSPA",
+   "goals": 4,
+   "ht": 1795898990,
+   "ko": 1795896000,
+   "labels": {
+    "away": "O-D+",
+    "home": "O+D-"
+   },
+   "league": "EREDIVISIE",
+   "logged": "2026-11-28T22:00:36.933359+00:00",
+   "timed": 4,
+   "title": "SC Cambuur v Sparta Rotterdam",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-11-28",
+   "entries": [],
+   "espn_id": "401882789",
+   "event": "KXLALIGAGAME-26NOV28RMAALA",
+   "goals": 3,
+   "ht": 1795898995,
+   "ko": 1795896000,
+   "labels": {
+    "away": null,
+    "home": null
+   },
+   "league": "LALIGA",
+   "logged": "2026-11-28T22:00:36.933359+00:00",
+   "timed": 2,
+   "title": "Real Madrid v Alav\u00e9s",
    "version": "soccerp4-v1"
   }
  ],
