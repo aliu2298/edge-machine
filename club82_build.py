@@ -150,22 +150,30 @@ def summary_line(state):
 
 
 def section(state=None, fixtures=None):
+    """One clean block (2026-11-28), the same format as Club 90: the header, one line a version and the category table are open; the bets list, each lane's teams
+    and reads, and the rule details are collapsed."""
     state = state if state is not None else C.load()
     fixtures = fixtures or []
     entries = sum(len(_picks(state, C.lane(k))) for k in C.KINDS)
     through = (max((f["kickoff"][:10] for f in C.season_games(fixtures)), default=None) if fixtures else state.get("games_through")) or "not yet"
     last = last_live_read(state)
     err = f" · {esc(state['error'])}" if state.get("error") else ""
-    lanes = "".join(lane_html(state, fixtures, k) for k in C.KINDS)
-    html = (f'<section id="club82" class="sp-section"><details class="fold nba-qline club82-fold" id="club82-fold"><summary><h3>Club 82 (Sandbox)</h3>'
-            f'<span class="sm mut">{esc(summary_line(state))}</span></summary>'
-            f'<p class="sm mut">paper · {entries} entr{"y" if entries == 1 else "ies"} · tracker through {esc(through)}</p>'
-            f'<p class="sm">Paper only, on Kalshi. A team qualifies when its 2026-27 hit rate, across the Premier League, La Liga, Serie A, Bundesliga, Ligue 1 and the Champions League together '
-            f'(90 minutes), is {C.THRESHOLD * 100:.0f}% or better over {C.MIN_GAMES}+ games, counting only games before the kickoff. Under 3.5: NO when either team qualifies, one entry a match. '
-            f'Team 2+: YES on the team-total over 1.5 for each qualifying team. The price is read 30 to 60 minutes before kickoff (spread 5c or less), held to settlement. '
-            f'Each lane has a control read at the same moment: every match\'s under 3.5, every team\'s over 1.5. Read at {C.REVIEW_AT[0]} settled, then {C.REVIEW_AT[1]}.</p>'
-            f'{P.version_lines(groups_for(state), C.cost)}{P.category_table([(C.NAMES[k], groups_for(state, k)) for k in C.KINDS], C.cost)}{bets_html(state)}{lanes}'
-            f'<p class="sm mut">Last live read {esc(fmt.when(last) if last else "none yet")}{err}. Registered {esc(C.REGISTERED)}.</p></details></section>')
+    lanes = "".join(f'<details class="fold nba-qline" id="club82-{k}"><summary><h3>{esc(C.NAMES[k])} · teams and reads</h3>'
+                    f'<span class="sm mut">teams at 82%+, the watch band, team cushions, control rows, skipped reads</span></summary>{lane_html(state, fixtures, k)}</details>'
+                    for k in C.KINDS)
+    n_live = sum(1 for k in C.KINDS for p in _picks(state, C.lane(k)))
+    rules = (f'<p class="sm">Paper only, on Kalshi. A team qualifies when its 2026-27 hit rate, across the Premier League, La Liga, Serie A, Bundesliga, Ligue 1 and the Champions League together '
+             f'(90 minutes), is {C.THRESHOLD * 100:.0f}% or better over {C.MIN_GAMES}+ games, counting only games before the kickoff. Under 3.5: NO when either team qualifies, one entry a match. '
+             f'Team 2+: YES on the team-total over 1.5 for each qualifying team. The price is read 30 to 60 minutes before kickoff (spread 5c or less), held to settlement. '
+             f'Each lane has a control read at the same moment: every match\'s under 3.5, every team\'s over 1.5. v2 uses the same gate and read: v2 cushion bets the hardest rung the team still clears '
+             f'at the club rate over 10+ games; v2 value bets the rung with the biggest hit rate minus cost, 5 points or more. Read at {C.REVIEW_AT[0]} settled, then {C.REVIEW_AT[1]}.</p>')
+    html = (f'<section id="club82" class="sp-section"><div class="sp-section-head"><h2>Club 82</h2>'
+            f'<span class="sm mut">paper · {entries} entr{"y" if entries == 1 else "ies"} · tracker through {esc(through)}</span></div>'
+            f'{P.version_lines(groups_for(state), C.cost)}{P.category_table([(C.NAMES[k], groups_for(state, k)) for k in C.KINDS], C.cost)}'
+            f'<details class="fold nba-qline" id="club82-bets"><summary><h3>Bets</h3><span class="sm mut">{n_live} entries · newest first, with the actual and cleared by</span></summary>{bets_html(state)}</details>'
+            f'{lanes}'
+            f'<details class="fold nba-qline" id="club82-rules"><summary><h3>Rule details</h3><span class="sm mut">how a team qualifies, the rung, the read, v2</span></summary>{rules}</details>'
+            f'<p class="sm mut">Last live read {esc(fmt.when(last) if last else "none yet")}{err}. Registered {esc(C.REGISTERED)}.</p></section>')
     import sandbox_build                                         # the sport page's own label pass runs before this block is put in
     return sandbox_build.label_cells(html)
 

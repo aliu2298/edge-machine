@@ -34,7 +34,7 @@ SCOPE = "Match picks and the rules that fire them"
 # The page's layout (2026-11-11, Olu): the Production rows and tiles read Live (the follower's own fills) over Paper; every list
 # starts closed; rows drop the two evidence cells (in the fold) so names fit; a short empty state. A test of the shared template's
 # defaults sets this to {}.
-LAYOUT = dict(live=True, fold_prod=True, compact=True, empty_reason=lambda d_, rs, idle_, now_: "no qualifying price yet")
+LAYOUT = dict(live=True, fold_prod=True, compact=True, group_sandbox=True, empty_reason=lambda d_, rs, idle_, now_: "no qualifying price yet")
 
 
 def method(idle):
@@ -229,7 +229,8 @@ def build(d=None, st=None, now=None, own_lanes=True):
             import club82_build
             block = club82_build.section()
             if block:
-                page = page.replace('<section id="rules"', block + '<section id="rules"', 1)
+                # at the top (2026-11-28): right under the title, ahead of the tiles
+                page = page.replace('<div class="tiles', block + '<div class="tiles', 1) if '<div class="tiles' in page else page.replace('<section id="rules"', block + '<section id="rules"', 1)
         except Exception:                                        # noqa: BLE001
             pass
     return page

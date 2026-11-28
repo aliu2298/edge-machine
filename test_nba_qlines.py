@@ -169,7 +169,7 @@ if len(live) >= 200:
 # ---- the page
 print("\npage")
 html = B.section(st, doc)
-check("six collapsed folds, none open", (html.count('class="fold nba-qline"'), bool(re.search(r"<details[^>]*\bopen\b", html))), (6, False))
+check("eight collapsed folds (bets, the six sections, rule details), none open", (html.count('class="fold nba-qline"'), bool(re.search(r"<details[^>]*\bopen\b", html))), (8, False))
 check("the sections in order", [s for s in ("1q", "2q", "3q", "4q", "1h", "2h") if f'id="qlines-{s}"' in html], ["1q", "2q", "3q", "4q", "1h", "2h"])
 check("one line a version (v1, v2 cushion, v2 value, control), each with the read rule", [x for x in ("v1", "v2 cushion", "v2 value", "control") if f"<b>{x}</b> · " in html] == ["v1", "v2 cushion", "v2 value", "control"]
       and "read at 10, then 30" in html, True)

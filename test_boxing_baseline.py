@@ -67,12 +67,10 @@ check("its card and trades are inside the block", 'id="boxing-cheap-dog"' in bas
 print("\nthe Chaos baselines line lists it")
 check("the extra baseline link", CH._extra_baselines(), ['<a href="./fights.html#baseline-boxing_cheap_dog">Boxing cheap dog</a>'])
 idx = B.build()
-m = re.search(r'<p class="sm mut chaos-baselines">(.*?)</p>', idx, re.S)
-check("on the Sandbox page, beside the Challenger baseline (the college football one retired 2026-11-11)",
-      (bool(m) and "Boxing cheap dog" in m.group(1), bool(m) and "Challenger 15-30c player" in m.group(1)), (True, True))
+check("the Sandbox carries the Chaos line (2026-11-28: one summary line; the baselines line is on the Chaos section and the sport pages)", '<li id="chaos">' in idx, True)
 check("not a row in the Chaos index", '<tr data-lane="boxing_cheap_dog"' in idx, False)
 
-check("no guarded phrase in the new copy", sandbox_audit.COPY_RE.search(str(g) + base + (m.group(1) if m else "")), None)
+check("no guarded phrase in the new copy", sandbox_audit.COPY_RE.search(str(g) + base), None)
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)
