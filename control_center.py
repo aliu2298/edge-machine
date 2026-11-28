@@ -691,10 +691,11 @@ def model(d, st, blob, now, nba=None, market=None, closes=None, runs=None, statu
         sr_names.append(gas_week_production.NAME)
     if nba_wm is not None:
         import nba_wm_production
-        sr_names += [nba_wm_production.YES_NAME, nba_wm_production.NO_NAME]
-        if nba_wm_production.v3_since(nba_wm.get("v3")):
+        if not nba_wm_production.ENDED_ON:         # back in the Sandbox 2026-11-28: not a Production lane any more
+            sr_names += [nba_wm_production.YES_NAME, nba_wm_production.NO_NAME]
+        if not nba_wm_production.ENDED_ON and nba_wm_production.v3_since(nba_wm.get("v3")):
             sr_names += [nba_wm_production.YES3_NAME, nba_wm_production.NO3_NAME]
-        if nba_wm_production.v4_since(nba_wm.get("v4")):
+        if not nba_wm_production.ENDED_ON and nba_wm_production.v4_since(nba_wm.get("v4")):
             sr_names += [nba_wm_production.YES4_NAME, nba_wm_production.NO4_NAME]
     # Trump mentions publishes through its own feed while it is listed (2026-10-20 to 2026-10-26);
     # out of Production it is named once, with the day it left and the record it left on.
