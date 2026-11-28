@@ -20,11 +20,6 @@
    "lead_min": 2.2,
    "price": 0.03
   },
-  "commod_fav_band:KXWTI-26NOV1814-T82.49": {
-   "at": "2026-11-18T18:54:13+00:00",
-   "lead_min": 5.8,
-   "price": 0.07
-  },
   "commod_fav_band:KXWTI-26NOV1914-T82.99": {
    "at": "2026-11-19T18:57:29+00:00",
    "lead_min": 2.5,
@@ -104,6 +99,11 @@
    "at": "2026-11-28T15:01:58+00:00",
    "lead_min": 13.0,
    "price": 0.6
+  },
+  "corners_fav_no:KXLALIGACORNERS-26NOV28RMAALA-12": {
+   "at": "2026-11-28T19:02:39+00:00",
+   "lead_min": 57.3,
+   "price": 0.68
   },
   "corners_fav_no:KXUCLCORNERS-26NOV24COMAEK-11": {
    "at": "2026-11-24T19:46:48+00:00",
@@ -400,6 +400,11 @@
    "lead_min": 7.1,
    "price": 0.24
   },
+  "ere_draw_home:KXEREDIVISIEGAME-26NOV28CAMSPA": {
+   "at": "2026-11-28T19:02:39+00:00",
+   "lead_min": 57.3,
+   "price": 0.23
+  },
   "ere_o15:KXEREDIVISIETOTAL-26NOV21TELZWO-2": {
    "at": "2026-11-21T19:49:41+00:00",
    "lead_min": 10.3,
@@ -471,9 +476,9 @@
    "price": 0.69
   },
   "ftts_no_70_80:KXSERIEAFTTS-26NOV28INTGEN-GEN": {
-   "at": "2026-11-28T18:47:35+00:00",
-   "lead_min": 57.4,
-   "price": 0.8
+   "at": "2026-11-28T19:02:39+00:00",
+   "lead_min": 42.3,
+   "price": 0.81
   },
   "ftts_no_70_80:KXUCLFTTS-26NOV24ARSBVB-BVB": {
    "at": "2026-11-24T19:46:48+00:00",
@@ -570,6 +575,11 @@
    "lead_min": 12.6,
    "price": 0.2
   },
+  "liga_u15_dog_24h:KXLALIGATOTAL-26NOV28RMAALA-2": {
+   "at": "2026-11-28T19:02:39+00:00",
+   "lead_min": 57.3,
+   "price": 0.1
+  },
   "mls_fade_home:KXMLSGAME-26NOV19ORLCIN-ORL": {
    "at": "2026-11-20T00:28:12+00:00",
    "lead_min": 1.8,
@@ -591,8 +601,8 @@
    "price": 0.59
   },
   "mls_fade_home:KXMLSGAME-26NOV28HOUSJ-HOU": {
-   "at": "2026-11-28T18:47:35+00:00",
-   "lead_min": 42.4,
+   "at": "2026-11-28T19:02:39+00:00",
+   "lead_min": 27.3,
    "price": 0.56
   },
   "team2_ranked:KXEPLTEAMTOTAL-26NOV21BOUNFO-BOU2": {
@@ -661,5 +671,5 @@
    "price": 0.76
   }
  },
- "updated": "2026-11-28T18:47:35+00:00"
+ "updated": "2026-11-28T19:02:39+00:00"
 }
