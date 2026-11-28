@@ -31,6 +31,10 @@ import o35_cheap_no as O
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 PATH = os.path.join(ROOT, "data", "mentions_dip_hold_ledger.json")
+# RETIRED 2026-11-28 (Olu, "close down Culture"): no new week is read. The events the ledger already holds are still read until
+# each settles (a bid that filled keeps its entry and grades), so the open weeks settle on their own; the record then stays.
+RETIRED = dict(on="2026-11-28", at="3 settled weeks: 10c bid -36.5% (1 up), 15c bid -0.5% (1 up)",
+               reason="Culture closed down: no edge after fees in the 3 weeks read")
 LANE = "mentions_dip_hold"
 LABEL = "Trump mentions · 10c dip bid, hold"
 SERIES = "KXTRUMPSAY"
@@ -166,7 +170,7 @@ def ingest(m, rows):
 
 def listed(fetch, state):
     """Open KXTRUMPSAY events, plus any event the ledger holds that still has an unsettled market."""
-    evs = MS.events(fetch, SERIES, open_only=True)
+    evs = [] if RETIRED else MS.events(fetch, SERIES, open_only=True)     # retired: only the weeks the ledger already holds
     have = {e.get("event_ticker") for e in evs}
     for tick, ev in sorted((state.get("events") or {}).items()):
         if tick in have or all(m.get("final") for m in (ev.get("markets") or {}).values()):

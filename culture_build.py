@@ -269,7 +269,7 @@ def tiles(rows):
     entries = sum(r.get("entries", 0) for r in rows)
     done = sum(r["a"]["n"] for r in rows)
     return ('<div class="tiles sp-tiles">'
-            f'<div class="tile"><b>{len(rows)}</b><span>active lanes</span></div>'
+            f'<div class="tile"><b>{len(rows)}</b><span>retired lanes</span></div>'
             f'<div class="tile"><b>{entries}</b><span>entries</span></div>'
             f'<div class="tile"><b>{open_n}</b><span>open</span></div>'
             f'<div class="tile"><b>{done}</b><span>settled events</span></div></div>')
@@ -280,20 +280,31 @@ def lanes_section(rows, details):
     sp = SP.spec(family="Culture", key="culture", title=TITLE, scoped=False, rule_name=lambda r: r["label"], market=lambda d, r: r.get("market") or "",
                  definition=lambda d, r: details.get(r["name"], ""), recent=None, record_head="Record (events)",
                  extra_cols=(("record", "Entries", lambda r: str(r.get("entries", 0))), ("roi", "Comparison", lambda r: e_(r.get("comparison") or "—"))))
-    body_ = "".join(SP.rule_row(sp, {}, r, None, False) for r in rows)
-    return (f'<section id="lanes" class="sp-section"><div class="sp-section-head"><h2>Lanes</h2><span class="sm mut">{len(rows)} active · '
-            f'review at 10 events, decide at 30</span></div>'
+    # Culture closed down 2026-11-28 (Olu): every row reads Retired, whatever its evidence count.
+    body_ = "".join(SP.rule_row(sp, {}, dict(r, v="retired"), None, False) for r in rows)
+    return (f'<section id="lanes" class="sp-section"><div class="sp-section-head"><h2>Lanes</h2><span class="sm mut">{len(rows)} retired 2026-11-28 · '
+            f'final records, open picks still settle</span></div>'
             f'<div class="sp-rules-list" data-list="sandbox">{SP.list_head(False, "Lane", sp)}{body_}</div></section>')
 
 
 e_ = C.esc
 
 
+RETIRED_NOTE = ('<p class="sm"><b>Retired 2026-11-28</b> with the rest of Culture: no new event is read, and the record below '
+                'is final.</p>')
+
+
+def _retired_note(section):
+    """A dump-bid section with the close-down line right under its heading."""
+    i = section.find("</h2>")
+    return section if i < 0 else section[:i + 5] + RETIRED_NOTE + section[i + 5:]
+
+
 def _dump_bid():
     """The mentions dump bid paper watch (2026-11-14). Never breaks the page: a failure is printed, and the page keeps the section with a note."""
     try:
         import mentions_dump_build as DBB
-        return DBB.section()
+        return _retired_note(DBB.section())
     except Exception:                                           # noqa: BLE001
         print("culture_build: the Dump bid section failed to build:", file=sys.stderr)
         traceback.print_exc()
@@ -305,7 +316,7 @@ def _attendance_dump():
     """The attendance and performers dump bid paper watch (2026-11-15). Never breaks the page."""
     try:
         import attendance_dump_build as ADB
-        return ADB.section()
+        return _retired_note(ADB.section())
     except Exception:                                           # noqa: BLE001
         print("culture_build: the Attendance dump section failed to build:", file=sys.stderr)
         traceback.print_exc()
@@ -327,6 +338,8 @@ def build(state=None, now=None, split_state=None, wide_state=None, month_state=N
             f'{retired_cheap(states, e)}{retired_album(states, e)}{archive(state, now, e)}</details></section>')
     body = ('<section id="standard"><h1>Culture</h1>'
             '<p class="lede">Kalshi culture markets, paper only.</p>'
+            '<p class="sm"><b>Closed down 2026-11-28.</b> Every Culture lane is retired and takes no new entry; each record is frozen as shown, '
+            'and the few picks still open settle on their own. The tab is out of the top menu and listed on the Archives page.</p>'
             + _fold("How it works", "", '<ul class="sm"><li>Each lane enters at the real price and is judged after Kalshi\'s fees.</li>'
                     '<li>A fill counts only on a traded print.</li><li>Each row\'s rule sits in its fold.</li></ul>'
                     '<p class="sm mut">Each lane starts a fresh record at its first entry: review at 10 settled events, decide at 30. '
@@ -336,7 +349,7 @@ def build(state=None, now=None, split_state=None, wide_state=None, month_state=N
             + _dump_bid()
             + _attendance_dump()
             + gone
-            + _fold("Method", "where the data comes from", '<p class="sm mut">Read hourly by GitHub Actions (culture.yml) from Kalshi public market data and '
+            + _fold("Method", "where the data comes from", '<p class="sm mut">Read once a day, settlement only, by GitHub Actions (culture.yml; closed down 2026-11-28) from Kalshi public market data and '
                     'candles, Rotten Tomatoes and Roll Call Factbase. Paper entries at the ask with Kalshi\'s fees.</p>'))
     html = C.document(TITLE, DESCRIPTION, KEY, SECTIONS, C.stamp(now), body,
                       script_src="./site.js", scripts=("./tables.js",))

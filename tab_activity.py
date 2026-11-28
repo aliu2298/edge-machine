@@ -38,6 +38,11 @@ NOTES = {
             "break-even past its decision point, the 2025 holdout (16/22) did not carry into 2026. NFL team total over main line +1 "
             "8–18 (−26.2%, 26 bets). College football home underdog 4x: failed forward (13 games, −60.3%), with its blind "
             "baseline. The ledgers and the research are kept."),
+    "culture": ("Archived 2026-11-28 (Olu: close down Culture): every Culture lane is retired, with its record kept. Trump mentions "
+                "10c dip bid held to settlement 1–2 on 3 settled weeks (−36.5%) and its 15c comparison (−0.5%); Rotten Tomatoes model "
+                "2–3 on its fresh record (+0.9%, 3 still open); Mentions dump bid paper watch 168 of 244 fills won (−1.1%); "
+                "Attendance and performers dump bid paper watch, no fill. Open picks settle on their own; the ledgers and the "
+                "research are kept."),
     "fights": ("Archived 2026-11-05 (Olu: if nothing is running, archive it): Boxing cheap dog is a baseline (blind, price band "
                "only) and UFC dog is retired; no filtered fights lane is registered. The tab returns when one logs a pick."),
 }
@@ -49,7 +54,7 @@ NOTES = {
 PINNED = {}
 # Tabs taken out of the nav by hand (2026-11-11, Olu: "END NHL for now"): archived on every check, whatever its adapter says
 # (an adapter error never brings it back), and its Archives entry keeps the retired lanes with their final records.
-RETIRED_TABS = {"nhl": "2026-11-11", "nfl": "2026-11-11"}
+RETIRED_TABS = {"nhl": "2026-11-11", "nfl": "2026-11-11", "culture": "2026-11-28"}
 
 
 def _row_active(r):
@@ -271,6 +276,40 @@ def _esc(x):
     return html.escape("" if x is None else str(x))
 
 
+def _culture_kept():
+    """The Culture lanes closed down 2026-11-28 (Olu), each with its final record as the page reads it."""
+    import sandbox_build as B
+    out = []
+    why = "closed down 2026-11-28"
+    try:
+        import mentions_dip_hold as DH
+        s = DH.load()
+        for bid, label in ((DH.HEAD, "Trump mentions · 10c dip bid, hold"), (0.15, "Trump mentions · 15c dip bid, hold (comparison)")):
+            r = DH.record(s, bid)
+            out.append((label, "retired", f'{r["up"]}–{r["settled_events"] - r["up"]} ({r["settled_events"]} settled weeks)',
+                        "—" if r["roi"] is None else B.pct(r["roi"], sign=True), why))
+    except Exception:                                           # noqa: BLE001
+        pass
+    try:
+        import culture_build as CB
+        import culture_track as K
+        lane = (K.load().get("lanes") or {}).get("rt_model") or {}
+        new, _old, _o = CB.history_split("rt_model", lane.get("picks") or [])
+        opn = sum(x["status"] == "open" for x in K.fresh("rt_model", lane.get("picks") or []))
+        out.append(("Rotten Tomatoes model", "retired", f"{new[0]}–{new[1] - new[0]} ({new[1]} settled, {opn} still open)",
+                    "—" if new[2] is None else B.pct(new[2], sign=True), why + "; its fresh record since 2026-10-27"))
+    except Exception:                                           # noqa: BLE001
+        pass
+    for mod, label in (("mentions_dump", "Mentions · dump bid · paper watch"), ("attendance_dump", "Attendance and performers · dump bid · paper watch")):
+        try:
+            M = __import__(mod)
+            r = M.records(M.load())[M.HEAD_ROW]["headline"]
+            out.append((label, "retired", f'{r["won"]}–{r["n"] - r["won"]} ({r["n"]} fills)', "—" if r["roi"] is None else B.pct(r["roi"], sign=True), why))
+        except Exception:                                       # noqa: BLE001
+            pass
+    return out
+
+
 def kept_rows(tab, d=None, st=None):
     """(lane, status, record, roi, note) for every lane an archived tab keeps: its retired lanes and baselines, and a
     registered lane with no pick on its current record. Records are each engine's own, as its page shows them."""
@@ -301,6 +340,8 @@ def kept_rows(tab, d=None, st=None):
                             "—" if s["roi"] is None else B.pct(s["roi"], sign=True), note))
     if tab == "nfl":
         out += _nfl_kept()
+    if tab == "culture":
+        out += _culture_kept()
     if tab == "fights":
         import fights_split as FS
         import mentions_split as MS

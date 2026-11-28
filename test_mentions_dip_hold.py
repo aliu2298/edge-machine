@@ -111,6 +111,9 @@ def fake(path):
     raise AssertionError(path)
 
 
+# The run tests below describe the lane while it was live; it was retired 2026-11-28 (checked at the end).
+_RETIRED = M.RETIRED
+M.RETIRED = None
 st = M.load("/nonexistent")
 M.run(st, dt.datetime.fromtimestamp(START + 86400, dt.timezone.utc), fake)
 check("only the week opened on or after the lane's start is read", sorted(st["events"]), [EV])
@@ -157,6 +160,19 @@ check("a card that fails keeps its row and says so",
 check("and the failure is in the build log with its traceback",
       ("Dip bid card failed" in err.getvalue(), "ZeroDivisionError" in err.getvalue()), (True, True))
 check("the fallback copy passes the guard", sandbox_audit.COPY_RE.search(broken[broken.find('id="dip-hold-row"'):][:1500]), None)
+
+print("\nretired 2026-11-28 (Olu: close down Culture): no new week, the weeks it holds still settle")
+M.RETIRED = _RETIRED
+check("the lane is retired with its date", (bool(M.RETIRED), M.RETIRED["on"]), (True, "2026-11-28"))
+calls.clear()
+fresh_st = M.load("/nonexistent")
+M.run(fresh_st, dt.datetime.fromtimestamp(START + 86400, dt.timezone.utc), fake)
+check("a fresh ledger reads no new week and lists no events", (sorted(fresh_st["events"]), [c for c in calls if c.startswith("events?")]), ([], []))
+held = M.load("/nonexistent")
+held["events"] = {EV: dict(markets={f"{EV}-AAA": dict(final=False)})}
+one = lambda path: (dict(event=dict(event_ticker=EV), markets=[market(EV, "AAA", START)]) if path.startswith(f"events/{EV}") else fake(path))
+check("a week the ledger already holds, with a market still open, is still listed",
+      [e.get("event_ticker") for e in M.listed(one, held)], [EV])
 
 print("\n" + ("ALL PASS" if not FAILS else f"{len(FAILS)} FAILED"))
 sys.exit(1 if FAILS else 0)

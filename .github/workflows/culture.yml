@@ -1,14 +1,12 @@
 name: Culture lanes paper research
+# CLOSED DOWN 2026-11-28 (Olu, "close down Culture"): every Culture lane is retired and takes no new entry. This workflow stays only
+# to let the picks still open settle on their own (rt_model's 3, the Trump mentions dip bid's open weeks, the retired cheap-side
+# lanes' open entries), once a day. The VPS no longer asks for hourly reads (the culture window and its stamp are gone). Once nothing
+# is open, delete this file.
 on:
   schedule:
-    - cron: '41 * * * *'
+    - cron: '41 5 * * *'
   workflow_dispatch:
-  # The VPS asks for each read by pushing a stamp (scripts/vps_window_requests.sh,
-  # lane_windows.py): GitHub's cron alone never fired this workflow (2026-10-17).
-  push:
-    branches: [main]
-    paths:
-      - "data/culture_window/**"
 permissions:
   contents: write
 concurrency:
@@ -28,7 +26,7 @@ jobs:
           python3 test_culture.py
           python3 test_mentions_split.py
           python3 test_mentions_dip_hold.py
-      - name: Culture markets, paper settlement and Rotten Tomatoes snapshots (rt_model revived 2026-10-26)
+      - name: Culture markets and paper settlement (every lane retired; no entry, no Rotten Tomatoes snapshot)
         run: python3 culture_track.py
       - name: Trump mentions feed (mentions_rate; Production 2026-10-20 to 2026-10-26, now graded leads only)
         run: python3 culture_production.py

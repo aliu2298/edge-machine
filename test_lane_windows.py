@@ -105,7 +105,6 @@ check("an entry on another day's close does not count",
 
 print("\nstamps: one file per workflow, a crypto and a commodity read in one push")
 lines = W.stamp_lines(at(2026, 10, 13, 17, 35), ledger={"quotes": []}, games=[], fixtures=[])
-lines.pop("data/culture_window/request.txt", None)      # the hourly culture read (2026-10-17), tested below
 lines.pop("data/fights_window/request.txt", None)       # the hourly fights read (2026-11-01), tested below
 lines.pop("data/soccer_p4_window/request.txt", None)    # the hourly soccer p4 read (2026-11-08), tested below
 lines.pop("data/swing15_window/request.txt", None)      # the hourly 15-Minute Swing read (2026-11-09), tested below
@@ -178,10 +177,11 @@ check("a 19:00Z tip: read 1 at 17:35, read 2 at 18:05, nothing at 18:45 (20 min 
       (got(17, 35), got(18, 5), got(18, 45), got(16, 0)), ([1], [2], [], []))
 check("a finished game asks for nothing", [w for w in W.nba_windows(at(2026, 10, 20, 18, 30), nba) if w["close"].hour == 20], [])
 cl = [k for w, k in W.due(at(2026, 10, 20, 9, 41), {"quotes": []}, [], []) if w["lane"] == "culture"]
-check("culture is read once every hour", cl, [1])
+check("culture is no longer read (closed down 2026-11-28, Olu)", (cl, "culture" in W.STAMP), ([], False))
 st = W.stamp_lines(at(2026, 10, 20, 17, 35), {"quotes": []}, nba, [])
-check("both go to their own stamp files",
-      ("data/nba_window/request.txt" in st, "data/culture_window/request.txt" in st), (True, True))
+check("NBA rules keep their own stamp file; there is no culture stamp",
+      ("data/nba_window/request.txt" in st, "data/culture_window/request.txt" in st,
+       "data/culture_window/request.txt" in open("scripts/vps_window_requests.sh").read().split("allowed_path()")[1]), (True, False, False))
 
 print("\nsoccer label rules (2026-10-17): one window per kickoff, from the fixtures passed in")
 soc = [dict(kickoff="2026-10-18T14:00Z", league="Premier League", played=False),
