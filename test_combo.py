@@ -102,7 +102,9 @@ check("break-even markup: price plus fee equals the 75% hit rate", abs(p_be + CL
 
 print("\nthe page and the move")
 html = B.build(CL.empty(), now=WED)
-check("Combo page: today, record, days, pre-registration, the buy-at-the-ask note", all(x in html for x in ('id="today"', 'id="record"', 'id="days"', 'id="prereg"', "bought at the ask")), True)
+check("Combo page: the scoreboard, one closed section per line, one Rules fold with the pre-registration and the buy-at-the-ask note",
+      all(x in html for x in ('id="board"', 'id="lines"', 'id="rules"', "bought at the ask", "Pre-registration" if False else "pre-registration")), True)
+check("every line section is closed on load", "<details class=\"sec\" open" in html, False)
 check("percentages only: no dollar amount", "$" in html.replace("S&amp;P", ""), False)
 check("Combo is in the menu, Leaderboard is not", ('href="./combo.html"' in html, 'href="./leaderboard.html"' in html), (True, False))
 arch = LB.build(bets=[], contracts=[], now=WED)

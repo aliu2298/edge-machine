@@ -70,14 +70,41 @@ check("split by leg: 1H 2 legs 1 won 1 open", (bm["1H"]["legs"], bm["1H"]["won"]
 check("split by leg: PRA 2 legs 1 won 1 lost, hit rate 50%", (bm["PRA"]["legs"], bm["PRA"]["won"], bm["PRA"]["lost"], bm["PRA"]["rate"]), (2, 1, 1, 0.5))
 
 print("\nthe page")
-html = B.hand_section(st)
-check("the section names the log, the counts, and that context picks are not counted", all(x in html for x in ("Hand picks · learning log", "3 of 10", "context picks are shown but not counted")), True)
+html = B.build(CL.empty(), picks_state=st)
+check("the scoreboard names the hand picks line and its count", ("Hand picks · all counted" in html, "3 of 30" in html), (True, True))
 check("each leg's result and price at placement", ("T2 · No at 70c · won" in html, "T3 · Yes at 80c · lost" in html), (True, True))
-check("percentages and multiples only: no dollar sign", "$" in html, False)
+check("a context pick is listed and flagged, not counted", "context, not counted" in html, True)
+check("percentages and multiples only: no dollar sign", "$" in html.replace("S&amp;P", ""), False)
 check("no guarded phrase, no name", (sandbox_audit.COPY_RE.findall(html), "Olu" in html, ("real " + "money") in html), ([], False, False))
-check("the market split is on the page", ("By market, leg by leg" in html, "Player PRA" in html), (True, True))
-check("the section is on the Combo page", 'id="hand"' in B.build(CL.empty()), True)
-check("the empty list reads as nothing logged yet", "No hand picks logged yet" in B.hand_section(dict(picks=[])), True)
+check("the market lines are on the page", all(x in html for x in ("Hand picks · 1Q totals", "Hand picks · 1H totals", "Hand picks · player PRA")), True)
+check("the empty list reads as nothing logged yet", "No hand picks logged yet" in B.picks_table([]), True)
+
+print("\nthe money read")
+fee_pick = dict(id="f", kind="combo", counted=True, legs=[leg("T1"), leg("T2")], combo_price=0.5, fee=0.04, result="won", value=1.0)
+check("cost is the price plus its fee", round(HP.cost_of(fee_pick), 4), 0.52)
+check("return after fees", round(HP.pick_return(fee_pick), 4), round(1 / 0.5 / 1.04 - 1, 4))
+part_pick = dict(fee_pick, result="no_result", value=0.65)
+check("a part-value pick that returned more than it cost counts as won", (HP.paid(part_pick), HP.paid(dict(part_pick, value=0.2)), HP.paid(dict(part_pick, result="open", value=None))), ("won", "lost", None))
+ls = HP.line_stats([fee_pick, dict(fee_pick, id="g", result="lost", value=0.0)])
+check("a line's won-lost, return and read grade", (ls["n"], ls["won"], ls["lost"], round(ls["ret"], 4), ls["a"]["n"]), (2, 1, 1, round(((1 / 0.5 / 1.04 - 1) - 1) / 2, 4), 2))
+check("a leg alone is bought at its ask plus the fee", round(HP.leg_return(dict(ask=0.8, value=1.0)), 4), round(1 / (0.8 + 0.07 * 0.8 * 0.2) - 1, 4))
+check("a leg with no recorded price has no single return", HP.leg_return(dict(ask=None, value=1.0)), None)
+
+print("\nthe scoreboard order")
+import combo_build
+ln = [dict(key="a", n=12, ret=-0.2), dict(key="b", n=3, ret=0.5), dict(key="c", n=15, ret=0.1), dict(key="d", n=0, ret=None), dict(key="e", n=11, ret=0.3)]
+check("profitable first (readable above too early), then losing, then nothing settled", [x["key"] for x in combo_build.sort_lines(ln)], ["e", "c", "b", "a", "d"])
+check("a return carries its direction as text, not colour alone", ("\u25b2 +5.0%" in combo_build.ret_html(0.05), "\u25bc \u22125.0%" in combo_build.ret_html(-0.05)), (True, True))
+
+print("\nthe data file")
+real = HP.load()
+cnt = [p for p in real["picks"] if HP.is_counted(p)]
+check("the log holds ten counted two-leg combos and the context picks", (len(cnt), len(real["picks"]) - len(cnt)), (10, 4))
+check("every pick is settled from the market results", all(p["result"] in ("won", "lost", "no_result") for p in real["picks"]), True)
+check("the counted record is five paid, five not", (sum(HP.paid(p) == "won" for p in cnt), sum(HP.paid(p) == "lost" for p in cnt)), (5, 5))
+check("every leg names its own market ticker", all(l.get("ticker", "").startswith("KXNBA") for p in real["picks"] for l in p["legs"]), True)
+real["picks"].append(dict(id="new", placed_at="2026-12-01T18:00:00Z", kind="combo", legs=[leg("T1"), leg("T2")], combo_price=0.5, counted=True, result="open"))
+check("a new pick added to the file shows up on the page", "T2" in B.build(CL.empty(), picks_state=real), True)
 check("the workflow settles it and adds its file", all(x in open(".github/workflows/sandbox-tracker.yml").read() for x in ("python3 hand_picks.py", "data/hand_picks.json")), True)
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
