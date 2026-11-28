@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-11-28T17:46:52.649736+00:00",
+ "last_run": "2026-11-28T18:01:35.304874+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -159,6 +159,29 @@
      "ticker": "KXMLSTOTAL-26NOV07DALCOL-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "FC Dallas O-D- v Colorado Rapids O-D+ \u00b7 Under 3.5 NO 0.67"
+    },
+    {
+     "ask": 0.31,
+     "bid": 0.3,
+     "event": "KXMLSTOTAL-26NOV28HOUSJ",
+     "group": "A",
+     "id": "A1:KXMLSTOTAL-26NOV28HOUSJ",
+     "labels": {
+      "away": "O-D-",
+      "home": "O-D+"
+     },
+     "league": "MLS",
+     "line": 3.5,
+     "logged": "2026-11-28T18:01:35.304874+00:00",
+     "match": "Houston Dynamo FC v San Jose Earthquakes",
+     "price": 0.7,
+     "rule": "A1",
+     "side": "no",
+     "start": "2026-11-28T19:30Z",
+     "status": "open",
+     "ticker": "KXMLSTOTAL-26NOV28HOUSJ-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Houston Dynamo FC O-D+ v San Jose Earthquakes O-D- \u00b7 Under 3.5 NO 0.70"
     }
    ]
   },
@@ -5939,14 +5962,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-26T17:02:04.022411+00:00",
-   "candidates": 0,
-   "due": 9,
-   "labelled": 3,
-   "matched": 0,
-   "new": 0
-  },
-  {
    "at": "2026-11-26T18:31:53.777699+00:00",
    "candidates": 0,
    "due": 10,
@@ -6345,6 +6360,14 @@
    "labelled": 0,
    "matched": 0,
    "new": 0
+  },
+  {
+   "at": "2026-11-28T18:01:35.304874+00:00",
+   "candidates": 1,
+   "due": 1,
+   "labelled": 1,
+   "matched": 1,
+   "new": 1
   }
  ],
  "version": "soccer-rules-v1"
