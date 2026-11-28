@@ -113,6 +113,9 @@ def spec(**kw):
         # full paper record under it; the tiles pool exactly those cells. fold_prod: the Production list is a closed fold. compact: the row drops its "Won v priced"
         # and "Evidence" cells (both stay in the fold; the verdict carries the evidence count) and the name may wrap.
         live=False, fold_prod=False, compact=False,
+        # group_sandbox (2026-11-28, Soccer): the Sandbox list becomes two folds, the rules being read (10+ settled) and the ones too early (under 10); a retired
+        # row leaves it for the Retired block, so no rule is listed twice.
+        group_sandbox=False,
         # retired_extra: html listed under the retired rows (lanes kept outside the tracker, e.g. the NFL page's
         # retired college football cheap-side lanes, 2026-11-11), each its final record and dated reason.
         retired_extra="",
@@ -649,6 +652,8 @@ def rules_html(sp, d, rows, now, ev_list):
                      f'{list_head(scoped, "Production rule", sp)}{shown}{more}</div>')
     else:
         prod_html = f'<p class="sp-empty" data-empty="production">No {family} rule is in Production.</p>'
+    if sp.get("group_sandbox"):
+        return _grouped_rules(sp, d, rows, prod, sand, prod_html, now, scoped, ev_list, family)
     # Retired rules (v "retired") stay in the Sandbox list, last, and are counted apart: they are
     # not under test, so neither "too early to read" nor "in the Sandbox" counts them (2026-10-24).
     n_retired = sum(1 for r in sand if r.get("v") == "retired")
@@ -679,10 +684,42 @@ def rules_html(sp, d, rows, now, ev_list):
             f'{prod_html}{sand_html}</section>')
 
 
+def sandbox_retired(rows):
+    """The Sandbox rows whose verdict is retired: with group_sandbox they are listed in the Retired block, not in the Sandbox."""
+    return sorted((r for r in rows if not r.get("prod") and (r.get("v") == "retired")), key=sandbox_order)
+
+
+def _grouped_rules(sp, d, rows, prod, sand, prod_html, now, scoped, ev_list, family):
+    """Rules with three groups (2026-11-28): In Production (above), the Sandbox rules being read (10+ settled), and the ones too early (under 10)."""
+    if not sand:
+        count = f'{len(prod)} in Production · 0 in the Sandbox' if rows else "no rule has a record yet"
+        return (f'<section id="rules" class="sp-section"><div class="sp-section-head"><h2>Rules</h2><span class="sm mut">{esc(count)}</span></div>'
+                f'{prod_html}<p class="sp-empty" id="sandbox" data-empty="sandbox">No {family} rule is in the Sandbox.</p></section>')
+    live = [r for r in sand if r.get("v") != "retired"]
+    read = [r for r in live if not is_early(r)]
+    early = [r for r in live if is_early(r)]
+    n_gone = len(sand) - len(live)
+
+    def fold(ident, title, hint, items, opened=False):
+        if not items:
+            return f'<p class="sp-empty" id="{ident}" data-empty="{ident}">No {family} rule is {esc(hint)}.</p>'
+        body = "".join(rule_row(sp, d, r, now, scoped, ev_list) for r in items)
+        n = f'{len(items)} rule{"s" if len(items) != 1 else ""}'
+        return (f'<details class="fold sp-sandbox" id="{ident}"{" open" if opened else ""}><summary><h3>{esc(title)}</h3>'
+                f'<span class="sm mut">· {esc(n)} · by evidence</span></summary>'
+                f'<div class="sp-rules-list" data-list="sandbox">{list_head(scoped, sp=sp)}{body}</div></details>')
+    count = f'{len(prod)} in Production · {len(read)} being read · {len(early)} too early' + (f' · {n_gone} retired' if n_gone else "")
+    return (f'<section id="rules" class="sp-section">'
+            f'<div class="sp-section-head"><h2>Rules</h2><span class="sm mut">{esc(count)}</span></div>'
+            f'{prod_html}{fold("sandbox", "Sandbox rules being read", "being read in the Sandbox (10+ settled)", read)}'
+            f'{fold("too-early", "Too early to read", "too early to read", early)}</section>')
+
+
 def retired_html(sp, d, now):
     """Rules retired by hand: their own folded section after Events (so the first screen keeps
     Rules and the Events heading), each row its final record and its dated reason."""
     gone = sorted(sp.get("retired") or (), key=lambda r: (-int(r["a"].get("n") or 0), sp_name(r)))
+    gone = gone + [r for r in sp.get("retired_from_sandbox") or ()]
     extra = sp.get("retired_extra") or ""
     if not gone and not extra:
         return ""
@@ -953,7 +990,7 @@ def body(sp, d, st, now, rows=None, idle=()):
         f'{filters_html(sp, rows)}\n'
         f'{rules_html(sp, d, rows, now, ev_list)}\n'
         f'{events_html(sp, d, rows, now, ev_list, idle)}\n'
-        f'{retired_html(sp, d, now)}\n'
+        f'{retired_html(dict(sp, retired_from_sandbox=sandbox_retired(rows)) if sp.get("group_sandbox") else sp, d, now)}\n'
         f'{method_html(label, hint, inner, opened)}\n'
         f'<footer>{FOOT}</footer>\n')
 

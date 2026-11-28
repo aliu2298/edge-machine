@@ -58,8 +58,8 @@ if os.path.exists(nba_pace_build.SRC):
     pages["nba"] = nba_pace_build.build(json.load(open(nba_pace_build.SRC)))
 for page, html in pages.items():
     first = re.search(r'<(?:section|details)[^>]*id="([^"]+)"', html[html.find("<main"):])
-    check(f"{page}: the cheap-side section is the first section of the page (the NBA page opens on its Rules, 2026-11-05)",
-          first and first.group(1), "rules" if page == "nba" or not CB.has_live(page) else "cheap-side")
+    check(f"{page}: the cheap-side section is the first section of the page (the NBA page opens on its Club 90 block, 2026-11-28)",
+          first and first.group(1), "qlines" if page == "nba" else "rules" if not CB.has_live(page) else "cheap-side")
     for lane in CB.HOMES[page]:
         L = next(x for x in chaos_lanes.LANES if x["id"] == lane)
         if L.get("retired"):
@@ -123,9 +123,10 @@ check("the NBA page folds nba_ml_dog_tp50 (retired 2026-11-01) and nba_tt_cheap_
        'id="baseline-nba_ml_dog_tp50"' in pages["nba"]), (True, True, False))
 rules = pages["nba"][pages["nba"].find('<section id="rules"'):pages["nba"].find('<section id="research"')]
 _ids = re.findall(r'<details class="sp-rule[^"]*" id="([^"]+)"', rules)
-check("NBA: the Rules table lists the two Production lanes first, then the two Sandbox paper lanes (2026-11-08, the version 3 comparison), each its own row "
+_ret = pages["nba"][pages["nba"].find('<section id="retired"'):pages["nba"].find('<section id="method"')]
+check("NBA: the Rules table lists the two Production lanes; the four paper comparison rows (version 3, 75%, version 5) moved to the Retired block (2026-11-28), each its own row "
       "(rows within each pair are ranked by sample size, so their order moves with the data)",
-      (sorted(_ids[:2]), sorted(_ids[2:])), (["wm-no", "wm-yes"], ["wm-no-75-row", "wm-no-v5-row", "wm-yes-v3-paper-row", "wm-yes-v5-row"]))
+      (sorted(_ids), sorted(re.findall(r'<details class="sp-rule[^"]*" id="([^"]+)"', _ret))), (["wm-no", "wm-yes"], ["wm-no-75-row", "wm-no-v5-row", "wm-yes-v3-paper-row", "wm-yes-v5-row"]))
 
 print("\nblind lanes demoted to baselines (2026-11-01, Olu: a lane needs a team or matchup filter)")
 cfg = next(x for x in chaos_lanes.LANES if x["id"] == "cfb_dog_tp50")

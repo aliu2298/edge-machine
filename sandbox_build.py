@@ -1747,6 +1747,36 @@ def market_folds(d, rs, fam):
 BY_LEAGUE = ("Soccer",)
 
 
+FAMILY_PAGE = {"nba": "nba.html", "nfl": "nfl.html", "nhl": "nhl.html", "soccer": "soccer.html", "tennis": "tennis.html", "cricket": "cricket.html", "culture": "culture.html",
+               "boxing": "fights.html", "ufc": "fights.html", "mma": "fights.html", "fights": "fights.html", "crypto": "daily_markets.html", "commodities": "daily_markets.html",
+               "econ": "daily_markets.html", "finance": "daily_markets.html", "weather": "daily_markets.html"}
+
+
+def sport_index(rows):
+    """The Sandbox is an index (2026-11-28, Olu): one line a sport, its lanes, how many are in Production, the best and the worst readable record (10+ settled, after fees),
+    and the link to the sport's own page. The full tables are below, folded."""
+    fams = {}
+    for r in rows:
+        if r.get("v") != "retired":
+            fams.setdefault(family(r["sport"]), []).append(r)
+    order = sorted(fams, key=lambda f: (-sum(r["prod"] for r in fams[f]), -len(fams[f]), f))
+    pr = lambda x: f"{x * 100:+.1f}%".replace("-", "−")      # noqa: E731
+    body = ""
+    for f in order:
+        rs = fams[f]
+        read = [r for r in rs if r["a"]["n"] >= EARLY_N and r["a"].get("roi_fee") is not None]
+        best = max(read, key=lambda r: r["a"]["roi_fee"], default=None)
+        worst = min(read, key=lambda r: r["a"]["roi_fee"], default=None)
+        lab = lambda r: f'{esc(r["meta"]["label"].split(" (")[0])} {pr(r["a"]["roi_fee"])} on {r["a"]["n"]}'      # noqa: E731
+        page = FAMILY_PAGE.get(f.lower())
+        link = f'<a href="./{page}">{esc(f)} page</a>' if page else "—"
+        body += (f'<tr><td><b>{esc(f)}</b></td><td class="num">{len(rs)}</td><td class="num">{sum(1 for r in rs if r["prod"])}</td>'
+                 f'<td>{lab(best) if best else "—"}</td><td>{lab(worst) if worst and worst is not best else "—"}</td><td>{link}</td></tr>')
+    return ('<section id="index"><h2>Index by sport</h2><p class="shell-kicker">Every lane is on its own sport page, near the top; this page only indexes them · best and worst are records of 10+ settled, after fees</p>'
+            '<div class="tbl"><table class="sport-index"><tr><th>Sport</th><th class="num">Lanes</th><th class="num">In Production</th><th>Best</th><th>Worst</th><th>Page</th></tr>'
+            f'{body}</table></div></section>')
+
+
 def sport_sections(d, rows):
     """One folding section per sport: Production and the strongest records first."""
     fams = {}
@@ -2258,6 +2288,8 @@ def _sandbox_html(d, st, now_dt, full=None):
 </div>
 {feed_health(d)}
 
+{sport_index(shown)}
+
 <section id="running">
 <h2>Running ({n_live:,})</h2>
 <p class="sm mut">Bets still open. The price is the number next to the contest.</p>
@@ -2285,7 +2317,7 @@ def _sandbox_html(d, st, now_dt, full=None):
 </section>
 
 <section id="by-sport">
-<details class="sec" open><summary><h2>Every rule and tipster, by sport</h2></summary>
+<details class="sec"><summary><h2>Every rule and tipster, by sport</h2><span class="sm mut">the full tables, folded</span></summary>
 <div class="folds-ctl"><button type="button" data-fold="sport" data-open="1">Open all</button><button type="button" data-fold="sport" data-open="0">Close all</button></div>
 {legend()}
 {lane_note}{sport_sections(d, shown)}
@@ -2326,13 +2358,13 @@ A positive ROI under {MIN_N} settled bets is not a finding.</div></details>
 <footer>Read-only static export · rebuilt by GitHub Actions · research, not betting advice.</footer>
 """
     sections = (
+        ("index", "Index"),
         ("running", "Running"),
         ("recently-settled", "Recently settled"),
         ("archive", "Archive"),
         ("summary", "What it says"),
         ("by-sport", "By sport"),
-        ("chaos", "Chaos"),
-        ("paper-watches", "Paper watches"),
+        ("paper-lanes", "Paper lanes"),
         ("reference", "Reference"),
     )
     return site_chrome.document(
@@ -2376,54 +2408,21 @@ def daily_health_card():
 
 
 def chaos_html():
-    """The Chaos section: in-play take-profit lanes replayed nightly (chaos_build.py, 2026-10-25). Never breaks the page."""
-    try:
-        import chaos_build
-        html = chaos_build.section()
-    except Exception as exc:                                    # noqa: BLE001
-        return f'<section id="chaos"><p class="sm mut">Chaos section unavailable ({type(exc).__name__}).</p></section>'
-    # Resting in-play buys (arg_goalless_dip, 2026-10-30) index right after it, as their own section.
-    try:
-        html += chaos_build.in_play_index()
-    except Exception:                                           # noqa: BLE001
-        pass
-    # The 15-Minute Swing (swing15, 2026-11-08): its index rows; the section is on the Daily Markets tab.
-    try:
-        import swing15_build
-        html += swing15_build.index_html()
-    except Exception:                                           # noqa: BLE001
-        pass
-    # The Weather lanes (climate_lanes, 2026-11-13): their index rows; the section is on the Daily Markets tab.
-    try:
-        import climate_lanes_build
-        html += climate_lanes_build.index_html()
-    except Exception:                                           # noqa: BLE001
-        pass
-    # The Soccer shadows (2026-11-22): one index line linking to the Shadows block on the Soccer page.
-    try:
-        import soccer_lanes
-        html += soccer_lanes.shadows_index_html()
-    except Exception:                                           # noqa: BLE001
-        pass
-    # NBA quarter lines (nba_qlines, 2026-11-23): one index row a lane, linking to its fold on the NBA page.
-    try:
-        import nba_qlines_build
-        html += nba_qlines_build.index_html()
-    except Exception:                                           # noqa: BLE001
-        pass
-    # Club 82 (club82, 2026-11-23): one index row a lane, linking to the block on the Soccer page.
-    try:
-        import club82_build
-        html += club82_build.index_html()
-    except Exception:                                           # noqa: BLE001
-        pass
-    # The paper watches (bs_bid, ko_bid, nl_dump, mentions_dump; 2026-11-14): one index row each, linking to the card on its sport page.
-    try:
-        import watch_index
-        html += watch_index.index_html()
-    except Exception:                                           # noqa: BLE001
-        pass
-    return html
+    """The paper lanes that live on their own sport pages (Chaos, resting in-play buys, the 15-Minute Swing, the Weather lanes, Shadows, Club 90, Club 82, the paper
+    watches): ONE section of one summary line each (2026-11-28, Olu: the Sandbox only indexes), read from each module's own index table, with links to the sport pages.
+    Never breaks the page."""
+    import index_line
+    pieces = []
+    for mod, fn in (("chaos_build", "section"), ("chaos_build", "in_play_index"), ("swing15_build", "index_html"), ("climate_lanes_build", "index_html"),
+                    ("soccer_lanes", "shadows_index_html"), ("nba_qlines_build", "index_html"), ("club82_build", "index_html"), ("watch_index", "index_html")):
+        try:
+            pieces.append(getattr(__import__(mod), fn)())
+        except Exception as exc:                                    # noqa: BLE001
+            if (mod, fn) == ("chaos_build", "section"):
+                return f'<section id="chaos"><p class="sm mut">Chaos section unavailable ({type(exc).__name__}).</p></section>'
+    lines = "".join(index_line.one_line(p) for p in pieces if p)
+    return ('<section id="paper-lanes"><h2>Paper lanes</h2><p class="shell-kicker">Each lane is on its own sport page, near the top; the Sandbox only indexes them · '
+            f'paper · not in Production</p><ul class="index-lines sm">{lines}</ul></section>')
 
 
 def invest_html():

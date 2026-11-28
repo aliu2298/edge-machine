@@ -623,6 +623,9 @@ def _retired_items():
     return out
 
 
+MOVED = []          # the win margin comparison rows (version 3, 75%, version 5 paper) moved from the Sandbox fold to Retired (2026-11-28)
+
+
 def _retired_block():
     """Every retired NBA lane in one collapsed block near the bottom (2026-10-28), one line each."""
     items = "".join(f'<li data-lane="{esc(i)}"><b>{esc(n)}</b> ({esc(i)}): {esc(t)}</li>' for i, n, t in _retired_items())
@@ -630,7 +633,16 @@ def _retired_block():
             f'<span>{len(_retired_items())} lanes · kept, not deleted</span></summary>'
             '<p class="sm mut">No new entries from each lane\'s retired date. The rows stay and open bets still settle. '
             'The ladder tracker and the model\'s data keep running.</p>'
-            f'<ul class="sm">{items}</ul>{_safe_card_section()}</details></section>')
+            f'<ul class="sm">{items}</ul>{_comparison_rows()}{_safe_card_section()}</details></section>')
+
+
+def _comparison_rows():
+    """The paper comparison rows the Sandbox fold used to list (win margin YES v3, NO fade 75%, YES and NO version 5): no edge, so they sit here with their records and details."""
+    html = "".join(MOVED)
+    if not html:
+        return ""
+    return ('<details class="section-disclosure" id="wm-comparisons"><summary><b>Win margin comparison lanes (paper)</b><span>version 3 YES, 75% NO bid, version 5 YES and NO · records kept · no edge</span></summary>'
+            f'{html}</details>')
 
 
 def _safe_card_section():
@@ -665,7 +677,9 @@ def build(blob=None, now=None):
     # Research (observation only), Games, Retired, the method. nba_page draws the lanes; this file the board around them.
     try:
         import nba_page
-        head_html, rules_html, _rows = nba_page.rules_section(now=clock)
+        moved = []
+        head_html, rules_html, _rows = nba_page.rules_section(now=clock, moved_out=moved)
+        MOVED[:] = moved
     except Exception as exc:                                    # noqa: BLE001
         head_html, rules_html = "", (f'<section id="rules" class="sp-section"><p class="sm mut">The lanes could not be read '
                                      f'({esc(type(exc).__name__)}).</p></section>')
@@ -674,10 +688,10 @@ def build(blob=None, now=None):
 <h1>NBA</h1>
 <p class="scope">Win margin and quarter-line lanes on Kalshi · All times Central</p>
 </div>
+{_qlines_section()}
 {head_html}
 {rules_html}
 {_spotter_section()}
-{_qlines_section()}
 {_research_section()}
 <section id="games" class="sp-section">
 <div class="sp-section-head"><h2>Games</h2><span class="sm mut">{n_up} next 24h · {len(graded)} graded</span></div>
@@ -710,7 +724,7 @@ def build(blob=None, now=None):
         "Edge Machine · NBA",
         "NBA win margin lanes on Kalshi, their records and the games they trade. Research, not betting advice.",
         "nba",
-        (("rules", "Rules"), ("spotter", "Spotter"), ("qlines", "Club 90"), ("research", "Research"), ("games", "Games"), ("retired", "Retired"), ("method", "Method")),
+        (("qlines", "Club 90"), ("rules", "Rules"), ("spotter", "Spotter"), ("research", "Research"), ("games", "Games"), ("retired", "Retired"), ("method", "Method")),
         C.stamp(clock),
         body,
         script_src="./site.js",

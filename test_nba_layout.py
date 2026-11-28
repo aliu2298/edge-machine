@@ -35,17 +35,17 @@ page = NB.build(json.load(open(NB.SRC)))
 main = page[page.find("<main"):]
 ids = re.findall(r'<section id="([^"]+)"', main)
 print("order")
-check("rules, spotter, research (tracker, ladder), games (next 24h, results, teams), retired, method",
-      ids, ["rules", "spotter", "qlines", "research", "tracker", "ladder", "games", "matchups", "graded", "teams", "retired", "method"])
-check("the jump pills: Rules, Spotter, Research, Games, Retired, Method",
-      re.findall(r'href="#([^"]+)"', re.findall(r'<nav class="toc".*?</nav>', page, re.S)[0]), ["rules", "spotter", "qlines", "research", "games", "retired", "method"])
+check("Club 90 first (2026-11-28), then rules, spotter, research (tracker, ladder), games (next 24h, results, teams), retired, method",
+      ids, ["qlines", "rules", "spotter", "research", "tracker", "ladder", "games", "matchups", "graded", "teams", "retired", "method"])
+check("the jump pills: Club 90, Rules, Spotter, Research, Games, Retired, Method",
+      re.findall(r'href="#([^"]+)"', re.findall(r'<nav class="toc".*?</nav>', page, re.S)[0]), ["qlines", "rules", "spotter", "research", "games", "retired", "method"])
 check("five tiles: open bets, active lanes, since-Production record and ROI, live record",
       [re.sub(r"<[^>]+>", "", t) for t in re.findall(r'<div class="tile"><b[^>]*>.*?</b><span>(.*?)</span>', main)][:5],
       ["open bets · live", "active lanes", "since Production · entries", "ROI after fees · since Production",
        [x for x in re.findall(r'<div class="tile"><b[^>]*>.*?</b><span>(.*?)</span>', main)][4]])
 check("a stage filter (no scope chips)", ('data-filter="stage"' in main, 'data-filter="scope"' in main), (True, False))
 
-sp = main[main.find('<section id="spotter"'):main.find('<section id="qlines"')]
+sp = main[main.find('<section id="spotter"'):main.find('<section id="research"')]
 check("the Spotter is one collapsed fold (2026-11-22): closed by default, its summary line names the three boards against their blind controls",
       (sp.count("<details"), "<details class=\"fold nba-spotter\" id=\"spotter-fold\">" in sp, " open" in sp[:sp.find("</summary>")],
        re.sub(r"<[^>]+>", "", sp[sp.find("<summary>"):sp.find("</summary>")]).count(" v blind ")),
@@ -53,17 +53,19 @@ check("the Spotter is one collapsed fold (2026-11-22): closed by default, its su
 check("the Spotter's records table, open picks and graded picks all sit inside the fold", sp.find("<details") < sp.find("<table") and sp.rfind("</details>") > sp.rfind("</table>"), True)
 
 print("\nthe Rules table")
-r = main[main.find('<section id="rules"'):main.find('<section id="spotter"')]
+r_prod = main[main.find('<section id="rules"'):main.find('<section id="spotter"')]
+ret_block = main[main.find('<section id="retired"'):main.find('<section id="method"')]
+r = r_prod + ret_block          # 2026-11-28: the version 3, 75% and version 5 paper rows moved from the Sandbox fold into the Retired block, records and details intact
 rule_rows = re.findall(r'<details class="sp-rule[^"]*" id="([^"]+)" data-source="([^"]+)"[^>]*data-stage="(\w+)"', r)
 check("one Production row per lane, linked as #wm-yes and #wm-no",
       sorted(x for x in rule_rows if x[2] == "production"),      # ranked by sample size, so the pair's order moves with the data
       [("wm-no", "nba_wm_nofade", "production"), ("wm-yes", "nba_winmargin_live", "production")])
-check("two Sandbox rows (2026-11-08): the comparison, the version 3 YES rule and the 75% NO bid on paper",
-      sorted((x[1], x[2]) for x in rule_rows if x[2] == "sandbox"), [("nba_wm_nofade_75", "sandbox"), ("nba_wm_nofade_v5", "sandbox"), ("nba_wm_yes_v3", "sandbox"), ("nba_wm_yes_v5", "sandbox")])
+check("the four paper comparison rows (version 3 YES, 75% NO bid, version 5 YES and NO) are in the Retired block, not the Rules section",
+      (sorted((x[1], x[2]) for x in rule_rows if x[2] == "sandbox"), 'id="wm-comparisons"' in ret_block, "data-stage=\"sandbox\"" in r_prod), ([("nba_wm_nofade_75", "sandbox"), ("nba_wm_nofade_v5", "sandbox"), ("nba_wm_yes_v3", "sandbox"), ("nba_wm_yes_v5", "sandbox")], True, False))
 check("columns: lane, market, record (games), entries won, ROI after fees, live fills, won v priced, evidence, verdict",
       [re.sub(r"<[^>]+>", "", c) for c in re.findall(r'<span class="sp-cell[^"]*">(.*?)</span>', r[r.find("sp-head-line"):r.find("</div>", r.find("sp-head-line"))])],
       ["Production rule", "Market", "Record (games)", "Entries won", "ROI after fees", "Live fills", "Won v priced", "Evidence", "Verdict"])
-check("the Sandbox fold lists the two paper lanes", ("No NBA rule is in the Sandbox." in r, "Sandbox rules" in r), (False, True))
+check("the Rules section has no Sandbox fold left (its rows moved to Retired)", ("No NBA rule is in the Sandbox." in r_prod, "Sandbox rules" in r_prod), (True, False))
 v3 = V3.load()
 _v4p = V4P.load()
 cur = _v4p if _v4p.get("since") else v3     # the record the page headlines: version 4 once it has a first night, else version 3

@@ -515,7 +515,7 @@ def spec(rows_, details):
         extra_cols=(("record", "Entries won", entries_cell), ("roi", "Live fills", lambda r: r.get("live") or "—")))
 
 
-def rules_section(chaos=None, nofade=None, v3=None, live=None, now=None, v4=None, v4p=None, v3p=None, v5y=None):
+def rules_section(chaos=None, nofade=None, v3=None, live=None, now=None, v4=None, v4p=None, v3p=None, v5y=None, moved_out=None):
     """(tiles_and_filters_html, rules_html, rows): the head figures and the Rules section. Never raises for a lane:
     a lane whose fold fails says so inside its fold."""
     if chaos is None or nofade is None or v3 is None or live is None:
@@ -539,5 +539,13 @@ def rules_section(chaos=None, nofade=None, v3=None, live=None, now=None, v4=None
     sp = spec(rows_, details)
     import nba_wm_production as P
     d, st, _blob = P.page_inputs({"quotes": []}, {"pairs": {}}, {"leads": {}, "pairs": {}}, chaos, nofade, now=now, v3=v3, v4=v4p)
+    if moved_out is not None:
+        # 2026-11-28 (Olu): the version 3, 75% and version 5 paper rows are comparisons with no edge: they go to the page's Retired block, records and details intact.
+        cmp_ids = {YES3P_ID, NO75_ID, YES5_ID, NO5_ID}
+        moved = [r for r in rows_ if r["name"] in cmp_ids]
+        keep = [r for r in rows_ if r["name"] not in cmp_ids]
+        head = tiles(keep, d, st, live, v3, v4p) + SP.filters_html(sp, keep)
+        moved_out.append(f'<div class="sp-rules-list" data-list="retired">{SP.list_head(False, sp=sp)}' + "".join(SP.rule_row(sp, d, r, now, False, []) for r in moved) + "</div>" if moved else "")
+        return head, SP.rules_html(sp, d, keep, now, []), rows_
     head = tiles(rows_, d, st, live, v3, v4p) + SP.filters_html(sp, rows_)
     return head, SP.rules_html(sp, d, rows_, now, []), rows_

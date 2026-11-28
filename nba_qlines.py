@@ -416,9 +416,9 @@ def v2_entries(state, games_doc, g, night, markets, now, tag=None):
 
 
 def fill_actuals(state, games_doc):
-    """The v2 rows' actual total and 'cleared by' (actual minus the rung, signed for the direction: positive is a win), from the played games."""
+    """Every lane row's (v1 and v2, not the controls) actual total and 'cleared by' (actual minus the rung, signed for the direction: positive is a win), from the played games."""
     byid = {g["id"]: g for g in games_doc["games"]}
-    for ln in V2_LANES:
+    for ln in tuple(l for l in ALL_LANES if not l.endswith("_blind")) + V2_LANES:
         for p in state["rules"].get(ln, {}).get("picks", []):
             if p.get("actual") is not None or p.get("status") not in ("won", "lost"):
                 continue
