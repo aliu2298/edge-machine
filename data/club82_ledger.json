@@ -164,10 +164,10 @@
    },
    {
     "median": 0.5,
-    "n": 16,
+    "n": 17,
     "name": "Liverpool",
-    "rate": 0.75,
-    "safe": null
+    "rate": 0.7059,
+    "safe": 0.5
    },
    {
     "median": 0.5,
@@ -423,9 +423,9 @@
    },
    {
     "median": -0.5,
-    "n": 11,
+    "n": 12,
     "name": "Everton",
-    "rate": 0.3636,
+    "rate": 0.3333,
     "safe": null
    },
    {
@@ -859,9 +859,9 @@
    },
    {
     "median": 1.5,
-    "n": 11,
+    "n": 12,
     "name": "Everton",
-    "rate": 0.6364,
+    "rate": 0.6667,
     "safe": 4.5
    },
    {
@@ -1188,10 +1188,10 @@
    },
    {
     "median": 0.5,
-    "n": 16,
+    "n": 17,
     "name": "Liverpool",
-    "rate": 0.5625,
-    "safe": 5.5
+    "rate": 0.5882,
+    "safe": 4.5
    },
    {
     "median": 0.5,
@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-11-29",
- "last_run": "2026-11-29T13:45:29.724698+00:00",
+ "last_run": "2026-11-29T14:00:32.212108+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -4294,16 +4294,19 @@
      "logged": "2026-11-29T11:15:27.784688+00:00",
      "match": "Everton v Liverpool",
      "opponent": "Liverpool",
+     "payout": 0.0,
      "price": 0.32,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "12/16",
       "home": "4/11"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T14:00:32.212108+00:00",
      "side": "yes",
      "start": "2026-11-29T12:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Everton",
      "team_side": "home",
      "ticker": "KXEPLTEAMTOTAL-26NOV29EVELFC-EVE2"
@@ -4320,16 +4323,19 @@
      "logged": "2026-11-29T11:15:27.784688+00:00",
      "match": "Everton v Liverpool",
      "opponent": "Everton",
+     "payout": 0.0,
      "price": 0.61,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "12/16",
       "home": "4/11"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T14:00:32.212108+00:00",
      "side": "yes",
      "start": "2026-11-29T12:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Liverpool",
      "team_side": "away",
      "ticker": "KXEPLTEAMTOTAL-26NOV29EVELFC-LFC2"
@@ -7116,11 +7122,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-25T19:58:31.499068+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-11-25T20:00:35.994759+00:00",
    "due": 0,
    "new": 0
@@ -7369,6 +7370,11 @@
    "at": "2026-11-29T13:45:29.724698+00:00",
    "due": 1,
    "new": 3
+  },
+  {
+   "at": "2026-11-29T14:00:32.212108+00:00",
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
@@ -7549,10 +7555,10 @@
    },
    {
     "hits": 4,
-    "n": 11,
+    "n": 12,
     "name": "Everton",
     "qualifies": false,
-    "rate": 0.36363636363636365,
+    "rate": 0.3333333333333333,
     "since": null
    },
    {
@@ -7861,10 +7867,10 @@
    },
    {
     "hits": 12,
-    "n": 16,
+    "n": 17,
     "name": "Liverpool",
     "qualifies": false,
-    "rate": 0.75,
+    "rate": 0.7058823529411765,
     "since": null
    },
    {
@@ -8438,11 +8444,11 @@
     "since": null
    },
    {
-    "hits": 7,
-    "n": 11,
+    "hits": 8,
+    "n": 12,
     "name": "Everton",
     "qualifies": false,
-    "rate": 0.6363636363636364,
+    "rate": 0.6666666666666666,
     "since": null
    },
    {
@@ -8750,11 +8756,11 @@
     "since": null
    },
    {
-    "hits": 9,
-    "n": 16,
+    "hits": 10,
+    "n": 17,
     "name": "Liverpool",
     "qualifies": false,
-    "rate": 0.5625,
+    "rate": 0.5882352941176471,
     "since": null
    },
    {
