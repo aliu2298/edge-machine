@@ -206,16 +206,34 @@
    "result": "yes",
    "title": "Will over 0.5 goals be scored?",
    "version": "argdip-live-v1"
+  },
+  {
+   "bot_limit": 0.59,
+   "buys": {
+    "65": null
+   },
+   "event": "KXARGPREMDIVTOTAL-26NOV29CARCBAR",
+   "id": "KXARGPREMDIVTOTAL-26NOV29CARCBAR-1",
+   "kickoff": 1795982400,
+   "league": "Argentina",
+   "logged": "2026-11-29T20:57:58.520110+00:00",
+   "matchday": "26NOV29",
+   "outcome": "entered",
+   "p": 0.91,
+   "prints": 14,
+   "result": "yes",
+   "title": "Will over 0.5 goals be scored?",
+   "version": "argdip-live-v1"
   }
  ],
  "error": null,
  "lane": "arg_goalless_dip_live",
- "last_run": "2026-11-29T12:41:04.642765+00:00",
+ "last_run": "2026-11-29T20:57:58.520110+00:00",
  "no_entry": {},
  "observations": {
-  "at": "2026-11-29T12:41:04.642765+00:00",
+  "at": "2026-11-29T20:57:58.520110+00:00",
   "errors": [],
-  "new": 0,
+  "new": 1,
   "provisional": 0,
   "waiting": 0
  },
