@@ -39,7 +39,7 @@ eq(S.scoped_rule("team1_form_l5", "soccer_team1_cup"), "Team scores 1+ form rule
 eq(S.scoped_rule("bund_o35", "soccer_u35"), "Bundesliga over 3.5, every match",
    "a rule registered on one scope keeps its plain name")
 eq(S.scoped_rule("corners_under", "soccer_corners"), "Corners under form rule", "so does a one-sport rule")
-eq(S.scoped_rule("crypto_fav_band", "crypto_fav"), "Crypto favourite band", "and a non-soccer rule")
+eq(S.scoped_rule("crypto_fav_band", "crypto_fav"), "Crypto favourite band, Yes 70–80 · from Oct 5", "and a non-soccer rule: one dated name, the same on every page")
 eq(S.scoped_rule("team1_form_l5"), "Team scores 1+ form rule",
    "without a sport the name is plain: the scope cannot be known")
 eq(S.scoped_rule("nobody", "soccer"), "nobody", "an unknown source is its id, not a crash")

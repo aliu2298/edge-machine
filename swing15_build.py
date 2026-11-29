@@ -968,10 +968,10 @@ def _v1_block(state, allc, n_w):
     """v1, the full collector on every series: the baseline, collapsed. S2 and S3 rows with their per-market split.
     Retired 2026-11-28: `state` here is v1_final_state(state), so each row is its final record."""
     defs = {
-        "swing15_s2": ("S2 Favourite at start",
+        "swing15_s2": ("15-minute favourite at the start · from Nov 9",
                        "At minute 2, buy the side above 50c (by the mid) at its ask, filled only on a print at or through "
                        "it in the next minute; held to settlement. Judged against the price paid."),
-        "swing15_s3": ("S3 Favourite at 5 minutes left",
+        "swing15_s3": ("15-minute favourite at 5 minutes left · from Nov 9",
                        "The same at minute 10. Judged against the price paid."),
     }
     cards = []
