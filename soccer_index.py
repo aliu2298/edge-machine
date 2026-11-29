@@ -263,7 +263,7 @@ def rules_section(sp, d, rows, now, ev_list, club_state=None):
     parts.append(_table(sp, d, now, "sandbox", "Sandbox · paper", "paper record, best first", sand, scoped) if sand
                  else f'<p class="sp-empty" data-empty="sandbox">No {family} rule is in the Sandbox.</p>')
     if club:
-        parts.append(_table(sp, d, now, "club82", "Club 82 · Sandbox, paper and control", "versions v controls", club, scoped))
+        parts.append(_table(sp, d, now, "club82", "Club 82", "versions v controls", club, scoped))
     n_gone = len(rows) - len(live)
     count = (f'{len(prod)} Production · {len(sand)} Sandbox' + (f' · {len(club)} Club 82' if club else "") + (f' · {n_gone} retired' if n_gone else ""))
     return (f'<section id="rules" class="sp-section"><div class="sp-section-head"><h2>Rules</h2><span class="sm mut">{esc(count)}</span></div>'

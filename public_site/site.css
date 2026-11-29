@@ -2184,3 +2184,4 @@ details.dm-done > summary .sp-count { background: none; padding: 0; margin: 0; b
 
 /* Soccer index (2026-11-28): the divider between the rules being read and the ones with under 10 settled, and between a Club 82 table's rules and its controls. */
 .sp-divider { margin: 10px 0 2px; padding: 6px 10px; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.02em; text-transform: uppercase; color: var(--muted, #667); background: var(--surface-2, rgba(128, 128, 128, 0.1)); border-radius: 6px; }
+details.fold.sp-sandbox > summary h3 { white-space: normal; overflow-wrap: anywhere; min-width: 0; }
