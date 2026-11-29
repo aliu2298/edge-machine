@@ -77,7 +77,7 @@ RANGE_GRACE_S = 120               # a 7:59 candle can lag the clock; no_range on
 # non-professionals, electronic. That is the EXCHANGE fee only: Coinbase Financial Markets' own
 # commission is not in it, and the 2026 schedule could not be read. Olu chose this figure.
 FEE_PER_SIDE = 0.10
-FEE_NOTE = "fee: $0.10/side (CDE 2024 filing, non-professional, exchange fee only)"
+FEE_NOTE = "the exchange fee per side (CDE 2024 filing, non-professional, exchange fee only)"      # no amounts on a public page (2026-11-28)
 READ_AT = 10                      # Olu reviews at 10+ settled nights per variant
 MAX_BOOK_AGE_S = 5                # a book whose own timestamp is older than this is stale
 BOOK_WAIT_S = 12                  # re-poll an invalid book this long before giving up on it

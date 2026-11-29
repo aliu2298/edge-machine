@@ -24,10 +24,6 @@ def _num(x, fmt="{:+.1f}"):
     return "—" if x is None else fmt.format(x)
 
 
-def _usd(x):
-    return "—" if x is None else f"${x:+.2f}"
-
-
 def _ct(r):
     """The row's range start in Chicago time ('8:30 pm CDT'): the same UTC instant is 8:30 pm CDT until
     Nov 1 and 7:30 pm CST after."""
@@ -72,7 +68,7 @@ def _row(r):
         spreads, net = f'book invalid ({esc(side)}) · {esc(r.get("entry_book_invalid") or r.get("exit_book_invalid") or "")}', "— · —"
     else:
         spreads = f'{_num(r.get("entry_spread_bp"), "{:.1f}")} / {_num(r.get("exit_spread_bp"), "{:.1f}")}'
-        net = f'{_num(r.get("net_bp"))} · {_usd(r.get("net_usd"))}'
+        net = _num(r.get("net_bp"))                    # bp only: no amounts on a public page (2026-11-28)
     return (f'<tr{mut}>{head}<td>{esc(r["side"])}</td><td class="num">{entry}</td><td class="num">{exit_}</td>'
             f'<td class="num">{_num(r.get("gross_bp"))}</td><td class="num">{spreads}</td>'
             f'<td class="num">{net}</td></tr>')
@@ -86,7 +82,7 @@ def _summary_row(variant, key, label, rows):
         cells = '<td class="num">0</td>' + '<td class="num">—</td>' * 5
     else:
         cells = (f'<td class="num">{s["n"]}</td><td class="num">{s["win"] * 100:.0f}%</td>'
-                 f'<td class="num">{_num(s["gross"])}</td><td class="num">{_num(s["net"])} · {_usd(s["net_usd"])}</td>'
+                 f'<td class="num">{_num(s["gross"])}</td><td class="num">{_num(s["net"])}</td>'
                  f'<td class="num">{_num(s["spread"], "{:.1f}")}</td><td class="num">{_num(s["t"], "{:+.2f}")}</td>')
     out = f'<tr><td>{esc(name)}</td><td>{esc(label)}</td>{cells}</tr>'
     g = G.gross_summary(mine)
@@ -134,7 +130,7 @@ def _variant_row(v, rows):
             + L.fold("Nightly rows, every anchor",
                      '<div class="tbl"><table><thead><tr><th>Night</th><th>Variant</th><th>Anchor</th><th>Side</th>'
                      '<th class="num">Entry</th><th class="num">Exit</th><th class="num">Gross bp</th>'
-                     '<th class="num">Spread bp entry / exit</th><th class="num">Net bp · $</th></tr></thead>'
+                     '<th class="num">Spread bp entry / exit</th><th class="num">Net bp</th></tr></thead>'
                      f'<tbody>{nights}</tbody></table></div>'))
     win = "—" if s["win"] is None else f'{s["win"] * 100:.0f}%'
     net = "—" if s["net"] is None else f'{_num(s["net"])}bp'
@@ -157,10 +153,10 @@ def section(state=None):
     lanes = L.rules_list([_variant_row(v, rows) for v in G.VARIANTS], first="Variant", key="gold-orb")
     full = L.fold("Every anchor, the backfill and the gross-only lines", f"""
 <div class="tbl"><table><thead><tr><th>Variant</th><th>Anchor</th><th class="num">Settled nights</th>
-<th class="num">Won</th><th class="num">Avg gross bp</th><th class="num">Avg net bp · $</th>
+<th class="num">Won</th><th class="num">Avg gross bp</th><th class="num">Avg net bp</th>
 <th class="num">Avg spread bp</th><th class="num">t (net)</th></tr></thead>
 <tbody>{summ}</tbody></table></div>
-<p class="sm mut">Olu reviews at {G.READ_AT}+ settled nights per variant. Net buys at the ask and sells at the bid
+<p class="sm mut">Reviewed at {G.READ_AT}+ settled nights per variant. Net buys at the ask and sells at the bid
 (the book at the entry poll and the exit poll), {esc(G.FEE_NOTE)}. Won = net above zero.
 † nothing traded in the entry minute: the first open after it. * nothing traded in the exit
 minute: the last price before it. Last run {esc(last or "not yet")}.</p>""")
