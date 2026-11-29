@@ -258,8 +258,8 @@ print("\ncopy")
 ov = B.section(stb, bdoc)
 a24 = Q.stats([p for s in Q.SECTIONS for d in Q.DIRS for p in stb["rules"][Q.lane(s, d)]["picks"]])
 b24 = Q.stats([p for s in Q.SECTIONS for d in Q.DIRS for p in stb["rules"][Q.lane(s, d, True)]["picks"]])
-check("an overall line under the header: lane won-lost, return v blind return and its won-lost",
-      f'<b>All sections:</b> {a24["won"]}-{a24["n"] - a24["won"]} · {B._pct(a24["ret"], True)} v blind {B._pct(b24["ret"], True)} ({b24["won"]}-{b24["n"] - b24["won"]})</p>' in ov, True)
+check("an overall line under the header: lane won-lost, return v blind return and its won-lost, labelled incl. backfill (2026-11-28)",
+      f'<b>All sections (incl. backfill):</b> {a24["won"]}-{a24["n"] - a24["won"]} · {B._pct(a24["ret"], True)} v blind {B._pct(b24["ret"], True)} ({b24["won"]}-{b24["n"] - b24["won"]})</p>' in ov, True)
 check("the overall return is profit over price plus fee across the settled rows",
       round(a24["ret"], 6), round(sum(p["profit"] for ln in stb["rules"].values() for p in ln["picks"] if p["rule"].count("blind") == 0 and p.get("profit") is not None)
                                    / sum(Q.cost(p["price"]) for ln in stb["rules"].values() for p in ln["picks"] if p["rule"].count("blind") == 0 and p.get("profit") is not None), 6))
