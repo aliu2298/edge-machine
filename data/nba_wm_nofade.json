@@ -49919,15 +49919,329 @@
    "night": "2026-11-28",
    "tip": 1795914000,
    "version": "nofade-v2"
+  },
+  {
+   "buckets": [
+    {
+     "P": 0.86,
+     "ask": {
+      "how": "print",
+      "last": 0.83,
+      "printed": 44.81,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "bucket": "11-20",
+     "fills": {
+      "d65": null,
+      "d75": null,
+      "d85": {
+       "cost": 0.73345,
+       "fill_at": 1795990906,
+       "fill_print": 0.66,
+       "limit": 0.73,
+       "printed": 62.93,
+       "profit": 0.12444,
+       "profit_touch": 0.12444,
+       "reason": "sold",
+       "sold_at": 1795991843,
+       "sold_touch_at": 1795991843,
+       "won": true
+      }
+     },
+     "id": "KXNBAWINMARGIN-26NOV29MIACLE-MIA11TO20",
+     "no_wins": true,
+     "spread": 0.02,
+     "team": "MIA"
+    },
+    {
+     "P": 0.89,
+     "ask": {
+      "how": "print",
+      "last": 0.89,
+      "printed": 885.79,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "bucket": "6-10",
+     "fills": {
+      "d65": {
+       "cost": 0.58426,
+       "fill_at": 1795993502,
+       "fill_print": 0.53,
+       "limit": 0.58,
+       "printed": 139.52,
+       "profit": 0.30402,
+       "profit_touch": 0.30402,
+       "reason": "sold",
+       "sold_at": 1795993770,
+       "sold_touch_at": 1795993770,
+       "won": true
+      },
+      "d75": {
+       "cost": 0.67387,
+       "fill_at": 1795993490,
+       "fill_print": 0.65,
+       "limit": 0.67,
+       "printed": 245.62,
+       "profit": 0.21442,
+       "profit_touch": 0.21442,
+       "reason": "sold",
+       "sold_at": 1795993770,
+       "sold_touch_at": 1795993770,
+       "won": true
+      },
+      "d85": {
+       "cost": 0.76319,
+       "fill_at": 1795990243,
+       "fill_print": 0.74,
+       "limit": 0.76,
+       "printed": 1443.21,
+       "profit": 0.12509,
+       "profit_touch": 0.12509,
+       "reason": "sold",
+       "sold_at": 1795992538,
+       "sold_touch_at": 1795992538,
+       "won": true
+      }
+     },
+     "id": "KXNBAWINMARGIN-26NOV29MIACLE-MIA6TO10",
+     "no_wins": true,
+     "spread": 0.02,
+     "team": "MIA"
+    },
+    {
+     "P": 0.88,
+     "ask": {
+      "how": "print",
+      "last": 0.85,
+      "printed": 143.14,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "bucket": "1-5",
+     "fills": {
+      "d65": {
+       "cost": 0.57429,
+       "fill_at": 1795993132,
+       "fill_print": 0.5,
+       "limit": 0.57,
+       "printed": 1336.21,
+       "profit": 0.30386,
+       "profit_touch": 0.30386,
+       "reason": "sold",
+       "sold_at": 1795993691,
+       "sold_touch_at": 1795993691,
+       "won": true
+      },
+      "d75": {
+       "cost": 0.66393,
+       "fill_at": 1795992393,
+       "fill_print": 0.65,
+       "limit": 0.66,
+       "printed": 1508.05,
+       "profit": 0.21422,
+       "profit_touch": 0.21422,
+       "reason": "sold",
+       "sold_at": 1795993691,
+       "sold_touch_at": 1795993691,
+       "won": true
+      },
+      "d85": {
+       "cost": 0.75328,
+       "fill_at": 1795991950,
+       "fill_print": 0.7,
+       "limit": 0.75,
+       "printed": 2176.32,
+       "profit": 0.12487,
+       "profit_touch": 0.12487,
+       "reason": "sold",
+       "sold_at": 1795993691,
+       "sold_touch_at": 1795993691,
+       "won": true
+      }
+     },
+     "id": "KXNBAWINMARGIN-26NOV29MIACLE-MIA1TO5",
+     "no_wins": false,
+     "spread": 0.02,
+     "team": "MIA"
+    },
+    {
+     "P": 0.87,
+     "ask": {
+      "how": "print",
+      "last": 0.86,
+      "printed": 1102.11,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "bucket": "1-5",
+     "fills": {
+      "d65": {
+       "cost": 0.57429,
+       "fill_at": 1795992952,
+       "fill_print": 0.56,
+       "limit": 0.57,
+       "printed": 44.52,
+       "profit": 0.29373,
+       "profit_touch": 0.29373,
+       "reason": "sold",
+       "sold_at": 1795993315,
+       "sold_touch_at": 1795993315,
+       "won": true
+      },
+      "d75": {
+       "cost": 0.65398,
+       "fill_at": 1795992535,
+       "fill_print": 0.61,
+       "limit": 0.65,
+       "printed": 380.64,
+       "profit": 0.21404,
+       "profit_touch": 0.21404,
+       "reason": "sold",
+       "sold_at": 1795993315,
+       "sold_touch_at": 1795993315,
+       "won": true
+      },
+      "d85": {
+       "cost": 0.74337,
+       "fill_at": 1795992016,
+       "fill_print": 0.7,
+       "limit": 0.74,
+       "printed": 592.78,
+       "profit": 0.12465,
+       "profit_touch": 0.12465,
+       "reason": "sold",
+       "sold_at": 1795993315,
+       "sold_touch_at": 1795993315,
+       "won": true
+      }
+     },
+     "id": "KXNBAWINMARGIN-26NOV29MIACLE-CLE1TO5",
+     "no_wins": true,
+     "spread": 0.01,
+     "team": "CLE"
+    },
+    {
+     "P": 0.89,
+     "ask": {
+      "last": null,
+      "printed": 3.14,
+      "reason": "3.14 contracts traded at or through the ask within 60 minutes (under 10)",
+      "source": "replayed",
+      "status": "unverified"
+     },
+     "bucket": "6-10",
+     "fills": {
+      "d65": null,
+      "d75": {
+       "cost": 0.67387,
+       "fill_at": 1795992598,
+       "fill_print": 0.65,
+       "limit": 0.67,
+       "printed": 14.18,
+       "profit": 0.21442,
+       "profit_touch": 0.21442,
+       "reason": "sold",
+       "sold_at": 1795993001,
+       "sold_touch_at": 1795993001,
+       "won": true
+      },
+      "d85": {
+       "cost": 0.76319,
+       "fill_at": 1795992544,
+       "fill_print": 0.74,
+       "limit": 0.76,
+       "printed": 726.09,
+       "profit": 0.12509,
+       "profit_touch": 0.12509,
+       "reason": "sold",
+       "sold_at": 1795993001,
+       "sold_touch_at": 1795993001,
+       "won": true
+      }
+     },
+     "id": "KXNBAWINMARGIN-26NOV29MIACLE-CLE6TO10",
+     "no_wins": true,
+     "spread": 0.02,
+     "team": "CLE"
+    },
+    {
+     "P": 0.86,
+     "ask": {
+      "last": null,
+      "printed": 0,
+      "reason": "0 contracts traded at or through the ask within 60 minutes (under 10)",
+      "source": "replayed",
+      "status": "unverified"
+     },
+     "bucket": "11-20",
+     "fills": {
+      "d65": null,
+      "d75": null,
+      "d85": null
+     },
+     "id": "KXNBAWINMARGIN-26NOV29MIACLE-CLE11TO20",
+     "no_wins": true,
+     "spread": 0.02,
+     "team": "CLE"
+    },
+    {
+     "P": 0.94,
+     "ask": {
+      "last": null,
+      "printed": 0,
+      "reason": "0 contracts traded at or through the ask within 60 minutes (under 10)",
+      "source": "replayed",
+      "status": "unverified"
+     },
+     "bucket": "21+",
+     "fills": {
+      "d65": null,
+      "d75": null,
+      "d85": null
+     },
+     "id": "KXNBAWINMARGIN-26NOV29MIACLE-CLE21PLUS",
+     "no_wins": true,
+     "spread": 0.02,
+     "team": "CLE"
+    },
+    {
+     "P": 0.95,
+     "ask": {
+      "last": null,
+      "printed": 0,
+      "reason": "0 contracts traded at or through the ask within 60 minutes (under 10)",
+      "source": "replayed",
+      "status": "unverified"
+     },
+     "bucket": "21+",
+     "fills": {
+      "d65": null,
+      "d75": null,
+      "d85": null
+     },
+     "id": "KXNBAWINMARGIN-26NOV29MIACLE-MIA21PLUS",
+     "no_wins": true,
+     "spread": 0.02,
+     "team": "MIA"
+    }
+   ],
+   "event": "KXNBAWINMARGIN-26NOV29MIACLE",
+   "insample": false,
+   "logged": "2026-11-29T23:22:01.154072+00:00",
+   "night": "2026-11-29",
+   "tip": 1795984200,
+   "version": "nofade-v2"
   }
  ],
  "error": null,
  "lane": "nba_wm_nofade",
- "last_run": "2026-11-29T17:12:56.945361+00:00",
+ "last_run": "2026-11-29T23:22:01.154072+00:00",
  "observations": {
-  "at": "2026-11-29T17:12:56.945361+00:00",
+  "at": "2026-11-29T23:22:01.154072+00:00",
   "errors": [],
-  "new": 0,
+  "new": 1,
   "waiting": 0
  },
  "seen": {
@@ -50129,6 +50443,7 @@
   "KXNBAWINMARGIN-26NOV28OKCMIL": "2026-11-29T07:59:57.271729+00:00",
   "KXNBAWINMARGIN-26NOV28ORLWAS": "2026-11-29T00:51:15.934691+00:00",
   "KXNBAWINMARGIN-26NOV28PHIHOU": "2026-11-29T07:59:57.271729+00:00",
+  "KXNBAWINMARGIN-26NOV29MIACLE": "2026-11-29T23:22:01.154072+00:00",
   "KXNBAWINMARGIN-26OCT20BOSDET": "2026-10-30T19:46:54.954817+00:00",
   "KXNBAWINMARGIN-26OCT20OKCSAS": "2026-10-30T19:46:54.954817+00:00",
   "KXNBAWINMARGIN-26OCT20PHINYK": "2026-10-30T19:46:54.954817+00:00",
