@@ -1,6 +1,6 @@
 """The Soccer page as one ranked index (2026-11-28, Olu: "see everything at one roll", like nba.html).
 
-Presentation only: no rule, ledger or bot changes. Every figure is read from the ledgers the page already reads.
+Presentation only: no rule or ledger changes. Every figure is read from the ledgers the page already reads.
 
   * One table per stage, open: Production, Sandbox (paper), and the Club 82 lanes with their every-game controls. Each table
     is ranked on every build: best ROI first, ties to the larger settled count. A rule with under 10 settled sits below a
@@ -17,6 +17,7 @@ import html as _h
 import re
 
 import club82 as C
+import fmt
 import club_v2_page as P
 import nba_index as NI
 import sport_page as SP
@@ -36,8 +37,8 @@ def esc(x):
 
 # ------------------------------------------------------------------ percentages, never money
 def pct_of_stake(profit, stake=100.0):
-    """A result as a return on the stake: profit 105.15 on a 100 stake is +105.2%."""
-    return f"{float(profit) / stake * 100:+.1f}%".replace("-", "−")
+    """A result as a return on the stake (fmt.pct_of_stake)."""
+    return fmt.pct_of_stake(profit, stake)
 
 
 # ------------------------------------------------------------------ light pick lists
@@ -195,7 +196,8 @@ def unique_names(rows, name_of):
     out = {}
     for r, nm in zip(rows, names):
         if names.count(nm) > 1:
-            nm = f"{nm} · {r['since'][:10]}" if r.get("since") else f"{nm} · {r['name']}"
+            d0 = _day(r.get("since")) if r.get("since") else None
+            nm = f"{nm} · from {d0.strftime('%b')} {d0.day}" if d0 else f"{nm} · {r['name']}"
         out[id(r)] = nm
     return out
 

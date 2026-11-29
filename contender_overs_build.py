@@ -32,7 +32,7 @@ def section(state=None):
     rows = []
     for p in recent[:25]:
         res = {"open": "open", "won": "won", "lost": "lost", "no_result": "no result"}.get(p["status"], p["status"])
-        money = f" · ${p['profit']:+.2f}" if p.get("profit") is not None else ""
+        money = f" · {fmt.pct_of_stake(p['profit'])}" if p.get("profit") is not None else ""
         tops = ", ".join(f"{c['team']} {c['mid'] * 100:.0f}c" for c in p.get("contenders") or [])
         rows.append(f'<tr><td>{esc(fmt.when(p["start"]) if p.get("start") else "")}</td><td>{esc(p["match"])}</td>'
                     f'<td>{esc(", ".join(p.get("contenders_in") or []))}</td><td class="mut">{esc(tops)}</td>'

@@ -228,3 +228,8 @@ def contest(name):
     """
     text = str(name or "")
     return text.replace(" v ", " vs ").replace(" vs. ", " vs ")
+
+
+def pct_of_stake(profit, stake=100.0):
+    """A result as a return on its stake (public pages show percentages, never a money amount): 105.15 on a 100 stake is +105.2%."""
+    return f"{float(profit) / stake * 100:+.1f}%".replace("-", "−")
