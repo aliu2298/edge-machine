@@ -49299,13 +49299,143 @@
    "night": "2026-11-28",
    "tip": 1795903200,
    "version": "nofade-v2"
+  },
+  {
+   "buckets": [
+    {
+     "P": 0.93,
+     "ask": {
+      "last": null,
+      "printed": 0,
+      "reason": "0 contracts traded at or through the ask within 60 minutes (under 10)",
+      "source": "replayed",
+      "status": "unverified"
+     },
+     "bucket": "1-5",
+     "fills": {
+      "d65": {
+       "cost": 0.6042,
+       "fill_at": 1795915917,
+       "fill_print": 0.51,
+       "limit": 0.6,
+       "printed": 348.96,
+       "profit": -0.6042,
+       "profit_touch": -0.6042,
+       "reason": "settled",
+       "sold_at": null,
+       "sold_touch_at": null,
+       "won": false
+      },
+      "d75": {
+       "cost": 0.70367,
+       "fill_at": 1795914603,
+       "fill_print": 0.67,
+       "limit": 0.7,
+       "printed": 391.47,
+       "profit": 0.22519,
+       "profit_touch": 0.22519,
+       "reason": "sold",
+       "sold_at": 1795915554,
+       "sold_touch_at": 1795915554,
+       "won": true
+      },
+      "d85": {
+       "cost": 0.7929,
+       "fill_at": 1795912895,
+       "fill_print": 0.78,
+       "limit": 0.79,
+       "printed": 827.1,
+       "profit": 0.13596,
+       "profit_touch": 0.13596,
+       "reason": "sold",
+       "sold_at": 1795915554,
+       "sold_touch_at": 1795915554,
+       "won": true
+      }
+     },
+     "id": "KXNBAWINMARGIN-26NOV28BKNCHA-BKN1TO5",
+     "no_wins": false,
+     "spread": 0.05,
+     "team": "BKN"
+    },
+    {
+     "P": 0.81,
+     "ask": {
+      "last": null,
+      "printed": 0,
+      "reason": "0 contracts traded at or through the ask within 60 minutes (under 10)",
+      "source": "replayed",
+      "status": "unverified"
+     },
+     "bucket": "11-20",
+     "fills": {
+      "d65": null,
+      "d75": null,
+      "d85": {
+       "cost": 0.69374,
+       "fill_at": 1795907171,
+       "fill_print": 0.68,
+       "limit": 0.69,
+       "printed": 576.88,
+       "profit": 0.11356,
+       "profit_touch": 0.11356,
+       "reason": "sold",
+       "sold_at": 1795908681,
+       "sold_touch_at": 1795908681,
+       "won": true
+      }
+     },
+     "id": "KXNBAWINMARGIN-26NOV28BKNCHA-CHA11TO20",
+     "no_wins": true,
+     "spread": 0.05,
+     "team": "CHA"
+    },
+    {
+     "P": 0.87,
+     "ask": {
+      "last": null,
+      "printed": 0,
+      "reason": "0 contracts traded at or through the ask within 60 minutes (under 10)",
+      "source": "replayed",
+      "status": "unverified"
+     },
+     "bucket": "21+",
+     "fills": {
+      "d65": null,
+      "d75": null,
+      "d85": {
+       "cost": 0.74337,
+       "fill_at": 1795907181,
+       "fill_print": 0.73,
+       "limit": 0.74,
+       "printed": 533.09,
+       "profit": 0.12465,
+       "profit_touch": 0.12465,
+       "reason": "sold",
+       "sold_at": 1795907629,
+       "sold_touch_at": 1795907629,
+       "won": true
+      }
+     },
+     "id": "KXNBAWINMARGIN-26NOV28BKNCHA-CHA21PLUS",
+     "no_wins": true,
+     "spread": 0.02,
+     "team": "CHA"
+    }
+   ],
+   "event": "KXNBAWINMARGIN-26NOV28BKNCHA",
+   "insample": false,
+   "logged": "2026-11-29T02:31:56.881634+00:00",
+   "night": "2026-11-28",
+   "tip": 1795906800,
+   "version": "nofade-v2"
   }
  ],
  "error": null,
  "lane": "nba_wm_nofade",
- "last_run": "2026-11-29T00:51:15.934691+00:00",
+ "last_run": "2026-11-29T02:31:56.881634+00:00",
  "observations": {
-  "at": "2026-11-29T00:51:15.934691+00:00",
+  "at": "2026-11-29T02:31:56.881634+00:00",
   "errors": [],
   "new": 1,
   "waiting": 0
@@ -49504,6 +49634,7 @@
   "KXNBAWINMARGIN-26NOV27MILDET": "2026-11-28T10:56:02.230847+00:00",
   "KXNBAWINMARGIN-26NOV27NOPLAC": "2026-11-28T10:56:02.230847+00:00",
   "KXNBAWINMARGIN-26NOV27PHIIND": "2026-11-28T10:56:02.230847+00:00",
+  "KXNBAWINMARGIN-26NOV28BKNCHA": "2026-11-29T02:31:56.881634+00:00",
   "KXNBAWINMARGIN-26NOV28ORLWAS": "2026-11-29T00:51:15.934691+00:00",
   "KXNBAWINMARGIN-26OCT20BOSDET": "2026-10-30T19:46:54.954817+00:00",
   "KXNBAWINMARGIN-26OCT20OKCSAS": "2026-10-30T19:46:54.954817+00:00",
