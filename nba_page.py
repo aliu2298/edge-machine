@@ -43,6 +43,10 @@ NO85_ID = NO85.LANE                                     # 2026-11-29: NO at 85% 
 YES610_ID = Y610.LANE                                    # 2026-11-28: the version 3 YES split on the 6-10 bucket only (paper)
 YES3P_ID, NO75_ID = V4.RULE_V3["lane"], V4.NO75_LANE      # the Sandbox comparison lanes: the version 3 YES rule and the 75% NO bid, on paper
 SWITCH_ON = V4P.SWITCH_ON
+RETIRED_ON = V4P.RETIRED_ON
+# 2026-11-29: both Nov 8 rules move to the Retired block, records intact; their replay takes nothing from this night on (nba_wm_v4prod.RETIRED_ON).
+RETIRE_REASON = (f"Retired {RETIRED_ON}: the in-game price spike both lanes relied on ended around Nov 8 (see the Nov 29 research); "
+                 "live Nov 3–28 YES 147–22–192 +3.4%, NO 113–43 +5.4%, both negative since Nov 8.")
 LIVE_KEY = {YES_ID: "nba_wm_yes", NO_ID: "nba_wm_nofade"}
 RULE_LINES = {
     YES_ID: ("Entry: buy YES on a 1-5 or 6-10 win margin bucket (either team) at the ask, 10-20c, an hour before the tip.",
@@ -648,6 +652,8 @@ def rules_section(chaos=None, nofade=None, v3=None, live=None, now=None, v4=None
             details[lane] = fn()
         except Exception as exc:                                # noqa: BLE001
             details[lane] = f'<p class="sm mut">This lane\'s details could not be built ({esc(type(exc).__name__)}).</p>'
+    for lane in (YES_ID, NO_ID):
+        details[lane] = f'<p class="sm retired-reason"><b>{esc(RETIRE_REASON)}</b></p>' + details.get(lane, "")
     sp = spec(rows_, details)
     import nba_wm_production as P
     d, st, _blob = P.page_inputs({"quotes": []}, {"pairs": {}}, {"leads": {}, "pairs": {}}, chaos, nofade, now=now, v3=v3, v4=v4p)
@@ -658,6 +664,8 @@ def rules_section(chaos=None, nofade=None, v3=None, live=None, now=None, v4=None
         for r in rows_:
             if r["name"] in (YES3P_ID, NO75_ID, YES5_ID, NO5_ID):
                 r["v"], r["gone"] = "retired", "Paper comparison lane: no edge; its record stays"
+            elif r["name"] in (YES_ID, NO_ID):
+                r["v"], r["gone"] = "retired", RETIRE_REASON
         try:
             import nba_qlines as _Q
             rows_ = rows_ + NI.rows(_Q.load())
@@ -665,7 +673,7 @@ def rules_section(chaos=None, nofade=None, v3=None, live=None, now=None, v4=None
             pass
     if moved_out is not None:
         # 2026-11-28 (Olu): the version 3, 75% and version 5 paper rows are comparisons with no edge: they go to the page's Retired block, records and details intact.
-        cmp_ids = {YES3P_ID, NO75_ID, YES5_ID, NO5_ID}
+        cmp_ids = {YES3P_ID, NO75_ID, YES5_ID, NO5_ID, YES_ID, NO_ID}       # + the two Nov 8 rules, retired 2026-11-29
         moved = [r for r in rows_ if r["name"] in cmp_ids]
         keep = [r for r in rows_ if r["name"] not in cmp_ids]
         head = tiles([r for r in keep if r["sport"] == "nba_wm"], d, st, live, v3, v4p) + SP.filters_html(sp, keep)
