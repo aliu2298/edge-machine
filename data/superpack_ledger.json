@@ -136,6 +136,10 @@
    "at": "2026-11-28T22:41:03.738563+00:00",
    "pool": "opposite"
   },
+  "[\"btts_sa_ledger.json\", \"NO\", [\"NO:KXBRASILEIROBTTS-26NOV29ATLVDG\", \"no\"]]": {
+   "at": "2026-11-29T21:13:34.857473+00:00",
+   "pool": "opposite"
+  },
   "[\"btts_sa_ledger.json\", \"NO\", [\"NO:KXBRASILEIROBTTS-26NOV29CFCFLA\", \"no\"]]": {
    "at": "2026-11-29T17:51:17.460317+00:00",
    "pool": "opposite"
@@ -290,6 +294,10 @@
   },
   "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXBRASILEIROBTTS-26NOV28BOTBAH\", \"yes\"]]": {
    "at": "2026-11-28T22:41:03.738563+00:00",
+   "pool": "opposite"
+  },
+  "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXBRASILEIROBTTS-26NOV29ATLVDG\", \"yes\"]]": {
+   "at": "2026-11-29T21:13:34.857473+00:00",
    "pool": "opposite"
   },
   "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXBRASILEIROBTTS-26NOV29CFCFLA\", \"yes\"]]": {
@@ -7989,7 +7997,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-11-29T21:04:59.245587+00:00",
+ "last_run": "2026-11-29T21:13:34.857473+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -23864,14 +23872,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"B3\", [\"B3:KXEREDIVISIETOTAL-26NOV29NIJTWE\", \"yes\"]]",
    "price": 0.51,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-11-29T21:01:47.625452+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXSERIEATEAMTOTAL-26NOV29COMJUV-JUV2",
@@ -25322,6 +25330,24 @@
    "list": "pool",
    "logged": "2026-11-29T20:02:05.195597+00:00",
    "pid": "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXBRASILEIROBTTS-26NOV29MIRCAP\", \"yes\"]]",
+   "side": "yes",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-11-29T21:13:34.857473+00:00",
+   "contract": "KXBRASILEIROBTTS-26NOV29ATLVDG-BTTS",
+   "list": "pool",
+   "logged": "2026-11-29T21:01:48.002052+00:00",
+   "pid": "[\"btts_sa_ledger.json\", \"NO\", [\"NO:KXBRASILEIROBTTS-26NOV29ATLVDG\", \"no\"]]",
+   "side": "no",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-11-29T21:13:34.857473+00:00",
+   "contract": "KXBRASILEIROBTTS-26NOV29ATLVDG-BTTS",
+   "list": "pool",
+   "logged": "2026-11-29T21:01:48.002052+00:00",
+   "pid": "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXBRASILEIROBTTS-26NOV29ATLVDG\", \"yes\"]]",
    "side": "yes",
    "why": "active lanes are on both sides of this contract"
   }
