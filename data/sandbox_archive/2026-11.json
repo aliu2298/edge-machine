@@ -272857,5 +272857,39 @@
   "start": "2026-11-22T19:10:00+00:00",
   "status": "graded",
   "venue": "polymarket_us"
+ },
+ {
+  "bet": false,
+  "compact": true,
+  "id": "ftts_market:KXMLSFTTS-26NOV22NSHCIN-CIN",
+  "logged": "2026-11-21T21:09:51+00:00",
+  "market_id": "KXMLSFTTS-26NOV22NSHCIN-CIN",
+  "price_a": 0.31,
+  "price_b": 0.71,
+  "price_draw": null,
+  "result": "a",
+  "settled": "2026-11-22T23:04:43+00:00",
+  "source": "ftts_market",
+  "sport": "soccer_ftts",
+  "start": "2026-11-22T21:00:00+00:00",
+  "status": "graded",
+  "venue": "kalshi_binary"
+ },
+ {
+  "bet": false,
+  "compact": true,
+  "id": "ftts_market:KXMLSFTTS-26NOV22NSHCIN-NSH",
+  "logged": "2026-11-21T21:09:51+00:00",
+  "market_id": "KXMLSFTTS-26NOV22NSHCIN-NSH",
+  "price_a": 0.68,
+  "price_b": 0.34,
+  "price_draw": null,
+  "result": "b",
+  "settled": "2026-11-22T23:04:43+00:00",
+  "source": "ftts_market",
+  "sport": "soccer_ftts",
+  "start": "2026-11-22T21:00:00+00:00",
+  "status": "graded",
+  "venue": "kalshi_binary"
  }
 ]
