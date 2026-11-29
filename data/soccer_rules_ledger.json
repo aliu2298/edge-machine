@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-11-29T14:47:11.088921+00:00",
+ "last_run": "2026-11-29T15:01:42.166191+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -390,11 +390,14 @@
      "line": 3.5,
      "logged": "2026-11-29T11:32:00.483866+00:00",
      "match": "Valencia v Osasuna",
+     "payout": 1.0,
      "price": 0.79,
+     "profit": 24.75,
      "rule": "A3",
+     "settled": "2026-11-29T15:01:42.166191+00:00",
      "side": "no",
      "start": "2026-11-29T13:00Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLALIGATOTAL-26NOV29VCFOSA-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Valencia O-D- v Osasuna O-D+ \u00b7 Under 3.5 NO 0.79"
@@ -6121,14 +6124,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-28T15:16:38.573477+00:00",
-   "candidates": 0,
-   "due": 2,
-   "labelled": 2,
-   "matched": 0,
-   "new": 0
-  },
-  {
    "at": "2026-11-28T15:32:01.444694+00:00",
    "candidates": 1,
    "due": 3,
@@ -6526,6 +6521,14 @@
    "due": 4,
    "labelled": 4,
    "matched": 2,
+   "new": 0
+  },
+  {
+   "at": "2026-11-29T15:01:42.166191+00:00",
+   "candidates": 1,
+   "due": 5,
+   "labelled": 5,
+   "matched": 1,
    "new": 0
   }
  ],
