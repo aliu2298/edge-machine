@@ -45,9 +45,9 @@
    },
    {
     "median": 0.5,
-    "n": 11,
+    "n": 12,
     "name": "AFC Bournemouth",
-    "rate": 0.6364,
+    "rate": 0.6667,
     "safe": 0.5
    },
    {
@@ -284,6 +284,13 @@
    {
     "median": 0.0,
     "n": 12,
+    "name": "Hull City",
+    "rate": 0.5,
+    "safe": null
+   },
+   {
+    "median": 0.0,
+    "n": 12,
     "name": "Le Mans",
     "rate": 0.5,
     "safe": 0.5
@@ -306,6 +313,13 @@
     "median": 0.0,
     "n": 12,
     "name": "Paris FC",
+    "rate": 0.5,
+    "safe": null
+   },
+   {
+    "median": 0.0,
+    "n": 12,
+    "name": "Tottenham Hotspur",
     "rate": 0.5,
     "safe": null
    },
@@ -388,9 +402,9 @@
    },
    {
     "median": -0.5,
-    "n": 11,
+    "n": 12,
     "name": "Crystal Palace",
-    "rate": 0.3636,
+    "rate": 0.4167,
     "safe": null
    },
    {
@@ -451,9 +465,9 @@
    },
    {
     "median": -0.5,
-    "n": 11,
+    "n": 12,
     "name": "Fulham",
-    "rate": 0.1818,
+    "rate": 0.1667,
     "safe": 0.5
    },
    {
@@ -468,13 +482,6 @@
     "n": 13,
     "name": "Genoa",
     "rate": 0.3077,
-    "safe": null
-   },
-   {
-    "median": -0.5,
-    "n": 11,
-    "name": "Hull City",
-    "rate": 0.4545,
     "safe": null
    },
    {
@@ -640,23 +647,9 @@
    },
    {
     "median": -0.5,
-    "n": 11,
-    "name": "Sunderland",
-    "rate": 0.0909,
-    "safe": null
-   },
-   {
-    "median": -0.5,
     "n": 13,
     "name": "Torino",
     "rate": 0.3077,
-    "safe": null
-   },
-   {
-    "median": -0.5,
-    "n": 11,
-    "name": "Tottenham Hotspur",
-    "rate": 0.4545,
     "safe": null
    },
    {
@@ -706,6 +699,13 @@
     "n": 12,
     "name": "Nottingham Forest",
     "rate": 0.3333,
+    "safe": null
+   },
+   {
+    "median": -1.0,
+    "n": 12,
+    "name": "Sunderland",
+    "rate": 0.0833,
     "safe": null
    },
    {
@@ -873,9 +873,9 @@
    },
    {
     "median": 1.5,
-    "n": 11,
+    "n": 12,
     "name": "Fulham",
-    "rate": 0.8182,
+    "rate": 0.8333,
     "safe": 3.5
    },
    {
@@ -894,9 +894,9 @@
    },
    {
     "median": 1.5,
-    "n": 11,
+    "n": 12,
     "name": "Hull City",
-    "rate": 0.7273,
+    "rate": 0.6667,
     "safe": 4.5
    },
    {
@@ -978,16 +978,16 @@
    },
    {
     "median": 1.5,
-    "n": 11,
+    "n": 12,
     "name": "Sunderland",
-    "rate": 0.8182,
+    "rate": 0.8333,
     "safe": 3.5
    },
    {
     "median": 1.5,
-    "n": 11,
+    "n": 12,
     "name": "Tottenham Hotspur",
-    "rate": 0.8182,
+    "rate": 0.8333,
     "safe": 3.5
    },
    {
@@ -1069,9 +1069,9 @@
    },
    {
     "median": 0.5,
-    "n": 11,
+    "n": 12,
     "name": "AFC Bournemouth",
-    "rate": 0.7273,
+    "rate": 0.75,
     "safe": 4.5
    },
    {
@@ -1406,13 +1406,6 @@
    {
     "median": -0.5,
     "n": 11,
-    "name": "Crystal Palace",
-    "rate": 0.3636,
-    "safe": 5.5
-   },
-   {
-    "median": -0.5,
-    "n": 11,
     "name": "Eintracht Frankfurt",
     "rate": 0.2727,
     "safe": 5.5
@@ -1544,6 +1537,13 @@
     "safe": 5.5
    },
    {
+    "median": -1.0,
+    "n": 12,
+    "name": "Crystal Palace",
+    "rate": 0.3333,
+    "safe": 5.5
+   },
+   {
     "median": -1.5,
     "n": 18,
     "name": "Barcelona",
@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-11-29",
- "last_run": "2026-11-29T16:00:33.923030+00:00",
+ "last_run": "2026-11-29T16:15:28.080570+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -1754,6 +1754,35 @@
      "team": "Barcelona",
      "team_side": "away",
      "ticker": "KXLALIGATEAMTOTAL-26NOV29DEPBAR-BAR2"
+    },
+    {
+     "ask": 0.81,
+     "bid": 0.79,
+     "event": "KXSERIEATEAMTOTAL-26NOV29ROMMON",
+     "id": "club82_tt15:KXSERIEATEAMTOTAL-26NOV29ROMMON:home",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Serie A",
+     "line": 1.5,
+     "logged": "2026-11-29T16:15:28.080570+00:00",
+     "match": "AS Roma v Monza",
+     "matches": "club82_tt15_blind:KXSERIEATEAMTOTAL-26NOV29ROMMON:home",
+     "opponent": "Monza",
+     "price": 0.81,
+     "qualifying_teams": [
+      "AS Roma"
+     ],
+     "rates": {
+      "away": "6/12",
+      "home": "15/17"
+     },
+     "rule": "club82_tt15",
+     "side": "yes",
+     "start": "2026-11-29T17:00Z",
+     "status": "open",
+     "team": "AS Roma",
+     "team_side": "home",
+     "ticker": "KXSERIEATEAMTOTAL-26NOV29ROMMON-ROM2"
     }
    ]
   },
@@ -4439,16 +4468,19 @@
      "logged": "2026-11-29T13:15:28.167828+00:00",
      "match": "Brighton & Hove Albion v Newcastle United",
      "opponent": "Newcastle United",
+     "payout": 0.0,
      "price": 0.65,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "6/11",
       "home": "7/11"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T16:15:28.080570+00:00",
      "side": "yes",
      "start": "2026-11-29T14:05Z",
-     "status": "open",
+     "status": "lost",
      "team": "Brighton & Hove Albion",
      "team_side": "home",
      "ticker": "KXEPLTEAMTOTAL-26NOV29BRINEW-BRI2"
@@ -4465,16 +4497,19 @@
      "logged": "2026-11-29T13:15:28.167828+00:00",
      "match": "Brighton & Hove Albion v Newcastle United",
      "opponent": "Brighton & Hove Albion",
+     "payout": 0.0,
      "price": 0.31,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "6/11",
       "home": "7/11"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T16:15:28.080570+00:00",
      "side": "yes",
      "start": "2026-11-29T14:05Z",
-     "status": "open",
+     "status": "lost",
      "team": "Newcastle United",
      "team_side": "away",
      "ticker": "KXEPLTEAMTOTAL-26NOV29BRINEW-NEW2"
@@ -4491,16 +4526,19 @@
      "logged": "2026-11-29T13:15:28.167828+00:00",
      "match": "Crystal Palace v Hull City",
      "opponent": "Hull City",
+     "payout": 1.0,
      "price": 0.51,
+     "profit": 89.58,
      "qualifying": false,
      "rates": {
       "away": "5/11",
       "home": "4/11"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T16:15:28.080570+00:00",
      "side": "yes",
      "start": "2026-11-29T14:05Z",
-     "status": "open",
+     "status": "won",
      "team": "Crystal Palace",
      "team_side": "home",
      "ticker": "KXEPLTEAMTOTAL-26NOV29CRYHUL-CRY2"
@@ -4517,16 +4555,19 @@
      "logged": "2026-11-29T13:15:28.167828+00:00",
      "match": "Crystal Palace v Hull City",
      "opponent": "Crystal Palace",
+     "payout": 1.0,
      "price": 0.3,
+     "profit": 217.76,
      "qualifying": false,
      "rates": {
       "away": "5/11",
       "home": "4/11"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T16:15:28.080570+00:00",
      "side": "yes",
      "start": "2026-11-29T14:05Z",
-     "status": "open",
+     "status": "won",
      "team": "Hull City",
      "team_side": "away",
      "ticker": "KXEPLTEAMTOTAL-26NOV29CRYHUL-HUL2"
@@ -4543,16 +4584,19 @@
      "logged": "2026-11-29T13:15:28.167828+00:00",
      "match": "Fulham v AFC Bournemouth",
      "opponent": "AFC Bournemouth",
+     "payout": 0.0,
      "price": 0.39,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "7/11",
       "home": "2/11"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T16:15:28.080570+00:00",
      "side": "yes",
      "start": "2026-11-29T14:05Z",
-     "status": "open",
+     "status": "lost",
      "team": "Fulham",
      "team_side": "home",
      "ticker": "KXEPLTEAMTOTAL-26NOV29FULBOU-FUL2"
@@ -4569,16 +4613,19 @@
      "logged": "2026-11-29T13:15:28.167828+00:00",
      "match": "Fulham v AFC Bournemouth",
      "opponent": "Fulham",
+     "payout": 1.0,
      "price": 0.43,
+     "profit": 123.64,
      "qualifying": false,
      "rates": {
       "away": "7/11",
       "home": "2/11"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T16:15:28.080570+00:00",
      "side": "yes",
      "start": "2026-11-29T14:05Z",
-     "status": "open",
+     "status": "won",
      "team": "AFC Bournemouth",
      "team_side": "away",
      "ticker": "KXEPLTEAMTOTAL-26NOV29FULBOU-BOU2"
@@ -4595,16 +4642,19 @@
      "logged": "2026-11-29T13:15:28.167828+00:00",
      "match": "Sunderland v Tottenham Hotspur",
      "opponent": "Tottenham Hotspur",
+     "payout": 0.0,
      "price": 0.27,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "5/11",
       "home": "1/11"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T16:15:28.080570+00:00",
      "side": "yes",
      "start": "2026-11-29T14:05Z",
-     "status": "open",
+     "status": "lost",
      "team": "Sunderland",
      "team_side": "home",
      "ticker": "KXEPLTEAMTOTAL-26NOV29SUNTOT-SUN2"
@@ -4621,16 +4671,19 @@
      "logged": "2026-11-29T13:15:28.167828+00:00",
      "match": "Sunderland v Tottenham Hotspur",
      "opponent": "Sunderland",
+     "payout": 1.0,
      "price": 0.47,
+     "profit": 105.15,
      "qualifying": false,
      "rates": {
       "away": "5/11",
       "home": "1/11"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T16:15:28.080570+00:00",
      "side": "yes",
      "start": "2026-11-29T14:05Z",
-     "status": "open",
+     "status": "won",
      "team": "Tottenham Hotspur",
      "team_side": "away",
      "ticker": "KXEPLTEAMTOTAL-26NOV29SUNTOT-TOT2"
@@ -4705,16 +4758,19 @@
      "logged": "2026-11-29T13:15:28.167828+00:00",
      "match": "AJ Auxerre v Marseille",
      "opponent": "Marseille",
+     "payout": 0.0,
      "price": 0.32,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "8/11",
       "home": "3/11"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T16:15:28.080570+00:00",
      "side": "yes",
      "start": "2026-11-29T14:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "AJ Auxerre",
      "team_side": "home",
      "ticker": "KXLIGUE1TEAMTOTAL-26NOV29AUXOLM-AUX2"
@@ -4731,16 +4787,19 @@
      "logged": "2026-11-29T13:15:28.167828+00:00",
      "match": "AJ Auxerre v Marseille",
      "opponent": "AJ Auxerre",
+     "payout": 1.0,
      "price": 0.53,
+     "profit": 82.67,
      "qualifying": false,
      "rates": {
       "away": "8/11",
       "home": "3/11"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T16:15:28.080570+00:00",
      "side": "yes",
      "start": "2026-11-29T14:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Marseille",
      "team_side": "away",
      "ticker": "KXLIGUE1TEAMTOTAL-26NOV29AUXOLM-OLM2"
@@ -5004,6 +5063,58 @@
      "team": "Stade Rennais",
      "team_side": "away",
      "ticker": "KXLIGUE1TEAMTOTAL-26NOV29TFCREN-REN2"
+    },
+    {
+     "ask": 0.81,
+     "bid": 0.79,
+     "event": "KXSERIEATEAMTOTAL-26NOV29ROMMON",
+     "id": "club82_tt15_blind:KXSERIEATEAMTOTAL-26NOV29ROMMON:home",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Serie A",
+     "line": 1.5,
+     "logged": "2026-11-29T16:15:28.080570+00:00",
+     "match": "AS Roma v Monza",
+     "opponent": "Monza",
+     "price": 0.81,
+     "qualifying": true,
+     "rates": {
+      "away": "6/12",
+      "home": "15/17"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-11-29T17:00Z",
+     "status": "open",
+     "team": "AS Roma",
+     "team_side": "home",
+     "ticker": "KXSERIEATEAMTOTAL-26NOV29ROMMON-ROM2"
+    },
+    {
+     "ask": 0.23,
+     "bid": 0.22,
+     "event": "KXSERIEATEAMTOTAL-26NOV29ROMMON",
+     "id": "club82_tt15_blind:KXSERIEATEAMTOTAL-26NOV29ROMMON:away",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Serie A",
+     "line": 1.5,
+     "logged": "2026-11-29T16:15:28.080570+00:00",
+     "match": "AS Roma v Monza",
+     "opponent": "AS Roma",
+     "price": 0.23,
+     "qualifying": false,
+     "rates": {
+      "away": "6/12",
+      "home": "15/17"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-11-29T17:00Z",
+     "status": "open",
+     "team": "Monza",
+     "team_side": "away",
+     "ticker": "KXSERIEATEAMTOTAL-26NOV29ROMMON-MON2"
     }
    ]
   },
@@ -5311,7 +5422,9 @@
      "logged": "2026-11-29T13:15:28.167828+00:00",
      "match": "Fulham v AFC Bournemouth",
      "matches": "club82_u35_blind:KXEPLTOTAL-26NOV29FULBOU",
+     "payout": 1.0,
      "price": 0.7,
+     "profit": 39.92,
      "qualifying_teams": [
       "Fulham"
      ],
@@ -5320,9 +5433,10 @@
       "home": "9/11"
      },
      "rule": "club82_u35",
+     "settled": "2026-11-29T16:15:28.080570+00:00",
      "side": "no",
      "start": "2026-11-29T14:05Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXEPLTOTAL-26NOV29FULBOU-4"
     },
     {
@@ -5337,7 +5451,9 @@
      "logged": "2026-11-29T13:15:28.167828+00:00",
      "match": "Sunderland v Tottenham Hotspur",
      "matches": "club82_u35_blind:KXEPLTOTAL-26NOV29SUNTOT",
+     "payout": 1.0,
      "price": 0.75,
+     "profit": 31.04,
      "qualifying_teams": [
       "Sunderland",
       "Tottenham Hotspur"
@@ -5347,9 +5463,10 @@
       "home": "9/11"
      },
      "rule": "club82_u35",
+     "settled": "2026-11-29T16:15:28.080570+00:00",
      "side": "no",
      "start": "2026-11-29T14:05Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXEPLTOTAL-26NOV29SUNTOT-4"
     },
     {
@@ -6589,16 +6706,19 @@
      "line": 3.5,
      "logged": "2026-11-29T13:15:28.167828+00:00",
      "match": "Brighton & Hove Albion v Newcastle United",
+     "payout": 1.0,
      "price": 0.58,
+     "profit": 67.49,
      "qualifying": false,
      "rates": {
       "away": "6/11",
       "home": "7/11"
      },
      "rule": "club82_u35_blind",
+     "settled": "2026-11-29T16:15:28.080570+00:00",
      "side": "no",
      "start": "2026-11-29T14:05Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXEPLTOTAL-26NOV29BRINEW-4"
     },
     {
@@ -6612,16 +6732,19 @@
      "line": 3.5,
      "logged": "2026-11-29T13:15:28.167828+00:00",
      "match": "Crystal Palace v Hull City",
+     "payout": 0.0,
      "price": 0.7,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "8/11",
       "home": "4/11"
      },
      "rule": "club82_u35_blind",
+     "settled": "2026-11-29T16:15:28.080570+00:00",
      "side": "no",
      "start": "2026-11-29T14:05Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXEPLTOTAL-26NOV29CRYHUL-4"
     },
     {
@@ -6635,16 +6758,19 @@
      "line": 3.5,
      "logged": "2026-11-29T13:15:28.167828+00:00",
      "match": "Fulham v AFC Bournemouth",
+     "payout": 1.0,
      "price": 0.7,
+     "profit": 39.92,
      "qualifying": true,
      "rates": {
       "away": "8/11",
       "home": "9/11"
      },
      "rule": "club82_u35_blind",
+     "settled": "2026-11-29T16:15:28.080570+00:00",
      "side": "no",
      "start": "2026-11-29T14:05Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXEPLTOTAL-26NOV29FULBOU-4"
     },
     {
@@ -6658,16 +6784,19 @@
      "line": 3.5,
      "logged": "2026-11-29T13:15:28.167828+00:00",
      "match": "Sunderland v Tottenham Hotspur",
+     "payout": 1.0,
      "price": 0.75,
+     "profit": 31.04,
      "qualifying": true,
      "rates": {
       "away": "9/11",
       "home": "9/11"
      },
      "rule": "club82_u35_blind",
+     "settled": "2026-11-29T16:15:28.080570+00:00",
      "side": "no",
      "start": "2026-11-29T14:05Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXEPLTOTAL-26NOV29SUNTOT-4"
     },
     {
@@ -6707,16 +6836,19 @@
      "line": 3.5,
      "logged": "2026-11-29T13:15:28.167828+00:00",
      "match": "AJ Auxerre v Marseille",
+     "payout": 1.0,
      "price": 0.67,
+     "profit": 45.88,
      "qualifying": false,
      "rates": {
       "away": "6/11",
       "home": "5/11"
      },
      "rule": "club82_u35_blind",
+     "settled": "2026-11-29T16:15:28.080570+00:00",
      "side": "no",
      "start": "2026-11-29T14:00Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLIGUE1TOTAL-26NOV29AUXOLM-4"
     },
     {
@@ -6833,6 +6965,29 @@
      "start": "2026-11-29T16:15Z",
      "status": "open",
      "ticker": "KXLIGUE1TOTAL-26NOV29TFCREN-4"
+    },
+    {
+     "ask": 0.53,
+     "bid": 0.52,
+     "event": "KXSERIEATOTAL-26NOV29ROMMON",
+     "id": "club82_u35_blind:KXSERIEATOTAL-26NOV29ROMMON",
+     "kind": "u35",
+     "lead_min": 44.5,
+     "league": "Serie A",
+     "line": 3.5,
+     "logged": "2026-11-29T16:15:28.080570+00:00",
+     "match": "AS Roma v Monza",
+     "price": 0.48,
+     "qualifying": false,
+     "rates": {
+      "away": "5/12",
+      "home": "6/17"
+     },
+     "rule": "club82_u35_blind",
+     "side": "no",
+     "start": "2026-11-29T17:00Z",
+     "status": "open",
+     "ticker": "KXSERIEATOTAL-26NOV29ROMMON-4"
     }
    ]
   },
@@ -6902,6 +7057,37 @@
      "ticker": "KXLALIGATEAMTOTAL-26NOV29DEPBAR-BAR2",
      "v1_line": 1.5,
      "value": 0.114
+    },
+    {
+     "ask": 0.81,
+     "bid": 0.79,
+     "event": "KXSERIEATEAMTOTAL-26NOV29ROMMON",
+     "games": 17,
+     "id": "club82_v2_tt15_cushion:KXSERIEATEAMTOTAL-26NOV29ROMMON-ROM2",
+     "kind": "tt15",
+     "kind_v2": "cushion",
+     "lead_min": 44.5,
+     "league": "Serie A",
+     "line": 1.5,
+     "logged": "2026-11-29T16:15:28.080570+00:00",
+     "match": "AS Roma v Monza",
+     "opponent": "Monza",
+     "price": 0.81,
+     "qualifying_teams": [
+      "AS Roma"
+     ],
+     "rate": 0.8824,
+     "rated_team": "AS Roma",
+     "rule": "club82_v2_tt15_cushion",
+     "rung": 1.5,
+     "side": "yes",
+     "start": "2026-11-29T17:00Z",
+     "status": "open",
+     "team": "AS Roma",
+     "team_side": "home",
+     "ticker": "KXSERIEATEAMTOTAL-26NOV29ROMMON-ROM2",
+     "v1_line": 1.5,
+     "value": 0.0616
     }
    ]
   },
@@ -6937,6 +7123,37 @@
      "ticker": "KXLALIGATEAMTOTAL-26NOV29DEPBAR-BAR2",
      "v1_line": 1.5,
      "value": 0.114
+    },
+    {
+     "ask": 0.81,
+     "bid": 0.79,
+     "event": "KXSERIEATEAMTOTAL-26NOV29ROMMON",
+     "games": 17,
+     "id": "club82_v2_tt15_value:KXSERIEATEAMTOTAL-26NOV29ROMMON-ROM2",
+     "kind": "tt15",
+     "kind_v2": "value",
+     "lead_min": 44.5,
+     "league": "Serie A",
+     "line": 1.5,
+     "logged": "2026-11-29T16:15:28.080570+00:00",
+     "match": "AS Roma v Monza",
+     "opponent": "Monza",
+     "price": 0.81,
+     "qualifying_teams": [
+      "AS Roma"
+     ],
+     "rate": 0.8824,
+     "rated_team": "AS Roma",
+     "rule": "club82_v2_tt15_value",
+     "rung": 1.5,
+     "side": "yes",
+     "start": "2026-11-29T17:00Z",
+     "status": "open",
+     "team": "AS Roma",
+     "team_side": "home",
+     "ticker": "KXSERIEATEAMTOTAL-26NOV29ROMMON-ROM2",
+     "v1_line": 1.5,
+     "value": 0.0616
     }
    ]
   },
@@ -7203,7 +7420,9 @@
      "line": 3.5,
      "logged": "2026-11-29T13:15:28.167828+00:00",
      "match": "Fulham v AFC Bournemouth",
+     "payout": 1.0,
      "price": 0.7,
+     "profit": 39.92,
      "qualifying_teams": [
       "Fulham"
      ],
@@ -7211,9 +7430,10 @@
      "rated_team": "Fulham",
      "rule": "club82_v2_u35_cushion",
      "rung": 3.5,
+     "settled": "2026-11-29T16:15:28.080570+00:00",
      "side": "no",
      "start": "2026-11-29T14:05Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXEPLTOTAL-26NOV29FULBOU-4",
      "v1_line": 3.5,
      "value": 0.1035
@@ -7231,7 +7451,9 @@
      "line": 3.5,
      "logged": "2026-11-29T13:15:28.167828+00:00",
      "match": "Sunderland v Tottenham Hotspur",
+     "payout": 1.0,
      "price": 0.75,
+     "profit": 31.04,
      "qualifying_teams": [
       "Sunderland",
       "Tottenham Hotspur"
@@ -7240,9 +7462,10 @@
      "rated_team": "Sunderland",
      "rule": "club82_v2_u35_cushion",
      "rung": 3.5,
+     "settled": "2026-11-29T16:15:28.080570+00:00",
      "side": "no",
      "start": "2026-11-29T14:05Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXEPLTOTAL-26NOV29SUNTOT-4",
      "v1_line": 3.5,
      "value": 0.055
@@ -7540,7 +7763,9 @@
      "line": 3.5,
      "logged": "2026-11-29T13:15:28.167828+00:00",
      "match": "Fulham v AFC Bournemouth",
+     "payout": 1.0,
      "price": 0.7,
+     "profit": 39.92,
      "qualifying_teams": [
       "Fulham"
      ],
@@ -7548,9 +7773,10 @@
      "rated_team": "Fulham",
      "rule": "club82_v2_u35_value",
      "rung": 3.5,
+     "settled": "2026-11-29T16:15:28.080570+00:00",
      "side": "no",
      "start": "2026-11-29T14:05Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXEPLTOTAL-26NOV29FULBOU-4",
      "v1_line": 3.5,
      "value": 0.1035
@@ -7568,7 +7794,9 @@
      "line": 3.5,
      "logged": "2026-11-29T13:15:28.167828+00:00",
      "match": "Sunderland v Tottenham Hotspur",
+     "payout": 1.0,
      "price": 0.75,
+     "profit": 31.04,
      "qualifying_teams": [
       "Sunderland",
       "Tottenham Hotspur"
@@ -7577,9 +7805,10 @@
      "rated_team": "Sunderland",
      "rule": "club82_v2_u35_value",
      "rung": 3.5,
+     "settled": "2026-11-29T16:15:28.080570+00:00",
      "side": "no",
      "start": "2026-11-29T14:05Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXEPLTOTAL-26NOV29SUNTOT-4",
      "v1_line": 3.5,
      "value": 0.055
@@ -7616,11 +7845,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-11-26T12:43:35.723055+00:00",
-   "due": 0,
-   "new": 0
-  },
   {
    "at": "2026-11-26T22:23:57.535555+00:00",
    "due": 0,
@@ -7870,6 +8094,11 @@
    "at": "2026-11-29T16:00:33.923030+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-11-29T16:15:28.080570+00:00",
+   "due": 1,
+   "new": 6
   }
  ],
  "schedule": [
@@ -8030,11 +8259,11 @@
     "since": null
    },
    {
-    "hits": 5,
-    "n": 11,
+    "hits": 6,
+    "n": 12,
     "name": "Hull City",
     "qualifies": false,
-    "rate": 0.45454545454545453,
+    "rate": 0.5,
     "since": null
    },
    {
@@ -8054,11 +8283,11 @@
     "since": null
    },
    {
-    "hits": 4,
-    "n": 11,
+    "hits": 5,
+    "n": 12,
     "name": "Crystal Palace",
     "qualifies": false,
-    "rate": 0.36363636363636365,
+    "rate": 0.4166666666666667,
     "since": null
    },
    {
@@ -8071,10 +8300,10 @@
    },
    {
     "hits": 1,
-    "n": 11,
+    "n": 12,
     "name": "Sunderland",
     "qualifies": false,
-    "rate": 0.09090909090909091,
+    "rate": 0.08333333333333333,
     "since": null
    },
    {
@@ -8126,11 +8355,11 @@
     "since": null
    },
    {
-    "hits": 5,
-    "n": 11,
+    "hits": 6,
+    "n": 12,
     "name": "Tottenham Hotspur",
     "qualifies": false,
-    "rate": 0.45454545454545453,
+    "rate": 0.5,
     "since": null
    },
    {
@@ -8326,11 +8555,11 @@
     "since": null
    },
    {
-    "hits": 7,
-    "n": 11,
+    "hits": 8,
+    "n": 12,
     "name": "AFC Bournemouth",
     "qualifies": false,
-    "rate": 0.6363636363636364,
+    "rate": 0.6666666666666666,
     "since": null
    },
    {
@@ -8495,10 +8724,10 @@
    },
    {
     "hits": 2,
-    "n": 11,
+    "n": 12,
     "name": "Fulham",
     "qualifies": false,
-    "rate": 0.18181818181818182,
+    "rate": 0.16666666666666666,
     "since": null
    },
    {
@@ -8921,10 +9150,10 @@
    },
    {
     "hits": 8,
-    "n": 11,
+    "n": 12,
     "name": "Hull City",
     "qualifies": false,
-    "rate": 0.7272727272727273,
+    "rate": 0.6666666666666666,
     "since": null
    },
    {
@@ -8945,10 +9174,10 @@
    },
    {
     "hits": 4,
-    "n": 11,
+    "n": 12,
     "name": "Crystal Palace",
     "qualifies": false,
-    "rate": 0.36363636363636365,
+    "rate": 0.3333333333333333,
     "since": null
    },
    {
@@ -8960,11 +9189,11 @@
     "since": null
    },
    {
-    "hits": 9,
-    "n": 11,
+    "hits": 10,
+    "n": 12,
     "name": "Sunderland",
     "qualifies": true,
-    "rate": 0.8181818181818182,
+    "rate": 0.8333333333333334,
     "since": "2026-11-21"
    },
    {
@@ -9016,11 +9245,11 @@
     "since": null
    },
    {
-    "hits": 9,
-    "n": 11,
+    "hits": 10,
+    "n": 12,
     "name": "Tottenham Hotspur",
     "qualifies": true,
-    "rate": 0.8181818181818182,
+    "rate": 0.8333333333333334,
     "since": "2026-11-21"
    },
    {
@@ -9216,11 +9445,11 @@
     "since": null
    },
    {
-    "hits": 8,
-    "n": 11,
+    "hits": 9,
+    "n": 12,
     "name": "AFC Bournemouth",
     "qualifies": false,
-    "rate": 0.7272727272727273,
+    "rate": 0.75,
     "since": null
    },
    {
@@ -9384,11 +9613,11 @@
     "since": null
    },
    {
-    "hits": 9,
-    "n": 11,
+    "hits": 10,
+    "n": 12,
     "name": "Fulham",
     "qualifies": true,
-    "rate": 0.8181818181818182,
+    "rate": 0.8333333333333334,
     "since": "2026-11-21"
    },
    {
