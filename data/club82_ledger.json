@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-11-28",
- "last_run": "2026-11-29T10:45:27.371596+00:00",
+ "last_run": "2026-11-29T11:15:27.784688+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -4275,6 +4275,58 @@
      "team": "Fiorentina",
      "team_side": "away",
      "ticker": "KXSERIEATEAMTOTAL-26NOV29UDIFIO-FIO2"
+    },
+    {
+     "ask": 0.32,
+     "bid": 0.31,
+     "event": "KXEPLTEAMTOTAL-26NOV29EVELFC",
+     "id": "club82_tt15_blind:KXEPLTEAMTOTAL-26NOV29EVELFC:home",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Premier League",
+     "line": 1.5,
+     "logged": "2026-11-29T11:15:27.784688+00:00",
+     "match": "Everton v Liverpool",
+     "opponent": "Liverpool",
+     "price": 0.32,
+     "qualifying": false,
+     "rates": {
+      "away": "12/16",
+      "home": "4/11"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-11-29T12:00Z",
+     "status": "open",
+     "team": "Everton",
+     "team_side": "home",
+     "ticker": "KXEPLTEAMTOTAL-26NOV29EVELFC-EVE2"
+    },
+    {
+     "ask": 0.61,
+     "bid": 0.6,
+     "event": "KXEPLTEAMTOTAL-26NOV29EVELFC",
+     "id": "club82_tt15_blind:KXEPLTEAMTOTAL-26NOV29EVELFC:away",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Premier League",
+     "line": 1.5,
+     "logged": "2026-11-29T11:15:27.784688+00:00",
+     "match": "Everton v Liverpool",
+     "opponent": "Everton",
+     "price": 0.61,
+     "qualifying": false,
+     "rates": {
+      "away": "12/16",
+      "home": "4/11"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-11-29T12:00Z",
+     "status": "open",
+     "team": "Liverpool",
+     "team_side": "away",
+     "ticker": "KXEPLTEAMTOTAL-26NOV29EVELFC-LFC2"
     }
    ]
   },
@@ -5714,6 +5766,29 @@
      "start": "2026-11-29T11:30Z",
      "status": "open",
      "ticker": "KXSERIEATOTAL-26NOV29UDIFIO-4"
+    },
+    {
+     "ask": 0.4,
+     "bid": 0.39,
+     "event": "KXEPLTOTAL-26NOV29EVELFC",
+     "id": "club82_u35_blind:KXEPLTOTAL-26NOV29EVELFC",
+     "kind": "u35",
+     "lead_min": 44.5,
+     "league": "Premier League",
+     "line": 3.5,
+     "logged": "2026-11-29T11:15:27.784688+00:00",
+     "match": "Everton v Liverpool",
+     "price": 0.61,
+     "qualifying": false,
+     "rates": {
+      "away": "9/16",
+      "home": "7/11"
+     },
+     "rule": "club82_u35_blind",
+     "side": "no",
+     "start": "2026-11-29T12:00Z",
+     "status": "open",
+     "ticker": "KXEPLTOTAL-26NOV29EVELFC-4"
     }
    ]
   },
@@ -6265,11 +6340,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-24T23:00:38.312910+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-11-25T00:48:50.626834+00:00",
    "due": 0,
    "new": 0
@@ -6516,6 +6586,11 @@
   },
   {
    "at": "2026-11-29T10:45:27.371596+00:00",
+   "due": 1,
+   "new": 3
+  },
+  {
+   "at": "2026-11-29T11:15:27.784688+00:00",
    "due": 1,
    "new": 3
   }
