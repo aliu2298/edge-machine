@@ -98,7 +98,7 @@ for ident in ("production", "sandbox", "club82"):
             bad.append((name, n, v))
     check(f"{ident}: each verdict agrees with the settled count beside it", bad, [])
 prod_rows, _s = table_rows(page, "production")
-check("a Production row says which record it reads", all(c["Stage"] in ("Production · live", "Production · paper, no live bet yet") for n_, c in prod_rows if n_ != "--divider--"), True)
+check("a Production row says which record it reads", all(c["Stage"] in ("Production · live", "Production · paper only") for n_, c in prod_rows if n_ != "--divider--"), True)
 
 print("\nClub 82 is a ranked table in the index")
 club, _s = table_rows(page, "club82")

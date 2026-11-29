@@ -505,7 +505,7 @@ with patch("production_live.load", return_value=fake_live), patch("raised_stakes
 ok("Stake raised Oct 21." in raised, "a stake raise is a note in the fold, not a restart of the live record")
 with patch("production_live.load", return_value={"pairs": {}, "lanes": {}}):
     none_yet = soccer_build.build(d, st, NOW, own_lanes=False)
-ok("Production · paper, no live bet yet" in none_yet, "a Production rule with no live fill reads its paper record and says so")
+ok("Production · paper only" in none_yet, "a Production rule with no live fill reads its paper record and says so")
 lev = _section(lmain, "events")
 ok('data-tab="later"' in lev and 'id="events-later"' in lev, "Later is its own events tab")
 eq(soccer_build.plain_name(dict(name="sr_a6")), "Premier League · Under 2.5 when a low-scoring, tight side meets an attacking one",
