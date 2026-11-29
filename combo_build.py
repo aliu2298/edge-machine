@@ -12,6 +12,8 @@ import html as _h
 import os
 
 import combo_lane as CL
+import daily_scoreboard as SB
+import lane_names
 import hand_picks as HP
 import daily_track as D
 import site_chrome as C
@@ -101,12 +103,23 @@ def crypto_line():
     try:
         a = T.assess(T.load(), CL.CRYPTO_LANE)
         return dict(key="crypto", name="Crypto No single", n=a["n"], floor=READ, won=a["won"], lost=a["n"] - a["won"], ret=a["roi_fee"], singles=None,
-                    a=dict(n=a["n"], z=a["z"], roi_fee=a["roi_fee"] or 0.0), unit="market-days")
+                    a=dict(n=a["n"], z=a["z"], roi_fee=a["roi_fee"] or 0.0), unit="market-days", live=live_of(CRYPTO_PAIR),
+                    paper_from=lane_names.start("crypto_fav_band_below"))
     except Exception:                                           # noqa: BLE001
         return dict(key="crypto", name="Crypto No single", n=0, floor=READ, won=0, lost=0, ret=None, singles=None, a=dict(n=0, z=0.0, roi_fee=0.0))
 
 
-def sp_rows():
+CRYPTO_PAIR = "crypto_fav_band_below|crypto_fav"
+SP_PAIR = "finance_spx_nc_no|finance_daily"
+
+
+def live_of(pair):
+    """The Production page's own live record for a pair (the same source as Daily Markets), or None when no live file is published."""
+    import production_live as PL
+    return SB.live_pair(pair, PL.load())
+
+
+def sp_all_rows():
     try:
         import finance_nc as FN
         return [r for r in (FN.load().get("picks") or []) if r.get("status") in ("won", "lost", "settled")]
@@ -114,12 +127,22 @@ def sp_rows():
         return []
 
 
+def sp_rows():
+    """The S&P lane's settled picks from the day it entered Production (daily_production.FIN_PROMOTED): the same window the Production page and Daily
+    Markets print (11 market-days), so the lane reads one number everywhere. Its earlier picks (logged from Oct 21, 23 in all) are still listed in
+    its day-by-day fold, marked as from before Production."""
+    import daily_production as DP
+    cut = DP.FIN_PROMOTED[:10]
+    return [r for r in sp_all_rows() if str(r.get("logged", ""))[:10] >= cut]
+
+
 def sp_line():
     rows = sp_rows()
     rois = [r.get("profit", 0) / 100 for r in rows]
     n = len(rows)
     return dict(key="sp", name="S&amp;P No single", n=n, floor=READ, won=sum(r["status"] == "won" for r in rows), lost=sum(r["status"] != "won" for r in rows),
-                ret=(sum(rois) / n) if n else None, singles=None, a=stat_a(rois), unit="market-days")
+                ret=(sum(rois) / n) if n else None, singles=None, a=stat_a(rois), unit="market-days", live=live_of(SP_PAIR),
+                paper_from=lane_names.start("finance_spx_nc_no"))
 
 
 def hand_lines(picks_state):
@@ -139,14 +162,23 @@ def all_lines(state, picks_state):
     return [combo_line(state), crypto_line(), sp_line()] + hand_lines(picks_state)
 
 
+def read_n(x):
+    """The settled count a line is ranked and divided on: its LIVE count for a line in Production, else its paper count."""
+    lv = x.get("live")
+    return lv["n"] if lv is not None else x["n"]
+
+
+def read_ret(x):
+    lv = x.get("live")
+    return (lv["roi"] if lv["n"] else None) if lv is not None else x["ret"]
+
+
 def sort_lines(lines):
-    """Profitable first, then losing, then lines with nothing settled. Inside each group a line with a readable record (10 or more settled)
-    goes above a too-early one, then the best return."""
+    """Ranked automatically on every build, best return first, ties to the larger settled count; a line with under 10 settled goes below the divider
+    (also ranked). A line in Production ranks on its live record, the others on paper."""
     def k(x):
-        r = x["ret"]
-        if r is None or not x["n"]:
-            return (2, 1, 0)
-        return (0 if r > 0 else 1, 0 if x["n"] >= SP.TOO_EARLY_N else 1, -r)
+        r = read_ret(x)
+        return (read_n(x) < SP.TOO_EARLY_N, r is None, -(r or 0), -read_n(x))
     return sorted(lines, key=k)
 
 
@@ -156,31 +188,80 @@ def verdict_html(x):
     return SP.verdict_badge(row, x["floor"])
 
 
+def unit_of(x, n=None):
+    """'combo', 'pick' or 'market-day', singular when there is one (2026-11-29: never '1 picks')."""
+    n = x["n"] if n is None else n
+    word = x.get("unit") or ("combos" if x["key"] == "combo" else "picks")
+    return word[:-1] if n == 1 and word.endswith("s") else word
+
+
 def settled_cell(x):
-    unit = x.get("unit") or ("combos" if x["key"] == "combo" else "picks")
-    return (f'<td class="num">{x["n"]} of {x["floor"]} {unit}</td>' if x["n"] < x["floor"]
-            else f'<td class="num">{x["n"]} {unit}, past the read point</td>')
+    lv = x.get("live")
+    if lv is not None:
+        return (f'<td class="num"><span class="lp"><b>Live {lv["n"]} of {x["floor"]} {unit_of(x, lv["n"])}</b>'
+                f'<small>Paper {x["n"]} {unit_of(x)}</small></span></td>')
+    return (f'<td class="num">{x["n"]} of {x["floor"]} {unit_of(x)}</td>' if x["n"] < x["floor"]
+            else f'<td class="num">{x["n"]} {unit_of(x)}, past the read point</td>')
+
+
+def _day(iso):
+    return lane_names.day(iso)
+
+
+def _span(a, b):
+    return _day(a) if a == b else f"{_day(a)}–{_day(b)}"
+
+
+def record_cell(x):
+    """Won–lost. A line in Production shows its LIVE record first and its paper record under it, each with its dates."""
+    wl = f'{x["won"]}–{x["lost"]}' if x["n"] else "—"
+    lv = x.get("live")
+    if lv is None:
+        return f'<td class="num">{wl}</td>'
+    live = f'Live {lv["won"]}–{lv["lost"]}' if lv["n"] else "Live 0 settled"
+    span = _span(lv["first"], lv["last"]) if lv["n"] and lv["first"] else (f'since {_day(lv["since"])}' if lv.get("since") else "")
+    paper = f'since {_day(x["paper_from"])}' if x.get("paper_from") else ""
+    return (f'<td class="num"><span class="lp"><b>{live}</b><small class="mut">{span}</small>'
+            f'<small>Paper {wl}</small><small class="mut">{paper}</small></span></td>')
+
+
+def return_cell(x):
+    lv = x.get("live")
+    early = read_n(x) < SP.TOO_EARLY_N
+    if lv is None:
+        return f'<td class="num">{ret_html(x["ret"], early)}</td>'
+    live = ret_html(lv["roi"] if lv["n"] else None, lv["n"] < SP.TOO_EARLY_N)
+    return f'<td class="num"><span class="lp"><b>Live {live}</b><small>Paper {ret_html(x["ret"], x["n"] < SP.TOO_EARLY_N)}</small></span></td>'
+
+
+def _row(x):
+    early = read_n(x) < SP.TOO_EARLY_N
+    return (f'<tr><td><b>{x["name"] if x["key"] == "sp" else esc(x["name"])}</b></td>'
+            f'{settled_cell(x)}{record_cell(x)}{return_cell(x)}'
+            f'<td class="num">{ret_html(x["singles"], early)}</td><td>{verdict_html(x)}</td></tr>')
+
+
+HEAD = ('<tr><th>Line</th><th>Settled, read at 30</th><th>Won–lost, live first</th><th>Return after fees</th>'
+        '<th>The same legs as singles</th><th>Verdict</th></tr>')
 
 
 def scoreboard(lines):
-    rows = []
-    for x in sort_lines(lines):
-        wl = f'{x["won"]}–{x["lost"]}' if x["n"] else "—"
-        early = x["n"] < SP.TOO_EARLY_N
-        rows.append(f'<tr><td><b>{x["name"] if x["key"] == "sp" else esc(x["name"])}</b></td>'
-                    f'{settled_cell(x)}<td class="num">{wl}</td><td class="num">{ret_html(x["ret"], early)}</td>'
-                    f'<td class="num">{ret_html(x["singles"], early)}</td><td>{verdict_html(x)}</td></tr>')
-    table = ('<div class="tbl"><table><tr><th>Line</th><th>Settled, read at 30</th><th>Won–lost</th><th>Return after fees</th>'
-             f'<th>The same legs as singles</th><th>Verdict</th></tr>{"".join(rows)}</table></div>')
+    order = sort_lines(lines)
+    main = [x for x in order if read_n(x) >= SP.TOO_EARLY_N]
+    early = [x for x in order if read_n(x) < SP.TOO_EARLY_N]
+    table = f'<div class="tbl"><table>{HEAD}{"".join(_row(x) for x in main)}</table></div>' if main else ""
+    fold_ = (f'<details class="fold" id="board-early"><summary>Too early (under {SP.TOO_EARLY_N} settled) · {len(early)}</summary>'
+             f'<div class="tbl"><table>{HEAD}{"".join(_row(x) for x in early)}</table></div></details>') if early else ""
     return ('<section id="board"><h1>Combo</h1>'
-            '<p class="lede">Which lines make money and which do not. Profitable first, losing next.</p>'
-            f'{table}<p class="sm mut">{esc(LADDER)}</p></section>')
+            '<p class="lede">Ranked on every build, best return first. A line in Production ranks on its live record, the rest on paper. '
+            'Lines with under 10 settled are folded below.</p>'
+            f'{table}{fold_}<p class="sm mut">{esc(LADDER)}</p></section>')
 
 
 # ------------------------------------------------------------------ one section per line
 def fold(fid, name, x, inner):
     """A closed section: the line's name, then its count and return in the summary."""
-    tail = f' <span class="sm mut">· {x["n"]} {x.get("unit") or ("combos" if x["key"] == "combo" else "picks")} · {pct(x["ret"])}</span>' if x else ""
+    tail = f' <span class="sm mut">· {x["n"]} {unit_of(x)} · {pct(x["ret"])}</span>' if x else ""
     return f'<details class="sec" id="{esc(fid)}"><summary><h2>{name}</h2>{tail}</summary>{inner}</details>'
 
 
@@ -253,11 +334,13 @@ def crypto_fold(x):
 
 def sp_fold(x):
     rows = []
-    for r in sorted(sp_rows(), key=lambda r: str(r.get("logged")), reverse=True):
-        rows.append(f'<tr><td>{esc(str(r.get("logged", ""))[:10])}</td><td>{esc(r.get("title") or r["id"])} · No at {cents(r["price"])} · {esc(r["status"])}</td>'
+    import daily_production as DP
+    for r in sorted(sp_all_rows(), key=lambda r: str(r.get("logged")), reverse=True):
+        before = " · before Production" if str(r.get("logged", ""))[:10] < DP.FIN_PROMOTED[:10] else ""
+        rows.append(f'<tr><td>{esc(str(r.get("logged", ""))[:10])}</td><td>{esc(r.get("title") or r["id"])} · No at {cents(r["price"])} · {esc(r["status"])}{before}</td>'
                     f'<td class="num">{ret_html(r.get("profit", 0) / 100)}</td></tr>')
     body = table(["Day", "Leg, price and result", "Return"], rows) if rows else "<p class=\"sm\">Nothing settled yet.</p>"
-    return fold("sp_line", x["name"], x, '<p class="sm">One S&amp;P 500 No rung a day, 90c to 98c.</p>' + body)
+    return fold("sp_line", x["name"], x, '<p class="sm">One S&amp;P 500 No rung a day, 90c to 98c. The scoreboard counts from the day the lane entered Production (Nov 8), the same window as the Production and Daily Markets pages; the picks before it are marked.</p>' + body)
 
 
 def _stamp(p):

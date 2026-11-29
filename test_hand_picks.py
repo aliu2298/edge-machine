@@ -71,7 +71,7 @@ check("split by leg: PRA 2 legs 1 won 1 lost, hit rate 50%", (bm["PRA"]["legs"],
 
 print("\nthe page")
 html = B.build(CL.empty(), picks_state=st)
-check("the scoreboard names the hand picks line and its count", ("Hand picks · all counted" in html, "3 of 30" in html), (True, True))
+check("the scoreboard names the hand picks line and its count", ("Hand picks · all counted" in html, "2 of 30 picks" in html), (True, True))
 check("each leg's result and price at placement", ("T2 · No at 70c · won" in html, "T3 · Yes at 80c · lost" in html), (True, True))
 check("a context pick is listed and flagged, not counted", "context, not counted" in html, True)
 check("percentages and multiples only: no dollar sign", "$" in html.replace("S&amp;P", ""), False)
@@ -93,7 +93,7 @@ check("a leg with no recorded price has no single return", HP.leg_return(dict(as
 print("\nthe scoreboard order")
 import combo_build
 ln = [dict(key="a", n=12, ret=-0.2), dict(key="b", n=3, ret=0.5), dict(key="c", n=15, ret=0.1), dict(key="d", n=0, ret=None), dict(key="e", n=11, ret=0.3)]
-check("profitable first (readable above too early), then losing, then nothing settled", [x["key"] for x in combo_build.sort_lines(ln)], ["e", "c", "b", "a", "d"])
+check("ranked best return first with the readable (10 or more settled) above the too-early ones, ties to the larger count", [x["key"] for x in combo_build.sort_lines(ln)], ["e", "c", "a", "b", "d"])
 check("a return carries its direction as text, not colour alone", ("\u25b2 +5.0%" in combo_build.ret_html(0.05), "\u25bc \u22125.0%" in combo_build.ret_html(-0.05)), (True, True))
 
 print("\nthe data file")
