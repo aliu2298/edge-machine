@@ -4310,12 +4310,40 @@ def inactivity_demotes(sport):
     return not (sport == "soccer" or str(sport).startswith("soccer_"))
 
 
+LIVE_RECORD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "live_record.json")
+
+
+def live_last(key, since, path=None):
+    """The kickoff of Production's latest live bet on the pair (its orders in data/live_record.json), or `since` when it has none."""
+    try:
+        with open(path or LIVE_RECORD) as f:
+            orders = ((json.load(f).get("pairs") or {}).get(key) or {}).get("orders") or []
+    except (OSError, ValueError):
+        orders = []
+    ts = [str(o.get("ko")) for o in orders if o.get("ko")]
+    return max(ts + [since]) if ts else since
+
+
+def idle_due(d, name, sport, pair, now, live_path=None):
+    """When a pair counts as idle (2026-11-28, Olu: option A), or None. A lane is idle only when its OWN rule had qualifying matches in the window
+    (it logged a bet) and Production took no live bet on them: STALE_DAYS after the last live bet. A rule with no qualifying fixture at all lets
+    the clock stand still, because a quiet fixture list is not a stale lane."""
+    since = pair["promoted_at"]
+    window = (now - timedelta(days=STALE_DAYS)).isoformat()
+    if not (_last_logged(d, name, sport, max(since, window)) or None):
+        return None
+    last = live_last(f"{name}|{sport}", since, live_path)
+    due = datetime.fromisoformat(last) + timedelta(days=STALE_DAYS)
+    return due if due.tzinfo else due.replace(tzinfo=timezone.utc)
+
+
 def demote_reason(d, name, sport, pair, a, now):
     """Why a QA pair goes back to the Sandbox this run, or None."""
     since = pair["promoted_at"]
-    last = _last_logged(d, name, sport, since) or since
-    if inactivity_demotes(sport) and now - datetime.fromisoformat(last) >= timedelta(days=STALE_DAYS):
-        return f"no new bet in {STALE_DAYS} days"
+    if inactivity_demotes(sport):
+        due = idle_due(d, name, sport, pair, now)
+        if due is not None and now >= due:
+            return f"no live bet in {STALE_DAYS} days while its rule had qualifying matches"
     if a["n"] < sport_rules(sport)["demote_bets"]:
         return None
     if a["z"] < QA_DEMOTE["z_below"]:

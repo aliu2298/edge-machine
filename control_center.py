@@ -459,11 +459,12 @@ def _attention(d, st, pairs, now, closes, runs, status=None, status_note=None, b
     for key, pair in sorted(pairs.items()):
         name, sport = key.split("|", 1)
         since = pair.get("promoted_at") or production.entered_at(pair)
-        last = (T._last_logged(d, name, sport, since) if since else None) or since
-        last_at = _utc(last)
-        if last_at is None:
+        if not since:
             continue
-        demote_at = last_at + timedelta(days=T.STALE_DAYS)
+        # A lane is idle only when its own rule had qualifying matches and Production took no live bet (2026-11-28): no fixture, no clock.
+        idle = T.idle_due(d, name, sport, dict(pair, promoted_at=since), now) if T.inactivity_demotes(sport) else None
+        last_at = _utc(T.live_last(key, since))
+        demote_at = idle or ((last_at or now) + timedelta(days=T.STALE_DAYS))
         days_left = max(0, int(_hours(now, demote_at) // 24))
         rule = S.scoped_rule(name, sport)
         area = _area_of_sport(sport)
@@ -474,9 +475,9 @@ def _attention(d, st, pairs, now, closes, runs, status=None, status_note=None, b
                                     + (f" and the stale-pair net demotes it on {when} ({days_left} days)"
                                        if T.inactivity_demotes(sport) else "; Production rules must be active")),
                               href="./production.html"))
-        elif T.inactivity_demotes(sport) and days_left <= NEAR_DEMOTION_DAYS:
+        elif idle is not None and days_left <= NEAR_DEMOTION_DAYS:
             items.append(dict(kind="quiet", area=area,
-                              text=f"{rule}: no new bet since {fmt.day(last_at)}; the stale-pair net "
+                              text=f"{rule}: no live bet since {fmt.day(last_at)} though its rule had matches; the stale-pair net "
                                    f"demotes it on {when} ({days_left} days)",
                               href="./production.html"))
     # Nothing in Production is observation only: a pair whose leads carry no market a

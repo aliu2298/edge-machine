@@ -265,16 +265,16 @@ ok("paused in PAUSED_LANES" in m["attention"][0]["text"]
    "a paused soccer rule is a configuration fault, not a fixture-gap countdown")
 eq(m["attention"][0]["href"], "./production.html", "and links Production")
 quiet_key = "oddspedia|cricket"
-quiet_last = NOW - timedelta(days=T.STALE_DAYS - 3)
-st_q = {"pairs": {quiet_key: {"stage": "production", "by_hand": "2026-09-18", "ready_at": "2026-09-18T00:51:24+00:00",
-                              "promoted_at": "2026-09-18T00:43:21+00:00"}}}
-quiet_bet = _q(9, "oddspedia", "cricket", "won", hours=-24 * (T.STALE_DAYS - 3), logged=quiet_last.isoformat())
+quiet_last = NOW - timedelta(days=5)          # 2026-11-28 (Olu): idle = its rule had matches and Production took no live bet; promoted 18 days ago, so 3 days left
+_promo = (NOW - timedelta(days=T.STALE_DAYS - 3)).isoformat()
+st_q = {"pairs": {quiet_key: {"stage": "production", "by_hand": "2026-09-18", "ready_at": _promo,
+                              "promoted_at": _promo}}}
+quiet_bet = _q(9, "oddspedia", "cricket", "won", hours=-24 * 5, logged=quiet_last.isoformat())
 m = _model(_ledger([quiet_bet], lane_reads=read_now), st_q)
 eq([i["kind"] for i in m["attention"]], ["quiet"], "one item: a pair three days from demotion")
-ok("(3 days)" in m["attention"][0]["text"] and "no new bet since" in m["attention"][0]["text"],
+ok("(3 days)" in m["attention"][0]["text"] and "no live bet since" in m["attention"][0]["text"],
    f"it says how long is left ({m['attention'][0]['text']})")
-safe_bet = _q(9, "oddspedia", "cricket", "won", hours=-24, logged=(NOW - timedelta(days=1)).isoformat())
-eq(_model(_ledger([safe_bet], lane_reads=read_now), st_q)["attention"], [], "a pair that logged yesterday is not listed")
+eq(_model(_ledger([], lane_reads=read_now), st_q)["attention"], [], "a pair whose rule had no qualifying match in the window is not listed: no fixture, no clock")
 
 # A failed workflow run, read from the runs list.
 runs = [{"name": "Sandbox Tracker", "conclusion": "failure", "url": "https://github.com/x/y/actions/runs/1", "at": ISO},

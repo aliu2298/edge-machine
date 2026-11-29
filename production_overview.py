@@ -269,7 +269,27 @@ def _paper_wl(paper):
     return f'{paper["won"]}–{paper["n"] - paper["won"]}'
 
 
-def _lane(l, retired=False):
+def _ago(when, now=None):
+    """'3d ago' / 'today' for a bet's day, or '' when unreadable."""
+    try:
+        d = dt.datetime.fromisoformat(str(when).replace("Z", "+00:00"))
+    except ValueError:
+        return ""
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=dt.timezone.utc)
+    n = int(((now or dt.datetime.now(dt.timezone.utc)) - d).total_seconds() // 86400)
+    return "today" if n <= 0 else f"{n}d ago"
+
+
+def dated_name(l):
+    """A running lane's display name (2026-11-28): its plain name plus the day its live record starts, so two lanes never share a name."""
+    nm = str(l["name"])
+    if l.get("since") and " · from " not in nm:
+        nm += f" · from {_day(l['since'])}"
+    return nm
+
+
+def _lane(l, retired=False, now=None):
     live = l["live"]
     bits = []
     if l["since"]:
@@ -297,7 +317,10 @@ def _lane(l, retired=False):
         lines.append(f'<p class="sm mut">Price move after the bet was logged: {esc(l["clv"])}.</p>')
     paper = ("" if retired else f'<span class="lp mut">{esc(_paper_wl(l.get("paper")))}</span>')
     body = "".join(lines) or '<p class="sm mut">Nothing more to say yet.</p>'
-    return (f'<details class="lane"><summary><span class="ln">{esc(l["name"])}</span>'
+    tag = ""
+    if not retired and l.get("last") and _ago(l["last"], now):
+        tag = f' <span class="sm mut">· last bet {esc(_ago(l["last"], now))}</span>'
+    return (f'<details class="lane"><summary><span class="ln">{esc(l["name"] if retired else dated_name(l))}{tag}</span>'
             f'<span class="lw">{live["won"]}–{live["lost"]}</span><span class="lr">{_pct(live["roi"], live["n"])}</span>{paper}</summary>'
             f'<div class="lane-body">{body}</div></details>')
 
@@ -307,12 +330,22 @@ def _head(retired=False):
             + ('' if retired else '<span class="lp">Paper</span>') + '</div>')
 
 
-def _group(title, lanes, retired=False, opened=True):
+def _group(title, lanes, retired=False, opened=True, now=None):
     rec = combine([l["live"] for l in lanes if l["live"]["n"]]) if any(l["live"]["n"] for l in lanes) else None
-    head = (f'<span class="mut sm">· {_pct(rec["roi"], rec["n"])} · {rec["won"]}–{rec["lost"]} · '
+    head = (f'<span class="mut sm">· live record {_pct(rec["roi"], rec["n"])} · {rec["won"]}–{rec["lost"]} · '
             f'{len(lanes)} lane{"s" if len(lanes) != 1 else ""}</span>') if rec else f'<span class="mut sm">· {len(lanes)} lane{"s" if len(lanes) != 1 else ""}</span>'
+    if retired:
+        rows = "".join(_lane(l, retired, now) for l in lanes)
+    else:
+        # Lanes under EARLY_N settled live bets sit under their own divider (2026-11-28): still ranked by return, but not at the top of the group.
+        ready = [l for l in lanes if l["live"]["n"] >= EARLY_N]
+        early = [l for l in lanes if l["live"]["n"] < EARLY_N]
+        rows = "".join(_lane(l, retired, now) for l in ready)
+        if early:
+            rows += (f'<div class="lane-head too-early"><span class="ln">Too early (under {EARLY_N} live bets)</span></div>'
+                     + "".join(_lane(l, retired, now) for l in early))
     return (f'<details class="fold lanes"{" open" if opened else ""}><summary><h3>{esc(title)}</h3>{head}</summary>'
-            f'{_head(retired)}{"".join(_lane(l, retired) for l in lanes)}</details>')
+            f'{_head(retired)}{rows}</details>')
 
 
 def _waiting_lane(l):
@@ -343,7 +376,7 @@ def tile(label, rec, extra=""):
 def tiles_html(model):
     t = model["tiles"]
     return ('<div class="tiles tiles3">'
-            + tile("Lanes running now", t["running"], f' · {t["n_running"]} lanes')
+            + tile("Lanes running now", t["running"], f' · {t["n_running"]} running' + (f' + {t["n_waiting"]} waiting for a first bet' if t.get("n_waiting") else ""))
             + tile("Retired lanes", t["retired"], f' · {t["n_retired"]} lanes')
             + tile("All lanes ever", t["everything"], f' · {t["n_running"] + t["n_retired"]} lanes')
             + '</div>')
@@ -354,8 +387,8 @@ def section_html(model, now=None):
     by = {g: [] for g in GROUPS}
     for l in model["running"]:
         by.setdefault(l["group"], []).append(l)
-    parts = [_group(g, by[g]) for g in GROUPS if by.get(g)]
-    parts += [_group(g, ls) for g, ls in by.items() if g not in GROUPS and ls]
+    parts = [_group(g, by[g], now=now) for g in GROUPS if by.get(g)]
+    parts += [_group(g, ls, now=now) for g, ls in by.items() if g not in GROUPS and ls]
     if model["waiting"]:
         w = model["waiting"]
         parts.append(f'<details class="fold lanes"><summary><h3>Waiting for the first live bet</h3>'
@@ -363,5 +396,5 @@ def section_html(model, now=None):
                      f'{_head()}{"".join(_waiting_lane(l) for l in w)}</details>')
     r = model["retired"]
     if r:
-        parts.append(_group("Retired lanes", r, retired=True, opened=False))
+        parts.append(_group("Retired lanes", r, retired=True, opened=False, now=now))
     return "".join(parts)

@@ -77,8 +77,8 @@ def removed_note(state):
     """One line for the Production page and the Control Center: when it left, on what record."""
     rec = removed_record(state)
     roi = (f", {rec['roi'] * 100:+.1f}% after fees".replace("-", "\u2212") if rec["roi"] is not None else "")
-    return (f"{LABEL} left Production on {DEMOTED_ON} (moved {MOVED_ON}) and is back in the Sandbox on the "
-            f"Culture page, its record kept: {rec['won']} won, {rec['lost']} lost while listed{roi}; "
+    return (f"{LABEL} left Production on {DEMOTED_ON} (moved {MOVED_ON}) and is back in the Sandbox (see "
+            f"Archives; Culture is closed), its record kept: {rec['won']} won, {rec['lost']} lost while listed{roi}; "
             f"{rec['open']} still open settle on their own.")
 
 
