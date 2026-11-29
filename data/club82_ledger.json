@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-11-29",
- "last_run": "2026-11-29T19:00:28.633365+00:00",
+ "last_run": "2026-11-29T19:15:27.670063+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -1771,7 +1771,9 @@
      "match": "AS Roma v Monza",
      "matches": "club82_tt15_blind:KXSERIEATEAMTOTAL-26NOV29ROMMON:home",
      "opponent": "Monza",
+     "payout": 1.0,
      "price": 0.81,
+     "profit": 21.84,
      "qualifying_teams": [
       "AS Roma"
      ],
@@ -1780,9 +1782,10 @@
       "home": "15/17"
      },
      "rule": "club82_tt15",
+     "settled": "2026-11-29T19:15:27.670063+00:00",
      "side": "yes",
      "start": "2026-11-29T17:00Z",
-     "status": "open",
+     "status": "won",
      "team": "AS Roma",
      "team_side": "home",
      "ticker": "KXSERIEATEAMTOTAL-26NOV29ROMMON-ROM2"
@@ -5138,16 +5141,19 @@
      "logged": "2026-11-29T16:15:28.080570+00:00",
      "match": "AS Roma v Monza",
      "opponent": "Monza",
+     "payout": 1.0,
      "price": 0.81,
+     "profit": 21.84,
      "qualifying": true,
      "rates": {
       "away": "6/12",
       "home": "15/17"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T19:15:27.670063+00:00",
      "side": "yes",
      "start": "2026-11-29T17:00Z",
-     "status": "open",
+     "status": "won",
      "team": "AS Roma",
      "team_side": "home",
      "ticker": "KXSERIEATEAMTOTAL-26NOV29ROMMON-ROM2"
@@ -5164,16 +5170,19 @@
      "logged": "2026-11-29T16:15:28.080570+00:00",
      "match": "AS Roma v Monza",
      "opponent": "AS Roma",
+     "payout": 0.0,
      "price": 0.23,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "6/12",
       "home": "15/17"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T19:15:27.670063+00:00",
      "side": "yes",
      "start": "2026-11-29T17:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Monza",
      "team_side": "away",
      "ticker": "KXSERIEATEAMTOTAL-26NOV29ROMMON-MON2"
@@ -7370,16 +7379,19 @@
      "line": 3.5,
      "logged": "2026-11-29T16:15:28.080570+00:00",
      "match": "AS Roma v Monza",
+     "payout": 0.0,
      "price": 0.48,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "5/12",
       "home": "6/17"
      },
      "rule": "club82_u35_blind",
+     "settled": "2026-11-29T19:15:27.670063+00:00",
      "side": "no",
      "start": "2026-11-29T17:00Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXSERIEATOTAL-26NOV29ROMMON-4"
     },
     {
@@ -7583,7 +7595,9 @@
      "logged": "2026-11-29T16:15:28.080570+00:00",
      "match": "AS Roma v Monza",
      "opponent": "Monza",
+     "payout": 1.0,
      "price": 0.81,
+     "profit": 21.84,
      "qualifying_teams": [
       "AS Roma"
      ],
@@ -7591,9 +7605,10 @@
      "rated_team": "AS Roma",
      "rule": "club82_v2_tt15_cushion",
      "rung": 1.5,
+     "settled": "2026-11-29T19:15:27.670063+00:00",
      "side": "yes",
      "start": "2026-11-29T17:00Z",
-     "status": "open",
+     "status": "won",
      "team": "AS Roma",
      "team_side": "home",
      "ticker": "KXSERIEATEAMTOTAL-26NOV29ROMMON-ROM2",
@@ -7683,7 +7698,9 @@
      "logged": "2026-11-29T16:15:28.080570+00:00",
      "match": "AS Roma v Monza",
      "opponent": "Monza",
+     "payout": 1.0,
      "price": 0.81,
+     "profit": 21.84,
      "qualifying_teams": [
       "AS Roma"
      ],
@@ -7691,9 +7708,10 @@
      "rated_team": "AS Roma",
      "rule": "club82_v2_tt15_value",
      "rung": 1.5,
+     "settled": "2026-11-29T19:15:27.670063+00:00",
      "side": "yes",
      "start": "2026-11-29T17:00Z",
-     "status": "open",
+     "status": "won",
      "team": "AS Roma",
      "team_side": "home",
      "ticker": "KXSERIEATEAMTOTAL-26NOV29ROMMON-ROM2",
@@ -8542,11 +8560,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-27T19:15:33.953299+00:00",
-   "due": 2,
-   "new": 0
-  },
-  {
    "at": "2026-11-27T19:30:29.804348+00:00",
    "due": 0,
    "new": 0
@@ -8795,6 +8808,11 @@
    "at": "2026-11-29T19:00:28.633365+00:00",
    "due": 3,
    "new": 12
+  },
+  {
+   "at": "2026-11-29T19:15:27.670063+00:00",
+   "due": 1,
+   "new": 0
   }
  ],
  "schedule": [
