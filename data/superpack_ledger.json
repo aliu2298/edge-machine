@@ -1110,6 +1110,11 @@
    "at": "2026-11-28T11:04:28.672094+00:00",
    "pool": "entered"
   },
+  "[\"sandbox\", \"corners_fav_no\", [\"corners_fav_no:KXEPLCORNERS-26NOV29EVELFC-12\", \"b\"]]": {
+   "at": "2026-11-29T08:04:50.891127+00:00",
+   "mirror": "entered",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"corners_fav_no\", [\"corners_fav_no:KXLALIGACORNERS-26NOV08RSORVC-12\", \"b\"]]": {
    "at": "2026-11-08T13:58:12.689210+00:00",
    "pool": "entered"
@@ -7782,7 +7787,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-11-29T04:40:57.830207+00:00",
+ "last_run": "2026-11-29T08:12:17.618536+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -10669,6 +10674,94 @@
    "sport": "Soccer",
    "src": "soccer_team_rules_ledger.json",
    "status": "lost"
+  },
+  {
+   "contract": "KXEPLCORNERS-26NOV29EVELFC-12",
+   "entered_at": "2026-11-29T08:04:50.891127+00:00",
+   "entities": [
+    "Everton",
+    "Liverpool"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_no\", [\"corners_fav_no:KXEPLCORNERS-26NOV29EVELFC-12\", \"b\"]]",
+   "lane": "corners_fav_no",
+   "logged": "2026-11-29T08:03:32+00:00",
+   "matched": [
+    "Liverpool"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_no\", [\"corners_fav_no:KXEPLCORNERS-26NOV29EVELFC-12\", \"b\"]]",
+   "price": 0.62,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "b",
+   "snapshot": {
+    "as_of": "2026-11-29T08:03:32+00:00",
+    "names": [
+     {
+      "bets": 9,
+      "name": "Feyenoord Rotterdam",
+      "profit": -7.0676,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "PSV Eindhoven",
+      "profit": -6.6111,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Real Betis",
+      "profit": -6.0335,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Rayo Vallecano",
+      "profit": -4.6491,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Club Brugge",
+      "profit": -4.6406,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Sevilla",
+      "profit": -3.8554,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 10,
+      "name": "Liverpool",
+      "profit": -3.6842,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "St. Louis CITY SC",
+      "profit": -3.6584,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Leeds United",
+      "profit": -3.4166,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 12,
+      "name": "Real Madrid",
+      "profit": -3.2589,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
   }
  ],
  "pool": [
@@ -21297,14 +21390,14 @@
    ],
    "pid": "[\"sandbox\", \"mls_fade_home\", [\"mls_fade_home:KXMLSGAME-26NOV28PORDAL-POR\", \"b\"]]",
    "price": 0.56,
-   "profit": null,
+   "profit": 0.7857,
    "scope": "soccer_p05",
-   "settled": null,
+   "settled": "2026-11-29T06:12:17+00:00",
    "side": "b",
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXUCLFTTS-26NOV25INTVFB-VFB",
@@ -23101,14 +23194,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"A1\", [\"A1:KXMLSTOTAL-26NOV28PORDAL\", \"no\"]]",
    "price": 0.57,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-11-29T07:01:56.795810+00:00",
    "side": "no",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXDIESELD-26NOV29-T5.655",
@@ -23151,6 +23244,31 @@
    "scope": "soccer_team2",
    "settled": null,
    "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLCORNERS-26NOV29EVELFC-12",
+   "entered_at": "2026-11-29T08:04:50.891127+00:00",
+   "entities": [
+    "Everton",
+    "Liverpool"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_no\", [\"corners_fav_no:KXEPLCORNERS-26NOV29EVELFC-12\", \"b\"]]",
+   "lane": "corners_fav_no",
+   "logged": "2026-11-29T08:03:32+00:00",
+   "matched": [
+    "Everton",
+    "Liverpool"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_no\", [\"corners_fav_no:KXEPLCORNERS-26NOV29EVELFC-12\", \"b\"]]",
+   "price": 0.62,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "b",
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",

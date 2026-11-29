@@ -38,13 +38,13 @@ html = soccer_build.build()
 main = html[html.find("<main"):html.find("</main>")]
 
 print("the layout: Econ Daily's")
-check("sections in order: Club 82 (one collapsed block, 2026-11-23), rules, events, retired, method", re.findall(r'<section id="([^"]+)"', main),
-      ["club82", "rules", "events", "retired", "method"])
+check("sections in order: rules (Club 82 is a ranked table inside it, 2026-11-28), events, retired, method", re.findall(r'<section id="([^"]+)"', main),
+      ["rules", "events", "retired", "method"])
 check("no stand-alone lane section is left", [x for x in ("cheap-side", "arg-dip", "top5-dip", "label-rules", "team-rules",
                                                          "contender-overs", "sa-o15") if f'<section id="{x}"' in html], [])
-check("four tiles, the filters, a Production list and a closed Sandbox fold",
+check("four tiles, the filters, a Production list and an open Sandbox table",
       (main.count('<div class="tile">'), 'data-filter="stage"' in main, 'data-list="production"' in main,
-       '<details class="fold sp-sandbox" id="sandbox">' in main), (4, True, True, True))
+       '<details class="fold sp-sandbox sp-ranked" id="sandbox" open>' in main), (4, True, True, True))
 
 rows = re.findall(r'<details class="sp-rule[^"]*"(?: id="([^"]+)")? data-source="([^"]+)" data-sport="([^"]+)"[^>]*data-stage="(\w+)"', main)
 r_at, e_at, t_at = main.find('id="rules"'), main.find('id="events"'), main.find('id="retired"')

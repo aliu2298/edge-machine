@@ -491,21 +491,21 @@ paper = prod_row["a"]
 ok(f'Paper {paper["won"]}–{paper["n"] - paper["won"]}' in ltiles[3], "with the rows' full paper record under the ROI")
 ok(B.pct(lv["roi"], sign=True) in ltiles[3] and "Live ROI after fees" in ltiles[3], "the ROI tile is the live ROI, stake-weighted")
 lrules = _section(lmain, "rules")
-ok('<details class="fold sp-prodfold" id="production"><summary><h3>Production rules</h3>' in lrules, "the Production list is a closed fold")
-ok('id="sandbox" open' not in lrules, "and so is the Sandbox list")
-prow = rule_rows(lrules.split('data-list="production"', 1)[1].split('id="sandbox"', 1)[0])[0]
-ok(f'Live {lv["won"]}–{lv["lost"]}' in prow["cells"]["Live / Paper"] and "Paper " in prow["cells"]["Live / Paper"],
-   "a Production row reads Live over Paper, the same numbers as the tiles")
-eq(list(prow["cells"]), ["Market", "Scope", "Live / Paper", "ROI · live / paper", "Verdict"], "compact cells: no won v priced, no evidence")
+ok('<details class="fold sp-sandbox sp-ranked" id="production" open>' in lrules, "the Production table is open (2026-11-28: one open ranked table a stage)")
+ok('id="sandbox" open' in lrules, "and so is the Sandbox table")
+prow = rule_rows(lrules.split('data-list="production"', 1)[1].split('</details>', 1)[0])[0]
+eq(prow["cells"]["Record"].replace(" ", ""), f'{lv["won"]}–{lv["lost"]}', "a Production row reads its LIVE record, the same numbers as the tiles")
+ok(B.pct(lv["roi"], sign=True) in prow["cells"]["ROI after fees"], "and its live ROI")
+ok(prow["cells"]["Stage"] == "Production · live", "the stage cell says the row reads live fills")
+eq(list(prow["cells"]), ["Market", "Stage", "Record", "ROI after fees", "v control", "Settled · read", "Verdict"], "cells: market, stage, record, ROI, v control, settled, verdict")
 ok("Full paper record" in prow["body"] and "evidence" in prow["body"], "the full paper record and the evidence are in the fold")
 ok("Live counts every live bet since the first one" in prow["body"], "the fold says the live record is never reset")
 with patch("production_live.load", return_value=fake_live), patch("raised_stakes.since", return_value="2026-10-21T00:00:00+00:00"):
     raised = soccer_build.build(d, st, NOW, own_lanes=False)
-ok(f'Live {lv["won"]}–{lv["lost"]}' in raised and "Stake raised Oct 21." in raised,
-   "a stake raise is a note in the fold, not a restart of the live record")
+ok("Stake raised Oct 21." in raised, "a stake raise is a note in the fold, not a restart of the live record")
 with patch("production_live.load", return_value={"pairs": {}, "lanes": {}}):
     none_yet = soccer_build.build(d, st, NOW, own_lanes=False)
-ok("Live none yet" in none_yet, "a Production rule with no live fill says so")
+ok("Production · paper only" in none_yet, "a Production rule with no live fill reads its paper record and says so")
 lev = _section(lmain, "events")
 ok('data-tab="later"' in lev and 'id="events-later"' in lev, "Later is its own events tab")
 eq(soccer_build.plain_name(dict(name="sr_a6")), "Premier League · Under 2.5 when a low-scoring, tight side meets an attacking one",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T04:41Z",
+ "generated": "2026-11-29T08:12Z",
  "rule": "active = not retired, not a baseline, a bet or an open pick in its current record window",
  "tabs": {
   "commodities": {
@@ -151,12 +151,10 @@
    "since": null
   },
   "tennis": {
-   "active": [
-    "challenger_won_here_hold"
-   ],
-   "archived": false,
+   "active": [],
+   "archived": true,
    "error": null,
-   "since": null
+   "since": "2026-11-28"
   }
  }
 }

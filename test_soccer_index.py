@@ -1,0 +1,127 @@
+#!/usr/bin/env python3
+"""Offline checks (2026-11-28, Olu): the Soccer page as one ranked index, and no money amount on a public page.
+
+One open table a stage, ranked on every build (best return first, ties to the larger settled count, under 10 settled below a divider); a row reads
+ONE basis so its badge, record and verdict cannot disagree; Club 82 is a ranked table inside the index; every lane version has one name; pick lists
+inside a row are the latest 10; the page is light; no public page renders a dollar amount."""
+import html as H
+import re
+import sys
+
+import nba_pace_build
+import soccer_build
+import soccer_index as SI
+
+FAILS = []
+
+
+def check(label, got, want):
+    ok = got == want
+    print(f"  {'ok  ' if ok else 'FAIL'} {label}" + ("" if ok else f" (got {got!r}, want {want!r})"))
+    if not ok:
+        FAILS.append(label)
+
+
+MONEY = re.compile(r"\$\s?[-+−]?\d")
+
+
+def cells(summary):
+    return {H.unescape(k): H.unescape(re.sub(r"<[^>]+>", " ", v)).strip() for k, v in re.findall(r'data-l="([^"]+)">(.*?)</span>(?=<span class="sp-cell|</summary>)', summary, re.S)}
+
+
+def table_rows(page, ident):
+    """[(name, cells)] and the divider positions of one ranked table."""
+    i = page.find(f'<details class="fold sp-sandbox sp-ranked" id="{ident}" open>')
+    if i < 0:
+        return None, None
+    ends = [x for x in (page.find('<details class="fold sp-sandbox sp-ranked"', i + 10), page.find("</section>", i)) if x > 0]
+    seg = page[i:min(ends)]
+    out = []
+    for m in re.finditer(r'<summary class="sp-line.*?</summary>|<div class="sp-divider" data-divider="([^"]+)"', seg, re.S):
+        if m.group(1):
+            out.append(("--divider--", m.group(1)))
+        else:
+            name = H.unescape(re.search(r'<b class="sp-name" title="([^"]*)"', m.group(0)).group(1))
+            out.append((name, cells(m.group(0))))
+    return out, seg
+
+
+def pct(text):
+    m = re.search(r"([+−-]\d+(?:\.\d+)?)%", text)
+    return float(m.group(1).replace("−", "-")) if m else None
+
+
+page = soccer_build.build()
+
+print("no money amount on a public page")
+check("the Soccer page has no $ amount", MONEY.findall(page), [])
+nba = nba_pace_build.build()
+check("the NBA page has no $ amount", MONEY.findall(nba), [])
+check("and no person is named on it", "Olu" in page, False)
+check("a pick's result is a percentage of its stake", (SI.pct_of_stake(105.15), SI.pct_of_stake(-100)), ("+105.2%", "−100.0%"))
+
+print("\none open ranked table a stage")
+for ident in ("production", "sandbox", "club82"):
+    check(f"{ident}: an open table", f'id="{ident}" open>' in page, True)
+check("the Retired fold stays folded", '<details class="fold sp-retired"><summary>' in page and 'id="retired" open' not in page, True)
+check("the eight columns of the NBA index", re.findall(r'<span class="sp-cell[^"]*">([^<]*)</span>', re.search(r'sp-head-line.*?</div>', page, re.S).group(0)),
+      ["Rule", "Market", "Stage", "Record", "ROI after fees", "v control", "Settled · read", "Verdict"])
+
+print("\nranked on every build")
+for ident in ("production", "sandbox"):
+    rows, _seg = table_rows(page, ident)
+    body = [r for r in rows if r[0] != "--divider--"]
+    n_of = lambda c: int(re.match(r"(\d+)", c["Settled · read"]).group(1))                      # noqa: E731
+    check(f"{ident}: {len(body)} rows, the Too early divider sits once, between the read rows and the early ones",
+          [r[1] for r in rows if r[0] == "--divider--"] in (["too-early"], []), True)
+    read = [r for r in body if n_of(r[1]) >= 10]
+    early = [r for r in body if n_of(r[1]) < 10]
+    check(f"{ident}: every row under 10 settled is below every row with 10 or more", [r for r in rows].index(next(r for r in rows if r[0] == "--divider--")) == len(read) if early else True, True)
+    for label, group in (("read", read), ("early", early)):
+        keys = [(pct(r[1]["ROI after fees"]) if pct(r[1]["ROI after fees"]) is not None else -1e9, n_of(r[1])) for r in group]
+        check(f"{ident}: the {label} rows are ranked, best return first and a tie to the larger settled count", keys == sorted(keys, reverse=True), True)
+
+print("\none basis a row, no conflicting labels")
+check("no 'Early · N bets' badge (it counted another basis than the row's record)", "Early ·" in page, False)
+for ident in ("production", "sandbox", "club82"):
+    rows, _seg = table_rows(page, ident)
+    bad = []
+    for name, c in rows:
+        if name == "--divider--":
+            continue
+        n = int(re.match(r"(\d+)", c["Settled · read"]).group(1))
+        v = c["Verdict"]
+        if (n < 10 and not v.startswith(("Too early", "Control", "Retired"))) or (n >= 10 and v.startswith("Too early")):
+            bad.append((name, n, v))
+        m = re.match(r"Collecting (\d+)/30", v)
+        if m and int(m.group(1)) != n:
+            bad.append((name, n, v))
+    check(f"{ident}: each verdict agrees with the settled count beside it", bad, [])
+prod_rows, _s = table_rows(page, "production")
+check("a Production row says which record it reads", all(c["Stage"] in ("Production · live", "Production · paper only") for n_, c in prod_rows if n_ != "--divider--"), True)
+
+print("\nClub 82 is a ranked table in the index")
+club, _s = table_rows(page, "club82")
+names = [n for n, _ in club if n != "--divider--"]
+check("v1, v2 cushion, v2 value and the control for each of Under 3.5 and Team 2+", sorted(names), sorted(f"Club 82 · {m} · {v}" for m in ("Under 3.5", "Team 2+") for v in ("v1", "v2 cushion", "v2 value", "control")))
+check("the controls sit last, apart from the ranked rules", [n for n, _ in club][-3:-2] == ["--divider--"] or names[-2:] == [x for x in names if x.endswith("control")], True)
+check("no Club 82 block ahead of the tiles any more", '<section id="club82"' in page, False)
+
+print("\nnames and spans")
+all_names = [H.unescape(x) for x in re.findall(r'<b class="sp-name" title="([^"]*)"', page)]
+check("every lane version has one unique display name on the page", len(all_names) == len(set(all_names)), True)
+check("a pooled row says it is pooled", all("pooled" in n.lower() for n, c in (prod_rows + table_rows(page, "sandbox")[0]) if n != "--divider--" and "pooled" in c["Settled · read"].lower()), True)
+check("a record states its date span", sum("dates not recorded" in c["Settled · read"] for n, c in table_rows(page, "sandbox")[0] if n != "--divider--") < 30, True)
+check("span text", (SI.span_text([]), SI.span_text([__import__("datetime").date(2026, 11, 3), __import__("datetime").date(2026, 11, 27)])), ("dates not recorded", "Nov 3 – Nov 27"))
+
+print("\na light page")
+check("pick lists inside a row are capped to the latest 10", SI.cap("<table><tr><th>a</th></tr>" + "<tr><td>x</td></tr>" * 25 + "</table>").count("<tr><td>x</td></tr>"), 10)
+check("and say how many were left out", "Latest 10 of 25 shown." in SI.cap("<table><tr><th>a</th></tr>" + "<tr><td>x</td></tr>" * 25 + "</table>"), True)
+check("a retired rule's picks are capped tighter", SI.cap("<ul class=\"rule-picks\">" + "<li class=\"rule-pick\">x</li>" * 12 + "</ul>", row={"gone": "x"}).count("<li"), 3)
+size = len(page.encode())
+check(f"the page weighs under 900 KB ({size // 1024} KB; it was 1.1 MB)", size < 900 * 1024, True)
+
+if FAILS:
+    print(f"\nFAILED {len(FAILS)}: {FAILS}")
+    sys.exit(1)
+print("\nPASSED")

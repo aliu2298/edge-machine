@@ -124,20 +124,26 @@ STAGE_WORD = {"production": "Production", "sandbox": "Sandbox", "retired": "Reti
 
 
 # ---------------------------------------------------------------------------------------------------- live and paper
-def live_of(row, blob):
-    """The Production page's own LIVE record for a Production row (production_overview.lane_live: every order the follower placed, from its
-    first one), with the first and last settled day. None when the row is not in Production or no live file is published."""
-    import lane_names
+def live_pair(key, blob):
+    """The Production page's own LIVE record for one pair key (production_overview.lane_live: every order the follower placed, from its first
+    one), with the first and last settled day and the day the pair began. None when no live file is published."""
     import production_live as PL
     import production_overview as PO
-    if not row["prod"] or blob is None:
+    if blob is None:
         return None
-    key = lane_names.PAIRS.get(row["source"]) or f'{row["source"]}|{row["sport"]}'
     t = PO.lane_live(key, blob)
     pair = (blob.get("pairs") or {}).get(key) or {}
     days = sorted(str(o.get("ko") or "")[:10] for o in (pair.get("orders") or []) if o.get("st") in PL.SETTLED and o.get("ko"))
-    return dict(won=t["won"], lost=t["lost"], n=t["n"], roi=t["roi"], num=t["num"], den=t["den"], flat=t["flat"], first=days[0] if days else None, last=days[-1] if days else None,
-                since=str(pair.get("entered") or "")[:10] or None)
+    return dict(won=t["won"], lost=t["lost"], n=t["n"], roi=t["roi"], num=t["num"], den=t["den"], flat=t["flat"], first=days[0] if days else None,
+                last=days[-1] if days else None, since=str(pair.get("entered") or "")[:10] or None)
+
+
+def live_of(row, blob):
+    """A Production row's live record (live_pair), None for a row that is not in Production."""
+    import lane_names
+    if not row["prod"]:
+        return None
+    return live_pair(lane_names.PAIRS.get(row["source"]) or f'{row["source"]}|{row["sport"]}', blob)
 
 
 _PAPER = {}
@@ -228,7 +234,7 @@ def verdict_of(row, live):
     if roi is None or roi <= 0:
         return "Not working", "w"
     c = NUM.search(row["controls_note"] or "")
-    if live is None and c and _pct(c.group(1)) <= 0:          # a Sandbox lane that does not beat its own control has not shown an edge
+    if live is None and c and roi <= _pct(c.group(1)):        # 'v control' is the control's own return: a lane at or behind it has shown no edge
         return "Behind its control", "w"
     return "Working", "y"
 
@@ -267,6 +273,11 @@ def _rec_cells(row, live):
         settled = (f'<span class="lp"><b>Live {live["n"]}{read}</b><small class="mut">Paper {row["n"]}{read}</small></span>')
         return rec, roi, settled
     rec = f'<span class="lp"><b>Paper {esc(row["rec_text"])}</b><small class="mut">{esc(paper_span)}</small></span>'
+    c = NUM.search(row["controls_note"] or "")
+    if c and row["roi"] is not None and row["roi"] <= _pct(c.group(1)):
+        # behind its own control: never green (2026-11-29); the gap is spelled out
+        return rec, (f'<span class="lp"><b><span class="mut">{_fmt_roi(row["roi"])}</span></b>'
+                     f'<small class="mut">behind control {_fmt_roi(_pct(c.group(1)))}</small></span>'), f'{row["n"]}{read}'
     return rec, row["roi_html"], f'{row["n"]}{read}'
 
 

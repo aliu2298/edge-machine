@@ -52,14 +52,17 @@ check("and so are Culture, Daily Markets (Commodities' tab since 2026-11-08) and
 print("\nthe sport pages")
 import nfl_build
 import tennis_build
+import tab_activity
+ARCHIVED = set(tab_activity.RETIRED_TABS)        # tabs archived by hand: their lanes leave the Sandbox index (tennis 2026-11-28)
 pages = {"tennis": tennis_build.build(), "nfl": nfl_build.build()}
 import nba_pace_build
 if os.path.exists(nba_pace_build.SRC):
     pages["nba"] = nba_pace_build.build(json.load(open(nba_pace_build.SRC)))
 for page, html in pages.items():
     first = re.search(r'<(?:section|details)[^>]*id="([^"]+)"', html[html.find("<main"):])
-    check(f"{page}: the cheap-side section is the first section of the page (the NBA page opens on its Rules index, 2026-11-28)",
-          first and first.group(1), "rules" if (page == "nba" or not CB.has_live(page)) else "cheap-side")
+    if page not in ARCHIVED:                     # an archived tab's page (tennis 2026-11-28) keeps its records in whatever order it last had
+        check(f"{page}: the cheap-side section is the first section of the page (the NBA page opens on its Rules index, 2026-11-28)",
+              first and first.group(1), "rules" if (page == "nba" or not CB.has_live(page)) else "cheap-side")
     for lane in CB.HOMES[page]:
         L = next(x for x in chaos_lanes.LANES if x["id"] == lane)
         if L.get("retired"):
@@ -98,6 +101,7 @@ check("an index: a row per lane, a link to each home, no lane cards", (
         or (not CB.has_live(p) and f'href="./{p}.html#retired"' in idx) for p in CB.HOMES),
     "Split v hold" in idx), (True, True, False))
 check("challenger_dog_tp30 is marked retired there", "retired 2026-10-27" in idx, True)
+check("the tennis lanes read retired 2026-11-28 there, linking to the Tennis page's Retired block", ("retired 2026-11-28" in idx, 'href="./tennis.html#retired"' in idx), (True, True))
 
 print("\nthe retirement")
 lane = next(x for x in chaos_lanes.LANES if x["id"] == "challenger_dog_tp30")
@@ -159,8 +163,8 @@ check("a baseline keeps replaying every new night (a live baseline, unlike a ret
       ["KXATPCHALLENGERMATCH-26NOV02AAABBB", "KXATPCHALLENGERMATCH-26NOV07CCCDDD"])
 check("the ledger carries the baseline mark", st_b["lanes"]["challenger_cheap_hold_base"]["baseline"]["on"], "2026-11-02")
 check("a baseline has no review status", CB.status_of(dict(baseline=cfb["baseline"]), 40), "baseline, not a lane")
-check("the Sandbox index lists the baselines apart, linking to each block, with no lane row",
-      ('<tr data-lane="challenger_cheap_hold_base"' in idx, 'href="./tennis.html#baseline-challenger_cheap_hold_base"' in idx), (False, True))
+check("the Challenger baseline has no index row and, retired with the tennis page 2026-11-28, no Baselines link",
+      ('<tr data-lane="challenger_cheap_hold_base"' in idx, 'href="./tennis.html#baseline-challenger_cheap_hold_base"' in idx), (False, False))
 
 print("\nCulture, Commodities and Fights: every active cheap-side lane visible")
 import commodities_build

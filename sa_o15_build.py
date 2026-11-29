@@ -34,7 +34,7 @@ def section(state=None):
     rows = []
     for p in recent[:25]:
         res = {"open": "open", "won": "won", "lost": "lost", "no_result": "no result"}.get(p["status"], p["status"])
-        money = f" · ${p['profit']:+.2f}" if p.get("profit") is not None else ""
+        money = f" · {fmt.pct_of_stake(p['profit'])}" if p.get("profit") is not None else ""
         rows.append(f'<tr><td>{esc(fmt.when(p["start"]) if p.get("start") else "")}</td><td>{esc(p["match"])}</td>'
                     f'<td><b>{esc(p["rule"])}</b></td><td class="num">{p["price"] * 100:.0f}c</td><td>{esc(res + money)}</td></tr>')
     body = "".join(rows) or ('<tr><td colspan="5" class="mut">No entries yet: every Argentine and Brasileirão league match '

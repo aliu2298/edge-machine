@@ -154,11 +154,11 @@ crowded = soccer_build.build(d, promoted, NOW, own_lanes=False)   # the tracker 
 crowded_rows = sport_tab.family_rows(d, promoted, "Soccer")
 check(crowded, "soccer, all promoted", notes_for(crowded_rows))
 prod = [r for r in crowded_rows if r.get("prod")]
-# 2026-11-11 (Olu): the Soccer page's Production list is one closed fold holding every row (soccer_build.LAYOUT fold_prod).
-fold_p = crowded.split('<details class="fold sp-prodfold" id="production">', 1)
-ok(len(fold_p) == 2 and fold_p[1].split('<section id="events"', 1)[0].split('class="fold sp-sandbox"', 1)[0].count('<details class="sp-rule') == len(prod),
-   "the Production list is one closed fold with every Production row in it")
-ok("more Production rules" not in crowded and f"· {len(prod)} rules ·" in fold_p[1][:400], "no Show N more; the fold counts the rules")
+# 2026-11-28 (Olu): the Soccer page's Production list is one open ranked table holding every row (soccer_index).
+fold_p = crowded.split('data-list="production"', 1)
+ok(len(fold_p) == 2 and fold_p[1].split('<section id="events"', 1)[0].split('id="sandbox"', 1)[0].count('<details class="sp-rule') == len(prod),
+   "the Production table has every Production row in it")
+ok("more Production rules" not in crowded and f"· {len(prod)} rules ·" in crowded.split('id="production"', 1)[1][:400], "no Show N more; the table counts the rules")
 
 print("\nthe words are still on the page, in their folds")
 html, rows = pages["tennis"]
@@ -203,7 +203,9 @@ if playwright is not None:
                     // 2026-10-27 (Olu): a page with a cheap-side section leads with it, so that is the
                     // heading that must be on the first screen; Events follows it.
                     // 2026-11-28 (Olu): Club 82 is the first block on the Soccer page, so its heading leads there.
-                    const h = (document.querySelector('#club82 h2') || document.querySelector('#cheap-side h2') || document.querySelector('#events h2')).getBoundingClientRect();
+                    // 2026-11-28 (Olu): the Soccer page is one ranked index, so the Rules heading leads it; the tennis page is closed, its Retired block leads.
+                    const h = (document.querySelector('.sp-ranked') && document.querySelector('#rules h2') || document.querySelector('#club82 h2') || document.querySelector('#cheap-side h2') || document.querySelector('#events h2')
+                               || document.querySelector('#retired h3')).getBoundingClientRect();
                     const words = [...document.querySelectorAll('.sp-def, .sp-params, .sp-changes, .sp-details-body, .rule-picks')]
                         .filter(e => e.checkVisibility()).length;
                     return { top: Math.round(h.top), bottom: Math.round(h.bottom), inner: innerHeight, words,
@@ -223,7 +225,7 @@ if playwright is not None:
                         page.locator("details.sp-retired > summary").first.click()
                         row = page.locator("details.sp-retired details.sp-rule > summary").first
                     row.click()
-                    shown = page.evaluate("""() => [...document.querySelectorAll('details.sp-rule[open] .sp-def')]
+                    shown = page.evaluate("""() => [...document.querySelectorAll('details.sp-rule[open] .sp-def, details.sp-rule[open] .sp-params')]
                         .filter(e => e.checkVisibility()).length""")
                     ok(shown >= 1, f"{label}: opening a row's Rule details shows its definition")
                     ok(page.evaluate("document.documentElement.scrollWidth <= innerWidth"),

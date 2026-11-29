@@ -2241,6 +2241,7 @@
   "KXBOXING-26NOV28SENIORCHEREJ": "2026-11-28T16:00:40.201434+00:00",
   "KXBOXING-26NOV28SHALAKRISTI": "2026-11-28T18:00:45.602333+00:00",
   "KXBOXING-26NOV28ZACHENRIGAS": "2026-11-28T18:00:45.602333+00:00",
+  "KXBOXING-26NOV29JIMENEAKUI": "2026-11-29T08:00:42.586168+00:00",
   "KXBOXING-26OCT23ULDEDACAPARE": "2026-10-27T04:45:21.662265+00:00",
   "KXBOXING-26OCT31CALVARMBILLI": "2026-10-31T20:06:27.383501+00:00",
   "KXBOXING-26OCT31DELGADBIYARS": "2026-11-01T01:57:46.281274+00:00",
@@ -2251,14 +2252,14 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-11-29T05:00:44.029076+00:00",
+ "last_success": "2026-11-29T08:00:42.586168+00:00",
  "observations": {
-  "at": "2026-11-29T05:00:44.029076+00:00",
+  "at": "2026-11-29T08:00:42.586168+00:00",
   "entered": 0,
-  "events": 0,
+  "events": 1,
   "filled": 0,
   "no_start": 0,
-  "skipped": 0,
+  "skipped": 2,
   "unverified": 1,
   "waiting": 6
  },
@@ -3361,6 +3362,18 @@
    "start": "2026-11-28T18:00:00+00:00",
    "word": "Simon Zachenhuber"
   },
+  "KXBOXING-26NOV29JIMENEAKUI-AKUI": {
+   "event": "KXBOXING-26NOV29JIMENEAKUI",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-11-29T08:40:00+00:00",
+   "word": "Seigo Yuri Akui"
+  },
+  "KXBOXING-26NOV29JIMENEAKUI-JIMENE": {
+   "event": "KXBOXING-26NOV29JIMENEAKUI",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-11-29T08:40:00+00:00",
+   "word": "David Jimenez"
+  },
   "KXBOXING-26OCT23ULDEDACAPARE-CAPARE": {
    "event": "KXBOXING-26OCT23ULDEDACAPARE",
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
@@ -3435,6 +3448,7 @@
   }
  },
  "starts": {
+  "KXBOXING-26DEC04SIRENKMARTIN": "2026-12-04T17:00:00+00:00",
   "KXBOXING-26DEC05WALKERROCHA": "2026-12-05T19:00:00+00:00",
   "KXBOXING-26DEC11FURYJOSHUA": "2026-12-11T23:00:00+00:00",
   "KXBOXING-26DEC24PAULDOUMBE": "2026-12-24T21:00:00+00:00",

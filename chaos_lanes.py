@@ -151,6 +151,9 @@ LANES = [
     dict(id="challenger_won_here_hold", label="Challenger cheap side, won here · hold", series=[challenger_form.SERIES],
          picker=challenger_form.won_here_picker(0.15, 0.30, 0.05), max_spread=0.05, entry_hours=(1,),
          exits=("hold",), headline="hold", first=True, since="2026-11-02", duration_min=120,
+         # RETIRED 2026-11-28 (Olu: close the tennis page until there is something worth testing): no night from then is replayed.
+         retired=dict(on="2026-11-28", at="36 settled, 10 won, held +18.4% (its blind baseline -8.9% on 299); live 2026-11-24 to 2026-11-28 1-5, -41.8%",
+                      reason="the tennis page closed until there is something worth testing (Olu, 2026-11-28)"),
          caution="Registered 2026-11-02 with its filter written down first. Read it against the blind 15-30c baseline below, "
                  "not against fair alone.",
          note="A Challenger player priced 15-30c (spread 5c or less) an hour before the match who has already won a match at "
@@ -161,6 +164,9 @@ LANES = [
     dict(id="challenger_cheap_hold_base", label="Challenger 15-30c player · hold", series=[challenger_form.SERIES],
          picker=CHALLENGER_CHEAP, max_spread=0.05, entry_hours=(1,), exits=("hold",), headline="hold",
          since="2026-11-02", duration_min=120,
+         # Retired with its lane 2026-11-28 (the tennis page closed): no night from then is replayed; it stays the lane's baseline.
+         retired=dict(on="2026-11-28", at="299 settled, 67 won, held -8.9%",
+                      reason="the tennis page closed until there is something worth testing (Olu, 2026-11-28)"),
          baseline=dict(on="2026-11-02", at="registered with its lane",
                        reason="the blind 15-30c Challenger population, held: the bar challenger_won_here_hold must beat (Olu, 2026-11-02)",
                        who="Every Challenger player priced 15-30c (spread 5c or less) an hour before the match, held to "

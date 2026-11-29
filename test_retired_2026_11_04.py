@@ -3,6 +3,7 @@
 Cups, goes now; Clubs and Internationals went 2026-10-14), with the congestion under 2.5 rule and the tennis favourite
 band within 3h, which were already retired on every scope. None is in Production. The Sandbox's stamp-of-approval table
 tags every source that no longer runs as RETIRED."""
+import sport_page as _SPC
 import html
 import re
 import sys
@@ -57,7 +58,7 @@ sh = soccer_build.build()
 i, sfold = fold_of(sh)
 check("Soccer: the unbeaten rule's three lines", sorted(w[:21] for w in whys_in(sfold, "p05_unbeaten")),
       ["Retired 2026-10-14 by", "Retired 2026-10-14 by", "Retired 2026-11-04 by"])
-check("Soccer: the Cups line in full", S.P05_UNBEATEN_CUPS_RETIRED_WHY in whys_in(sfold, "p05_unbeaten"), True)
+check("Soccer: the Cups line in full", _SPC.public_copy(S.P05_UNBEATEN_CUPS_RETIRED_WHY) in whys_in(sfold, "p05_unbeaten"), True)
 check("Soccer: congestion's three lines", len(whys_in(sfold, "o25_congestion")), 3)
 check("Soccer: neither above the fold", [n for n in ("p05_unbeaten", "o25_congestion") if f'data-source="{n}"' in sh[:i]], [])
 th = tennis_build.build()
