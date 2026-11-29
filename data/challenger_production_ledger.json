@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-11-29T12:36:18+00:00",
+ "last_run": "2026-11-29T12:38:31+00:00",
  "quotes": {
   "challenger_won_here:KXATPCHALLENGERMATCH-26NOV22KUBFAL-FAL": {
    "bet": true,
@@ -2131,8 +2131,8 @@
    "opponent": "Ander Tarrio Ponte",
    "pick": "a",
    "pnl": 0.0,
-   "price": 0.98,
-   "price_a": 0.98,
+   "price": 1.0,
+   "price_a": 1.0,
    "price_b": null,
    "price_draw": null,
    "prob_a": null,
@@ -2226,10 +2226,10 @@
    "price_b": null,
    "price_draw": null,
    "prob_a": null,
-   "result": null,
+   "result": "a",
    "rule": "won_here",
-   "settle_px": null,
-   "settled": null,
+   "settle_px": 1.0,
+   "settled": "2026-11-29T12:37:15.848896Z",
    "side_a": "Leo Raquillet",
    "side_b": "Mark Whitehouse",
    "source": "challenger_won_here",
@@ -2237,7 +2237,7 @@
    "stake": 100.0,
    "start": "2026-11-29T13:20:00+00:00",
    "start_source": "kalshi_challenger",
-   "status": "open",
+   "status": "won",
    "team": "Leo Raquillet",
    "tickers": {
     "a": "KXATPCHALLENGERMATCH-26NOV29RAQWHI-RAQ",
