@@ -2088,6 +2088,10 @@
    "at": "2026-11-28T18:11:33.443993+00:00",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"A1\", [\"A1:KXMLSTOTAL-26NOV28PORDAL\", \"no\"]]": {
+   "at": "2026-11-29T02:13:47.761998+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_rules_ledger.json\", \"A2\", [\"A2:KXBUNDESLIGATOTAL-26NOV07RBLFCA\", \"yes\"]]": {
    "at": "2026-11-07T14:03:40.378413+00:00",
    "pool": "entered"
@@ -7770,7 +7774,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-11-29T01:05:38.159216+00:00",
+ "last_run": "2026-11-29T02:39:32.394077+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -23071,6 +23075,31 @@
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_team_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXMLSTOTAL-26NOV28PORDAL-4",
+   "entered_at": "2026-11-29T02:13:47.761998+00:00",
+   "entities": [
+    "Portland Timbers",
+    "FC Dallas"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"A1\", [\"A1:KXMLSTOTAL-26NOV28PORDAL\", \"no\"]]",
+   "lane": "A1",
+   "logged": "2026-11-29T02:02:01.006972+00:00",
+   "matched": [
+    "FC Dallas",
+    "Portland Timbers"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"A1\", [\"A1:KXMLSTOTAL-26NOV28PORDAL\", \"no\"]]",
+   "price": 0.57,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
    "status": "open"
   }
  ],

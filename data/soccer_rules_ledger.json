@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-11-29T00:32:02.522320+00:00",
+ "last_run": "2026-11-29T02:32:01.355649+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -185,6 +185,29 @@
      "ticker": "KXMLSTOTAL-26NOV28HOUSJ-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Houston Dynamo FC O-D+ v San Jose Earthquakes O-D- \u00b7 Under 3.5 NO 0.70"
+    },
+    {
+     "ask": 0.44,
+     "bid": 0.43,
+     "event": "KXMLSTOTAL-26NOV28PORDAL",
+     "group": "A",
+     "id": "A1:KXMLSTOTAL-26NOV28PORDAL",
+     "labels": {
+      "away": "O-D-",
+      "home": "O-D+"
+     },
+     "league": "MLS",
+     "line": 3.5,
+     "logged": "2026-11-29T02:02:01.006972+00:00",
+     "match": "Portland Timbers v FC Dallas",
+     "price": 0.57,
+     "rule": "A1",
+     "side": "no",
+     "start": "2026-11-29T03:30Z",
+     "status": "open",
+     "ticker": "KXMLSTOTAL-26NOV28PORDAL-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Portland Timbers O-D+ v FC Dallas O-D- \u00b7 Under 3.5 NO 0.57"
     }
    ]
   },
@@ -5977,30 +6000,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-27T19:02:00.840939+00:00",
-   "candidates": 1,
-   "due": 6,
-   "labelled": 6,
-   "matched": 1,
-   "new": 0
-  },
-  {
-   "at": "2026-11-27T19:16:37.409536+00:00",
-   "candidates": 1,
-   "due": 5,
-   "labelled": 5,
-   "matched": 1,
-   "new": 0
-  },
-  {
-   "at": "2026-11-27T19:46:38.771135+00:00",
-   "candidates": 0,
-   "due": 0,
-   "labelled": 0,
-   "matched": 0,
-   "new": 0
-  },
-  {
    "at": "2026-11-27T20:02:03.994614+00:00",
    "candidates": 0,
    "due": 0,
@@ -6382,6 +6381,30 @@
    "due": 1,
    "labelled": 1,
    "matched": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-11-29T01:16:45.050671+00:00",
+   "candidates": 0,
+   "due": 0,
+   "labelled": 0,
+   "matched": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-11-29T02:02:01.006972+00:00",
+   "candidates": 1,
+   "due": 1,
+   "labelled": 1,
+   "matched": 1,
+   "new": 1
+  },
+  {
+   "at": "2026-11-29T02:32:01.355649+00:00",
+   "candidates": 1,
+   "due": 1,
+   "labelled": 1,
+   "matched": 1,
    "new": 0
   }
  ],

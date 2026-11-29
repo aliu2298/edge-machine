@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-11-29T01:00:34.651835+00:00",
+ "last_run": "2026-11-29T02:00:33.435230+00:00",
  "matches": [
   {
    "day": "2026-11-19",
@@ -5275,6 +5275,102 @@
    "logged": "2026-11-29T00:00:39.487627+00:00",
    "timed": 1,
    "title": "Philadelphia Union v New England Revolution",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-11-28",
+   "entries": [
+    {
+     "ask": 0.53,
+     "bid": 0.52,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.53,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Nashville",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.55,
+      "depth": 5120.42,
+      "filled": true,
+      "roi": 0.8182
+     },
+     "team": "away",
+     "ticker": "KXMLSGAME-26NOV28CINNSH-NSH",
+     "ts": 1795905000,
+     "v2": true,
+     "won": true
+    },
+    {
+     "ask": 0.83,
+     "bid": 0.82,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.83,
+      "filled": true,
+      "roi": 0.2048
+     },
+     "mom": "m75",
+     "name": "Over 1.5 goals scored",
+     "score": "0-0",
+     "side": "no",
+     "strike": 1.5,
+     "taker": {
+      "cost": 0.84,
+      "depth": 88.24,
+      "filled": true,
+      "roi": 0.1905
+     },
+     "team": null,
+     "ticker": "KXMLSTOTAL-26NOV28CINNSH-2",
+     "ts": 1795914888,
+     "v2": true,
+     "won": true
+    },
+    {
+     "ask": 0.54,
+     "bid": 0.53,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.54,
+      "filled": true,
+      "roi": 0.8519
+     },
+     "mom": "m75",
+     "name": "Over 0.5 goals scored",
+     "score": "0-0",
+     "side": "yes",
+     "strike": 0.5,
+     "taker": {
+      "cost": 0.56,
+      "depth": 30876.82,
+      "filled": true,
+      "roi": 0.7857
+     },
+     "team": null,
+     "ticker": "KXMLSTOTAL-26NOV28CINNSH-1",
+     "ts": 1795914888,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401933722",
+   "event": "KXMLSGAME-26NOV28CINNSH",
+   "goals": 1,
+   "ht": 1795912188,
+   "ko": 1795908600,
+   "labels": {
+    "away": "O+D-",
+    "home": "O-D-"
+   },
+   "league": "MLS",
+   "logged": "2026-11-29T02:00:33.435230+00:00",
+   "timed": 1,
+   "title": "FC Cincinnati v Nashville SC",
    "version": "soccerp4-v1"
   }
  ],
