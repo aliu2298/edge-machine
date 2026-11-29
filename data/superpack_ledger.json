@@ -140,6 +140,18 @@
    "at": "2026-11-29T17:51:17.460317+00:00",
    "pool": "opposite"
   },
+  "[\"btts_sa_ledger.json\", \"NO\", [\"NO:KXBRASILEIROBTTS-26NOV29CORGPA\", \"no\"]]": {
+   "at": "2026-11-29T20:13:16.389693+00:00",
+   "pool": "opposite"
+  },
+  "[\"btts_sa_ledger.json\", \"NO\", [\"NO:KXBRASILEIROBTTS-26NOV29INTRBB\", \"no\"]]": {
+   "at": "2026-11-29T20:13:16.389693+00:00",
+   "pool": "opposite"
+  },
+  "[\"btts_sa_ledger.json\", \"NO\", [\"NO:KXBRASILEIROBTTS-26NOV29MIRCAP\", \"no\"]]": {
+   "at": "2026-11-29T20:13:16.389693+00:00",
+   "pool": "opposite"
+  },
   "[\"btts_sa_ledger.json\", \"NO\", [\"NO:KXBRASILEIROBTTS-26NOV29VITSAN\", \"no\"]]": {
    "at": "2026-11-29T17:51:17.460317+00:00",
    "pool": "opposite"
@@ -282,6 +294,18 @@
   },
   "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXBRASILEIROBTTS-26NOV29CFCFLA\", \"yes\"]]": {
    "at": "2026-11-29T17:51:17.460317+00:00",
+   "pool": "opposite"
+  },
+  "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXBRASILEIROBTTS-26NOV29CORGPA\", \"yes\"]]": {
+   "at": "2026-11-29T20:13:16.389693+00:00",
+   "pool": "opposite"
+  },
+  "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXBRASILEIROBTTS-26NOV29INTRBB\", \"yes\"]]": {
+   "at": "2026-11-29T20:13:16.389693+00:00",
+   "pool": "opposite"
+  },
+  "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXBRASILEIROBTTS-26NOV29MIRCAP\", \"yes\"]]": {
+   "at": "2026-11-29T20:13:16.389693+00:00",
    "pool": "opposite"
   },
   "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXBRASILEIROBTTS-26NOV29VITSAN\", \"yes\"]]": {
@@ -7965,7 +7989,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-11-29T20:05:08.432374+00:00",
+ "last_run": "2026-11-29T20:13:16.389693+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -25244,6 +25268,60 @@
    "list": "pool",
    "logged": "2026-11-29T18:31:56.184402+00:00",
    "pid": "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXARGPREMDIVBTTS-26NOV29CARCBAR\", \"yes\"]]",
+   "side": "yes",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-11-29T20:13:16.389693+00:00",
+   "contract": "KXBRASILEIROBTTS-26NOV29CORGPA-BTTS",
+   "list": "pool",
+   "logged": "2026-11-29T20:02:05.195597+00:00",
+   "pid": "[\"btts_sa_ledger.json\", \"NO\", [\"NO:KXBRASILEIROBTTS-26NOV29CORGPA\", \"no\"]]",
+   "side": "no",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-11-29T20:13:16.389693+00:00",
+   "contract": "KXBRASILEIROBTTS-26NOV29CORGPA-BTTS",
+   "list": "pool",
+   "logged": "2026-11-29T20:02:05.195597+00:00",
+   "pid": "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXBRASILEIROBTTS-26NOV29CORGPA\", \"yes\"]]",
+   "side": "yes",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-11-29T20:13:16.389693+00:00",
+   "contract": "KXBRASILEIROBTTS-26NOV29INTRBB-BTTS",
+   "list": "pool",
+   "logged": "2026-11-29T20:02:05.195597+00:00",
+   "pid": "[\"btts_sa_ledger.json\", \"NO\", [\"NO:KXBRASILEIROBTTS-26NOV29INTRBB\", \"no\"]]",
+   "side": "no",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-11-29T20:13:16.389693+00:00",
+   "contract": "KXBRASILEIROBTTS-26NOV29INTRBB-BTTS",
+   "list": "pool",
+   "logged": "2026-11-29T20:02:05.195597+00:00",
+   "pid": "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXBRASILEIROBTTS-26NOV29INTRBB\", \"yes\"]]",
+   "side": "yes",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-11-29T20:13:16.389693+00:00",
+   "contract": "KXBRASILEIROBTTS-26NOV29MIRCAP-BTTS",
+   "list": "pool",
+   "logged": "2026-11-29T20:02:05.195597+00:00",
+   "pid": "[\"btts_sa_ledger.json\", \"NO\", [\"NO:KXBRASILEIROBTTS-26NOV29MIRCAP\", \"no\"]]",
+   "side": "no",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-11-29T20:13:16.389693+00:00",
+   "contract": "KXBRASILEIROBTTS-26NOV29MIRCAP-BTTS",
+   "list": "pool",
+   "logged": "2026-11-29T20:02:05.195597+00:00",
+   "pid": "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXBRASILEIROBTTS-26NOV29MIRCAP\", \"yes\"]]",
    "side": "yes",
    "why": "active lanes are on both sides of this contract"
   }
