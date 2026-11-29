@@ -4,7 +4,8 @@
     python3 stuck_picks.py --hours 24   a different threshold (default 12 hours past the start)
     python3 stuck_picks.py --quiet      only the ledgers that have stuck picks or a stale last_run
 
-One line per ledger: `<file>  stuck N  last_run <age>  <tickers...>`. A pick is STUCK when its status is "open" and its start (start,
+One line per ledger: `<file>  stuck N  last_run <age>  <tickers...>`, then `waiting on venue N: ...` for picks whose venue closed the
+market with no result and can still post one (their `venue_expires` is ahead): those are not stuck. A pick is STUCK when its status is "open" and its start (start,
 kickoff, start_time, or the end of its `day`) is more than --hours behind. A pick with no readable start is counted as "no start" and
 not as stuck. The last_run age is the ledger's own `last_run`. Read-only: nothing is written. Exit 0 always; the daily check reads it.
 """
@@ -73,8 +74,17 @@ def label(row):
     return "?"
 
 
-def scan(data, now, hours):
-    """(stuck [(label, hours_past)], no_start, open_total) for one ledger's JSON."""
+def waiting_on_venue(row, now):
+    """True when the venue has closed the market without a result and its own last day to post one (`venue_expires`, written by
+    the lane's grader) is still ahead: the pick is waiting on the venue, not stuck (2026-11-29, climate KXLOWTSFO-26NOV25). Once
+    that day passes with no result the pick counts as stuck again."""
+    t = _when(row["venue_expires"]) if row.get("venue_expires") and row.get("venue_status") else None
+    return bool(t) and now < t
+
+
+def scan(data, now, hours, waiting=None):
+    """(stuck [(label, hours_past)], no_start, open_total) for one ledger's JSON. A pick waiting on its venue (waiting_on_venue)
+    is not stuck: it goes to `waiting` [(label, venue_expires)] when a list is passed."""
     stuck, no_start, total = [], 0, 0
     for r in walk(data):
         total += 1
@@ -85,6 +95,9 @@ def scan(data, now, hours):
         t = start_of(r)
         if t is None:
             no_start += 1
+        elif now - t > dt.timedelta(hours=hours) and waiting_on_venue(r, now):
+            if waiting is not None:
+                waiting.append((label(r), str(r["venue_expires"])[:10]))
         elif now - t > dt.timedelta(hours=hours):
             stuck.append((label(r) + (f" [venue {r['venue_status']}]" if r.get("venue_status") else ""), (now - t).total_seconds() / 3600))
     return sorted(stuck, key=lambda x: -x[1]), no_start, total
@@ -107,7 +120,8 @@ def report(root=None, now=None, hours=12.0, quiet=False):
             continue
         if not isinstance(data, dict):
             continue
-        stuck, no_start, total = scan(data, now, hours)
+        waiting = []
+        stuck, no_start, total = scan(data, now, hours, waiting)
         a = age(data, now)
         if not total and a is None:
             continue                                   # not a lane ledger
@@ -115,14 +129,15 @@ def report(root=None, now=None, hours=12.0, quiet=False):
             continue
         retired = os.path.basename(path) in RETIRED
         flag = a is not None and a > STALE_RUN_H and not retired
-        if quiet and not stuck and not flag:
+        if quiet and not stuck and not flag and not waiting:
             continue
         n_stuck += len(stuck)
         shown = ", ".join(f"{t} ({h:.0f}h)" for t, h in stuck[:12]) + (f" +{len(stuck) - 12} more" if len(stuck) > 12 else "")
         lines.append(f"{os.path.basename(path):42} stuck {len(stuck):3}  open {total:3}"
                      + (f" ({no_start} no start)" if no_start else "")
                      + f"  last_run {'%.1fh ago' % a if a is not None else 'none'}{'  STALE' if flag else '  retired' if retired else ''}"
-                     + (f"  {shown}" if stuck else ""))
+                     + (f"  {shown}" if stuck else "")
+                     + (f"  waiting on venue {len(waiting)}: " + ", ".join(f"{t} (result due by {d})" for t, d in waiting[:6]) if waiting else ""))
     lines.append(f"{n_stuck} stuck pick(s) open more than {hours:g}h after their start")
     return lines, n_stuck
 

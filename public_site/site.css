@@ -1832,6 +1832,9 @@ details.nba-qline[open] > summary { margin-bottom: 8px; }
 .sp-line.is-board { grid-template-columns: minmax(0, 1fr) 88px 76px 168px 108px 76px 116px 116px; }
 .db-divider { margin: 0; padding: 6px 14px; border-top: 1px solid var(--line); background: var(--bg-2, transparent); }
 .sp-line.is-board .lp small { display: block; }
+/* Live over paper inside a table cell (combo.html, 2026-11-29). */
+td .lp { display: inline-flex; flex-direction: column; align-items: flex-end; line-height: 1.25; }
+td .lp small { font-size: 11px; }
 .db-group { margin: 14px 0 6px; font-size: 15px; }
 .sp-line.is-board .sp-name { flex: 1 1 14ch; white-space: normal; overflow: visible; line-height: 1.3; }
 .sp-line.is-board .sp-cell[data-l="Settled / read at"], .sp-line.is-board .sp-cell[data-l="Return after fees"] { white-space: normal; line-height: 1.25; }

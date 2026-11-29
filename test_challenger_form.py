@@ -105,6 +105,10 @@ check("both live on the Tennis page", (CB.HOME_OF["challenger_won_here_hold"], C
 check("the pre-registration is dated in the lane's own copy", "Registered 2026-11-02" in lane["caution"], True)
 
 print("\nthe Tennis page")
+# The page checks below describe the lane while it ran (2026-11-02 to 2026-11-28); both were retired with the tennis page.
+check("the lane and its baseline are retired 2026-11-28 with the tennis page", (lane["retired"]["on"], base["retired"]["on"], "baseline" in base),
+      ("2026-11-28", "2026-11-28", True))
+_retired = {x["id"]: x.pop("retired") for x in (lane, base)}          # the registry as it was while the lane ran; restored below
 st = C.empty()
 now = dt.datetime(2026, 11, 2, 12, tzinfo=UTC)
 for l in (lane, base):
@@ -118,9 +122,12 @@ check("the baseline block names its population and says a filtered lane must bea
       ("Baseline · Challenger 15-30c player (blind, price band only)" in b, "no player or matchup filter" in b, "must beat" in b,
        "10-40c" in b), (True, True, True, False))
 check("the section says the Tennis lanes hold (no split sell)", ("Hold to settlement: no sell." in sec, "Rest a split sell" in sec), (True, False))
+for x in (lane, base):
+    x["retired"] = _retired[x["id"]]
 idx = CB.section(st)
-check("the Sandbox index: a row for the lane, the baseline in the Baselines line",
-      (re.findall(r'<tr data-lane="(challenger_[^"]+)"', idx), 'href="./tennis.html#baseline-challenger_cheap_hold_base"' in idx), (["challenger_won_here_hold"], True))
+check("the Sandbox index (the archive): the lane's row reads retired 2026-11-28 and links to the Tennis page's Retired block; no baseline link",
+      (re.findall(r'<tr data-lane="(challenger_[^"]+)"', idx), "retired 2026-11-28" in idx, 'href="./tennis.html#retired"' in idx,
+       'href="./tennis.html#baseline-challenger_cheap_hold_base"' in idx), (["challenger_won_here_hold"], True, True, False))
 check("no guarded phrase in the new copy", sandbox_audit.COPY_RE.search(sec + str(lane) + str(base)), None)
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
