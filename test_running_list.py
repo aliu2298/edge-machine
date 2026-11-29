@@ -774,7 +774,7 @@ _index_tile_map = {label: value for value, label in _TILE.findall(index_tiles)}
 _prod_tile_map = {label: value for value, label in _TILE.findall(prod_tiles)}
 eq(list(_index_tile_map), ["pairs in Production", "open bets", "landed · last 14 days", "areas healthy", "needs attention"],
    "the shared pass writes the Control Center's five tiles on the root")
-eq(_index_tile_map["pairs in Production"], _prod_tile_map["pairs in Production"],
+eq(_index_tile_map["pairs in Production"], _prod_tile_map["pairs in Production (running + waiting for a first bet)"],
    "the pairs tile agrees with production.html's")
 ok("leads still to come" in _prod_tile_map and "leads still to come" not in _index_tile_map,
    "production.html keeps its lead tiles; the root does not copy them")

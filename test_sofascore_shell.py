@@ -275,7 +275,7 @@ if shell_build is not None:
     prod = production.page(d, st, blob, "", now=NOW)
     shell_tiles = _tile_map(_tiles(html))
     prod_tiles = _tile_map(_tiles(prod))
-    eq(shell_tiles["pairs in Production"], prod_tiles["pairs in Production"],
+    eq(shell_tiles["pairs in Production"], prod_tiles["pairs in Production (running + waiting for a first bet)"],
        "the pairs tile is the Production page's own count")
     ok("leads still to come" in prod_tiles and "leads still to come" not in shell_tiles
        and "recent leads landed" in prod_tiles,
@@ -302,7 +302,7 @@ if shell_build is not None:
        "an empty board has only the All pill")
     live = shell_build.page(NOW)
     live_prod = production.page(T.load(), T.load_stages(), production.load_feed(), "", now=NOW)
-    eq(_tile_map(_tiles(live))["pairs in Production"], _tile_map(_tiles(live_prod))["pairs in Production"],
+    eq(_tile_map(_tiles(live))["pairs in Production"], _tile_map(_tiles(live_prod))["pairs in Production (running + waiting for a first bet)"],
        "the live pairs tile matches the live Production headline")
     import control_center
     live_open = sum(1 for q in control_center._bet_rows(T.load()) if q.get("status") == "open")
@@ -314,7 +314,7 @@ if shell_build is not None:
     import sandbox_build
     later = datetime(2026, 10, 6, 18, 0, tzinfo=timezone.utc)
     built_prod, built_index = sandbox_build.production_and_index(NOW, d, st, blob, extra={})
-    eq(_tile_map(_tiles(built_prod))["pairs in Production"], _tile_map(_tiles(built_index))["pairs in Production"],
+    eq(_tile_map(_tiles(built_prod))["pairs in Production (running + waiting for a first bet)"], _tile_map(_tiles(built_index))["pairs in Production"],
        "one build writes both pages with the same pairs tile")
     eq(_tile_map(_tiles(built_index)), {
         "pairs in Production": "1",
