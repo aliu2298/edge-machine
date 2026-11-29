@@ -40,6 +40,10 @@
    "at": "2026-11-28T21:49:05.548463+00:00",
    "pool": "opposite"
   },
+  "[\"btts_sa_ledger.json\", \"NO\", [\"NO:KXARGPREMDIVBTTS-26NOV29BOCGLP\", \"no\"]]": {
+   "at": "2026-11-29T22:06:23.636173+00:00",
+   "pool": "opposite"
+  },
   "[\"btts_sa_ledger.json\", \"NO\", [\"NO:KXARGPREMDIVBTTS-26NOV29CARCBAR\", \"no\"]]": {
    "at": "2026-11-29T18:49:22.207114+00:00",
    "pool": "opposite"
@@ -198,6 +202,10 @@
   },
   "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXARGPREMDIVBTTS-26NOV28VELCAI\", \"yes\"]]": {
    "at": "2026-11-28T21:49:05.548463+00:00",
+   "pool": "opposite"
+  },
+  "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXARGPREMDIVBTTS-26NOV29BOCGLP\", \"yes\"]]": {
+   "at": "2026-11-29T22:06:23.636173+00:00",
    "pool": "opposite"
   },
   "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXARGPREMDIVBTTS-26NOV29CARCBAR\", \"yes\"]]": {
@@ -7997,7 +8005,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-11-29T21:58:27.877813+00:00",
+ "last_run": "2026-11-29T22:06:23.636173+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -23895,14 +23903,14 @@
    ],
    "pid": "[\"soccer_team_rules_ledger.json\", \"T1\", [\"T1:KXSERIEATEAMTOTAL-26NOV29COMJUV:away\", \"yes\"]]",
    "price": 0.3,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-11-29T22:01:45.198911+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_team_rules_ledger.json",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXSERIEATEAMTOTAL-26NOV29COMJUV-COM2",
@@ -23918,14 +23926,14 @@
    ],
    "pid": "[\"soccer_team_rules_ledger.json\", \"T1\", [\"T1:KXSERIEATEAMTOTAL-26NOV29COMJUV:home\", \"yes\"]]",
    "price": 0.5,
-   "profit": null,
+   "profit": 0.9324,
    "scope": null,
-   "settled": null,
+   "settled": "2026-11-29T22:01:45.198911+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_team_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXBTCD-26NOV2917-T60999.99",
@@ -25348,6 +25356,24 @@
    "list": "pool",
    "logged": "2026-11-29T21:01:48.002052+00:00",
    "pid": "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXBRASILEIROBTTS-26NOV29ATLVDG\", \"yes\"]]",
+   "side": "yes",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-11-29T22:06:23.636173+00:00",
+   "contract": "KXARGPREMDIVBTTS-26NOV29BOCGLP-BTTS",
+   "list": "pool",
+   "logged": "2026-11-29T22:01:38.423829+00:00",
+   "pid": "[\"btts_sa_ledger.json\", \"NO\", [\"NO:KXARGPREMDIVBTTS-26NOV29BOCGLP\", \"no\"]]",
+   "side": "no",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-11-29T22:06:23.636173+00:00",
+   "contract": "KXARGPREMDIVBTTS-26NOV29BOCGLP-BTTS",
+   "list": "pool",
+   "logged": "2026-11-29T22:01:38.423829+00:00",
+   "pid": "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXARGPREMDIVBTTS-26NOV29BOCGLP\", \"yes\"]]",
    "side": "yes",
    "why": "active lanes are on both sides of this contract"
   }
