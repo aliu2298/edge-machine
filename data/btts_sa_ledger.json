@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-11-29T17:01:36.609005+00:00",
+ "last_run": "2026-11-29T17:31:36.605779+00:00",
  "rules": {
   "NO": {
    "picks": [
@@ -663,6 +663,40 @@
      "status": "won",
      "ticker": "KXARGPREMDIVBTTS-26NOV28IACCRIV-BTTS",
      "why": "Argentina BTTS NO 0.58"
+    },
+    {
+     "ask": 0.49,
+     "bid": 0.48,
+     "event": "KXBRASILEIROBTTS-26NOV29CFCFLA",
+     "id": "NO:KXBRASILEIROBTTS-26NOV29CFCFLA",
+     "league": "Brasileir\u00e3o",
+     "league_key": "BRA",
+     "logged": "2026-11-29T17:31:36.605779+00:00",
+     "match": "Coritiba v Flamengo",
+     "price": 0.49,
+     "rule": "NO",
+     "side": "no",
+     "start": "2026-11-29T19:00Z",
+     "status": "open",
+     "ticker": "KXBRASILEIROBTTS-26NOV29CFCFLA-BTTS",
+     "why": "Brazil BTTS NO 0.49"
+    },
+    {
+     "ask": 0.4,
+     "bid": 0.39,
+     "event": "KXBRASILEIROBTTS-26NOV29VITSAN",
+     "id": "NO:KXBRASILEIROBTTS-26NOV29VITSAN",
+     "league": "Brasileir\u00e3o",
+     "league_key": "BRA",
+     "logged": "2026-11-29T17:31:36.605779+00:00",
+     "match": "Vit\u00f3ria v Santos",
+     "price": 0.4,
+     "rule": "NO",
+     "side": "no",
+     "start": "2026-11-29T19:00Z",
+     "status": "open",
+     "ticker": "KXBRASILEIROBTTS-26NOV29VITSAN-BTTS",
+     "why": "Brazil BTTS NO 0.40"
     }
    ]
   },
@@ -1327,18 +1361,45 @@
      "status": "lost",
      "ticker": "KXARGPREMDIVBTTS-26NOV28IACCRIV-BTTS",
      "why": "Argentina BTTS YES 0.43"
+    },
+    {
+     "ask": 0.52,
+     "bid": 0.51,
+     "event": "KXBRASILEIROBTTS-26NOV29CFCFLA",
+     "id": "YES:KXBRASILEIROBTTS-26NOV29CFCFLA",
+     "league": "Brasileir\u00e3o",
+     "league_key": "BRA",
+     "logged": "2026-11-29T17:31:36.605779+00:00",
+     "match": "Coritiba v Flamengo",
+     "price": 0.52,
+     "rule": "YES",
+     "side": "yes",
+     "start": "2026-11-29T19:00Z",
+     "status": "open",
+     "ticker": "KXBRASILEIROBTTS-26NOV29CFCFLA-BTTS",
+     "why": "Brazil BTTS YES 0.52"
+    },
+    {
+     "ask": 0.61,
+     "bid": 0.6,
+     "event": "KXBRASILEIROBTTS-26NOV29VITSAN",
+     "id": "YES:KXBRASILEIROBTTS-26NOV29VITSAN",
+     "league": "Brasileir\u00e3o",
+     "league_key": "BRA",
+     "logged": "2026-11-29T17:31:36.605779+00:00",
+     "match": "Vit\u00f3ria v Santos",
+     "price": 0.61,
+     "rule": "YES",
+     "side": "yes",
+     "start": "2026-11-29T19:00Z",
+     "status": "open",
+     "ticker": "KXBRASILEIROBTTS-26NOV29VITSAN-BTTS",
+     "why": "Brazil BTTS YES 0.61"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-11-28T17:16:42.268849+00:00",
-   "due": 0,
-   "matched": 0,
-   "new": 0,
-   "quoted": 0
-  },
   {
    "at": "2026-11-28T17:46:53.530534+00:00",
    "due": 0,
@@ -1688,6 +1749,13 @@
    "matched": 0,
    "new": 0,
    "quoted": 0
+  },
+  {
+   "at": "2026-11-29T17:31:36.605779+00:00",
+   "due": 2,
+   "matched": 2,
+   "new": 4,
+   "quoted": 2
   }
  ],
  "schedule": [
