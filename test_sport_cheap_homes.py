@@ -129,10 +129,11 @@ rules = pages["nba"][pages["nba"].find('<section id="rules"'):pages["nba"].find(
 _ids = re.findall(r'<details class="sp-rule[^"]*" id="([^"]+)"', rules)
 _ret = pages["nba"][pages["nba"].find('<section id="retired"'):pages["nba"].find('<section id="method"')]
 _cmp = ["wm-no-75-row", "wm-no-v5-row", "wm-yes-v3-paper-row", "wm-yes-v5-row"]
-check("NBA: the Rules table lists no Production lane since 2026-11-28 (both win margin lanes went back to the Sandbox) and its rows are #wm-yes and #wm-no, plus the "
-      "NBA margin YES 6-10 · Nov 29 rules paper lane (#wm-yes-610-row, 2026-11-28); the four paper comparison rows "
+_old = ["wm-no", "wm-yes"]                     # the two Nov 8 rules, retired 2026-11-29
+check("NBA: the Rules table lists no Production lane since 2026-11-28; since 2026-11-29 the two Nov 8 rules (#wm-yes, #wm-no) are in the Retired block, and its rows are the "
+      "NBA margin YES 6-10 · Nov 29 rules paper lane (#wm-yes-610-row, 2026-11-28) and the NBA margin NO · first hour 85% · Nov 30 rules paper lane (#wm-no85-1h-row, 2026-11-29); the four paper comparison rows "
       "(version 3, 75%, version 5) are in the Retired block, each its own row (rows are ranked by sample size, so their order moves with the data)",
-      (sorted(i for i in _ids if i not in _cmp), sorted(re.findall(r'<details class="sp-rule[^"]*" id="([^"]+)"', _ret)), [i for i in _ids if i in _cmp]), (["wm-no", "wm-yes", "wm-yes-610-row"], _cmp, []))
+      (sorted(i for i in _ids if i not in _cmp), sorted(re.findall(r'<details class="sp-rule[^"]*" id="([^"]+)"', _ret)), [i for i in _ids if i in _cmp]), (["wm-no85-1h-row", "wm-yes-610-row"], sorted(_cmp + _old), []))
 
 print("\nblind lanes demoted to baselines (2026-11-01, Olu: a lane needs a team or matchup filter)")
 cfg = next(x for x in chaos_lanes.LANES if x["id"] == "cfb_dog_tp50")
