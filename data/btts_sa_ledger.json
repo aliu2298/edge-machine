@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-11-29T21:31:36.572066+00:00",
+ "last_run": "2026-11-29T22:01:38.423829+00:00",
  "rules": {
   "NO": {
    "picks": [
@@ -791,6 +791,23 @@
      "status": "open",
      "ticker": "KXBRASILEIROBTTS-26NOV29ATLVDG-BTTS",
      "why": "Brazil BTTS NO 0.43"
+    },
+    {
+     "ask": 0.55,
+     "bid": 0.54,
+     "event": "KXARGPREMDIVBTTS-26NOV29BOCGLP",
+     "id": "NO:KXARGPREMDIVBTTS-26NOV29BOCGLP",
+     "league": "Liga Profesional",
+     "league_key": "ARG",
+     "logged": "2026-11-29T22:01:38.423829+00:00",
+     "match": "Boca Juniors v Gimnasia La Plata",
+     "price": 0.55,
+     "rule": "NO",
+     "side": "no",
+     "start": "2026-11-29T23:30Z",
+     "status": "open",
+     "ticker": "KXARGPREMDIVBTTS-26NOV29BOCGLP-BTTS",
+     "why": "Argentina BTTS NO 0.55"
     }
    ]
   },
@@ -1583,18 +1600,28 @@
      "status": "open",
      "ticker": "KXBRASILEIROBTTS-26NOV29ATLVDG-BTTS",
      "why": "Brazil BTTS YES 0.58"
+    },
+    {
+     "ask": 0.46,
+     "bid": 0.45,
+     "event": "KXARGPREMDIVBTTS-26NOV29BOCGLP",
+     "id": "YES:KXARGPREMDIVBTTS-26NOV29BOCGLP",
+     "league": "Liga Profesional",
+     "league_key": "ARG",
+     "logged": "2026-11-29T22:01:38.423829+00:00",
+     "match": "Boca Juniors v Gimnasia La Plata",
+     "price": 0.46,
+     "rule": "YES",
+     "side": "yes",
+     "start": "2026-11-29T23:30Z",
+     "status": "open",
+     "ticker": "KXARGPREMDIVBTTS-26NOV29BOCGLP-BTTS",
+     "why": "Argentina BTTS YES 0.46"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-11-28T21:31:37.754346+00:00",
-   "due": 1,
-   "matched": 1,
-   "new": 2,
-   "quoted": 1
-  },
   {
    "at": "2026-11-28T22:01:55.623083+00:00",
    "due": 1,
@@ -1944,10 +1971,16 @@
    "matched": 1,
    "new": 0,
    "quoted": 1
+  },
+  {
+   "at": "2026-11-29T22:01:38.423829+00:00",
+   "due": 2,
+   "matched": 2,
+   "new": 2,
+   "quoted": 2
   }
  ],
  "schedule": [
-  "2026-11-29T21:30:00+00:00",
   "2026-11-29T22:30:00+00:00",
   "2026-11-29T23:30:00+00:00",
   "2026-12-03T00:30:00+00:00"
