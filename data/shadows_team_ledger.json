@@ -187,20 +187,32 @@
    "status": "done"
   },
   "T1:KXSERIEATEAMTOTAL-26NOV29COMJUV:away": {
+   "action": "sell",
+   "bid": 0.04,
+   "ht_ts": 1795984468,
    "lane": "T1",
    "match": "Como v Juventus",
    "pick": "T1:KXSERIEATEAMTOTAL-26NOV29COMJUV:away",
    "price": 0.3,
+   "profit": -88.14,
+   "score": "1-0",
+   "scoreless": true,
    "start": "2026-11-29T19:45Z",
-   "status": "pending"
+   "status": "done"
   },
   "T1:KXSERIEATEAMTOTAL-26NOV29COMJUV:home": {
+   "action": "hold",
+   "ht_ts": 1795984468,
    "lane": "T1",
    "match": "Como v Juventus",
    "pick": "T1:KXSERIEATEAMTOTAL-26NOV29COMJUV:home",
    "price": 0.5,
+   "profit": 93.24,
+   "score": "1-0",
+   "scoreless": false,
+   "settled": true,
    "start": "2026-11-29T19:45Z",
-   "status": "pending"
+   "status": "done"
   },
   "T1:KXUCLTEAMTOTAL-26NOV24FEYFCP:away": {
    "action": "hold",
@@ -315,14 +327,9 @@
    "status": "done"
   }
  },
- "last_run": "2026-11-29T21:02:10.891576+00:00",
+ "last_run": "2026-11-29T22:01:45.757490+00:00",
  "registered": "2026-11-21",
  "runs": [
-  {
-   "at": "2026-11-28T15:47:10.539252+00:00",
-   "btts": 7,
-   "ht": 14
-  },
   {
    "at": "2026-11-28T16:02:13.211542+00:00",
    "btts": 7,
@@ -570,6 +577,11 @@
   },
   {
    "at": "2026-11-29T21:02:10.891576+00:00",
+   "btts": 8,
+   "ht": 16
+  },
+  {
+   "at": "2026-11-29T22:01:45.757490+00:00",
    "btts": 8,
    "ht": 16
   }
