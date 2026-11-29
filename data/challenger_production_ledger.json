@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-11-29T10:17:38+00:00",
+ "last_run": "2026-11-29T10:27:29+00:00",
  "quotes": {
   "challenger_won_here:KXATPCHALLENGERMATCH-26NOV22KUBFAL-FAL": {
    "bet": true,
@@ -2117,6 +2117,51 @@
    "url": "",
    "venue": "kalshi"
   },
+  "challenger_won_here:KXATPCHALLENGERMATCH-26NOV29JONTAR-JON": {
+   "bet": true,
+   "date": "2026-11-29",
+   "edge": null,
+   "event": "KXATPCHALLENGERMATCH-26NOV29JONTAR",
+   "id": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV29JONTAR-JON",
+   "kalshi_title": "Miles Jones wins",
+   "label": "Miles Jones v Ander Tarrio Ponte",
+   "league": "Tennis",
+   "logged": "2026-11-29T10:27:29+00:00",
+   "market_id": "KXATPCHALLENGERMATCH-26NOV29JONTAR",
+   "opponent": "Ander Tarrio Ponte",
+   "pick": "a",
+   "pnl": 0.0,
+   "price": 0.94,
+   "price_a": 0.94,
+   "price_b": null,
+   "price_draw": null,
+   "prob_a": null,
+   "result": null,
+   "rule": "won_here",
+   "settle_px": null,
+   "settled": null,
+   "side_a": "Miles Jones",
+   "side_b": "Ander Tarrio Ponte",
+   "source": "challenger_won_here",
+   "sport": "tennis",
+   "stake": 100.0,
+   "start": "2026-11-29T13:20:00+00:00",
+   "start_source": "kalshi_challenger",
+   "status": "open",
+   "team": "Miles Jones",
+   "tickers": {
+    "a": "KXATPCHALLENGERMATCH-26NOV29JONTAR-JON",
+    "b": "KXATPCHALLENGERMATCH-26NOV29JONTAR-TAR"
+   },
+   "titles": {
+    "a": "Miles Jones",
+    "b": "Ander Tarrio Ponte"
+   },
+   "tournament": "ATP Challenger Hersonissos",
+   "untraded": false,
+   "url": "",
+   "venue": "kalshi"
+  },
   "challenger_won_here:KXATPCHALLENGERMATCH-26NOV29LOPMIT-LOP": {
    "bet": true,
    "date": "2026-11-29",
@@ -2156,6 +2201,51 @@
    "titles": {
     "a": "Imanol Lopez Morillo",
     "b": "Georgios Mitalas"
+   },
+   "tournament": "ATP Challenger Hersonissos",
+   "untraded": false,
+   "url": "",
+   "venue": "kalshi"
+  },
+  "challenger_won_here:KXATPCHALLENGERMATCH-26NOV29RAQWHI-RAQ": {
+   "bet": true,
+   "date": "2026-11-29",
+   "edge": null,
+   "event": "KXATPCHALLENGERMATCH-26NOV29RAQWHI",
+   "id": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV29RAQWHI-RAQ",
+   "kalshi_title": "Leo Raquillet wins",
+   "label": "Leo Raquillet v Mark Whitehouse",
+   "league": "Tennis",
+   "logged": "2026-11-29T10:27:29+00:00",
+   "market_id": "KXATPCHALLENGERMATCH-26NOV29RAQWHI",
+   "opponent": "Mark Whitehouse",
+   "pick": "a",
+   "pnl": 0.0,
+   "price": 0.81,
+   "price_a": 0.81,
+   "price_b": null,
+   "price_draw": null,
+   "prob_a": null,
+   "result": null,
+   "rule": "won_here",
+   "settle_px": null,
+   "settled": null,
+   "side_a": "Leo Raquillet",
+   "side_b": "Mark Whitehouse",
+   "source": "challenger_won_here",
+   "sport": "tennis",
+   "stake": 100.0,
+   "start": "2026-11-29T13:20:00+00:00",
+   "start_source": "kalshi_challenger",
+   "status": "open",
+   "team": "Leo Raquillet",
+   "tickers": {
+    "a": "KXATPCHALLENGERMATCH-26NOV29RAQWHI-RAQ",
+    "b": "KXATPCHALLENGERMATCH-26NOV29RAQWHI-WHI"
+   },
+   "titles": {
+    "a": "Leo Raquillet",
+    "b": "Mark Whitehouse"
    },
    "tournament": "ATP Challenger Hersonissos",
    "untraded": false,
