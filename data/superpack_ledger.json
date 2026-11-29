@@ -7778,7 +7778,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-11-29T04:04:55.520947+00:00",
+ "last_run": "2026-11-29T04:11:20.183268+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -23072,14 +23072,14 @@
    ],
    "pid": "[\"soccer_team_rules_ledger.json\", \"T4\", [\"T4:KXMLSTEAMTOTAL-26NOV28LAFCSTL:away\", \"yes\"]]",
    "price": 0.29,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-11-29T04:02:11.074243+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_team_rules_ledger.json",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXMLSTOTAL-26NOV28PORDAL-4",
