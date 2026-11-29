@@ -150,7 +150,7 @@ print("\nthe NBA page")
 import nba_layout as NL
 h = NL.build(chaos=C.empty(), nofade=N.load("/nonexistent"), tracker=None, v3=st)
 check("with v3 started: its block is the headline and v2 is its own labelled fold, on both cards",
-      ('id="wm-yes-v3"' in h, 'id="wm-yes-v2"' in h, 'id="wm-no-v3"' in h, 'id="wm-no-v2"' in h, "Production, v3" in h), (True, True, True, True, True))
+      ('id="wm-yes-v3"' in h, 'id="wm-yes-v2"' in h, 'id="wm-no-v3"' in h, 'id="wm-no-v2"' in h, "Nov 3 rules (live)" in h), (True, True, True, True, True))
 h0 = NL.build(chaos=C.empty(), nofade=N.load("/nonexistent"), tracker=None, v3={"since": None, "rows": {}})
 check("before it starts the page is as it was (no v3 block)", ('id="wm-yes-v3"' in h0, 'id="wm-no-v3"' in h0), (False, False))
 check("no guarded phrase in the v3 blocks", sandbox_audit.COPY_RE.search(h[h.find('id="wm-yes-v3"'):h.find('id="wm-yes-v3"') + 3000]), None)
