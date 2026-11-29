@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-11-29T20:31:41.053923+00:00",
+ "last_run": "2026-11-29T21:01:48.002052+00:00",
  "rules": {
   "NO": {
    "picks": [
@@ -713,11 +713,14 @@
      "league_key": "ARG",
      "logged": "2026-11-29T18:31:56.184402+00:00",
      "match": "Rosario Central v Barracas Central",
+     "payout": 0.0,
      "price": 0.59,
+     "profit": -100.0,
      "rule": "NO",
+     "settled": "2026-11-29T21:01:48.002052+00:00",
      "side": "no",
      "start": "2026-11-29T20:00Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXARGPREMDIVBTTS-26NOV29CARCBAR-BTTS",
      "why": "Argentina BTTS NO 0.59"
     },
@@ -771,6 +774,23 @@
      "status": "open",
      "ticker": "KXBRASILEIROBTTS-26NOV29MIRCAP-BTTS",
      "why": "Brazil BTTS NO 0.48"
+    },
+    {
+     "ask": 0.43,
+     "bid": 0.42,
+     "event": "KXBRASILEIROBTTS-26NOV29ATLVDG",
+     "id": "NO:KXBRASILEIROBTTS-26NOV29ATLVDG",
+     "league": "Brasileir\u00e3o",
+     "league_key": "BRA",
+     "logged": "2026-11-29T21:01:48.002052+00:00",
+     "match": "Atl\u00e9tico-MG v Vasco da Gama",
+     "price": 0.43,
+     "rule": "NO",
+     "side": "no",
+     "start": "2026-11-29T22:30Z",
+     "status": "open",
+     "ticker": "KXBRASILEIROBTTS-26NOV29ATLVDG-BTTS",
+     "why": "Brazil BTTS NO 0.43"
     }
    ]
   },
@@ -1485,11 +1505,14 @@
      "league_key": "ARG",
      "logged": "2026-11-29T18:31:56.184402+00:00",
      "match": "Rosario Central v Barracas Central",
+     "payout": 1.0,
      "price": 0.42,
+     "profit": 128.81,
      "rule": "YES",
+     "settled": "2026-11-29T21:01:48.002052+00:00",
      "side": "yes",
      "start": "2026-11-29T20:00Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXARGPREMDIVBTTS-26NOV29CARCBAR-BTTS",
      "why": "Argentina BTTS YES 0.42"
     },
@@ -1543,18 +1566,28 @@
      "status": "open",
      "ticker": "KXBRASILEIROBTTS-26NOV29MIRCAP-BTTS",
      "why": "Brazil BTTS YES 0.54"
+    },
+    {
+     "ask": 0.58,
+     "bid": 0.57,
+     "event": "KXBRASILEIROBTTS-26NOV29ATLVDG",
+     "id": "YES:KXBRASILEIROBTTS-26NOV29ATLVDG",
+     "league": "Brasileir\u00e3o",
+     "league_key": "BRA",
+     "logged": "2026-11-29T21:01:48.002052+00:00",
+     "match": "Atl\u00e9tico-MG v Vasco da Gama",
+     "price": 0.58,
+     "rule": "YES",
+     "side": "yes",
+     "start": "2026-11-29T22:30Z",
+     "status": "open",
+     "ticker": "KXBRASILEIROBTTS-26NOV29ATLVDG-BTTS",
+     "why": "Brazil BTTS YES 0.58"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-11-28T20:32:04.780394+00:00",
-   "due": 0,
-   "matched": 0,
-   "new": 0,
-   "quoted": 0
-  },
   {
    "at": "2026-11-28T21:16:39.962838+00:00",
    "due": 0,
@@ -1904,6 +1937,13 @@
    "matched": 3,
    "new": 0,
    "quoted": 3
+  },
+  {
+   "at": "2026-11-29T21:01:48.002052+00:00",
+   "due": 4,
+   "matched": 4,
+   "new": 2,
+   "quoted": 4
   }
  ],
  "schedule": [
