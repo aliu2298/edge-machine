@@ -2134,8 +2134,10 @@
     "book": null,
     "first_quotes": false,
     "last_trade": 0.11,
+    "printed": 0,
+    "reason": "0 contracts traded at or through the ask within 60 minutes (under 10)",
     "source": "replayed",
-    "status": "checking"
+    "status": "unverified"
    },
    "bid": 0.08,
    "entry_at": "2026-11-29T08:01:00+00:00",
@@ -2295,15 +2297,15 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-11-29T09:00:43.558172+00:00",
+ "last_success": "2026-11-29T10:00:46.124151+00:00",
  "observations": {
-  "at": "2026-11-29T09:00:43.558172+00:00",
-  "entered": 1,
-  "events": 2,
-  "filled": 1,
+  "at": "2026-11-29T10:00:46.124151+00:00",
+  "entered": 0,
+  "events": 1,
+  "filled": 0,
   "no_start": 0,
-  "skipped": 3,
-  "unverified": 1,
+  "skipped": 0,
+  "unverified": 2,
   "waiting": 4
  },
  "skips": {
