@@ -168,7 +168,7 @@ def display(row, name, spans):
         r["read"] = NI.read_text(lv["n"])
         r["_basis"] = "live"
     else:
-        r["stage_text"] = "Production · paper, no live bet yet" if row.get("prod") else "Sandbox · paper"
+        r["stage_text"] = "Production · paper only" if row.get("prod") else "Sandbox · paper"
         r["read"] = NI.read_text(int(a.get("n") or 0))
         r["_basis"] = "paper"
     days = spans.get((row["name"], row["sport"])) or days_from_entries((row.get("own") or {}).get("entries"))
