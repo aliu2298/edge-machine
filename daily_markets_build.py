@@ -156,14 +156,27 @@ def win_pct(won, lost):
 
 
 def sum_line(stats):
-    """'78% won · 7–2 · +13.7% return', or 'no settled bets yet'."""
+    """'live 27–5 · +3.6% · paper 78% won · 31–9 · +10.8% pooled', or 'no settled bets yet'. Live and paper are never mixed: each is named."""
     pct = win_pct(stats["won"], stats["lost"])
+    lv = stats.get("live")
+    bits = []
+    if lv and lv["n"]:
+        bits.append(f'live {lv["won"]}–{lv["lost"]}' + (f' · {fmt_pct(lv["roi"] * 100)}' if lv["roi"] is not None else ""))
+    elif lv:
+        bits.append("live: no settled bets yet")
     if pct is None:
-        return "no settled bets yet"
-    bits = [f"{pct} won", stats["wl"]]
+        return " · ".join(bits + ["paper: no settled bets yet"]) if lv else "no settled bets yet"
+    p = [f"paper {pct} won", stats["wl"]]
     if stats["roi"]:
-        bits.append(f'{stats["roi"]} return')
+        p.append(f'{stats["roi"]} return')
+    if stats.get("rules") and str(stats["rules"]) != "1":
+        p.append("pooled")
+    bits.append(" · ".join(p))
     return " · ".join(bits)
+
+
+def fmt_pct(x):
+    return f"{x:+.1f}%".replace("-", "−")
 
 
 def swing15_stats(inner):
@@ -244,7 +257,7 @@ def section_shell(group, label, body, stats):
     if stats.get("open") is not None:
         bits.append(f'{esc(stats["open"])} open pick{"" if stats["open"] == "1" else "s"}')
     if stats.get("label"):
-        bits.append(f'{esc(stats["wl"])} {esc(stats["label"])}')
+        bits.append(f'paper {esc(stats["wl"])}' + (" pooled" if stats.get("rules") and str(stats["rules"]) != "1" else ""))
     lede = f'<p class="sm mut dm-line">{" · ".join(bits)}</p>' if bits else ""
     scope_html = f'<p class="scope">{scope.group(1)}</p>' if scope else ""
     return (f'<details class="fold sec dm-sec"><summary><h2 class="dm-title">{esc(label)}</h2>'
@@ -252,13 +265,27 @@ def section_shell(group, label, body, stats):
 
 
 def summary_tiles(entries):
-    """One tile per section, in page order: win % big, then the W–L and the return. Each opens its section."""
+    """One tile per section, in page order. A section with a Production lane leads with its LIVE record (what was really bought); the paper
+    record of every running lane, pooled, is named under it. A section with none says paper. Live and paper are never one number."""
     out = []
     for anchor, label, stats in entries:
-        pct = win_pct(stats.get("won"), stats.get("lost"))
-        sub = " · ".join(x for x in (stats.get("wl") if pct else None, f'{stats["roi"]} return' if pct and stats.get("roi") else None) if x)
-        out.append(f'<a class="tile" href="#{anchor}"><b>{pct or "—"}</b><span>{esc(label)}</span>'
-                   f'<span class="sub sm">{esc(sub) if sub else "no settled bets yet"}</span></a>')
+        lv = stats.get("live")
+        paper_pct = win_pct(stats.get("won"), stats.get("lost"))
+        paper = (" · ".join(x for x in (stats.get("wl"), f'{stats["roi"]} return' if stats.get("roi") else None) if x)
+                 if paper_pct else "")
+        pooled = " pooled" if stats.get("rules") and str(stats["rules"]) != "1" else ""
+        if lv and lv["n"]:
+            pct = win_pct(lv["won"], lv["lost"])
+            sub = f'{lv["won"]}–{lv["lost"]}' + (f' · {fmt_pct(lv["roi"] * 100)} return' if lv["roi"] is not None else "")
+            sub += f' · paper {paper}{pooled}' if paper else ""
+            tag = "live"
+        else:
+            pct, tag = paper_pct, "paper"
+            sub = (paper + pooled) if paper else "no settled bets yet"
+            if lv is not None:
+                sub += " · live: none settled yet"
+        out.append(f'<a class="tile" href="#{anchor}"><b>{pct or "—"}</b><span>{esc(label)} · {tag}</span>'
+                   f'<span class="sub sm">{esc(sub)}</span></a>')
     return f'<div class="tiles tiles5" id="dm-summary">{"".join(out)}</div>'
 
 
@@ -316,6 +343,8 @@ def _drop_v1(html):
 
 def body_html(parts):
     import daily_scoreboard as SB
+    import production_live as PL
+    blob = PL.load()                                           # the Production page's own live source (data/live_record.json)
     links = " · ".join(f'<a href="#{g}">{esc(label)}</a>' for g, label, _f in GROUPS)
     sw = swing15_html()
     wx = weather_html()
@@ -326,9 +355,15 @@ def body_html(parts):
         stats = group_stats(parts[g])
         # One basis for every tile (2026-11-11): the running rules added up as their rows below count them, Production and Sandbox
         # together. The builders' own tiles mix bases (since Production for Crypto, Econ and Finance; the Sandbox record for Commodities).
-        rs = rules_stats(parts[g], g)
+        rs = SB.pool(SB.lift(parts[g])[1]) or rules_stats(parts[g], g)
         if rs:
             stats.update(won=rs["won"], lost=rs["lost"], wl=rs["wl"], roi=rs["roi"], rules=rs["rules"], label="together")
+        prod = [r for r in SB.lift(parts[g])[1] if r["prod"] and not r["retired"]]
+        lives = [SB.live_of(r, blob) for r in prod]
+        lives = [x for x in lives if x is not None]
+        stats["live"] = (dict(won=sum(x["won"] for x in lives), lost=sum(x["lost"] for x in lives), n=sum(x["n"] for x in lives),
+                              roi=(sum(x["num"] for x in lives) / sum(x["den"] for x in lives) if sum(x["den"] for x in lives) else None))
+                         if lives else None)
         entries.append((g, label, stats))
         shells.append((g, label, f'<section id="{g}" class="dm-group" data-sp-group="{g}">\n{section_shell(g, label, parts[g], stats)}\n</section>'))
     # 2026-11-28: every lane in ONE scoreboard, every retired lane in ONE closed block; the sections keep their events and method.
@@ -345,7 +380,7 @@ def body_html(parts):
     out = [f'<h1>{TITLE}</h1>\n<p class="lede">Kalshi daily-close ladders and the 15-minute and weather lanes: {links}. '
            f'Each tile adds up the section\'s running rules, Production and Sandbox, as their rows count them (a market-day, an event or a week is one bet); '
            f'the return is the average per bet after fees. Paper unless a row says Production.</p>',
-           summary_tiles(entries), SB.scoreboard(running), wx, sw] + shells + [SB.retired_block(retired)]
+           summary_tiles(entries), SB.scoreboard(running, blob), wx, sw] + shells + [SB.retired_block(retired)]
     out.append(f"<footer>{esc(_foot())}</footer>")
     return "\n".join(out) + "\n"
 

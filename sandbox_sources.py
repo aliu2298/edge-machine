@@ -5008,6 +5008,10 @@ def scoped_rule(source, sport=None):
     this is the name a page prints, nothing a join reads. An unknown source, or a
     call without the sport, is the plain name.
     """
+    import lane_names
+    unique = lane_names.display(source)              # one name per lane version, the same on every page (2026-11-29)
+    if unique:
+        return unique
     meta = SOURCES.get(source)
     if not meta:
         return OWN_LEDGER_LABELS.get(source, str(source or ""))

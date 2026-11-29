@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-11-29T03:00:33.886336+00:00",
+ "last_run": "2026-11-29T04:00:34.667351+00:00",
  "matches": [
   {
    "day": "2026-11-19",
@@ -5371,6 +5371,102 @@
    "logged": "2026-11-29T02:00:33.435230+00:00",
    "timed": 1,
    "title": "FC Cincinnati v Nashville SC",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-11-28",
+   "entries": [
+    {
+     "ask": 0.4,
+     "bid": 0.39,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.395,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Los Angeles F",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.42,
+      "depth": 441.98,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": "home",
+     "ticker": "KXMLSGAME-26NOV28LAFCSTL-LAFC",
+     "ts": 1795912200,
+     "v2": true,
+     "won": false
+    },
+    {
+     "ask": 0.52,
+     "bid": 0.51,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.52,
+      "filled": true,
+      "roi": 0.9231
+     },
+     "mom": "m75",
+     "name": "Over 3.5 goals scored",
+     "score": "3-0",
+     "side": "yes",
+     "strike": 3.5,
+     "taker": {
+      "cost": 0.54,
+      "depth": 13434.47,
+      "filled": true,
+      "roi": 0.8519
+     },
+     "team": null,
+     "ticker": "KXMLSTOTAL-26NOV28LAFCSTL-4",
+     "ts": 1795922131,
+     "v2": false,
+     "won": true
+    },
+    {
+     "ask": 0.86,
+     "bid": 0.85,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.86,
+      "filled": true,
+      "roi": -1.0
+     },
+     "mom": "m75",
+     "name": "Over 4.5 goals scored",
+     "score": "3-0",
+     "side": "no",
+     "strike": 4.5,
+     "taker": {
+      "cost": 0.87,
+      "depth": 2539.48,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": null,
+     "ticker": "KXMLSTOTAL-26NOV28LAFCSTL-5",
+     "ts": 1795922131,
+     "v2": false,
+     "won": false
+    }
+   ],
+   "espn_id": "401933726",
+   "event": "KXMLSGAME-26NOV28LAFCSTL",
+   "goals": 5,
+   "ht": 1795919431,
+   "ko": 1795915800,
+   "labels": {
+    "away": "O+D-",
+    "home": "O-D+"
+   },
+   "league": "MLS",
+   "logged": "2026-11-29T04:00:34.667351+00:00",
+   "timed": 5,
+   "title": "LAFC v St. Louis CITY SC",
    "version": "soccerp4-v1"
   }
  ],

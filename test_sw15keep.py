@@ -79,7 +79,7 @@ live = html.split('id="sw15-archive"')[0]
 check("the live area: C v2's 10c row only; A, B and C version 1 are retired (2026-11-13), the Loss Reader 2026-11-12, the 15c and 25c rows 2026-11-17",
       re.findall(r'data-source="([a-z0-9_]+)"', live), ["sw15c2_10"])
 check("one list: the 10c row", re.findall(r'id="sw15-([a-z0-9_]+)"', live)[:3], ["c2_10"])
-check("short name; the 15c and 25c rows are not in the live area", ("C v2 · S&amp;P 500 opening sweep, 10c sell 3x" in live, "15c sell 2x" in live, "25c sell 2x" in live), (True, False, False))
+check("short name; the 15c and 25c rows are not in the live area", ("S&amp;P 500 opening sweep, 10c sell 3x · from Nov 14" in live, "15c sell 2x" in live, "25c sell 2x" in live), (True, False, False))
 check("A, B and C version 1 are not in the live area, and the intro says one rule",
       ("S&amp;P 500 favourite, 5 min left" in live, "Lead Swap favourite v2" in live, "S&amp;P 500 underdog at 15c" in live, "one rule" in live), (False, False, False, True))
 check("one section heading, no per-lane h3 blocks; one closed method fold", (live.count("<h3"), live.count("sw15-how")),
