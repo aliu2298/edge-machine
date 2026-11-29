@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-11-29T13:03:17+00:00",
+ "board_built_at": "2026-11-29T13:11:12+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -1708,8 +1708,6 @@
    "id": "2026-11-29|Miles Jones|Ander Tarrio Ponte|Miles Jones to win \u00b7 Challenger underdog who has won here",
    "kickoff": "2026-11-29T13:20Z",
    "lane": "production",
-   "last_seen": "2026-11-29",
-   "last_seen_at": "2026-11-29T13:03:17+00:00",
    "league": "Tennis",
    "match": "Miles Jones v Ander Tarrio Ponte",
    "pair": "challenger_won_here|tennis",
@@ -1729,7 +1727,7 @@
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV29JONTAR-JON",
    "source": "challenger_won_here",
    "sport": "tennis",
-   "status": "pending"
+   "status": "hit"
   }
  },
  "pairs": {
@@ -1749,9 +1747,9 @@
     "why": []
    },
    "sandbox_clv": null,
-   "sandbox_n": 48,
-   "sandbox_roi": -0.3504,
-   "sandbox_roi_fee": -0.3689,
+   "sandbox_n": 49,
+   "sandbox_roi": -0.3434,
+   "sandbox_roi_fee": -0.3615,
    "timing": {
     "late": [],
     "timed": 29,
@@ -1763,5 +1761,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-11-29T13:03:17+00:00"
+ "updated_at": "2026-11-29T13:11:12+00:00"
 }
