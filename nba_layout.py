@@ -94,18 +94,18 @@ def glance(chaos, nofade, v3=None):
     if since:
         yr = V3.yes_rows(v3)
         ys = C.stats(yr)
-        add("wm-yes", "Win margin · YES split (Production, v3)", len({r["event"] for r in yr}), ys["roi"], (sum(r["hold_roi"] for r in yr) / len(yr)) if yr else None, ys["z"],
+        add("wm-yes", "NBA margin YES · Nov 3 rules (live)", len({r["event"] for r in yr}), ys["roi"], (sum(r["hold_roi"] for r in yr) / len(yr)) if yr else None, ys["z"],
             MS.status(len({r["event"] for r in yr})))
         g = V3.no_games(v3)
         s = C.stats(g)
-        add("wm-no", "Win margin · NO fade (Production, v3)", s["n"], s["roi"], None, s["z"], NB.status(s["n"]))
+        add("wm-no", "NBA margin NO · Nov 3 rules (live)", s["n"], s["roi"], None, s["z"], NB.status(s["n"]))
     else:
         if YES_ID in lanes:
             x = _chaos_row(lanes[YES_ID])
-            add("wm-yes", "Win margin · YES split (Production)", x["events"], x["split"], x["hold"], x["z"], x["status"])
+            add("wm-yes", "NBA margin YES · Nov 3 rules (live)", x["events"], x["split"], x["hold"], x["z"], x["status"])
         g = N.game_rows(nofade["entries"], N.vkey(N.HEAD), None, "v2")
         s = C.stats(g)
-        add("wm-no", "Win margin · NO fade (Production)", s["n"], s["roi"], None, s["z"], NB.status(s["n"]))
+        add("wm-no", "NBA margin NO · Nov 3 rules (live)", s["n"], s["roi"], None, s["z"], NB.status(s["n"]))
     return ('<section id="glance"><h2>NBA at a glance</h2>'
             '<p class="shell-kicker">Every active lane · Production · the paper record live orders can match · ROI after fees · NO fade sells back at its pregame price, so it has no hold row</p>'
             '<div class="tbl"><table class="nba-glance"><tr><th>Lane</th><th class="num">Settled events</th><th class="num">Split ROI</th>'
@@ -203,7 +203,7 @@ def nofade_card(chaos, nofade, v3=None):
                 f'<span>{esc(N.SINCE_IN)} to {esc(N.SINCE)}, the days the rule was chosen on</span></summary>'
                 f'<p class="sm mut">The same rule on Oct 20-30. {i["games"]} games read, {i["unverified"]} of {i["unverified"] + i["verified"]} buckets skipped as unverified ask. '
                 f'NOT evidence, never the headline.</p>{NB.variant_rows(nofade, True)}</details>')
-    return (f'<section id="wm-no"><details class="section-disclosure" data-lane="{N.LANE}" open><summary><b>Win margin · NO fade</b>'
+    return (f'<section id="wm-no"><details class="section-disclosure" data-lane="{N.LANE}" open><summary><b>NBA margin NO · Nov 8 rules</b>'
             f'<span>{len(g)} settled events · fresh record since {esc(N.V2_FROM)}</span></summary>'
             f'<p class="sm">{esc(RULES[NO_ID])}</p>'
             f'{_nofade_record(nofade, v3, since)}'
@@ -225,7 +225,7 @@ def cheap_side(chaos=None, nofade=None, v3=None):
     lanes = _lanes(chaos)
     cards = ""
     if YES_ID in lanes:
-        cards += lane_card("wm-yes", "Win margin · YES split", lanes[YES_ID], lanes.get(SAMPLE_ID), lanes.get(V1_ID), v3)
+        cards += lane_card("wm-yes", "NBA margin YES · Nov 8 rules", lanes[YES_ID], lanes.get(SAMPLE_ID), lanes.get(V1_ID), v3)
     cards += nofade_card(chaos, nofade, v3)
     return f'<section id="cheap-side"><h2>Active lanes</h2><p class="shell-kicker">One card each · the rule, the live record, then folds</p>{cards}</section>'
 
