@@ -132,6 +132,25 @@
    "touched": false,
    "version": "t1m-sell15-v1",
    "won": false
+  },
+  {
+   "day": "2026-11-29",
+   "entry": 0.32,
+   "entry_ts": 1795976240,
+   "hold": -1.0,
+   "id": "T1M:KXSERIEATOTAL-26NOV29COMJUV",
+   "ko": 1795981500,
+   "league": "Serie A",
+   "logged": "2026-11-29T23:01:48.837832+00:00",
+   "match": "Como v Juventus",
+   "sell": -1.0,
+   "sell_maker": -1.0,
+   "sweeps": 22,
+   "target": 0.48,
+   "ticker": "KXSERIEATOTAL-26NOV29COMJUV-4",
+   "touched": false,
+   "version": "t1m-sell15-v1",
+   "won": false
   }
  ],
  "error": null,
@@ -586,7 +605,7 @@
    "KXLIGUE1TOTAL-26OCT26PSGOL": "no settled over 3.5 market"
   }
  },
- "last_run": "2026-11-29T22:02:09.707035+00:00",
+ "last_run": "2026-11-29T23:01:48.837832+00:00",
  "registered": "2026-11-09T00:00:00Z",
  "skips": {
   "T1M:KXBUNDESLIGATOTAL-26NOV07RBLFCA": "kicked off before the readout was registered (in the backfill, not the record)",

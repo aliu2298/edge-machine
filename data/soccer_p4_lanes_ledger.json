@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-11-29T22:00:38.199567+00:00",
+ "last_run": "2026-11-29T23:00:36.061792+00:00",
  "matches": [
   {
    "day": "2026-11-19",
@@ -6793,6 +6793,146 @@
    "logged": "2026-11-29T22:00:38.199567+00:00",
    "timed": 3,
    "title": "Como v Juventus",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-11-29",
+   "entries": [
+    {
+     "ask": 0.56,
+     "bid": 0.55,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.56,
+      "filled": true,
+      "roi": 0.7857
+     },
+     "mom": "pre",
+     "name": "Real Sociedad",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.58,
+      "depth": 1340.26,
+      "filled": true,
+      "roi": 0.7241
+     },
+     "team": "home",
+     "ticker": "KXLALIGAGAME-26NOV29RSOSEV-RSO",
+     "ts": 1795978800,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401882788",
+   "event": "KXLALIGAGAME-26NOV29RSOSEV",
+   "goals": 6,
+   "ht": 1795985413,
+   "ko": 1795982400,
+   "labels": {
+    "away": "O-D-",
+    "home": "O+D-"
+   },
+   "league": "LALIGA",
+   "logged": "2026-11-29T23:00:36.061792+00:00",
+   "timed": 4,
+   "title": "Real Sociedad v Sevilla",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-11-29",
+   "entries": [
+    {
+     "ask": 0.51,
+     "bid": 0.5,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.505,
+      "filled": true,
+      "roi": -1.0
+     },
+     "mom": "pre",
+     "name": "Porto",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.53,
+      "depth": 389.65,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": "home",
+     "ticker": "KXLIGAPORTUGALGAME-26NOV29FCPSPO-FCP",
+     "ts": 1795980600,
+     "v2": true,
+     "won": false
+    },
+    {
+     "ask": 0.54,
+     "bid": 0.53,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.54,
+      "filled": true,
+      "roi": -1.0
+     },
+     "mom": "m75",
+     "name": "Over 2.5 goals scored",
+     "score": "2-0",
+     "side": "yes",
+     "strike": 2.5,
+     "taker": {
+      "cost": 0.56,
+      "depth": 17955.24,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": null,
+     "ticker": "KXLIGAPORTUGALTOTAL-26NOV29FCPSPO-3",
+     "ts": 1795990183,
+     "v2": false,
+     "won": false
+    },
+    {
+     "ask": 0.85,
+     "bid": 0.84,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.85,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "m75",
+     "name": "Over 3.5 goals scored",
+     "score": "2-0",
+     "side": "no",
+     "strike": 3.5,
+     "taker": {
+      "cost": 0.86,
+      "depth": 1001.11,
+      "filled": true,
+      "roi": 0.1628
+     },
+     "team": null,
+     "ticker": "KXLIGAPORTUGALTOTAL-26NOV29FCPSPO-4",
+     "ts": 1795990183,
+     "v2": false,
+     "won": true
+    }
+   ],
+   "espn_id": "401885387",
+   "event": "KXLIGAPORTUGALGAME-26NOV29FCPSPO",
+   "goals": 2,
+   "ht": 1795987483,
+   "ko": 1795984200,
+   "labels": {
+    "away": "O+D-",
+    "home": "O+D-"
+   },
+   "league": "LIGAPORTUGAL",
+   "logged": "2026-11-29T23:00:36.061792+00:00",
+   "timed": 2,
+   "title": "FC Porto v Sporting CP",
    "version": "soccerp4-v1"
   }
  ],
