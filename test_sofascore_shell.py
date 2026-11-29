@@ -357,7 +357,7 @@ if shell_build is not None:
         ok(os.path.isfile(os.path.join(ROOT, "public_site", rel)),
            f"{rel} still exists for the page pill")
     prod_html = open(os.path.join(ROOT, "public_site", "production.html"), encoding="utf-8").read()
-    eq(_tile_map(_tiles(root_html))["pairs in Production"], _tile_map(_tiles(prod_html))["pairs in Production"],
+    eq(_tile_map(_tiles(root_html))["pairs in Production"], (lambda m: m.get("pairs in Production (running + waiting for a first bet)", m.get("pairs in Production")))(_tile_map(_tiles(prod_html))),
        "committed index.html and production.html agree on the pairs in Production")
     eq(list(_tile_map(_tiles(root_html))), TILE_LABELS,
        "the committed root carries the Control Center's five tiles")
