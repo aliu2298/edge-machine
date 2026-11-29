@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-11-28",
- "last_run": "2026-11-29T12:00:30.885812+00:00",
+ "last_run": "2026-11-29T12:15:31.873683+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -4327,6 +4327,58 @@
      "team": "Liverpool",
      "team_side": "away",
      "ticker": "KXEPLTEAMTOTAL-26NOV29EVELFC-LFC2"
+    },
+    {
+     "ask": 0.39,
+     "bid": 0.38,
+     "event": "KXLALIGATEAMTOTAL-26NOV29VCFOSA",
+     "id": "club82_tt15_blind:KXLALIGATEAMTOTAL-26NOV29VCFOSA:home",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "La Liga",
+     "line": 1.5,
+     "logged": "2026-11-29T12:15:31.873683+00:00",
+     "match": "Valencia v Osasuna",
+     "opponent": "Osasuna",
+     "price": 0.39,
+     "qualifying": false,
+     "rates": {
+      "away": "4/13",
+      "home": "2/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-11-29T13:00Z",
+     "status": "open",
+     "team": "Valencia",
+     "team_side": "home",
+     "ticker": "KXLALIGATEAMTOTAL-26NOV29VCFOSA-VCF2"
+    },
+    {
+     "ask": 0.25,
+     "bid": 0.24,
+     "event": "KXLALIGATEAMTOTAL-26NOV29VCFOSA",
+     "id": "club82_tt15_blind:KXLALIGATEAMTOTAL-26NOV29VCFOSA:away",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "La Liga",
+     "line": 1.5,
+     "logged": "2026-11-29T12:15:31.873683+00:00",
+     "match": "Valencia v Osasuna",
+     "opponent": "Valencia",
+     "price": 0.25,
+     "qualifying": false,
+     "rates": {
+      "away": "4/13",
+      "home": "2/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-11-29T13:00Z",
+     "status": "open",
+     "team": "Osasuna",
+     "team_side": "away",
+     "ticker": "KXLALIGATEAMTOTAL-26NOV29VCFOSA-OSA2"
     }
    ]
   },
@@ -5789,6 +5841,29 @@
      "start": "2026-11-29T12:00Z",
      "status": "open",
      "ticker": "KXEPLTOTAL-26NOV29EVELFC-4"
+    },
+    {
+     "ask": 0.21,
+     "bid": 0.2,
+     "event": "KXLALIGATOTAL-26NOV29VCFOSA",
+     "id": "club82_u35_blind:KXLALIGATOTAL-26NOV29VCFOSA",
+     "kind": "u35",
+     "lead_min": 44.5,
+     "league": "La Liga",
+     "line": 3.5,
+     "logged": "2026-11-29T12:15:31.873683+00:00",
+     "match": "Valencia v Osasuna",
+     "price": 0.8,
+     "qualifying": false,
+     "rates": {
+      "away": "10/13",
+      "home": "9/13"
+     },
+     "rule": "club82_u35_blind",
+     "side": "no",
+     "start": "2026-11-29T13:00Z",
+     "status": "open",
+     "ticker": "KXLALIGATOTAL-26NOV29VCFOSA-4"
     }
    ]
   },
@@ -6340,11 +6415,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-25T17:00:35.977302+00:00",
-   "due": 2,
-   "new": 7
-  },
-  {
    "at": "2026-11-25T17:45:27.986692+00:00",
    "due": 0,
    "new": 0
@@ -6593,10 +6663,14 @@
    "at": "2026-11-29T12:00:30.885812+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-11-29T12:15:31.873683+00:00",
+   "due": 1,
+   "new": 3
   }
  ],
  "schedule": [
-  "2026-11-29T12:00Z",
   "2026-11-29T13:00Z",
   "2026-11-29T14:00Z",
   "2026-11-29T14:05Z",
