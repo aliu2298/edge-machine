@@ -2113,6 +2113,10 @@
    "at": "2026-11-07T14:03:40.378413+00:00",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"A3\", [\"A3:KXLALIGATOTAL-26NOV29VCFOSA\", \"no\"]]": {
+   "at": "2026-11-29T11:44:04.897961+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_rules_ledger.json\", \"A5\", [\"A5:KXUEFANLTOTAL-26NOV12ALBFIN\", \"no\"]]": {
    "at": "2026-11-12T18:53:18.099627+00:00",
    "pool": "entered"
@@ -7796,7 +7800,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-11-29T11:35:16.797750+00:00",
+ "last_run": "2026-11-29T11:44:04.897961+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -23412,6 +23416,31 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"A6\", [\"A6:KXEPLTOTAL-26NOV29EVELFC\", \"no\"]]",
    "price": 0.42,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXLALIGATOTAL-26NOV29VCFOSA-4",
+   "entered_at": "2026-11-29T11:44:04.897961+00:00",
+   "entities": [
+    "Valencia",
+    "Osasuna"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"A3\", [\"A3:KXLALIGATOTAL-26NOV29VCFOSA\", \"no\"]]",
+   "lane": "A3",
+   "logged": "2026-11-29T11:32:00.483866+00:00",
+   "matched": [
+    "Osasuna",
+    "Valencia"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"A3\", [\"A3:KXLALIGATOTAL-26NOV29VCFOSA\", \"no\"]]",
+   "price": 0.79,
    "profit": null,
    "scope": null,
    "settled": null,
