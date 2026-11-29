@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-11-28T23:00:35.725532+00:00",
+ "last_run": "2026-11-29T00:00:39.487627+00:00",
  "matches": [
   {
    "day": "2026-11-19",
@@ -5179,6 +5179,102 @@
    "logged": "2026-11-28T23:00:35.725532+00:00",
    "timed": 1,
    "title": "Vit\u00f3ria de Guimaraes v Estrela",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-11-28",
+   "entries": [
+    {
+     "ask": 0.4,
+     "bid": 0.39,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.395,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Philadelphia",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.42,
+      "depth": 196.71,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": "home",
+     "ticker": "KXMLSGAME-26NOV28PHINE-PHI",
+     "ts": 1795897800,
+     "v2": true,
+     "won": false
+    },
+    {
+     "ask": 0.55,
+     "bid": 0.54,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.55,
+      "filled": true,
+      "roi": 0.8182
+     },
+     "mom": "m75",
+     "name": "Over 0.5 goals scored",
+     "score": "0-0",
+     "side": "yes",
+     "strike": 0.5,
+     "taker": {
+      "cost": 0.57,
+      "depth": 14792.46,
+      "filled": true,
+      "roi": 0.7544
+     },
+     "team": null,
+     "ticker": "KXMLSTOTAL-26NOV28PHINE-1",
+     "ts": 1795907687,
+     "v2": true,
+     "won": true
+    },
+    {
+     "ask": 0.84,
+     "bid": 0.83,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.84,
+      "filled": true,
+      "roi": 0.1905
+     },
+     "mom": "m75",
+     "name": "Over 1.5 goals scored",
+     "score": "0-0",
+     "side": "no",
+     "strike": 1.5,
+     "taker": {
+      "cost": 0.85,
+      "depth": 1410.46,
+      "filled": true,
+      "roi": 0.1765
+     },
+     "team": null,
+     "ticker": "KXMLSTOTAL-26NOV28PHINE-2",
+     "ts": 1795907687,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401933723",
+   "event": "KXMLSGAME-26NOV28PHINE",
+   "goals": 1,
+   "ht": 1795904987,
+   "ko": 1795901400,
+   "labels": {
+    "away": "O-D-",
+    "home": "O+D-"
+   },
+   "league": "MLS",
+   "logged": "2026-11-29T00:00:39.487627+00:00",
+   "timed": 1,
+   "title": "Philadelphia Union v New England Revolution",
    "version": "soccerp4-v1"
   }
  ],
