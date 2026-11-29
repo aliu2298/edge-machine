@@ -5504,6 +5504,336 @@
    "result": "yes",
    "title": "Will over 1.5 goals be scored?",
    "version": "top5dip-v1"
+  },
+  {
+   "buys": {
+    "55": null,
+    "65": null
+   },
+   "event": "KXBUNDESLIGATOTAL-26NOV29SCFRBL",
+   "id": "KXBUNDESLIGATOTAL-26NOV29SCFRBL-2",
+   "kickoff": 1795962600,
+   "league": "Bundesliga",
+   "logged": "2026-11-29T17:14:00.744595+00:00",
+   "matchday": "2026-11-29",
+   "p": 0.86,
+   "p_at": 1795959000,
+   "p_bid": 0.85,
+   "p_check": {
+    "how": "print",
+    "last_trade": 0.86,
+    "printed": 43.92,
+    "status": "verified"
+   },
+   "prints": 70,
+   "result": "yes",
+   "title": "Will over 1.5 goals be scored?",
+   "version": "top5dip-v1"
+  },
+  {
+   "buys": {
+    "55": {
+     "counted": true,
+     "fill_at": 1795967115,
+     "fill_print": 0.46,
+     "fill_volume": 34438.66,
+     "held": true,
+     "limit": 0.47,
+     "payout": 0.0,
+     "sold": true,
+     "sold_at": 1795967359
+    },
+    "65": {
+     "counted": true,
+     "fill_at": 1795966835,
+     "fill_print": 0.55,
+     "fill_volume": 45393.56,
+     "held": true,
+     "limit": 0.55,
+     "payout": 0.0,
+     "sold": true,
+     "sold_at": 1795967359
+    }
+   },
+   "event": "KXEPLTOTAL-26NOV29BRINEW",
+   "id": "KXEPLTOTAL-26NOV29BRINEW-2",
+   "kickoff": 1795961100,
+   "league": "EPL",
+   "logged": "2026-11-29T17:14:00.744595+00:00",
+   "matchday": "2026-11-29",
+   "p": 0.85,
+   "p_at": 1795957560,
+   "p_bid": 0.84,
+   "p_check": {
+    "how": "print",
+    "last_trade": 0.85,
+    "printed": 919.5,
+    "status": "verified"
+   },
+   "prints": 807,
+   "result": "no",
+   "title": "Will over 1.5 goals be scored?",
+   "version": "top5dip-v1"
+  },
+  {
+   "buys": {
+    "55": null,
+    "65": null
+   },
+   "event": "KXEPLTOTAL-26NOV29CRYHUL",
+   "id": "KXEPLTOTAL-26NOV29CRYHUL-2",
+   "kickoff": 1795961100,
+   "league": "EPL",
+   "logged": "2026-11-29T17:14:00.744595+00:00",
+   "matchday": "2026-11-29",
+   "p": 0.78,
+   "p_at": 1795957560,
+   "p_bid": 0.77,
+   "p_check": {
+    "how": "print",
+    "last_trade": 0.78,
+    "printed": 83.28,
+    "status": "verified"
+   },
+   "prints": 217,
+   "result": "yes",
+   "title": "Will over 1.5 goals be scored?",
+   "version": "top5dip-v1"
+  },
+  {
+   "buys": {
+    "55": null,
+    "65": null
+   },
+   "event": "KXEPLTOTAL-26NOV29EVELFC",
+   "id": "KXEPLTOTAL-26NOV29EVELFC-2",
+   "kickoff": 1795953600,
+   "league": "EPL",
+   "logged": "2026-11-29T17:14:00.744595+00:00",
+   "matchday": "2026-11-29",
+   "p": 0.83,
+   "p_at": 1795950060,
+   "p_bid": 0.82,
+   "p_check": {
+    "how": "print",
+    "last_trade": 0.83,
+    "printed": 1892.48,
+    "status": "verified"
+   },
+   "prints": 111,
+   "result": "yes",
+   "title": "Will over 1.5 goals be scored?",
+   "version": "top5dip-v1"
+  },
+  {
+   "buys": {
+    "55": null,
+    "65": null
+   },
+   "event": "KXEPLTOTAL-26NOV29FULBOU",
+   "id": "KXEPLTOTAL-26NOV29FULBOU-2",
+   "kickoff": 1795961100,
+   "league": "EPL",
+   "logged": "2026-11-29T17:14:00.744595+00:00",
+   "matchday": "2026-11-29",
+   "p": 0.77,
+   "p_at": 1795957560,
+   "p_bid": 0.76,
+   "p_check": {
+    "how": "print",
+    "last_trade": 0.77,
+    "printed": 399.82,
+    "status": "verified"
+   },
+   "prints": 107,
+   "result": "yes",
+   "title": "Will over 1.5 goals be scored?",
+   "version": "top5dip-v1"
+  },
+  {
+   "buys": {
+    "55": null,
+    "65": null
+   },
+   "event": "KXEPLTOTAL-26NOV29SUNTOT",
+   "id": "KXEPLTOTAL-26NOV29SUNTOT-2",
+   "kickoff": 1795961100,
+   "league": "EPL",
+   "logged": "2026-11-29T17:14:00.744595+00:00",
+   "matchday": "2026-11-29",
+   "p": 0.74,
+   "p_at": 1795957560,
+   "p_bid": 0.73,
+   "p_check": {
+    "how": "print",
+    "last_trade": null,
+    "printed": 135.04,
+    "status": "verified"
+   },
+   "prints": 264,
+   "result": "yes",
+   "title": "Will over 1.5 goals be scored?",
+   "version": "top5dip-v1"
+  },
+  {
+   "buys": {
+    "55": {
+     "counted": true,
+     "fill_at": 1795960076,
+     "fill_print": 0.38,
+     "fill_volume": 15127.52,
+     "held": true,
+     "limit": 0.38,
+     "payout": 1.0,
+     "sold": true,
+     "sold_at": 1795962651
+    },
+    "65": {
+     "counted": true,
+     "fill_at": 1795959481,
+     "fill_print": 0.45,
+     "fill_volume": 18547.51,
+     "held": true,
+     "limit": 0.45,
+     "payout": 1.0,
+     "sold": true,
+     "sold_at": 1795962651
+    }
+   },
+   "event": "KXLALIGATOTAL-26NOV29VCFOSA",
+   "id": "KXLALIGATOTAL-26NOV29VCFOSA-2",
+   "kickoff": 1795957200,
+   "league": "La Liga",
+   "logged": "2026-11-29T17:14:00.744595+00:00",
+   "matchday": "2026-11-29",
+   "p": 0.69,
+   "p_at": 1795953660,
+   "p_bid": 0.68,
+   "p_check": {
+    "how": "print",
+    "last_trade": 0.69,
+    "printed": 92.99,
+    "status": "verified"
+   },
+   "prints": 790,
+   "result": "yes",
+   "title": "Will over 1.5 goals be scored?",
+   "version": "top5dip-v1"
+  },
+  {
+   "buys": {
+    "55": null,
+    "65": null
+   },
+   "event": "KXLIGUE1TOTAL-26NOV29AUXOLM",
+   "id": "KXLIGUE1TOTAL-26NOV29AUXOLM-2",
+   "kickoff": 1795960800,
+   "league": "Ligue 1",
+   "logged": "2026-11-29T17:14:00.744595+00:00",
+   "matchday": "2026-11-29",
+   "p": 0.79,
+   "p_at": 1795957260,
+   "p_bid": 0.78,
+   "p_check": {
+    "how": "print",
+    "last_trade": null,
+    "printed": 997.98,
+    "status": "verified"
+   },
+   "prints": 60,
+   "result": "yes",
+   "title": "Will over 1.5 goals be scored?",
+   "version": "top5dip-v1"
+  },
+  {
+   "buys": {
+    "55": {
+     "counted": true,
+     "fill_at": 1795964726,
+     "fill_print": 0.45,
+     "fill_volume": 41261.94,
+     "held": true,
+     "limit": 0.45,
+     "payout": 0.0,
+     "sold": false,
+     "sold_at": null
+    },
+    "65": {
+     "counted": true,
+     "fill_at": 1795963401,
+     "fill_print": 0.53,
+     "fill_volume": 64018.44,
+     "held": true,
+     "limit": 0.53,
+     "payout": 0.0,
+     "sold": false,
+     "sold_at": null
+    }
+   },
+   "event": "KXSERIEATOTAL-26NOV29SASNAP",
+   "id": "KXSERIEATOTAL-26NOV29SASNAP-2",
+   "kickoff": 1795960800,
+   "league": "Serie A",
+   "logged": "2026-11-29T17:14:00.744595+00:00",
+   "matchday": "2026-11-29",
+   "p": 0.81,
+   "p_at": 1795957260,
+   "p_bid": 0.8,
+   "p_check": {
+    "how": "print",
+    "last_trade": null,
+    "printed": 47.31,
+    "status": "verified"
+   },
+   "prints": 721,
+   "result": "no",
+   "title": "Will over 1.5 goals be scored?",
+   "version": "top5dip-v1"
+  },
+  {
+   "buys": {
+    "55": {
+     "counted": true,
+     "fill_at": 1795957824,
+     "fill_print": 0.42,
+     "fill_volume": 11542.57,
+     "held": true,
+     "limit": 0.42,
+     "payout": 0.0,
+     "sold": false,
+     "sold_at": null
+    },
+    "65": {
+     "counted": true,
+     "fill_at": 1795957611,
+     "fill_print": 0.49,
+     "fill_volume": 14131.54,
+     "held": true,
+     "limit": 0.49,
+     "payout": 0.0,
+     "sold": false,
+     "sold_at": null
+    }
+   },
+   "event": "KXSERIEATOTAL-26NOV29UDIFIO",
+   "id": "KXSERIEATOTAL-26NOV29UDIFIO-2",
+   "kickoff": 1795951800,
+   "league": "Serie A",
+   "logged": "2026-11-29T17:14:00.744595+00:00",
+   "matchday": "2026-11-29",
+   "p": 0.76,
+   "p_at": 1795948260,
+   "p_bid": 0.75,
+   "p_check": {
+    "how": "print",
+    "last_trade": null,
+    "printed": 29.0,
+    "status": "verified"
+   },
+   "prints": 875,
+   "result": "no",
+   "title": "Will over 1.5 goals be scored?",
+   "version": "top5dip-v1"
   }
  ],
  "error": null,
@@ -19558,11 +19888,11 @@
   ]
  },
  "lane": "top5_goalless_dip",
- "last_run": "2026-11-29T08:16:35.181927+00:00",
+ "last_run": "2026-11-29T17:14:00.744595+00:00",
  "observations": {
-  "at": "2026-11-29T08:16:35.181927+00:00",
+  "at": "2026-11-29T17:14:00.744595+00:00",
   "errors": [],
-  "new": 0,
+  "new": 10,
   "skipped": 0,
   "waiting": 0
  },
@@ -19604,54 +19934,54 @@
  },
  "upcoming": [
   {
-   "event": "KXSERIEATOTAL-26NOV29UDIFIO",
-   "kickoff": 1795951800,
-   "title": "Udinese vs Fiorentina: Total Goals"
+   "event": "KXLALIGATOTAL-26NOV29DEPBAR",
+   "kickoff": 1795965300,
+   "title": "Deportivo De La Coruna vs Barcelona: Total Goals"
   },
   {
-   "event": "KXEPLTOTAL-26NOV29EVELFC",
-   "kickoff": 1795953600,
-   "title": "Everton vs Liverpool: Total Goals"
+   "event": "KXLIGUE1TOTAL-26NOV29TFCREN",
+   "kickoff": 1795968900,
+   "title": "Toulouse vs Stade Rennais: Total Goals"
   },
   {
-   "event": "KXLALIGATOTAL-26NOV29VCFOSA",
-   "kickoff": 1795957200,
-   "title": "Valencia vs Osasuna: Total Goals"
+   "event": "KXEPLTOTAL-26NOV29ARSMCI",
+   "kickoff": 1795969800,
+   "title": "Arsenal vs Manchester City: Total Goals"
   },
   {
-   "event": "KXSERIEATOTAL-26NOV29SASNAP",
-   "kickoff": 1795960800,
-   "title": "Sassuolo vs Napoli: Total Goals"
+   "event": "KXBUNDESLIGATOTAL-26NOV29TSGFCA",
+   "kickoff": 1795969800,
+   "title": "Hoffenheim vs Augsburg: Total Goals"
   },
   {
-   "event": "KXLIGUE1TOTAL-26NOV29AUXOLM",
-   "kickoff": 1795960800,
-   "title": "Auxerre vs Marseille: Total Goals"
+   "event": "KXSERIEATOTAL-26NOV29ROMMON",
+   "kickoff": 1795971600,
+   "title": "Roma vs Monza: Total Goals"
   },
   {
-   "event": "KXEPLTOTAL-26NOV29BRINEW",
-   "kickoff": 1795961100,
-   "title": "Brighton vs Newcastle: Total Goals"
+   "event": "KXLALIGATOTAL-26NOV29RCCVIL",
+   "kickoff": 1795973400,
+   "title": "Celta Vigo vs Villarreal: Total Goals"
   },
   {
-   "event": "KXEPLTOTAL-26NOV29CRYHUL",
-   "kickoff": 1795961100,
-   "title": "Crystal Palace vs Hull City: Total Goals"
+   "event": "KXBUNDESLIGATOTAL-26NOV29BVBLEV",
+   "kickoff": 1795977000,
+   "title": "Dortmund vs Leverkusen: Total Goals"
   },
   {
-   "event": "KXEPLTOTAL-26NOV29FULBOU",
-   "kickoff": 1795961100,
-   "title": "Fulham vs Bournemouth: Total Goals"
+   "event": "KXSERIEATOTAL-26NOV29COMJUV",
+   "kickoff": 1795981500,
+   "title": "Como vs Juventus: Total Goals"
   },
   {
-   "event": "KXEPLTOTAL-26NOV29SUNTOT",
-   "kickoff": 1795961100,
-   "title": "Sunderland vs Tottenham: Total Goals"
+   "event": "KXLIGUE1TOTAL-26NOV29OLASM",
+   "kickoff": 1795981500,
+   "title": "Lyon vs Monaco: Total Goals"
   },
   {
-   "event": "KXBUNDESLIGATOTAL-26NOV29SCFRBL",
-   "kickoff": 1795962600,
-   "title": "Freiburg vs Leipzig: Total Goals"
+   "event": "KXLALIGATOTAL-26NOV29RSOSEV",
+   "kickoff": 1795982400,
+   "title": "Real Sociedad vs Sevilla: Total Goals"
   }
  ],
  "version": "top5dip-v1"
