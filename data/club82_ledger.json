@@ -570,9 +570,9 @@
    },
    {
     "median": -0.5,
-    "n": 13,
+    "n": 14,
     "name": "Osasuna",
-    "rate": 0.3077,
+    "rate": 0.2857,
     "safe": null
    },
    {
@@ -668,9 +668,9 @@
    },
    {
     "median": -0.5,
-    "n": 13,
+    "n": 14,
     "name": "Valencia",
-    "rate": 0.1538,
+    "rate": 0.1429,
     "safe": null
    },
    {
@@ -795,10 +795,10 @@
     "safe": null
    },
    {
-    "median": 2.5,
-    "n": 13,
+    "median": 2.0,
+    "n": 14,
     "name": "Valencia",
-    "rate": 0.6923,
+    "rate": 0.7143,
     "safe": 4.5
    },
    {
@@ -950,9 +950,9 @@
    },
    {
     "median": 1.5,
-    "n": 13,
+    "n": 14,
     "name": "Osasuna",
-    "rate": 0.7692,
+    "rate": 0.7857,
     "safe": 4.5
    },
    {
@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-11-29",
- "last_run": "2026-11-29T14:30:30.880500+00:00",
+ "last_run": "2026-11-29T15:00:28.770327+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -4381,16 +4381,19 @@
      "logged": "2026-11-29T12:15:31.873683+00:00",
      "match": "Valencia v Osasuna",
      "opponent": "Osasuna",
+     "payout": 0.0,
      "price": 0.39,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "4/13",
       "home": "2/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T15:00:28.770327+00:00",
      "side": "yes",
      "start": "2026-11-29T13:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Valencia",
      "team_side": "home",
      "ticker": "KXLALIGATEAMTOTAL-26NOV29VCFOSA-VCF2"
@@ -4407,16 +4410,19 @@
      "logged": "2026-11-29T12:15:31.873683+00:00",
      "match": "Valencia v Osasuna",
      "opponent": "Valencia",
+     "payout": 0.0,
      "price": 0.25,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "4/13",
       "home": "2/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T15:00:28.770327+00:00",
      "side": "yes",
      "start": "2026-11-29T13:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Osasuna",
      "team_side": "away",
      "ticker": "KXLALIGATEAMTOTAL-26NOV29VCFOSA-OSA2"
@@ -6369,16 +6375,19 @@
      "line": 3.5,
      "logged": "2026-11-29T12:15:31.873683+00:00",
      "match": "Valencia v Osasuna",
+     "payout": 1.0,
      "price": 0.8,
+     "profit": 23.27,
      "qualifying": false,
      "rates": {
       "away": "10/13",
       "home": "9/13"
      },
      "rule": "club82_u35_blind",
+     "settled": "2026-11-29T15:00:28.770327+00:00",
      "side": "no",
      "start": "2026-11-29T13:00Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLALIGATOTAL-26NOV29VCFOSA-4"
     },
     {
@@ -7292,11 +7301,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-25T21:00:35.527729+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-11-25T22:00:27.891237+00:00",
    "due": 0,
    "new": 0
@@ -7545,10 +7549,14 @@
    "at": "2026-11-29T14:30:30.880500+00:00",
    "due": 1,
    "new": 6
+  },
+  {
+   "at": "2026-11-29T15:00:28.770327+00:00",
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
-  "2026-11-29T14:30Z",
   "2026-11-29T15:15Z",
   "2026-11-29T16:15Z",
   "2026-11-29T16:30Z",
@@ -7844,10 +7852,10 @@
    },
    {
     "hits": 2,
-    "n": 13,
+    "n": 14,
     "name": "Valencia",
     "qualifies": false,
-    "rate": 0.15384615384615385,
+    "rate": 0.14285714285714285,
     "since": null
    },
    {
@@ -8148,10 +8156,10 @@
    },
    {
     "hits": 4,
-    "n": 13,
+    "n": 14,
     "name": "Osasuna",
     "qualifies": false,
-    "rate": 0.3076923076923077,
+    "rate": 0.2857142857142857,
     "since": null
    },
    {
@@ -8733,11 +8741,11 @@
     "since": null
    },
    {
-    "hits": 9,
-    "n": 13,
+    "hits": 10,
+    "n": 14,
     "name": "Valencia",
     "qualifies": false,
-    "rate": 0.6923076923076923,
+    "rate": 0.7142857142857143,
     "since": null
    },
    {
@@ -9037,11 +9045,11 @@
     "since": null
    },
    {
-    "hits": 10,
-    "n": 13,
+    "hits": 11,
+    "n": 14,
     "name": "Osasuna",
     "qualifies": false,
-    "rate": 0.7692307692307693,
+    "rate": 0.7857142857142857,
     "since": null
    },
    {
