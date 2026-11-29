@@ -189,8 +189,9 @@ s = E.summary(sp)["sentiment"]
 check("12 settled is a review, not a decision", (s["settled"], s["verdict"]), (12, "review due"))
 check("the fade pays the costs again", round(s["fade_avg_net"], 6), round(-s["avg_net"] - 4 * E.TAKER, 6))
 h, n, settled, open_ = EB.section_and_counts(sp)
-check("the live section: F1, F2b, F4, then the comparison line; F3 is not in it (it is in the Retired block)",
-      re.findall(r'data-source="earnings_news_([a-z_]+)"', h), ["kpi_drift", "post_drift", "sentiment", "runup"])
+check("the live section, ranked (2026-11-28): F4 with 12 settled first, then F1 and F2b below the Too early divider, then the comparison line; "
+      "F3 is not in it (it is in the Retired block)",
+      (re.findall(r'data-source="earnings_news_([a-z_]+)"', h), "Too early (under 10 settled)" in h), (["sentiment", "kpi_drift", "post_drift", "runup"], True))
 check("F2a reads as the comparison line with no review stage; the running ones are judged after Dec 1",
       ("Comparison · buy every reporting stock" in h, "comparison · no review" in h, h.count("judged after 12/01"),
        "Judged after the Nov 12 – Dec 1 earnings run." in h, E.ADDENDUM in h), (True, True, 3, True, True))
