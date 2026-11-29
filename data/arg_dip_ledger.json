@@ -712,6 +712,83 @@
    "result": "yes",
    "title": "Will over 0.5 goals be scored?",
    "version": "argdip-v1"
+  },
+  {
+   "buys": {
+    "55": null,
+    "65": null,
+    "75": null
+   },
+   "event": "KXARGPREMDIVTOTAL-26NOV28IACCRIV",
+   "id": "KXARGPREMDIVTOTAL-26NOV28IACCRIV-1",
+   "kickoff": 1795914000,
+   "logged": "2026-11-29T08:37:18.883603+00:00",
+   "matchday": "2026-11-28",
+   "p": 0.89,
+   "p_at": 1795910340,
+   "p_bid": 0.87,
+   "p_check": {
+    "how": "print",
+    "last_trade": null,
+    "printed": 22112.06,
+    "status": "verified"
+   },
+   "prints": 46,
+   "result": "yes",
+   "title": "Will over 0.5 goals be scored?",
+   "version": "argdip-v1"
+  },
+  {
+   "buys": {
+    "55": {
+     "counted": true,
+     "fill_at": 1795912225,
+     "fill_print": 0.5,
+     "fill_volume": 21103.5,
+     "limit": 0.5,
+     "payout": 0.0,
+     "sold": false,
+     "sold_at": null
+    },
+    "65": {
+     "counted": true,
+     "fill_at": 1795911792,
+     "fill_print": 0.59,
+     "fill_volume": 25929.45,
+     "limit": 0.59,
+     "payout": 0.0,
+     "sold": false,
+     "sold_at": null
+    },
+    "75": {
+     "counted": true,
+     "fill_at": 1795911328,
+     "fill_print": 0.68,
+     "fill_volume": 26990.53,
+     "limit": 0.68,
+     "payout": 0.0,
+     "sold": false,
+     "sold_at": null
+    }
+   },
+   "event": "KXARGPREMDIVTOTAL-26NOV28VELCAI",
+   "id": "KXARGPREMDIVTOTAL-26NOV28VELCAI-1",
+   "kickoff": 1795906800,
+   "logged": "2026-11-29T08:37:18.883603+00:00",
+   "matchday": "2026-11-28",
+   "p": 0.91,
+   "p_at": 1795903020,
+   "p_bid": 0.89,
+   "p_check": {
+    "how": "print",
+    "last_trade": 0.9,
+    "printed": 53.95,
+    "status": "verified"
+   },
+   "prints": 567,
+   "result": "no",
+   "title": "Will over 0.5 goals be scored?",
+   "version": "argdip-v1"
   }
  ],
  "error": null,
@@ -6667,11 +6744,11 @@
   ]
  },
  "lane": "arg_goalless_dip",
- "last_run": "2026-11-28T21:54:36.165494+00:00",
+ "last_run": "2026-11-29T08:37:18.883603+00:00",
  "observations": {
-  "at": "2026-11-28T21:54:36.165494+00:00",
+  "at": "2026-11-29T08:37:18.883603+00:00",
   "errors": [],
-  "new": 0,
+  "new": 2,
   "skipped": 0,
   "waiting": 0
  },
@@ -6689,19 +6766,14 @@
  },
  "upcoming": [
   {
-   "event": "KXARGPREMDIVTOTAL-26NOV28VELCAI",
-   "kickoff": 1795906800,
-   "title": "Velez Sarsfield vs Independiente Avellaneda: Total Goals"
-  },
-  {
-   "event": "KXARGPREMDIVTOTAL-26NOV28IACCRIV",
-   "kickoff": 1795914000,
-   "title": "Instituto Cordoba vs River Plate: Total Goals"
-  },
-  {
    "event": "KXARGPREMDIVTOTAL-26NOV29CARCBAR",
    "kickoff": 1795982400,
    "title": "Rosario vs Barracas: Total Goals"
+  },
+  {
+   "event": "KXARGPREMDIVTOTAL-26NOV29BOCGLP",
+   "kickoff": 1795995000,
+   "title": "Boca Juniors vs Gimnasia La Plata: Total Goals"
   }
  ],
  "version": "argdip-v1"

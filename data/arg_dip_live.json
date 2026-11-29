@@ -161,16 +161,61 @@
    "result": "yes",
    "title": "Will over 0.5 goals be scored?",
    "version": "argdip-live-v1"
+  },
+  {
+   "bot_limit": 0.59,
+   "buys": {
+    "65": {
+     "counted": true,
+     "fill_at": 1795911792,
+     "fill_print": 0.59,
+     "fill_volume": 25929.45,
+     "limit": 0.59,
+     "payout": 0.0,
+     "sold": false,
+     "sold_at": null
+    }
+   },
+   "event": "KXARGPREMDIVTOTAL-26NOV28VELCAI",
+   "id": "KXARGPREMDIVTOTAL-26NOV28VELCAI-1",
+   "kickoff": 1795906800,
+   "league": "Argentina",
+   "logged": "2026-11-29T08:37:20.175906+00:00",
+   "matchday": "26NOV28",
+   "outcome": "entered",
+   "p": 0.91,
+   "prints": 566,
+   "result": "no",
+   "title": "Will over 0.5 goals be scored?",
+   "version": "argdip-live-v1"
+  },
+  {
+   "bot_limit": 0.58,
+   "buys": {
+    "65": null
+   },
+   "event": "KXARGPREMDIVTOTAL-26NOV28IACCRIV",
+   "id": "KXARGPREMDIVTOTAL-26NOV28IACCRIV-1",
+   "kickoff": 1795914000,
+   "league": "Argentina",
+   "logged": "2026-11-29T08:37:20.175906+00:00",
+   "matchday": "26NOV28",
+   "outcome": "entered",
+   "p": 0.89,
+   "prints": 46,
+   "result": "yes",
+   "title": "Will over 0.5 goals be scored?",
+   "version": "argdip-live-v1"
   }
  ],
  "error": null,
  "lane": "arg_goalless_dip_live",
- "last_run": "2026-11-28T21:54:36.603221+00:00",
+ "last_run": "2026-11-29T08:37:20.175906+00:00",
  "no_entry": {},
  "observations": {
-  "at": "2026-11-28T21:54:36.603221+00:00",
+  "at": "2026-11-29T08:37:20.175906+00:00",
   "errors": [],
-  "new": 0,
+  "new": 2,
   "provisional": 0,
   "waiting": 0
  },
