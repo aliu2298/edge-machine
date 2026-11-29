@@ -558,8 +558,19 @@ def figures_line(r):
     if r.get("entries") is None and not r.get("live"):
         return ""
     n = int((r.get("a") or {}).get("n") or 0)
-    return (f'<p class="sm mut" data-l="Entries won">Entries won <b>{entries_cell(r)}</b> · games <b>{n}/30</b> to read'
+    span = _span_text(r.get("since"))
+    return (f'<p class="sm mut" data-l="Dates">Record span <b>{esc(span)}</b>{" · pooled across rule versions" if r.get("pooled") else ""}</p>' if span else "") + (f'<p class="sm mut" data-l="Entries won">Entries won <b>{entries_cell(r)}</b> · games <b>{n}/30</b> to read'
             f'{" · live fills " + str(r["live"]) if r.get("live") else ""}</p>')
+
+
+def _span_text(since):
+    """The date span a record covers (2026-11-28): the day its rules started to date, e.g. "Nov 8 to date"."""
+    try:
+        import datetime as _d
+        d = _d.date.fromisoformat(str(since)[:10])
+        return f"{d.strftime('%b')} {d.day} to date"
+    except (TypeError, ValueError):
+        return ""
 
 
 def stage_cell(r):
