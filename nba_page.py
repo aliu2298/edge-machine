@@ -32,12 +32,14 @@ import nba_wm_v4 as V4
 import nba_wm_v4prod as V4P
 import nba_wm_v5 as V5
 import nba_wm_yes610 as Y610
+import nba_wm_no85_1h as NO85
 import sport_page as SP
 
 NO_DIP = V4.NO_DIP
 STALE_H = 12                 # a ledger read this long before the newest read on the page is tagged stale
 YES_ID, NO_ID = NL.YES_ID, NL.NO_ID
 YES5_ID, NO5_ID = V5.YES_LANE, V5.NO_LANE                # the Sandbox candidates for the next version (paper)
+NO85_ID = NO85.LANE                                     # 2026-11-29: NO at 85% of pregame, first hour only, held (paper)
 YES610_ID = Y610.LANE                                    # 2026-11-28: the version 3 YES split on the 6-10 bucket only (paper)
 YES3P_ID, NO75_ID = V4.RULE_V3["lane"], V4.NO75_LANE      # the Sandbox comparison lanes: the version 3 YES rule and the 75% NO bid, on paper
 SWITCH_ON = V4P.SWITCH_ON
@@ -262,7 +264,7 @@ def rows(chaos, nofade, v3, live, v4=None, v4p=None, v3p=None, v5y=None):
                         # z by night needs 3 nights (chaos_replay.MIN_NIGHTS_Z): until then the record cannot be read either way.
                         since=since4 or since, v=B.verdict(a) if a.get("z_known") or not a["n"] else "early", anchor=("wm-yes" if lane == YES_ID else "wm-no"),
                         entries=n_e, entries_won=w_e, live=live_cell(lane, live, pair, since, since4), market=market, label=label))
-    return out + sandbox_rows(nofade, v3p, v5y if v5y is not None else V5.load()) + yes610_rows(None, v3p)
+    return out + sandbox_rows(nofade, v3p, v5y if v5y is not None else V5.load()) + yes610_rows(None, v3p) + no85_rows(nofade)
 
 
 def yes610_rows(y610, v3p):
@@ -277,6 +279,39 @@ def yes610_rows(y610, v3p):
                  live=None, market="Win margin · YES 6-10", label=Y610.NAME, stage_text="Sandbox · paper",
                  control=dict(n=c["n"], won=c["won"], ret=c["roi"]) if c["n"] else None,
                  read=f'{NI.read_text(a["n"])} · {Y610.span(rs)}')]
+
+
+def no85_rows(nofade):
+    """The NBA margin NO · first hour 85% · Nov 30 rules row (2026-11-29): a filter on the NO fade replay, its blind set (the same bid at any
+    time) as the control, the date span in the read cell. Games with a fill are the unit."""
+    import sandbox_build as B
+    a, b, nights = NO85.summary(nofade)
+    rec = NO85.record(a)
+    stop = NO85.stop_text(a, b)
+    return [dict(name=NO85_ID, sport="nba_wm", meta=dict(label=NO85.NAME, kind="Rule"), a=rec, prod=False, open=0, since=NO85.SINCE,
+                 v=B.verdict(rec) if rec.get("z_known") or not rec["n"] else "early", anchor=NO85.ANCHOR, entries=None, entries_won=None,
+                 live=None, market="Win margin · NO", label=NO85.NAME, stage_text="Sandbox · paper",
+                 control=dict(n=b["games"], won=b["won_games"], ret=b["roi"]) if b["games"] else None,
+                 read=f'{NI.read_text(rec["n"])} · {NO85.span(nights)}' + (f" · {stop}" if stop else ""))]
+
+
+def no85_panel(nofade):
+    a, b, nights = NO85.summary(nofade)
+    out = "".join(f'<p class="sm sp-rule-line">{esc(x)}</p>' for x in NO85.RULE_LINES)
+    out += (f'<p class="sm"><b>{esc(NO85.NAME)}</b> · fresh record from {esc(NO85.SINCE)} · {esc(NO85.span(nights))} · '
+            f'pre-registered in {esc(NO85.PREREG)} before the first slate.</p><p class="sm">{esc(NO85.STOP_RULES)}</p>'
+            f'<p class="sm mut">{esc(NO85.RESEARCH)}</p>')
+    def row(name, s, ret):
+        win = "—" if s["win"] is None else "%.0f%%" % (s["win"] * 100)
+        per = "—" if s["per_game"] is None else "%.2f" % s["per_game"]
+        return (f'<tr><td><b>{esc(name)}</b></td><td class="num">{s["games"]}</td><td class="num">{s["fills"]}</td>'
+                f'<td class="num">{NL._pct(s[ret])}</td><td class="num">{win}</td><td class="num">{NL._z(s["z"])}</td><td class="num">{per}</td></tr>')
+    out += ('<div class="tbl" id="wm-no85-1h"><table><tr><th>Record</th><th class="num">Games with a fill</th><th class="num">Fills</th>'
+            '<th class="num">Return after fees (equal stake)</th><th class="num">Fills won</th><th class="num">z (by night)</th><th class="num">Fills a game</th></tr>'
+            + row(NO85.NAME, a, "roi") + row(NO85.NAME + " · same fills sold back at pregame", a, "roi_sold") + row(NO85.BLIND_NAME, b, "roi")
+            + f'</table></div><p class="sm mut">{a["games_read"]} games read · status: {esc(NO85.stage(a, b))}. The blind set is every 85% fill, '
+            'held, with no time limit and no cap, on the same games. Paper only; no feed reads it.</p>')
+    return out
 
 
 def entries_cell(row):
@@ -608,7 +643,7 @@ def rules_section(chaos=None, nofade=None, v3=None, live=None, now=None, v4=None
     for lane, fn in ((YES_ID, lambda: yes_panel(chaos, nofade, v3, latest, v4p, v4)), (NO_ID, lambda: no_panel(chaos, nofade, v3, latest, v4p, v4)),
                      (YES3P_ID, lambda: yes3p_panel(v3p)), (NO75_ID, lambda: no75_panel(nofade, latest)),
                      (YES5_ID, lambda: yes5_panel(v5y, v4)), (NO5_ID, lambda: no5_panel(nofade, latest)),
-                     (YES610_ID, lambda: yes610_panel(None, v3p))):
+                     (YES610_ID, lambda: yes610_panel(None, v3p)), (NO85_ID, lambda: no85_panel(nofade))):
         try:
             details[lane] = fn()
         except Exception as exc:                                # noqa: BLE001
