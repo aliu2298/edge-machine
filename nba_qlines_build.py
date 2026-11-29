@@ -30,6 +30,89 @@ def _pct(v, sign=False, d=1):
     return "—" if v is None else (f"{v * 100:+.{d}f}%".replace("-", "−") if sign else f"{v * 100:.{d}f}%")
 
 
+KINDS = (("v1", "v1"), ("cushion", "v2 cushion"), ("value", "v2 value"), ("control", "control"))
+EARLY = 10                                     # rules with fewer settled live entries sit below the "Too early" divider
+
+
+def rule_id(sec, d, kind):
+    return Q.lane(sec, d, True) if kind == "control" else Q.lane(sec, d) if kind == "v1" else Q.lane_v2(sec, d, kind)
+
+
+def rungs(state, sec, d, kind):
+    """Every rung the rule has entered (or its configured line when it has none), easiest to hardest as written: "58.5/59.5"."""
+    rs = sorted({float(p["rung"]) for p in _picks(state, rule_id(sec, d, kind)) if p.get("rung") is not None}) or [float(Q.LINES[sec][d])]
+    return "/".join(f"{r:g}" for r in rs)
+
+
+def line_name(state, sec, d, kind):
+    """The one name a Club 90 rule has on the NBA page (2026-11-28): section, direction, the rungs it covers, version. Unique per rule."""
+    return f"{sec} {d} {rungs(state, sec, d, kind)} · {dict(KINDS)[kind]}"
+
+
+def live(picks):
+    """Live paper entries only: the backfilled first slate stays out."""
+    return [p for p in picks if not p.get("backfilled")]
+
+
+def has_backfill(picks):
+    return any(p.get("backfilled") for p in picks)
+
+
+def live_stats(picks):
+    """Won, lost, ROI after fees (sum profit / sum price + fee in), settled, open, first live night and nights, over the live entries only."""
+    lp = live(picks)
+    done = [p for p in lp if p.get("profit") is not None]
+    cost = sum(p["price"] + (p["fee_in"] if p.get("fee_in") is not None else Q.fee(p["price"])) for p in done)
+    nights = sorted({p["night"] for p in lp})
+    return dict(won=sum(1 for p in done if p["profit"] > 0), n=len(done), open=sum(1 for p in lp if p.get("status") == "open"),
+                roi=(sum(p["profit"] for p in done) / cost) if cost else None, since=nights[0] if nights else None, nights=len(nights), entries=len(lp))
+
+
+def ranked(items):
+    """(read, early): rules with EARLY+ settled first, then the rest; each by ROI after fees, best first, ties to the larger settled count."""
+    key = lambda it: (it["s"]["roi"] is None, -(it["s"]["roi"] or 0.0), -it["s"]["n"], it["name"])     # noqa: E731
+    return (sorted([it for it in items if it["s"]["n"] >= EARLY], key=key), sorted([it for it in items if it["s"]["n"] < EARLY], key=key))
+
+
+def live_items(state, controls=False):
+    """One item per rule with at least one live entry: the controls (qlines_*_blind) or the team-selected picks (v1, v2 cushion, v2 value)."""
+    kinds = ("control",) if controls else ("v1", "cushion", "value")
+    out = []
+    for sec in Q.SECTIONS:
+        for d in Q.DIRS:
+            for kind in kinds:
+                rid = rule_id(sec, d, kind)
+                st = live_stats(_picks(state, rid))
+                if st["entries"]:
+                    out.append(dict(rule=rid, name=line_name(state, sec, d, kind), s=st))
+    return out
+
+
+def live_table(state, controls=False):
+    """The ranked live table, re-ranked on every build. No amounts: record, ROI after fees, settled, open, since."""
+    read, early = ranked(live_items(state, controls))
+    cols = 6
+    row = lambda it: (f'<tr data-rule="{esc(it["rule"])}"><td><b>{esc(it["name"])}</b></td><td class="num">{it["s"]["won"]}–{it["s"]["n"] - it["s"]["won"]}</td>'   # noqa: E731
+                      f'<td class="num">{_pct(it["s"]["roi"], True)}</td><td class="num">{it["s"]["n"]}</td><td class="num">{it["s"]["open"]}</td>'
+                      f'<td>{esc(it["s"]["since"] or "—")} · {it["s"]["nights"]} night{"" if it["s"]["nights"] == 1 else "s"}</td></tr>')
+    body = "".join(row(it) for it in read)
+    if early:
+        body += f'<tr class="divider"><td colspan="{cols}" class="mut"><b>Too early (under {EARLY} settled)</b></td></tr>' + "".join(row(it) for it in early)
+    if not body:
+        body = f'<tr><td colspan="{cols}" class="mut">No live entry yet.</td></tr>'
+    title, ident = ("Controls (every game's line)", "qlines-live-controls") if controls else ("Club 90 picks", "qlines-live-picks")
+    return (f'<h3 class="sm" id="{ident}">{title}</h3><div class="tbl"><table class="qline-live"><tr><th>Line</th><th class="num">Record W–L</th>'
+            '<th class="num">ROI after fees</th><th class="num">Settled</th><th class="num">Open</th><th>Since</th></tr>' + body + '</table></div>')
+
+
+def live_tables(state):
+    """The top of the Club 90 section (2026-11-28): live paper entries only, from each rule's first live night, ranked best ROI first."""
+    every = [p for v in (state.get("rules") or {}).values() for p in v.get("picks") or []]
+    left = f" (the backfilled first slate, {esc(Q.BACKFILL_DAY)}, is left out)" if has_backfill(every) else ""
+    return (f'<div id="qlines-live"><p class="sm mut">Live paper entries only{left} · ranked by ROI after fees on every build · '
+            f'under {EARLY} settled sits below the divider</p>{live_table(state)}{live_table(state, True)}</div>')
+
+
 def _picks(state, ln):
     return ((state.get("rules") or {}).get(ln) or {}).get("picks") or []
 
@@ -112,7 +195,8 @@ def overall(state, blind=False):
 
 def overall_line(state):
     a, b = overall(state), overall(state, True)
-    return (f'<p class="sm" id="qlines-overall"><b>All sections:</b> {_won_lost(a)} · {_pct(a["ret"], True)} v blind {_pct(b["ret"], True)} ({_won_lost(b)})</p>')
+    inc = " (incl. backfill)" if has_backfill([p for s in Q.SECTIONS for d in Q.DIRS for b in (False, True) for p in _picks(state, Q.lane(s, d, b))]) else ""
+    return (f'<p class="sm" id="qlines-overall"><b>All sections{inc}:</b> {_won_lost(a)} · {_pct(a["ret"], True)} v blind {_pct(b["ret"], True)} ({_won_lost(b)})</p>')
 
 
 def backfill_note(state, sec=None):
@@ -130,7 +214,8 @@ def summary_line(state, sec):
         g = groups_for(state, sec, d)
         s = {k: P.stats(g[k], Q.cost) for k in g}
         parts.append(f"{d} {Q.LINES[sec][d]}: v1 {_pct(s['v1']['ret'], True)} · cushion {_pct(s['cushion']['ret'], True)} · value {_pct(s['value']['ret'], True)} v control {_pct(s['control']['ret'], True)}")
-    return " · ".join(parts)
+    inc = " · incl. backfill" if has_backfill([p for g in groups_for(state, sec).values() for p in g]) else ""
+    return " · ".join(parts) + inc
 
 
 def groups_for(state, sec=None, d=None):
@@ -214,7 +299,9 @@ def section(state=None, games_doc=None, now=None):
     last, settled = last_live_read(state), state.get("last_settle")
     err = f" · {esc(state['error'])}" if state.get("error") else ""
     sections = "".join(section_html(state, games, sec) for sec in Q.SECTIONS)
-    cats = P.category_table([(f"{sec} {d} {Q.LINES[sec][d]:g}", groups_for(state, sec, d)) for sec in Q.SECTIONS for d in Q.DIRS], Q.cost)
+    tag = " · incl. backfill" if has_backfill([p for g in groups_for(state).values() for p in g]) else ""
+    cats = P.category_table([(f"{sec} {d} {Q.LINES[sec][d]:g}" + (" · incl. backfill" if has_backfill([p for g in groups_for(state, sec, d).values() for p in g]) else ""),
+                              groups_for(state, sec, d)) for sec in Q.SECTIONS for d in Q.DIRS], Q.cost)
     nb, entries = backfill_counts(state)
     backfilled = f" ({nb} backfilled)" if nb else ""
     entries = sum(len(_picks(state, Q.lane(sec, d))) for sec in Q.SECTIONS for d in Q.DIRS)
@@ -224,7 +311,8 @@ def section(state=None, games_doc=None, now=None):
              f'{overall_line(state)}{backfill_note(state)}')
     return f"""<section id="qlines" class="sp-section">
 <div class="sp-section-head"><h2>Club 90 · quarter &amp; half lines</h2><span class="sm mut">paper · {entries} entr{"y" if entries == 1 else "ies"}{backfilled} · tracker through {esc(through)}</span></div>
-{P.version_lines(groups_for(state), Q.cost)}{cats}
+{live_tables(state)}
+{P.version_lines(groups_for(state), Q.cost, tag=tag)}{cats}
 <details class="fold nba-qline" id="qlines-bets"><summary><h3>Bets</h3><span class="sm mut">{n_live} live{f" · {nb} backfilled" if nb else ""} · newest first, with the actual and cleared by</span></summary>{bets_html(state)}</details>
 {sections}
 <details class="fold nba-qline" id="qlines-rules"><summary><h3>Rule details</h3><span class="sm mut">how a team qualifies, the rung, the read, v2</span></summary>{rules}</details>

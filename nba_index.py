@@ -47,11 +47,12 @@ def rows(state):
                 line = Q.LINES[sec][d]
                 a = dict(n=s["n"], won=s["won"], n_price=0, roi_fee=s["ret"], expected=None, unit="bet")
                 name = ids[kind]
-                title = f"Club 90 · {sec} {d} {line:g} · {label}"
+                title = B.line_name(state, sec, d, kind)          # the one name the rule has on the page (2026-11-28)
+                inc = " · incl. backfill" if B.has_backfill(picks) else ""
                 out.append(dict(
                     name=name, sport="nba_qlines", meta=dict(label=title, kind="Rule"), a=a, prod=False, open=s["open"], since=Q.REGISTERED,
                     v=verdict(s["n"], s["ret"]), label=title, market=f"{Q.NAMES[sec].capitalize()} total {d} {line:g}",
-                    stage_text=stage_text(kind), control=None if kind == "control" else ctl, read=read_text(s["n"]),
+                    stage_text=stage_text(kind), control=None if kind == "control" else ctl, read=read_text(s["n"]) + inc,
                     detail_html=detail(state, sec, d, kind, picks)))
     return out
 
