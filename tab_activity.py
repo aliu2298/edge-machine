@@ -43,6 +43,10 @@ NOTES = {
                 "2–3 on its fresh record (+0.9%, 3 still open); Mentions dump bid paper watch 168 of 244 fills won (−1.1%); "
                 "Attendance and performers dump bid paper watch, no fill. Open picks settle on their own; the ledgers and the "
                 "research are kept."),
+    "tennis": ("Archived 2026-11-28 (Olu: close the tennis page until there is something worth testing): every tennis lane and "
+               "rule is retired, with its record kept. Challenger underdog who has won here, paper held: 10 of 36 won (+18.4%), "
+               "against its blind 15-30c baseline (−8.9% on 299 events); live 2026-11-24 to 2026-11-28: 1–5 (−41.8%). "
+               "The ledgers and the research are kept."),
     "fights": ("Archived 2026-11-05 (Olu: if nothing is running, archive it): Boxing cheap dog is a baseline (blind, price band "
                "only) and UFC dog is retired; no filtered fights lane is registered. The tab returns when one logs a pick."),
 }
@@ -54,7 +58,7 @@ NOTES = {
 PINNED = {}
 # Tabs taken out of the nav by hand (2026-11-11, Olu: "END NHL for now"): archived on every check, whatever its adapter says
 # (an adapter error never brings it back), and its Archives entry keeps the retired lanes with their final records.
-RETIRED_TABS = {"nhl": "2026-11-11", "nfl": "2026-11-11", "culture": "2026-11-28"}
+RETIRED_TABS = {"nhl": "2026-11-11", "nfl": "2026-11-11", "culture": "2026-11-28", "tennis": "2026-11-28"}
 
 
 def _row_active(r):
@@ -310,6 +314,53 @@ def _culture_kept():
     return out
 
 
+def _tennis_kept():
+    """The tennis page closed 2026-11-28 (Olu): its chaos lanes on their held records, the Challenger lane's live record, and the
+    ATP total-games lane, each as its own engine reads it."""
+    import sandbox_build as B
+    out = []
+    why = "closed 2026-11-28"
+    pct = lambda x: "—" if x is None else B.pct(x, sign=True)          # noqa: E731
+    try:
+        import chaos_build as CB
+        import chaos_lanes as CL
+        import chaos_replay as C
+        lanes = CB.with_config(C.load() if os.path.exists(C.PATH) else C.empty()).get("lanes") or {}
+        for lid in CB.HOMES.get("tennis", ()):
+            cfg = next((x for x in CL.LANES if x["id"] == lid), {})
+            L = lanes.get(lid)
+            if not L:
+                continue
+            h = CB.split_hold(L)
+            r = cfg.get("retired") or {}
+            note = why if r.get("on") == "2026-11-28" else f'retired {r.get("on", "")}: {r.get("reason", "")}'.strip(": ")
+            name = cfg.get("label") or lid
+            if lid == "challenger_won_here_hold":
+                name, note = "Challenger underdog who has won here · paper, held", note + "; paper since 2026-11-02"
+            out.append((name, "baseline" if cfg.get("baseline") else "retired", f'{h["won"]} of {h["events"]} won (held)', pct(h["hold"]), note))
+    except Exception:                                           # noqa: BLE001
+        pass
+    try:
+        import json
+        import production_overview as PO
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "live_record.json")) as f:
+            r = PO.lane_live("challenger_won_here|tennis", json.load(f))
+        if r["n"]:
+            out.append(("Challenger underdog who has won here · live", "retired", f'{r["won"]}–{r["lost"]} ({r["n"]} settled)',
+                        pct(r["roi"]), "live 2026-11-24 to 2026-11-28, then back to the Sandbox; " + why))
+    except Exception:                                           # noqa: BLE001
+        pass
+    try:
+        import tennis_totals as TT
+        r = TT.stats(((TT.load().get("rules") or {}).get("tennis_atp_low_over") or {}).get("picks") or [])
+        if r["n"]:
+            out.append(("ATP total games · low over", "retired", f'{r["won"]}–{r["n"] - r["won"]} ({r["n"]} settled)', pct(r["roi_fee"]),
+                        f"retired {TT.RETIRED_ON}: no edge after fees"))
+    except Exception:                                           # noqa: BLE001
+        pass
+    return out
+
+
 def kept_rows(tab, d=None, st=None):
     """(lane, status, record, roi, note) for every lane an archived tab keeps: its retired lanes and baselines, and a
     registered lane with no pick on its current record. Records are each engine's own, as its page shows them."""
@@ -342,6 +393,8 @@ def kept_rows(tab, d=None, st=None):
         out += _nfl_kept()
     if tab == "culture":
         out += _culture_kept()
+    if tab == "tennis":
+        out += _tennis_kept()
     if tab == "fights":
         import fights_split as FS
         import mentions_split as MS

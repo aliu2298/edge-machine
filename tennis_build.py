@@ -27,7 +27,24 @@ SCOPE = "Match-winner picks and combo baskets"
 TOC = SP.TOC
 
 
+# Closed 2026-11-28 (Olu: "close the tennis page until we have something worth testing"): out of the top nav, listed on the
+# Archives page with every lane's final record; the page is still built so its records stay readable.
+CLOSED = dict(on="2026-11-28", note='<p class="sm"><b>Closed 2026-11-28.</b> Every tennis lane and rule is retired and takes no new entry; '
+                                    'each record is frozen as shown. The tab is out of the top menu and listed on the Archives page, and '
+                                    'returns when there is something worth testing.</p>')
+
+
+def _closed(html):
+    """The page with the closed line right under its heading."""
+    i = html.find("</h1>")
+    return html if i < 0 or not CLOSED else html[:i + 5] + CLOSED["note"] + html[i + 5:]
+
+
 def build(d=None, st=None, now=None):
+    return _closed(_build(d, st, now))
+
+
+def _build(d=None, st=None, now=None):
     now = now or datetime.datetime.now(datetime.timezone.utc)
     real = d is None                                           # the real ledger's page counts the real cheap-side lanes; a test's own ledger does not
     d = d if d is not None else T.load()
@@ -61,7 +78,7 @@ def _lean(sp, d, st, now, rows):
     import sandbox_build as B
     import site_chrome as C
     sec, ul, n_lanes = chaos_build.compact_section(KEY)
-    if not sec:
+    if not sec and not CLOSED:
         return ""
     now = SP.as_utc(now)
     ret = SP.retired_html(sp, d, now)
@@ -77,16 +94,27 @@ def _lean(sp, d, st, now, rows):
     open_n = sum(1 for e in ev_list for p in e["picks"] if p["state"] == "open")
     t = chaos_build.page_tiles(KEY)
     rec = t["record"] or {}
+    final = ""
+    if CLOSED and not t["active"]:                     # closed: the last lane's final record, not an empty live one
+        try:
+            import chaos_replay as CR
+            L = (chaos_build.with_config(CR.load() if os.path.exists(CR.PATH) else CR.empty()).get("lanes") or {}).get("challenger_won_here_hold")
+            if L:
+                h = chaos_build.split_hold(L)
+                rec = dict(won=h["won"], n=h["events"], roi_fee=h["hold"])
+                final = " · final"
+        except Exception:                                   # noqa: BLE001
+            pass
     roi = (f'<b>{rec["roi_fee"] * 100:+.1f}%</b>' if rec.get("roi_fee") is not None else '<b class="mut">—</b>')
     tiles = ('<div class="tiles sp-tiles">'
              f'<div class="tile"><b>{open_n}</b><span>open picks</span></div>'
              f'<div class="tile"><b>{t["active"]}</b><span>active lane{"" if t["active"] == 1 else "s"}</span></div>'
-             f'<div class="tile"><b>{rec.get("won", 0)} of {rec.get("n", 0)}</b><span>won · held, paper</span></div>'
-             f'<div class="tile">{roi}<span>held ROI after fees · paper</span></div></div>')
+             f'<div class="tile"><b>{rec.get("won", 0)} of {rec.get("n", 0)}</b><span>won · held, paper{final}</span></div>'
+             f'<div class="tile">{roi}<span>held ROI after fees · paper{final}</span></div></div>')
     body = (f'<div class="sp-head"><p class="eyebrow">Rules under test</p><h1>Tennis</h1>'
             f'<p class="scope">Challenger cheap side · paper · All times Central</p></div>\n'
-            f'{tiles}\n{B.label_cells(sec)}\n{retired}\n{SP.method_html(label, hint, inner, opened)}\n<footer>{SP.FOOT}</footer>\n')
-    toc = (("cheap-side", "Lanes"),) + ((("retired", "Retired"),) if n else ()) + (("method", "Method"),)
+            f'{tiles}\n{B.label_cells(sec) if sec else ""}\n{retired}\n{SP.method_html(label, hint, inner, opened)}\n<footer>{SP.FOOT}</footer>\n')
+    toc = ((("cheap-side", "Lanes"),) if sec else ()) + ((("retired", "Retired"),) if n else ()) + (("method", "Method"),)
     html = C.document(sp["title"], sp["description"], sp["key"], toc, C.stamp(now), body,
                       script_src="./site.js", scripts=("./tables.js",), sports=True)
     return B.label_cells(html)
