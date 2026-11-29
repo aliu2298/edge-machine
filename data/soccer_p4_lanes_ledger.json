@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-11-29T17:13:27.254683+00:00",
+ "last_run": "2026-11-29T18:00:39.760134+00:00",
  "matches": [
   {
    "day": "2026-11-19",
@@ -6230,6 +6230,102 @@
    "logged": "2026-11-29T17:13:27.254683+00:00",
    "timed": 5,
    "title": "Deportivo v Barcelona",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-11-29",
+   "entries": [
+    {
+     "ask": 0.37,
+     "bid": 0.36,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.365,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Alkmaar",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.39,
+      "depth": 0,
+      "filled": false,
+      "roi": 1.5641
+     },
+     "team": "away",
+     "ticker": "KXEREDIVISIEGAME-26NOV29ZWOAZA-AZA",
+     "ts": 1795963500,
+     "v2": true,
+     "won": true
+    },
+    {
+     "ask": 0.54,
+     "bid": 0.53,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.54,
+      "filled": true,
+      "roi": 0.8519
+     },
+     "mom": "m75",
+     "name": "Over 1.5 goals scored",
+     "score": "1-0",
+     "side": "yes",
+     "strike": 1.5,
+     "taker": {
+      "cost": 0.56,
+      "depth": 14032.39,
+      "filled": true,
+      "roi": 0.7857
+     },
+     "team": null,
+     "ticker": "KXEREDIVISIETOTAL-26NOV29ZWOAZA-2",
+     "ts": 1795972802,
+     "v2": true,
+     "won": true
+    },
+    {
+     "ask": 0.85,
+     "bid": 0.84,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.85,
+      "filled": true,
+      "roi": 0.1765
+     },
+     "mom": "m75",
+     "name": "Over 2.5 goals scored",
+     "score": "1-0",
+     "side": "no",
+     "strike": 2.5,
+     "taker": {
+      "cost": 0.86,
+      "depth": 567.91,
+      "filled": true,
+      "roi": 0.1628
+     },
+     "team": null,
+     "ticker": "KXEREDIVISIETOTAL-26NOV29ZWOAZA-3",
+     "ts": 1795972802,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401875532",
+   "event": "KXEREDIVISIEGAME-26NOV29ZWOAZA",
+   "goals": 2,
+   "ht": 1795970102,
+   "ko": 1795967100,
+   "labels": {
+    "away": "O+D-",
+    "home": "O-D-"
+   },
+   "league": "EREDIVISIE",
+   "logged": "2026-11-29T18:00:39.760134+00:00",
+   "timed": 2,
+   "title": "PEC Zwolle v AZ Alkmaar",
    "version": "soccerp4-v1"
   }
  ],
