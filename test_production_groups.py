@@ -157,7 +157,7 @@ ok("nothing settled since Production" in tennis_line and "1 lead to come" in ten
 ok("· 5 · 3 early · 4 sports" in _text(main.split('id="pairs"', 1)[1][:600]),
    "the Pairs heading counts pairs, early pairs and sports")
 tiles = re.search(r'<div class="tiles">(.*?)</div>\s*</div>', main, re.S).group(0)
-ok("<b>5</b><span>pairs in Production</span>" in tiles and "<b>5</b><span>leads still to come</span>" in tiles,
+ok("<b>5</b><span>pairs in Production (running + waiting for a first bet)</span>" in tiles and "<b>5</b><span>leads still to come</span>" in tiles,
    "the stat strip at the top is unchanged")
 
 print("\nchips")
