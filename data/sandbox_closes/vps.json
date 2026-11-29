@@ -10,11 +10,6 @@
    "lead_min": 2.2,
    "price": 0.03
   },
-  "commod_fav_band:KXWTI-26NOV1914-T82.99": {
-   "at": "2026-11-19T18:57:29+00:00",
-   "lead_min": 2.5,
-   "price": 0.38
-  },
   "commod_fav_band:KXWTI-26NOV2014-T81.49": {
    "at": "2026-11-20T18:45:25+00:00",
    "lead_min": 14.6,
@@ -34,11 +29,6 @@
    "at": "2026-11-19T21:27:47+00:00",
    "lead_min": 2.2,
    "price": 0.03
-  },
-  "commod_nc_yes:KXWTI-26NOV1914-T82.49": {
-   "at": "2026-11-19T18:57:29+00:00",
-   "lead_min": 2.5,
-   "price": 0.9
   },
   "commod_nc_yes:KXWTI-26NOV2014-T81.99": {
    "at": "2026-11-20T18:45:25+00:00",
@@ -225,6 +215,11 @@
    "lead_min": 2.1,
    "price": 0.8
   },
+  "crypto_fav_band_below:KXBTCD-26NOV2917-T60999.99": {
+   "at": "2026-11-29T19:09:13+00:00",
+   "lead_min": 55.8,
+   "price": 0.86
+  },
   "crypto_fav_band_below:KXETHD-26NOV1917-T1799.99": {
    "at": "2026-11-19T19:57:37+00:00",
    "lead_min": 7.4,
@@ -270,6 +265,11 @@
    "lead_min": 2.1,
    "price": 0.8
   },
+  "crypto_fav_band_below:KXHYPED-26NOV2917-T66.9999": {
+   "at": "2026-11-29T19:09:13+00:00",
+   "lead_min": 55.8,
+   "price": 0.88
+  },
   "crypto_fav_band_below:KXSOLD-26NOV1917-T73.9999": {
    "at": "2026-11-19T19:57:37+00:00",
    "lead_min": 7.4,
@@ -294,6 +294,11 @@
    "at": "2026-11-25T19:50:14+00:00",
    "lead_min": 14.8,
    "price": 0.37
+  },
+  "crypto_fav_band_below:KXSOLD-26NOV2917-T72.9999": {
+   "at": "2026-11-29T19:09:13+00:00",
+   "lead_min": 55.8,
+   "price": 0.79
   },
   "crypto_fav_band_below:KXXRPD-26NOV2117-T0.9399": {
    "at": "2026-11-21T20:04:43+00:00",
@@ -691,5 +696,5 @@
    "price": 0.76
   }
  },
- "updated": "2026-11-29T16:53:50+00:00"
+ "updated": "2026-11-29T19:09:13+00:00"
 }
