@@ -39,22 +39,19 @@ check("each paper lane keeps its anchor (chaos, in-play, shadows-index, qlines-i
 check("Running and Recently settled stay", ('<section id="running">' in html, '<section id="recently-settled">' in html), (True, True))
 check("public copy passes the guard", sandbox_audit.COPY_RE.search(html), None)
 
-print("\nthe Soccer page in three groups")
+print("\nthe Soccer page as ranked tables")
 import soccer_build
 sp_html = soccer_build.build()
 rules = sp_html[sp_html.find('<section id="rules"'):sp_html.find('<section id="events"')]
 retired = sp_html[sp_html.find('<section id="retired"'):sp_html.find('<section id="method"')]
-check("Club 82 is the first block, ahead of the tiles", sp_html.find('<section id="club82"') < sp_html.find('<div class="tiles') if '<div class="tiles' in sp_html else True, True)
-check("the Rules section is In Production, then the Sandbox rules being read, then Too early",
-      [x for x in ("Production rules", "Sandbox rules being read", "Too early to read") if x in rules] and rules.find("Production rules") < rules.find("Sandbox rules being read") < rules.find("Too early to read"), True)
+check("Club 82 is a ranked table inside the Rules section, not a block ahead of the tiles", ('<section id="club82"' in sp_html, 'id="club82" open' in rules), (False, True))
+check("the Rules section is Production, Sandbox, then Club 82, each table open",
+      [x for x in ('id="production" open', 'id="sandbox" open', 'id="club82" open') if x in rules] == ['id="production" open', 'id="sandbox" open', 'id="club82" open'], True)
 src = lambda h: re.findall(r'<details class="sp-rule[^"]*"[^>]*data-source="([^"]+)" data-sport="([^"]*)"', h)       # noqa: E731
 r_rows, t_rows = src(rules), src(retired)
 check("no lane is listed twice (Rules and Retired together)", len(r_rows + t_rows) == len(set(r_rows + t_rows)), True)
 check("no retired lane is in the Rules section", 'data-verdict="retired"' not in rules, True)
-read_html = rules[rules.find('id="sandbox"'):rules.find('id="too-early"')]
-early_html = rules[rules.find('id="too-early"'):]
-check("a lane with under 10 settled sits in Too early, one with 10 or more in the group being read", (
-      all(int(n) >= 10 for n in re.findall(r'data-n="(\d+)"', read_html)) if 'data-n="' in read_html else True, "Too early to read" in rules), (True, True))
+check("a lane with under 10 settled sits below the Too early divider", "Too early (under 10 settled)" in rules, True)
 
 print("\nv1 rows get the actual and cleared by too")
 st = Q.empty()

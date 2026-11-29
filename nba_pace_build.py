@@ -656,6 +656,12 @@ def _safe_card_section():
 
 
 def build(blob=None, now=None):
+    """The page as public copy: percentages and no person's name (sport_page.public_copy)."""
+    import sport_page
+    return sport_page.public_copy(_build_page(blob, now))
+
+
+def _build_page(blob=None, now=None):
     if blob is None:
         with open(SRC, encoding="utf-8") as fh:
             blob = json.load(fh)

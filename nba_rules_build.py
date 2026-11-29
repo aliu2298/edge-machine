@@ -1,5 +1,6 @@
 """The NBA page's Rules section: the seven Sandbox label rules (nba_rules.py), paper only."""
 import html as _h
+import soccer_index as SI
 import json
 import os
 
@@ -38,7 +39,7 @@ def section(state=None):
     pick_rows = []
     for p in recent[:25]:
         res = {"open": "open", "won": "won", "lost": "lost", "no_result": "no result"}.get(p["status"], p["status"])
-        money = f" · ${p['profit']:+.2f}" if p.get("profit") is not None else ""
+        money = f" · {SI.pct_of_stake(p['profit'])}" if p.get("profit") is not None else ""
         pick_rows.append(f'<tr><td>{esc(fmt.when(p["start"]) if p.get("start") else "")}</td><td>{esc(p["match"])}</td>'
                          f'<td>{esc(p["team"])}</td><td><b>{esc(p["rule"])}</b></td>'
                          f'<td>{esc(p.get("title") or "")}</td><td>{esc(p["side"].upper())}</td>'

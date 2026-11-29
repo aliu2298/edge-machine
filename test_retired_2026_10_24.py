@@ -122,7 +122,7 @@ fold = html[html.find('id="retired"'):]
 check("the Soccer page has a Retired rules fold", 'id="retired"' in html and "Retired rules" in fold, True)
 check("each retired pair is drawn in it with its reason",
       sorted(k for k in RETIRED if f'data-source="{k.split("|")[0]}" data-sport="{k.split("|")[1]}"' not in fold), [])
-check("and the fold carries the date", fold.count("Retired 2026-10-24 by Olu") >= len(RETIRED & set(rows)), True)
+check("and the fold carries the date", fold.count("Retired 2026-10-24 by hand") >= len(RETIRED & set(rows)), True)
 check("the main Sandbox pair list (no retired rows) leaves them out", sorted(
     {f'{r["name"]}|{r["sport"]}' for r in B.pair_list(d, st)} & RETIRED), [])
 

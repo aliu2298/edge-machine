@@ -154,11 +154,11 @@ crowded = soccer_build.build(d, promoted, NOW, own_lanes=False)   # the tracker 
 crowded_rows = sport_tab.family_rows(d, promoted, "Soccer")
 check(crowded, "soccer, all promoted", notes_for(crowded_rows))
 prod = [r for r in crowded_rows if r.get("prod")]
-# 2026-11-11 (Olu): the Soccer page's Production list is one closed fold holding every row (soccer_build.LAYOUT fold_prod).
-fold_p = crowded.split('<details class="fold sp-prodfold" id="production">', 1)
-ok(len(fold_p) == 2 and fold_p[1].split('<section id="events"', 1)[0].split('class="fold sp-sandbox"', 1)[0].count('<details class="sp-rule') == len(prod),
-   "the Production list is one closed fold with every Production row in it")
-ok("more Production rules" not in crowded and f"· {len(prod)} rules ·" in fold_p[1][:400], "no Show N more; the fold counts the rules")
+# 2026-11-28 (Olu): the Soccer page's Production list is one open ranked table holding every row (soccer_index).
+fold_p = crowded.split('data-list="production"', 1)
+ok(len(fold_p) == 2 and fold_p[1].split('<section id="events"', 1)[0].split('id="sandbox"', 1)[0].count('<details class="sp-rule') == len(prod),
+   "the Production table has every Production row in it")
+ok("more Production rules" not in crowded and f"· {len(prod)} rules ·" in crowded.split('id="production"', 1)[1][:400], "no Show N more; the table counts the rules")
 
 print("\nthe words are still on the page, in their folds")
 html, rows = pages["tennis"]

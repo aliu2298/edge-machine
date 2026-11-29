@@ -17,6 +17,7 @@ import sandbox_track as T
 import soccer_cards
 import sport_page as SP
 import raised_stakes
+import soccer_index as SI
 import soccer_lanes
 import sport_tab
 
@@ -34,7 +35,8 @@ SCOPE = "Match picks and the rules that fire them"
 # The page's layout (2026-11-11, Olu): the Production rows and tiles read Live (the follower's own fills) over Paper; every list
 # starts closed; rows drop the two evidence cells (in the fold) so names fit; a short empty state. A test of the shared template's
 # defaults sets this to {}.
-LAYOUT = dict(live=True, fold_prod=True, compact=True, group_sandbox=True, empty_reason=lambda d_, rs, idle_, now_: "no qualifying price yet")
+LAYOUT = dict(live=True, fold_prod=True, compact=True, group_sandbox=True, grid="index", index_cells=True, cap_html=SI.cap,
+              record_head="Record", empty_reason=lambda d_, rs, idle_, now_: "no qualifying price yet")
 
 
 def method(idle):
@@ -117,22 +119,28 @@ def plain_name(row):
 
 
 def rule_name(row):
+    if row.get("shown_name"):                  # the one display name the index gave this lane version (soccer_index.unique_names)
+        return row["shown_name"]
     own = row.get("own")
     return plain_name(row) or (own["label"] if own else soccer_cards._rule_name(row))
 
 
 def market(d, row):
+    if row.get("market"):
+        return row["market"]
     own = row.get("own")
     return own["market"] if own else soccer_cards.market(d, row)
 
 
 def definition(d, row):
+    if row.get("detail_html"):                 # an index row that brings its own details (Club 82)
+        return row["detail_html"]
     own = row.get("own")
     if not own:
         return SP.default_definition(d, row)
     note = (row.get("meta") or {}).get("note")
     code = (f'<p class="sm mut">Code: {SP.esc(own["label"])}</p>' if plain_name(row) else "")
-    return code + own["details"] + (SP.definition_html(note) if note else "")
+    return code + SI.cap(own["details"]) + (SP.definition_html(note) if note else "")
 
 
 def recent(d, row, now=None):
@@ -140,8 +148,8 @@ def recent(d, row, now=None):
     rule's every entry, in a closed fold."""
     own = row.get("own")
     if own and own.get("entries_only"):        # a lane with no quotes in the page's ledger (africa_goals): its own entries alone
-        return own.get("entries") or ""
-    return soccer_cards.recent_html(d, row, now) + (own.get("entries") or "" if own else "")
+        return SI.cap(own.get("entries") or "")
+    return SI.cap(soccer_cards.recent_html(d, row, now) + (own.get("entries") or "" if own else ""))
 
 
 def _raised(row):
@@ -198,6 +206,19 @@ def _own_ledger_note():
         f'<p class="sm mut">{L.esc(" · ".join(bits))}.</p></details>')
 
 
+STAGE_COLS = (("market", "Stage", SI.stage_cell), ("roi", "v control", SI.control_cell), ("roi", "Settled · read", SI.read_cell))
+
+
+def _club_state(own_lanes):
+    if not own_lanes:
+        return None
+    try:
+        import club82
+        return club82.load()
+    except Exception:                                           # noqa: BLE001
+        return None
+
+
 def build(d=None, st=None, now=None, own_lanes=True):
     """One page in the Econ Daily layout (2026-11-05, Olu): tiles, filters, the Production rules, the Sandbox
     rules, Events, the Retired fold, Method. Every soccer lane is one row: the tracker's rules (sport_tab), and the
@@ -217,23 +238,18 @@ def build(d=None, st=None, now=None, own_lanes=True):
     own_live, own_gone, d, st = (soccer_lanes.rows_and_inputs(d, st, now) if own_lanes else ([], [], d, st))
     own_live = sorted(own_live, key=lambda r: not r.get("top"))      # Flipped Unders (2026-11-21) sits first of the Sandbox rules
     rows = [_raised(_tradeable(r, d, st)) for r in rows + own_live]
+    spans = SI.spans_by_source(d)
+    retired = [SI.display(r, rule_name(r), spans) for r in list(retired) + own_gone]
+    rows = [SI.display(r, rule_name(r), spans) if (r.get("v") == "retired" or r.get("gone")) else r for r in rows]
     sp = SP.spec(
         family=FAMILY, key=KEY, title=TITLE, description=DESCRIPTION, scope=SCOPE,
         venue="Kalshi", rows=rows, events=soccer_cards.events,
         rule_name=rule_name, market=market, definition=definition,
-        recent=recent, method=method(idle), retired=list(retired) + own_gone,
-        **LAYOUT)
+        recent=recent, method=method(idle), retired=retired,
+        **dict(LAYOUT, **({} if not LAYOUT else dict(
+            extra_cols=STAGE_COLS, rules_fn=lambda sp_, d_, rows_, now_, ev_: SI.rules_section(sp_, d_, rows_, now_, ev_, club_state=_club_state(own_lanes))))))
     page = SP.page(sp, d, st, now, rows=rows, idle=idle)
-    if own_lanes:
-        try:                                                     # Club 82 (2026-11-23): one collapsed block near the top, ahead of the Rules; never breaks the page
-            import club82_build
-            block = club82_build.section()
-            if block:
-                # at the top (2026-11-28): right under the title, ahead of the tiles
-                page = page.replace('<div class="tiles', block + '<div class="tiles', 1) if '<div class="tiles' in page else page.replace('<section id="rules"', block + '<section id="rules"', 1)
-        except Exception:                                        # noqa: BLE001
-            pass
-    return page
+    return SP.public_copy(page)
 
 
 def main():

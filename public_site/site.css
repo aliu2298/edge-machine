@@ -1839,9 +1839,9 @@ details.nba-qline[open] > summary { margin-bottom: 8px; }
 .sp-line.is-wide .sp-cell[data-l="Comparison"] { white-space: normal; line-height: 1.25; }
 /* Compact rows (Soccer, 2026-11-11): name, market, record, ROI, verdict; the name wraps instead of cutting off, and a Production
    row's record and ROI read live over paper on two lines. */
-.sp-line.is-index { grid-template-columns: minmax(0, 1fr) 118px 92px 84px 84px 96px 120px 150px; }
+.sp-line.is-index { grid-template-columns: minmax(0, 1fr) 118px 112px 84px 84px 96px 150px 196px; }
 .sp-line.is-index .sp-name { flex: 1 1 14ch; white-space: normal; overflow: visible; line-height: 1.3; }
-.sp-line.is-index .sp-c-market, .sp-line.is-index .sp-c-stage { white-space: normal; line-height: 1.25; }
+.sp-line.is-index .sp-c-market, .sp-line.is-index .sp-c-stage, .sp-line.is-index .sp-cell[data-l="Settled · read"] { white-space: normal; line-height: 1.25; }
 .sp-line.is-compact { grid-template-columns: minmax(0, 1fr) 104px 112px 92px 190px; }
 .sp-line.is-compact.is-scoped { grid-template-columns: minmax(0, 1fr) 104px 98px 112px 92px 190px; }
 .sp-line.is-compact .sp-name { flex: 1 1 14ch; white-space: normal; overflow: visible; line-height: 1.3; }
@@ -2181,3 +2181,6 @@ details.dm-sec .dm-line { margin: 4px 0 10px; }
 details.dm-done { margin: 4px 0 8px; }
 details.dm-weekly { margin: 12px 0 0; }
 details.dm-done > summary .sp-count { background: none; padding: 0; margin: 0; border: 0; font: inherit; color: inherit; min-width: 0; }
+
+/* Soccer index (2026-11-28): the divider between the rules being read and the ones with under 10 settled, and between a Club 82 table's rules and its controls. */
+.sp-divider { margin: 10px 0 2px; padding: 6px 10px; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.02em; text-transform: uppercase; color: var(--muted, #667); background: var(--surface-2, rgba(128, 128, 128, 0.1)); border-radius: 6px; }
