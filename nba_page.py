@@ -220,14 +220,14 @@ def sandbox_rows(nofade, v3p, v5y=None):
     import sandbox_build as B
     out = []
     for lane, (a, n_e, w_e), label, market, anchor in (
-            (YES3P_ID, v3paper_record(v3p), "Win margin · YES v3 (paper)", "Win margin · YES", "wm-yes-v3-paper-row"),
-            (NO75_ID, no75_record(nofade), "Win margin · NO fade 75% (paper)", "Win margin · NO", "wm-no-75-row")):
+            (YES3P_ID, v3paper_record(v3p), "NBA margin YES · Nov 3 rules (paper)", "Win margin · YES", "wm-yes-v3-paper-row"),
+            (NO75_ID, no75_record(nofade), "NBA margin NO · Nov 3 rules (paper)", "Win margin · NO", "wm-no-75-row")):
         out.append(dict(name=lane, sport="nba_wm", meta=dict(label=label, kind="Rule"), a=a, prod=False, open=0,
                         since=V4.SINCE_V3_PAPER, v=B.verdict(a) if a.get("z_known") or not a["n"] else "early", anchor=anchor,
                         entries=n_e, entries_won=w_e, live=None, market=market, label=label))
     y5, n5 = v5_records(nofade, v5y)
-    for lane, (a, n_e, w_e), label, anchor in ((YES5_ID, y5, "Win margin · YES split v5 (paper)", "wm-yes-v5-row"),
-                                              (NO5_ID, n5, "Win margin · NO fade v5 (paper)", "wm-no-v5-row")):
+    for lane, (a, n_e, w_e), label, anchor in ((YES5_ID, y5, "NBA margin YES · Nov 11 rules (paper)", "wm-yes-v5-row"),
+                                              (NO5_ID, n5, "NBA margin NO · Nov 11 rules (paper)", "wm-no-v5-row")):
         out.append(dict(name=lane, sport="nba_wm", meta=dict(label=label, kind="Rule"), a=a, prod=False, open=0, since=V5.SINCE,
                         v=B.verdict(a) if a.get("z_known") or not a["n"] else "early", anchor=anchor,
                         entries=n_e, entries_won=w_e, live=None, market="Win margin · YES" if lane == YES5_ID else "Win margin · NO", label=label))
@@ -246,12 +246,12 @@ def rows(chaos, nofade, v3, live, v4=None, v4p=None, v3p=None, v5y=None):
     na, nn, nw = no_record(nofade, v3, v4p)
     yes_lane, no_lane = {"v4": (P.YES4_LANE, P.NO4_LANE), "v3": (P.YES3_LANE, P.NO3_LANE), "v2": (P.YES_LANE, P.NO_LANE)}[cur]
     yes_pair, no_pair = f"{yes_lane}|{P.SPORT}", f"{no_lane}|{P.SPORT}"
-    tag = " (v4)" if cur == "v4" else ""
+    rules_on = "Nov 8" if cur == "v4" else "Nov 3"      # 2026-11-28: a lane is named by the date its rules started, the same on every page
     import sandbox_build as B
     out = []
     for lane, a, n_e, w_e, pair, label, market in (
-            (YES_ID, ya, yn, yw, yes_pair, "Win margin · YES split" + tag, "Win margin · YES"),
-            (NO_ID, na, nn, nw, no_pair, "Win margin · NO fade" + tag, "Win margin · NO")):
+            (YES_ID, ya, yn, yw, yes_pair, f"NBA margin YES · {rules_on} rules", "Win margin · YES"),
+            (NO_ID, na, nn, nw, no_pair, f"NBA margin NO · {rules_on} rules", "Win margin · NO")):
         out.append(dict(name=lane, sport="nba_wm", meta=dict(label=label, kind="Rule"), a=a, prod=not P.ENDED_ON, pair=None if P.ENDED_ON else pair, open=0,
                         # z by night needs 3 nights (chaos_replay.MIN_NIGHTS_Z): until then the record cannot be read either way.
                         since=since4 or since, v=B.verdict(a) if a.get("z_known") or not a["n"] else "early", anchor=("wm-yes" if lane == YES_ID else "wm-no"),
