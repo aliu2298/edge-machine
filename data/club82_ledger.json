@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-11-29",
- "last_run": "2026-11-29T19:30:29.142997+00:00",
+ "last_run": "2026-11-29T20:00:29.033607+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -5199,16 +5199,19 @@
      "logged": "2026-11-29T16:45:30.414562+00:00",
      "match": "Celta Vigo v Villarreal",
      "opponent": "Villarreal",
+     "payout": 0.0,
      "price": 0.42,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "11/18",
       "home": "2/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T20:00:29.033607+00:00",
      "side": "yes",
      "start": "2026-11-29T17:30Z",
-     "status": "open",
+     "status": "lost",
      "team": "Celta Vigo",
      "team_side": "home",
      "ticker": "KXLALIGATEAMTOTAL-26NOV29RCCVIL-RCC2"
@@ -5225,16 +5228,19 @@
      "logged": "2026-11-29T16:45:30.414562+00:00",
      "match": "Celta Vigo v Villarreal",
      "opponent": "Celta Vigo",
+     "payout": 1.0,
      "price": 0.39,
+     "profit": 145.91,
      "qualifying": false,
      "rates": {
       "away": "11/18",
       "home": "2/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T20:00:29.033607+00:00",
      "side": "yes",
      "start": "2026-11-29T17:30Z",
-     "status": "open",
+     "status": "won",
      "team": "Villarreal",
      "team_side": "away",
      "ticker": "KXLALIGATEAMTOTAL-26NOV29RCCVIL-VIL2"
@@ -5841,7 +5847,9 @@
      "logged": "2026-11-29T16:45:30.414562+00:00",
      "match": "Celta Vigo v Villarreal",
      "matches": "club82_u35_blind:KXLALIGATOTAL-26NOV29RCCVIL",
+     "payout": 1.0,
      "price": 0.7,
+     "profit": 39.92,
      "qualifying_teams": [
       "Celta Vigo"
      ],
@@ -5850,9 +5858,10 @@
       "home": "12/13"
      },
      "rule": "club82_u35",
+     "settled": "2026-11-29T20:00:29.033607+00:00",
      "side": "no",
      "start": "2026-11-29T17:30Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLALIGATOTAL-26NOV29RCCVIL-4"
     },
     {
@@ -7405,16 +7414,19 @@
      "line": 3.5,
      "logged": "2026-11-29T16:45:30.414562+00:00",
      "match": "Celta Vigo v Villarreal",
+     "payout": 1.0,
      "price": 0.7,
+     "profit": 39.92,
      "qualifying": true,
      "rates": {
       "away": "8/18",
       "home": "12/13"
      },
      "rule": "club82_u35_blind",
+     "settled": "2026-11-29T20:00:29.033607+00:00",
      "side": "no",
      "start": "2026-11-29T17:30Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLALIGATOTAL-26NOV29RCCVIL-4"
     },
     {
@@ -8108,7 +8120,9 @@
      "line": 3.5,
      "logged": "2026-11-29T16:45:30.414562+00:00",
      "match": "Celta Vigo v Villarreal",
+     "payout": 1.0,
      "price": 0.7,
+     "profit": 39.92,
      "qualifying_teams": [
       "Celta Vigo"
      ],
@@ -8116,9 +8130,10 @@
      "rated_team": "Celta Vigo",
      "rule": "club82_v2_u35_cushion",
      "rung": 3.5,
+     "settled": "2026-11-29T20:00:29.033607+00:00",
      "side": "no",
      "start": "2026-11-29T17:30Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLALIGATOTAL-26NOV29RCCVIL-4",
      "v1_line": 3.5,
      "value": 0.2084
@@ -8511,7 +8526,9 @@
      "line": 3.5,
      "logged": "2026-11-29T16:45:30.414562+00:00",
      "match": "Celta Vigo v Villarreal",
+     "payout": 1.0,
      "price": 0.7,
+     "profit": 39.92,
      "qualifying_teams": [
       "Celta Vigo"
      ],
@@ -8519,9 +8536,10 @@
      "rated_team": "Celta Vigo",
      "rule": "club82_v2_u35_value",
      "rung": 3.5,
+     "settled": "2026-11-29T20:00:29.033607+00:00",
      "side": "no",
      "start": "2026-11-29T17:30Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLALIGATOTAL-26NOV29RCCVIL-4",
      "v1_line": 3.5,
      "value": 0.2084
@@ -8559,11 +8577,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-11-27T20:00:30.109794+00:00",
-   "due": 0,
-   "new": 0
-  },
   {
    "at": "2026-11-27T21:00:29.349476+00:00",
    "due": 0,
@@ -8813,10 +8826,14 @@
    "at": "2026-11-29T19:30:29.142997+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-11-29T20:00:29.033607+00:00",
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
-  "2026-11-29T19:45Z",
   "2026-11-29T20:00Z",
   "2026-11-30T17:30Z",
   "2026-11-30T19:45Z",
