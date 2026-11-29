@@ -66,9 +66,9 @@
    },
    {
     "median": 0.5,
-    "n": 10,
+    "n": 11,
     "name": "Bayer Leverkusen",
-    "rate": 0.9,
+    "rate": 0.9091,
     "safe": 1.5
    },
    {
@@ -80,9 +80,9 @@
    },
    {
     "median": 0.5,
-    "n": 15,
+    "n": 16,
     "name": "Borussia Dortmund",
-    "rate": 0.6,
+    "rate": 0.5625,
     "safe": 0.5
    },
    {
@@ -1104,9 +1104,9 @@
    },
    {
     "median": 0.5,
-    "n": 15,
+    "n": 16,
     "name": "Borussia Dortmund",
-    "rate": 0.7333,
+    "rate": 0.75,
     "safe": 4.5
    },
    {
@@ -1377,10 +1377,10 @@
    },
    {
     "median": -0.5,
-    "n": 10,
+    "n": 11,
     "name": "Bayer Leverkusen",
-    "rate": 0.4,
-    "safe": 6.5
+    "rate": 0.4545,
+    "safe": 5.5
    },
    {
     "median": -0.5,
@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-11-29",
- "last_run": "2026-11-29T20:00:29.033607+00:00",
+ "last_run": "2026-11-29T21:00:32.544034+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -1803,7 +1803,9 @@
      "match": "Borussia Dortmund v Bayer Leverkusen",
      "matches": "club82_tt15_blind:KXBUNDESLIGATEAMTOTAL-26NOV29BVBLEV:away",
      "opponent": "Borussia Dortmund",
+     "payout": 1.0,
      "price": 0.46,
+     "profit": 109.47,
      "qualifying_teams": [
       "Bayer Leverkusen"
      ],
@@ -1812,9 +1814,10 @@
       "home": "9/15"
      },
      "rule": "club82_tt15",
+     "settled": "2026-11-29T21:00:32.544034+00:00",
      "side": "yes",
      "start": "2026-11-29T18:30Z",
-     "status": "open",
+     "status": "won",
      "team": "Bayer Leverkusen",
      "team_side": "away",
      "ticker": "KXBUNDESLIGATEAMTOTAL-26NOV29BVBLEV-LEV2"
@@ -5257,16 +5260,19 @@
      "logged": "2026-11-29T17:45:27.017216+00:00",
      "match": "Borussia Dortmund v Bayer Leverkusen",
      "opponent": "Bayer Leverkusen",
+     "payout": 0.0,
      "price": 0.59,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "9/10",
       "home": "9/15"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T21:00:32.544034+00:00",
      "side": "yes",
      "start": "2026-11-29T18:30Z",
-     "status": "open",
+     "status": "lost",
      "team": "Borussia Dortmund",
      "team_side": "home",
      "ticker": "KXBUNDESLIGATEAMTOTAL-26NOV29BVBLEV-BVB2"
@@ -5283,16 +5289,19 @@
      "logged": "2026-11-29T17:45:27.017216+00:00",
      "match": "Borussia Dortmund v Bayer Leverkusen",
      "opponent": "Borussia Dortmund",
+     "payout": 1.0,
      "price": 0.46,
+     "profit": 109.47,
      "qualifying": true,
      "rates": {
       "away": "9/10",
       "home": "9/15"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T21:00:32.544034+00:00",
      "side": "yes",
      "start": "2026-11-29T18:30Z",
-     "status": "open",
+     "status": "won",
      "team": "Bayer Leverkusen",
      "team_side": "away",
      "ticker": "KXBUNDESLIGATEAMTOTAL-26NOV29BVBLEV-LEV2"
@@ -7440,16 +7449,19 @@
      "line": 3.5,
      "logged": "2026-11-29T17:45:27.017216+00:00",
      "match": "Borussia Dortmund v Bayer Leverkusen",
+     "payout": 1.0,
      "price": 0.54,
+     "profit": 79.41,
      "qualifying": false,
      "rates": {
       "away": "4/10",
       "home": "11/15"
      },
      "rule": "club82_u35_blind",
+     "settled": "2026-11-29T21:00:32.544034+00:00",
      "side": "no",
      "start": "2026-11-29T18:30Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXBUNDESLIGATOTAL-26NOV29BVBLEV-4"
     },
     {
@@ -7641,7 +7653,9 @@
      "logged": "2026-11-29T17:45:27.017216+00:00",
      "match": "Borussia Dortmund v Bayer Leverkusen",
      "opponent": "Borussia Dortmund",
+     "payout": 1.0,
      "price": 0.46,
+     "profit": 109.47,
      "qualifying_teams": [
       "Bayer Leverkusen"
      ],
@@ -7649,9 +7663,10 @@
      "rated_team": "Bayer Leverkusen",
      "rule": "club82_v2_tt15_cushion",
      "rung": 1.5,
+     "settled": "2026-11-29T21:00:32.544034+00:00",
      "side": "yes",
      "start": "2026-11-29T18:30Z",
-     "status": "open",
+     "status": "won",
      "team": "Bayer Leverkusen",
      "team_side": "away",
      "ticker": "KXBUNDESLIGATEAMTOTAL-26NOV29BVBLEV-LEV2",
@@ -7744,7 +7759,9 @@
      "logged": "2026-11-29T17:45:27.017216+00:00",
      "match": "Borussia Dortmund v Bayer Leverkusen",
      "opponent": "Borussia Dortmund",
+     "payout": 1.0,
      "price": 0.46,
+     "profit": 109.47,
      "qualifying_teams": [
       "Bayer Leverkusen"
      ],
@@ -7752,9 +7769,10 @@
      "rated_team": "Bayer Leverkusen",
      "rule": "club82_v2_tt15_value",
      "rung": 1.5,
+     "settled": "2026-11-29T21:00:32.544034+00:00",
      "side": "yes",
      "start": "2026-11-29T18:30Z",
-     "status": "open",
+     "status": "won",
      "team": "Bayer Leverkusen",
      "team_side": "away",
      "ticker": "KXBUNDESLIGATEAMTOTAL-26NOV29BVBLEV-LEV2",
@@ -8578,11 +8596,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-27T21:00:29.349476+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-11-27T22:00:29.580961+00:00",
    "due": 0,
    "new": 0
@@ -8831,10 +8844,14 @@
    "at": "2026-11-29T20:00:29.033607+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-11-29T21:00:32.544034+00:00",
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
-  "2026-11-29T20:00Z",
   "2026-11-30T17:30Z",
   "2026-11-30T19:45Z",
   "2026-11-30T20:00Z"
@@ -9555,19 +9572,19 @@
     "since": null
    },
    {
-    "hits": 9,
-    "n": 10,
+    "hits": 10,
+    "n": 11,
     "name": "Bayer Leverkusen",
     "qualifies": true,
-    "rate": 0.9,
+    "rate": 0.9090909090909091,
     "since": "2026-10-31"
    },
    {
     "hits": 9,
-    "n": 15,
+    "n": 16,
     "name": "Borussia Dortmund",
     "qualifies": false,
-    "rate": 0.6,
+    "rate": 0.5625,
     "since": null
    },
    {
@@ -10445,19 +10462,19 @@
     "since": null
    },
    {
-    "hits": 4,
-    "n": 10,
+    "hits": 5,
+    "n": 11,
     "name": "Bayer Leverkusen",
     "qualifies": false,
-    "rate": 0.4,
+    "rate": 0.45454545454545453,
     "since": null
    },
    {
-    "hits": 11,
-    "n": 15,
+    "hits": 12,
+    "n": 16,
     "name": "Borussia Dortmund",
     "qualifies": false,
-    "rate": 0.7333333333333333,
+    "rate": 0.75,
     "since": null
    },
    {
