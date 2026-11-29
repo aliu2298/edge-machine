@@ -199,9 +199,9 @@
    },
    {
     "median": 0.5,
-    "n": 15,
+    "n": 16,
     "name": "RB Leipzig",
-    "rate": 0.6,
+    "rate": 0.625,
     "safe": 0.5
    },
    {
@@ -220,9 +220,9 @@
    },
    {
     "median": 0.5,
-    "n": 10,
+    "n": 11,
     "name": "SC Freiburg",
-    "rate": 0.6,
+    "rate": 0.6364,
     "safe": 0.5
    },
    {
@@ -1258,10 +1258,10 @@
    },
    {
     "median": 0.5,
-    "n": 10,
+    "n": 11,
     "name": "SC Freiburg",
-    "rate": 0.6,
-    "safe": 5.5
+    "rate": 0.5455,
+    "safe": 4.5
    },
    {
     "median": 0.5,
@@ -1544,24 +1544,24 @@
     "safe": 5.5
    },
    {
+    "median": -1.0,
+    "n": 16,
+    "name": "RB Leipzig",
+    "rate": 0.25,
+    "safe": 6.5
+   },
+   {
     "median": -1.5,
     "n": 18,
     "name": "Barcelona",
     "rate": 0.2778,
     "safe": 7.5
-   },
-   {
-    "median": -1.5,
-    "n": 15,
-    "name": "RB Leipzig",
-    "rate": 0.2667,
-    "safe": 6.5
    }
   ]
  },
  "error": null,
  "games_through": "2026-11-29",
- "last_run": "2026-11-29T16:15:28.080570+00:00",
+ "last_run": "2026-11-29T16:45:30.414562+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -4816,16 +4816,19 @@
      "logged": "2026-11-29T13:45:29.724698+00:00",
      "match": "SC Freiburg v RB Leipzig",
      "opponent": "RB Leipzig",
+     "payout": 1.0,
      "price": 0.48,
+     "profit": 101.02,
      "qualifying": false,
      "rates": {
       "away": "9/15",
       "home": "6/10"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T16:45:30.414562+00:00",
      "side": "yes",
      "start": "2026-11-29T14:30Z",
-     "status": "open",
+     "status": "won",
      "team": "SC Freiburg",
      "team_side": "home",
      "ticker": "KXBUNDESLIGATEAMTOTAL-26NOV29SCFRBL-SCF2"
@@ -4842,16 +4845,19 @@
      "logged": "2026-11-29T13:45:29.724698+00:00",
      "match": "SC Freiburg v RB Leipzig",
      "opponent": "SC Freiburg",
+     "payout": 1.0,
      "price": 0.51,
+     "profit": 89.58,
      "qualifying": false,
      "rates": {
       "away": "9/15",
       "home": "6/10"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T16:45:30.414562+00:00",
      "side": "yes",
      "start": "2026-11-29T14:30Z",
-     "status": "open",
+     "status": "won",
      "team": "RB Leipzig",
      "team_side": "away",
      "ticker": "KXBUNDESLIGATEAMTOTAL-26NOV29SCFRBL-RBL2"
@@ -5115,6 +5121,58 @@
      "team": "Monza",
      "team_side": "away",
      "ticker": "KXSERIEATEAMTOTAL-26NOV29ROMMON-MON2"
+    },
+    {
+     "ask": 0.42,
+     "bid": 0.4,
+     "event": "KXLALIGATEAMTOTAL-26NOV29RCCVIL",
+     "id": "club82_tt15_blind:KXLALIGATEAMTOTAL-26NOV29RCCVIL:home",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "La Liga",
+     "line": 1.5,
+     "logged": "2026-11-29T16:45:30.414562+00:00",
+     "match": "Celta Vigo v Villarreal",
+     "opponent": "Villarreal",
+     "price": 0.42,
+     "qualifying": false,
+     "rates": {
+      "away": "11/18",
+      "home": "2/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-11-29T17:30Z",
+     "status": "open",
+     "team": "Celta Vigo",
+     "team_side": "home",
+     "ticker": "KXLALIGATEAMTOTAL-26NOV29RCCVIL-RCC2"
+    },
+    {
+     "ask": 0.39,
+     "bid": 0.38,
+     "event": "KXLALIGATEAMTOTAL-26NOV29RCCVIL",
+     "id": "club82_tt15_blind:KXLALIGATEAMTOTAL-26NOV29RCCVIL:away",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "La Liga",
+     "line": 1.5,
+     "logged": "2026-11-29T16:45:30.414562+00:00",
+     "match": "Celta Vigo v Villarreal",
+     "opponent": "Celta Vigo",
+     "price": 0.39,
+     "qualifying": false,
+     "rates": {
+      "away": "11/18",
+      "home": "2/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-11-29T17:30Z",
+     "status": "open",
+     "team": "Villarreal",
+     "team_side": "away",
+     "ticker": "KXLALIGATEAMTOTAL-26NOV29RCCVIL-VIL2"
     }
    ]
   },
@@ -5494,6 +5552,32 @@
      "start": "2026-11-29T16:30Z",
      "status": "open",
      "ticker": "KXEPLTOTAL-26NOV29ARSMCI-4"
+    },
+    {
+     "ask": 0.31,
+     "bid": 0.3,
+     "event": "KXLALIGATOTAL-26NOV29RCCVIL",
+     "id": "club82_u35:KXLALIGATOTAL-26NOV29RCCVIL",
+     "kind": "u35",
+     "lead_min": 44.5,
+     "league": "La Liga",
+     "line": 3.5,
+     "logged": "2026-11-29T16:45:30.414562+00:00",
+     "match": "Celta Vigo v Villarreal",
+     "matches": "club82_u35_blind:KXLALIGATOTAL-26NOV29RCCVIL",
+     "price": 0.7,
+     "qualifying_teams": [
+      "Celta Vigo"
+     ],
+     "rates": {
+      "away": "8/18",
+      "home": "12/13"
+     },
+     "rule": "club82_u35",
+     "side": "no",
+     "start": "2026-11-29T17:30Z",
+     "status": "open",
+     "ticker": "KXLALIGATOTAL-26NOV29RCCVIL-4"
     }
    ]
   },
@@ -6862,16 +6946,19 @@
      "line": 3.5,
      "logged": "2026-11-29T13:45:29.724698+00:00",
      "match": "SC Freiburg v RB Leipzig",
+     "payout": 0.0,
      "price": 0.59,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "4/15",
       "home": "6/10"
      },
      "rule": "club82_u35_blind",
+     "settled": "2026-11-29T16:45:30.414562+00:00",
      "side": "no",
      "start": "2026-11-29T14:30Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXBUNDESLIGATOTAL-26NOV29SCFRBL-4"
     },
     {
@@ -6988,6 +7075,29 @@
      "start": "2026-11-29T17:00Z",
      "status": "open",
      "ticker": "KXSERIEATOTAL-26NOV29ROMMON-4"
+    },
+    {
+     "ask": 0.31,
+     "bid": 0.3,
+     "event": "KXLALIGATOTAL-26NOV29RCCVIL",
+     "id": "club82_u35_blind:KXLALIGATOTAL-26NOV29RCCVIL",
+     "kind": "u35",
+     "lead_min": 44.5,
+     "league": "La Liga",
+     "line": 3.5,
+     "logged": "2026-11-29T16:45:30.414562+00:00",
+     "match": "Celta Vigo v Villarreal",
+     "price": 0.7,
+     "qualifying": true,
+     "rates": {
+      "away": "8/18",
+      "home": "12/13"
+     },
+     "rule": "club82_u35_blind",
+     "side": "no",
+     "start": "2026-11-29T17:30Z",
+     "status": "open",
+     "ticker": "KXLALIGATOTAL-26NOV29RCCVIL-4"
     }
    ]
   },
@@ -7497,6 +7607,34 @@
      "ticker": "KXEPLTOTAL-26NOV29ARSMCI-4",
      "v1_line": 3.5,
      "value": 0.1992
+    },
+    {
+     "ask": 0.31,
+     "bid": 0.3,
+     "event": "KXLALIGATOTAL-26NOV29RCCVIL",
+     "games": 13,
+     "id": "club82_v2_u35_cushion:KXLALIGATOTAL-26NOV29RCCVIL-4",
+     "kind": "u35",
+     "kind_v2": "cushion",
+     "lead_min": 44.5,
+     "league": "La Liga",
+     "line": 3.5,
+     "logged": "2026-11-29T16:45:30.414562+00:00",
+     "match": "Celta Vigo v Villarreal",
+     "price": 0.7,
+     "qualifying_teams": [
+      "Celta Vigo"
+     ],
+     "rate": 0.9231,
+     "rated_team": "Celta Vigo",
+     "rule": "club82_v2_u35_cushion",
+     "rung": 3.5,
+     "side": "no",
+     "start": "2026-11-29T17:30Z",
+     "status": "open",
+     "ticker": "KXLALIGATOTAL-26NOV29RCCVIL-4",
+     "v1_line": 3.5,
+     "value": 0.2084
     }
    ]
   },
@@ -7840,16 +7978,39 @@
      "ticker": "KXEPLTOTAL-26NOV29ARSMCI-4",
      "v1_line": 3.5,
      "value": 0.1992
+    },
+    {
+     "ask": 0.31,
+     "bid": 0.3,
+     "event": "KXLALIGATOTAL-26NOV29RCCVIL",
+     "games": 13,
+     "id": "club82_v2_u35_value:KXLALIGATOTAL-26NOV29RCCVIL-4",
+     "kind": "u35",
+     "kind_v2": "value",
+     "lead_min": 44.5,
+     "league": "La Liga",
+     "line": 3.5,
+     "logged": "2026-11-29T16:45:30.414562+00:00",
+     "match": "Celta Vigo v Villarreal",
+     "price": 0.7,
+     "qualifying_teams": [
+      "Celta Vigo"
+     ],
+     "rate": 0.9231,
+     "rated_team": "Celta Vigo",
+     "rule": "club82_v2_u35_value",
+     "rung": 3.5,
+     "side": "no",
+     "start": "2026-11-29T17:30Z",
+     "status": "open",
+     "ticker": "KXLALIGATOTAL-26NOV29RCCVIL-4",
+     "v1_line": 3.5,
+     "value": 0.2084
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-11-26T22:23:57.535555+00:00",
-   "due": 0,
-   "new": 0
-  },
   {
    "at": "2026-11-27T05:05:59.582627+00:00",
    "due": 0,
@@ -8099,17 +8260,21 @@
    "at": "2026-11-29T16:15:28.080570+00:00",
    "due": 1,
    "new": 6
+  },
+  {
+   "at": "2026-11-29T16:45:30.414562+00:00",
+   "due": 1,
+   "new": 6
   }
  ],
  "schedule": [
-  "2026-11-29T16:15Z",
-  "2026-11-29T16:30Z",
   "2026-11-29T17:00Z",
   "2026-11-29T17:30Z",
   "2026-11-29T18:30Z",
   "2026-11-29T19:45Z",
   "2026-11-29T20:00Z",
-  "2026-11-30T17:30Z"
+  "2026-11-30T17:30Z",
+  "2026-11-30T19:45Z"
  ],
  "skips": {},
  "tracker": {
@@ -8803,11 +8968,11 @@
     "since": null
    },
    {
-    "hits": 9,
-    "n": 15,
+    "hits": 10,
+    "n": 16,
     "name": "RB Leipzig",
     "qualifies": false,
-    "rate": 0.6,
+    "rate": 0.625,
     "since": null
    },
    {
@@ -8851,11 +9016,11 @@
     "since": null
    },
    {
-    "hits": 6,
-    "n": 10,
+    "hits": 7,
+    "n": 11,
     "name": "SC Freiburg",
     "qualifies": false,
-    "rate": 0.6,
+    "rate": 0.6363636363636364,
     "since": null
    },
    {
@@ -9694,10 +9859,10 @@
    },
    {
     "hits": 4,
-    "n": 15,
+    "n": 16,
     "name": "RB Leipzig",
     "qualifies": false,
-    "rate": 0.26666666666666666,
+    "rate": 0.25,
     "since": null
    },
    {
@@ -9742,10 +9907,10 @@
    },
    {
     "hits": 6,
-    "n": 10,
+    "n": 11,
     "name": "SC Freiburg",
     "qualifies": false,
-    "rate": 0.6,
+    "rate": 0.5454545454545454,
     "since": null
    },
    {
