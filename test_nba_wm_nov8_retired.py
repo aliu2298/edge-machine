@@ -38,6 +38,7 @@ for anchor, name in (("wm-yes", "NBA margin YES · Nov 8 rules"), ("wm-no", "NBA
     m = re.search(rf'<details class="sp-rule[^"]*" id="{anchor}".*?</summary>', ret, re.S)
     check(f"{name}: in the Retired block, not in Rules, with its record", (f'id="{anchor}"' in rules, bool(m) and name in m.group(0),
           bool(m) and bool(re.search(r'data-l="Record">\d+–\d+', m.group(0)))), (False, True, True))
+check("the YES live record is labelled won–flat–lost (22 flat exits within 2%)", "YES 147–22–192 (won–flat–lost) +3.4%" in P.RETIRE_REASON, True)
 check("the dated reason shows on both", ret.count("Retired 2026-11-29: the in-game price spike") >= 2 and P.RETIRE_REASON.startswith("Retired 2026-11-29: "), True)
 check("the lanes that read other replays keep running", all(f'id="{a}"' in rules for a in ("wm-yes-610-row", "wm-no85-1h-row")), True)
 check("no name in the copy", bool(re.search(r"\bOlu\b", re.sub(r"<!--.*?-->", "", h))), False)
