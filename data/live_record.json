@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T12:07Z",
+ "generated": "2026-11-29T13:07Z",
  "lane_note": "own-state lanes: each entry as a trade after fees (the lane's own fill, the sells it logged, the unsold remainder at the market's settled result); a bet is flat when exited at cost (within +-2% before or after fees), won above +2% after fees, else lost. Entries with a tip before 2026-11-06 18:07Z are reconstructed from the exchange order list; later ones use the sell fills the follower logged",
  "lanes": {
   "arg_dip": [
@@ -7002,7 +7002,9 @@
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24SCAABD-SCA": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24SMIBAR-SMI": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24URSCHE-CHE": "outside the price band",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV25ZANSTO-ZAN": "outside the price band"
+    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV25ZANSTO-ZAN": "outside the price band",
+    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV29JONTAR-JON": "price above the cap",
+    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV29RAQWHI-RAQ": "price above the cap"
    }
   },
   "crypto_fav_band_below|crypto_fav": {
@@ -7438,9 +7440,9 @@
     {
      "id": "econ_nc_yes:KXDIESELD-26NOV29-T5.655",
      "ko": "2026-11-29T04:59",
-     "r": null,
+     "r": 0.0387,
      "side": "yes",
-     "st": "open",
+     "st": "won",
      "w": 1.0
     }
    ],
@@ -7729,6 +7731,14 @@
      "side": "no",
      "st": "open",
      "w": 10.07
+    },
+    {
+     "id": "sr_a6:KXEPLTOTAL-26NOV29FULBOU-3",
+     "ko": "2026-11-29T14:05",
+     "r": null,
+     "side": "no",
+     "st": "open",
+     "w": 10.42
     }
    ],
    "refused": {}
