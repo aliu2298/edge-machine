@@ -1,20 +1,20 @@
 {
  "coverage": {
   "boxing": {
-   "kalshi_venue": 2,
+   "kalshi_venue": 0,
    "polymarket_us": 3,
    "polymarket_us_listed": 3,
-   "polymarket_us_priced": 1
+   "polymarket_us_priced": 3
   },
   "commodities": {
    "cmd_market": {
-    "offered": 400,
-    "picked": 400
+    "offered": 395,
+    "picked": 395
    },
-   "kalshi_venue": 400
+   "kalshi_venue": 395
   },
   "commodities_fav": {
-   "kalshi_venue": 240
+   "kalshi_venue": 180
   },
   "cricket": {
    "kalshi_venue": 4,
@@ -36,7 +36,7 @@
    "kalshi_venue": 30
   },
   "finance": {
-   "kalshi_venue": 30
+   "kalshi_venue": 45
   },
   "mma": {
    "kalshi_venue": 0,
@@ -45,23 +45,23 @@
    "polymarket_us_priced": 0
   },
   "nfl": {
-   "kalshi_venue": 0,
+   "kalshi_venue": 1,
    "polymarket_us": 11,
    "polymarket_us_listed": 11,
    "polymarket_us_priced": 11
   },
   "nhl_pl": {
-   "kalshi_venue": 17
+   "kalshi_venue": 11
   },
   "nhl_rest": {
-   "kalshi_venue": 27
+   "kalshi_venue": 21
   },
   "soccer": {
    "ere_draw_home": {
     "offered": 5,
     "picked": 1
    },
-   "kalshi_venue": 185,
+   "kalshi_venue": 189,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -108,18 +108,18 @@
   },
   "soccer_ftts": {
    "ftts_lineup_lag": {
-    "offered": 50,
+    "offered": 46,
     "picked": 0
    },
    "ftts_market": {
-    "offered": 50,
-    "picked": 50
+    "offered": 46,
+    "picked": 46
    },
    "ftts_no_70_80": {
-    "offered": 50,
-    "picked": 1
+    "offered": 46,
+    "picked": 0
    },
-   "kalshi_venue": 50
+   "kalshi_venue": 46
   },
   "soccer_o05": {
    "kalshi_venue": 0,
@@ -201,7 +201,7 @@
    "kalshi_venue": 110,
    "mls_fade_home": {
     "offered": 4,
-    "picked": 1
+    "picked": 0
    }
   },
   "soccer_p05_cup": {
@@ -320,61 +320,61 @@
    }
   },
   "tennis": {
-   "kalshi_venue": 35,
+   "kalshi_venue": 38,
    "polymarket_us": 40,
-   "polymarket_us_listed": 454,
-   "polymarket_us_priced": 182
+   "polymarket_us_listed": 456,
+   "polymarket_us_priced": 196
   },
   "tennis_combo": {
    "combo": 0,
    "legs": 0
   },
   "tennis_pmcombo": {
-   "combo": 1,
-   "legs": 2
+   "combo": 0,
+   "legs": 1
   }
  },
  "feed_status": {},
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-11-28T23:50:24+00:00",
-   "commodities": "2026-11-28T23:50:24+00:00",
-   "commodities_fav": "2026-11-28T23:50:24+00:00",
-   "cricket": "2026-11-28T23:50:24+00:00",
-   "crypto": "2026-11-28T23:50:24+00:00",
-   "crypto_fav": "2026-11-28T23:50:24+00:00",
-   "economics": "2026-11-28T23:50:24+00:00",
-   "finance": "2026-11-28T23:50:24+00:00",
+   "boxing": "2026-11-29T00:03:55+00:00",
+   "commodities": "2026-11-29T00:03:55+00:00",
+   "commodities_fav": "2026-11-29T00:03:55+00:00",
+   "cricket": "2026-11-29T00:03:55+00:00",
+   "crypto": "2026-11-29T00:03:55+00:00",
+   "crypto_fav": "2026-11-29T00:03:55+00:00",
+   "economics": "2026-11-29T00:03:55+00:00",
+   "finance": "2026-11-29T00:03:55+00:00",
    "mma": "2026-11-21T20:10:14+00:00",
-   "nfl": "2026-11-28T23:50:24+00:00",
-   "nhl_pl": "2026-11-28T23:50:24+00:00",
-   "nhl_rest": "2026-11-28T23:50:24+00:00",
-   "soccer": "2026-11-28T23:50:24+00:00",
-   "soccer_btts": "2026-11-28T23:50:24+00:00",
-   "soccer_btts_cup": "2026-11-28T23:50:24+00:00",
+   "nfl": "2026-11-29T00:03:55+00:00",
+   "nhl_pl": "2026-11-29T00:03:55+00:00",
+   "nhl_rest": "2026-11-29T00:03:55+00:00",
+   "soccer": "2026-11-29T00:03:55+00:00",
+   "soccer_btts": "2026-11-29T00:03:55+00:00",
+   "soccer_btts_cup": "2026-11-29T00:03:55+00:00",
    "soccer_btts_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_corners": "2026-11-28T23:50:24+00:00",
-   "soccer_ftts": "2026-11-28T23:50:24+00:00",
-   "soccer_o15": "2026-11-28T23:50:24+00:00",
-   "soccer_o15_cup": "2026-11-28T23:50:24+00:00",
+   "soccer_corners": "2026-11-29T00:03:55+00:00",
+   "soccer_ftts": "2026-11-29T00:03:55+00:00",
+   "soccer_o15": "2026-11-29T00:03:55+00:00",
+   "soccer_o15_cup": "2026-11-29T00:03:55+00:00",
    "soccer_o15_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_o25": "2026-11-28T23:50:24+00:00",
-   "soccer_o25_cup": "2026-11-28T23:50:24+00:00",
+   "soccer_o25": "2026-11-29T00:03:55+00:00",
+   "soccer_o25_cup": "2026-11-29T00:03:55+00:00",
    "soccer_o25_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_p05": "2026-11-28T23:50:24+00:00",
-   "soccer_p05_cup": "2026-11-28T23:50:24+00:00",
+   "soccer_p05": "2026-11-29T00:03:55+00:00",
+   "soccer_p05_cup": "2026-11-29T00:03:55+00:00",
    "soccer_p05_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_team1": "2026-11-28T23:50:24+00:00",
+   "soccer_team1": "2026-11-29T00:03:55+00:00",
    "soccer_team1_cup": "2026-11-26T19:54:07+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-11-28T23:50:24+00:00",
+   "soccer_team2": "2026-11-29T00:03:55+00:00",
    "soccer_team2_cup": "2026-11-26T19:54:07+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-11-28T23:50:24+00:00",
-   "soccer_u35_cup": "2026-11-28T23:50:24+00:00",
+   "soccer_u35": "2026-11-29T00:03:55+00:00",
+   "soccer_u35_cup": "2026-11-29T00:03:55+00:00",
    "soccer_u35_intl": "2026-11-17T23:27:07+00:00",
-   "tennis": "2026-11-28T23:50:24+00:00",
+   "tennis": "2026-11-29T00:03:55+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -732,7 +732,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-11-28T23:50:24+00:00",
+   "at": "2026-11-29T00:03:55+00:00",
    "remaining": 175,
    "used": 325
   },
@@ -753,7 +753,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 3229,
+  "runs": 3230,
   "tennis_shortlist": {
    "audit": [
     {
@@ -765,7 +765,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-11-28T23:50:32+00:00"
+  "updated": "2026-11-29T00:04:03+00:00"
  },
  "quotes": [
   {
@@ -168494,44 +168494,6 @@
   },
   {
    "bet": true,
-   "close_at": "2026-10-14T21:56:48+00:00",
-   "close_price": 0.53,
-   "date": "2026-10-14",
-   "edge": null,
-   "espn_away": "Montevideo City Torque",
-   "espn_home": "Atl\u00e9tico-MG",
-   "id": "o25_congestion:KXCONMEBOLSUDTOTAL-26OCT14ATLTOR-3",
-   "label": "Atl\u00e9tico-MG v Montevideo City Torque: over 2.5 goals",
-   "league": "Copa Sudamericana",
-   "liquidity": null,
-   "logged": "2026-10-12T00:05:47+00:00",
-   "market_id": "KXCONMEBOLSUDTOTAL-26OCT14ATLTOR-3",
-   "pick": "b",
-   "pnl": -100.0,
-   "price": 0.54,
-   "price_a": 0.5,
-   "price_b": 0.54,
-   "price_draw": null,
-   "prob_a": null,
-   "result": "a",
-   "settled": "2026-10-15T00:03:12+00:00",
-   "side_a": "Yes",
-   "side_b": "No",
-   "source": "o25_congestion",
-   "sport": "soccer_o25_cup",
-   "spread": null,
-   "stake": 100.0,
-   "start": "2026-10-14T22:00:00+00:00",
-   "start_source": "espn",
-   "status": "lost",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://kalshi.com/markets/kxconmebolsudtotal",
-   "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
-   "bet": true,
    "close_at": "2026-10-15T02:27:28+00:00",
    "close_price": 0.3,
    "date": "2026-10-15",
@@ -168565,44 +168527,6 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://kalshi.com/markets/kxmlsbtts",
-   "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
-   "bet": true,
-   "close_at": "2026-10-14T21:56:48+00:00",
-   "close_price": 0.73,
-   "date": "2026-10-14",
-   "edge": null,
-   "espn_away": "Montevideo City Torque",
-   "espn_home": "Atl\u00e9tico-MG",
-   "id": "o15_ranked:KXCONMEBOLSUDTOTAL-26OCT14ATLTOR-2",
-   "label": "Atl\u00e9tico-MG v Montevideo City Torque: over 1.5 goals",
-   "league": "Copa Sudamericana",
-   "liquidity": null,
-   "logged": "2026-10-12T02:21:52+00:00",
-   "market_id": "KXCONMEBOLSUDTOTAL-26OCT14ATLTOR-2",
-   "pick": "a",
-   "pnl": 33.33,
-   "price": 0.75,
-   "price_a": 0.75,
-   "price_b": 0.29,
-   "price_draw": null,
-   "prob_a": null,
-   "result": "a",
-   "settled": "2026-10-15T00:03:12+00:00",
-   "side_a": "Yes",
-   "side_b": "No",
-   "source": "o15_ranked",
-   "sport": "soccer_o15_cup",
-   "spread": null,
-   "stake": 100.0,
-   "start": "2026-10-14T22:00:00+00:00",
-   "start_source": "espn",
-   "status": "won",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://kalshi.com/markets/kxconmebolsudtotal",
    "venue": "kalshi_binary",
    "venue_start": null
   },
@@ -168935,46 +168859,6 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://kalshi.com/markets/kxsaudiplgame",
-   "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
-   "bet": true,
-   "close_at": "2026-10-14T21:56:48+00:00",
-   "close_price": 0.73,
-   "date": "2026-10-14",
-   "edge": null,
-   "espn_away": "Montevideo City Torque",
-   "espn_home": "Atl\u00e9tico-MG",
-   "event": "KXCONMEBOLSUDTOTAL-26OCT14ATLTOR",
-   "id": "o15_cup_mismatch:KXCONMEBOLSUDTOTAL-26OCT14ATLTOR-2",
-   "kalshi_title": "Reg Time: Over 1.5 goals scored",
-   "label": "Atl\u00e9tico-MG v Montevideo City Torque: over 1.5 goals",
-   "league": "Copa Sudamericana",
-   "liquidity": null,
-   "logged": "2026-10-12T17:49:35+00:00",
-   "market_id": "KXCONMEBOLSUDTOTAL-26OCT14ATLTOR-2",
-   "pick": "a",
-   "pnl": 31.58,
-   "price": 0.76,
-   "price_a": 0.76,
-   "price_b": 0.28,
-   "price_draw": null,
-   "prob_a": null,
-   "result": "a",
-   "settled": "2026-10-15T00:03:12+00:00",
-   "side_a": "Yes",
-   "side_b": "No",
-   "source": "o15_cup_mismatch",
-   "sport": "soccer_o15_cup",
-   "spread": null,
-   "stake": 100.0,
-   "start": "2026-10-14T22:00:00+00:00",
-   "start_source": "espn",
-   "status": "won",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://kalshi.com/markets/kxconmebolsudtotal",
    "venue": "kalshi_binary",
    "venue_start": null
   },
@@ -372126,7 +372010,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-28T23:50:24+00:00",
+   "close_at": "2026-11-29T00:03:55+00:00",
    "close_price": 0.58,
    "date": "2026-11-29",
    "edge": null,
@@ -414061,7 +413945,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-28T23:50:24+00:00",
+   "close_at": "2026-11-29T00:03:55+00:00",
    "close_price": 0.47,
    "date": "2026-11-30",
    "edge": null,
@@ -434393,7 +434277,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-28T23:50:24+00:00",
+   "close_at": "2026-11-29T00:03:55+00:00",
    "close_price": 0.61,
    "date": "2026-12-01",
    "edge": null,
@@ -445849,7 +445733,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-28T23:50:24+00:00",
+   "close_at": "2026-11-29T00:03:55+00:00",
    "close_price": 0.24,
    "date": "2026-11-29",
    "edge": null,
@@ -446613,7 +446497,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-28T23:50:24+00:00",
+   "close_at": "2026-11-29T00:03:55+00:00",
    "close_price": 0.08,
    "date": "2026-11-29",
    "edge": null,
@@ -457038,14 +456922,14 @@
    "won": 0
   },
   "o15_cup_mismatch": {
-   "bets": 4,
+   "bets": 5,
    "brier_n": 0,
    "brier_sum": 0.0,
-   "pnl": -60.34,
-   "quotes": 5,
-   "settled": 4,
-   "staked": 400.0,
-   "won": 3
+   "pnl": -28.760000000000005,
+   "quotes": 6,
+   "settled": 5,
+   "staked": 500.0,
+   "won": 4
   },
   "o15_form_l10": {
    "bets": 37,
@@ -457058,23 +456942,23 @@
    "won": 28
   },
   "o15_ranked": {
-   "bets": 27,
-   "brier_n": 0,
-   "brier_sum": 0.0,
-   "pnl": 320.5099999999998,
-   "quotes": 27,
-   "settled": 27,
-   "staked": 2700.0,
-   "won": 23
-  },
-  "o25_congestion": {
    "bets": 28,
    "brier_n": 0,
    "brier_sum": 0.0,
-   "pnl": -584.26,
-   "quotes": 29,
+   "pnl": 353.8399999999998,
+   "quotes": 28,
    "settled": 28,
    "staked": 2800.0,
+   "won": 24
+  },
+  "o25_congestion": {
+   "bets": 29,
+   "brier_n": 0,
+   "brier_sum": 0.0,
+   "pnl": -684.26,
+   "quotes": 30,
+   "settled": 29,
+   "staked": 2900.0,
    "won": 11
   },
   "oddspedia": {
