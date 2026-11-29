@@ -6,8 +6,8 @@
   "rule": "LOW under the threshold set on the server"
  },
  "engine": {
-  "beat_age_s": 137,
-  "cycle": 72,
+  "beat_age_s": 81,
+  "cycle": 78,
   "last_error": null,
   "mode": "LIVE",
   "service_active": true,
@@ -22,7 +22,7 @@
  "feeds": {
   "production": {
    "actionable": 0,
-   "age_min": 7,
+   "age_min": 10,
    "leads": 21,
    "problems": 0,
    "status": "HTTP 200"
@@ -36,10 +36,10 @@
   },
   "production_econ": {
    "actionable": 0,
-   "age_min": 20,
+   "age_min": 6,
    "leads": 9,
    "problems": 0,
-   "status": "HTTP 304 (cached)"
+   "status": "HTTP 200"
   },
   "production_gas_week": {
    "actionable": 0,
@@ -50,15 +50,15 @@
   },
   "production_nba_value": {
    "actionable": 0,
-   "age_min": 20,
+   "age_min": 6,
    "leads": 0,
    "problems": 0,
-   "status": "HTTP 304 (cached)"
+   "status": "HTTP 200"
   },
   "production_soccer_rules": {
-   "actionable": 1,
+   "actionable": 0,
    "age_min": 6,
-   "leads": 4,
+   "leads": 3,
    "problems": 0,
    "status": "HTTP 200"
   },
@@ -75,16 +75,16 @@
   "state": "ok"
  },
  "orders_24h": {
-  "kalshi": 8
+  "kalshi": 7
  },
  "pnl_sign": {
   "today": "up",
   "yesterday": "down"
  },
- "published_at": "2026-11-29T13:23:02+00:00",
+ "published_at": "2026-11-29T14:23:01+00:00",
  "schema": 1,
  "server": {
-  "backup_age_h": 6.9,
+  "backup_age_h": 7.9,
   "disk_pct": 34,
   "jobs": {
    "bot-backup": {
@@ -92,7 +92,7 @@
     "timer": "active"
    },
    "edge-closes": {
-    "last": "not run yet",
+    "last": "ok",
     "timer": "active"
    },
    "edge-kick": {
@@ -100,6 +100,6 @@
     "timer": "active"
    }
   },
-  "mem_free_mb": 537
+  "mem_free_mb": 542
  }
 }
