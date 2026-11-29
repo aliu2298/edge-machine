@@ -3,9 +3,9 @@
   "tt15": [
    {
     "median": 2.5,
-    "n": 18,
+    "n": 19,
     "name": "Barcelona",
-    "rate": 0.9444,
+    "rate": 0.9474,
     "safe": 1.5
    },
    {
@@ -409,9 +409,9 @@
    },
    {
     "median": -0.5,
-    "n": 13,
+    "n": 14,
     "name": "Deportivo",
-    "rate": 0.3077,
+    "rate": 0.2857,
     "safe": null
    },
    {
@@ -845,10 +845,10 @@
    },
    {
     "median": 1.5,
-    "n": 13,
+    "n": 14,
     "name": "Deportivo",
-    "rate": 0.6923,
-    "safe": 4.5
+    "rate": 0.6429,
+    "safe": 5.5
    },
    {
     "median": 1.5,
@@ -1552,16 +1552,16 @@
    },
    {
     "median": -1.5,
-    "n": 18,
+    "n": 19,
     "name": "Barcelona",
-    "rate": 0.2778,
+    "rate": 0.2632,
     "safe": 7.5
    }
   ]
  },
  "error": null,
  "games_through": "2026-11-29",
- "last_run": "2026-11-29T17:00:28.731072+00:00",
+ "last_run": "2026-11-29T17:45:27.017216+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -1739,7 +1739,9 @@
      "match": "Deportivo v Barcelona",
      "matches": "club82_tt15_blind:KXLALIGATEAMTOTAL-26NOV29DEPBAR:away",
      "opponent": "Deportivo",
+     "payout": 1.0,
      "price": 0.82,
+     "profit": 20.43,
      "qualifying_teams": [
       "Barcelona"
      ],
@@ -1748,9 +1750,10 @@
       "home": "4/13"
      },
      "rule": "club82_tt15",
+     "settled": "2026-11-29T17:45:27.017216+00:00",
      "side": "yes",
      "start": "2026-11-29T15:15Z",
-     "status": "open",
+     "status": "won",
      "team": "Barcelona",
      "team_side": "away",
      "ticker": "KXLALIGATEAMTOTAL-26NOV29DEPBAR-BAR2"
@@ -1783,6 +1786,35 @@
      "team": "AS Roma",
      "team_side": "home",
      "ticker": "KXSERIEATEAMTOTAL-26NOV29ROMMON-ROM2"
+    },
+    {
+     "ask": 0.46,
+     "bid": 0.45,
+     "event": "KXBUNDESLIGATEAMTOTAL-26NOV29BVBLEV",
+     "id": "club82_tt15:KXBUNDESLIGATEAMTOTAL-26NOV29BVBLEV:away",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Bundesliga",
+     "line": 1.5,
+     "logged": "2026-11-29T17:45:27.017216+00:00",
+     "match": "Borussia Dortmund v Bayer Leverkusen",
+     "matches": "club82_tt15_blind:KXBUNDESLIGATEAMTOTAL-26NOV29BVBLEV:away",
+     "opponent": "Borussia Dortmund",
+     "price": 0.46,
+     "qualifying_teams": [
+      "Bayer Leverkusen"
+     ],
+     "rates": {
+      "away": "9/10",
+      "home": "9/15"
+     },
+     "rule": "club82_tt15",
+     "side": "yes",
+     "start": "2026-11-29T18:30Z",
+     "status": "open",
+     "team": "Bayer Leverkusen",
+     "team_side": "away",
+     "ticker": "KXBUNDESLIGATEAMTOTAL-26NOV29BVBLEV-LEV2"
     }
    ]
   },
@@ -4874,16 +4906,19 @@
      "logged": "2026-11-29T14:30:30.880500+00:00",
      "match": "Deportivo v Barcelona",
      "opponent": "Barcelona",
+     "payout": 0.0,
      "price": 0.26,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "17/18",
       "home": "4/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T17:45:27.017216+00:00",
      "side": "yes",
      "start": "2026-11-29T15:15Z",
-     "status": "open",
+     "status": "lost",
      "team": "Deportivo",
      "team_side": "home",
      "ticker": "KXLALIGATEAMTOTAL-26NOV29DEPBAR-DEP2"
@@ -4900,16 +4935,19 @@
      "logged": "2026-11-29T14:30:30.880500+00:00",
      "match": "Deportivo v Barcelona",
      "opponent": "Deportivo",
+     "payout": 1.0,
      "price": 0.82,
+     "profit": 20.43,
      "qualifying": true,
      "rates": {
       "away": "17/18",
       "home": "4/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T17:45:27.017216+00:00",
      "side": "yes",
      "start": "2026-11-29T15:15Z",
-     "status": "open",
+     "status": "won",
      "team": "Barcelona",
      "team_side": "away",
      "ticker": "KXLALIGATEAMTOTAL-26NOV29DEPBAR-BAR2"
@@ -5173,6 +5211,58 @@
      "team": "Villarreal",
      "team_side": "away",
      "ticker": "KXLALIGATEAMTOTAL-26NOV29RCCVIL-VIL2"
+    },
+    {
+     "ask": 0.59,
+     "bid": 0.58,
+     "event": "KXBUNDESLIGATEAMTOTAL-26NOV29BVBLEV",
+     "id": "club82_tt15_blind:KXBUNDESLIGATEAMTOTAL-26NOV29BVBLEV:home",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Bundesliga",
+     "line": 1.5,
+     "logged": "2026-11-29T17:45:27.017216+00:00",
+     "match": "Borussia Dortmund v Bayer Leverkusen",
+     "opponent": "Bayer Leverkusen",
+     "price": 0.59,
+     "qualifying": false,
+     "rates": {
+      "away": "9/10",
+      "home": "9/15"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-11-29T18:30Z",
+     "status": "open",
+     "team": "Borussia Dortmund",
+     "team_side": "home",
+     "ticker": "KXBUNDESLIGATEAMTOTAL-26NOV29BVBLEV-BVB2"
+    },
+    {
+     "ask": 0.46,
+     "bid": 0.45,
+     "event": "KXBUNDESLIGATEAMTOTAL-26NOV29BVBLEV",
+     "id": "club82_tt15_blind:KXBUNDESLIGATEAMTOTAL-26NOV29BVBLEV:away",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Bundesliga",
+     "line": 1.5,
+     "logged": "2026-11-29T17:45:27.017216+00:00",
+     "match": "Borussia Dortmund v Bayer Leverkusen",
+     "opponent": "Borussia Dortmund",
+     "price": 0.46,
+     "qualifying": true,
+     "rates": {
+      "away": "9/10",
+      "home": "9/15"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-11-29T18:30Z",
+     "status": "open",
+     "team": "Bayer Leverkusen",
+     "team_side": "away",
+     "ticker": "KXBUNDESLIGATEAMTOTAL-26NOV29BVBLEV-LEV2"
     }
    ]
   },
@@ -6972,16 +7062,19 @@
      "line": 3.5,
      "logged": "2026-11-29T14:30:30.880500+00:00",
      "match": "Deportivo v Barcelona",
+     "payout": 0.0,
      "price": 0.45,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "5/18",
       "home": "9/13"
      },
      "rule": "club82_u35_blind",
+     "settled": "2026-11-29T17:45:27.017216+00:00",
      "side": "no",
      "start": "2026-11-29T15:15Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXLALIGATOTAL-26NOV29DEPBAR-4"
     },
     {
@@ -7098,6 +7191,29 @@
      "start": "2026-11-29T17:30Z",
      "status": "open",
      "ticker": "KXLALIGATOTAL-26NOV29RCCVIL-4"
+    },
+    {
+     "ask": 0.47,
+     "bid": 0.46,
+     "event": "KXBUNDESLIGATOTAL-26NOV29BVBLEV",
+     "id": "club82_u35_blind:KXBUNDESLIGATOTAL-26NOV29BVBLEV",
+     "kind": "u35",
+     "lead_min": 44.5,
+     "league": "Bundesliga",
+     "line": 3.5,
+     "logged": "2026-11-29T17:45:27.017216+00:00",
+     "match": "Borussia Dortmund v Bayer Leverkusen",
+     "price": 0.54,
+     "qualifying": false,
+     "rates": {
+      "away": "4/10",
+      "home": "11/15"
+     },
+     "rule": "club82_u35_blind",
+     "side": "no",
+     "start": "2026-11-29T18:30Z",
+     "status": "open",
+     "ticker": "KXBUNDESLIGATOTAL-26NOV29BVBLEV-4"
     }
    ]
   },
@@ -7151,7 +7267,9 @@
      "logged": "2026-11-29T14:30:30.880500+00:00",
      "match": "Deportivo v Barcelona",
      "opponent": "Deportivo",
+     "payout": 1.0,
      "price": 0.82,
+     "profit": 20.43,
      "qualifying_teams": [
       "Barcelona"
      ],
@@ -7159,9 +7277,10 @@
      "rated_team": "Barcelona",
      "rule": "club82_v2_tt15_cushion",
      "rung": 1.5,
+     "settled": "2026-11-29T17:45:27.017216+00:00",
      "side": "yes",
      "start": "2026-11-29T15:15Z",
-     "status": "open",
+     "status": "won",
      "team": "Barcelona",
      "team_side": "away",
      "ticker": "KXLALIGATEAMTOTAL-26NOV29DEPBAR-BAR2",
@@ -7198,6 +7317,37 @@
      "ticker": "KXSERIEATEAMTOTAL-26NOV29ROMMON-ROM2",
      "v1_line": 1.5,
      "value": 0.0616
+    },
+    {
+     "ask": 0.46,
+     "bid": 0.45,
+     "event": "KXBUNDESLIGATEAMTOTAL-26NOV29BVBLEV",
+     "games": 10,
+     "id": "club82_v2_tt15_cushion:KXBUNDESLIGATEAMTOTAL-26NOV29BVBLEV-LEV2",
+     "kind": "tt15",
+     "kind_v2": "cushion",
+     "lead_min": 44.5,
+     "league": "Bundesliga",
+     "line": 1.5,
+     "logged": "2026-11-29T17:45:27.017216+00:00",
+     "match": "Borussia Dortmund v Bayer Leverkusen",
+     "opponent": "Borussia Dortmund",
+     "price": 0.46,
+     "qualifying_teams": [
+      "Bayer Leverkusen"
+     ],
+     "rate": 0.9,
+     "rated_team": "Bayer Leverkusen",
+     "rule": "club82_v2_tt15_cushion",
+     "rung": 1.5,
+     "side": "yes",
+     "start": "2026-11-29T18:30Z",
+     "status": "open",
+     "team": "Bayer Leverkusen",
+     "team_side": "away",
+     "ticker": "KXBUNDESLIGATEAMTOTAL-26NOV29BVBLEV-LEV2",
+     "v1_line": 1.5,
+     "value": 0.4226
     }
    ]
   },
@@ -7217,7 +7367,9 @@
      "logged": "2026-11-29T14:30:30.880500+00:00",
      "match": "Deportivo v Barcelona",
      "opponent": "Deportivo",
+     "payout": 1.0,
      "price": 0.82,
+     "profit": 20.43,
      "qualifying_teams": [
       "Barcelona"
      ],
@@ -7225,9 +7377,10 @@
      "rated_team": "Barcelona",
      "rule": "club82_v2_tt15_value",
      "rung": 1.5,
+     "settled": "2026-11-29T17:45:27.017216+00:00",
      "side": "yes",
      "start": "2026-11-29T15:15Z",
-     "status": "open",
+     "status": "won",
      "team": "Barcelona",
      "team_side": "away",
      "ticker": "KXLALIGATEAMTOTAL-26NOV29DEPBAR-BAR2",
@@ -7264,6 +7417,37 @@
      "ticker": "KXSERIEATEAMTOTAL-26NOV29ROMMON-ROM2",
      "v1_line": 1.5,
      "value": 0.0616
+    },
+    {
+     "ask": 0.46,
+     "bid": 0.45,
+     "event": "KXBUNDESLIGATEAMTOTAL-26NOV29BVBLEV",
+     "games": 10,
+     "id": "club82_v2_tt15_value:KXBUNDESLIGATEAMTOTAL-26NOV29BVBLEV-LEV2",
+     "kind": "tt15",
+     "kind_v2": "value",
+     "lead_min": 44.5,
+     "league": "Bundesliga",
+     "line": 1.5,
+     "logged": "2026-11-29T17:45:27.017216+00:00",
+     "match": "Borussia Dortmund v Bayer Leverkusen",
+     "opponent": "Borussia Dortmund",
+     "price": 0.46,
+     "qualifying_teams": [
+      "Bayer Leverkusen"
+     ],
+     "rate": 0.9,
+     "rated_team": "Bayer Leverkusen",
+     "rule": "club82_v2_tt15_value",
+     "rung": 1.5,
+     "side": "yes",
+     "start": "2026-11-29T18:30Z",
+     "status": "open",
+     "team": "Bayer Leverkusen",
+     "team_side": "away",
+     "ticker": "KXBUNDESLIGATEAMTOTAL-26NOV29BVBLEV-LEV2",
+     "v1_line": 1.5,
+     "value": 0.4226
     }
    ]
   },
@@ -8012,11 +8196,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-27T15:10:23.461164+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-11-27T18:45:34.575352+00:00",
    "due": 3,
    "new": 9
@@ -8265,11 +8444,14 @@
    "at": "2026-11-29T17:00:28.731072+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-11-29T17:45:27.017216+00:00",
+   "due": 1,
+   "new": 6
   }
  ],
  "schedule": [
-  "2026-11-29T17:00Z",
-  "2026-11-29T17:30Z",
   "2026-11-29T18:30Z",
   "2026-11-29T19:45Z",
   "2026-11-29T20:00Z",
@@ -8346,10 +8528,10 @@
    },
    {
     "hits": 4,
-    "n": 13,
+    "n": 14,
     "name": "Deportivo",
     "qualifies": false,
-    "rate": 0.3076923076923077,
+    "rate": 0.2857142857142857,
     "since": null
    },
    {
@@ -8841,11 +9023,11 @@
     "since": "2026-11-08"
    },
    {
-    "hits": 17,
-    "n": 18,
+    "hits": 18,
+    "n": 19,
     "name": "Barcelona",
     "qualifies": true,
-    "rate": 0.9444444444444444,
+    "rate": 0.9473684210526315,
     "since": "2026-09-19"
    },
    {
@@ -9236,10 +9418,10 @@
    },
    {
     "hits": 9,
-    "n": 13,
+    "n": 14,
     "name": "Deportivo",
     "qualifies": false,
-    "rate": 0.6923076923076923,
+    "rate": 0.6428571428571429,
     "since": null
    },
    {
@@ -9732,10 +9914,10 @@
    },
    {
     "hits": 5,
-    "n": 18,
+    "n": 19,
     "name": "Barcelona",
     "qualifies": false,
-    "rate": 0.2777777777777778,
+    "rate": 0.2631578947368421,
     "since": null
    },
    {
