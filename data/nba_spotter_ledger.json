@@ -1,7 +1,7 @@
 {
  "box_through": "2026-11-29",
  "error": null,
- "last_run": "2026-11-29T19:30:31.211645+00:00",
+ "last_run": "2026-11-29T19:45:28.571043+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -1410,6 +1410,44 @@
    "spread": -13.5,
    "usable": 162
   },
+  "401910051": {
+   "at": "2026-11-29T19:45:28.571043+00:00",
+   "batch": 2,
+   "entered": {
+    "spotter_fade": 1,
+    "spotter_hold": 4,
+    "spotter_spike": 3
+   },
+   "game": "LAL @ MEM",
+   "night": "2026-11-29",
+   "out": 52,
+   "skipped": {
+    "no quote": 9,
+    "outside 5-60c": 78,
+    "wide": 3
+   },
+   "spread": 4.5,
+   "usable": 159
+  },
+  "401910052": {
+   "at": "2026-11-29T19:45:28.571043+00:00",
+   "batch": 2,
+   "entered": {
+    "spotter_fade": 3,
+    "spotter_hold": 0,
+    "spotter_spike": 1
+   },
+   "game": "BOS @ SA",
+   "night": "2026-11-29",
+   "out": 52,
+   "skipped": {
+    "no quote": 7,
+    "outside 5-60c": 71,
+    "wide": 31
+   },
+   "spread": -4.5,
+   "usable": 153
+  },
   "401910054": {
    "at": "2026-11-29T19:15:37.446250+00:00",
    "batch": 1,
@@ -2506,7 +2544,7 @@
   },
   "2026-11-29": {
    "spotter_fade": {
-    "n": 4,
+    "n": 8,
     "players": [
      [
       "3059319",
@@ -2523,15 +2561,48 @@
      [
       "5023693",
       "pts"
+     ],
+     [
+      "4395723",
+      "m3"
+     ],
+     [
+      "4397014",
+      "pra"
+     ],
+     [
+      "5037871",
+      "pra"
+     ],
+     [
+      "5037871",
+      "ast"
      ]
     ]
    },
    "spotter_hold": {
-    "n": 0,
-    "players": []
+    "n": 4,
+    "players": [
+     [
+      "4065733",
+      "reb"
+     ],
+     [
+      "4903027",
+      "reb"
+     ],
+     [
+      "4065733",
+      "m3"
+     ],
+     [
+      "4594326",
+      "m3"
+     ]
+    ]
    },
    "spotter_spike": {
-    "n": 4,
+    "n": 8,
     "players": [
      [
       "4278053",
@@ -2548,6 +2619,22 @@
      [
       "4683747",
       "pts"
+     ],
+     [
+      "4432810",
+      "pts"
+     ],
+     [
+      "4065733",
+      "ast"
+     ],
+     [
+      "4592479",
+      "pts"
+     ],
+     [
+      "4594326",
+      "ast"
      ]
     ]
    }
@@ -4879,6 +4966,106 @@
      "unit": "points",
      "why": "minutes up on last season",
      "yes_ask": 0.33
+    },
+    {
+     "bid": 0.45,
+     "edge": 0.0907,
+     "entered": "2026-11-29T19:45:28.571043+00:00",
+     "game": "BOS @ SA",
+     "game_id": "401910052",
+     "id": "spotter_fade:KXNBA3PT-26NOV29BOSSAS-SASKJOHNSON3-1",
+     "lead_min": 74.5,
+     "night": "2026-11-29",
+     "p": 0.6107,
+     "pid": "4395723",
+     "player": "Keldon Johnson",
+     "price": 0.55,
+     "rule": "spotter_fade",
+     "rung": 1,
+     "side": "no",
+     "start": "2026-11-29T21:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "SA",
+     "ticker": "KXNBA3PT-26NOV29BOSSAS-SASKJOHNSON3-1",
+     "unit": "threes",
+     "why": "came off the bench last game",
+     "yes_ask": 0.48
+    },
+    {
+     "bid": 0.46,
+     "edge": 0.074,
+     "entered": "2026-11-29T19:45:28.571043+00:00",
+     "game": "LAL @ MEM",
+     "game_id": "401910051",
+     "id": "spotter_fade:KXNBAPRA-26NOV29LALMEM-LALQGRIMES5-15",
+     "lead_min": 74.5,
+     "night": "2026-11-29",
+     "p": 0.604,
+     "pid": "4397014",
+     "player": "Quentin Grimes",
+     "price": 0.54,
+     "rule": "spotter_fade",
+     "rung": 15,
+     "side": "no",
+     "start": "2026-11-29T21:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "LAL",
+     "ticker": "KXNBAPRA-26NOV29LALMEM-LALQGRIMES5-15",
+     "unit": "points+rebounds+assists",
+     "why": "came off the bench last game",
+     "yes_ask": 0.47
+    },
+    {
+     "bid": 0.32,
+     "edge": 0.0729,
+     "entered": "2026-11-29T19:45:28.571043+00:00",
+     "game": "BOS @ SA",
+     "game_id": "401910052",
+     "id": "spotter_fade:KXNBAPRA-26NOV29BOSSAS-SASDHARPER2-25",
+     "lead_min": 74.5,
+     "night": "2026-11-29",
+     "p": 0.7129,
+     "pid": "5037871",
+     "player": "Dylan Harper",
+     "price": 0.68,
+     "rule": "spotter_fade",
+     "rung": 25,
+     "side": "no",
+     "start": "2026-11-29T21:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "SA",
+     "ticker": "KXNBAPRA-26NOV29BOSSAS-SASDHARPER2-25",
+     "unit": "points+rebounds+assists",
+     "why": "minutes up on last season",
+     "yes_ask": 0.36
+    },
+    {
+     "bid": 0.46,
+     "edge": 0.0724,
+     "entered": "2026-11-29T19:45:28.571043+00:00",
+     "game": "BOS @ SA",
+     "game_id": "401910052",
+     "id": "spotter_fade:KXNBAAST-26NOV29BOSSAS-SASDHARPER2-4",
+     "lead_min": 74.5,
+     "night": "2026-11-29",
+     "p": 0.5924,
+     "pid": "5037871",
+     "player": "Dylan Harper",
+     "price": 0.54,
+     "rule": "spotter_fade",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-11-29T21:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "SA",
+     "ticker": "KXNBAAST-26NOV29BOSSAS-SASDHARPER2-4",
+     "unit": "assists",
+     "why": "minutes up on last season",
+     "yes_ask": 0.48
     }
    ]
   },
@@ -7249,6 +7436,106 @@
      "unit": "points",
      "why": "drawn at random from this game's rungs at about the pick's price, NO side",
      "yes_ask": 0.27
+    },
+    {
+     "bid": 0.47,
+     "entered": "2026-11-29T19:45:28.571043+00:00",
+     "game": "BOS @ SA",
+     "game_id": "401910052",
+     "id": "spotter_fade_blind:KXNBAPTS-26NOV29BOSSAS-BOSHGONZALEZ28-5",
+     "lead_min": 74.5,
+     "matches": "spotter_fade:KXNBA3PT-26NOV29BOSSAS-SASKJOHNSON3-1",
+     "night": "2026-11-29",
+     "p": null,
+     "pid": "5175647",
+     "player": "Hugo Gonz\u00e1lez",
+     "price": 0.53,
+     "rule": "spotter_fade_blind",
+     "rung": 5,
+     "side": "no",
+     "start": "2026-11-29T21:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "BOS",
+     "ticker": "KXNBAPTS-26NOV29BOSSAS-BOSHGONZALEZ28-5",
+     "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.48
+    },
+    {
+     "bid": 0.43,
+     "entered": "2026-11-29T19:45:28.571043+00:00",
+     "game": "LAL @ MEM",
+     "game_id": "401910051",
+     "id": "spotter_fade_blind:KXNBAPTS-26NOV29LALMEM-LALQGRIMES5-10",
+     "lead_min": 74.5,
+     "matches": "spotter_fade:KXNBAPRA-26NOV29LALMEM-LALQGRIMES5-15",
+     "night": "2026-11-29",
+     "p": null,
+     "pid": "4397014",
+     "player": "Quentin Grimes",
+     "price": 0.57,
+     "rule": "spotter_fade_blind",
+     "rung": 10,
+     "side": "no",
+     "start": "2026-11-29T21:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "LAL",
+     "ticker": "KXNBAPTS-26NOV29LALMEM-LALQGRIMES5-10",
+     "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.45
+    },
+    {
+     "bid": 0.35,
+     "entered": "2026-11-29T19:45:28.571043+00:00",
+     "game": "BOS @ SA",
+     "game_id": "401910052",
+     "id": "spotter_fade_blind:KXNBAREB-26NOV29BOSSAS-BOSSHAUSER30-4",
+     "lead_min": 74.5,
+     "matches": "spotter_fade:KXNBAPRA-26NOV29BOSSAS-SASDHARPER2-25",
+     "night": "2026-11-29",
+     "p": null,
+     "pid": "4065804",
+     "player": "Sam Hauser",
+     "price": 0.65,
+     "rule": "spotter_fade_blind",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-11-29T21:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "BOS",
+     "ticker": "KXNBAREB-26NOV29BOSSAS-BOSSHAUSER30-4",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.38
+    },
+    {
+     "bid": 0.46,
+     "entered": "2026-11-29T19:45:28.571043+00:00",
+     "game": "BOS @ SA",
+     "game_id": "401910052",
+     "id": "spotter_fade_blind:KXNBA3PT-26NOV29BOSSAS-SASJCHAMPAGNIE30-3",
+     "lead_min": 74.5,
+     "matches": "spotter_fade:KXNBAAST-26NOV29BOSSAS-SASDHARPER2-4",
+     "night": "2026-11-29",
+     "p": null,
+     "pid": "4592479",
+     "player": "Julian Champagnie",
+     "price": 0.54,
+     "rule": "spotter_fade_blind",
+     "rung": 3,
+     "side": "no",
+     "start": "2026-11-29T21:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "SA",
+     "ticker": "KXNBA3PT-26NOV29BOSSAS-SASJCHAMPAGNIE30-3",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.47
     }
    ]
   },
@@ -9634,6 +9921,110 @@
      "ticker": "KXNBAAST-26NOV28OKCMIL-MILRROLLINS13-6",
      "unit": "assists",
      "why": "teammates out"
+    },
+    {
+     "bid": 0.41,
+     "edge": 0.1047,
+     "entered": "2026-11-29T19:45:28.571043+00:00",
+     "game": "LAL @ MEM",
+     "game_id": "401910051",
+     "id": "spotter_hold:KXNBAREB-26NOV29LALMEM-MEMTJEROME2-4",
+     "lead_min": 74.5,
+     "night": "2026-11-29",
+     "outs": [
+      "Cameron Boozer"
+     ],
+     "p": 0.5247,
+     "pid": "4065733",
+     "player": "Ty Jerome",
+     "price": 0.42,
+     "rule": "spotter_hold",
+     "rung": 4,
+     "start": "2026-11-29T21:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "MEM",
+     "ticker": "KXNBAREB-26NOV29LALMEM-MEMTJEROME2-4",
+     "unit": "rebounds",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.44,
+     "edge": 0.0914,
+     "entered": "2026-11-29T19:45:28.571043+00:00",
+     "game": "LAL @ MEM",
+     "game_id": "401910051",
+     "id": "spotter_hold:KXNBAREB-26NOV29LALMEM-MEMCCOWARD23-8",
+     "lead_min": 74.5,
+     "night": "2026-11-29",
+     "outs": [
+      "Cameron Boozer"
+     ],
+     "p": 0.5414,
+     "pid": "4903027",
+     "player": "Cedric Coward",
+     "price": 0.45,
+     "rule": "spotter_hold",
+     "rung": 8,
+     "start": "2026-11-29T21:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "MEM",
+     "ticker": "KXNBAREB-26NOV29LALMEM-MEMCCOWARD23-8",
+     "unit": "rebounds",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.51,
+     "edge": 0.0878,
+     "entered": "2026-11-29T19:45:28.571043+00:00",
+     "game": "LAL @ MEM",
+     "game_id": "401910051",
+     "id": "spotter_hold:KXNBA3PT-26NOV29LALMEM-MEMTJEROME2-3",
+     "lead_min": 74.5,
+     "night": "2026-11-29",
+     "outs": [
+      "Cameron Boozer"
+     ],
+     "p": 0.6078,
+     "pid": "4065733",
+     "player": "Ty Jerome",
+     "price": 0.52,
+     "rule": "spotter_hold",
+     "rung": 3,
+     "start": "2026-11-29T21:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "MEM",
+     "ticker": "KXNBA3PT-26NOV29LALMEM-MEMTJEROME2-3",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.55,
+     "edge": 0.0804,
+     "entered": "2026-11-29T19:45:28.571043+00:00",
+     "game": "LAL @ MEM",
+     "game_id": "401910051",
+     "id": "spotter_hold:KXNBA3PT-26NOV29LALMEM-MEMKMURRAY24-1",
+     "lead_min": 74.5,
+     "night": "2026-11-29",
+     "outs": [
+      "Cameron Boozer"
+     ],
+     "p": 0.6504,
+     "pid": "4594326",
+     "player": "Kris Murray",
+     "price": 0.57,
+     "rule": "spotter_hold",
+     "rung": 1,
+     "start": "2026-11-29T21:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "MEM",
+     "ticker": "KXNBA3PT-26NOV29LALMEM-MEMKMURRAY24-1",
+     "unit": "threes",
+     "why": "minutes down on last season"
     }
    ]
   },
@@ -11966,6 +12357,104 @@
      "team": "MIL",
      "ticker": "KXNBAAST-26NOV28OKCMIL-MILBBURRIES0-4",
      "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.41,
+     "entered": "2026-11-29T19:45:28.571043+00:00",
+     "game": "LAL @ MEM",
+     "game_id": "401910051",
+     "id": "spotter_hold_blind:KXNBAPRA-26NOV29LALMEM-LALLDONCIC77-50",
+     "lead_min": 74.5,
+     "matches": "spotter_hold:KXNBAREB-26NOV29LALMEM-MEMTJEROME2-4",
+     "night": "2026-11-29",
+     "p": null,
+     "pid": "3945274",
+     "player": "Luka Don\u010di\u0107",
+     "price": 0.43,
+     "rule": "spotter_hold_blind",
+     "rung": 50,
+     "start": "2026-11-29T21:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "LAL",
+     "ticker": "KXNBAPRA-26NOV29LALMEM-LALLDONCIC77-50",
+     "unit": "points+rebounds+assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.47,
+     "entered": "2026-11-29T19:45:28.571043+00:00",
+     "game": "LAL @ MEM",
+     "game_id": "401910051",
+     "id": "spotter_hold_blind:KXNBAPRA-26NOV29LALMEM-MEMTHENDRICKS22-15",
+     "lead_min": 74.5,
+     "matches": "spotter_hold:KXNBAREB-26NOV29LALMEM-MEMCCOWARD23-8",
+     "night": "2026-11-29",
+     "outs": [
+      "Cameron Boozer"
+     ],
+     "p": null,
+     "pid": "4684806",
+     "player": "Taylor Hendricks",
+     "price": 0.48,
+     "rule": "spotter_hold_blind",
+     "rung": 15,
+     "start": "2026-11-29T21:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "MEM",
+     "ticker": "KXNBAPRA-26NOV29LALMEM-MEMTHENDRICKS22-15",
+     "unit": "points+rebounds+assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.51,
+     "entered": "2026-11-29T19:45:28.571043+00:00",
+     "game": "LAL @ MEM",
+     "game_id": "401910051",
+     "id": "spotter_hold_blind:KXNBA3PT-26NOV29LALMEM-MEMISTEWART28-1",
+     "lead_min": 74.5,
+     "matches": "spotter_hold:KXNBA3PT-26NOV29LALMEM-MEMTJEROME2-3",
+     "night": "2026-11-29",
+     "outs": [
+      "Cameron Boozer"
+     ],
+     "p": null,
+     "pid": "4432810",
+     "player": "Isaiah Stewart",
+     "price": 0.52,
+     "rule": "spotter_hold_blind",
+     "rung": 1,
+     "start": "2026-11-29T21:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "MEM",
+     "ticker": "KXNBA3PT-26NOV29LALMEM-MEMISTEWART28-1",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.54,
+     "entered": "2026-11-29T19:45:28.571043+00:00",
+     "game": "LAL @ MEM",
+     "game_id": "401910051",
+     "id": "spotter_hold_blind:KXNBAREB-26NOV29LALMEM-LALAREAVES15-4",
+     "lead_min": 74.5,
+     "matches": "spotter_hold:KXNBA3PT-26NOV29LALMEM-MEMKMURRAY24-1",
+     "night": "2026-11-29",
+     "p": null,
+     "pid": "4066457",
+     "player": "Austin Reaves",
+     "price": 0.55,
+     "rule": "spotter_hold_blind",
+     "rung": 4,
+     "start": "2026-11-29T21:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "LAL",
+     "ticker": "KXNBAREB-26NOV29LALMEM-LALAREAVES15-4",
+     "unit": "rebounds",
      "why": "drawn at random from this game's rungs at about the pick's price"
     }
    ]
@@ -14622,6 +15111,111 @@
      "ticker": "KXNBAPTS-26NOV29MIACLE-CLEJTYSON20-10",
      "unit": "points",
      "why": "minutes down on last season"
+    },
+    {
+     "bid": 0.4,
+     "edge": 0.0707,
+     "entered": "2026-11-29T19:45:28.571043+00:00",
+     "game": "LAL @ MEM",
+     "game_id": "401910051",
+     "id": "spotter_spike:KXNBAPTS-26NOV29LALMEM-MEMISTEWART28-10",
+     "lead_min": 74.5,
+     "night": "2026-11-29",
+     "outs": [
+      "Cameron Boozer"
+     ],
+     "p": 0.5707,
+     "pid": "4432810",
+     "player": "Isaiah Stewart",
+     "price": 0.41,
+     "rule": "spotter_spike",
+     "rung": 10,
+     "start": "2026-11-29T21:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "target": 0.82,
+     "team": "MEM",
+     "ticker": "KXNBAPTS-26NOV29LALMEM-MEMISTEWART28-10",
+     "unit": "points",
+     "why": "foul trouble"
+    },
+    {
+     "bid": 0.45,
+     "edge": 0.0678,
+     "entered": "2026-11-29T19:45:28.571043+00:00",
+     "game": "LAL @ MEM",
+     "game_id": "401910051",
+     "id": "spotter_spike:KXNBAAST-26NOV29LALMEM-MEMTJEROME2-6",
+     "lead_min": 74.5,
+     "night": "2026-11-29",
+     "outs": [
+      "Cameron Boozer"
+     ],
+     "p": 0.5678,
+     "pid": "4065733",
+     "player": "Ty Jerome",
+     "price": 0.46,
+     "rule": "spotter_spike",
+     "rung": 6,
+     "start": "2026-11-29T21:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "target": 0.92,
+     "team": "MEM",
+     "ticker": "KXNBAAST-26NOV29LALMEM-MEMTJEROME2-6",
+     "unit": "assists",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.48,
+     "edge": 0.0618,
+     "entered": "2026-11-29T19:45:28.571043+00:00",
+     "game": "BOS @ SA",
+     "game_id": "401910052",
+     "id": "spotter_spike:KXNBAPTS-26NOV29BOSSAS-SASJCHAMPAGNIE30-10",
+     "lead_min": 74.5,
+     "night": "2026-11-29",
+     "p": 0.5618,
+     "pid": "4592479",
+     "player": "Julian Champagnie",
+     "price": 0.49,
+     "rule": "spotter_spike",
+     "rung": 10,
+     "start": "2026-11-29T21:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "target": 0.98,
+     "team": "SA",
+     "ticker": "KXNBAPTS-26NOV29BOSSAS-SASJCHAMPAGNIE30-10",
+     "unit": "points",
+     "why": "a hot run the price has followed up"
+    },
+    {
+     "bid": 0.48,
+     "edge": 0.0552,
+     "entered": "2026-11-29T19:45:28.571043+00:00",
+     "game": "LAL @ MEM",
+     "game_id": "401910051",
+     "id": "spotter_spike:KXNBAAST-26NOV29LALMEM-MEMKMURRAY24-2",
+     "lead_min": 74.5,
+     "night": "2026-11-29",
+     "outs": [
+      "Cameron Boozer"
+     ],
+     "p": 0.5552,
+     "pid": "4594326",
+     "player": "Kris Murray",
+     "price": 0.49,
+     "rule": "spotter_spike",
+     "rung": 2,
+     "start": "2026-11-29T21:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "target": 0.98,
+     "team": "MEM",
+     "ticker": "KXNBAAST-26NOV29LALMEM-MEMKMURRAY24-2",
+     "unit": "assists",
+     "why": "minutes down on last season"
     }
    ]
   },
@@ -17270,17 +17864,113 @@
      "ticker": "KXNBAAST-26NOV29MIACLE-CLEMTHOMAS15-2",
      "unit": "assists",
      "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.41,
+     "entered": "2026-11-29T19:45:28.571043+00:00",
+     "game": "LAL @ MEM",
+     "game_id": "401910051",
+     "id": "spotter_spike_blind:KXNBAREB-26NOV29LALMEM-MEMTJEROME2-4",
+     "lead_min": 74.5,
+     "matches": "spotter_spike:KXNBAPTS-26NOV29LALMEM-MEMISTEWART28-10",
+     "night": "2026-11-29",
+     "outs": [
+      "Cameron Boozer"
+     ],
+     "p": null,
+     "pid": "4065733",
+     "player": "Ty Jerome",
+     "price": 0.42,
+     "rule": "spotter_spike_blind",
+     "rung": 4,
+     "start": "2026-11-29T21:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "target": 0.84,
+     "team": "MEM",
+     "ticker": "KXNBAREB-26NOV29LALMEM-MEMTJEROME2-4",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.44,
+     "entered": "2026-11-29T19:45:28.571043+00:00",
+     "game": "LAL @ MEM",
+     "game_id": "401910051",
+     "id": "spotter_spike_blind:KXNBAREB-26NOV29LALMEM-MEMCCOWARD23-8",
+     "lead_min": 74.5,
+     "matches": "spotter_spike:KXNBAAST-26NOV29LALMEM-MEMTJEROME2-6",
+     "night": "2026-11-29",
+     "outs": [
+      "Cameron Boozer"
+     ],
+     "p": null,
+     "pid": "4903027",
+     "player": "Cedric Coward",
+     "price": 0.45,
+     "rule": "spotter_spike_blind",
+     "rung": 8,
+     "start": "2026-11-29T21:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "target": 0.9,
+     "team": "MEM",
+     "ticker": "KXNBAREB-26NOV29LALMEM-MEMCCOWARD23-8",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.46,
+     "entered": "2026-11-29T19:45:28.571043+00:00",
+     "game": "BOS @ SA",
+     "game_id": "401910052",
+     "id": "spotter_spike_blind:KXNBAREB-26NOV29BOSSAS-BOSJTATUM0-8",
+     "lead_min": 74.5,
+     "matches": "spotter_spike:KXNBAPTS-26NOV29BOSSAS-SASJCHAMPAGNIE30-10",
+     "night": "2026-11-29",
+     "p": null,
+     "pid": "4065648",
+     "player": "Jayson Tatum",
+     "price": 0.47,
+     "rule": "spotter_spike_blind",
+     "rung": 8,
+     "start": "2026-11-29T21:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "target": 0.94,
+     "team": "BOS",
+     "ticker": "KXNBAREB-26NOV29BOSSAS-BOSJTATUM0-8",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.48,
+     "entered": "2026-11-29T19:45:28.571043+00:00",
+     "game": "LAL @ MEM",
+     "game_id": "401910051",
+     "id": "spotter_spike_blind:KXNBAAST-26NOV29LALMEM-LALJLARAVIA12-2",
+     "lead_min": 74.5,
+     "matches": "spotter_spike:KXNBAAST-26NOV29LALMEM-MEMKMURRAY24-2",
+     "night": "2026-11-29",
+     "p": null,
+     "pid": "4592691",
+     "player": "Jake LaRavia",
+     "price": 0.49,
+     "rule": "spotter_spike_blind",
+     "rung": 2,
+     "start": "2026-11-29T21:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "target": 0.98,
+     "team": "LAL",
+     "ticker": "KXNBAAST-26NOV29LALMEM-LALJLARAVIA12-2",
+     "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-11-28T02:00:32.301391+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
   {
    "at": "2026-11-28T02:10:07.366607+00:00",
    "box": 0,
@@ -17580,6 +18270,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-11-29T19:45:28.571043+00:00",
+   "box": 0,
+   "due": 2,
+   "new": 24
   }
  ],
  "schedule": [
