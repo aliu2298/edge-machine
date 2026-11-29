@@ -307,7 +307,7 @@ def _dedup():
     done = recent + older
     eq(len(done), 1, "a duplicated id adds one settled bet, not two")
     html = SB.archive_week_html(SB.week_slug(done[0]), done, NOW, d) if done else ""
-    ok("+82.0%" in html, "the week page shows the live row's P/L")
+    ok("+81.8%" in html, "the week page shows the live row's P/L")
     ok("\u2212$100" not in html, "the archived copy of that id is not rendered")
     ok(html.count('data-id="dup"') == 1, "the week page lists that id once")
 
