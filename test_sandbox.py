@@ -2109,6 +2109,14 @@ try:
     # Demotion still protects: behind the prices paid, not beating the blind rules, or quiet.
     _t2 = datetime(2026, 9, 25, tzinfo=timezone.utc)
     T.PAIR_OVERRIDES["covers|mlb"] = dict(moved_on="2026-09-01", production_at=None)
+    import json as _json, tempfile as _tf
+    _lr_dir = _tf.mkdtemp()
+    _lr_live = os.path.join(_lr_dir, "live.json")      # Production took a live bet on 2026-09-24
+    _lr_none = os.path.join(_lr_dir, "none.json")      # Production took no live bet at all
+    with open(_lr_live, "w") as _f:
+        _json.dump({"pairs": {"covers|mlb": {"orders": [{"ko": "2026-09-24T00:00:00+00:00"}]}}}, _f)
+    _old_lr = T.LIVE_RECORD
+    T.LIVE_RECORD = _lr_live
     try:
         _fresh_bad = [_sb(100 + i, i % 5 == 0, "a", 0.40, 4 + i // 10, logged=_t2 + timedelta(hours=1 + i))
                       for i in range(30)]
@@ -2131,12 +2139,21 @@ try:
         st6 = {"pairs": {"covers|mlb": dict(stage="production", promoted_at="2026-09-01T00:00:00+00:00",
                                             ready_at="2026-09-01T00:00:00+00:00", by_hand="2026-09-01")},
                "events": []}
-        _few = {"quotes": _chooser(5, 1)}
+        T.LIVE_RECORD = _lr_none
+        _few = {"quotes": _chooser(5, 1, logged=datetime(2026, 9, 20, tzinfo=timezone.utc))}
         eq(T.evaluate_stages(_few, st6, now=datetime(2026, 9, 20, tzinfo=timezone.utc), verbose=False), [],
            "a young pair with few bets is left alone")
         ch = T.evaluate_stages(_few, st6, now=datetime(2026, 9, 30, tzinfo=timezone.utc), verbose=False)
-        eq([(c["to"], c["reason"]) for c in ch], [("sandbox", "no new bet in 21 days")],
-           "21 days without a new bet sends it back, whatever the count")
+        eq([c["to"] for c in ch], ["sandbox"], "21 days without a live bet, while its rule logged bets, sends it back")
+        ok("no live bet in 21 days" in ch[0]["reason"], "with the idle reason recorded")
+        # 2026-11-28 (option A): a rule that logged nothing in the window is a quiet fixture list, not a stale lane.
+        st6b = {"pairs": {"covers|mlb": dict(stage="production", promoted_at="2026-09-01T00:00:00+00:00",
+                                             ready_at="2026-09-01T00:00:00+00:00", by_hand="2026-09-01")},
+                "events": []}
+        _quiet = {"quotes": _chooser(5, 1, logged=datetime(2026, 9, 2, tzinfo=timezone.utc))}
+        eq(T.evaluate_stages(_quiet, st6b, now=datetime(2026, 9, 30, tzinfo=timezone.utc), verbose=False), [],
+           "no qualifying bet in the window: the idle clock stands still")
+        T.LIVE_RECORD = _lr_live
 
         # The closing price is reported on the page, never a demotion (2026-09-18).
         _clv = [dict(q, close_price=q["price"] - 0.05,
@@ -2148,6 +2165,7 @@ try:
         ch = T.evaluate_stages({"quotes": _clv}, st7, now=_t2, verbose=False)
         eq([c["to"] for c in ch], [], "a pair behind the closing price keeps its place — that call is the owner's")
     finally:
+        T.LIVE_RECORD = _old_lr
         T.PAIR_OVERRIDES.clear(); T.PAIR_OVERRIDES.update(_saved_ov)
 
     # What the feed can publish is unchanged.
