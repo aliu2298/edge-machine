@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-11-29",
- "last_run": "2026-11-29T22:00:29.457929+00:00",
+ "last_run": "2026-11-29T23:00:29.800424+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -5318,16 +5318,19 @@
      "logged": "2026-11-29T19:00:28.633365+00:00",
      "match": "Real Sociedad v Sevilla",
      "opponent": "Sevilla",
+     "payout": 1.0,
      "price": 0.5,
+     "profit": 93.24,
      "qualifying": false,
      "rates": {
       "away": "4/13",
       "home": "7/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T23:00:29.800424+00:00",
      "side": "yes",
      "start": "2026-11-29T20:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Real Sociedad",
      "team_side": "home",
      "ticker": "KXLALIGATEAMTOTAL-26NOV29RSOSEV-RSO2"
@@ -5344,16 +5347,19 @@
      "logged": "2026-11-29T19:00:28.633365+00:00",
      "match": "Real Sociedad v Sevilla",
      "opponent": "Real Sociedad",
+     "payout": 1.0,
      "price": 0.36,
+     "profit": 165.87,
      "qualifying": false,
      "rates": {
       "away": "4/13",
       "home": "7/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-29T23:00:29.800424+00:00",
      "side": "yes",
      "start": "2026-11-29T20:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Sevilla",
      "team_side": "away",
      "ticker": "KXLALIGATEAMTOTAL-26NOV29RSOSEV-SEV2"
@@ -7490,16 +7496,19 @@
      "line": 3.5,
      "logged": "2026-11-29T19:00:28.633365+00:00",
      "match": "Real Sociedad v Sevilla",
+     "payout": 0.0,
      "price": 0.67,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "7/13",
       "home": "7/13"
      },
      "rule": "club82_u35_blind",
+     "settled": "2026-11-29T23:00:29.800424+00:00",
      "side": "no",
      "start": "2026-11-29T20:00Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXLALIGATOTAL-26NOV29RSOSEV-4"
     },
     {
@@ -8623,11 +8632,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-28T07:55:44.028953+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-11-28T12:15:28.194217+00:00",
    "due": 1,
    "new": 3
@@ -8874,6 +8878,11 @@
   },
   {
    "at": "2026-11-29T22:00:29.457929+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-11-29T23:00:29.800424+00:00",
    "due": 0,
    "new": 0
   }
