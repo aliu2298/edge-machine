@@ -263422,5 +263422,39 @@
   "start": "2026-11-22T14:00:00+00:00",
   "status": "graded",
   "venue": "kalshi_binary"
+ },
+ {
+  "bet": false,
+  "compact": true,
+  "id": "ftts_market:KXEPLFTTS-26NOV22HULBRI-BRI",
+  "logged": "2026-11-20T15:03:34+00:00",
+  "market_id": "KXEPLFTTS-26NOV22HULBRI-BRI",
+  "price_a": 0.72,
+  "price_b": 0.36,
+  "price_draw": null,
+  "result": "b",
+  "settled": "2026-11-22T16:18:46+00:00",
+  "source": "ftts_market",
+  "sport": "soccer_ftts",
+  "start": "2026-11-22T14:00:00+00:00",
+  "status": "graded",
+  "venue": "kalshi_binary"
+ },
+ {
+  "bet": false,
+  "compact": true,
+  "id": "ftts_market:KXEPLFTTS-26NOV22HULBRI-HUL",
+  "logged": "2026-11-20T15:03:34+00:00",
+  "market_id": "KXEPLFTTS-26NOV22HULBRI-HUL",
+  "price_a": 0.31,
+  "price_b": 0.75,
+  "price_draw": null,
+  "result": "a",
+  "settled": "2026-11-22T16:18:46+00:00",
+  "source": "ftts_market",
+  "sport": "soccer_ftts",
+  "start": "2026-11-22T14:00:00+00:00",
+  "status": "graded",
+  "venue": "kalshi_binary"
  }
 ]
