@@ -2414,7 +2414,7 @@ def chaos_html():
     import index_line
     pieces = []
     for mod, fn in (("chaos_build", "section"), ("chaos_build", "in_play_index"), ("swing15_build", "index_html"), ("climate_lanes_build", "index_html"),
-                    ("soccer_lanes", "shadows_index_html"), ("nba_qlines_build", "index_html"), ("club82_build", "index_html"), ("watch_index", "index_html")):
+                    ("soccer_lanes", "shadows_index_html"), ("nba_qlines_build", "index_html"), ("nba_wm_yes610", "index_html"), ("club82_build", "index_html"), ("watch_index", "index_html")):
         try:
             pieces.append(getattr(__import__(mod), fn)())
         except Exception as exc:                                    # noqa: BLE001
