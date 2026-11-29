@@ -14,7 +14,7 @@ import sandbox_build as SB
 
 FAILS = []
 # trading.html's retired gold / Nasdaq / swing rows are being converted to bp and % in the Trading clean-up (another session's PR); drop this entry when it lands.
-PENDING = {"trading.html"}
+PENDING = set()
 MONEY = re.compile(r"(?<![\w.])(?:[+\-−]\s?\$\s?\d|\$\s?[+\-−]\s?\d)")
 
 
