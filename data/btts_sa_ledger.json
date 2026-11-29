@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-11-29T19:31:40.029610+00:00",
+ "last_run": "2026-11-29T20:02:05.195597+00:00",
  "rules": {
   "NO": {
    "picks": [
@@ -714,6 +714,57 @@
      "status": "open",
      "ticker": "KXARGPREMDIVBTTS-26NOV29CARCBAR-BTTS",
      "why": "Argentina BTTS NO 0.59"
+    },
+    {
+     "ask": 0.55,
+     "bid": 0.54,
+     "event": "KXBRASILEIROBTTS-26NOV29CORGPA",
+     "id": "NO:KXBRASILEIROBTTS-26NOV29CORGPA",
+     "league": "Brasileir\u00e3o",
+     "league_key": "BRA",
+     "logged": "2026-11-29T20:02:05.195597+00:00",
+     "match": "Corinthians v Gr\u00eamio",
+     "price": 0.55,
+     "rule": "NO",
+     "side": "no",
+     "start": "2026-11-29T21:30Z",
+     "status": "open",
+     "ticker": "KXBRASILEIROBTTS-26NOV29CORGPA-BTTS",
+     "why": "Brazil BTTS NO 0.55"
+    },
+    {
+     "ask": 0.4,
+     "bid": 0.38,
+     "event": "KXBRASILEIROBTTS-26NOV29INTRBB",
+     "id": "NO:KXBRASILEIROBTTS-26NOV29INTRBB",
+     "league": "Brasileir\u00e3o",
+     "league_key": "BRA",
+     "logged": "2026-11-29T20:02:05.195597+00:00",
+     "match": "Internacional v Red Bull Bragantino",
+     "price": 0.4,
+     "rule": "NO",
+     "side": "no",
+     "start": "2026-11-29T21:30Z",
+     "status": "open",
+     "ticker": "KXBRASILEIROBTTS-26NOV29INTRBB-BTTS",
+     "why": "Brazil BTTS NO 0.40"
+    },
+    {
+     "ask": 0.48,
+     "bid": 0.46,
+     "event": "KXBRASILEIROBTTS-26NOV29MIRCAP",
+     "id": "NO:KXBRASILEIROBTTS-26NOV29MIRCAP",
+     "league": "Brasileir\u00e3o",
+     "league_key": "BRA",
+     "logged": "2026-11-29T20:02:05.195597+00:00",
+     "match": "Mirassol v Athletico-PR",
+     "price": 0.48,
+     "rule": "NO",
+     "side": "no",
+     "start": "2026-11-29T21:30Z",
+     "status": "open",
+     "ticker": "KXBRASILEIROBTTS-26NOV29MIRCAP-BTTS",
+     "why": "Brazil BTTS NO 0.48"
     }
    ]
   },
@@ -1429,18 +1480,62 @@
      "status": "open",
      "ticker": "KXARGPREMDIVBTTS-26NOV29CARCBAR-BTTS",
      "why": "Argentina BTTS YES 0.42"
+    },
+    {
+     "ask": 0.46,
+     "bid": 0.45,
+     "event": "KXBRASILEIROBTTS-26NOV29CORGPA",
+     "id": "YES:KXBRASILEIROBTTS-26NOV29CORGPA",
+     "league": "Brasileir\u00e3o",
+     "league_key": "BRA",
+     "logged": "2026-11-29T20:02:05.195597+00:00",
+     "match": "Corinthians v Gr\u00eamio",
+     "price": 0.46,
+     "rule": "YES",
+     "side": "yes",
+     "start": "2026-11-29T21:30Z",
+     "status": "open",
+     "ticker": "KXBRASILEIROBTTS-26NOV29CORGPA-BTTS",
+     "why": "Brazil BTTS YES 0.46"
+    },
+    {
+     "ask": 0.62,
+     "bid": 0.6,
+     "event": "KXBRASILEIROBTTS-26NOV29INTRBB",
+     "id": "YES:KXBRASILEIROBTTS-26NOV29INTRBB",
+     "league": "Brasileir\u00e3o",
+     "league_key": "BRA",
+     "logged": "2026-11-29T20:02:05.195597+00:00",
+     "match": "Internacional v Red Bull Bragantino",
+     "price": 0.62,
+     "rule": "YES",
+     "side": "yes",
+     "start": "2026-11-29T21:30Z",
+     "status": "open",
+     "ticker": "KXBRASILEIROBTTS-26NOV29INTRBB-BTTS",
+     "why": "Brazil BTTS YES 0.62"
+    },
+    {
+     "ask": 0.54,
+     "bid": 0.52,
+     "event": "KXBRASILEIROBTTS-26NOV29MIRCAP",
+     "id": "YES:KXBRASILEIROBTTS-26NOV29MIRCAP",
+     "league": "Brasileir\u00e3o",
+     "league_key": "BRA",
+     "logged": "2026-11-29T20:02:05.195597+00:00",
+     "match": "Mirassol v Athletico-PR",
+     "price": 0.54,
+     "rule": "YES",
+     "side": "yes",
+     "start": "2026-11-29T21:30Z",
+     "status": "open",
+     "ticker": "KXBRASILEIROBTTS-26NOV29MIRCAP-BTTS",
+     "why": "Brazil BTTS YES 0.54"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-11-28T19:31:42.510088+00:00",
-   "due": 0,
-   "matched": 0,
-   "new": 0,
-   "quoted": 0
-  },
   {
    "at": "2026-11-28T20:02:06.005061+00:00",
    "due": 0,
@@ -1790,6 +1885,13 @@
    "matched": 1,
    "new": 0,
    "quoted": 1
+  },
+  {
+   "at": "2026-11-29T20:02:05.195597+00:00",
+   "due": 3,
+   "matched": 3,
+   "new": 6,
+   "quoted": 3
   }
  ],
  "schedule": [
