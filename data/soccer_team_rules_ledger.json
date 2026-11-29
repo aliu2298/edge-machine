@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-11-29T18:17:20.330382+00:00",
+ "last_run": "2026-11-29T18:32:24.180412+00:00",
  "rules": {
   "T1": {
    "picks": [
@@ -6560,14 +6560,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-28T13:47:21.743040+00:00",
-   "candidates": 3,
-   "due": 7,
-   "labelled": 7,
-   "matched": 3,
-   "new": 1
-  },
-  {
    "at": "2026-11-28T14:02:08.284019+00:00",
    "candidates": 3,
    "due": 7,
@@ -6966,6 +6958,14 @@
    "labelled": 2,
    "matched": 2,
    "new": 4
+  },
+  {
+   "at": "2026-11-29T18:32:24.180412+00:00",
+   "candidates": 3,
+   "due": 3,
+   "labelled": 3,
+   "matched": 3,
+   "new": 0
   }
  ],
  "version": "soccer-team-rules-v1"
