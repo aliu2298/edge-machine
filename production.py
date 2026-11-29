@@ -79,11 +79,11 @@ def _overview_note(key, raised_at, v3_since, v4_since, older_keys):
         bits.append(f"Stake raised {day(at)}.")
     spec = PL.OWN_PAIRS.get(key)
     if spec and spec[1] == "v4" and v4_since:
-        bits.append(f"Version 4 from {day(v4_since)}.")
+        bits.append(f"Nov 8 rules from {day(v4_since)}.")
     elif spec and spec[1] == "v3" and v3_since:
-        bits.append(f"Version 3 from {day(v3_since)}" + (f" to {day(v4_since)}." if v4_since else "."))
+        bits.append(f"Nov 3 rules from {day(v3_since)}" + (f" to {day(v4_since)}." if v4_since else "."))
     elif spec and spec[1] == "v2" and v3_since:
-        bits.append(f"First version, until {day(v3_since)}.")
+        bits.append(f"Nov 2 rules, until {day(v3_since)}.")
     return " ".join(bits)
 
 
@@ -1687,7 +1687,7 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
         rows = "".join(cards[i] for i in grp["rows"])
         older_html = ""
         if grp.get("older"):
-            older_html = (f'<details class="fold"><summary>Older versions<span class="mut sm">· {("version 2 ended " + esc(v3_since) + ", version 3 ended " + esc(v4_since)) if v4_since else ("version 2, ended " + esc(v3_since))}</span></summary>'
+            older_html = (f'<details class="fold"><summary>Older versions<span class="mut sm">· {("Nov 2 rules ended " + esc(v3_since) + ", Nov 3 rules ended " + esc(v4_since)) if v4_since else ("Nov 2 rules, ended " + esc(v3_since))}</span></summary>'
                      f'<div class="tbl"><table>{pairs_head}{"".join(cards[i] for i in grp["older"])}</table></div></details>')
         sections.append(
             f'<details class="fold sport-fold" data-sport="{esc(sport_key(g))}"'

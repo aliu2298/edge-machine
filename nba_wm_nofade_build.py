@@ -160,7 +160,7 @@ def first_hour_block(state=None, tracker=None):
     rows = (_hrow("NO fade, first hour · 75% bid", b["head"], True, H.read_text(b))
             + _hrow("Same, strict sells (a print above the target only)", b["head_strict"])
             + _hrow("Side row · first hour · 65% bid", b["side"])
-            + _hrow("Same nights, 65% bid all game (the version 4 bid)", b["all65"])
+            + _hrow("Same nights, 65% bid all game (the Nov 8 bid)", b["all65"])
             + _hrow("Same nights, 75% bid all game", b["all75"])
             + _hrow("Blind row (a random bucket of the same game at about the same price, bought and held)", b["blind"]))
     table = ('<div class="tbl"><table class="nofade-1h"><tr><th>Row</th><th class="num">Fills</th><th class="num">Sold back</th>'

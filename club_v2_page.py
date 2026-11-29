@@ -43,24 +43,25 @@ def read_text(n):
     return f"{n} settled · second read due"
 
 
-def version_lines(groups, cost, tag=""):
-    """groups: {version key: [picks]} for v1, cushion, value, control. One line each. `tag` follows the label (" · incl. backfill" on a combined record)."""
+def version_lines(groups, cost, tag="", versions=VERSIONS):
+    """groups: {version key: [picks]} for v1, cushion, value, control. One line each. `tag` follows the label (" · incl. backfill" on a combined record).
+    `versions` names them (Club 90 passes its dated rule names, 2026-11-29)."""
     out = ""
-    for key, label in VERSIONS:
+    for key, label in versions:
         s = stats(groups.get(key) or [], cost)
         out += (f'<p class="sm club-version" data-version="{esc(key)}"><b>{esc(label)}{esc(tag)}</b> · {wl(s)} · {pct(s["ret"])} after fees · {s["open"]} open · '
                 f'read at {REVIEW[0]}, then {REVIEW[1]} ({esc(read_text(s["n"]))})</p>')
     return out
 
 
-def category_table(cats, cost, read=True):
+def category_table(cats, cost, read=True, versions=VERSIONS):
     """cats: [(label, {version key: [picks]})]. Rows = category, columns = version, then the v1 read status (n of 10, then 30)."""
     rows = ""
     for label, groups in cats:
-        cells = "".join(f'<td class="num">{esc(cell_text(stats(groups.get(k) or [], cost)))}</td>' for k, _ in VERSIONS)
+        cells = "".join(f'<td class="num">{esc(cell_text(stats(groups.get(k) or [], cost)))}</td>' for k, _ in versions)
         status = f'<td>{esc(read_text(stats(groups.get("v1") or [], cost)["n"]))}</td>' if read else ""
         rows += f'<tr><td><b>{esc(label)}</b></td>{cells}{status}</tr>'
-    head = "".join(f'<th class="num">{esc(l)}</th>' for _, l in VERSIONS)
+    head = "".join(f'<th class="num">{esc(l)}</th>' for _, l in versions)
     return f'<div class="tbl"><table class="club-cats"><tr><th>Category</th>{head}{"<th>Read</th>" if read else ""}</tr>{rows}</table></div>'
 
 
