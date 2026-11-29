@@ -58,7 +58,7 @@ rows_ = NP.sandbox_rows(nofade, V4.load("/nonexistent", V4.RULE_V3), s)
 check("the two v5 rows are paper, not Production, with the plain label", [(r["name"], r["prod"], r["label"]) for r in rows_[2:]],
       [("nba_wm_yes_v5", False, "NBA margin YES · Nov 11 rules (paper)"), ("nba_wm_nofade_v5", False, "NBA margin NO · Nov 11 rules (paper)")])
 yp, np_ = NP.yes5_panel(s, V4.load("/nonexistent")), NP.no5_panel(nofade, NOW.isoformat())
-check("the panels carry the plain words, the pre-registration path and the comparison", all(("Paper test · candidate next version · Production still runs v4" in x and V5.PREREG in x and "Against version 4" in x) for x in (yp, np_)), True)
+check("the panels carry the plain words, the pre-registration path and the comparison", all(("Paper test · candidate to follow the Nov 8 rules" in x and V5.PREREG in x and "Against the Nov 8 rules" in x) for x in (yp, np_)), True)
 check("no guarded phrase, no inline style", (sandbox_audit.COPY_RE.search(yp + np_), "style=" in yp + np_), (None, False))
 N.phase_of = orig_phase
 

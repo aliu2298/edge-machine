@@ -28,7 +28,7 @@ NO_DIP = 0.65
 ALT_LADDER = ("11+", "11-15", "16-25", "26+")
 NO_BUCKETS = ("1-5", "6-10") + ALT_LADDER
 RULE_V5 = dict(lane=YES_LANE, version=YES_VERSION, path=PATH, since=SINCE, buckets=("6-10", "11-20"), max_fav=V4.MAX_FAV_SHARE, sells=V4.SELLS)
-LABEL = "Paper test · candidate next version · Production still runs v4"
+LABEL = "Paper test · candidate to follow the Nov 8 rules"
 
 
 def load(path=None):

@@ -22,11 +22,11 @@ PREREG = "docs/prereg_nba_wm_yes_610_2026-11-29.md"
 LANE = "nba_wm_yes_610"
 VERSION = "wm-yes-610-nov29"
 NAME = "NBA margin YES 6-10 · Nov 29 rules"
-CONTROL_NAME = "NBA margin YES v3 · 1-5 + 6-10 pooled (control)"
+CONTROL_NAME = "NBA margin YES · Nov 3 rules · 1-5 + 6-10 pooled (control)"
 REGISTERED = "2026-11-28"
 SINCE = "2026-11-29"                       # the Nov 29 (ET) slate
 READ_N, JUDGE_N = 10, 30
-HINDSIGHT = ("Hindsight, not counted: the version 3 paper nights 2026-11-08 to 2026-11-27 split by bucket, 6-10 +5.3% on 130 entries, "
+HINDSIGHT = ("Hindsight, not counted: the Nov 3 rules' paper nights 2026-11-08 to 2026-11-27 split by bucket, 6-10 +5.3% on 130 entries, "
              "1-5 −12.6% on 136. The bucket was picked after seeing them.")
 RULE_610 = dict(V4.RULE_V3, lane=LANE, version=VERSION, path=PATH, since=SINCE, buckets=("6-10",))
 
@@ -95,8 +95,8 @@ def index_html(state=None, v3p=None):
             f'<tr data-lane="{LANE}_control"><td><b>{CONTROL_NAME}</b></td><td><a href="./nba.html#wm-yes-610-row">NBA</a></td>'
             f'<td class="num">{c["won"]}/{c["n"]}</td><td class="num">{_pct(c["roi"])}</td><td>{span(cs) if cs else same}</td>'
             f'<td>control · pooled</td></tr>')
-    return ('<section id="wm-yes-610-index"><h2>NBA margin YES 6-10</h2><p class="shell-kicker">The version 3 YES split on the 6-10 bucket only, '
-            f'fresh from {SINCE} · its control is the full version 3 rule (1-5 + 6-10, pooled) on the same nights · paper · not in Production</p>'
+    return ('<section id="wm-yes-610-index"><h2>NBA margin YES 6-10</h2><p class="shell-kicker">The Nov 3 YES split on the 6-10 bucket only, '
+            f'fresh from {SINCE} · its control is the full Nov 3 rule (1-5 + 6-10, pooled) on the same nights · paper · not in Production</p>'
             '<div class="tbl"><table class="shadow-index"><tr><th>Lane</th><th>Page</th><th class="num">Won/entries</th><th class="num">Return after fees</th>'
             '<th>Span</th><th>Status</th></tr>' + body + '</table></div></section>')
 

@@ -6,7 +6,7 @@ import fmt
 import nba_qlines as Q
 import nba_qlines_build as B
 
-VKIND = (("v1", "v1"), ("cushion", "v2 cushion"), ("value", "v2 value"), ("control", "control"))
+VKIND = B.KINDS                                    # the dated rule names (2026-11-29)
 
 
 def verdict(n, roi):
@@ -35,7 +35,7 @@ def lane_ids(sec, d):
 
 
 def rows(state):
-    """One row per section, direction and version (v1, v2 cushion, v2 value) and the control: 48 in all."""
+    """One row per section, direction and rule (the Nov 23, Nov 25 cushion and Nov 25 value rules) and the control: 48 in all."""
     out = []
     for sec in Q.SECTIONS:
         for d in Q.DIRS:
@@ -47,8 +47,11 @@ def rows(state):
                 line = Q.LINES[sec][d]
                 a = dict(n=s["n"], won=s["won"], n_price=0, roi_fee=s["ret"], expected=None, unit="bet")
                 name = ids[kind]
-                title = B.line_name(state, sec, d, kind)          # the one name the rule has on the page (2026-11-28)
-                inc = " · incl. backfill" if B.has_backfill(picks) else ""
+                # The whole record, backfill included: the name says so and the read states its span (2026-11-29), so it never shares a name
+                # with the live-only row of the same rule in the Club 90 tables.
+                title = B.line_name(state, sec, d, kind, pooled=True)
+                sp = B.span(picks)
+                inc = f" · {sp}" if sp and B.has_backfill(picks) else ""
                 out.append(dict(
                     name=name, sport="nba_qlines", meta=dict(label=title, kind="Rule"), a=a, prod=False, open=s["open"], since=Q.REGISTERED,
                     v=verdict(s["n"], s["ret"]), label=title, market=f"{Q.NAMES[sec].capitalize()} total {d} {line:g}",
@@ -60,8 +63,8 @@ def rows(state):
 def detail(state, sec, d, kind, picks):
     line = Q.LINES[sec][d]
     what = {"v1": f"Bets the {d} {line:g} line when a team clears it at {Q.THRESHOLD * 100:.0f}% or better over {Q.MIN_GAMES}+ games before tonight; the nearest rung 1 to 3 points harder if it is not listed.",
-            "cushion": f"Same gate as v1; bets the hardest listed rung the team still clears at {Q.THRESHOLD * 100:.0f}% over {Q.V2_MIN_GAMES}+ games.",
-            "value": f"Same gate as v1; bets the rung with the biggest hit rate minus cost, {Q.V2_VALUE_MIN * 100:.0f} points or more.",
+            "cushion": f"Same gate as the {B.day(Q.REGISTERED)} rules; bets the hardest listed rung the team still clears at {Q.THRESHOLD * 100:.0f}% over {Q.V2_MIN_GAMES}+ games.",
+            "value": f"Same gate as the {B.day(Q.REGISTERED)} rules; bets the rung with the biggest hit rate minus cost, {Q.V2_VALUE_MIN * 100:.0f} points or more.",
             "control": f"The {d} {line:g} line in every game that night, qualifying or not, read at the same moment as the lane."}[kind]
     rows_ = [dict(p, line=p.get("line", line)) for p in picks]
     bets = P.bets_block(rows_, lambda p: B.game_name(p["game"]), lambda p: f"{B.version_of(p) if kind != 'control' else 'control'} · {p['section']} {p['direction']} {p['rung']:g}",

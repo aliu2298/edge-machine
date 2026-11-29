@@ -66,23 +66,24 @@ check("the picks table holds v1 and v2 only, none read yet, ranked best first",
 check("a rule with no settled entry ranks last", B.ranked([dict(rule="a", name="a", s=dict(roi=None, n=0)), dict(rule="b", name="b", s=dict(roi=-1.0, n=1))])[1][-1]["rule"], "a")
 
 print("\nnames")
-check("the name shows every rung it covers and the version", (B.line_name(st, "1Q", "under", "control"), B.line_name(st, "1H", "over", "v1")),
-      ("1Q under 58.5/59.5 · control", "1H over 104.5/105.5 · v1"))
-check("a rule with no entry is named by its configured line", B.line_name(st, "3Q", "over", "value"), "3Q over 53.5 · v2 value")
+check("the name shows every rung it covers and its dated rules", (B.line_name(st, "1Q", "under", "control"), B.line_name(st, "1H", "over", "v1")),
+      ("1Q under 58.5/59.5 · control", "1H over 104.5/105.5 · Nov 23 rules"))
+check("a rule with no entry is named by its configured line", B.line_name(st, "3Q", "over", "value"), "3Q over 53.5 · Nov 25 value rules")
 every = [B.line_name(st, sec, d, k) for sec in Q.SECTIONS for d in Q.DIRS for k, _l in B.KINDS]
 check("names are unique across all 48 rules", len(set(every)), 48)
 rows = NI.rows(st)
-check("the NBA page's Rules rows use the same names", {r["name"]: r["label"] for r in rows}[Q.lane("1Q", "under", True)], "1Q under 58.5/59.5 · control")
-check("a Rules row whose record includes backfill says so; a live-only one does not",
-      ({r["name"]: r["read"] for r in rows}[Q.lane("1Q", "under", True)].endswith("incl. backfill"),
-       {r["name"]: r["read"] for r in rows}[Q.lane("2Q", "under", True)].endswith("incl. backfill")), (True, False))
+check("the NBA page's Rules rows (the whole record) name the backfill they pool in (2026-11-29)", {r["name"]: r["label"] for r in rows}[Q.lane("1Q", "under", True)], "1Q under 58.5/59.5 · control · incl. Nov 23 backfill")
+lab = {r["name"]: (r["label"], r["read"]) for r in rows}
+check("a Rules row whose record includes backfill says so in its name and states its span; a live-only one does not",
+      (lab[Q.lane("1Q", "under", True)][0].endswith("incl. Nov 23 backfill"), " to " in lab[Q.lane("1Q", "under", True)][1],
+       "backfill" in lab[Q.lane("2Q", "under", True)][0]), (True, True, False))
 
 print("\nthe section")
 sec = B.section(st, {"games": []})
 check("the live tables open the Club 90 section, before the combined version lines",
       0 < sec.find('id="qlines-live"') < sec.find('class="sm club-version"'), True)
 check("both titles", ("Club 90 picks" in sec, "Controls (every game&#x27;s line)" in sec or "Controls (every game's line)" in sec), (True, True))
-check("the combined lines are labelled incl. backfill", ("v1 · incl. backfill" in sec, "All sections (incl. backfill):" in sec), (True, True))
+check("the combined lines are labelled incl. Nov 23 backfill", ("Nov 23 rules · incl. Nov 23 backfill" in sec, "All sections (incl. Nov 23 backfill):" in sec), (True, True))
 live_html = B.live_tables(st)
 check("no dollar amounts, no profit column, no guarded phrase", ("$" in live_html, "Profit" in live_html, sandbox_audit.COPY_RE.search(live_html)), (False, False, None))
 clean = Q.empty()

@@ -171,9 +171,9 @@ print("\npage")
 html = B.section(st, doc)
 check("eight collapsed folds (bets, the six sections, rule details), none open", (html.count('class="fold nba-qline"'), bool(re.search(r"<details[^>]*\bopen\b", html))), (8, False))
 check("the sections in order", [s for s in ("1q", "2q", "3q", "4q", "1h", "2h") if f'id="qlines-{s}"' in html], ["1q", "2q", "3q", "4q", "1h", "2h"])
-check("one line a version (v1, v2 cushion, v2 value, control), each with the read rule", [x for x in ("v1", "v2 cushion", "v2 value", "control") if f"<b>{x}</b> · " in html] == ["v1", "v2 cushion", "v2 value", "control"]
+check("one line a rule (Nov 23, Nov 25 cushion, Nov 25 value, control), each with the read rule", [x for x in ("Nov 23 rules", "Nov 25 cushion rules", "Nov 25 value rules", "control") if f"<b>{x}" in html] == list(("Nov 23 rules", "Nov 25 cushion rules", "Nov 25 value rules", "control"))
       and "read at 10, then 30" in html, True)
-check("the category table: a row per category and line, columns v1 | v2 cushion | v2 value | control", (html.count('class="club-cats"'), "<th>Category</th>" in html and all(f'<th class="num">{x}</th>' in html for x in ("v1", "v2 cushion", "v2 value", "control")),
+check("the category table: a row per category and line, a column per dated rule and the control", (html.count('class="club-cats"'), "<th>Category</th>" in html and all(f'<th class="num">{x}</th>' in html for x in ("Nov 23 rules", "Nov 25 cushion rules", "Nov 25 value rules", "control")),
       html[html.index('class="club-cats"'):].split("</table>")[0].count("<tr>") - 1), (1, True, 12))
 check("the qualifying line stays", "Qualifying now" in html, True)
 check("a collapsed team cushion table per direction: hit rate, median cushion, safe line, last v2 value rung", ("Team cushions · over" in html, "Median cushion" in html, "Safe line" in html), (True, True, True))
@@ -181,7 +181,7 @@ check("the 3Q table lists the qualifying teams with hits/games", "10/10" in html
 check("header: entries and the tracker's last day, not games read", ("0 entries" in html or "1 entry" in html or "entries" in html, "games read" in html, "tracker through" in html), (True, False, True))
 check("the tables carry no thead (sandbox_build.label_cells names their cells for the phone cards)", "<thead" in html, False)
 labelled = sandbox_build.label_cells(html)
-check("after labelling: the record cells carry their column names", all(f'data-l="{c}"' in labelled for c in ("Category", "v1", "v2 cushion", "v2 value", "control", "Cleared by", "Actual")), True)
+check("after labelling: the record cells carry their column names", all(f'data-l="{c}"' in labelled for c in ("Category",) + ("Nov 23 rules", "Nov 25 cushion rules", "Nov 25 value rules", "control") + ("Cleared by", "Actual")), True)
 check("the open team table lists only teams at 85%+ (a 40% team is in All teams only)", ('<td><b>CCC</b></td>' in B.teams_table(doc["games"], "3Q", "over"), '<td><b>CCC</b></td>' in B.teams_table(doc["games"], "3Q", "over", True)), (False, True))
 check("team codes follow Kalshi's (ESPN NY, SA, GS, NO, UTAH, WSH)", [B.code(x) for x in ("NY", "SA", "GS", "NO", "UTAH", "WSH", "MIL")], ["NYK", "SAS", "GSW", "NOP", "UTA", "WAS", "MIL"])
 check("every one of the 30 teams maps to a code the leaderboard uses", sorted(B.code(t) for t in {x for g in live for x in (g["home"], g["away"])}) == sorted(
@@ -258,8 +258,8 @@ print("\ncopy")
 ov = B.section(stb, bdoc)
 a24 = Q.stats([p for s in Q.SECTIONS for d in Q.DIRS for p in stb["rules"][Q.lane(s, d)]["picks"]])
 b24 = Q.stats([p for s in Q.SECTIONS for d in Q.DIRS for p in stb["rules"][Q.lane(s, d, True)]["picks"]])
-check("an overall line under the header: lane won-lost, return v blind return and its won-lost, labelled incl. backfill (2026-11-28)",
-      f'<b>All sections (incl. backfill):</b> {a24["won"]}-{a24["n"] - a24["won"]} · {B._pct(a24["ret"], True)} v blind {B._pct(b24["ret"], True)} ({b24["won"]}-{b24["n"] - b24["won"]})</p>' in ov, True)
+check("an overall line under the header: lane won-lost, return v blind return and its won-lost, labelled incl. Nov 23 backfill (2026-11-29)",
+      f'<b>All sections (incl. Nov 23 backfill):</b> {a24["won"]}-{a24["n"] - a24["won"]} · {B._pct(a24["ret"], True)} v blind {B._pct(b24["ret"], True)} ({b24["won"]}-{b24["n"] - b24["won"]})</p>' in ov, True)
 check("the overall return is profit over price plus fee across the settled rows",
       round(a24["ret"], 6), round(sum(p["profit"] for ln in stb["rules"].values() for p in ln["picks"] if p["rule"].count("blind") == 0 and p.get("profit") is not None)
                                    / sum(Q.cost(p["price"]) for ln in stb["rules"].values() for p in ln["picks"] if p["rule"].count("blind") == 0 and p.get("profit") is not None), 6))
@@ -344,7 +344,7 @@ bs["rules"]["nba_qlines_v2_3Q_over_cushion"]["picks"] = [mkp("d", "2026-11-25T01
 bh = B.bets_html(bs)
 live_part = bh.split("Backfilled entries")[0]
 check("newest first: the Nov 25 open bet, then the Nov 25 01:00 v2 bet, then the Nov 24 one", [x for x in re.findall(r"<tr><td>([^<]*)</td>", live_part)][:3], [fmt_when("2026-11-25T23:00:00+00:00"), fmt_when("2026-11-25T01:00:00+00:00"), fmt_when("2026-11-24T23:00:00+00:00")])
-check("each bet names its version, category and rung; the actual and 'cleared by' show, green for a win and red for a miss", ("v2 cushion · 3Q over 54.5" in bh, '<span class="pos">+9.5</span>' in bh, '<span class="neg">−2.5</span>' in bh, "<td class=\"num\">64</td>" in bh), (True, True, True, True))
+check("each bet names its version, category and rung; the actual and 'cleared by' show, green for a win and red for a miss", ("Nov 25 cushion rules · 3Q over 54.5" in bh, '<span class="pos">+9.5</span>' in bh, '<span class="neg">−2.5</span>' in bh, "<td class=\"num\">64</td>" in bh), (True, True, True, True))
 check("the backfilled bet is under the toggle, not in the live list", ("−2.5" in bh.split("Backfilled entries")[1], "−2.5" in live_part), (True, False))
 
 print("\nALL PASS" if not FAILS else f"\n{len(FAILS)} FAILED: {FAILS}")

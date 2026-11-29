@@ -17,6 +17,8 @@ import nba_wm_v3 as V3
 
 YES_ID, NO_ID = "nba_winmargin_live", "nba_wm_nofade"
 V1_ID = "nba_winmargin_split"      # paper version 1 (folded 2026-11-02): its record stays
+# The win margin rule sets by the day each started (2026-11-29, Olu via the coordinator: dated names in place of version numbers).
+WM_RULES = {4: "Nov 8 rules", 3: "Nov 3 rules", 2: "Nov 2 rules", 1: "Oct 30 paper rules"}
 SAMPLE_ID = "nba_winmargin_split_insample"
 # The moneyline underdog (nba_ml_dog_tp50) was demoted to a blind baseline and retired on 2026-11-01: it sits in the
 # page's Retired fold (nba_pace_build), not here.
@@ -146,8 +148,8 @@ def _head_record(L, v3):
     since = (v3 or {}).get("since")
     if not since:
         return f"{CB.voided_line(L)}{_record(L)}"
-    return (_v3_block("Version 3", V3.yes_rows(v3), since, "wm-yes-v3")
-            + f'<details class="section-disclosure" id="wm-yes-v2"><summary><b>Version 2 (to the night before {esc(since)})</b><span>entries judged from prints; its record stays</span></summary>'
+    return (_v3_block(WM_RULES[3], V3.yes_rows(v3), since, "wm-yes-v3")
+            + f'<details class="section-disclosure" id="wm-yes-v2"><summary><b>{WM_RULES[2]} (to the night before {esc(since)})</b><span>entries judged from prints; its record stays</span></summary>'
               f'{CB.voided_line(L)}{_record(L)}</details>')
 
 
@@ -156,7 +158,7 @@ def lane_card(anchor, title, L, sample=None, v1=None, v3=None):
     skipped = f'<p class="sm mut">Skipped as unverified ask: {bad}.</p>' if bad else ""
     folds = _folds(L, sample)
     if v1 is not None:
-        folds += ('<details class="section-disclosure" id="wm-yes-v1"><summary><b>Paper version 1 (folded)</b>'
+        folds += ('<details class="section-disclosure" id="wm-yes-v1"><summary><b>' + WM_RULES[1] + ' (folded)</b>'
                   f'<span>{esc(v1.get("since"))} to 2026-11-01 · sells filled on a print at the target</span></summary>'
                   '<p class="sm mut">The paper lane before it mirrored live orders (a resting sell fills only through its target). '
                   f'Its record stays as it was; it is not the Production record.</p>{_record(v1)}</details>')
@@ -172,8 +174,8 @@ def _nofade_record(nofade, v3, since):
     """Version 3 as the headline once it has started, version 2 then as its own labelled fold; else version 2's headline row."""
     if not since:
         return NB.variant_rows(nofade, False, dips=(N.HEAD,), phase="v2")
-    return (_v3_block("Version 3", V3.no_games(v3), since, "wm-no-v3")
-            + f'<details class="section-disclosure" id="wm-no-v2"><summary><b>Version 2 (to the night before {esc(since)})</b><span>entries judged from prints; its record stays</span></summary>'
+    return (_v3_block(WM_RULES[3], V3.no_games(v3), since, "wm-no-v3")
+            + f'<details class="section-disclosure" id="wm-no-v2"><summary><b>{WM_RULES[2]} (to the night before {esc(since)})</b><span>entries judged from prints; its record stays</span></summary>'
               f'{NB.variant_rows(nofade, False, dips=(N.HEAD,), phase="v2")}</details>')
 
 
@@ -195,7 +197,7 @@ def nofade_card(chaos, nofade, v3=None):
     g = N.game_rows(nofade["entries"], head, None, "v2")
     c1 = N.counts(nofade["entries"], None, "v1")
     last = nofade.get("last_run")
-    v1 = ('<details class="section-disclosure" id="nofade-v1"><summary><b>Paper version 1 (folded)</b>'
+    v1 = ('<details class="section-disclosure" id="nofade-v1"><summary><b>' + WM_RULES[1] + ' (folded)</b>'
           f'<span>{esc(N.SINCE)} to {esc(N.V2_FROM)}, fills and sells on a print at the price · {c1["games"]} games read</span></summary>'
           '<p class="sm mut">The paper lane before it mirrored live orders (a post-only bid, fills and sells strictly through the price). '
           f'Its record stays as it was; it is not the Production record.</p>{NB.variant_rows(nofade, False, dips=(N.HEAD,), phase="v1")}</details>')

@@ -56,25 +56,25 @@ RULE_LINES_V4 = {
     YES_ID: ("Entry: buy YES on a 1-5, 6-10 or 11-20 win margin bucket (either team) at the ask, 10-20c, an hour before the tip; "
              "skip a game whose favourite's pregame win share is 70% or more.",
              "Exit: rest half at 2x and half at 2.5x of the ask, filled only by prints strictly through the target from the tip on; "
-             "the rest is held to settlement. Traded live from the night of 2026-11-08 (version 4) until 2026-11-28; Sandbox paper since."),
+             "the rest is held to settlement. Traded live from the night of 2026-11-08 (the Nov 8 rules) until 2026-11-28; Sandbox paper since."),
     NO_ID: ("Entry: after the tip, rest a post-only NO bid at 65% of a bucket's pregame NO price (10-95c); a bucket already at "
             "or under the bid at the tip is no entry.",
             "Exit: sell it back at the pregame price on a print strictly above it, else hold to settlement. "
-            "Traded live from the night of 2026-11-08 (version 4) until 2026-11-28; Sandbox paper since."),
+            "Traded live from the night of 2026-11-08 (the Nov 8 rules) until 2026-11-28; Sandbox paper since."),
 }
 RULE_LINES_PAPER = {
     YES3P_ID: ("Entry: buy YES on a 1-5 or 6-10 win margin bucket (either team) at the ask, 10-20c, an hour before the tip; no matchup skip.",
                "Exit: rest half at 2x and half at 3x, filled only by prints strictly through the target from the tip on; the rest is held. "
-               "Sandbox, paper: the version 3 rule, kept running from the night of 2026-11-08 to compare with Production."),
+               "Sandbox, paper: the Nov 3 rules, kept running from the night of 2026-11-08 to compare with Production."),
     NO75_ID: ("Entry: after the tip, rest a post-only NO bid at 75% of a bucket's pregame NO price (10-95c); a bucket already at "
               "or under the bid at the tip is no entry.",
               "Exit: sell it back at the pregame price on a print strictly above it, else hold to settlement. "
-              "Sandbox, paper: the version 3 rule, kept running from the night of 2026-11-08 to compare with Production."),
+              "Sandbox, paper: the Nov 3 rules, kept running from the night of 2026-11-08 to compare with Production."),
 }
 RULE_LINES_610 = (
     "Entry: buy YES on a 6-10 win margin bucket (either team) at the ask, 10-20c, an hour before the tip; no matchup skip. No 1-5, 11-20 or 21+.",
     "Exit: rest half at 2x and half at 3x of the ask, filled only by prints strictly through the target from the tip on; the rest is held to settlement. "
-    "Sandbox, paper: the version 3 YES rule on the 6-10 bucket only.")
+    "Sandbox, paper: the Nov 3 YES rule on the 6-10 bucket only.")
 RULE_LINES_V5 = {
     YES5_ID: ("Entry: buy YES on a 6-10 or 11-20 win margin bucket (either team) at the ask, 10-20c, an hour before the tip; skip a game whose "
               "favourite's pregame win share is 70% or more. No 1-5 and no 21+.",
@@ -291,9 +291,9 @@ def switch_note(v4p):
     """The one-paragraph note on what changed and when, in the Production folds (2026-11-08)."""
     since = (v4p or {}).get("since")
     when = f"from the night of {esc(since)}" if since else f"from the night of {esc(SWITCH_ON)} (its first entries have not settled yet)"
-    return ('<p class="sm"><b>What changed.</b> Production moved to version 4 ' + when + ': the YES split also buys the 11-20 bucket, skips games whose '
+    return ('<p class="sm"><b>What changed.</b> Production moved to the Nov 8 rules ' + when + ': the YES split also buys the 11-20 bucket, skips games whose '
             'favourite has a 70% or higher pregame win share, and sells half at 2x and half at 2.5x (was 2x and 3x); the NO fade bids at 65% of '
-            'the pregame price (was 75%). The record starts fresh. Version 3 stays below under Older versions, and the version 3 YES rule and '
+            'the pregame price (was 75%). The record starts fresh. The Nov 3 rules stay below under Older versions, and the Nov 3 YES rule and '
             'the 75% bid keep running on paper in the Sandbox, to compare.</p>')
 
 
@@ -308,12 +308,12 @@ def pre_switch_fold(v4, nofade, kind):
     """The Sandbox paper lanes of 2026-11-06 (the version 4 rules before they were Production): the nights before the switch, apart."""
     if kind == "yes":
         rows = [r for r in V4.yes_rows(v4 or {"rows": {}}) if r["night"] < SWITCH_ON]
-        body = _block("Version 4 rule on paper", rows, V4.SINCE_YES, "wm-yes-v4-paper",
+        body = _block(f"{NL.WM_RULES[4]} on paper", rows, V4.SINCE_YES, "wm-yes-v4-paper",
                       "the tracker's rows as the entries, fills replayed from prints; the nights before the switch")
     else:
         rows = [r for r in V4.no_games(nofade) if r["night"] < SWITCH_ON]
         body = _block("NO fade 65% on paper", rows, V4.SINCE_NO, "wm-no-65-paper", "the 65% bid replayed from prints; the nights before the switch")
-    return fold("Sandbox paper before the switch", f"{V4.SINCE_YES} to the night before {SWITCH_ON}, the version 4 rule on paper", body)
+    return fold("Sandbox paper before the switch", f"{V4.SINCE_YES} to the night before {SWITCH_ON}, the {NL.WM_RULES[4]} on paper", body)
 
 
 def yes_panel(chaos, nofade, v3, latest, v4p=None, v4=None):
@@ -324,15 +324,15 @@ def yes_panel(chaos, nofade, v3, latest, v4p=None, v4=None):
     ch_tag = stale_tag(chaos.get("last_run"), latest)
     nf_tag = stale_tag(nofade.get("last_run"), latest)
     if since4:
-        head = NL._v3_block("Version 4", V3.yes_rows(v4p), since4, "wm-yes-v4")
+        head = NL._v3_block(NL.WM_RULES[4], V3.yes_rows(v4p), since4, "wm-yes-v4")
     else:
-        head = (NL._v3_block("Version 3", V3.yes_rows(v3), since, "wm-yes-v3") if since else (NL._record(L) if L else ""))
+        head = (NL._v3_block(NL.WM_RULES[3], V3.yes_rows(v3), since, "wm-yes-v3") if since else (NL._record(L) if L else ""))
     out = "".join(f'<p class="sm sp-rule-line">{esc(x)}</p>' for x in (RULE_LINES_V4 if since4 else RULE_LINES)[YES_ID]) + switch_note(v4p) + bucket_priority_note(v3, v4p) + head
     cur_rows = V3.yes_rows(v4p) if since4 else (V3.yes_rows(v3) if since else [])
     if cur_rows:
         yr = cur_rows
         hold = (sum(r["hold_roi"] for r in yr) / len(yr)) if yr else None
-        hold_line = (f'<p class="sm">Version {4 if since4 else 3} · the same {len(yr)} entries held to settlement: '
+        hold_line = (f'<p class="sm">{NL.WM_RULES[4 if since4 else 3]} · the same {len(yr)} entries held to settlement: '
                      f'{NL._pct(hold)} after fees (the split headline is {NL._pct(C.stats(yr)["roi"])}).</p>')
     else:
         hold_line = ""
@@ -343,15 +343,15 @@ def yes_panel(chaos, nofade, v3, latest, v4p=None, v4=None):
         out += fold("Alternate exits", "hold, sell all at 2x and the other exits, each against its hold control",
                     hold_line + (CB.variant_table(L, skip=(C.SPLIT,)) if others else ""), tag=ch_tag)
         v1 = lanes.get(NL.V1_ID)
-        older = (fold(f"Version 3 (to the night before {since4})", "executor decisions, fills from prints; its record stays",
-                      NL._v3_block("Version 3", V3.yes_rows(v3), since, "wm-yes-v3"), ident="wm-yes-v3-fold") if since4 else "")
-        older += (fold(f"Version 2 (to the night before {since})" if since else "Version 2", "entries judged from prints; its record stays",
+        older = (fold(f"{NL.WM_RULES[3]} (to the night before {since4})", "executor decisions, fills from prints; its record stays",
+                      NL._v3_block(NL.WM_RULES[3], V3.yes_rows(v3), since, "wm-yes-v3"), ident="wm-yes-v3-fold") if since4 else "")
+        older += (fold(f"{NL.WM_RULES[2]} (to the night before {since})" if since else NL.WM_RULES[2], "entries judged from prints; its record stays",
                        CB.voided_line(L) + NL._record(L), ident="wm-yes-v2", tag=ch_tag) if since else "")
         if v1 is not None:
-            older += fold("Paper version 1 (folded)", f"{v1.get('since')} to 2026-11-01 · sells filled on a print at the target",
+            older += fold(f"{NL.WM_RULES[1]} (folded)", f"{v1.get('since')} to 2026-11-01 · sells filled on a print at the target",
                           '<p class="sm mut">The paper lane before it mirrored live orders. Its record stays as it was; it is not the '
                           f'Production record.</p>{NL._record(v1)}', ident="wm-yes-v1")
-        out += fold("Older versions", "version 3, version 2 and paper version 1" if since4 else "version 2 and paper version 1", older)
+        out += fold("Older versions", f"the {NL.WM_RULES[3]}, the {NL.WM_RULES[2]} and the {NL.WM_RULES[1]}" if since4 else f"the {NL.WM_RULES[2]} and the {NL.WM_RULES[1]}", older)
         out += pre_switch_fold(v4, nofade, "yes")
         sample = lanes.get(NL.SAMPLE_ID)
         if sample is not None:
@@ -371,21 +371,21 @@ def no_panel(chaos, nofade, v3, latest, v4p=None, v4=None):
     c = N.counts(nofade["entries"], None, "v2")
     i = N.counts(nofade["entries"], True)
     c1 = N.counts(nofade["entries"], None, "v1")
-    head = (NL._v3_block("Version 4", V3.no_games(v4p), since4, "wm-no-v4") if since4 else
-            NL._v3_block("Version 3", V3.no_games(v3), since, "wm-no-v3") if since
+    head = (NL._v3_block(NL.WM_RULES[4], V3.no_games(v4p), since4, "wm-no-v4") if since4 else
+            NL._v3_block(NL.WM_RULES[3], V3.no_games(v3), since, "wm-no-v3") if since
             else NB.variant_rows(nofade, False, dips=(N.HEAD,), phase="v2"))
     out = "".join(f'<p class="sm sp-rule-line">{esc(x)}</p>' for x in (RULE_LINES_V4 if since4 else RULE_LINES)[NO_ID]) + switch_note(v4p) + bucket_priority_note(v3, v4p) + head
     out += f'<p class="sm mut">Skipped as unverified ask: {c["unverified"]} of {c["unverified"] + c["verified"]} buckets.</p>'
     out += fold("Alternate exits", f"the NO bid at 85% and {'75%' if since4 else '65%'} of pregame ({'65%' if since4 else '75%'} is the rule); it sells back at pregame, so no hold row",
                 NB.variant_rows(nofade, False, dips=tuple(x for x in N.DIPS if x != (V4P.NO_DIP if since4 else N.HEAD)), phase="v2"), tag=nf_tag)
-    older = (fold(f"Version 3 (to the night before {since4})", "executor decisions, fills from prints; its record stays",
-                  NL._v3_block("Version 3", V3.no_games(v3), since, "wm-no-v3"), ident="wm-no-v3-fold") if since4 else "")
-    older += (fold(f"Version 2 (to the night before {since})", "entries judged from prints; its record stays",
+    older = (fold(f"{NL.WM_RULES[3]} (to the night before {since4})", "executor decisions, fills from prints; its record stays",
+                  NL._v3_block(NL.WM_RULES[3], V3.no_games(v3), since, "wm-no-v3"), ident="wm-no-v3-fold") if since4 else "")
+    older += (fold(f"{NL.WM_RULES[2]} (to the night before {since})", "entries judged from prints; its record stays",
                    NB.variant_rows(nofade, False, dips=(N.HEAD,), phase="v2"), ident="wm-no-v2", tag=nf_tag) if since else "")
-    older += fold("Paper version 1 (folded)", f"{N.SINCE} to {N.V2_FROM}, fills and sells on a print at the price · {c1['games']} games read",
+    older += fold(f"{NL.WM_RULES[1]} (folded)", f"{N.SINCE} to {N.V2_FROM}, fills and sells on a print at the price · {c1['games']} games read",
                   '<p class="sm mut">The paper lane before it mirrored live orders. Its record stays as it was; it is not the Production record.</p>'
                   + NB.variant_rows(nofade, False, dips=(N.HEAD,), phase="v1"), ident="nofade-v1")
-    out += fold("Older versions", "version 3, version 2 and paper version 1" if since4 else "version 2 and paper version 1", older)
+    out += fold("Older versions", f"the {NL.WM_RULES[3]}, the {NL.WM_RULES[2]} and the {NL.WM_RULES[1]}" if since4 else f"the {NL.WM_RULES[2]} and the {NL.WM_RULES[1]}", older)
     out += pre_switch_fold(v4, nofade, "no")
     out += fold("In-sample research (not evidence)", f"{N.SINCE_IN} to {N.SINCE}, the days the rule was chosen on",
                 f'<p class="sm mut">The same rule on Oct 20-30. {i["games"]} games read, {i["unverified"]} of {i["unverified"] + i["verified"]} '
@@ -422,9 +422,9 @@ def _compare(rows_by_label):
 def yes3p_panel(v3p):
     yr = V4.yes_rows(v3p)
     out = "".join(f'<p class="sm sp-rule-line">{esc(x)}</p>' for x in RULE_LINES_PAPER[YES3P_ID])
-    out += ('<p class="sm mut">This row is the comparison: Production moved to version 4 on the night of ' + esc(SWITCH_ON) + ', and this is what the version 3 YES rule '
+    out += ('<p class="sm mut">This row is the comparison: Production moved to the Nov 8 rules on the night of ' + esc(SWITCH_ON) + ', and this is what the Nov 3 YES rule '
             'would have done since, on paper, with its own fresh record.</p>')
-    out += _block("Version 3 on paper", yr, V4.SINCE_V3_PAPER, "wm-yes-v3-paper", "the tracker's rows as the entries, fills replayed from prints")
+    out += _block(f"{NL.WM_RULES[3]} on paper", yr, V4.SINCE_V3_PAPER, "wm-yes-v3-paper", "the tracker's rows as the entries, fills replayed from prints")
     hold = (sum(r["hold_roi"] for r in yr) / len(yr)) if yr else None
     f2, f3 = sum(1 for r in yr if r["filled_2x"]), sum(1 for r in yr if r["filled_3x"])
     out += fold("Alternate exits", "the same entries held to settlement",
@@ -455,7 +455,7 @@ def yes610_panel(y610, v3p):
             f'judge at {Y610.JUDGE_N}. Pre-registered in {esc(Y610.PREREG)} before the first night.</p>'
             f'<p class="sm mut">{esc(Y610.HINDSIGHT)}</p>')
     out += _block(Y610.NAME, rs, Y610.SINCE, "wm-yes-610", "the tracker's rows as the entries, fills replayed from prints")
-    out += fold("Against its control", "the version 3 YES rule, 1-5 + 6-10 pooled, on the same nights",
+    out += fold("Against its control", "the Nov 3 YES rule, 1-5 + 6-10 pooled, on the same nights",
                 _compare([(Y610.NAME + " · " + Y610.span(rs), _g(rs)), (Y610.CONTROL_NAME + " · " + (Y610.span(cs) if cs else "the same nights"), _g(cs))]))
     hold = (sum(r["hold_roi"] for r in rs) / len(rs)) if rs else None
     out += fold("Alternate exits", "the same entries held to settlement",
@@ -466,17 +466,17 @@ def yes610_panel(y610, v3p):
 
 def _v5_head(label):
     return (f'<p class="sm"><b>{esc(label)}</b> · fresh record from {esc(V5.SINCE)}, review at 10 nights, decide at 30 entries. '
-            f'Pre-registered in {esc(V5.PREREG)} before the first night. Production is untouched and runs version 4.</p>')
+            f'Pre-registered in {esc(V5.PREREG)} before the first night. Production is untouched and runs the Nov 8 rules.</p>')
 
 
 def yes5_panel(v5y, v4):
     yr = V5.yes_rows(v5y)
     events = {r["event"] for r in yr}
     out = "".join(f'<p class="sm sp-rule-line">{esc(x)}</p>' for x in RULE_LINES_V5[YES5_ID]) + _v5_head(V5.LABEL)
-    out += _block("YES v5 on paper", yr, V5.SINCE, "wm-yes-v5", "the tracker's rows as the entries, fills replayed from prints")
-    out += fold("Against version 4", "the v4 rule on the same games, and on all of its games since the start",
-                _compare([("YES v5 · its games", _g(yr)), ("YES v4 rule · the same games", _g(V5.yes_v4_rows(v4, events=events))),
-                          ("YES v4 rule · all its games", _g(V5.yes_v4_rows(v4)))]))
+    out += _block("YES · Nov 11 rules on paper", yr, V5.SINCE, "wm-yes-v5", "the tracker's rows as the entries, fills replayed from prints")
+    out += fold("Against the Nov 8 rules", "the Nov 8 rule on the same games, and on all of its games since the start",
+                _compare([("YES · Nov 11 rules · its games", _g(yr)), ("YES · Nov 8 rules · the same games", _g(V5.yes_v4_rows(v4, events=events))),
+                          ("YES · Nov 8 rules · all its games", _g(V5.yes_v4_rows(v4)))]))
     hold = (sum(r["hold_roi"] for r in yr) / len(yr)) if yr else None
     out += fold("Alternate exits", "the same entries held to settlement",
                 f'<p class="sm">The same {len(yr)} entries held: {NL._pct(hold)} after fees (the split headline is {NL._pct(C.stats(yr)["roi"])}).</p>')
@@ -502,10 +502,10 @@ def no5_panel(nofade, latest):
     g5 = V5.no_games(nofade)
     events = {r["event"] for r in g5}
     out = "".join(f'<p class="sm sp-rule-line">{esc(x)}</p>' for x in RULE_LINES_V5[NO5_ID]) + _v5_head(V5.LABEL)
-    out += _block("NO fade v5", g5, V5.SINCE, "wm-no-v5", "the 65% bid replayed from prints under the follower's strict rules")
-    out += fold("Against version 4", "the v4 rule (65% on every bucket) on the same games, and on all of its games since the start",
-                _compare([("NO v5 · its games", g5), ("NO v4 rule · the same games", V5.no_v4_games(nofade, events=events)),
-                          ("NO v4 rule · all its games", V5.no_v4_games(nofade))]), tag=nf_tag)
+    out += _block("NO · Nov 11 rules", g5, V5.SINCE, "wm-no-v5", "the 65% bid replayed from prints under the follower's strict rules")
+    out += fold("Against the Nov 8 rules", "the Nov 8 rule (65% on every bucket) on the same games, and on all of its games since the start",
+                _compare([("NO · Nov 11 rules · its games", g5), ("NO · Nov 8 rules · the same games", V5.no_v4_games(nofade, events=events)),
+                          ("NO · Nov 8 rules · all its games", V5.no_v4_games(nofade))]), tag=nf_tag)
     return out
 
 

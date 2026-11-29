@@ -30,7 +30,21 @@ def _pct(v, sign=False, d=1):
     return "—" if v is None else (f"{v * 100:+.{d}f}%".replace("-", "−") if sign else f"{v * 100:.{d}f}%")
 
 
-KINDS = (("v1", "v1"), ("cushion", "v2 cushion"), ("value", "v2 value"), ("control", "control"))
+V2_RULES_DAY = "2026-11-25"                    # v2 cushion and value were pre-registered this day (docs/club_v2_2026-11-25.md); v1 on Q.REGISTERED
+
+
+def day(x):
+    """'2026-11-23' -> 'Nov 23'."""
+    t = dt.date.fromisoformat(str(x)[:10])
+    return f"{t:%b} {t.day}"
+
+
+BF_TAG = f" · incl. {day(Q.BACKFILL_DAY)} backfill"        # follows the name of any record that pools in the backfilled first slate
+
+
+# Each rule is named by the day its rules started (2026-11-29, Olu via the coordinator: dated names, not version numbers).
+KINDS = (("v1", f"{day(Q.REGISTERED)} rules"), ("cushion", f"{day(V2_RULES_DAY)} cushion rules"), ("value", f"{day(V2_RULES_DAY)} value rules"),
+         ("control", "control"))
 EARLY = 10                                     # rules with fewer settled live entries sit below the "Too early" divider
 
 
@@ -44,9 +58,18 @@ def rungs(state, sec, d, kind):
     return "/".join(f"{r:g}" for r in rs)
 
 
-def line_name(state, sec, d, kind):
-    """The one name a Club 90 rule has on the NBA page (2026-11-28): section, direction, the rungs it covers, version. Unique per rule."""
-    return f"{sec} {d} {rungs(state, sec, d, kind)} · {dict(KINDS)[kind]}"
+def line_name(state, sec, d, kind, pooled=False):
+    """The one name a Club 90 rule has on the NBA page: section, direction, the rungs it covers, its dated rules. Unique per rule and per record:
+    a record that pools in the backfilled first slate (pooled=True) carries it in the name (2026-11-29), the live-only record keeps the plain name.
+    Every table on the page names its rows through here, so the two records can never share a name."""
+    base = f"{sec} {d} {rungs(state, sec, d, kind)} · {dict(KINDS)[kind]}"
+    return base + (BF_TAG if pooled and has_backfill(_picks(state, rule_id(sec, d, kind))) else "")
+
+
+def span(picks):
+    """'Nov 23 to Nov 28' over the nights the picks cover; one night as 'Nov 23'; none as ''."""
+    ns = sorted({p["night"] for p in picks if p.get("night")})
+    return "" if not ns else day(ns[0]) if ns[0] == ns[-1] else f"{day(ns[0])} to {day(ns[-1])}"
 
 
 def live(picks):
@@ -195,7 +218,7 @@ def overall(state, blind=False):
 
 def overall_line(state):
     a, b = overall(state), overall(state, True)
-    inc = " (incl. backfill)" if has_backfill([p for s in Q.SECTIONS for d in Q.DIRS for b in (False, True) for p in _picks(state, Q.lane(s, d, b))]) else ""
+    inc = f" (incl. {day(Q.BACKFILL_DAY)} backfill)" if has_backfill([p for s in Q.SECTIONS for d in Q.DIRS for b in (False, True) for p in _picks(state, Q.lane(s, d, b))]) else ""
     return (f'<p class="sm" id="qlines-overall"><b>All sections{inc}:</b> {_won_lost(a)} · {_pct(a["ret"], True)} v blind {_pct(b["ret"], True)} ({_won_lost(b)})</p>')
 
 
@@ -213,8 +236,10 @@ def summary_line(state, sec):
     for d in Q.DIRS:
         g = groups_for(state, sec, d)
         s = {k: P.stats(g[k], Q.cost) for k in g}
-        parts.append(f"{d} {Q.LINES[sec][d]}: v1 {_pct(s['v1']['ret'], True)} · cushion {_pct(s['cushion']['ret'], True)} · value {_pct(s['value']['ret'], True)} v control {_pct(s['control']['ret'], True)}")
-    inc = " · incl. backfill" if has_backfill([p for g in groups_for(state, sec).values() for p in g]) else ""
+        k = dict(KINDS)
+        parts.append(f"{d} {Q.LINES[sec][d]}: {k['v1']} {_pct(s['v1']['ret'], True)} · {k['cushion']} {_pct(s['cushion']['ret'], True)} · "
+                     f"{k['value']} {_pct(s['value']['ret'], True)} v control {_pct(s['control']['ret'], True)}")
+    inc = BF_TAG if has_backfill([p for g in groups_for(state, sec).values() for p in g]) else ""
     return " · ".join(parts) + inc
 
 
@@ -233,7 +258,7 @@ def groups_for(state, sec=None, d=None):
 
 def version_of(p):
     r = p.get("rule", "")
-    return "v2 cushion" if r.endswith("_cushion") else "v2 value" if r.endswith("_value") else "v1"
+    return dict(KINDS)["cushion" if r.endswith("_cushion") else "value" if r.endswith("_value") else "v1"]
 
 
 def bets_html(state):
@@ -269,8 +294,8 @@ def cushion_table(games, sec, d, state):
     rows = "".join(f'<tr data-team="{esc(r["team"])}"><td><b>{esc(code(r["team"]))}</b></td><td class="num">{_pct(r["rate"], d=0)}</td><td class="num">{r["median"]:+.1f}</td>'
                    f'<td class="num">{"—" if r["safe"] is None else f"{r['safe']:g}"}</td><td class="num">{"—" if r["value"] is None else f"{r['value']:g}"}</td></tr>'
                    for r in cushion_rows(games, sec, d, state))
-    return ('<div class="tbl"><table class="qline-cushion"><tr><th>Team</th><th class="num">Hit rate at the v1 line</th><th class="num">Median cushion</th>'
-            f'<th class="num">Safe line</th><th class="num">Last v2 value rung</th></tr>{rows}</table></div>')
+    return ('<div class="tbl"><table class="qline-cushion"><tr><th>Team</th><th class="num">Hit rate at the ' + esc(dict(KINDS)['v1']) + ' line</th><th class="num">Median cushion</th>'
+            f'<th class="num">Safe line</th><th class="num">Last {esc(dict(KINDS)["value"])} rung</th></tr>{rows}</table></div>')
 
 
 def qualifying_now(games, sec):
@@ -282,7 +307,7 @@ def section_html(state, games, sec):
     head = " · ".join(f"{d}: {', '.join(code(t) for t in q[d]) or 'none'}" for d in Q.DIRS)
     body = ""
     for d in Q.DIRS:
-        body += (f'<details class="section-disclosure"><summary><b>Team cushions · {esc(d)} {Q.LINES[sec][d]}</b><span>hit rate at the v1 line, median cushion, safe line, last v2 value rung</span></summary>'
+        body += (f'<details class="section-disclosure"><summary><b>Team cushions · {esc(d)} {Q.LINES[sec][d]}</b><span>hit rate at the {esc(dict(KINDS)['v1'])} line, median cushion, safe line, last {esc(dict(KINDS)['value'])} rung</span></summary>'
                  f'{cushion_table(games, sec, d, state)}</details>')
         body += (f'<h4 class="sm">Teams at {NEAR * 100:.0f}%+ · {esc(d)} {Q.LINES[sec][d]} · qualify at {Q.THRESHOLD * 100:.0f}% over {Q.MIN_GAMES}+ games</h4>{teams_table(games, sec, d)}'
                  f'<details class="section-disclosure"><summary><b>All teams · {esc(d)} {Q.LINES[sec][d]}</b><span>every team, {len(Q.team_rows(games, sec, d))} in all</span></summary>{teams_table(games, sec, d, True)}</details>')
@@ -299,23 +324,23 @@ def section(state=None, games_doc=None, now=None):
     last, settled = last_live_read(state), state.get("last_settle")
     err = f" · {esc(state['error'])}" if state.get("error") else ""
     sections = "".join(section_html(state, games, sec) for sec in Q.SECTIONS)
-    tag = " · incl. backfill" if has_backfill([p for g in groups_for(state).values() for p in g]) else ""
-    cats = P.category_table([(f"{sec} {d} {Q.LINES[sec][d]:g}" + (" · incl. backfill" if has_backfill([p for g in groups_for(state, sec, d).values() for p in g]) else ""),
-                              groups_for(state, sec, d)) for sec in Q.SECTIONS for d in Q.DIRS], Q.cost)
+    tag = BF_TAG if has_backfill([p for g in groups_for(state).values() for p in g]) else ""
+    cats = P.category_table([(f"{sec} {d} {Q.LINES[sec][d]:g}" + (BF_TAG if has_backfill([p for g in groups_for(state, sec, d).values() for p in g]) else ""),
+                              groups_for(state, sec, d)) for sec in Q.SECTIONS for d in Q.DIRS], Q.cost, versions=KINDS)
     nb, entries = backfill_counts(state)
     backfilled = f" ({nb} backfilled)" if nb else ""
     entries = sum(len(_picks(state, Q.lane(sec, d))) for sec in Q.SECTIONS for d in Q.DIRS)
     through = max((g["day"] for g in games), default=None) or "not yet"
     n_live = sum(1 for sec in Q.SECTIONS for d in Q.DIRS for p in _picks(state, Q.lane(sec, d)) if not p.get("backfilled"))
-    rules = (f'<p class="sm">Paper only, on Kalshi\'s game-total lines for each quarter and half. A team qualifies on a line when its season hit rate on games before tonight is {Q.THRESHOLD * 100:.0f}% or better over {Q.MIN_GAMES}+ games; a game with a qualifying team is one entry. Over: the YES ask. Under: the NO price. The ask is read 15 to 40 minutes before the tip (spread 5c or less), held to settlement. If the line itself is not listed, the nearest rung 1 to 3 points harder is used. Each lane has a blind control: the same line bet in every game that night. v2 uses the same gate and read: v2 cushion bets the hardest rung the team still clears at the club rate over 10+ games; v2 value bets the rung with the biggest hit rate minus cost, 5 points or more. Read at {Q.REVIEW_AT[0]} settled, then {Q.REVIEW_AT[1]}, against the control.</p>'
+    rules = (f'<p class="sm">Paper only, on Kalshi\'s game-total lines for each quarter and half. A team qualifies on a line when its season hit rate on games before tonight is {Q.THRESHOLD * 100:.0f}% or better over {Q.MIN_GAMES}+ games; a game with a qualifying team is one entry. Over: the YES ask. Under: the NO price. The ask is read 15 to 40 minutes before the tip (spread 5c or less), held to settlement. If the line itself is not listed, the nearest rung 1 to 3 points harder is used. Each lane has a blind control: the same line bet in every game that night. The {day(V2_RULES_DAY)} rules use the same gate and read: the cushion rules bet the hardest rung the team still clears at the club rate over 10+ games; the value rules bet the rung with the biggest hit rate minus cost, 5 points or more. Read at {Q.REVIEW_AT[0]} settled, then {Q.REVIEW_AT[1]}, against the control.</p>'
              f'{overall_line(state)}{backfill_note(state)}')
     return f"""<section id="qlines" class="sp-section">
 <div class="sp-section-head"><h2>Club 90 · quarter &amp; half lines</h2><span class="sm mut">paper · {entries} entr{"y" if entries == 1 else "ies"}{backfilled} · tracker through {esc(through)}</span></div>
 {live_tables(state)}
-{P.version_lines(groups_for(state), Q.cost, tag=tag)}{cats}
+{P.version_lines(groups_for(state), Q.cost, tag=tag, versions=KINDS)}{cats}
 <details class="fold nba-qline" id="qlines-bets"><summary><h3>Bets</h3><span class="sm mut">{n_live} live{f" · {nb} backfilled" if nb else ""} · newest first, with the actual and cleared by</span></summary>{bets_html(state)}</details>
 {sections}
-<details class="fold nba-qline" id="qlines-rules"><summary><h3>Rule details</h3><span class="sm mut">how a team qualifies, the rung, the read, v2</span></summary>{rules}</details>
+<details class="fold nba-qline" id="qlines-rules"><summary><h3>Rule details</h3><span class="sm mut">how a team qualifies, the rung, the read, the {day(V2_RULES_DAY)} rules</span></summary>{rules}</details>
 <p class="sm mut">Last live read {esc(fmt.when(last) if last else "none yet")} · Last settle {esc(fmt.when(settled) if settled else "none yet")}{err}. Registered {esc(Q.REGISTERED)}.</p>
 </section>"""
 
@@ -327,7 +352,7 @@ def index_html(state=None):
     for sec in Q.SECTIONS:
         for d in Q.DIRS:
             a, b = Q.stats(_picks(state, Q.lane(sec, d))), Q.stats(_picks(state, Q.lane(sec, d, True)))
-            body += (f'<tr data-lane="{esc(Q.lane(sec, d))}"><td><b>Club 90 · {esc(sec)} {esc(d)} {Q.LINES[sec][d]}</b></td>'
+            body += (f'<tr data-lane="{esc(Q.lane(sec, d))}"><td><b>Club 90 · {esc(line_name(state, sec, d, "v1", pooled=True))}</b></td>'
                      f'<td><a href="./nba.html#qlines-{esc(sec.lower())}">NBA</a></td><td class="num">{_won_lost(a)}</td>'
                      f'<td class="num">{_pct(a["ret"], True)}</td><td class="num">{_won_lost(b)} · {_pct(b["ret"], True)}</td>'
                      f'<td>{esc(Q.status_text(a["n"]))}</td></tr>')

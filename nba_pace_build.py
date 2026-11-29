@@ -777,7 +777,7 @@ def _club90_summary():
     try:
         import nba_qlines_build
         return ('<details class="fold nba-qline-summary" id="qlines-summary"><summary><h3>Club 90 · section × direction summary</h3>'
-                '<span class="sm mut">v1, v2 cushion, v2 value and the control, the bets, the team cushions</span></summary>'
+                f'<span class="sm mut">{esc(", ".join(l for _, l in nba_qlines_build.KINDS))}, the bets, the team cushions</span></summary>'
                 + nba_qlines_build.section() + '</details>')
     except Exception as exc:                                    # noqa: BLE001
         return f'<p class="sm mut" id="qlines">Club 90 summary unavailable ({esc(type(exc).__name__)}).</p>'
