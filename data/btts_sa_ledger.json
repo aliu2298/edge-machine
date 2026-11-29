@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-11-29T18:16:57.602644+00:00",
+ "last_run": "2026-11-29T18:31:56.184402+00:00",
  "rules": {
   "NO": {
    "picks": [
@@ -697,6 +697,23 @@
      "status": "open",
      "ticker": "KXBRASILEIROBTTS-26NOV29VITSAN-BTTS",
      "why": "Brazil BTTS NO 0.40"
+    },
+    {
+     "ask": 0.59,
+     "bid": 0.58,
+     "event": "KXARGPREMDIVBTTS-26NOV29CARCBAR",
+     "id": "NO:KXARGPREMDIVBTTS-26NOV29CARCBAR",
+     "league": "Liga Profesional",
+     "league_key": "ARG",
+     "logged": "2026-11-29T18:31:56.184402+00:00",
+     "match": "Rosario Central v Barracas Central",
+     "price": 0.59,
+     "rule": "NO",
+     "side": "no",
+     "start": "2026-11-29T20:00Z",
+     "status": "open",
+     "ticker": "KXARGPREMDIVBTTS-26NOV29CARCBAR-BTTS",
+     "why": "Argentina BTTS NO 0.59"
     }
    ]
   },
@@ -1395,18 +1412,28 @@
      "status": "open",
      "ticker": "KXBRASILEIROBTTS-26NOV29VITSAN-BTTS",
      "why": "Brazil BTTS YES 0.61"
+    },
+    {
+     "ask": 0.42,
+     "bid": 0.41,
+     "event": "KXARGPREMDIVBTTS-26NOV29CARCBAR",
+     "id": "YES:KXARGPREMDIVBTTS-26NOV29CARCBAR",
+     "league": "Liga Profesional",
+     "league_key": "ARG",
+     "logged": "2026-11-29T18:31:56.184402+00:00",
+     "match": "Rosario Central v Barracas Central",
+     "price": 0.42,
+     "rule": "YES",
+     "side": "yes",
+     "start": "2026-11-29T20:00Z",
+     "status": "open",
+     "ticker": "KXARGPREMDIVBTTS-26NOV29CARCBAR-BTTS",
+     "why": "Argentina BTTS YES 0.42"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-11-28T18:17:07.222111+00:00",
-   "due": 0,
-   "matched": 0,
-   "new": 0,
-   "quoted": 0
-  },
   {
    "at": "2026-11-28T18:31:38.238673+00:00",
    "due": 0,
@@ -1756,6 +1783,13 @@
    "matched": 2,
    "new": 0,
    "quoted": 2
+  },
+  {
+   "at": "2026-11-29T18:31:56.184402+00:00",
+   "due": 3,
+   "matched": 3,
+   "new": 2,
+   "quoted": 3
   }
  ],
  "schedule": [
