@@ -107,9 +107,12 @@ def _price_cell(price):
     return _td_num(fmt.cents(price), fmt.shown_cents_digits(price))
 
 
-def _money_cell(pnl):
+def _money_cell(pnl, stake=100.0):
+    """A settled bet's result as a return on its stake (public pages show percentages, never a money amount)."""
     extra = cls(pnl) if pnl is not None else ""
-    return _td_num(money(pnl), fmt.shown_digits(pnl, spec=",.0f", scale=1), extra)
+    if pnl is None:
+        return _td_num("—", None, extra)
+    return _td_num(fmt.pct_of_stake(pnl, stake), f"{pnl / stake * 100:.1f}", extra)
 
 
 def _edge_cell(edge, digits=1):
@@ -303,7 +306,7 @@ def leaderboard(scores, d):
 <td class="num">{roi}</td>
 <td class="num">{vb_cell}</td>
 <td class="num">{close_cell(a)}</td>
-<td class="num {cls(s['pnl'])}">{money(s['pnl']) if s['staked'] else '—'}</td>
+<td class="num {cls(s['pnl'])}">{fmt.pct_of_stake(s['pnl'], s['staked']) if s['staked'] else '—'}</td>
 <td class="num">{f"{s['brier']:.4f}" if s['brier'] is not None else '—'}</td>
 <td>{verdict}</td></tr>""")
     return "\n".join(rows)
@@ -456,12 +459,12 @@ def baseline_table(d):
             rows.append(f"""<tr><td>{esc(S.SPORTS[sport])}</td><td><b>{label}</b></td>
 <td class="num">{r['n']}</td><td class="num">{r['won']} v {r['expected']:.1f}</td>
 <td class="num"><span class="{fmt.tone(r['roi'], '.1f', 100) if r['n'] >= MIN_N else 'mut'}">{pct(r['roi'], sign=True)}</span></td>
-<td class="num {cls(r['pnl'])}">{money(r['pnl'])}</td></tr>""")
+<td class="num {cls(r['pnl'])}">{fmt.pct_of_stake(r['pnl'], 100.0 * r['n'])}</td></tr>""")
     if not rows:
         return '<div class="note">No settled contests yet.</div>'
     return f"""<div class="tbl"><table>
 <tr><th>Sport</th><th>Blind strategy</th><th class="num">Contests</th>
-<th class="num">Won v priced</th><th class="num">ROI</th><th class="num">P/L</th></tr>
+<th class="num">Won v priced</th><th class="num">ROI</th><th class="num">Return</th></tr>
 {''.join(rows)}</table></div>"""
 
 
@@ -610,7 +613,7 @@ def settled_rows(d, limit=None):
     for q in (done[:limit] if limit else done):
         klass, label = _badge(q)
         out.append(f"""<tr{_row_id(q)}><td>{esc(S.position_label(q))}</td>
-{_money_cell(q.get('pnl'))}
+{_money_cell(q.get('pnl'), float(q.get('stake') or 100.0))}
 <td>{esc(S.SPORTS.get(q['sport'], q['sport']))}</td>
 <td>{esc(_side(q))}</td>
 <td>{esc(_source_label(q))}</td>
@@ -622,7 +625,7 @@ def settled_rows(d, limit=None):
 
 LIVE_HEAD = ('<tr><th>Contest</th><th class="num">Price</th><th>Sport</th>'
              '<th>Backing</th><th>Source</th><th>Starts</th></tr>')
-HIST_HEAD = ('<tr><th>Contest</th><th class="num">P/L</th><th>Sport</th><th>Backed</th>'
+HIST_HEAD = ('<tr><th>Contest</th><th class="num">Return</th><th>Sport</th><th>Backed</th>'
              '<th>Source</th><th>Status</th><th class="num">Price</th><th>Settled</th></tr>')
 
 

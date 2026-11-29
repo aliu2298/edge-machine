@@ -3,6 +3,7 @@
 (built from it), team 2+ form on Clubs (its Cups and Internationals scopes keep running), the MLS away fade, the
 Argentina & Brasileirao over 1.5 lane (sa_o15), Double 7s, and crypto band 60, below. None is in Production; nothing in
 Production moves. The first batch (RSI(2), the crypto Yes bands, UFC) is test_retired_2026_11_03.py."""
+import sport_page as _SPC
 import datetime as dt
 import html
 import inspect
@@ -81,8 +82,8 @@ check("neither in the live rules above the fold",
 print("\nthe Soccer page: team 2+ Clubs and the MLS away fade in Retired rules")
 sh = soccer_build.build()
 j, sfold = fold_of(sh)
-check("the MLS away fade's line", why_in(sfold, "mls_away_band_fade"), S.MLS_AWAY_FADE_RETIRED_WHY)
-check("team 2+ form's Clubs line", why_in(sfold, "team2_form_l10"), S.TEAM2_FORM_CLUBS_RETIRED_WHY)
+check("the MLS away fade's line", why_in(sfold, "mls_away_band_fade"), _SPC.public_copy(S.MLS_AWAY_FADE_RETIRED_WHY))
+check("team 2+ form's Clubs line", why_in(sfold, "team2_form_l10"), _SPC.public_copy(S.TEAM2_FORM_CLUBS_RETIRED_WHY))
 check("no MLS away fade row above the fold", 'data-source="mls_away_band_fade"' in sh[:j], False)
 
 print("\nthe Crypto page: band 60, below in Retired rules; band, below live")

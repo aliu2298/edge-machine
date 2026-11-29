@@ -365,7 +365,7 @@ if SB is not None:
                    settled="2026-09-26T18:00:00+00:00")
     hist_html, n_hist = SB.settled_rows({"quotes": [settled]})
     eq(n_hist, 1, "the fixture still contributes one settled bet")
-    ok(f"{MINUS}$100" in hist_html, "−$100 on the settled row")
+    ok(f"{MINUS}100.0%" in hist_html, "−100.0% on the settled row")
     ok("77¢" in hist_html, "the settled price renders as 77¢")
     got = canonical_values(live_html + hist_html)
     # The Running table no longer prints the edge, so the legacy edge is not expected.

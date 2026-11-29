@@ -20,6 +20,7 @@ Production lane's quotes are its Production adapter's (soccer_rules_production, 
 o35_production, top5_dip_production), so the "since Production" tile pools exactly what the Production page pools.
 """
 import html as _h
+import soccer_index as SI
 import json
 import os
 
@@ -184,7 +185,7 @@ def entries_table(picks, cols):
 
 def _res(p):
     res = {"open": "open", "won": "won", "lost": "lost", "no_result": "no result"}.get(p.get("status"), p.get("status"))
-    return res + (f" · ${p['profit']:+.2f}" if p.get("profit") is not None else "")
+    return res + (f" · {SI.pct_of_stake(p['profit'])}" if p.get("profit") is not None else "")
 
 
 KICK = ("Kickoff", lambda p: fmt.when(p["start"]) if p.get("start") else "")

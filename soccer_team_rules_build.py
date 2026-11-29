@@ -1,6 +1,7 @@
 """The Soccer page's Team scoring rules section: the 8 Sandbox team-total label rules
 (soccer_team_rules.py): paper; T1 (2026-10-24 to 2026-10-28), T5 (2026-10-28 to 2026-11-02), T4 (2026-11-04 to 2026-11-08) and T7 (2026-10-28 to 2026-11-28) back in the Sandbox."""
 import html as _h
+import soccer_index as SI
 import os
 
 import fmt
@@ -47,7 +48,7 @@ def section(state=None):
     pick_rows = []
     for p in recent[:25]:
         res = {"open": "open", "won": "won", "lost": "lost", "no_result": "no result"}.get(p["status"], p["status"])
-        money = f" · ${p['profit']:+.2f}" if p.get("profit") is not None else ""
+        money = f" · {SI.pct_of_stake(p['profit'])}" if p.get("profit") is not None else ""
         labs = p.get("labels") or {}
         pick_rows.append(f'<tr><td>{esc(fmt.when(p["start"]) if p.get("start") else "")}</td><td>{esc(p["match"])}</td>'
                          f'<td>{esc(p.get("team") or "")}</td>'

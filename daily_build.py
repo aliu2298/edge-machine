@@ -158,7 +158,7 @@ def build(key, state=None, now=None, nc=None):
                      url='https://kalshi.com/markets/'+r['series'].lower()+'#'+r['event'].lower())
             status = {'open':'open','won':'won','lost':'lost','no_result':'price'}[r['status']]
             result = ('paper · '+str(r['status']).replace('_',' ') +
-                      (f" · ${r['profit']:+.2f}" if r.get('profit') is not None else ''))
+                      (f" · {fmt.pct_of_stake(r['profit'])}" if r.get('profit') is not None else ''))
             text = ('NO · ' if r.get('side') == 'no' and owner['name'] in D.NC_LANES else '') + str(r['title'])
             out.append(SP.event(D.instant(r['close']), r['name'],
                 [SP.pick(owner,q,text,status,price=r['price'],status=result)], key=owner['name']+':'+r['id']))

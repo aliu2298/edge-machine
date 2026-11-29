@@ -8,6 +8,9 @@ import club_v2_page as P
 import fmt
 
 
+KIND_TITLE = {"u35": "Under 3.5", "tt15": "Team 2+"}          # the same names as the Soccer page's ranked table (soccer_index)
+
+
 def esc(x):
     return _h.escape(str(x))
 
@@ -184,7 +187,7 @@ def index_html(state=None):
     body = ""
     for k in C.KINDS:
         a, b = C.stats(_picks(state, C.lane(k))), C.stats(_picks(state, C.lane(k, True)))
-        body += (f'<tr data-lane="{esc(C.lane(k))}"><td><b>Club 82 · {esc(C.NAMES[k])}</b></td><td><a href="./soccer.html#club82">Soccer</a></td>'
+        body += (f'<tr data-lane="{esc(C.lane(k))}"><td><b>Club 82 · {esc(KIND_TITLE[k])} · v1</b></td><td><a href="./soccer.html#club82">Soccer</a></td>'
                  f'<td class="num">{_wl(a)}</td><td class="num">{_pct(a["ret"], True)}</td><td class="num">{_wl(b)} · {_pct(b["ret"], True)}</td><td>{esc(C.status_text(a["n"]))}</td></tr>')
     return ('<section id="club82-index"><h2>Club 82</h2><p class="shell-kicker">Teams at 82%+ for under 3.5 or for scoring 2+ this season · each lane is on the Soccer page '
             'beside its every-game control · paper · not in Production</p>'

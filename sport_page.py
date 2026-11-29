@@ -177,6 +177,7 @@ VERDICT_WORDS = {               # key -> (word, chip class)
     "promising": ("Promising", "w"),
     "behind": ("Behind", "n"),
     "early": ("Too early", "n"),
+    "control": ("Control", "n"),
     "waiting": ("Too early", "n"),
     "nobets": ("Too early", "n"),
     "removed": ("Removed from Production", "x"),
@@ -254,6 +255,15 @@ def evidence(a, floor=EVIDENCE_FLOOR):
 
 # A rule's definition is its registration, verbatim. It is only ever drawn inside
 # the rule's closed "Rule details" fold: the page shows numbers on load, never prose.
+def public_copy(text):
+    """A registered note as public copy: percentages, never a money amount, and no person's name."""
+    text = re.sub(r"at \$\d[\d,]* a (bet|pick|contract)", r"on a flat stake a \1", text)
+    text = re.sub(r" \(Olu\)", "", text)
+    text = re.sub(r"\(Olu, ", "(", text)
+    text = re.sub(r"\bby Olu\b", "by hand", text)
+    return re.sub(r"\bOlu\b", "the owner", text)
+
+
 def definition_html(note, extra_class=""):
     """The registered definition as one paragraph, for inside a closed fold."""
     text = " ".join(str(note or "").split())
@@ -507,7 +517,7 @@ def rule_details(sp, d, row, now, ev_list=()):
     head = (f'<p class="sp-details-name"><b>{esc(sp["rule_name"](row))}</b>'
             f'{" · " + " · ".join(facts) if facts else ""}</p>')
     if sp.get("compact"):
-        a = row["a"]
+        a = row.get("_paper") or row["a"]
         full = (f'Full paper record {record_compact(a)} · ROI {roi_html(row)} · won {esc(won_v_priced(a))} priced · '
                 f'evidence {esc(evidence(a, row.get("floor") or EVIDENCE_FLOOR))}')
         head += f'<p class="sm mut sp-details-figures">{full}</p>'
@@ -520,7 +530,10 @@ def rule_details(sp, d, row, now, ev_list=()):
     recent = sp["recent"](d, row, now) if sp["recent"] else ""
     recent_html = (f'<h4 class="sp-details-sub">Recent picks{f" · {open_n} open" if open_n else ""}</h4>{recent}'
                    if recent else "")
-    return f'<div class="sp-details-body">{head}{sp["definition"](d, row)}{row.get("legs_html") or ""}{recent_html}</div>'
+    inner = f'{head}{sp["definition"](d, row)}{row.get("legs_html") or ""}{recent_html}'
+    if sp.get("cap_html"):                       # a page that keeps its rows' pick lists light (Soccer, 2026-11-28: the latest 10 of each)
+        inner = sp["cap_html"](inner, row)
+    return f'<div class="sp-details-body">{inner}</div>'
 
 
 def rule_row(sp, d, row, now, scoped, ev_list=()):
@@ -544,7 +557,7 @@ def rule_row(sp, d, row, now, scoped, ev_list=()):
     wide = f" is-{sp['grid']}" if sp.get("grid") else (" is-wide" if sp.get("extra_cols") else (" is-compact" if sp.get("compact") else ""))
     record_cell, roi_cell = record_compact(a), roi_html(row)
     rec_label, roi_label = sp.get("record_head") or "Record", "ROI after fees"
-    if sp.get("live") and row.get("prod"):
+    if sp.get("live") and row.get("prod") and not sp.get("index_cells"):
         rec_label, roi_label = "Live / Paper", "ROI · live / paper"
         lv, pp = row.get("_live"), row.get("_paper") or {}
         record_cell = (f'<span class="lp"><b>Live {esc(live_words(lv))}</b>'
@@ -629,6 +642,8 @@ def place_after(rows, given=None):
 
 
 def rules_html(sp, d, rows, now, ev_list):
+    if sp.get("rules_fn"):                      # a page that lays its own Rules section out (Soccer, 2026-11-28: ranked open tables)
+        return sp["rules_fn"](sp, d, rows, now, ev_list)
     prod = place_after(sorted((r for r in rows if r.get("prod")), key=production_order), rows)
     sand = place_after(sorted((r for r in rows if not r.get("prod")), key=sandbox_order), rows)
     scoped = sp["scoped"] and len(scopes_present(rows)) > 1
@@ -725,7 +740,7 @@ def retired_html(sp, d, now):
     extra = sp.get("retired_extra") or ""
     if not gone and not extra:
         return ""
-    scoped = sp["scoped"] and len(scopes_present(gone)) > 1
+    scoped = sp["scoped"] and not sp.get("index_cells") and len(scopes_present(gone)) > 1
     body = "".join(
         rule_row(sp, d, r, now, scoped)
         + f'<p class="sm mut sp-retired-why" data-source="{esc(r["name"])}" data-sport="{esc(r["sport"])}">'

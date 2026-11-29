@@ -57,7 +57,7 @@ def _entries(picks, limit=15):
     rows = []
     for p in sorted(picks, key=lambda p: p.get("start") or "", reverse=True)[:limit]:
         res = {"open": "open", "won": "won", "lost": "lost", "no_result": "no result"}.get(p["status"], p["status"])
-        money = f" · ${p['profit']:+.2f}" if p.get("profit") is not None else ""
+        money = f" · {fmt.pct_of_stake(p['profit'])}" if p.get("profit") is not None else ""
         rows.append(f'<tr><td>{esc(fmt.when(p["start"]))}</td><td>{esc(p["match"])}</td>'
                     f'<td>over {esc(p["line"])}</td><td class="num">{p["price"] * 100:.0f}c</td>'
                     f'<td>{esc(res + money)}</td></tr>')
