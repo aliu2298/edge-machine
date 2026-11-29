@@ -59,9 +59,9 @@ LST = {"NYC": 5, "MIA": 5, "PHL": 5, "ATL": 5, "BOS": 5, "DCA": 5, "MDW": 6, "AU
        "SAT": 6, "DEN": 7, "PHX": 7, "LAX": 8, "LAS": 8, "SAN": 8, "SEA": 8, "SFO": 8}
 
 LANES = {
-    "c1v2": dict(label="Cold lean · daily highs, version 2", series=HIGH_SERIES, side=-2, control_side=+2, read_at=1000, early_n=300,
+    "c1v2": dict(label="Cold lean, daily highs · from Nov 15", series=HIGH_SERIES, side=-2, control_side=+2, read_at=1000, early_n=300,
                  forecast=True, prereg="docs/prereg_climate_c1v2_2026-11-13.md"),
-    "l1": dict(label="Warm lean · daily lows", series=LOW_SERIES, side=+2, control_side=-2, read_at=500, early_n=150,
+    "l1": dict(label="Warm lean, daily lows · from Nov 15", series=LOW_SERIES, side=+2, control_side=-2, read_at=500, early_n=150,
                forecast=False, prereg="docs/prereg_climate_l1_2026-11-13.md"),
 }
 EARLY_STOP = -0.03

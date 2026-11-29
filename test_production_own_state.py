@@ -119,10 +119,10 @@ check("no v3: two v2 pairs, no fold", ("Older versions" in b0, X.YES_NAME in b0)
 
 print("the own-state lanes table")
 t = PL.lanes_table(LIVE)
-check("the top-5 dip is listed beside the others", all(n in t for n in ("Top-5 goalless dip", "Over 3.5 cheap NO", "NBA win margin YES split", "NBA win margin NO fade")), True)
+check("the top-5 dip is listed beside the others", all(n in t for n in ("Top-5 goalless dip", "Over 3.5 cheap NO", "NBA margin YES · all live since Nov 3 (pooled rules)", "NBA margin NO · all live since Nov 3 (pooled rules)")), True)
 check("no 'held to settlement only; exits not counted' text any more", "exits not counted" in t, False)
-yes_line = next(r for r in t.split("<tr>") if "NBA win margin YES split" in r)
-yes_note = next(r for r in t.split("<li>") if r.startswith("<b>NBA win margin YES split"))
+yes_line = next(r for r in t.split("<tr>") if "NBA margin YES · all live since Nov 3 (pooled rules)" in r)
+yes_note = next(r for r in t.split("<li>") if r.startswith("<b>NBA margin YES · all live since Nov 3 (pooled rules)"))
 check("YES split: the cells are W–F–L and ROI only; the legs, hold control and the open one sit in the notes list below",
       ("3–1–1" in yes_line, "legs filled" in yes_line, "legs filled: 2x 4 · 3x 2 of 5" in yes_note, "entries held to settlement" in yes_note, "1 open, not counted above" in yes_note), (True, False, True, True, True))
 o35_line = next(r for r in t.split("<tr>") if "Over 3.5 cheap NO" in r)

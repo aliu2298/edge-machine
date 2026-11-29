@@ -116,8 +116,8 @@ def production_lanes(today=None):
     import gas_week_production as GWP
     out[GWP.PAIR] = GWP.NAME
     if not _ended(NWP, today):
-        out["nba_winmargin_live"] = "NBA win margin YES split"
-        out["nba_wm_nofade"] = "NBA win margin NO fade"
+        out["nba_winmargin_live"] = "NBA margin YES · all live since Nov 3 (pooled rules)"
+        out["nba_wm_nofade"] = "NBA margin NO · all live since Nov 3 (pooled rules)"
     return out
 
 

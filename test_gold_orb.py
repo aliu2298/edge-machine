@@ -114,8 +114,8 @@ s = G.returns("short", 4000.0, 4002.0, dict(bid=3999.9, ask=4000.3), dict(bid=40
 check("short net: sell 3999.9, buy 4002.2, less $0.20 = -$2.50", (s["gross_usd"], s["net_usd"]), (-2.0, -2.5))
 check("no book: gross only", "net_usd" in G.returns("long", 100, 101), False)
 check("spread in bp of the mid", G.spread_bp(dict(bid=4180.4, ask=4181.6)), round(1e4 * 1.2 / 4181.0, 3))
-check("the fee: $0.10 a side, cited", (G.FEE_PER_SIDE, G.FEE_NOTE),
-      (0.10, "fee: $0.10/side (CDE 2024 filing, non-professional, exchange fee only)"))
+check("the fee: $0.10 a side, cited (the public note names no amount, 2026-11-28)", (G.FEE_PER_SIDE, G.FEE_NOTE),
+      (0.10, "the exchange fee per side (CDE 2024 filing, non-professional, exchange fee only)"))
 
 print("\na row, poll by poll")
 st = G.load("/nonexistent/gold.json")
@@ -264,10 +264,10 @@ check("its own id and heading", ('<section id="gold-orb"' in html, "Gold Asia-op
 check("a summary row per variant and anchor", [html.count(G.VARIANTS[v][2]) >= 2 for v in "AB"], [True, True])
 check("summary columns", all(c in html for c in ("Settled nights", "Won", "Avg gross bp", "Avg net bp", "Avg spread bp", "t (net)")), True)
 check("nightly columns", all(c in html for c in ("Night", "Variant", "Anchor", "Side", "Entry", "Exit", "Gross bp",
-                                                  "Spread bp entry / exit", "Net bp · $")), True)
+                                                  "Spread bp entry / exit", "Net bp")) and "$" not in html, True)
 check("paper · never places an order", "Paper · never places an order" in html, True)
 check("the review point and the cited fee",
-      ("Olu reviews at 10+ settled nights per variant" in html, "fee: $0.10/side (CDE 2024 filing, non-professional, exchange fee only)" in html),
+      ("Reviewed at 10+ settled nights per variant" in html, "the exchange fee per side (CDE 2024 filing, non-professional, exchange fee only)" in html),
       (True, True))
 check("a skipped night says why", "no range (too few minutes traded)" in html, True)
 check("an empty ledger says when the first night is", "No nights yet" in GB.section({"nights": []}), True)
@@ -275,7 +275,8 @@ check("the copy passes the audit's guarded phrases", sandbox_audit.COPY_RE.searc
                                                                                    + open("scripts/vps_gold_orb.sh").read()), None)
 import sandbox_build
 page = sandbox_build.trading_page(at(2026, 10, 19, 12, 0))
-check("the Trading page carries the section and links it", ('id="gold-orb"' in page, 'href="#gold-orb"' in page), (True, True))
+check("the Trading page carries the section; retired, the sub-nav links the Retired block, not the section (2026-11-28)",
+      ('id="gold-orb"' in page, 'href="#gold-orb"' in page, 'href="#retired"' in page), (True, False, True))
 
 print("\nthe backfill (2026-10-24): past nights at the new anchor from historical candles, no spread")
 hist = {}

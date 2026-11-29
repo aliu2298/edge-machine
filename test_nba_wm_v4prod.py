@@ -140,7 +140,7 @@ check("the Production rows read the v4 pairs; the Sandbox rows are the v3 YES an
 head, rules, _r = NP.rules_section(CHAOS, nofade, s3, LIVE, NOW, v4p=s4, v3p=V4.load("/nonexistent", V4.RULE_V3))
 check("the page has version 4's block, version 3 in Older versions, the switch note and the two comparison panels",
       ('id="wm-yes-v4"' in rules, 'id="wm-yes-v3"' in rules, 'id="wm-no-v4"' in rules, 'id="wm-no-v3"' in rules, "What changed." in rules, 'id="wm-yes-v3-paper"' in rules,
-       'id="wm-no-75"' in rules, "Win margin · YES split (v4)" in rules), (True,) * 8)
+       'id="wm-no-75"' in rules, "NBA margin YES · Nov 8 rules" in rules), (True,) * 8)
 check("no guarded phrase, no inline style", (sandbox_audit.COPY_RE.search(rules), "style=" in rules), (None, False))
 
 print("\nthe version 3 paper comparison (the tracker's rows, version 3 terms)")

@@ -17,6 +17,34 @@ def _pct(v, sign=True, d=1):
     return f"{v * 100:+.{d}f}%" if sign else f"{v * 100:.{d}f}%"
 
 
+# One plain display name per rule, the same on every page (2026-11-28); the id stays in the details.
+NAMES = {"momentum_rot_30": "Momentum 30-day · Dec 4 rules", "momentum_rot_90": "Momentum 90-day · Dec 4 rules"}
+EARLY = 10                                      # rules with fewer closed trades sit below the "Too early" divider
+
+
+def span(r):
+    """The record's date span: the first check to the last bar read."""
+    eq = (r.get("equity") or {}).get("lane") or []
+    return f"from the {M.START_CHECK} close · none yet" if not eq else f"{eq[0][0]} to {eq[-1][0]}"
+
+
+def ranked(res):
+    """(read, early) variant ids: EARLY+ closed trades first, each group by the lane's return, best first, ties to more closed trades."""
+    ret = lambda v: res[v]["stats"]["lane"]["ret"]                  # noqa: E731
+    key = lambda v: (ret(v) is None, -(ret(v) or 0.0), -res[v]["closed"], v)     # noqa: E731
+    vs = [v for v in M.VARIANTS if v in res]
+    return sorted([v for v in vs if res[v]["closed"] >= EARLY], key=key), sorted([v for v in vs if res[v]["closed"] < EARLY], key=key)
+
+
+def started(now=None):
+    """True from the first Friday check's close on (the rules are scheduled before it, not running)."""
+    import datetime as _dt
+    now = now or _dt.datetime.now(_dt.timezone.utc)
+    from zoneinfo import ZoneInfo
+    close = _dt.datetime.combine(_dt.date.fromisoformat(M.START_CHECK), _dt.time(16), ZoneInfo("America/New_York"))
+    return now >= close
+
+
 def _sh(v):
     return "—" if v is None else f"{v:.2f}"
 
@@ -76,7 +104,8 @@ def _card(v, r):
            f'{b["holdings"]} holdings, the index as it was each day).</p>')
     rule = (f'<p class="sm">{r["label"].capitalize()}: exit when the {M.VARIANTS[v]["exit_days"]}-day return is 0 or below, '
             f'then fill from the names up over every window, best 63-day return first.</p>')
-    return (f'<div class="mom-card" id="{esc(v)}"><h3>{esc(v)} {L.sig(v_["text"], v_["tone"])}</h3>{rule}'
+    return (f'<div class="mom-card" id="{esc(v)}"><h3>{esc(NAMES[v])} {L.sig(v_["text"], v_["tone"])}</h3>'
+            f'<p class="sm mut">Rule id {esc(v)} · {esc(span(r))}</p>{rule}'
             f'{_stats_table(r)}{ref}{_pending(r)}{_holdings(r)}{_trades(r)}</div>')
 
 
@@ -89,10 +118,14 @@ def section(state=None):
                  f'It places nothing.</p>')
         for v in M.VARIANTS:
             b = M.BACKTEST[v]
-            inner += (f'<p class="sm mut"><b>{esc(v)}</b> · Backtest reference, not part of the record: {b["cagr"] * 100:.1f}% a year · '
-                      f'{b["maxdd"] * 100:.0f}% max drawdown · Sharpe {b["sharpe"]:.2f}.</p>')
+            inner += (f'<p class="sm mut"><b>{esc(NAMES[v])}</b> (rule id {esc(v)}) · scheduled, from the {esc(M.START_CHECK)} close · '
+                      f'Backtest reference, not part of the record: {b["cagr"] * 100:.1f}% a year · '
+                      f'{b["maxdd"] * 100:.0f}% max drawdown · Sharpe {b["sharpe"]:.2f} ({b["holdings"]} holdings, the index as it was each day).</p>')
         return L.section(SECTION_ID, "Momentum rotation (paper)", "2 rules · starts " + esc(M.START_CHECK), inner)
-    cards = "".join(_card(v, res[v]) for v in M.VARIANTS if v in res)
+    read, early = ranked(res)
+    cards = "".join(_card(v, res[v]) for v in read)
+    if early:
+        cards += (f'<p class="sm mut mom-divider"><b>Too early (under {EARLY} closed trades)</b></p>' + "".join(_card(v, res[v]) for v in early))
     note = L.fold("How the record is kept", f"""<div class="note sm">Paper only: it places no order. The universe is the S&amp;P 500 as it stands at each Friday close
 (stored with the record). A name is eligible when it is up over the last 756, 252, 126, 63, 21 and 5 trading days. Every Friday
 close each holding whose exit-window return is 0 or below is sold, and the empty slots are filled with the eligible names that
