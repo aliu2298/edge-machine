@@ -154,8 +154,12 @@ for stage, tag in (("production", "In Production"), ("sandbox", "Sandbox")):
     check(f"{tag}: ranked best return first, ties to the larger settled count", a_, sorted(a_, key=lambda x: (x[0] is None, -(x[0] or 0), -x[1])))
     check(f"{tag}: the lanes under the divider are ranked the same way and have under 10 settled", (b_ == sorted(b_, key=lambda x: (x[0] is None, -(x[0] or 0), -x[1])), all(x[1] < 10 for x in b_)), (True, True))
     check(f"{tag}: the lanes above the divider have 10 or more settled", all(x[1] >= 10 for x in a_), True)
-check("Production ranks on its live record: Econ (live +4.5%) above Crypto (live +3.6%), though paper says the opposite",
-      board.index("Econ near-certain, Yes last hour") < board.index("Crypto favourite band, No 70–80"), True)
+# Production ranks on the LIVE record, not paper. The two lanes' live returns move with the data (Econ +4.5% v Crypto +3.6% when this was
+# written; Crypto +4.5% v Econ +4.4% on 2026-11-29), so the check reads each row's own live figure and asks the order to follow it.
+_live = lambda name: float(re.search(r"Live ([+−-]\d+\.\d)%", board[board.index(name):board.index(name) + 3000]).group(1).replace("−", "-"))  # noqa: E731
+_e, _c = _live("Econ near-certain, Yes last hour"), _live("Crypto favourite band, No 70–80")
+check("Production ranks on its live record: of Econ and Crypto, the higher live return sits higher (ties left to the settled count)",
+      _e == _c or (board.index("Econ near-certain, Yes last hour") < board.index("Crypto favourite band, No 70–80")) == (_e > _c), True)
 
 print("\none plain verdict per row")
 verdicts = re.findall(r'data-l="Verdict"><span class="sig [a-z]" data-verdict="([a-z-]+)">', board)
