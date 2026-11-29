@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-11-28",
- "last_run": "2026-11-29T03:46:33.501930+00:00",
+ "last_run": "2026-11-29T10:45:27.371596+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -4223,6 +4223,58 @@
      "team": "Lorient",
      "team_side": "away",
      "ticker": "KXLIGUE1TEAMTOTAL-26NOV28PSGFCL-FCL2"
+    },
+    {
+     "ask": 0.34,
+     "bid": 0.33,
+     "event": "KXSERIEATEAMTOTAL-26NOV29UDIFIO",
+     "id": "club82_tt15_blind:KXSERIEATEAMTOTAL-26NOV29UDIFIO:home",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Serie A",
+     "line": 1.5,
+     "logged": "2026-11-29T10:45:27.371596+00:00",
+     "match": "Udinese v Fiorentina",
+     "opponent": "Fiorentina",
+     "price": 0.34,
+     "qualifying": false,
+     "rates": {
+      "away": "4/12",
+      "home": "3/12"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-11-29T11:30Z",
+     "status": "open",
+     "team": "Udinese",
+     "team_side": "home",
+     "ticker": "KXSERIEATEAMTOTAL-26NOV29UDIFIO-UDI2"
+    },
+    {
+     "ask": 0.44,
+     "bid": 0.43,
+     "event": "KXSERIEATEAMTOTAL-26NOV29UDIFIO",
+     "id": "club82_tt15_blind:KXSERIEATEAMTOTAL-26NOV29UDIFIO:away",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Serie A",
+     "line": 1.5,
+     "logged": "2026-11-29T10:45:27.371596+00:00",
+     "match": "Udinese v Fiorentina",
+     "opponent": "Udinese",
+     "price": 0.44,
+     "qualifying": false,
+     "rates": {
+      "away": "4/12",
+      "home": "3/12"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-11-29T11:30Z",
+     "status": "open",
+     "team": "Fiorentina",
+     "team_side": "away",
+     "ticker": "KXSERIEATEAMTOTAL-26NOV29UDIFIO-FIO2"
     }
    ]
   },
@@ -5639,6 +5691,29 @@
      "start": "2026-11-28T19:45Z",
      "status": "won",
      "ticker": "KXLIGUE1TOTAL-26NOV28PSGFCL-4"
+    },
+    {
+     "ask": 0.3,
+     "bid": 0.29,
+     "event": "KXSERIEATOTAL-26NOV29UDIFIO",
+     "id": "club82_u35_blind:KXSERIEATOTAL-26NOV29UDIFIO",
+     "kind": "u35",
+     "lead_min": 44.5,
+     "league": "Serie A",
+     "line": 3.5,
+     "logged": "2026-11-29T10:45:27.371596+00:00",
+     "match": "Udinese v Fiorentina",
+     "price": 0.71,
+     "qualifying": false,
+     "rates": {
+      "away": "6/12",
+      "home": "9/12"
+     },
+     "rule": "club82_u35_blind",
+     "side": "no",
+     "start": "2026-11-29T11:30Z",
+     "status": "open",
+     "ticker": "KXSERIEATOTAL-26NOV29UDIFIO-4"
     }
    ]
   },
@@ -6190,11 +6265,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-24T22:00:28.904595+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-11-24T23:00:38.312910+00:00",
    "due": 0,
    "new": 0
@@ -6443,6 +6513,11 @@
    "at": "2026-11-29T03:46:33.501930+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-11-29T10:45:27.371596+00:00",
+   "due": 1,
+   "new": 3
   }
  ],
  "schedule": [
