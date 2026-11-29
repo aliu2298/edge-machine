@@ -1,32 +1,6 @@
 {
  "calendar": [
   {
-   "date": "2026-11-18",
-   "eps_forecast": "$0.52",
-   "fiscal_q": "Oct/2026",
-   "kpi": [],
-   "mentions": [
-    "KXEARNINGSMENTIONPANW-26NOV18"
-   ],
-   "n_ests": "16",
-   "name": "Palo Alto Networks, Inc.",
-   "perp": "KXPANWPERP",
-   "sym": "PANW",
-   "time": "after-hours"
-  },
-  {
-   "date": "2026-11-18",
-   "eps_forecast": "$1.33",
-   "fiscal_q": "Oct/2026",
-   "kpi": [],
-   "mentions": [],
-   "n_ests": "7",
-   "name": "TJX Companies, Inc. (The)",
-   "perp": "KXTJXPERP",
-   "sym": "TJX",
-   "time": "pre-market"
-  },
-  {
    "date": "2026-11-19",
    "eps_forecast": "$1.56",
    "fiscal_q": "Sep/2026",
@@ -220,7 +194,7 @@
    "time": "after-hours"
   }
  ],
- "calendar_at": "2026-11-29T04:00:29Z",
+ "calendar_at": "2026-11-29T05:00:29Z",
  "kpi_reads": [
   {
    "at": "2026-11-07T03:49:31Z",
@@ -7433,9 +7407,19 @@
     "width": 677492.8774928749
    },
    "sym": "COST"
+  },
+  {
+   "at": "2026-11-29T05:01:17Z",
+   "event": "KXCOST-26DECCARDS",
+   "read": {
+    "median": 151400000.0,
+    "rungs": 10,
+    "width": 737179.487179488
+   },
+   "sym": "COST"
   }
  ],
- "last_run": "2026-11-29T04:01:23Z",
+ "last_run": "2026-11-29T05:01:22Z",
  "predictions": [
   {
    "call": {
