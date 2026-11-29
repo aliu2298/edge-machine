@@ -49141,15 +49141,173 @@
    "night": "2026-11-27",
    "tip": 1795827600,
    "version": "nofade-v2"
+  },
+  {
+   "buckets": [
+    {
+     "P": 0.93,
+     "ask": {
+      "how": "print",
+      "last": 0.89,
+      "printed": 509.84,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "bucket": "6-10",
+     "fills": {
+      "d65": null,
+      "d75": null,
+      "d85": null
+     },
+     "id": "KXNBAWINMARGIN-26NOV28ORLWAS-WAS6TO10",
+     "no_wins": true,
+     "spread": 0.04,
+     "team": "WAS"
+    },
+    {
+     "P": 0.94,
+     "ask": {
+      "how": "print",
+      "last": null,
+      "printed": 120.99,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "bucket": "11-20",
+     "fills": {
+      "d65": null,
+      "d75": null,
+      "d85": null
+     },
+     "id": "KXNBAWINMARGIN-26NOV28ORLWAS-WAS11TO20",
+     "no_wins": true,
+     "spread": 0.04,
+     "team": "WAS"
+    },
+    {
+     "P": 0.92,
+     "ask": {
+      "how": "print",
+      "last": 0.91,
+      "printed": 2463.9,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "bucket": "21+",
+     "fills": {
+      "d65": {
+       "cost": 0.6042,
+       "fill_at": 1795906352,
+       "fill_print": 0.56,
+       "limit": 0.6,
+       "printed": 409.59,
+       "profit": -0.6042,
+       "profit_touch": -0.6042,
+       "reason": "settled",
+       "sold_at": null,
+       "sold_touch_at": null,
+       "won": false
+      },
+      "d75": {
+       "cost": 0.69374,
+       "fill_at": 1795905847,
+       "fill_print": 0.68,
+       "limit": 0.69,
+       "printed": 340.64,
+       "profit": -0.69374,
+       "profit_touch": -0.69374,
+       "reason": "settled",
+       "sold_at": null,
+       "sold_touch_at": null,
+       "won": false
+      },
+      "d85": {
+       "cost": 0.783,
+       "fill_at": 1795905587,
+       "fill_print": 0.76,
+       "limit": 0.78,
+       "printed": 379.03,
+       "profit": -0.783,
+       "profit_touch": -0.783,
+       "reason": "settled",
+       "sold_at": null,
+       "sold_touch_at": null,
+       "won": false
+      }
+     },
+     "id": "KXNBAWINMARGIN-26NOV28ORLWAS-ORL21PLUS",
+     "no_wins": false,
+     "spread": 0.02,
+     "team": "ORL"
+    },
+    {
+     "P": 0.83,
+     "ask": {
+      "how": "print",
+      "last": null,
+      "printed": 2651.51,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "bucket": "11-20",
+     "fills": {
+      "d65": null,
+      "d75": null,
+      "d85": {
+       "cost": 0.7136,
+       "fill_at": 1795905473,
+       "fill_print": 0.69,
+       "limit": 0.71,
+       "printed": 837.37,
+       "profit": 0.11393,
+       "profit_touch": 0.11393,
+       "reason": "sold",
+       "sold_at": 1795908406,
+       "sold_touch_at": 1795908406,
+       "won": true
+      }
+     },
+     "id": "KXNBAWINMARGIN-26NOV28ORLWAS-ORL11TO20",
+     "no_wins": true,
+     "spread": 0.05,
+     "team": "ORL"
+    },
+    {
+     "P": 0.86,
+     "ask": {
+      "how": "print",
+      "last": 0.83,
+      "printed": 33.78,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "bucket": "6-10",
+     "fills": {
+      "d65": null,
+      "d75": null,
+      "d85": null
+     },
+     "id": "KXNBAWINMARGIN-26NOV28ORLWAS-ORL6TO10",
+     "no_wins": true,
+     "spread": 0.03,
+     "team": "ORL"
+    }
+   ],
+   "event": "KXNBAWINMARGIN-26NOV28ORLWAS",
+   "insample": false,
+   "logged": "2026-11-29T00:51:15.934691+00:00",
+   "night": "2026-11-28",
+   "tip": 1795903200,
+   "version": "nofade-v2"
   }
  ],
  "error": null,
  "lane": "nba_wm_nofade",
- "last_run": "2026-11-28T19:09:52.384685+00:00",
+ "last_run": "2026-11-29T00:51:15.934691+00:00",
  "observations": {
-  "at": "2026-11-28T19:09:52.384685+00:00",
+  "at": "2026-11-29T00:51:15.934691+00:00",
   "errors": [],
-  "new": 0,
+  "new": 1,
   "waiting": 0
  },
  "seen": {
@@ -49346,6 +49504,7 @@
   "KXNBAWINMARGIN-26NOV27MILDET": "2026-11-28T10:56:02.230847+00:00",
   "KXNBAWINMARGIN-26NOV27NOPLAC": "2026-11-28T10:56:02.230847+00:00",
   "KXNBAWINMARGIN-26NOV27PHIIND": "2026-11-28T10:56:02.230847+00:00",
+  "KXNBAWINMARGIN-26NOV28ORLWAS": "2026-11-29T00:51:15.934691+00:00",
   "KXNBAWINMARGIN-26OCT20BOSDET": "2026-10-30T19:46:54.954817+00:00",
   "KXNBAWINMARGIN-26OCT20OKCSAS": "2026-10-30T19:46:54.954817+00:00",
   "KXNBAWINMARGIN-26OCT20PHINYK": "2026-10-30T19:46:54.954817+00:00",
