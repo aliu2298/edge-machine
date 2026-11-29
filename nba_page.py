@@ -46,7 +46,7 @@ SWITCH_ON = V4P.SWITCH_ON
 RETIRED_ON = V4P.RETIRED_ON
 # 2026-11-29: both Nov 8 rules move to the Retired block, records intact; their replay takes nothing from this night on (nba_wm_v4prod.RETIRED_ON).
 RETIRE_REASON = (f"Retired {RETIRED_ON}: the in-game price spike both lanes relied on ended around Nov 8 (see the Nov 29 research); "
-                 "live Nov 3–28 YES 147–22–192 +3.4%, NO 113–43 +5.4%, both negative since Nov 8.")
+                 "live Nov 3–28 YES 147–22–192 (won–flat–lost) +3.4%, NO 113–43 +5.4%, both negative since Nov 8.")
 LIVE_KEY = {YES_ID: "nba_wm_yes", NO_ID: "nba_wm_nofade"}
 RULE_LINES = {
     YES_ID: ("Entry: buy YES on a 1-5 or 6-10 win margin bucket (either team) at the ask, 10-20c, an hour before the tip.",
