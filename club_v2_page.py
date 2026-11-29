@@ -43,12 +43,12 @@ def read_text(n):
     return f"{n} settled · second read due"
 
 
-def version_lines(groups, cost):
-    """groups: {version key: [picks]} for v1, cushion, value, control. One line each."""
+def version_lines(groups, cost, tag=""):
+    """groups: {version key: [picks]} for v1, cushion, value, control. One line each. `tag` follows the label (" · incl. backfill" on a combined record)."""
     out = ""
     for key, label in VERSIONS:
         s = stats(groups.get(key) or [], cost)
-        out += (f'<p class="sm club-version" data-version="{esc(key)}"><b>{esc(label)}</b> · {wl(s)} · {pct(s["ret"])} after fees · {s["open"]} open · '
+        out += (f'<p class="sm club-version" data-version="{esc(key)}"><b>{esc(label)}{esc(tag)}</b> · {wl(s)} · {pct(s["ret"])} after fees · {s["open"]} open · '
                 f'read at {REVIEW[0]}, then {REVIEW[1]} ({esc(read_text(s["n"]))})</p>')
     return out
 

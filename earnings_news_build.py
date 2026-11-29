@@ -33,6 +33,32 @@ DEFS = {
                  "mirror image of these calls.",
 }
 
+# One plain display name per family, the same on every page (2026-11-28); the code (F1, F2b ...) stays in the details.
+NAMES = {"kpi_drift": "KPI ladder drift · Nov 11 rules", "runup": "Comparison · buy every reporting stock",
+         "post_drift": "Post-earnings drift · Nov 11 rules", "news": "News-cycle calls · Nov 7 rules",
+         "sentiment": "Trader sentiment extremes · Nov 11 rules"}
+EARLY = 10                                      # rules with fewer settled calls sit below the "Too early" divider
+
+
+def span(preds):
+    """The record's date span: the first to the last logged call ("Nov 9 to Nov 27"), or "no calls yet"."""
+    days = sorted({p["logged_at"][:10] for p in preds if p.get("status") != "void" and p.get("logged_at")})
+    if not days:
+        return "no calls yet"
+    f = lambda d: dt.date.fromisoformat(d).strftime("%b %-d")      # noqa: E731
+    return f(days[0]) if len(days) == 1 else f"{f(days[0])} to {f(days[-1])}"
+
+
+def ranked(keys, summ):
+    """(read, early): EARLY+ settled first, then the rest; each by average net, best first, ties to the larger settled count."""
+    key = lambda k: (summ[k]["avg_net"] is None, -(summ[k]["avg_net"] or 0.0), -summ[k]["settled"], k)     # noqa: E731
+    return (sorted([k for k in keys if summ[k]["settled"] >= EARLY], key=key), sorted([k for k in keys if summ[k]["settled"] < EARLY], key=key))
+
+
+def divider(text):
+    return f'<div class="sp-line sp-divider"><span class="sp-cell sp-c-name mut"><b>{esc(text)}</b></span></div>'
+
+
 CAVEAT = ("Big-cap news is priced within seconds to minutes. A public headline read later is NOT an edge, so a "
           "news call counts only from the moment it was logged, at the price at that moment. The likelier "
           "edges are scheduled events: earnings, and Kalshi KPI ladders that are less efficient than the stock. "
@@ -132,7 +158,7 @@ def _pred_table(ps):
 def _family_row(key, s, preds, comp=None):
     vs = s["vs"]
     zs = [v["z"] for v in vs.values() if v["z"] is not None]
-    params = [("Logged", f'{s["logged"]} calls · {s["no_call"]} no call · {s["open"]} waiting or open · '
+    params = [("Code", f'{E.FAMILIES[key]} · {key}'), ("Span", span(preds)), ("Logged", f'{s["logged"]} calls · {s["no_call"]} no call · {s["open"]} waiting or open · '
                          f'{s["no_fill"]} no fill'),
               ("v always-Up", f'{_pct(vs["up"]["mean"])} a call · z {_z(vs["up"]["z"])} · n {vs["up"]["n"]}'),
               ("v random side", f'{_pct(vs["random"]["mean"])} a call · z {_z(vs["random"]["z"])} · n {vs["random"]["n"]}'),
@@ -148,15 +174,15 @@ def _family_row(key, s, preds, comp=None):
     body = f'<p class="sp-def">{esc(DEFS[key])}</p>{dl}{_pred_table(preds)}'
     role = s.get("role", "running")
     if role == "comparison":
-        status = _sig("comparison · no review", "n")
-        label = "Comparison · buy every reporting stock"
+        status = _sig(f"comparison · no review · {span(preds)}", "n")
+        label = NAMES[key]
     elif role == "retired":
-        status = _sig(f"retired {E.RETIRED_FAMILIES[key][0]}", "n")
-        label = s["label"]
+        status = _sig(f"retired {E.RETIRED_FAMILIES[key][0]} · {span(preds)}", "n")
+        label = NAMES[key]
         body = f'<p class="sp-def">{esc(E.RETIRED_FAMILIES[key][1])}</p>' + body
     else:
-        status = _sig(f'judged after {E.JUDGE_AFTER[5:].replace("-", "/")} · {s["settled"]} settled', "n")
-        label = s["label"]
+        status = _sig(f'judged after {E.JUDGE_AFTER[5:].replace("-", "/")} · {s["settled"]} settled · {span(preds)}', "n")
+        label = NAMES[key]
     cells = [str(s["settled"]), _pct(s["win"], sign=False), _pct(s["avg_net"]), _z(min(zs) if zs else None), status]
     return _rule(key, label, cells, body)
 
@@ -222,8 +248,10 @@ def section_and_counts(state=None, now=None):
     summ = E.summary(state)
     comp = summ.get(E.COMPARISON[0]) if E.COMPARISON else None
     running = [k for k in E.FAMILIES if summ[k].get("role") == "running"]
-    order = running + [k for k in E.FAMILIES if summ[k].get("role") == "comparison"]
-    rows = [_family_row(k, summ[k], [p for p in state["predictions"] if p["family"] == k], comp) for k in order]
+    read, early = ranked(running, summ)
+    row = lambda k: _family_row(k, summ[k], [p for p in state["predictions"] if p["family"] == k], comp)    # noqa: E731
+    rows = ([row(k) for k in read] + ([divider(f"Too early (under {EARLY} settled)")] + [row(k) for k in early] if early else [])
+            + [divider("Comparison line")] + [row(k) for k in E.FAMILIES if summ[k].get("role") == "comparison"])
     caveat = (f'<details class="fold"><summary>Read this first: a headline is not an edge</summary>'
               f'<p class="sm">{esc(CAVEAT)}</p></details>')
     judged = (f'<p class="sm en-judged">Judged after the Nov 12 – Dec 1 earnings run. The comparison line buys every '

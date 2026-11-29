@@ -1810,7 +1810,7 @@ def sport_sections(d, rows):
 
 TRADE_HEAD = ('<tr><th>Rule</th><th>Verdict</th><th class="num">Entry days</th>'
               '<th class="num">Trades</th><th class="num">Mean per day</th>'
-              '<th class="num">Edge</th><th class="num">Return</th><th class="num">Last</th></tr>')
+              '<th class="num">Edge</th><th class="num">Net per trade</th><th class="num">Last</th></tr>')   # percent, no amounts (2026-11-28)
 
 
 def _trade_day(value):
@@ -1987,7 +1987,7 @@ def trading_rows(md, cost=None):
 <td class="num">{r['trades']}<div class="sm mut">{r['open']} open</div></td>
 <td class="num">{pc(r['mean'])}<div class="sm mut">{fmt.tstat(r['t']) if r['days'] > 1 else ''}</div>{was(plain(a['mean'])) if a else ''}</td>
 <td class="num">{pc(r['edge'])}<div class="sm mut">{vs}{(" · " + fmt.tstat(r['edge_t'])) if r['days'] > 1 else ''}</div>{was(plain(a['edge'])) if a else ''}</td>
-<td class="num {cls(r['total'])}">{money(r['total']) if r['trades'] else '—'}{was(money(a['total'])) if a and r['trades'] else ''}</td>
+<td class="num {cls(r['total'])}">{pc(r['total'] / (MT.STAKE * r['trades'])) if r['trades'] else '—'}{was(plain(a['total'] / (MT.STAKE * r['trades']))) if a and r['trades'] else ''}</td>
 <td class="num mut sm">{esc(_trade_day(r['last']))}</td></tr>
 <tr class="rule-about"><td colspan="8"><details class="rule-more"><summary>What this rule does</summary>
 <div class="sm mut">{esc(meta['note'])}</div>{cost_about}
@@ -2474,6 +2474,11 @@ def _running_counts():
     return rules, settled
 
 
+# 2026-11-28: the running rules first (earnings and news, then momentum from its first Friday close); the Invest gap log below them.
+TRADING_LEDE = ("Paper lanes: earnings and news calls on Kalshi Invest stocks, and momentum rotation on S&amp;P 500 stocks from its first Friday close. "
+                "Below them, the Kalshi Invest gap log (observation only). Paper only. Retired lanes and their records are at the bottom.")
+
+
 def trading_page(now=None):
     """public_site/trading.html — the paper trading lanes, on their own page.
 
@@ -2502,9 +2507,13 @@ def trading_page(now=None):
     try:
         import momentum_rot_build
         mom_rules, mom_closed = momentum_rot_build.counts()
+        mom_started = momentum_rot_build.started(now_dt)
     except Exception:                                           # noqa: BLE001
         mom_rules = mom_closed = 0
-    run_rules, run_settled = run_rules + mom_rules, run_settled + mom_closed
+        mom_started = False
+    # 2026-11-28: the tiles say what is running and what is only scheduled (momentum starts at its first Friday close).
+    mom_running, mom_scheduled = (mom_rules, 0) if mom_started else (0, mom_rules)
+    run_rules, run_settled = run_rules + mom_running, run_settled + (mom_closed if mom_started else 0)
     try:
         _h, en_rules, en_settled, en_open = earnings_news_build.section_and_counts()
     except Exception:                                           # noqa: BLE001
@@ -2541,16 +2550,16 @@ with its lean, <i>Promising</i> or <i>Behind</i>; under {MT.EARLY_N} a rule is o
 </details>
 </details></section>"""
     body = f"""<h1>Trading</h1>
-<p class="lede">Paper lanes: earnings and news calls on Kalshi Invest stocks, and next, a rebound-after-a-slide rule. Paper only. Retired lanes and their records are at the bottom.</p>
+<p class="lede">{TRADING_LEDE}</p>
 <div class="tiles">
 <div class="tile"><b>{run_rules + inv_rules + en_rules}</b><span>rules running</span></div>
-<div class="tile"><b>{en_rules}</b><span>earnings and news rules</span></div>
+<div class="tile"><b>{mom_scheduled}</b><span>scheduled{f" · from the {esc(momentum_rot_build.M.START_CHECK)} close" if mom_scheduled else ""}</span></div>
 <div class="tile"><b>{run_settled + inv_settled + en_settled:,}</b><span>settled entries, running rules</span></div>
 <div class="tile"><b>{inv_open + en_open:,}</b><span>open now</span></div>
 </div>
-{invest}
 {earnings_news_build.safe_section()}
 {momentum_rot_build.safe_section()}
+{invest}
 {retired}
 <footer>Read-only static export · rebuilt by GitHub Actions · research, not betting advice.</footer>
 """
@@ -2558,8 +2567,8 @@ with its lean, <i>Promising</i> or <i>Behind</i>; under {MT.EARLY_N} a rule is o
         "Edge Machine · Trading",
         "Paper trading lanes: earnings and news calls on Kalshi Invest stocks; retired lanes and stock rules kept at the bottom.",
         "trading",
-        (("invest", "Invest"), (earnings_news_build.SECTION_ID, "Earnings & news"), (momentum_rot_build.SECTION_ID, "Momentum rotation"), ("gold-orb", "Gold breakout"),
-         (nasdaq_orb_build.SECTION_ID, "Nasdaq breakout"), ("retired", "Retired")),
+        ((earnings_news_build.SECTION_ID, "Earnings & news"), (momentum_rot_build.SECTION_ID, "Momentum rotation"), ("invest", "Invest gaps"),
+         ("retired", "Retired")),
         site_chrome.stamp(now_dt),
         body,
     )

@@ -1923,6 +1923,10 @@
    "at": "2026-11-21T16:04:05.915826+00:00",
    "pool": "entered"
   },
+  "[\"sandbox\", \"team2_ranked\", [\"team2_ranked:KXLALIGATEAMTOTAL-26NOV29VCFOSA-VCF2\", \"a\"]]": {
+   "at": "2026-11-29T04:27:32.494538+00:00",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"team2_ranked\", [\"team2_ranked:KXLIGUE1TEAMTOTAL-26NOV08HACFCL-FCL2\", \"a\"]]": {
    "at": "2026-11-08T15:36:09.421486+00:00",
    "pool": "entered"
@@ -7778,7 +7782,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-11-29T04:11:20.183268+00:00",
+ "last_run": "2026-11-29T04:40:57.830207+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -23127,6 +23131,29 @@
    "snapshot": null,
    "sport": "Commodities",
    "src": "daily",
+   "status": "open"
+  },
+  {
+   "contract": "KXLALIGATEAMTOTAL-26NOV29VCFOSA-VCF2",
+   "entered_at": "2026-11-29T04:27:32.494538+00:00",
+   "entities": [
+    "Valencia"
+   ],
+   "id": "superpack:[\"sandbox\", \"team2_ranked\", [\"team2_ranked:KXLALIGATEAMTOTAL-26NOV29VCFOSA-VCF2\", \"a\"]]",
+   "lane": "team2_ranked",
+   "logged": "2026-11-29T04:26:53+00:00",
+   "matched": [
+    "Valencia"
+   ],
+   "pid": "[\"sandbox\", \"team2_ranked\", [\"team2_ranked:KXLALIGATEAMTOTAL-26NOV29VCFOSA-VCF2\", \"a\"]]",
+   "price": 0.39,
+   "profit": null,
+   "scope": "soccer_team2",
+   "settled": null,
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
    "status": "open"
   }
  ],
