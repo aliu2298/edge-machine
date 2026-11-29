@@ -439,6 +439,7 @@ def grade(state, now, fetch):
             continue
         res = {m["ticker"]: venue_result(m) for m in ms}
         status = {m["ticker"]: m.get("status") for m in ms}
+        expires = {m["ticker"]: m.get("latest_expiration_time") or m.get("expiration_time") for m in ms}
         for r in rows:
             if res.get(r["ticker"]) in ("yes", "no"):
                 won = res[r["ticker"]] == "no"
@@ -446,10 +447,15 @@ def grade(state, now, fetch):
                 r["roi"] = round((1.0 / r["cost"] - 1.0) if won else -1.0, 4)
                 r["settled_logged"] = now.astimezone(UTC).isoformat()
                 r.pop("venue_status", None)
+                r.pop("venue_expires", None)
             else:
                 # Still open: say what the VENUE shows, so "the settler skipped it" and "Kalshi has not finalized it" read differently.
                 # (2026-11-20: three San Diego rows sat 3 days at status closed, result blank; the settler was fine.)
                 r["venue_status"] = status.get(r["ticker"]) or "missing"
+                # 2026-11-29: the venue's own last day to post a result. Until then a closed market with no result is WAITING on
+                # Kalshi, not stuck (stuck_picks reads it); the row stays open and out of the record, nothing guessed.
+                if expires.get(r["ticker"]):
+                    r["venue_expires"] = expires[r["ticker"]]
     return errors
 
 

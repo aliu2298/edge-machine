@@ -265,6 +265,15 @@ try:
           ["no", "yes", None, None, None])
     import stuck_picks as SP
     check("stuck_picks names the venue status next to a stuck row", any("[venue " in t for t, _h in SP.scan(_w, EST + dt.timedelta(days=4), 12.0)[0]), True)
+    # 2026-11-29 (KXLOWTSFO-26NOV25-B50.5): a market the venue closed with no result, while its own last day to post one is ahead,
+    # is waiting on the venue, not stuck; past that day with no result it is stuck again.
+    row = dict(status="open", day="2026-11-25", ticker="KXLOWTSFO-26NOV25-B50.5", venue_status="closed", venue_expires="2026-12-02T15:00:00Z")
+    waits = []
+    got = SP.scan({"rows": [row]}, dt.datetime(2026, 11, 28, 8, tzinfo=dt.timezone.utc), 12.0, waits)
+    check("a closed market with no result before its venue expiry is waiting, not stuck", (got[0], waits), ([], [("KXLOWTSFO-26NOV25-B50.5", "2026-12-02")]))
+    later = SP.scan({"rows": [row]}, dt.datetime(2026, 12, 3, tzinfo=dt.timezone.utc), 12.0, [])
+    check("past the venue's expiry with no result it is stuck again", [t for t, _h in later[0]], ["KXLOWTSFO-26NOV25-B50.5 [venue closed]"])
+    check("a row with no venue expiry stays stuck as before", len(SP.scan({"rows": [dict(row, venue_expires=None)]}, dt.datetime(2026, 11, 28, tzinfo=dt.timezone.utc), 12.0)[0]), 1)
 finally:
     L.LANES.clear()
     L.LANES.update(saved)
