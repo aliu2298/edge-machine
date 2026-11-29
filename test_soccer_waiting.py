@@ -18,8 +18,23 @@ class SoccerWaiting(unittest.TestCase):
             key='demo|'+sport
             self.assertEqual(P.pair_health(key,[],0,{key:{}},now=NOW),('ok','waiting for qualifying fixtures'))
 
-    def test_other_sports_keep_inactivity_policy(self):
-        self.assertEqual(T.demote_reason({'quotes':[]},'demo','cricket',{'promoted_at':OLD},{'n':0},NOW),'no new bet in 21 days')
+    def test_other_sports_idle_only_when_the_rule_had_matches_and_production_took_none(self):
+        pair={'promoted_at':OLD}
+        # no qualifying match in the window: the clock does not run (2026-11-28, Olu)
+        self.assertIsNone(T.demote_reason({'quotes':[]},'demo','cricket',pair,{'n':0},NOW))
+        recent=(NOW-dt.timedelta(days=3)).isoformat()
+        old_last, old_live = T._last_logged, T.live_last
+        try:
+            T._last_logged=lambda d,n,s,since: recent            # its rule logged a match in the window
+            T.live_last=lambda key,since,path=None: OLD           # Production took no live bet since promotion
+            self.assertIn('no live bet in 21 days',T.demote_reason({'quotes':[]},'demo','cricket',pair,{'n':0},NOW))
+            T.live_last=lambda key,since,path=None: recent        # Production bet on it inside the window
+            self.assertIsNone(T.demote_reason({'quotes':[]},'demo','cricket',pair,{'n':0},NOW))
+            # a soccer rule is never idle-demoted, quiet or not (Bundesliga over 3.5, Serie A over 2.5)
+            T.live_last=lambda key,since,path=None: OLD
+            self.assertIsNone(T.demote_reason({'quotes':[]},'demo','soccer_u35',pair,{'n':0},NOW))
+        finally:
+            T._last_logged, T.live_last = old_last, old_live
 
     def test_poor_soccer_performance_still_demotes(self):
         reason=T.demote_reason({'quotes':[]},'demo','soccer_o15_intl',{'promoted_at':OLD},{'n':100,'z':-2},NOW)

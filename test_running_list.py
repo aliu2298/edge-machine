@@ -774,7 +774,7 @@ _index_tile_map = {label: value for value, label in _TILE.findall(index_tiles)}
 _prod_tile_map = {label: value for value, label in _TILE.findall(prod_tiles)}
 eq(list(_index_tile_map), ["pairs in Production", "open bets", "landed · last 14 days", "areas healthy", "needs attention"],
    "the shared pass writes the Control Center's five tiles on the root")
-eq(_index_tile_map["pairs in Production"], _prod_tile_map["pairs in Production"],
+eq(_index_tile_map["pairs in Production"], _prod_tile_map["pairs in Production (running + waiting for a first bet)"],
    "the pairs tile agrees with production.html's")
 ok("leads still to come" in _prod_tile_map and "leads still to come" not in _index_tile_map,
    "production.html keeps its lead tiles; the root does not copy them")
@@ -1180,7 +1180,10 @@ if _committed_rows:
 _prod_committed = open(os.path.join(ROOT, "public_site", "production.html"), encoding="utf-8").read()
 _committed_tiles = {label: value for value, label in _TILE.findall(shell_build.tiles_html(_committed))}
 _prod_tiles_map = {label: value for value, label in _TILE.findall(shell_build.tiles_html(_prod_committed))}
-eq(_committed_tiles.get("pairs in Production"), _prod_tiles_map.get("pairs in Production"),
+_NEW_PAIRS = "pairs in Production (running + waiting for a first bet)"
+# The committed production.html carries the old label until the tracker rebuilds it.
+eq(_committed_tiles.get("pairs in Production"),
+   _prod_tiles_map.get(_NEW_PAIRS, _prod_tiles_map.get("pairs in Production")),
    "committed index.html and production.html agree on the pairs in Production")
 _landed_m = re.search(r'<div class="tile"><b>(\d+)/(\d+)</b><span>landed · last 14 days</span></div>',
                       _committed)

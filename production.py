@@ -1168,7 +1168,7 @@ HEALTH_WINDOW_DAYS = 7
 
 
 def pair_health(key, bets, lead_count, feed_pairs, now=None, window_days=HEALTH_WINDOW_DAYS,
-                routing=None, timing=None):
+                routing=None, timing=None, own_feed=False):
     """(state, reason) for one Production pair: "ok" or "bad", and why.
 
     `bets` is every bet the pair has logged, `lead_count` how many leads it has in the feed,
@@ -1180,7 +1180,8 @@ def pair_health(key, bets, lead_count, feed_pairs, now=None, window_days=HEALTH_
     if feed_pairs is not None and key not in feed_pairs:
         return "bad", "listed in Production but missing from the feed"
     recent = [q for q in bets if str(q.get("logged") or "") >= cut]
-    dropped = [q for q in recent if not T.placeable(q)]
+    # An own-state pair (the follower trades it from its own state and feed, production_live.OWN_PAIRS) is not judged by the standard claim feed (2026-11-28).
+    dropped = [] if own_feed else [q for q in recent if not T.placeable(q)]
     if dropped:
         return "bad", (f"{len(dropped)} of {len(recent)} recent bets cannot be published "
                        f"— the feed drops them silently")
@@ -1577,12 +1578,12 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
             # the audit).
             all_bets = [q for q in T.bet_rows(raw)
                         if q.get("source") == source and q.get("sport") == sport and q.get("bet")]
-            reach_n = sum(1 for q in all_bets if T.placeable(q))
+            reach_n = len(all_bets) if key in PL.OWN_PAIRS else sum(1 for q in all_bets if T.placeable(q))     # an own-state pair reaches the follower by its own feed
             reach = (f"{reach_n} of {len(all_bets)}" if all_bets else "—")
             reach_tone = "" if not all_bets or reach_n == len(all_bets) else "neg"
             state, why = pair_health(key, all_bets, len(mine), (blob.get("pairs") or None),
                                      routing=((blob.get("pairs") or {}).get(key) or {}).get("routing"),
-                                     timing=((blob.get("pairs") or {}).get(key) or {}).get("timing"))
+                                     timing=((blob.get("pairs") or {}).get(key) or {}).get("timing"), own_feed=key in PL.OWN_PAIRS)
             light = ("<b class=\"pos\">\u25cf</b>" if state == "ok" else "<b class=\"neg\">\u25cf</b>")
             idle_days = _days_since(since)
             if live["n"]:
@@ -1791,18 +1792,19 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
 {PO.tiles_html(overview)}
 
 <section id="lanes">
-{PO.section_html(overview)}
+{PO.section_html(overview, now=now_dt)}
 <p class="sm mut">A version change or a bigger stake is noted inside a lane, never a reset of its record. A flat result (exited within 2% of cost) is neither a win nor a loss.{f' Read {esc((live_blob or {}).get("generated") or "")}.' if live_blob else ""}</p>
 </section>
 
 <section id="pairs">
 <details class="fold sec"><summary><h2>Full table</h2> <span class="mut sm">· {len(pairs)}{f' · {n_early} early' if n_early else ''} · {len(groups)} sport{'s' if len(groups) != 1 else ''}</span></summary>
 <div class="tiles">
-<div class="tile"><b>{len(pairs)}</b><span>pairs in Production</span></div>
+<div class="tile"><b>{len(pairs)}</b><span>pairs in Production (running + waiting for a first bet)</span></div>
 <div class="tile"><b>{len(upcoming)}</b><span>leads still to come</span></div>
 <div class="tile"><b>{hits}/{len(landed)}</b><span>recent leads landed</span></div>
 <div class="tile"><b class="when">{esc(nxt)}</b><span>{'next lead (CT)' if upcoming else 'next lead · none logged yet'}</span></div>
 </div>
+<p class="sm mut">Records in this table count from each pair's Production date (or its stake raise); the lane groups above count every live bet from a lane's first, so the two totals differ on purpose.</p>
 <p class="sm mut">By sport, each sport's combined record since Production on its line. Each pair's Sandbox record on the US exchanges — the same numbers the Sandbox page shows —
 and its record since it entered Production. Under {EARLY_N} settled bets an ROI is grey: one win at 0.46 reads
 +117%, and means nothing yet. A pair moved on or after {EARLY_STATE_SINCE} carries an <b>Early</b> badge with its
@@ -1833,7 +1835,7 @@ leads got dearer after they were published.</p>
 <div class="note">Nothing promotes itself. Every source and rule starts in the <a href="./sandbox.html">Sandbox</a>,
 logged before the start at the price available then and graded on the real result. A pair — one source in
 one sport — is moved into Production by hand, on that record. It leaves the same way, or on its own when it
-stops working: no new bet for {T.STALE_DAYS} days, behind the prices it logged at, or beaten by a blind rule
+stops working: no live bet for {T.STALE_DAYS} days while its own rule had qualifying matches (a rule with no qualifying fixture is never idle), behind the prices it logged at, or beaten by a blind rule
 on the same contests. Every lead a Production pair logs is published to
 <code>data/production_leads.json</code>.</div></details>
 </section>

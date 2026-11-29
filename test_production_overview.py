@@ -89,5 +89,25 @@ BAD = ("real" + " money", "the " + "bo" + "t", " pa" + "irs", "leads to" + " com
 check("none of the retired jargon or guarded phrases in the lanes copy", [w for w in BAD if w in text.lower()], [])
 check("a raise reads as a date, never an amount", "Stake raised Nov 6." in text, True)
 
+print("\nthe 2026-11-28 page fixes")
+import datetime as _dt
+_now = _dt.datetime(2026, 11, 28, 12, tzinfo=_dt.timezone.utc)
+_h = PO.section_html(m, now=_now)
+check("each group has a 'Too early' divider for lanes under 10 live bets, below the lanes with 10 or more", "Too early (under 10 live bets)" in _h, True)
+_soc = _h[_h.find("<h3>Soccer</h3>"):]
+_soc = _soc[:_soc.find("</details></details>")] if "</details></details>" in _soc else _soc
+check("no lane with fewer than 10 settled bets sits above the divider (the fixture's lanes are all under 10)", _soc[:_soc.find("Too early")].count('<details class="lane">'), 0)
+check("a running lane carries a 'last bet N days ago' tag", "last bet " in _h and "d ago" in _h, True)
+check("a running lane's name is dated", " · from Nov " in _h, True)
+check("the group head says it is the live record", "live record" in _h, True)
+check("the tile says how many lanes are running and how many wait for a first bet", "running" in PO.tiles_html(m) and "waiting for a first bet" in PO.tiles_html(m), True)
+import production as _P
+check("an own-state pair is not judged by the standard claim feed (the Argentina dip's false 'cannot be published')",
+      _P.pair_health("arg_goalless_dip_live|soccer_o05", [dict(logged="2026-11-27T10:00:00+00:00", sport="soccer_o05")], 0, {"arg_goalless_dip_live|soccer_o05": {}},
+                     now=_dt.datetime(2026, 11, 28, tzinfo=_dt.timezone.utc), own_feed=True)[0], "ok")
+check("while a standard pair with an unplaceable recent bet is still flagged",
+      _P.pair_health("x|soccer_o05", [dict(logged="2026-11-27T10:00:00+00:00", sport="soccer_o05")], 0, {"x|soccer_o05": {}},
+                     now=_dt.datetime(2026, 11, 28, tzinfo=_dt.timezone.utc))[0], "bad")
+
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)
