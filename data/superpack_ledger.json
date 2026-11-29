@@ -2318,6 +2318,10 @@
    "at": "2026-11-08T13:04:49.084515+00:00",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"B3\", [\"B3:KXEREDIVISIETOTAL-26NOV29FORHEE\", \"yes\"]]": {
+   "at": "2026-11-29T12:14:22.935108+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_rules_ledger.json\", \"B4\", [\"B4:KXSCOTTISHPREMTOTAL-26NOV07ABEHIB\", \"no\"]]": {
    "at": "2026-11-07T16:43:15.762503+00:00",
    "pool": "entered"
@@ -7800,7 +7804,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-11-29T12:05:55.566309+00:00",
+ "last_run": "2026-11-29T12:14:22.935108+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -23445,6 +23449,31 @@
    "scope": null,
    "settled": null,
    "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXEREDIVISIETOTAL-26NOV29FORHEE-4",
+   "entered_at": "2026-11-29T12:14:22.935108+00:00",
+   "entities": [
+    "Fortuna Sittard",
+    "Heerenveen"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"B3\", [\"B3:KXEREDIVISIETOTAL-26NOV29FORHEE\", \"yes\"]]",
+   "lane": "B3",
+   "logged": "2026-11-29T12:01:53.348933+00:00",
+   "matched": [
+    "Fortuna Sittard",
+    "Heerenveen"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"B3\", [\"B3:KXEREDIVISIETOTAL-26NOV29FORHEE\", \"yes\"]]",
+   "price": 0.42,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
