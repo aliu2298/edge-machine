@@ -255,9 +255,9 @@
    },
    {
     "median": 0.5,
-    "n": 18,
+    "n": 19,
     "name": "Villarreal",
-    "rate": 0.6111,
+    "rate": 0.6316,
     "safe": null
    },
    {
@@ -689,6 +689,13 @@
    },
    {
     "median": -1.0,
+    "n": 14,
+    "name": "Celta Vigo",
+    "rate": 0.1429,
+    "safe": null
+   },
+   {
+    "median": -1.0,
     "n": 12,
     "name": "Coventry City",
     "rate": 0.25,
@@ -713,13 +720,6 @@
     "n": 12,
     "name": "Troyes",
     "rate": 0.3333,
-    "safe": null
-   },
-   {
-    "median": -1.5,
-    "n": 13,
-    "name": "Celta Vigo",
-    "rate": 0.1538,
     "safe": null
    },
    {
@@ -838,9 +838,9 @@
    },
    {
     "median": 1.5,
-    "n": 13,
+    "n": 14,
     "name": "Celta Vigo",
-    "rate": 0.9231,
+    "rate": 0.9286,
     "safe": 3.5
    },
    {
@@ -1524,9 +1524,9 @@
    },
    {
     "median": -0.5,
-    "n": 18,
+    "n": 19,
     "name": "Villarreal",
-    "rate": 0.4444,
+    "rate": 0.4737,
     "safe": 5.5
    },
    {
@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-11-29",
- "last_run": "2026-11-29T19:15:27.670063+00:00",
+ "last_run": "2026-11-29T19:30:29.142997+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -8560,11 +8560,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-27T19:30:29.804348+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-11-27T20:00:30.109794+00:00",
    "due": 0,
    "new": 0
@@ -8813,6 +8808,11 @@
    "at": "2026-11-29T19:15:27.670063+00:00",
    "due": 1,
    "new": 0
+  },
+  {
+   "at": "2026-11-29T19:30:29.142997+00:00",
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
@@ -8866,11 +8866,11 @@
     "since": null
    },
    {
-    "hits": 11,
-    "n": 18,
+    "hits": 12,
+    "n": 19,
     "name": "Villarreal",
     "qualifies": false,
-    "rate": 0.6111111111111112,
+    "rate": 0.631578947368421,
     "since": null
    },
    {
@@ -9115,10 +9115,10 @@
    },
    {
     "hits": 2,
-    "n": 13,
+    "n": 14,
     "name": "Celta Vigo",
     "qualifies": false,
-    "rate": 0.15384615384615385,
+    "rate": 0.14285714285714285,
     "since": null
    },
    {
@@ -9756,11 +9756,11 @@
     "since": null
    },
    {
-    "hits": 8,
-    "n": 18,
+    "hits": 9,
+    "n": 19,
     "name": "Villarreal",
     "qualifies": false,
-    "rate": 0.4444444444444444,
+    "rate": 0.47368421052631576,
     "since": null
    },
    {
@@ -10004,11 +10004,11 @@
     "since": null
    },
    {
-    "hits": 12,
-    "n": 13,
+    "hits": 13,
+    "n": 14,
     "name": "Celta Vigo",
     "qualifies": true,
-    "rate": 0.9230769230769231,
+    "rate": 0.9285714285714286,
     "since": "2026-10-11"
    },
    {
