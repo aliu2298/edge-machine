@@ -203,7 +203,9 @@ if playwright is not None:
                     // 2026-10-27 (Olu): a page with a cheap-side section leads with it, so that is the
                     // heading that must be on the first screen; Events follows it.
                     // 2026-11-28 (Olu): Club 82 is the first block on the Soccer page, so its heading leads there.
-                    const h = (document.querySelector('#club82 h2') || document.querySelector('#cheap-side h2') || document.querySelector('#events h2')).getBoundingClientRect();
+                    // 2026-11-28 (Olu): the tennis page is closed; its Retired block leads, so that heading must be on the first screen.
+                    const h = (document.querySelector('#club82 h2') || document.querySelector('#cheap-side h2') || document.querySelector('#events h2')
+                               || document.querySelector('#retired h3')).getBoundingClientRect();
                     const words = [...document.querySelectorAll('.sp-def, .sp-params, .sp-changes, .sp-details-body, .rule-picks')]
                         .filter(e => e.checkVisibility()).length;
                     return { top: Math.round(h.top), bottom: Math.round(h.bottom), inner: innerHeight, words,
