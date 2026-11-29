@@ -57,17 +57,18 @@ r_prod = main[main.find('<section id="rules"'):main.find('<section id="spotter"'
 ret_block = main[main.find('<section id="retired"'):main.find('<section id="method"')]
 r = r_prod + ret_block          # 2026-11-28: the version 3, 75% and version 5 paper rows moved from the Sandbox fold into the Retired block, records and details intact
 rule_rows = re.findall(r'<details class="sp-rule[^"]*" id="([^"]+)" data-source="([^"]+)"[^>]*data-stage="(\w+)"', r)
-check("no Production row since 2026-11-28 (both win margin lanes went back to the Sandbox; their rows keep #wm-yes and #wm-no)",
-      (sorted(x for x in rule_rows if x[2] == "production"), sorted(x[0] for x in rule_rows if x[0] in ("wm-yes", "wm-no"))), ([], ["wm-no", "wm-yes"]))
+check("one Production row per win margin lane (back in Production 2026-11-28), linked as #wm-yes and #wm-no",
+      sorted(x for x in rule_rows if x[2] == "production"),
+      [("wm-no", "nba_wm_nofade", "production"), ("wm-yes", "nba_winmargin_live", "production")])
 check("the four paper comparison rows (version 3 YES, 75% NO bid, version 5 YES and NO) are in the Retired block, not the Rules section",
       (sorted((x[1], x[2]) for x in rule_rows if x[2] == "sandbox" and x[1] in ("nba_wm_nofade_75", "nba_wm_nofade_v5", "nba_wm_yes_v3", "nba_wm_yes_v5")), 'id="wm-comparisons"' in ret_block,
        any(x in r_prod for x in ("wm-yes-v3-paper-row", "wm-no-75-row", "wm-no-v5-row", "wm-yes-v5-row"))),
       ([("nba_wm_nofade_75", "sandbox"), ("nba_wm_nofade_v5", "sandbox"), ("nba_wm_yes_v3", "sandbox"), ("nba_wm_yes_v5", "sandbox")], True, False))
-check("columns (2026-11-28): lane, market, stage, record, ROI after fees, v control, settled n / read point, verdict (the first reads 'Rule' with no Production row)",
+check("columns (2026-11-28): lane, market, stage, record, ROI after fees, v control, settled n / read point, verdict (the first reads 'Production rule')",
       [re.sub(r"<[^>]+>", "", c) for c in re.findall(r'<span class="sp-cell[^"]*">(.*?)</span>', r[r.find("sp-head-line"):r.find("</div>", r.find("sp-head-line"))])],
-      ["Rule", "Market", "Stage", "Record", "ROI after fees", "v control", "Settled · read", "Verdict"])
+      ["Production rule", "Market", "Stage", "Record", "ROI after fees", "v control", "Settled · read", "Verdict"])
 check("the Rules section groups every lane: the Sandbox rules being read (10+), too early (under 10); Club 90's 48 lanes are rows of the same table as the two win margin lanes",
-      ("Sandbox rules being read" in r_prod, "Too early to read" in r_prod, len(re.findall(r'data-sport="nba_qlines"', r_prod)), "No NBA rule is in Production." in r_prod), (True, True, 48, True))
+      ("Sandbox rules being read" in r_prod, "Too early to read" in r_prod, len(re.findall(r'data-sport="nba_qlines"', r_prod)), "No NBA rule is in Production." in r_prod), (True, True, 48, False))
 v3 = V3.load()
 _v4p = V4P.load()
 cur = _v4p if _v4p.get("since") else v3     # the record the page headlines: version 4 once it has a first night, else version 3

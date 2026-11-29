@@ -371,7 +371,7 @@ def gap_section(rows, paper_by_pair, in_feed=None, feed_from=None, horizon=None)
 # Non-soccer pairs whose live fills stay listed after the pair went back to the Sandbox (2026-11-08: the commodities favourite band).
 HISTORY_SPORTS = ("commodities_fav",)
 HISTORY_PAIRS = ("challenger_won_here|tennis",)       # the tennis Challenger underdog, back in the Sandbox 2026-11-28: its live fills stay as history
-ENDED_LANES = {"o35_cheap_no": "Nov 6", "top5_dip": "Nov 16", "nba_wm_yes": "Nov 28", "nba_wm_nofade": "Nov 28"}      # own-state lanes back in the Sandbox: their live fills stay as history
+ENDED_LANES = {"o35_cheap_no": "Nov 6", "top5_dip": "Nov 16"}      # own-state lanes back in the Sandbox: their live fills stay as history
 
 
 def pulled_table(live_blob, name):

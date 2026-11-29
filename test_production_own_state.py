@@ -10,7 +10,6 @@ import sys
 import tempfile
 
 import nba_wm_production as X
-X.ENDED_ON = ""            # both lanes went back to the Sandbox 2026-11-28 (Olu): replayed here as they ran in Production; test_nba_wm_ended.py holds the ended state
 import production as P
 import production_live as PL
 import sandbox_audit

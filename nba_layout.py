@@ -22,9 +22,9 @@ SAMPLE_ID = "nba_winmargin_split_insample"
 # page's Retired fold (nba_pace_build), not here.
 
 RULES = {
-    YES_ID: "Back in the Sandbox since 2026-11-28 (paper); traded live until then. Buy YES on a 1-5 or 6-10 win margin bucket (either team) at the ask, 10-20c, an hour before the tip; "
+    YES_ID: "Production: traded live. Buy YES on a 1-5 or 6-10 win margin bucket (either team) at the ask, 10-20c, an hour before the tip; "
             "rest a sell for half at 2x and half at 3x, filled only by prints strictly through the target from the tip on; the rest is held.",
-    NO_ID: "Back in the Sandbox since 2026-11-28 (paper); traded live until then. After the tip, rest a post-only NO bid at 75% of a bucket's pregame NO price (10-95c) and sell it back "
+    NO_ID: "Production: traded live. After the tip, rest a post-only NO bid at 75% of a bucket's pregame NO price (10-95c) and sell it back "
            "at the pregame price on a print strictly above it, else hold; a bucket already at or under the bid at the tip is no entry.",
 }
 
@@ -57,7 +57,7 @@ def _lanes(chaos):
 
 def how_read():
     return ('<details class="section-disclosure" id="how-read"><summary><b>How these lanes are read</b><span>one place for the rules that apply to every card</span></summary>'
-            '<ul class="sm"><li>Both lanes were traded live until 2026-11-28 and are Sandbox paper since. The record on this page is paper that mirrors what the live orders could do, replayed from Kalshi\'s trade prints and 1-minute candles.</li>'
+            '<ul class="sm"><li>Both lanes are in Production: traded live. The record on this page is paper that mirrors what the live orders can do, replayed from Kalshi\'s trade prints and 1-minute candles.</li>'
             '<li>A buy is at the real ask before the tip (or a resting bid after it); a sell fills only on a traded print.</li>'
             '<li>The split sells half at 2x and half at 3x of the price paid. "Hold" is the same entries kept to settlement.</li>'
             '<li>The outcome is the game: one game is one event however many entries it holds. z is clustered by night.</li>'

@@ -47,7 +47,6 @@ YES4_LANE, NO4_LANE = "nba_winmargin_v4", "nba_wm_nofade_v4"
 YES4_NAME, NO4_NAME = "Win margin YES split (v4)", "Win margin NO fade (v4)"
 SWITCH_ON = V4P.SWITCH_ON
 MOVED_ON = "2026-11-02"
-ENDED_ON = "2026-11-28"            # Olu: both lanes back to the Sandbox (YES split v4 -10.8% on 69 events, NO fade v4 -25.1%). Empty = running. Ended: the feeds name no match and the lanes have no Production pair
 PROMOTED = "2026-11-02T22:00:00+00:00"        # before the first live order (23:00Z on the first night)
 SPORT = "nba_wm"
 STAKE_USD = 1.0
@@ -118,7 +117,7 @@ def feeds(now, fetch=D.get):
     stamp = now.replace(microsecond=0).isoformat()
     yes = dict(lane=YES_LANE, name=YES_NAME, version=YES_VERSION, moved_on=MOVED_ON, updated_at=stamp, rule=YES_RULE, errors=errors, leads=[])
     no = dict(lane=NO_LANE, name=NO_NAME, version=NO_VERSION, moved_on=MOVED_ON, updated_at=stamp, rule=NO_RULE, errors=errors, leads=[])
-    for tick, tip, ms in ([] if ENDED_ON else gs):          # ended: a valid, fresh feed that names no match (the follower enters nothing new)
+    for tick, tip, ms in gs:
         for m in ms:
             if W.bucket_of(m.get("yes_sub_title")) in YES_BUCKETS:
                 yes["leads"].append(_lead(YES_LANE, YES_VERSION, tick, tip, m, YES_RULE))
@@ -140,8 +139,6 @@ def v4_since(v4):
 def pairs(v3=None, v4=None):
     """The Production pairs: version 2 from MOVED_ON; version 3, once it has started, from its own first night (2026-11-04, not the day the
     lanes first went live), so its 'moved' date and its since-Production window are its own; version 4 the same, from its first night."""
-    if ENDED_ON:                       # back in the Sandbox: no Production pair (the live fills stay on the Production page as history)
-        return {}
     out = {f"{lane}|{SPORT}": dict(stage="production", ready_at=PROMOTED, promoted_at=PROMOTED, by_hand=MOVED_ON) for lane in (YES_LANE, NO_LANE)}
     for since, lanes in ((v3_since(v3), (YES3_LANE, NO3_LANE)), (v4_since(v4), (YES4_LANE, NO4_LANE))):
         if since:
