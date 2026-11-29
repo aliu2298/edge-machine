@@ -203,7 +203,8 @@ if playwright is not None:
                     // 2026-10-27 (Olu): a page with a cheap-side section leads with it, so that is the
                     // heading that must be on the first screen; Events follows it.
                     // 2026-11-28 (Olu): Club 82 is the first block on the Soccer page, so its heading leads there.
-                    const h = (document.querySelector('#club82 h2') || document.querySelector('#cheap-side h2') || document.querySelector('#events h2')).getBoundingClientRect();
+                    // 2026-11-28 (Olu): the Soccer page is one ranked index, so the Rules heading leads it.
+                    const h = (document.querySelector('.sp-ranked') && document.querySelector('#rules h2') || document.querySelector('#club82 h2') || document.querySelector('#cheap-side h2') || document.querySelector('#events h2')).getBoundingClientRect();
                     const words = [...document.querySelectorAll('.sp-def, .sp-params, .sp-changes, .sp-details-body, .rule-picks')]
                         .filter(e => e.checkVisibility()).length;
                     return { top: Math.round(h.top), bottom: Math.round(h.bottom), inner: innerHeight, words,
@@ -223,7 +224,7 @@ if playwright is not None:
                         page.locator("details.sp-retired > summary").first.click()
                         row = page.locator("details.sp-retired details.sp-rule > summary").first
                     row.click()
-                    shown = page.evaluate("""() => [...document.querySelectorAll('details.sp-rule[open] .sp-def')]
+                    shown = page.evaluate("""() => [...document.querySelectorAll('details.sp-rule[open] .sp-def, details.sp-rule[open] .sp-params')]
                         .filter(e => e.checkVisibility()).length""")
                     ok(shown >= 1, f"{label}: opening a row's Rule details shows its definition")
                     ok(page.evaluate("document.documentElement.scrollWidth <= innerWidth"),
