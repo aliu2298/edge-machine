@@ -38,10 +38,10 @@
    },
    {
     "median": 0.5,
-    "n": 12,
+    "n": 13,
     "name": "AC Milan",
-    "rate": 0.8333,
-    "safe": 1.5
+    "rate": 0.7692,
+    "safe": 0.5
    },
    {
     "median": 0.5,
@@ -388,9 +388,9 @@
    },
    {
     "median": -0.5,
-    "n": 12,
+    "n": 13,
     "name": "Cagliari",
-    "rate": 0.1667,
+    "rate": 0.1538,
     "safe": null
    },
    {
@@ -416,10 +416,10 @@
    },
    {
     "median": -0.5,
-    "n": 13,
+    "n": 14,
     "name": "Espanyol",
-    "rate": 0.1538,
-    "safe": 0.5
+    "rate": 0.1429,
+    "safe": null
    },
    {
     "median": -0.5,
@@ -731,9 +731,9 @@
    },
    {
     "median": -1.5,
-    "n": 13,
+    "n": 14,
     "name": "Getafe",
-    "rate": 0.0769,
+    "rate": 0.0714,
     "safe": null
    },
    {
@@ -831,9 +831,9 @@
    },
    {
     "median": 1.5,
-    "n": 12,
+    "n": 13,
     "name": "Cagliari",
-    "rate": 0.8333,
+    "rate": 0.8462,
     "safe": 3.5
    },
    {
@@ -852,9 +852,9 @@
    },
    {
     "median": 1.5,
-    "n": 13,
+    "n": 14,
     "name": "Espanyol",
-    "rate": 0.9231,
+    "rate": 0.9286,
     "safe": 3.5
    },
    {
@@ -887,9 +887,9 @@
    },
    {
     "median": 1.5,
-    "n": 13,
+    "n": 14,
     "name": "Getafe",
-    "rate": 0.8462,
+    "rate": 0.8571,
     "safe": 3.5
    },
    {
@@ -1055,9 +1055,9 @@
    },
    {
     "median": 0.5,
-    "n": 12,
+    "n": 13,
     "name": "AC Milan",
-    "rate": 0.5833,
+    "rate": 0.6154,
     "safe": 5.5
    },
    {
@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-11-30",
- "last_run": "2026-11-30T21:00:35.116411+00:00",
+ "last_run": "2026-11-30T22:00:31.957186+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -1835,7 +1835,9 @@
      "match": "Cagliari v AC Milan",
      "matches": "club82_tt15_blind:KXSERIEATEAMTOTAL-26NOV30CAGACM:away",
      "opponent": "Cagliari",
+     "payout": 0.0,
      "price": 0.56,
+     "profit": -100.0,
      "qualifying_teams": [
       "AC Milan"
      ],
@@ -1844,9 +1846,10 @@
       "home": "2/12"
      },
      "rule": "club82_tt15",
+     "settled": "2026-11-30T22:00:31.957186+00:00",
      "side": "yes",
      "start": "2026-11-30T19:45Z",
-     "status": "open",
+     "status": "lost",
      "team": "AC Milan",
      "team_side": "away",
      "ticker": "KXSERIEATEAMTOTAL-26NOV30CAGACM-ACM2"
@@ -5579,16 +5582,19 @@
      "logged": "2026-11-30T19:00:37.551512+00:00",
      "match": "Espanyol v Getafe",
      "opponent": "Getafe",
+     "payout": 0.0,
      "price": 0.39,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "1/13",
       "home": "2/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-30T22:00:31.957186+00:00",
      "side": "yes",
      "start": "2026-11-30T20:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Espanyol",
      "team_side": "home",
      "ticker": "KXLALIGATEAMTOTAL-26NOV30ESPGET-ESP2"
@@ -5605,16 +5611,19 @@
      "logged": "2026-11-30T19:00:37.551512+00:00",
      "match": "Espanyol v Getafe",
      "opponent": "Espanyol",
+     "payout": 0.0,
      "price": 0.23,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "1/13",
       "home": "2/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-30T22:00:31.957186+00:00",
      "side": "yes",
      "start": "2026-11-30T20:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Getafe",
      "team_side": "away",
      "ticker": "KXLALIGATEAMTOTAL-26NOV30ESPGET-GET2"
@@ -5631,16 +5640,19 @@
      "logged": "2026-11-30T19:00:37.551512+00:00",
      "match": "Cagliari v AC Milan",
      "opponent": "AC Milan",
+     "payout": 0.0,
      "price": 0.26,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "10/12",
       "home": "2/12"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-30T22:00:31.957186+00:00",
      "side": "yes",
      "start": "2026-11-30T19:45Z",
-     "status": "open",
+     "status": "lost",
      "team": "Cagliari",
      "team_side": "home",
      "ticker": "KXSERIEATEAMTOTAL-26NOV30CAGACM-CAG2"
@@ -5657,16 +5669,19 @@
      "logged": "2026-11-30T19:00:37.551512+00:00",
      "match": "Cagliari v AC Milan",
      "opponent": "Cagliari",
+     "payout": 0.0,
      "price": 0.56,
+     "profit": -100.0,
      "qualifying": true,
      "rates": {
       "away": "10/12",
       "home": "2/12"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-30T22:00:31.957186+00:00",
      "side": "yes",
      "start": "2026-11-30T19:45Z",
-     "status": "open",
+     "status": "lost",
      "team": "AC Milan",
      "team_side": "away",
      "ticker": "KXSERIEATEAMTOTAL-26NOV30CAGACM-ACM2"
@@ -6124,7 +6139,9 @@
      "logged": "2026-11-30T19:00:37.551512+00:00",
      "match": "Espanyol v Getafe",
      "matches": "club82_u35_blind:KXLALIGATOTAL-26NOV30ESPGET",
+     "payout": 1.0,
      "price": 0.81,
+     "profit": 21.84,
      "qualifying_teams": [
       "Espanyol",
       "Getafe"
@@ -6134,9 +6151,10 @@
       "home": "12/13"
      },
      "rule": "club82_u35",
+     "settled": "2026-11-30T22:00:31.957186+00:00",
      "side": "no",
      "start": "2026-11-30T20:00Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLALIGATOTAL-26NOV30ESPGET-4"
     },
     {
@@ -6151,7 +6169,9 @@
      "logged": "2026-11-30T19:00:37.551512+00:00",
      "match": "Cagliari v AC Milan",
      "matches": "club82_u35_blind:KXSERIEATOTAL-26NOV30CAGACM",
+     "payout": 1.0,
      "price": 0.7,
+     "profit": 39.92,
      "qualifying_teams": [
       "Cagliari"
      ],
@@ -6160,9 +6180,10 @@
       "home": "10/12"
      },
      "rule": "club82_u35",
+     "settled": "2026-11-30T22:00:31.957186+00:00",
      "side": "no",
      "start": "2026-11-30T19:45Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXSERIEATOTAL-26NOV30CAGACM-4"
     }
    ]
@@ -7844,16 +7865,19 @@
      "line": 3.5,
      "logged": "2026-11-30T19:00:37.551512+00:00",
      "match": "Espanyol v Getafe",
+     "payout": 1.0,
      "price": 0.81,
+     "profit": 21.84,
      "qualifying": true,
      "rates": {
       "away": "11/13",
       "home": "12/13"
      },
      "rule": "club82_u35_blind",
+     "settled": "2026-11-30T22:00:31.957186+00:00",
      "side": "no",
      "start": "2026-11-30T20:00Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLALIGATOTAL-26NOV30ESPGET-4"
     },
     {
@@ -7867,16 +7891,19 @@
      "line": 3.5,
      "logged": "2026-11-30T19:00:37.551512+00:00",
      "match": "Cagliari v AC Milan",
+     "payout": 1.0,
      "price": 0.7,
+     "profit": 39.92,
      "qualifying": true,
      "rates": {
       "away": "7/12",
       "home": "10/12"
      },
      "rule": "club82_u35_blind",
+     "settled": "2026-11-30T22:00:31.957186+00:00",
      "side": "no",
      "start": "2026-11-30T19:45Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXSERIEATOTAL-26NOV30CAGACM-4"
     }
    ]
@@ -8033,7 +8060,9 @@
      "logged": "2026-11-30T19:00:37.551512+00:00",
      "match": "Cagliari v AC Milan",
      "opponent": "Cagliari",
+     "payout": 0.0,
      "price": 0.56,
+     "profit": -100.0,
      "qualifying_teams": [
       "AC Milan"
      ],
@@ -8041,9 +8070,10 @@
      "rated_team": "AC Milan",
      "rule": "club82_v2_tt15_cushion",
      "rung": 1.5,
+     "settled": "2026-11-30T22:00:31.957186+00:00",
      "side": "yes",
      "start": "2026-11-30T19:45Z",
-     "status": "open",
+     "status": "lost",
      "team": "AC Milan",
      "team_side": "away",
      "ticker": "KXSERIEATEAMTOTAL-26NOV30CAGACM-ACM2",
@@ -8170,7 +8200,9 @@
      "logged": "2026-11-30T19:00:37.551512+00:00",
      "match": "Cagliari v AC Milan",
      "opponent": "Cagliari",
+     "payout": 0.0,
      "price": 0.56,
+     "profit": -100.0,
      "qualifying_teams": [
       "AC Milan"
      ],
@@ -8178,9 +8210,10 @@
      "rated_team": "AC Milan",
      "rule": "club82_v2_tt15_value",
      "rung": 1.5,
+     "settled": "2026-11-30T22:00:31.957186+00:00",
      "side": "yes",
      "start": "2026-11-30T19:45Z",
-     "status": "open",
+     "status": "lost",
      "team": "AC Milan",
      "team_side": "away",
      "ticker": "KXSERIEATEAMTOTAL-26NOV30CAGACM-ACM2",
@@ -8609,7 +8642,9 @@
      "line": 3.5,
      "logged": "2026-11-30T19:00:37.551512+00:00",
      "match": "Espanyol v Getafe",
+     "payout": 1.0,
      "price": 0.81,
+     "profit": 21.84,
      "qualifying_teams": [
       "Espanyol",
       "Getafe"
@@ -8618,9 +8653,10 @@
      "rated_team": "Espanyol",
      "rule": "club82_v2_u35_cushion",
      "rung": 3.5,
+     "settled": "2026-11-30T22:00:31.957186+00:00",
      "side": "no",
      "start": "2026-11-30T20:00Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLALIGATOTAL-26NOV30ESPGET-4",
      "v1_line": 3.5,
      "value": 0.1023
@@ -8638,7 +8674,9 @@
      "line": 3.5,
      "logged": "2026-11-30T19:00:37.551512+00:00",
      "match": "Cagliari v AC Milan",
+     "payout": 1.0,
      "price": 0.7,
+     "profit": 39.92,
      "qualifying_teams": [
       "Cagliari"
      ],
@@ -8646,9 +8684,10 @@
      "rated_team": "Cagliari",
      "rule": "club82_v2_u35_cushion",
      "rung": 3.5,
+     "settled": "2026-11-30T22:00:31.957186+00:00",
      "side": "no",
      "start": "2026-11-30T19:45Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXSERIEATOTAL-26NOV30CAGACM-4",
      "v1_line": 3.5,
      "value": 0.1186
@@ -9075,7 +9114,9 @@
      "line": 3.5,
      "logged": "2026-11-30T19:00:37.551512+00:00",
      "match": "Espanyol v Getafe",
+     "payout": 1.0,
      "price": 0.81,
+     "profit": 21.84,
      "qualifying_teams": [
       "Espanyol",
       "Getafe"
@@ -9084,9 +9125,10 @@
      "rated_team": "Espanyol",
      "rule": "club82_v2_u35_value",
      "rung": 3.5,
+     "settled": "2026-11-30T22:00:31.957186+00:00",
      "side": "no",
      "start": "2026-11-30T20:00Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLALIGATOTAL-26NOV30ESPGET-4",
      "v1_line": 3.5,
      "value": 0.1023
@@ -9104,7 +9146,9 @@
      "line": 3.5,
      "logged": "2026-11-30T19:00:37.551512+00:00",
      "match": "Cagliari v AC Milan",
+     "payout": 1.0,
      "price": 0.7,
+     "profit": 39.92,
      "qualifying_teams": [
       "Cagliari"
      ],
@@ -9112,9 +9156,10 @@
      "rated_team": "Cagliari",
      "rule": "club82_v2_u35_value",
      "rung": 3.5,
+     "settled": "2026-11-30T22:00:31.957186+00:00",
      "side": "no",
      "start": "2026-11-30T19:45Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXSERIEATOTAL-26NOV30CAGACM-4",
      "v1_line": 3.5,
      "value": 0.1186
@@ -9123,11 +9168,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-11-28T16:15:29.054739+00:00",
-   "due": 1,
-   "new": 6
-  },
   {
    "at": "2026-11-28T16:45:26.402512+00:00",
    "due": 3,
@@ -9377,6 +9417,11 @@
    "at": "2026-11-30T21:00:35.116411+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-11-30T22:00:31.957186+00:00",
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
@@ -9395,10 +9440,10 @@
    },
    {
     "hits": 1,
-    "n": 13,
+    "n": 14,
     "name": "Getafe",
     "qualifies": false,
-    "rate": 0.07692307692307693,
+    "rate": 0.07142857142857142,
     "since": null
    },
    {
@@ -9435,10 +9480,10 @@
    },
    {
     "hits": 2,
-    "n": 13,
+    "n": 14,
     "name": "Espanyol",
     "qualifies": false,
-    "rate": 0.15384615384615385,
+    "rate": 0.14285714285714285,
     "since": null
    },
    {
@@ -9739,10 +9784,10 @@
    },
    {
     "hits": 2,
-    "n": 12,
+    "n": 13,
     "name": "Cagliari",
     "qualifies": false,
-    "rate": 0.16666666666666666,
+    "rate": 0.15384615384615385,
     "since": null
    },
    {
@@ -9939,11 +9984,11 @@
    },
    {
     "hits": 10,
-    "n": 12,
+    "n": 13,
     "name": "AC Milan",
-    "qualifies": true,
-    "rate": 0.8333333333333334,
-    "since": "2026-11-08"
+    "qualifies": false,
+    "rate": 0.7692307692307693,
+    "since": null
    },
    {
     "hits": 18,
@@ -10284,11 +10329,11 @@
     "since": null
    },
    {
-    "hits": 11,
-    "n": 13,
+    "hits": 12,
+    "n": 14,
     "name": "Getafe",
     "qualifies": true,
-    "rate": 0.8461538461538461,
+    "rate": 0.8571428571428571,
     "since": "2026-10-10"
    },
    {
@@ -10324,11 +10369,11 @@
     "since": null
    },
    {
-    "hits": 12,
-    "n": 13,
+    "hits": 13,
+    "n": 14,
     "name": "Espanyol",
     "qualifies": true,
-    "rate": 0.9230769230769231,
+    "rate": 0.9285714285714286,
     "since": "2026-10-09"
    },
    {
@@ -10628,11 +10673,11 @@
     "since": "2026-10-24"
    },
    {
-    "hits": 10,
-    "n": 12,
+    "hits": 11,
+    "n": 13,
     "name": "Cagliari",
     "qualifies": true,
-    "rate": 0.8333333333333334,
+    "rate": 0.8461538461538461,
     "since": "2026-11-07"
    },
    {
@@ -10828,11 +10873,11 @@
     "since": "2026-11-07"
    },
    {
-    "hits": 7,
-    "n": 12,
+    "hits": 8,
+    "n": 13,
     "name": "AC Milan",
     "qualifies": false,
-    "rate": 0.5833333333333334,
+    "rate": 0.6153846153846154,
     "since": null
    },
    {
