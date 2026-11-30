@@ -58,7 +58,7 @@ def rows(state):
                     name=ids[kind], sport="nba_qlines", meta=dict(label=title, kind="Rule"), a=a, prod=False, open=s["open"], since=B.RULE_START[kind],
                     v=verdict(s["n"], s["roi"]), label=title, market=f"{Q.NAMES[sec].capitalize()} total {d} {line:g}",
                     stage_text=stage_text(kind), read=read,
-                    control=dict(n=c["n"], won=c["won"], ret=c["roi"], label="every game · in Production" if B.PROD_CONTROL.get((sec, d, kind)) else "every game"),
+                    control=dict(n=c["n"], won=c["won"], ret=c["roi"], label=("every game · " + B.prod_note(sec, d, kind)) if B.PROD_CONTROL.get((sec, d, kind)) else "every game"),
                     detail_html=detail(state, sec, d, kind, pr)))
     return out
 
@@ -83,7 +83,8 @@ def detail(state, sec, d, kind, pr):
            f"from {B.day(B.RULE_START[kind])}.")
     prod = B.PROD_CONTROL.get((sec, d, kind))
     if prod:
-        ctl += f" The every-game record is the one in Production, as {prod}; the {Q.THRESHOLD * 100:.0f}% filter stays Sandbox paper."
+        ctl += (f" The every-game record is {'the one in Production' if B.prod_pair(sec, d, kind) else 'chosen for Production (not live yet)'}, as {prod}; "
+                f"the {Q.THRESHOLD * 100:.0f}% filter stays Sandbox paper.")
     picks = B._picks(state, B.rule_id(sec, d, kind))
     rows_ = [dict(p, line=p.get("line", line)) for p in picks]
     bets = P.bets_block(rows_, lambda p: B.game_name(p["game"]), lambda p: f"{B.version_of(p)} · {p['section']} {p['direction']} {p['rung']:g}",

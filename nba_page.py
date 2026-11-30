@@ -574,11 +574,25 @@ def tiles(rows_, d, st, live, v3=None, v4p=None):
         live_label = "live record · W–F–L, trades after fees"
     else:
         live_label = "live record · held to settlement" + (" · YES exits pending" if yes_pending else "")
+    prod_label, rec_tile = "since Production", tennis_cards.record_tile(rec, "since Production · entries")
+    if P.ENDED_ON:
+        # 2026-11-29: no win margin lane is live, so these tiles are history; a live NBA lane (the 2H over control) takes the live tile.
+        hist = f"win margin Nov 2–{int(P.ENDED_ON[-2:])} (retired)"
+        prod_label, rec_tile = f"since Production · {hist}", tennis_cards.record_tile(rec, f"since Production · {hist} · entries")
+        live_label = f"earlier live record · {hist} · W–F–L"
+        import nba_qlines_build as QB
+        key = QB.prod_pair("2H", "over", "v1")
+        if key:
+            o2 = ((live or {}).get("pairs") or {}).get(key, {}).get("orders") or []
+            r2 = PL.record(o2)
+            live_big = f'{r2["won"]}–{r2["lost"]}' if r2["n"] else "—"
+            live_label = f'live record · {QB.PROD_CONTROL[("2H", "over", "v1")]}'
+            lrec = r2
     return ('<div class="tiles sp-tiles">'
             f'<div class="tile"><b>{lrec["open"] if lrec else 0}</b><span>open bets · live</span></div>'
             f'<div class="tile"><b>{sum(1 for r in rows_ if r.get("v") != "retired")}</b><span>active lanes</span></div>'
-            f'{tennis_cards.record_tile(rec, "since Production · entries")}'
-            f'<div class="tile">{roi}<span>ROI after fees · since Production</span></div>'
+            f'{rec_tile}'
+            f'<div class="tile">{roi}<span>ROI after fees · {esc(prod_label)}</span></div>'
             f'<div class="tile"><b>{esc(live_big)}</b><span>{esc(live_label)}</span></div></div>')
 
 

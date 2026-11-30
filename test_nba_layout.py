@@ -41,7 +41,8 @@ check("the jump pills: Rules, Club 90, Observation, Retired, Method",
       re.findall(r'href="#([^"]+)"', re.findall(r'<nav class="toc".*?</nav>', page, re.S)[0]), ["rules", "qlines", "observation", "retired", "method"])
 check("five tiles: open bets, active lanes, since-Production record and ROI, live record",
       [re.sub(r"<[^>]+>", "", t) for t in re.findall(r'<div class="tile"><b[^>]*>.*?</b><span>(.*?)</span>', main)][:5],
-      ["open bets · live", "active lanes", "since Production · entries", "ROI after fees · since Production",
+      # since 2026-11-29 no win margin lane is live: the Production tiles say they are the retired lanes' history
+      ["open bets · live", "active lanes", "since Production · win margin Nov 2–28 (retired) · entries", "ROI after fees · since Production · win margin Nov 2–28 (retired)",
        [x for x in re.findall(r'<div class="tile"><b[^>]*>.*?</b><span>(.*?)</span>', main)][4]])
 check("a stage filter (no scope chips)", ('data-filter="stage"' in main, 'data-filter="scope"' in main), (True, False))
 

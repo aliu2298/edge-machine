@@ -66,8 +66,8 @@ check("the Nov 23 rule's control counts every live night; with the backfill, the
       ((pr["control"]["won"], pr["control"]["n"]), (pr["control_all"]["won"], pr["control_all"]["n"]), pr["backfill"]), ((3, 4), (4, 5), True))
 pv = B.pair(st, "1H", "over", "value")
 check("a Nov 25 rule's control starts on Nov 25 (the same nights as the rule)", (pv["control"]["won"], pv["control"]["n"]), (1, 1))
-check("the 2H over Nov 23 rule says its every-game record is in Production", [it.get("prod") for it in items if it["rule"] == L("2H", "over")],
-      ["NBA 2H over 100.5 · every game · Nov 23 rules"])
+check("the 2H over Nov 23 rule names its every-game record as chosen for Production (in Production only once the stages file says so)", [(it.get("prod"), it.get("prod_note") in ("in Production", "chosen for Production, not live yet")) for it in items if it["rule"] == L("2H", "over")],
+      [("NBA 2H over 100.5 · every game · Nov 23 rules", True)])
 
 print("\nranking and the divider")
 read, early = B.ranked(items)

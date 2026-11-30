@@ -96,8 +96,33 @@ def live_stats(picks, backfill=False):
 # read in the same window with the same spread gate, counted from the night the rule started (the Nov 25 rules from Nov 25), so the two
 # records cover the same nights. No control is ever its own row.
 RULE_START = {"v1": Q.REGISTERED, "cushion": V2_RULES_DAY, "value": V2_RULES_DAY}
-# A control whose every-game record is in Production (2026-11-29, Olu): the 2H over line in every game. The 90% filter stays Sandbox paper.
+# A control chosen for Production (2026-11-29, Olu): the 2H over line in every game. The 90% filter stays Sandbox paper. The page says "in
+# Production" only once the stages file holds a Production pair for the control's lane; until then "chosen for Production, not live yet".
 PROD_CONTROL = {("2H", "over", "v1"): "NBA 2H over 100.5 · every game · Nov 23 rules"}
+PROD_CONTROL_LANE = {("2H", "over", "v1"): "qlines_2H_over_blind"}
+
+
+def prod_pair(sec, d, kind, stages=None):
+    """The Production pair key (lane|sport) of this rule's control when the stages file has it at stage production, else None."""
+    lane = PROD_CONTROL_LANE.get((sec, d, kind))
+    if not lane:
+        return None
+    if stages is None:
+        try:
+            import json
+            with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "stages.json")) as f:
+                stages = json.load(f)
+        except Exception:                                       # noqa: BLE001
+            stages = {}
+    pairs = stages.get("pairs", stages) if isinstance(stages, dict) else {}
+    return next((k for k, v in pairs.items() if k.split("|")[0] == lane and isinstance(v, dict) and v.get("stage") == "production"), None)
+
+
+def prod_note(sec, d, kind, stages=None):
+    """'in Production' / 'chosen for Production, not live yet' for a control picked for Production, else ''."""
+    if (sec, d, kind) not in PROD_CONTROL:
+        return ""
+    return "in Production" if prod_pair(sec, d, kind, stages) else "chosen for Production, not live yet"
 FILTER_LABEL, CONTROL_LABEL = f"with {Q.THRESHOLD * 100:.0f}% filter", "every game (control)"
 
 
@@ -132,7 +157,7 @@ def live_items(state):
                 pr = pair(state, sec, d, kind)
                 if pr["rule"]["entries"]:
                     out.append(dict(rule=rule_id(sec, d, kind), name=line_name(state, sec, d, kind), s=pr["rule"], c=pr["control"],
-                                    prod=PROD_CONTROL.get((sec, d, kind))))
+                                    prod=PROD_CONTROL.get((sec, d, kind)), prod_note=prod_note(sec, d, kind)))
     return out
 
 
@@ -141,7 +166,7 @@ def live_table(state):
     read, early = ranked(live_items(state))
     cols = 9
     row = lambda it: (f'<tr data-rule="{esc(it["rule"])}"><td><b>{esc(it["name"])}</b>'   # noqa: E731
-                      + (f'<br><span class="sm mut">every game (control) is in Production as {esc(it["prod"])}</span>' if it.get("prod") else "")
+                      + (f'<br><span class="sm mut">every game (control): {esc(it["prod_note"])} as {esc(it["prod"])}</span>' if it.get("prod") else "")
                       + f'</td><td class="num">{wl(it["s"])}</td>'
                       f'<td class="num">{_pct(it["s"]["roi"], True)}</td><td class="num">{it["s"]["n"]}</td>'
                       f'<td class="num">{wl(it["c"])}</td><td class="num">{_pct(it["c"]["roi"], True)}</td><td class="num">{it["c"]["n"]}</td>'
