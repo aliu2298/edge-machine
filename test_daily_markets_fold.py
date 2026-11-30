@@ -175,6 +175,16 @@ import sandbox_sources as S_
 check("the Production, Sandbox and Daily Markets pages print the same name (sandbox_sources.scoped_rule)",
       all(S_.scoped_rule(src, sport) == lane_names.display(src) for src, sport in (("crypto_fav_band_below", "crypto_fav"), ("econ_nc_yes", "econ_daily"), ("crypto_fav_band_v2", "crypto_fav"))), True)
 
+print("\na control is inside its lane, never its own row (2026-11-29)")
+import control_inline as CI
+check("no running ranked row is a control, baseline or blind set", CI.active_control_rows(main), [])
+check("the guard sees one (synthetic)", CI.active_control_rows('<details class="sp-rule" data-stage="sandbox"><summary class="sp-line"><span class="sp-cell"><b class="sp-name">Control · NO two cooler</b></span></summary></details>'), ["Control · NO two cooler"])
+check("a retired control row is left alone", CI.active_control_rows('<details class="sp-rule" data-stage="retired"><summary class="sp-line"><span class="sp-cell"><b class="sp-name">Control · x</b></span></summary></details>'), [])
+check("each weather lane shows its own record and its controls on one line", main.count('class="sm control-inline"') >= 2 and "With filter:" in main and "Control (NO two" in main, True)
+check("the c1 lane's second control (skipped by the forecast) is on that line too", "Control (skipped by the forecast):" in main, True)
+wx = main[main.index('<section id="temps"'):main.index('<section id="swing15"')]
+check("no Weather record table lists a control as a row (the retired 15-minute archive keeps its own)", re.search(r"<td[^>]*>Control ·", wx) is None, True)
+
 print("\nold URLs and anchors")
 for g, label, old in D.GROUPS:
     page = D.redirect_page(g, label, old)

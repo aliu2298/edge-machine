@@ -72,12 +72,13 @@ def _table(head, rows):
 
 
 def record_table(rec, lane):
-    rows = []
-    for label, s in (("The lane", rec["main"]), ("Control · " + ("NO two warmer" if lane == "c1v2" else "NO two cooler"), rec["control"])) + \
-            ((("Control · skipped by the forecast", rec["skipped"]),) if lane == "c1v2" else ()):
-        rows.append([esc(label), str(s["n"]), pct0(s["won"] / s["n"]) if s["n"] else "—", pct0(s["priced"]) if s["priced"] else "—",
-                     pct(s["roi"]), tfmt(s["t"]), str(s["open"])])
-    return _table(["Row", "Settled", "Won", "Priced", "Return after fees", "Score", "Open"], rows)
+    """The lane's record with its controls INSIDE it, one line (2026-11-29): a control is never its own row. Score and open count stay in the
+    lane's own fold above; the controls' own entries are in the Entries list below."""
+    import control_inline as CI
+    controls = [("NO two warmer" if lane == "c1v2" else "NO two cooler", rec["control"])]
+    if lane == "c1v2":
+        controls.append(("skipped by the forecast", rec["skipped"]))
+    return CI.line(rec["main"], controls)
 
 
 def entries_table(state, lane, limit=60):
