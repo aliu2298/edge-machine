@@ -225,10 +225,12 @@ def rank_key(r):
 
 def unique_names(rows, name_of):
     """{id(row): display name}: one name per lane version; two rows that would share a name say how they differ (the date their rule started)."""
-    names = [name_of(r) for r in rows]
+    import rule_names as RN
+    # One name map with the Production page (rule_names.py): the lane version's name plus the day its paper record began.
+    names = [RN.dated(name_of(r), r.get("name"), r.get("sport")) for r in rows]
     out = {}
     for r, nm in zip(rows, names):
-        if names.count(nm) > 1:
+        if names.count(nm) > 1 and " · from " not in nm:
             d0 = _day(r.get("since")) if r.get("since") else None
             nm = f"{nm} · from {d0.strftime('%b')} {d0.day}" if d0 else f"{nm} · {r['name']}"
         out[id(r)] = nm

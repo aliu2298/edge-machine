@@ -314,11 +314,26 @@ def _ago(when, now=None):
 
 def dated_name(l):
     """A running lane's display name (2026-11-28): its plain name plus the day its live record starts, so two lanes never share a name."""
+    import rule_names as RN
     nm = str(l["name"])
+    src, _, sport = str(l.get("key") or "").partition("|")
+    if RN.plain_for(src):                                   # one name map for Production and Soccer (rule_names.py)
+        nm = RN.plain_for(src)
+    if " · from " not in nm and RN.start_day(src, sport or None):   # dated by the day the lane's paper record began, the day Soccer prints
+        return RN.dated(nm, src, sport or None)
     start = l.get("since") or l.get("listed")      # a lane with no live bet yet is dated by the day it entered Production
     if start and " · from " not in nm:
         nm += f" · from {_day(start)}"
     return nm
+
+
+def retired_name(l):
+    """A retired lane's name: the shared plain name and its dated form where rule_names knows the lane, else the name it was retired under."""
+    import rule_names as RN
+    src, _, sport = str(l.get("key") or "").partition("|")
+    if RN.plain_for(src):
+        return RN.dated(RN.plain_for(src), src, sport or None)
+    return str(l["name"])
 
 
 def _lane(l, retired=False, now=None):
@@ -352,7 +367,7 @@ def _lane(l, retired=False, now=None):
     tag = ""
     if not retired and l.get("last") and _ago(l["last"], now):
         tag = f' <span class="sm mut">· last bet {esc(_ago(l["last"], now))}</span>'
-    return (f'<details class="lane"><summary><span class="ln">{esc(l["name"] if retired else dated_name(l))}{tag}</span>'
+    return (f'<details class="lane"><summary><span class="ln">{esc(retired_name(l) if retired else dated_name(l))}{tag}</span>'
             f'<span class="lw">{live["won"]}–{live["lost"]}</span><span class="lr">{_pct(live["roi"], live["n"])}</span>{paper}</summary>'
             f'<div class="lane-body">{body}</div></details>')
 
