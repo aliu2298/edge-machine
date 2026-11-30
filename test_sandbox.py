@@ -3447,10 +3447,10 @@ T.PAIR_OVERRIDES.clear(); T.PAIR_OVERRIDES.update(_live_ov)
 eq(sorted(T.PAIR_OVERRIDES),
    ["crypto_fav_band_below|crypto_fav", "ere_o15|soccer_o15",
     "o15_ranked|soccer_o15_intl", "team1_form_l5|soccer_team1_intl",
-    "team2_form_l10|soccer_team2_intl", "u35_low_scoring|soccer_u35_cup", "u35_low_scoring|soccer_u35_intl"],
+    "u35_low_scoring|soccer_u35_cup", "u35_low_scoring|soccer_u35_intl"],
    "the Production list is exactly the pairs moved there by hand, and nothing else (MLS fade the home side back to the Sandbox 2026-11-28; the Champions League corners fade back to the Sandbox 2026-11-28; team 2+ ranked (Clubs) and first to score NO 0.70-0.80 back to the Sandbox 2026-11-25; the commodities favourite band back in 2026-11-12; the Internationals over 1.5 and the Eredivisie over 1.5 in 2026-11-22; corners_ucl_fade out 2026-10-21; four soccer lanes out, crypto_fav_band swapped for three crypto angle lanes, 2026-10-20) "
    "(team scores 1+ · Clubs out 2026-10-14; five moved in 2026-10-16; seven lanes back to the Sandbox 2026-10-27; "
-   "ere_draw, liga_btts_even, team2_form_l10 Clubs and o15_ranked Internationals back 2026-11-02; the under's Cups scope and team 2+ form's Internationals scope moved in 2026-11-06; the commodities favourite band back 2026-11-08)")
+   "ere_draw, liga_btts_even, team2_form_l10 Clubs and o15_ranked Internationals back 2026-11-02; the under's Cups scope and team 2+ form's Internationals scope moved in 2026-11-06; team 2+ form's Internationals scope back to the Sandbox 2026-11-16 (its listing removed 2026-11-30); the commodities favourite band back 2026-11-08)")
 # pm_combo4 came OFF on 2026-10-03, not on its record: Polymarket US publishes no parlay
 # API, so in five days as a Production pair it published zero leads and never could. The
 # refusal below is why, and it must keep holding or the pair could be relisted as a label.
