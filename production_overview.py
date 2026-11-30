@@ -15,10 +15,12 @@ import production_live as PL
 GROUPS = ("NBA", "Soccer", "Crypto · Econ · S&P")
 EARLY_N = 10                         # under this many settled bets a return is grey ("too early")
 # The own-state lanes the follower runs from its own state files, and the lane a Production pair's live bets are read from.
-OWN_RUNNING = ("arg_dip",)           # nba_wm_yes and nba_wm_nofade went back to the Sandbox 2026-11-28: their live fills are Retired lines
+OWN_RUNNING = ("arg_dip", "sp_sweep")     # sp_sweep: the S&P 500 opening sweep, live on Kalshi since 2026-11-18 (its own executor)           # nba_wm_yes and nba_wm_nofade went back to the Sandbox 2026-11-28: their live fills are Retired lines
 OWN_RETIRED = ("o35_cheap_no", "top5_dip", "nba_wm_yes", "nba_wm_nofade")
-OWN_GROUP = {"nba_wm_yes": "NBA", "nba_wm_nofade": "NBA", "arg_dip": "Soccer", "o35_cheap_no": "Soccer", "top5_dip": "Soccer"}
+OWN_GROUP = {"sp_sweep": "Crypto · Econ · S&P", "nba_wm_yes": "NBA", "nba_wm_nofade": "NBA", "arg_dip": "Soccer", "o35_cheap_no": "Soccer", "top5_dip": "Soccer"}
 OWN_RULE = {
+    "sp_sweep": ("Rests a 10c bid on both sides of each S&P 500 15-minute window at the open and sells a fill at 3x; the paper record "
+                 "from Nov 14 is its comparison on the Daily Markets page. The return is before the exit fee."),
     "nba_wm_yes": "Backs the Yes side of an NBA win-margin bracket and sells in two parts on the way up.",
     "nba_wm_nofade": "Backs No on an NBA win-margin bracket the market overrates.",
     "arg_dip": "Buys over 0.5 goals in an Argentine league match that stays goalless, at a price below its pre-match level, and sells back.",
