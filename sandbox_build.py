@@ -1755,6 +1755,21 @@ FAMILY_PAGE = {"nba": "nba.html", "nfl": "nfl.html", "nhl": "nhl.html", "soccer"
                "econ": "daily_markets.html", "finance": "daily_markets.html", "weather": "daily_markets.html"}
 
 
+def index_figure(r, blob):
+    """(display name, ROI after fees, settled n, "live" or "paper") for one lane's line in the index. A Production lane with live bets reads its LIVE record and carries the
+    date that record starts in its name; anything else reads its paper record (Sandbox: from the rule's start)."""
+    name = r["meta"]["label"].split(" (")[0]
+    a = r["a"]
+    if r.get("prod") and blob is not None:
+        import production_overview as PO
+        pair = r.get("pair") or f'{r["name"]}|{r["sport"]}'
+        lv = PO.lane_live(pair, blob)
+        if lv["n"]:
+            first = PO._span(PO.lane_rows(pair, blob))[0]
+            return f"{name} · from {PO._day(first)}", lv["roi"], lv["n"], "live"
+    return name, a.get("roi_fee"), a["n"], "paper"
+
+
 def sport_index(rows):
     """The Sandbox is an index (2026-11-28, Olu): one line a sport, its lanes, how many are in Production, the best and the worst readable record (10+ settled, after fees),
     and the link to the sport's own page. The full tables are below, folded."""
@@ -1764,13 +1779,19 @@ def sport_index(rows):
             fams.setdefault(family(r["sport"]), []).append(r)
     order = sorted(fams, key=lambda f: (-sum(r["prod"] for r in fams[f]), -len(fams[f]), f))
     pr = lambda x: f"{x * 100:+.1f}%".replace("-", "−")      # noqa: E731
+    try:
+        import production_live as PL
+        blob = PL.load()
+    except Exception:                                           # noqa: BLE001
+        blob = None
     body = ""
     for f in order:
         rs = fams[f]
-        read = [r for r in rs if r["a"]["n"] >= EARLY_N and r["a"].get("roi_fee") is not None]
-        best = max(read, key=lambda r: r["a"]["roi_fee"], default=None)
-        worst = min(read, key=lambda r: r["a"]["roi_fee"], default=None)
-        lab = lambda r: f'{esc(r["meta"]["label"].split(" (")[0])} {pr(r["a"]["roi_fee"])} on {r["a"]["n"]}'      # noqa: E731
+        fig = {id(r): index_figure(r, blob) for r in rs}
+        read = [r for r in rs if fig[id(r)][2] >= EARLY_N and fig[id(r)][1] is not None]
+        best = max(read, key=lambda r: fig[id(r)][1], default=None)
+        worst = min(read, key=lambda r: fig[id(r)][1], default=None)
+        lab = lambda r: (f'{esc(fig[id(r)][0])} {pr(fig[id(r)][1])} ' + (f'· live {fig[id(r)][2]}' if fig[id(r)][3] == "live" else f'on {fig[id(r)][2]}'))      # noqa: E731
         page = FAMILY_PAGE.get(f.lower())
         link = f'<a href="./{page}">{esc(f)} page</a>' if page else "—"
         body += (f'<tr><td><b>{esc(f)}</b></td><td class="num">{len(rs)}</td><td class="num">{sum(1 for r in rs if r["prod"])}</td>'

@@ -19,6 +19,7 @@ import re
 import club82 as C
 import fmt
 import lane_controls as LC
+import production_overview as PO
 import club_v2_page as P
 import nba_index as NI
 import sport_page as SP
@@ -172,7 +173,24 @@ def display(row, name, spans):
     if row.get("club82"):
         r["pooled"] = False
         return r
-    if _live_ok(row):
+    pair = row.get("pair") or f'{row["name"]}|{row["sport"]}'
+    earlier = None
+    if row.get("prod") and pair in PO.FRESH:            # relaunched on a fresh live record: the row reads that record (none yet is a 0), the earlier run is history
+        import production_live as PL
+        earlier = PO.lane_earlier(pair, PL.load())
+        lv = row.get("_live") or dict(won=0, lost=0, flat=0, n=0, roi=None)
+        r["a"] = dict(n=lv["n"], won=lv["won"], n_price=0, roi_fee=lv.get("roi"), expected=None, unit=a.get("unit") or "bet")
+        r["stage_text"] = f"Production · fresh live record from {PO._day(PO.FRESH[pair])}"
+        r["v"] = NI.verdict(lv["n"], lv.get("roi"))
+        r["read"] = NI.read_text(lv["n"])
+        r["_basis"] = "live"
+        if earlier:
+            rec = earlier[0]
+            r["earlier_html"] = (f'<p class="sm lane-controls"><b>earlier run ({esc(PO._day(earlier[1]))} – {esc(PO._day(earlier[2]))}):</b> '
+                                 f'{rec["won"]}–{rec["lost"]}' + (f', {fmt.pct(rec["roi"], sign=True)}' if rec.get("roi") is not None else "")
+                                 + ' live, kept as history; the live record starts again on '
+                                 f'{esc(PO._day(PO.FRESH[pair]))}.</p>')
+    elif _live_ok(row):
         lv = row["_live"]
         r["a"] = dict(n=lv["n"], won=lv["won"], n_price=0, roi_fee=lv.get("roi"), expected=None, unit=a.get("unit") or "bet")
         r["stage_text"] = "Production · live"
@@ -180,11 +198,14 @@ def display(row, name, spans):
         r["read"] = NI.read_text(lv["n"])
         r["_basis"] = "live"
     else:
-        r["stage_text"] = "Production · paper only" if row.get("prod") else "Sandbox · paper"
-        r["read"] = NI.read_text(int(a.get("n") or 0))
+        r["stage_text"] = "Production · no live bet yet" if row.get("prod") else "Sandbox · paper"
+        r["read"] = NI.read_text(int(a.get("n") or 0)) + (" · paper record" if row.get("prod") else "")
         r["_basis"] = "paper"
     days = spans.get((row["name"], row["sport"])) or days_from_entries((row.get("own") or {}).get("entries"))
-    r["span"] = span_text(days) if days else (f"since {row['since'][:10]}" if row.get("since") else "dates not recorded")
+    if row.get("prod") and pair in PO.FRESH:
+        r["span"] = f"from {PO._day(PO.FRESH[pair])}"
+    else:
+        r["span"] = span_text(days) if days else (f"since {row['since'][:10]}" if row.get("since") else "dates not recorded")
     if row.get("gone") or row.get("v") == "retired":
         r["stage_text"] = "Retired"
     r["pooled"] = is_pooled(row, name)
