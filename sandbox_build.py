@@ -1770,33 +1770,107 @@ def index_figure(r, blob):
     return name, a.get("roi_fee"), a["n"], "paper"
 
 
-def sport_index(rows):
-    """The Sandbox is an index (2026-11-28, Olu): one line a sport, its lanes, how many are in Production, the best and the worst readable record (10+ settled, after fees),
-    and the link to the sport's own page. The full tables are below, folded."""
-    fams = {}
-    for r in rows:
-        if r.get("v") != "retired":
-            fams.setdefault(family(r["sport"]), []).append(r)
-    order = sorted(fams, key=lambda f: (-sum(r["prod"] for r in fams[f]), -len(fams[f]), f))
-    pr = lambda x: f"{x * 100:+.1f}%".replace("-", "−")      # noqa: E731
+# 2026-11-29 (Olu): the Sandbox index covers every page with lanes. A section is a nav page: the Sandbox families map onto it (the four
+# daily-market families are one Daily Markets row), and NBA (its chaos lanes), Combo (its lines) and Trading (its running rules) are read
+# from their own engines. A lane in Production shows its LIVE record (the Production page's own lanes, passed by the tracker build).
+INDEX_SECTION = {"Crypto": "Daily Markets", "Commodities": "Daily Markets", "Econ": "Daily Markets", "Finance": "Daily Markets",
+                 "Weather": "Daily Markets", "Markets": "Daily Markets", "Econ Daily": "Daily Markets", "Finance Daily": "Daily Markets",
+                 "finance_daily": "Daily Markets", "gas_week": "Daily Markets", "weather": "Daily Markets"}
+INDEX_PAGE = {"Daily Markets": "daily_markets.html", "NBA": "nba.html", "Combo": "combo.html", "Trading": "trading.html"}
+PROD_GROUP_SECTION = {"NBA": "NBA", "Soccer": "Soccer", "Crypto · Econ · S&P": "Daily Markets"}
+PROD_LANES = {}                 # set by main() around the Sandbox render: production.LAST_LANES
+
+
+def _prod_section(key, lane):
+    sec = PROD_GROUP_SECTION.get(lane.get("group"))
+    if sec:
+        return sec
+    return "Daily Markets" if any(k in key for k in ("gas", "econ", "finance", "crypto", "commod")) else None
+
+
+def _index_entries(rows, prod_lanes=None):
+    """{section: [dict(key, name, n, roi, prod, live)]}: the Sandbox rows, every page's own lanes, and the Production lanes on their live record."""
+    prod_lanes = PROD_LANES if prod_lanes is None else prod_lanes
+    out = {}
+    seen = set()
     try:
         import production_live as PL
         blob = PL.load()
     except Exception:                                           # noqa: BLE001
         blob = None
+    for r in rows:
+        if r.get("v") == "retired":
+            continue
+        f = family(r["sport"])
+        key = r.get("pair") or f'{r["name"]}|{r["sport"]}'
+        name, roi, n, kind = index_figure(r, blob)              # a Production lane on its live record, dated (2026-11-29, #581)
+        seen.add(key)
+        out.setdefault(INDEX_SECTION.get(f, f), []).append(dict(key=key, name=name, n=n, roi=roi, prod=bool(r["prod"]), live=kind == "live"))
+    for key, lane in sorted(prod_lanes.items()):                # own-feed Production lanes (dips, soccer rules, Econ, gas, the S&P sweep)
+        sec = _prod_section(key, lane)
+        if key in seen or not sec:
+            continue
+        lv = lane.get("live") or {}
+        out.setdefault(sec, []).append(dict(key=key, name=lane["name"], n=lv.get("n") or 0, roi=lv.get("roi"), prod=True, live=True))
+    try:                                                         # NBA: the page's chaos lanes (not retired, not a baseline, not in-sample)
+        import chaos_build as CB
+        import chaos_replay as CR
+        lanes = CB.with_config(CR.load() if os.path.exists(CR.PATH) else CR.empty()).get("lanes") or {}
+        for lid in CB.HOMES.get("nba", ()):
+            L = lanes.get(lid)
+            if not L or L.get("retired") or L.get("baseline") or L.get("insample"):
+                continue
+            h = CB.split_hold(L)
+            roi = h["split"] if h["n_split"] and CB.head_key(L) != "hold" else h["hold"]
+            out.setdefault("NBA", []).append(dict(key=lid, name=(L.get("label") or lid).split(" (")[0], n=h["events"], roi=roi, prod=False, live=False))
+    except Exception:                                           # noqa: BLE001
+        pass
+    try:                                                         # Combo: its lines, a line in Production on its live record
+        import combo_build as CMB
+        import combo_lane as CL
+        import hand_picks as HP
+        for x in CMB.all_lines(CL.load(), HP.load()):
+            out.setdefault("Combo", []).append(dict(key=x["key"], name=html.unescape(str(x.get("name") or x["key"])), n=CMB.read_n(x),
+                                                    roi=CMB.read_ret(x), prod=x.get("live") is not None, live=x.get("live") is not None))
+    except Exception:                                           # noqa: BLE001
+        pass
+    try:                                                         # Trading: its running rules, per entry day
+        import market_track as MT
+        md = MT.load()
+        for r in MT.report(md):
+            if r["verdict"] == "retired":
+                continue
+            out.setdefault("Trading", []).append(dict(key=r["rule"], name=MT.RULES[r["rule"]].get("label") or r["rule"], n=r["days"], roi=r.get("mean"),
+                                                      prod=False, live=False))
+        out.setdefault("Trading", [])
+    except Exception:                                           # noqa: BLE001
+        pass
+    return out
+
+
+def sport_index(rows, prod_lanes=None):
+    """The Sandbox is an index (2026-11-28, Olu): one line a page, its lanes, how many are in Production, the best and the worst readable record (10+ settled, after fees;
+    a Production lane on its LIVE record, marked live), and the link to the page. The full tables are below, folded."""
+    secs = _index_entries(rows, prod_lanes)
+    try:                                                         # an archived tab (out of the nav, its records on the Archives entry) has no index row
+        gone = {site_chrome.PAGES_LABEL_KEY.get(f, f.lower()) for f in secs} & set(site_chrome.archived_tabs())
+        secs = {f: v for f, v in secs.items() if site_chrome.PAGES_LABEL_KEY.get(f, f.lower()) not in gone}
+    except Exception:                                           # noqa: BLE001
+        pass
+    order = sorted(secs, key=lambda f: (-sum(e["prod"] for e in secs[f]), -len(secs[f]), f))
+    pr = lambda x: f"{x * 100:+.1f}%".replace("-", "−")      # noqa: E731
     body = ""
     for f in order:
-        rs = fams[f]
-        fig = {id(r): index_figure(r, blob) for r in rs}
-        read = [r for r in rs if fig[id(r)][2] >= EARLY_N and fig[id(r)][1] is not None]
-        best = max(read, key=lambda r: fig[id(r)][1], default=None)
-        worst = min(read, key=lambda r: fig[id(r)][1], default=None)
-        lab = lambda r: (f'{esc(fig[id(r)][0])} {pr(fig[id(r)][1])} ' + (f'· live {fig[id(r)][2]}' if fig[id(r)][3] == "live" else f'on {fig[id(r)][2]}'))      # noqa: E731
-        page = FAMILY_PAGE.get(f.lower())
+        es = secs[f]
+        read = [e for e in es if e["n"] >= EARLY_N and e["roi"] is not None]
+        best = max(read, key=lambda e: e["roi"], default=None)
+        worst = min(read, key=lambda e: e["roi"], default=None)
+        lab = lambda e: f'{esc(e["name"])} {pr(e["roi"])} ' + (f'· live {e["n"]}' if e["live"] else f'on {e["n"]}')      # noqa: E731
+        page = INDEX_PAGE.get(f) or FAMILY_PAGE.get(f.lower())
         link = f'<a href="./{page}">{esc(f)} page</a>' if page else "—"
-        body += (f'<tr><td><b>{esc(f)}</b></td><td class="num">{len(rs)}</td><td class="num">{sum(1 for r in rs if r["prod"])}</td>'
+        body += (f'<tr><td><b>{esc(f)}</b></td><td class="num">{len(es)}</td><td class="num">{sum(1 for e in es if e["prod"])}</td>'
                  f'<td>{lab(best) if best else "—"}</td><td>{lab(worst) if worst and worst is not best else "—"}</td><td>{link}</td></tr>')
-    return ('<section id="index"><h2>Index by sport</h2><p class="shell-kicker">Every lane is on its own sport page, near the top; this page only indexes them · best and worst are records of 10+ settled, after fees</p>'
+    return ('<section id="index"><h2>Index by sport</h2><p class="shell-kicker">Every lane is on its own sport page, near the top; this page only indexes them · best and worst are records of 10+ settled, after fees · a lane in Production is read on its live record</p>'
             '<div class="tbl"><table class="sport-index"><tr><th>Sport</th><th class="num">Lanes</th><th class="num">In Production</th><th>Best</th><th>Worst</th><th>Page</th></tr>'
             f'{body}</table></div></section>')
 
@@ -2724,10 +2798,12 @@ def main():
         now, T.load(), T.load_stages(), production.load_feed(),
         extra=control_center.inputs(runs=os.environ.get("EDGE_SKIP_RUNS") != "1"))
     PROD_COUNT.update(production.LAST_COUNT)          # the Sandbox tile shows the Production page's own count, for this render only
+    PROD_LANES.update(production.LAST_LANES)          # and its index reads the Production lanes' live records
     try:
         sandbox, index, weeks = render_pages(now)
     finally:
         PROD_COUNT.clear()
+        PROD_LANES.clear()
     _write(OUT, label_cells(sandbox))
     print(f"wrote {OUT}")
     _write(prod_out, prod_html)

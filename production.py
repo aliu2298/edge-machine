@@ -1432,6 +1432,7 @@ def _bucket_priority_html(group, nba_wm):
 # source: lanes running (a live bet on record) + lanes waiting for a first bet. production.page() fills LAST_COUNT as it builds, and
 # the build passes a copy to the Home and Sandbox pages it renders after it (count_tile(count=...)). A page built alone shows its own count.
 LAST_COUNT = {}
+LAST_LANES = {}                 # the same build's Production lanes, key -> dict(name, group, live record): the Sandbox index reads their LIVE numbers
 COUNT_NOTE = ("A Production lane is one rule placing live bets: a pair from the main feed (a rule on one sport) or a lane with its own "
               "feed (Econ Daily, the soccer label rules, the dips, AAA gas, the S&P 500 opening sweep). Running means it has a live bet on "
               "record; waiting means it is listed but has not bet yet.")
@@ -1846,6 +1847,8 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
     overview = PO.build(live_blob, overview_pairs, now_dt)
     LAST_COUNT.clear()
     LAST_COUNT.update(count_of(overview))
+    LAST_LANES.clear()
+    LAST_LANES.update({l["key"]: dict(name=l["name"], group=l["group"], live=l["live"]) for l in overview["running"] + overview["waiting"]})
     body = f"""<h1>Production</h1>
 <p class="lede">Every lane that places live bets, with its record counted from its first live bet. Live is what was actually bet; Paper is the same rule graded without betting. Percentages are the return per unit staked, after fees.</p>
 
