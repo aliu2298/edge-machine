@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-11-30T17:09:15+00:00",
+ "board_built_at": "2026-11-30T17:26:27+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -153,41 +153,6 @@
    "source": "challenger_won_here",
    "sport": "tennis",
    "status": "miss"
-  },
-  "2026-11-23|Pedro Vives Marcos|Toufik Sahtali|Pedro Vives Marcos to win \u00b7 Challenger underdog who has won here": {
-   "away": "Toufik Sahtali",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-23",
-   "edge_at_log": null,
-   "first_seen": "2026-11-23",
-   "headline": "Pedro Vives Marcos to win",
-   "home": "Pedro Vives Marcos",
-   "id": "2026-11-23|Pedro Vives Marcos|Toufik Sahtali|Pedro Vives Marcos to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-23T17:20Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Pedro Vives Marcos v Toufik Sahtali",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 1.0,
-   "published_at": "2026-11-23T15:01:48+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 138,
-   "route": {
-    "claim": "Pedro Vives Marcos to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV23VIVSAH",
-    "market": "KXATPCHALLENGERMATCH-26NOV23VIVSAH-VIV",
-    "outcome": "Pedro Vives Marcos",
-    "outcome_side": "yes",
-    "price_at_log": 1.0,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23VIVSAH-VIV",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "hit"
   },
   "2026-11-24|Anas Mazdrashki|Nikita Mashtakov|Anas Mazdrashki to win \u00b7 Challenger underdog who has won here": {
    "away": "Nikita Mashtakov",
@@ -1604,11 +1569,11 @@
    "kickoff": "2026-11-30T18:00Z",
    "lane": "production",
    "last_seen": "2026-11-30",
-   "last_seen_at": "2026-11-30T17:09:15+00:00",
+   "last_seen_at": "2026-11-30T17:26:27+00:00",
    "league": "Tennis",
    "match": "Alexander Bernard v Lorenzo Claverie",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.56,
+   "price_at_log": 0.46,
    "published_at": "2026-11-30T15:02:37+00:00",
    "published_late": false,
    "published_min_before_kickoff": 177,
@@ -1618,7 +1583,7 @@
     "market": "KXATPCHALLENGERMATCH-26NOV30CLABER-BER",
     "outcome": "Alexander Bernard",
     "outcome_side": "yes",
-    "price_at_log": 0.56,
+    "price_at_log": 0.46,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30CLABER-BER",
@@ -1711,11 +1676,11 @@
    "kickoff": "2026-11-30T19:10Z",
    "lane": "production",
    "last_seen": "2026-11-30",
-   "last_seen_at": "2026-11-30T17:09:15+00:00",
+   "last_seen_at": "2026-11-30T17:26:27+00:00",
    "league": "Tennis",
    "match": "Gray Voelzke v Tomas Farjat",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.19,
+   "price_at_log": 0.25,
    "published_at": "2026-11-30T16:17:18+00:00",
    "published_late": false,
    "published_min_before_kickoff": 172,
@@ -1725,7 +1690,7 @@
     "market": "KXATPCHALLENGERMATCH-26NOV30FARVOE-VOE",
     "outcome": "Gray Voelzke",
     "outcome_side": "yes",
-    "price_at_log": 0.19,
+    "price_at_log": 0.25,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30FARVOE-VOE",
@@ -1783,11 +1748,11 @@
    "kickoff": "2026-11-30T19:10Z",
    "lane": "production",
    "last_seen": "2026-11-30",
-   "last_seen_at": "2026-11-30T17:09:15+00:00",
+   "last_seen_at": "2026-11-30T17:26:27+00:00",
    "league": "Tennis",
    "match": "Patricio Alvarado v Jesse Flores",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.2,
+   "price_at_log": 0.19,
    "published_at": "2026-11-30T16:17:18+00:00",
    "published_late": false,
    "published_min_before_kickoff": 172,
@@ -1797,7 +1762,7 @@
     "market": "KXATPCHALLENGERMATCH-26NOV30FLOALV-ALV",
     "outcome": "Patricio Alvarado",
     "outcome_side": "yes",
-    "price_at_log": 0.2,
+    "price_at_log": 0.19,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30FLOALV-ALV",
@@ -1849,9 +1814,9 @@
    "ready_at": "2026-11-21T00:00:00+00:00",
    "route": "moved by hand on 2026-11-20",
    "routing": {
-    "leads": 52,
+    "leads": 51,
     "problem": null,
-    "routed": 52,
+    "routed": 51,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -1863,7 +1828,7 @@
    "sandbox_roi_fee": -0.357,
    "timing": {
     "late": [],
-    "timed": 33,
+    "timed": 32,
     "under_target": 0
    }
   }
@@ -1872,5 +1837,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-11-30T17:09:15+00:00"
+ "updated_at": "2026-11-30T17:26:27+00:00"
 }
