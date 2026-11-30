@@ -14,7 +14,7 @@
    "kalshi_venue": 400
   },
   "commodities_fav": {
-   "kalshi_venue": 500
+   "kalshi_venue": 460
   },
   "cricket": {
    "kalshi_venue": 3,
@@ -28,7 +28,7 @@
   "crypto_fav": {
    "crypto_fav_band_below": {
     "offered": 275,
-    "picked": 2
+    "picked": 0
    },
    "kalshi_venue": 275
   },
@@ -61,7 +61,7 @@
     "offered": 1,
     "picked": 0
    },
-   "kalshi_venue": 130,
+   "kalshi_venue": 113,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -108,18 +108,18 @@
   },
   "soccer_ftts": {
    "ftts_lineup_lag": {
-    "offered": 8,
+    "offered": 16,
     "picked": 0
    },
    "ftts_market": {
-    "offered": 8,
-    "picked": 8
+    "offered": 16,
+    "picked": 16
    },
    "ftts_no_70_80": {
-    "offered": 8,
+    "offered": 16,
     "picked": 0
    },
-   "kalshi_venue": 8
+   "kalshi_venue": 16
   },
   "soccer_o05": {
    "kalshi_venue": 0,
@@ -322,59 +322,59 @@
   "tennis": {
    "kalshi_venue": 1,
    "polymarket_us": 40,
-   "polymarket_us_listed": 409,
-   "polymarket_us_priced": 225
+   "polymarket_us_listed": 391,
+   "polymarket_us_priced": 211
   },
   "tennis_combo": {
    "combo": 0,
    "legs": 0
   },
   "tennis_pmcombo": {
-   "combo": 2,
-   "legs": 3
+   "combo": 0,
+   "legs": 1
   }
  },
  "feed_status": {},
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-11-30T19:35:02+00:00",
-   "commodities": "2026-11-30T19:35:02+00:00",
-   "commodities_fav": "2026-11-30T19:35:02+00:00",
-   "cricket": "2026-11-30T19:35:02+00:00",
-   "crypto": "2026-11-30T19:35:02+00:00",
-   "crypto_fav": "2026-11-30T19:35:02+00:00",
-   "economics": "2026-11-30T19:35:02+00:00",
-   "finance": "2026-11-30T19:35:02+00:00",
+   "boxing": "2026-11-30T19:43:19+00:00",
+   "commodities": "2026-11-30T19:43:19+00:00",
+   "commodities_fav": "2026-11-30T19:43:19+00:00",
+   "cricket": "2026-11-30T19:43:19+00:00",
+   "crypto": "2026-11-30T19:43:19+00:00",
+   "crypto_fav": "2026-11-30T19:43:19+00:00",
+   "economics": "2026-11-30T19:43:19+00:00",
+   "finance": "2026-11-30T19:43:19+00:00",
    "mma": "2026-11-21T20:10:14+00:00",
-   "nfl": "2026-11-30T19:35:02+00:00",
-   "nhl_pl": "2026-11-30T19:35:02+00:00",
-   "nhl_rest": "2026-11-30T19:35:02+00:00",
-   "soccer": "2026-11-30T19:35:02+00:00",
-   "soccer_btts": "2026-11-30T19:35:02+00:00",
-   "soccer_btts_cup": "2026-11-30T19:35:02+00:00",
+   "nfl": "2026-11-30T19:43:19+00:00",
+   "nhl_pl": "2026-11-30T19:43:19+00:00",
+   "nhl_rest": "2026-11-30T19:43:19+00:00",
+   "soccer": "2026-11-30T19:43:19+00:00",
+   "soccer_btts": "2026-11-30T19:43:19+00:00",
+   "soccer_btts_cup": "2026-11-30T19:43:19+00:00",
    "soccer_btts_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_corners": "2026-11-30T19:35:02+00:00",
-   "soccer_ftts": "2026-11-30T19:35:02+00:00",
-   "soccer_o15": "2026-11-30T19:35:02+00:00",
-   "soccer_o15_cup": "2026-11-30T19:35:02+00:00",
+   "soccer_corners": "2026-11-30T19:43:19+00:00",
+   "soccer_ftts": "2026-11-30T19:43:19+00:00",
+   "soccer_o15": "2026-11-30T19:43:19+00:00",
+   "soccer_o15_cup": "2026-11-30T19:43:19+00:00",
    "soccer_o15_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_o25": "2026-11-30T19:35:02+00:00",
-   "soccer_o25_cup": "2026-11-30T19:35:02+00:00",
+   "soccer_o25": "2026-11-30T19:43:19+00:00",
+   "soccer_o25_cup": "2026-11-30T19:43:19+00:00",
    "soccer_o25_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_p05": "2026-11-30T19:35:02+00:00",
-   "soccer_p05_cup": "2026-11-30T19:35:02+00:00",
+   "soccer_p05": "2026-11-30T19:43:19+00:00",
+   "soccer_p05_cup": "2026-11-30T19:43:19+00:00",
    "soccer_p05_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_team1": "2026-11-30T19:35:02+00:00",
-   "soccer_team1_cup": "2026-11-30T19:35:02+00:00",
+   "soccer_team1": "2026-11-30T19:43:19+00:00",
+   "soccer_team1_cup": "2026-11-30T19:43:19+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-11-30T19:35:02+00:00",
-   "soccer_team2_cup": "2026-11-30T19:35:02+00:00",
+   "soccer_team2": "2026-11-30T19:43:19+00:00",
+   "soccer_team2_cup": "2026-11-30T19:43:19+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-11-30T19:35:02+00:00",
-   "soccer_u35_cup": "2026-11-30T19:35:02+00:00",
+   "soccer_u35": "2026-11-30T19:43:19+00:00",
+   "soccer_u35_cup": "2026-11-30T19:43:19+00:00",
    "soccer_u35_intl": "2026-11-17T23:27:07+00:00",
-   "tennis": "2026-11-30T19:35:02+00:00",
+   "tennis": "2026-11-30T19:43:19+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -786,7 +786,7 @@
      "start": "2026-11-29T13:00:00+00:00"
     },
     "kalshi:26NOV30ESPGET": {
-     "at": "2026-11-30T19:35:01.825776+00:00",
+     "at": "2026-11-30T19:43:18.252209+00:00",
      "label": "Espanyol v Getafe",
      "league": "La Liga",
      "reason": "no clear favourite: 0.47 de-vigged, under 0.55",
@@ -795,7 +795,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-11-30T19:35:02+00:00",
+   "at": "2026-11-30T19:43:19+00:00",
    "remaining": 175,
    "used": 325
   },
@@ -816,7 +816,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 3439,
+  "runs": 3440,
   "tennis_shortlist": {
    "audit": [
     {
@@ -828,7 +828,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-11-30T19:36:23+00:00"
+  "updated": "2026-11-30T19:44:40+00:00"
  },
  "quotes": [
   {
@@ -353247,8 +353247,8 @@
    "price_b": 0.2,
    "price_draw": null,
    "prob_a": 0.815,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-11-30T19:43:20+00:00",
    "side_a": "Yes",
    "side_b": "No",
    "source": "goals_market",
@@ -353257,7 +353257,7 @@
    "stake": 0.0,
    "start": "2026-11-30T17:30:00+00:00",
    "start_source": "espn",
-   "status": "open",
+   "status": "graded",
    "uncovered": null,
    "untraded": false,
    "url": "https://kalshi.com/markets/kxserieatotal",
@@ -353285,8 +353285,8 @@
    "price_b": 0.43,
    "price_draw": null,
    "prob_a": 0.585,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-11-30T19:43:20+00:00",
    "side_a": "Yes",
    "side_b": "No",
    "source": "goals_market",
@@ -353295,7 +353295,7 @@
    "stake": 0.0,
    "start": "2026-11-30T17:30:00+00:00",
    "start_source": "espn",
-   "status": "open",
+   "status": "graded",
    "uncovered": null,
    "untraded": false,
    "url": "https://kalshi.com/markets/kxserieatotal",
@@ -353442,8 +353442,8 @@
    "price_b": 0.5,
    "price_draw": null,
    "prob_a": 0.51,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-11-30T19:43:20+00:00",
    "side_a": "Yes",
    "side_b": "No",
    "source": "goals_market",
@@ -353452,7 +353452,7 @@
    "stake": 0.0,
    "start": "2026-11-30T17:30:00+00:00",
    "start_source": "espn",
-   "status": "open",
+   "status": "graded",
    "team": "Lecce",
    "uncovered": null,
    "untraded": false,
@@ -355880,7 +355880,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-30T19:35:02+00:00",
+   "close_at": "2026-11-30T19:43:19+00:00",
    "close_price": 0.47,
    "date": "2026-11-30",
    "edge": null,
@@ -376212,7 +376212,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-30T19:35:02+00:00",
+   "close_at": "2026-11-30T19:43:19+00:00",
    "close_price": 0.63,
    "date": "2026-12-01",
    "edge": null,
@@ -425000,7 +425000,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-30T19:35:02+00:00",
+   "close_at": "2026-11-30T19:43:19+00:00",
    "close_price": 0.57,
    "date": "2026-11-30",
    "edge": null,
@@ -428203,7 +428203,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-30T19:35:02+00:00",
+   "close_at": "2026-11-30T19:43:19+00:00",
    "close_price": 0.4,
    "date": "2026-11-30",
    "edge": null,
@@ -437961,8 +437961,8 @@
    "price_b": 0.94,
    "price_draw": null,
    "prob_a": 0.065,
-   "result": null,
-   "settled": null,
+   "result": "b",
+   "settled": "2026-11-30T19:43:52+00:00",
    "side_a": "Linde Palacios, Samuel Alejandro",
    "side_b": "Arsic, Niksa",
    "source": "polymarket_us",
@@ -437971,7 +437971,7 @@
    "stake": 0.0,
    "start": "2026-11-30T15:40:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "utr",
    "uncovered": null,
    "untraded": false,
@@ -438029,8 +438029,8 @@
    "price_b": 0.75,
    "price_draw": null,
    "prob_a": 0.255,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-11-30T19:43:52+00:00",
    "side_a": "Ogunwale, Jaquelyn",
    "side_b": "Hatouka, Yuliya",
    "source": "polymarket_us",
@@ -438039,7 +438039,7 @@
    "stake": 0.0,
    "start": "2026-11-30T15:40:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "utr",
    "uncovered": null,
    "untraded": false,
@@ -438232,8 +438232,8 @@
    "price_b": 0.34,
    "price_draw": null,
    "prob_a": 0.665,
-   "result": null,
-   "settled": null,
+   "result": "b",
+   "settled": "2026-11-30T19:43:53+00:00",
    "side_a": "Meabe, Sofia",
    "side_b": "Markus, Katja",
    "source": "polymarket_us",
@@ -438242,7 +438242,7 @@
    "stake": 0.0,
    "start": "2026-11-30T16:00:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "utr",
    "uncovered": null,
    "untraded": false,
@@ -438568,8 +438568,8 @@
    "price_b": 0.2,
    "price_draw": null,
    "prob_a": 0.805,
-   "result": null,
-   "settled": null,
+   "result": "b",
+   "settled": "2026-11-30T19:43:58+00:00",
    "side_a": "Jesse Flores",
    "side_b": "Patricio Alvarado",
    "source": "polymarket_us",
@@ -438578,7 +438578,7 @@
    "stake": 0.0,
    "start": "2026-11-30T16:20:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/atp-jesflo-patalv-2026-11-30",
@@ -443635,8 +443635,8 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-30T19:35:02+00:00",
-   "close_price": 0.7,
+   "close_at": "2026-11-30T19:43:19+00:00",
+   "close_price": 0.69,
    "date": "2026-11-30",
    "edge": null,
    "espn_away": "Milan",
@@ -445188,8 +445188,8 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-30T19:35:02+00:00",
-   "close_price": 0.88,
+   "close_at": "2026-11-30T19:43:19+00:00",
+   "close_price": 0.91,
    "date": "2026-11-30",
    "edge": null,
    "id": "crypto_fav_band_below:KXBTCD-26NOV3017-T58749.99",
@@ -445223,8 +445223,8 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-30T19:35:02+00:00",
-   "close_price": 0.85,
+   "close_at": "2026-11-30T19:43:19+00:00",
+   "close_price": 0.88,
    "date": "2026-11-30",
    "edge": null,
    "id": "crypto_fav_band_below:KXETHD-26NOV3017-T1639.99",
@@ -445884,8 +445884,8 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-30T19:35:02+00:00",
-   "close_price": 0.8,
+   "close_at": "2026-11-30T19:43:19+00:00",
+   "close_price": 0.86,
    "date": "2026-11-30",
    "edge": null,
    "id": "crypto_fav_band_below:KXSOLD-26NOV3017-T70.9999",
@@ -446285,7 +446285,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-30T19:35:02+00:00",
+   "close_at": "2026-11-30T19:43:19+00:00",
    "close_price": 0.67,
    "date": "2026-12-01",
    "edge": null,
@@ -447398,6 +447398,40 @@
    "untraded": false,
    "url": "https://kalshi.com/markets/kxbundesligagame",
    "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-11-30",
+   "edge": -0.005,
+   "id": "polymarket_us:aec-itfme-davleo-ignmen-2026-11-30",
+   "label": "David Leon vs Ignacio Mendoza",
+   "liquidity": null,
+   "logged": "2026-11-30T19:43:18+00:00",
+   "market_id": "aec-itfme-davleo-ignmen-2026-11-30",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.73,
+   "price_b": 0.28,
+   "price_draw": null,
+   "prob_a": 0.725,
+   "result": null,
+   "settled": null,
+   "side_a": "David Leon",
+   "side_b": "Ignacio Mendoza",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.01,
+   "stake": 0.0,
+   "start": "2026-11-30T20:34:06+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "itfme",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/itfme-davleo-ignmen-2026-11-30",
+   "venue": "polymarket_us",
    "venue_start": null
   }
  ],
