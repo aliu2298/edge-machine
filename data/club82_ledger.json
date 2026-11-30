@@ -59,6 +59,13 @@
    },
    {
     "median": 0.5,
+    "n": 13,
+    "name": "Atalanta",
+    "rate": 0.5385,
+    "safe": 0.5
+   },
+   {
+    "median": 0.5,
     "n": 19,
     "name": "Atl\u00e9tico Madrid",
     "rate": 0.6316,
@@ -265,13 +272,6 @@
     "n": 11,
     "name": "Werder Bremen",
     "rate": 0.7273,
-    "safe": 0.5
-   },
-   {
-    "median": 0.0,
-    "n": 12,
-    "name": "Atalanta",
-    "rate": 0.5,
     "safe": 0.5
    },
    {
@@ -486,9 +486,9 @@
    },
    {
     "median": -0.5,
-    "n": 12,
+    "n": 13,
     "name": "Lecce",
-    "rate": 0.25,
+    "rate": 0.2308,
     "safe": null
    },
    {
@@ -1090,9 +1090,9 @@
    },
    {
     "median": 0.5,
-    "n": 12,
+    "n": 13,
     "name": "Atalanta",
-    "rate": 0.5833,
+    "rate": 0.6154,
     "safe": 5.5
    },
    {
@@ -1181,9 +1181,9 @@
    },
    {
     "median": 0.5,
-    "n": 12,
+    "n": 13,
     "name": "Lecce",
-    "rate": 0.75,
+    "rate": 0.7692,
     "safe": 4.5
    },
    {
@@ -1560,8 +1560,8 @@
   ]
  },
  "error": null,
- "games_through": "2026-11-29",
- "last_run": "2026-11-30T19:30:36.719774+00:00",
+ "games_through": "2026-11-30",
+ "last_run": "2026-11-30T20:00:32.671819+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -5521,16 +5521,19 @@
      "logged": "2026-11-30T16:45:38.749502+00:00",
      "match": "Lecce v Atalanta",
      "opponent": "Atalanta",
+     "payout": 0.0,
      "price": 0.37,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "6/12",
       "home": "3/12"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-30T20:00:32.671819+00:00",
      "side": "yes",
      "start": "2026-11-30T17:30Z",
-     "status": "open",
+     "status": "lost",
      "team": "Lecce",
      "team_side": "home",
      "ticker": "KXSERIEATEAMTOTAL-26NOV30LECATA-LEC2"
@@ -5547,16 +5550,19 @@
      "logged": "2026-11-30T16:45:38.749502+00:00",
      "match": "Lecce v Atalanta",
      "opponent": "Lecce",
+     "payout": 1.0,
      "price": 0.6,
+     "profit": 62.13,
      "qualifying": false,
      "rates": {
       "away": "6/12",
       "home": "3/12"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-11-30T20:00:32.671819+00:00",
      "side": "yes",
      "start": "2026-11-30T17:30Z",
-     "status": "open",
+     "status": "won",
      "team": "Atalanta",
      "team_side": "away",
      "ticker": "KXSERIEATEAMTOTAL-26NOV30LECATA-ATA2"
@@ -7812,16 +7818,19 @@
      "line": 3.5,
      "logged": "2026-11-30T16:45:38.749502+00:00",
      "match": "Lecce v Atalanta",
+     "payout": 1.0,
      "price": 0.59,
+     "profit": 64.76,
      "qualifying": false,
      "rates": {
       "away": "7/12",
       "home": "9/12"
      },
      "rule": "club82_u35_blind",
+     "settled": "2026-11-30T20:00:32.671819+00:00",
      "side": "no",
      "start": "2026-11-30T17:30Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXSERIEATOTAL-26NOV30LECATA-4"
     },
     {
@@ -9115,11 +9124,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-28T15:30:27.953680+00:00",
-   "due": 1,
-   "new": 3
-  },
-  {
    "at": "2026-11-28T16:00:37.461926+00:00",
    "due": 0,
    "new": 0
@@ -9368,10 +9372,14 @@
    "at": "2026-11-30T19:30:36.719774+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-11-30T20:00:32.671819+00:00",
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
-  "2026-11-30T19:45Z",
   "2026-11-30T20:00Z",
   "2026-12-01T20:00Z"
  ],
@@ -9884,18 +9892,18 @@
    },
    {
     "hits": 3,
-    "n": 12,
+    "n": 13,
     "name": "Lecce",
     "qualifies": false,
-    "rate": 0.25,
+    "rate": 0.23076923076923078,
     "since": null
    },
    {
-    "hits": 6,
-    "n": 12,
+    "hits": 7,
+    "n": 13,
     "name": "Atalanta",
     "qualifies": false,
-    "rate": 0.5,
+    "rate": 0.5384615384615384,
     "since": null
    },
    {
@@ -10773,19 +10781,19 @@
     "since": null
    },
    {
-    "hits": 9,
-    "n": 12,
+    "hits": 10,
+    "n": 13,
     "name": "Lecce",
     "qualifies": false,
-    "rate": 0.75,
+    "rate": 0.7692307692307693,
     "since": null
    },
    {
-    "hits": 7,
-    "n": 12,
+    "hits": 8,
+    "n": 13,
     "name": "Atalanta",
     "qualifies": false,
-    "rate": 0.5833333333333334,
+    "rate": 0.6153846153846154,
     "since": null
    },
    {
