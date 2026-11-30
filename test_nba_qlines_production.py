@@ -70,7 +70,7 @@ try:
     check("pair, source, league and claim", (lead["pair"], lead["source"], lead["league"], lead["headline"]),
           (NQ.PAIR, NQ.LANE, "NBA", "2nd half over 100.5 points"))
     check("the follower's price is the ask read", lead["price_at_log"], 0.66)
-    # The rung, not the configured line, is what the bot confirms (a 101.5 rung is 101.5).
+    # The rung, not the configured line, is what the follower confirms (a 101.5 rung is 101.5).
     r2 = row("MIN OKC", "2026-11-30T01:30:00+00:00", 101.5, 0.55)
     l2 = [l for l in NQ.feed(state([r2]), now=NOW)["leads"].values() if l["status"] == "pending"][0]
     check("a 101.5 rung says 101.5", (l2["bet"]["n"], l2["headline"]), (101.5, "2nd half over 101.5 points"))

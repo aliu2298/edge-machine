@@ -14,7 +14,7 @@ is untouched. Each lead names the exact Kalshi contract (KXNBA2HTOTAL-...), the 
 
 The Production record starts fresh at GO_LIVE: rows entered before it are history on the lane (settled rows only, never an actionable lead).
 
-To go live: set GO_LIVE to the go-live minute (ISO, UTC), after the bot has the nba_2h kind and its switch.
+To go live: set GO_LIVE to the go-live minute (ISO, UTC), after the follower reads the nba_2h kind and its switch.
 """
 import datetime as dt
 import os
