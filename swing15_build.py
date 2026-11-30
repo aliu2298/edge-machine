@@ -860,7 +860,7 @@ def c2_block(state, parts=True):
                    f'<summary class="sp-line"><span class="sp-cell sp-c-name"><span class="sp-chev" aria-hidden="true">›</span><b class="sp-name" title="{esc(LIVE_SWEEP_NAME)}">{esc(LIVE_SWEEP_NAME)}</b>'
                    f'<span class="sp-badge">Production · live</span><span class="sr-only"> · Rule details</span></span>'
                    f'<span class="sp-cell sp-c-market" data-l="Paper from Nov 14"><span class="mut" title="The same rule on paper from Nov 14, bids up {C2.HEADLINE} seconds after the open">'
-                   f'paper {pct(h["roi"]) if n else "—"} on {n}</span></span>'
+                   f'paper {h["sold"]}–{n - h["sold"]} · {pct(h["roi"]) if n else "—"} on {n}</span></span>'
                    f'<span class="sp-cell num" data-l="Live record">{live["won"]}–{live["lost"]}{f" · {live["flat"]} flat" if live["flat"] else ""}</span>'
                    f'<span class="sp-cell num" data-l="Live return"><span class="{"mut" if ln < 10 else "pos" if (live["roi"] or 0) > 0 else "neg"}">{pct(live["roi"]) if ln else "—"}</span></span>'
                    f'<span class="sp-cell num" data-l="Won v priced">live, before the exit fee</span>'
