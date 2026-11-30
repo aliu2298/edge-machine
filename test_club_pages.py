@@ -72,17 +72,18 @@ import nba_index as NI
 import nba_page as NP
 import nba_pace_build as NPB
 rows48 = NI.rows(Q.load())
-check("48 Club 90 rows: 6 sections x over/under x (v1, v2 cushion, v2 value, control)", (len(rows48), len({r["name"] for r in rows48}), sorted({r["stage_text"] for r in rows48})),
-      (48, 48, ["Sandbox · control", "Sandbox · paper"]))
+check("36 Club 90 rows: 6 sections x over/under x (Nov 23, Nov 25 cushion, Nov 25 value rules); each control sits inside its rule's row, never its own (2026-11-29)",
+      (len(rows48), len({r["name"] for r in rows48}), sorted({r["stage_text"] for r in rows48}), all(r.get("control") for r in rows48)),
+      (36, 36, ["Sandbox · paper"], True))
 check("read point: n of 10 below 10, then 'read at 30', then read", (NI.read_text(3), NI.read_text(12), NI.read_text(31)), ("3 of 10", "12 · read at 30", "31 · read"))
 check("verdict vocabulary: early under 10, promising or behind 10+, working or no edge 30+", (NI.verdict(3, .5), NI.verdict(12, .1), NI.verdict(12, -.1), NI.verdict(31, .1), NI.verdict(31, -.1)),
       ("early", "promising", "behind", "working", "noedge"))
 m = []
 head, rules, all_rows = NP.rules_section(now=dt.datetime.now(dt.timezone.utc), moved_out=m)
-check("every lane is a row of ONE table, in groups (Production list, Sandbox rules being read, Too early); the head is lane, market, stage, record, ROI, v control, read, verdict",
+check("every lane is a row of ONE table, in groups (Production list, Sandbox rules being read, Too early); the head is lane, market, stage, record, ROI, control, read, verdict",
       ([re.sub(r"<[^>]+>", "", c) for c in re.findall(r'<span class="sp-cell[^"]*">(.*?)</span>', rules[rules.find("sp-head-line"):rules.find("</div>", rules.find("sp-head-line"))])],
        "Sandbox rules being read" in rules, "Too early to read" in rules),
-      (["Rule", "Market", "Stage", "Record", "ROI after fees", "v control", "Settled · read", "Verdict"], True, True))
+      (["Rule", "Market", "Stage", "Record", "ROI after fees", "Control", "Settled · read", "Verdict"], True, True))
 check("the Club 90 rows' details carry the bets list (actual, cleared by)", ("Cleared by" in rules or "No live entries yet" in rules), True)
 rows_ = [dict(name=NP.YES_ID, prod=True), dict(name=NP.NO_ID, prod=True), dict(name="other", prod=False)]
 NP.apply_stages(rows_, {"pairs": {f"{NP.YES_ID}|nba_wm": {"stage": "sandbox"}, f"{NP.NO_ID}|nba_wm": {"stage": "production"}}})
