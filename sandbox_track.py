@@ -3504,6 +3504,9 @@ MENTION_SPORTS = ("culture_mentions",)
 # nba_value_production.py): YES that the team scores over the line, or its NO. The lead names the
 # exact contract (KXNBATEAMTOTAL-26OCT22CLEPHI-PHI115) and its line; the game's tip is the kickoff.
 NBA_TT_SPORTS = ("nba_tt",)
+# A Kalshi NBA 2nd-half total rung (2026-11-30, with qlines_2H_over_blind, published by nba_qlines_production.py): YES that the 2nd half (overtime
+# included) goes over the rung. The lead names the exact contract (KXNBA2HTOTAL-26NOV29ORLDET-102) and its rung; the game's tip is the kickoff.
+NBA_2H_SPORTS = ("nba_2h",)
 # A Kalshi NBA win margin bucket (2026-11-03, with nba_winmargin_live and nba_wm_nofade, published by nba_wm_production.py): YES that a
 # team wins by the bucket (the split lane), or its NO (the fade). The lead names the exact contract (KXNBAWINMARGIN-26NOV02OKCCLE-OKC1TO5).
 NBA_WM_SPORTS = ("nba_wm",)
@@ -3691,6 +3694,11 @@ def placeable(q):
         return (q.get("pick") in ("a", "b") and q.get("venue") == "kalshi_binary"
                 and str(q.get("market_id") or "").startswith("KXNBAWINMARGIN-")
                 and bool(q.get("kalshi_title")) and q.get("price") is not None and 0 < float(q["price"]) < 1)
+    if q.get("sport") in NBA_2H_SPORTS:
+        return (q.get("pick") == "a" and q.get("venue") == "kalshi_binary"
+                and str(q.get("market_id") or "").startswith("KXNBA2HTOTAL-")
+                and bool(q.get("kalshi_title")) and q.get("line") is not None
+                and q.get("price") is not None and 0 < float(q["price"]) < 1)
     if q.get("sport") in NBA_TT_SPORTS:
         return (q.get("pick") in ("a", "b") and q.get("venue") == "kalshi_binary"
                 and str(q.get("market_id") or "").startswith("KXNBATEAMTOTAL-")
