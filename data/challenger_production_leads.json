@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-11-30T19:39:46+00:00",
+ "board_built_at": "2026-11-30T20:02:39+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -1694,6 +1694,41 @@
    "sport": "tennis",
    "status": "hit"
   },
+  "2026-11-30|Patricio Alvarado|Jesse Flores|Patricio Alvarado to win \u00b7 Challenger underdog who has won here": {
+   "away": "Jesse Flores",
+   "bet": {
+    "kind": "match_result",
+    "side": "home"
+   },
+   "date": "2026-11-30",
+   "edge_at_log": null,
+   "first_seen": "2026-11-30",
+   "headline": "Patricio Alvarado to win",
+   "home": "Patricio Alvarado",
+   "id": "2026-11-30|Patricio Alvarado|Jesse Flores|Patricio Alvarado to win \u00b7 Challenger underdog who has won here",
+   "kickoff": "2026-11-30T19:10Z",
+   "lane": "production",
+   "league": "Tennis",
+   "match": "Patricio Alvarado v Jesse Flores",
+   "pair": "challenger_won_here|tennis",
+   "price_at_log": 0.81,
+   "published_at": "2026-11-30T20:02:39+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": null,
+   "route": {
+    "claim": "Patricio Alvarado to win",
+    "event": "KXATPCHALLENGERMATCH-26NOV30FLOALV",
+    "market": "KXATPCHALLENGERMATCH-26NOV30FLOALV-ALV",
+    "outcome": "Patricio Alvarado",
+    "outcome_side": "yes",
+    "price_at_log": 0.81,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30FLOALV-ALV",
+   "source": "challenger_won_here",
+   "sport": "tennis",
+   "status": "hit"
+  },
   "2026-11-30|Philip Henning|Petros Tsitsipas|Philip Henning to win \u00b7 Challenger underdog who has won here": {
    "away": "Petros Tsitsipas",
    "bet": {
@@ -1709,7 +1744,7 @@
    "kickoff": "2026-11-30T22:20Z",
    "lane": "production",
    "last_seen": "2026-11-30",
-   "last_seen_at": "2026-11-30T19:39:46+00:00",
+   "last_seen_at": "2026-11-30T20:02:39+00:00",
    "league": "Tennis",
    "match": "Philip Henning v Petros Tsitsipas",
    "pair": "challenger_won_here|tennis",
@@ -1775,18 +1810,18 @@
    "ready_at": "2026-11-21T00:00:00+00:00",
    "route": "moved by hand on 2026-11-20",
    "routing": {
-    "leads": 50,
+    "leads": 51,
     "problem": null,
-    "routed": 50,
+    "routed": 51,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
     "why": []
    },
    "sandbox_clv": null,
-   "sandbox_n": 55,
-   "sandbox_roi": -0.3627,
-   "sandbox_roi_fee": -0.3799,
+   "sandbox_n": 56,
+   "sandbox_roi": -0.3522,
+   "sandbox_roi_fee": -0.3694,
    "timing": {
     "late": [],
     "timed": 31,
@@ -1798,5 +1833,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-11-30T19:39:46+00:00"
+ "updated_at": "2026-11-30T20:02:39+00:00"
 }
