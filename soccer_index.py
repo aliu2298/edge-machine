@@ -18,11 +18,20 @@ import re
 
 import club82 as C
 import fmt
+import lane_controls as LC
 import club_v2_page as P
 import nba_index as NI
 import sport_page as SP
 
 TOO_EARLY = 10
+# Controls and baselines on this page, folded into the lanes they judge (lane_controls.fold).
+CONTROLS = {
+    "btts_sa_no": dict(label="BTTS NO on the same matches", parents=["btts_sa_all", "btts_sa_bra", "btts_sa_arg"]),
+    "afq_ctrl_fav": dict(label="favourite to score at 85c or more", parents=["afq_dog_score"]),
+    "afq_ctrl_u35": dict(label="NO on over 3.5 under 80c", parents=["afq_u35_80"]),
+    "futures_longshot_no_top4": dict(label="Top 4 market", parents=["futures_longshot_no"]),
+    "futures_longshot_no_relegation": dict(label="Relegation market", parents=["futures_longshot_no"]),
+}
 PICK_CAP = 10
 PICK_ROW = re.compile(r"<tr\b.*?</tr>", re.S)
 LI_ROW = re.compile(r'<li class="rule-pick".*?</li>', re.S)
@@ -126,9 +135,12 @@ def club82_rows(state):
         ids = {"v1": C.lane(k), "cushion": C.lane_v2(k, "cushion"), "value": C.lane_v2(k, "value"), "control": C.lane(k, True)}
         ctl = P.stats(_picks(state, ids["control"]), C.cost)
         for kind, label in VKIND:
+            if kind == "control":                      # the every-match control shows inside each version, never as its own row
+                continue
             picks = _picks(state, ids[kind])
             s = P.stats(picks, C.cost)
             title = f"Club 82 · {KIND_TITLE[k]} · {label}"
+            control_line = f'<p class="sm lane-controls"><b>with filter:</b> {esc(LC.record_text(dict(n=s["n"], won=s["won"], roi_fee=s["ret"])))} · <b>every match (control):</b> {esc(LC.record_text(dict(n=ctl["n"], won=ctl["won"], roi_fee=ctl["ret"])))}</p>'
             what = {"v1": f"Bets {KIND_TITLE[k].lower()} when a team clears {C.THRESHOLD * 100:.0f}% over {C.MIN_GAMES}+ games before the kickoff.",
                     "cushion": "Same gate as v1; bets the hardest listed rung the team still clears at the club rate over 10+ games.",
                     "value": "Same gate as v1; bets the rung with the biggest hit rate minus cost, 5 points or more.",
@@ -139,9 +151,9 @@ def club82_rows(state):
             a = dict(n=s["n"], won=s["won"], n_price=0, roi_fee=s["ret"], expected=None, unit="bet")
             out.append(dict(
                 name=ids[kind], sport="soccer_club82", meta=dict(label=title, kind="Rule"), a=a, prod=False, open=s["open"], since=C.REGISTERED,
-                v="control" if kind == "control" else NI.verdict(s["n"], s["ret"]), control_row=kind == "control", label=title, market=KIND_MARKET[k], stage_text="Sandbox · control" if kind == "control" else "Sandbox · paper",
-                control=None if kind == "control" else ctl, read=NI.read_text(s["n"]), span=span_text(days), club82=True,
-                detail_html=cap(f'<p class="sm">{esc(what)} Paper only, on Kalshi; the price is read 30 to 60 minutes before the kickoff and held to settlement. '
+                v=NI.verdict(s["n"], s["ret"]), label=title, market=KIND_MARKET[k], stage_text="Sandbox · paper",
+                control=ctl, read=NI.read_text(s["n"]), span=span_text(days), club82=True,
+                detail_html=cap(control_line + f'<p class="sm">{esc(what)} Paper only, on Kalshi; the price is read 30 to 60 minutes before the kickoff and held to settlement. '
                             f'Registered {esc(C.REGISTERED)}; read at {C.REVIEW_AT[0]} settled, then {C.REVIEW_AT[1]}.</p>{bets}')))
     return out
 
@@ -208,6 +220,9 @@ def stage_cell(r):
 
 
 def control_cell(r):
+    shared = LC.cell_html(r)
+    if shared:
+        return shared
     c = r.get("control")
     if c is None:
         return "—"
@@ -244,6 +259,7 @@ def rules_section(sp, d, rows, now, ev_list, club_state=None):
     """The Rules section: Production, Sandbox, Club 82, each one ranked open table; Retired rules stay in their own fold."""
     spans = spans_by_source(d)
     live = [r for r in rows if r.get("v") != "retired" and not r.get("gone")]
+    live, _folded = LC.fold(live, CONTROLS)
     names = unique_names(live, sp["rule_name"])
     shown = []
     for r in live:

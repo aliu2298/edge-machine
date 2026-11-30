@@ -17,6 +17,7 @@ import sandbox_track as T
 import soccer_cards
 import sport_page as SP
 import raised_stakes
+import lane_controls as LC
 import soccer_index as SI
 import soccer_lanes
 import sport_tab
@@ -137,10 +138,10 @@ def definition(d, row):
         return row["detail_html"]
     own = row.get("own")
     if not own:
-        return SP.default_definition(d, row)
+        return LC.line_html(row) + SP.default_definition(d, row)
     note = (row.get("meta") or {}).get("note")
     code = (f'<p class="sm mut">Code: {SP.esc(own["label"])}</p>' if plain_name(row) else "")
-    return code + SI.cap(own["details"]) + (SP.definition_html(note) if note else "")
+    return LC.line_html(row) + code + SI.cap(own["details"]) + (SP.definition_html(note) if note else "")
 
 
 def recent(d, row, now=None):
