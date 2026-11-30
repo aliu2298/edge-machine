@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-11-30T21:01:49.866583+00:00",
+ "last_run": "2026-11-30T22:02:07.028137+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -416,11 +416,14 @@
      "line": 3.5,
      "logged": "2026-11-30T18:32:13.624489+00:00",
      "match": "Espanyol v Getafe",
+     "payout": 1.0,
      "price": 0.81,
+     "profit": 21.84,
      "rule": "A3",
+     "settled": "2026-11-30T22:02:07.028137+00:00",
      "side": "no",
      "start": "2026-11-30T20:00Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLALIGATOTAL-26NOV30ESPGET-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Espanyol O-D- v Getafe O-D+ \u00b7 Under 3.5 NO 0.81"
@@ -6208,14 +6211,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-29T11:02:07.288366+00:00",
-   "candidates": 1,
-   "due": 2,
-   "labelled": 2,
-   "matched": 1,
-   "new": 0
-  },
-  {
    "at": "2026-11-29T11:32:00.483866+00:00",
    "candidates": 2,
    "due": 3,
@@ -6609,6 +6604,14 @@
   },
   {
    "at": "2026-11-30T21:01:49.866583+00:00",
+   "candidates": 0,
+   "due": 0,
+   "labelled": 0,
+   "matched": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-11-30T22:02:07.028137+00:00",
    "candidates": 0,
    "due": 0,
    "labelled": 0,
