@@ -43,23 +43,36 @@ real. The page shows percentages only.
 
 - **Long only. No leverage.** A slot's whole cost is held as cash in the account; the lane never sells what it does not hold.
 - **Size:** the largest count that costs at most $10 at the ask, in steps of the market's minimum quantity (one contract is
-  0.02 of a share; some markets take whole contracts only). If the minimum does not fit in $10, the name is skipped, the skip
-  is logged, and the next eligible name by 63-day return takes the slot.
-- **Buy:** one limit order per slot per check, immediate-or-cancel, at the ask plus at most **0.5%**. It is sent once, between
-  9:31 and 9:35 ET on the trade day, and only if the perp's spread is at most 0.6% of its mid and its ask is within 1% of
-  Kalshi's reference price for the stock. Otherwise nothing is sent. No market orders. An unfilled or part-filled slot stays
-  as it is until the next check.
+  0.02 of a share; a market takes either hundredths of a contract or whole contracts only). If the minimum does not fit in
+  $10, the name is skipped, the skip is logged, and the next eligible name by 63-day return takes the slot.
+- **Buy:** one limit order per slot per check, immediate-or-cancel, at the ask plus at most **0.5%**. From 9:31 ET on the
+  trade day the lane reads the perp; it sends the order at the first read where the spread is at most 0.6% of the mid and
+  the ask is within 1% of Kalshi's reference price for the stock. If no read passes by 9:35 ET, nothing is sent. No market
+  orders. An unfilled or part-filled slot stays as it is until the next check.
 - **Sell:** the same window and checks, a reduce-only limit at the bid minus at most 0.5%, for the lane's own quantity only.
   A sell that does not fill is tried again at the next trading day's open, until it does.
 - **Total exposure:** at most $50 plus a 5% buffer.
 - **Stops:** the follower's halt file, dry run and daily loss cap apply. The switch is off by default.
 
-The three order guards (0.5%, 0.6%, 1%) are execution settings, not selection. They may be amended ONCE, with a dated note
-here, after the first-five-minutes spreads are read and before the first order. Any later change is a new version.
+The three order guards (0.5%, 0.6%, 1%) are execution settings, not selection. They were checked on Nov 30 2026, before
+this document was merged, against one-minute snapshots of every stock perp on ten trading days (Nov 16 to Nov 27):
+
+| Minute | Median spread | 90th percentile | Reads passing the guards |
+|---|---|---|---|
+| 9:30 | 0.32% | 3.06% | 73% |
+| 9:31 to 9:35 | 0.07% to 0.09% | 0.23% to 1.00% | 87% to 97% |
+| 9:36 to 9:40 | 0.06% to 0.08% | 0.15% to 0.48% | 90% to 98% |
+
+98% of stock-days had a passing read between 9:31 and 9:35. The guards stand as written; a later change is a new version.
+
+Costs read the same day, for reference: fees are 0.12% of the amount traded when taking and 0.02% when resting. Funding is
+paid once a day at 4:00 pm ET; on eight stocks over 25 days, three payments in four were exactly zero and the average was
++0.002% a day paid by the long side.
 
 ## Other positions in the same account
 
-The lane trades in an account that may also hold positions the lane did not open.
+The lane trades in the account's primary subaccount (number 0). Positions held in other subaccounts are separate
+positions on the exchange and are never read, counted or traded by the lane. Within the primary subaccount:
 
 - The lane keeps its own quantity for each perp. Its record counts only that quantity.
 - A perp already held long may still be bought: the lane's quantity sits on top.
@@ -96,8 +109,8 @@ names with prices; BRK-B missing).
 - The Kalshi-only top 5 shares 1.4 of 5 names with the full-S&P top 5 on average. They are different books.
 - The ranked rule beat 86% of 200 random books drawn from the same eligible names.
 - By year the Kalshi-only rule made +14%, 0% and +66%.
-- 12% of its picks were priced over $500 a share and 33% over $250: on whole-contract markets the first cannot fit a $10
-  slot and the second fits one contract.
+- On the Nov 30 2026 list, 93 S&P names have an active stock perp. Six of them (whole-contract markets priced over $10 a
+  contract) cannot fit a $10 slot and seven fit one contract only.
 
 ## Honest limits
 
