@@ -74,7 +74,7 @@ def _attr(tag, name):
 def _filter_count(page, key, label):
     match = re.search(
         rf'data-filter="{key}"[^>]*>{label} <span class="count">(\d+)</span>'
-        r'<span class="sr-only"> paper bets</span>',
+        r'<span class="sr-only"> paper bets?</span>',
         page)
     return int(match.group(1)) if match else None
 

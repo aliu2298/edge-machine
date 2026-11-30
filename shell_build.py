@@ -170,7 +170,7 @@ def _running_filters(counts):
             f'<button type="button" data-filter="{site_chrome.esc(key)}" '
             f'aria-pressed="{"true" if pressed else "false"}"{described}>'
             f'{site_chrome.esc(label)} <span class="count">{int(counts.get(key, 0))}</span>'
-            f'<span class="sr-only"> paper bets</span></button>')
+            f'<span class="sr-only"> paper {"bet" if int(counts.get(key, 0)) == 1 else "bets"}</span></button>')
     return "".join(parts)
 
 

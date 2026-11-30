@@ -180,7 +180,7 @@ def build(live_blob, pairs, now=None):
             notes.append(f"Fresh live record from {_day(FRESH[key])}. The earlier live run is under Retired lanes, as history.")
         rule = _first_sentence(meta.get("rule")) or ""
         add(key, plain(meta["name"]), group_of(key), rows, False, dict(n=paper.get("n") or 0, won=paper.get("won") or 0, roi=paper.get("roi_fee")),
-            notes=notes, rule=rule, clv=meta.get("clv"), market=meta.get("market"))
+            notes=notes, rule=rule, clv=meta.get("clv"), market=meta.get("market"), listed=meta.get("since"))
     # an own-state lane in the file with live rows but no Production pair on the page yet still counts as running
     for lane in OWN_RUNNING:
         if lane not in lanes:
@@ -235,9 +235,13 @@ def build(live_blob, pairs, now=None):
     return dict(running=running, waiting=waiting, retired=retired, tiles=tiles)
 
 
-def _span(rows):
+def _span(rows, today=None):
+    """(first kickoff, last bet day). The last bet is the day the order was placed (`at`, from 2026-11-30), else its kickoff, and never a
+    future day: an open bet on a match still to be played is not "last bet today" by its kickoff."""
     kos = sorted(str(o.get("ko") or "") for o in rows if o.get("ko"))
-    return (kos[0] if kos else None), (kos[-1] if kos else None)
+    today = today or dt.datetime.now(dt.timezone.utc).date().isoformat()
+    placed = sorted(d for d in (str(o.get("at") or o.get("ko") or "") for o in rows) if d and d[:10] <= today)
+    return (kos[0] if kos else None), (placed[-1] if placed else None)
 
 
 def _pulled_name(key):
@@ -284,8 +288,9 @@ def _ago(when, now=None):
 def dated_name(l):
     """A running lane's display name (2026-11-28): its plain name plus the day its live record starts, so two lanes never share a name."""
     nm = str(l["name"])
-    if l.get("since") and " · from " not in nm:
-        nm += f" · from {_day(l['since'])}"
+    start = l.get("since") or l.get("listed")      # a lane with no live bet yet is dated by the day it entered Production
+    if start and " · from " not in nm:
+        nm += f" · from {_day(start)}"
     return nm
 
 

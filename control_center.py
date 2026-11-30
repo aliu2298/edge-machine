@@ -43,6 +43,7 @@ import urllib.request
 from datetime import timedelta, timezone
 
 import daily_track as D
+import finance_nc as FN
 import fmt
 import market_track as MT
 import production
@@ -235,9 +236,19 @@ def fetch_runs(opener=None, timeout=RUNS_TIMEOUT):
     return runs
 
 
+def _with_page_totals(market):
+    """The market ledger plus the Trading page's own totals (sandbox_build.trading_totals); a failed read adds nothing."""
+    if not isinstance(market, dict):
+        return market
+    try:
+        return dict(market, page_totals=B.trading_totals(datetime.datetime.now(timezone.utc)))
+    except Exception:                                           # noqa: BLE001
+        return market
+
+
 def inputs(runs=False, opener=None):
     """Everything the model reads beside the ledger, the stages and the feed."""
-    return dict(nba=_read_json(NBA_PATH), market=_read_json(MARKET_PATH),
+    return dict(nba=_read_json(NBA_PATH), market=_with_page_totals(_read_json(MARKET_PATH)),
                 closes=closes_updated(), runs=fetch_runs(opener) if runs else None,
                 status=_read_json(STATUS_PATH), daily=_read_json(os.path.join(ROOT, 'data', 'daily_ledger.json')),
                 culture=_read_json(os.path.join(ROOT, 'data', 'culture_ledger.json')),
@@ -367,6 +378,15 @@ def _nba_area(nba, now):
 
 
 def _trading_area(market, now):
+    # The Home card says what the Trading page's own tiles say (2026-11-29): its running rules, their settled entries and their open
+    # entries, and the newest read of any running lane (inputs() puts them in market["page_totals"]). The stock-rule ledger is the
+    # page's Retired block, not what is running; it is read only when no page totals were handed in.
+    t = (market or {}).get("page_totals")
+    if t:
+        coverage = f"{t['rules']} rule{'s' if t['rules'] != 1 else ''} running" if t["rules"] else "no rule running"
+        last = _utc(t.get("last_run")) or _utc(((market or {}).get("meta") or {}).get("updated"))
+        return dict(key="trading", label="Trading", href=AREA_HREF["trading"], open=t["open"], settled=t["settled"],
+                    next24=None, coverage=coverage, last_read=last)
     # A retired rule's rows from after its retirement are not its record (market_track.after_retirement).
     trades = [t for t in ((market or {}).get("trades") or []) if isinstance(t, dict) and not MT.after_retirement(t)]
     open_n = sum(1 for t in trades if t.get("status") == "open")
@@ -652,7 +672,7 @@ def model(d, st, blob, now, nba=None, market=None, closes=None, runs=None, statu
                 settled=sum(x.get('status')!='open' and _in_window(_utc(x.get('settled')),now) for x in picks),
                 next24=sum(x.get('status')=='open' and _utc(x.get('close')) is not None
                            and now < _utc(x['close']) <= now+timedelta(hours=NEXT_HOURS) for x in picks),
-                coverage=f"{len(lane.get('catalog') or [])} series · "+("Production" if key=="econ_daily" else "paper only"), last_read=last,
+                coverage=f"{len(lane.get('catalog') or [])} series · "+("Production" if key in ("econ_daily", "finance_daily") else "paper only"), last_read=last,
                 status=status_word, items=daily_items))
     live_d, live_st, live_blob = running_inputs(d, st, blob, now, daily=daily, culture=culture,
                                                 soccer_rules=soccer_rules, nba_value=nba_value,
@@ -718,7 +738,8 @@ def model(d, st, blob, now, nba=None, market=None, closes=None, runs=None, statu
         # Production outside the scorecard's pair rows: Econ Daily's two near-certain lanes
         # (2026-10-20) and Trump mentions publish through their own feeds (daily_production,
         # culture), so they are in the tile's count and not rows.
-        prod_outside=(["Econ Daily " + D.NC_LANES[k]["label"] for k in D.NC_ORDER] if daily is not None else [])
+        prod_outside=(["Econ Daily " + D.NC_LANES[k]["label"] for k in D.NC_ORDER if k in daily_production.NC_PUBLISHED]
+                      + [FN.LABEL] if daily is not None else [])
                      + (["Trump mentions"] if culture_listed else [])
                      + sr_names,
         prod_left=culture_left,
@@ -942,7 +963,7 @@ def page(now, d=None, st=None, blob=None, nba=None, market=None, closes=None, ru
 <div class="pane-head">
 <div>
 <h3 id="running-title">Running markets</h3>
-<p class="shell-kicker">Production lanes · choose a market to inspect its rules</p>
+<p class="shell-kicker">Production lanes · choose a market to inspect its rules. The counts are each rule's paper entries (what it would buy); the orders actually placed are on the Production page.</p>
 </div>
 </div>
 <div class="running-filters" role="group" aria-label="Running filters">

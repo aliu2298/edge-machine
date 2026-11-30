@@ -441,5 +441,24 @@ ok("expected interval" in CC._area_card(dict(key="not_listed", label="X", status
                                               next24=None, items=[], open=0, settled=0, coverage="", href="#"), NOW),
    "an area EXPECTED does not list still renders")
 
+print("\nthe 2026-11-29 Home fixes")
+import daily_production as _DP
+import daily_track as D
+import finance_nc as _FN
+_m = CC.model(_ledger([]), STAGES_EMPTY, blob, NOW, nba={}, market={}, closes={}, runs=None, daily=_stale_daily)
+_out = _m["prod_outside"]
+ok(_FN.LABEL in _out, "the Production sentence lists the live S&P near-certain lane")
+ok(not any("econ_nc_no" in x or D.NC_LANES["econ_nc_no"]["label"] in x for x in _out if x.startswith("Econ Daily")),
+   "and leaves out Econ Daily's retired NO lane")
+eq(sorted(x for x in _out if x.startswith("Econ Daily")), sorted("Econ Daily " + D.NC_LANES[k]["label"] for k in D.NC_ORDER if k in _DP.NC_PUBLISHED),
+   "the Econ Daily entries are exactly the published ones")
+ok('coverage">1 series · Production' in _dhtml.replace("\n", "") or "1 series · Production" in _dhtml,
+   "the Finance Daily card says Production, not paper only, for the live S&P lane")
+import sandbox_build as _B
+_tt = _B.trading_totals(NOW)
+_ta = CC._trading_area({"page_totals": _tt}, NOW)
+eq((_ta["open"], _ta["settled"]), (_tt["open"], _tt["settled"]), "the Trading card shows the Trading page's own open and settled counts")
+ok(f"{_tt['rules']} rule" in _ta["coverage"] and "running" in _ta["coverage"], "and says how many rules are running, not how many sit in the retired ledger")
+
 print(f"\n{len(FAILS)} FAILED" if FAILS else "\nall passed")
 sys.exit(1 if FAILS else 0)

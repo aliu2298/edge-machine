@@ -1560,7 +1560,7 @@ SOURCES = {
         # One bet per series per close token, the same gate crypto_fav_band uses.
         one_per_coin_close=True,
         note="PRE-REGISTERED 2026-10-18, before it logged anything: the mirror of "
-             "crypto_fav_band, on a fresh record and in the Sandbox only. Back the NO on a "
+             "crypto_fav_band, on a fresh record and in the Sandbox only until it was moved to Production 2026-10-20. Back the NO on a "
              "Kalshi coin-directional rung whose NO ask is 0.70-0.80 inclusive, which is a "
              "rung ABOVE the coin's price ('$X or above' priced 0.20-0.30), entered 2-3.5 "
              "hours before the 17:00 ET close, measured to the contract close. ONE bet per "
