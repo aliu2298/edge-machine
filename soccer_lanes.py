@@ -1064,6 +1064,11 @@ def rows_and_inputs(d, st, now):
     except Exception as exc:                                    # noqa: BLE001
         print(f"soccer_lanes: the over 3.5 cheap NO failed: {type(exc).__name__}: {exc}")
     try:
+        import safe_stakes_build
+        live += safe_stakes_build.rows()
+    except Exception as exc:                                    # noqa: BLE001
+        print(f"soccer_lanes: the Safe Stakes lane failed: {type(exc).__name__}: {exc}")
+    try:
         import soccer_p4_build
         live += soccer_p4_build.rows()
     except Exception as exc:                                    # noqa: BLE001

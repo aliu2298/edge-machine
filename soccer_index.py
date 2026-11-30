@@ -183,7 +183,7 @@ def display(row, name, spans):
         r["stage_text"] = "Production · paper only" if row.get("prod") else "Sandbox · paper"
         r["read"] = NI.read_text(int(a.get("n") or 0))
         r["_basis"] = "paper"
-    days = spans.get((row["name"], row["sport"])) or days_from_entries((row.get("own") or {}).get("entries"))
+    days = spans.get((row["name"], row["sport"])) or row.get("span_days") or days_from_entries((row.get("own") or {}).get("entries"))
     r["span"] = span_text(days) if days else (f"since {row['since'][:10]}" if row.get("since") else "dates not recorded")
     if row.get("gone") or row.get("v") == "retired":
         r["stage_text"] = "Retired"
