@@ -290,7 +290,7 @@ def leaderboard(scores, d):
             kind = a["criteria"][2][3].split(" back the ")[-1]
             vb_cell = (f'<span class="{"mut" if thin else fmt.tone(gap, ".1f", 100)}">'
                        f'{pct(gap, digits=1, sign=True).replace("%", "pp")}</span>'
-                       f'<div class="sm mut">v back the {esc(kind)}</div>')
+                       f'<div class="sm mut">v back the {esc(kind)} (control): {pct(a["base_roi"], sign=True)}</div>')
         vp = vs_price(d, name)
         vp_cell = "—"
         if vp:
@@ -2342,7 +2342,6 @@ def _sandbox_html(d, st, now_dt, full=None):
 wins beating the price by z ≥ {T.APPROVAL['z_min']:g}, ROI beating every blind rule on the same contests,
 still profitable without its biggest win, and profitable in both halves. Fixed 2026-09-12.</div>
 {approval_table(d, scores, full=full, extra=own_ledger_judged())}</details>
-<details class="ref"><summary>Blind baselines — what choosing nothing made</summary>{baseline_table(d)}</details>
 {"" if "pinnacle" in S.REMOVED_SOURCES else f'<details class="ref"><summary>Pinnacle v venue</summary>{pinnacle_table(d)}</details>'}
 <details class="ref"><summary>Feed coverage on the last run</summary>{coverage_table(cov)}
 <div class="note">A cell of the form k of n is quotes matched out of the board rows that lane examined: the right series, before its own band. 0 of 0 means nothing was offered. 0 of n means rows were offered and none qualified. A bare number is a count from a run that stored no denominator.</div></details>

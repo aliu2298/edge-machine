@@ -419,7 +419,8 @@ def archive_html(blob=None):
     parts = []
     for tab, v in sorted(tabs):
         try:
-            rows = kept_rows(tab)
+            import lane_controls
+            rows = lane_controls.fold_archive(kept_rows(tab))
         except Exception as exc:                                # noqa: BLE001
             rows, parts_err = [], f'<p class="sm mut">Its lanes could not be listed ({_esc(type(exc).__name__)}).</p>'
         else:

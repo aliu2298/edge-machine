@@ -48,6 +48,19 @@ for path in pages:
         continue
     check(f"{rel}: no signed dollar amount", found[:3], [])
 
+print("\na control, baseline or blind set is never its own row (2026-11-29)")
+import lane_controls as LC
+text = {os.path.relpath(p_, out): open(p_, encoding="utf-8").read() for p_ in pages}
+check("sandbox.html has no 'Blind baselines' section", "Blind baselines" in text["sandbox.html"], False)
+check("sandbox.html has no 'Baseline ·' lane row", "<b>Baseline ·" in text["sandbox.html"], False)
+check("daily_markets.html has no 'Control ·' row", [x for x in ("<td>Control ·", ">Control · ", "<td data-l=\"Row\">Control") if x in text["daily_markets.html"]], [])
+import re as _re
+for rel in ("soccer.html", "sandbox.html", "daily_markets.html"):
+    rows_ = _re.findall(r'<b class="sp-name" title="([^"]*)"', text[rel])
+    check(f"{rel}: no ranked lane row is named as a control, baseline or blind set", [n for n in rows_ if LC.looks_like_control(n)], [])
+stages = _re.findall(r'data-l="Stage">(.*?)</span>', text["soccer.html"], _re.S)
+check("soccer.html: no row's stage is a control", [x for x in stages if LC.looks_like_control(_re.sub(r"<[^>]+>", "", x))], [])
+
 if FAILS:
     print(f"\nFAILED {len(FAILS)}")
     sys.exit(1)

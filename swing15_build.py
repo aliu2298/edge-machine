@@ -1088,12 +1088,15 @@ def _archive(state, s1_final, v1=""):
         if led.get("routing") is None:
             led = V2.update(state, L.load())
         rt = led.get("routing") or {}
-        for key, note in (("leadswap_v2", "Bitcoin, WTI, NEAR. Lost to its own control."),
-                          ("leadswap_v2_ctrl", "The same three markets when swappy.")):
-            c = rt.get(key)
-            if c:
-                trs.append(f'<tr><td>{esc(V2.LABELS[key])}</td><td class="num">{c["n"]}</td><td class="num">{c["hits"]}</td>'
-                           f'<td class="num">{pct(c["mean_roi"])}</td><td>{c["hits"]} v {c["fair"] * c["n"]:.1f} priced. {esc(note)}</td></tr>')
+        # The control is never its own row (2026-11-29): it shows inside the lane it judges, beside the filtered record (lane_controls).
+        c, ctl = rt.get("leadswap_v2"), rt.get("leadswap_v2_ctrl")
+        if c:
+            line = ""
+            if ctl:
+                line = (f" With filter: {c['hits']}–{c['n'] - c['hits']}, {pct(c['mean_roi'])} · the same three markets when swappy (control): "
+                        f"{ctl['hits']}–{ctl['n'] - ctl['hits']}, {pct(ctl['mean_roi'])}.")
+            trs.append(f'<tr><td>{esc(V2.LABELS["leadswap_v2"])}</td><td class="num">{c["n"]}</td><td class="num">{c["hits"]}</td>'
+                       f'<td class="num">{pct(c["mean_roi"])}</td><td>{c["hits"]} v {c["fair"] * c["n"]:.1f} priced. Bitcoin, WTI, NEAR. Lost to its own control.{esc(line)}</td></tr>')
         if not trs:
             return ""
         out = (f'<details class="fold sw15-removed sw15-round4"><summary>Retired {esc(_start(C.CUT4_AT))} · rules A and B · {len(trs)} rows, '

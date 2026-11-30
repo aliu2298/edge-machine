@@ -3,6 +3,7 @@
 Two lanes: the cold lean on daily highs (version 2) and the warm lean on daily lows. Each is one collapsed row in the same Rules-list
 design as the 15-Minute section; its fold holds the record against its control rows, the last entries, and the rule in words.
 Public copy: percentages and counts only. Presentation only: no rule, record or pick depends on this file."""
+import lane_controls as LC
 import html as _h
 
 import climate_lanes as L
@@ -72,12 +73,17 @@ def _table(head, rows):
 
 
 def record_table(rec, lane):
-    rows = []
-    for label, s in (("The lane", rec["main"]), ("Control · " + ("NO two warmer" if lane == "c1v2" else "NO two cooler"), rec["control"])) + \
-            ((("Control · skipped by the forecast", rec["skipped"]),) if lane == "c1v2" else ()):
-        rows.append([esc(label), str(s["n"]), pct0(s["won"] / s["n"]) if s["n"] else "—", pct0(s["priced"]) if s["priced"] else "—",
-                     pct(s["roi"]), tfmt(s["t"]), str(s["open"])])
-    return _table(["Row", "Settled", "Won", "Priced", "Return after fees", "Score", "Open"], rows)
+    """The lane's own record in a table, with its controls inside it as one line (lane_controls: a control is never its own row, 2026-11-29)."""
+    s = rec["main"]
+    rows = [[esc("The lane"), str(s["n"]), pct0(s["won"] / s["n"]) if s["n"] else "—", pct0(s["priced"]) if s["priced"] else "—",
+             pct(s["roi"]), tfmt(s["t"]), str(s["open"])]]
+    table = _table(["Row", "Settled", "Won", "Priced", "Return after fees", "Score", "Open"], rows)
+    ctl = []
+    for label, c in ((("NO two warmer" if lane == "c1v2" else "NO two cooler"), rec["control"]),) + \
+            ((("skipped by the forecast", rec["skipped"]),) if lane == "c1v2" else ()):
+        ctl.append(dict(name=label, label=label, a=dict(n=c["n"], won=c["won"], roi_fee=c["roi"]),
+                        extra=f'priced {pct0(c["priced"]) if c["priced"] else "—"}, score {tfmt(c["t"])}'))
+    return table + LC.line_html(dict(a=dict(n=s["n"], won=s["won"], roi_fee=s["roi"]), controls=ctl))
 
 
 def entries_table(state, lane, limit=60):

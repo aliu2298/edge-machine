@@ -103,9 +103,23 @@ check("a Production row says which record it reads", all(c["Stage"] in ("Product
 print("\nClub 82 is a ranked table in the index")
 club, _s = table_rows(page, "club82")
 names = [n for n, _ in club if n != "--divider--"]
-check("v1, v2 cushion, v2 value and the control for each of Under 3.5 and Team 2+", sorted(names), sorted(f"Club 82 · {m} · {v}" for m in ("Under 3.5", "Team 2+") for v in ("v1", "v2 cushion", "v2 value", "control")))
-check("the controls sit last, apart from the ranked rules", [n for n, _ in club][-3:-2] == ["--divider--"] or names[-2:] == [x for x in names if x.endswith("control")], True)
+check("v1, v2 cushion and v2 value for each of Under 3.5 and Team 2+ (the every-match control is inside each)", sorted(names), sorted(f"Club 82 · {m} · {v}" for m in ("Under 3.5", "Team 2+") for v in ("v1", "v2 cushion", "v2 value")))
+check("each Club 82 row shows its control beside it", all("·" in c["v control"] for n, c in club if n != "--divider--"), True)
 check("no Club 82 block ahead of the tiles any more", '<section id="club82"' in page, False)
+
+print("\na control is never its own row (2026-11-29)")
+import lane_controls as LC
+for ident in ("production", "sandbox", "club82"):
+    rows_, _s = table_rows(page, ident)
+    check(f"{ident}: no active ranked row's name or stage is a control, baseline or blind set",
+          [(n, c["Stage"]) for n, c in rows_ if n != "--divider--" and LC.looks_like_control(n, c["Stage"])], [])
+check("the words that mark a control", [LC.looks_like_control(t) for t in ("BTTS NO control · every match", "Baseline · Mid NO", "Blind baselines", "Sandbox · control", "Premier League · Under 2.5")], [True, True, True, True, False])
+rows_, _s = table_rows(page, "sandbox")
+btts = next(c for n, c in rows_ if n.startswith("Brazil and Argentina · BTTS YES · every match"))
+check("a control shows inside the lane it judges, beside the filtered record", "·" in btts["v control"] and btts["v control"] != "—", True)
+check("and in the lane's details", "(control):" in page[page.find('data-source="btts_sa_all"'):page.find('data-source="btts_sa_all"') + 6000], True)
+fold_in, folded = LC.fold([dict(name="a", a=dict(n=4, won=2, roi_fee=0.1)), dict(name="c", a=dict(n=30, won=15, roi_fee=0.0))], {"c": dict(label="every match", parents=["a", "b"])})
+check("fold removes the control row and hangs it on its parent", ([r["name"] for r in fold_in], fold_in[0]["controls"][0]["label"], len(folded)), (["a"], "every match", 1))
 
 print("\nnames and spans")
 all_names = [H.unescape(x) for x in re.findall(r'<b class="sp-name" title="([^"]*)"', page)]

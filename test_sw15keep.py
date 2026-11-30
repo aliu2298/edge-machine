@@ -124,9 +124,10 @@ rb = V2.routing(rows4, p4)
 check("B enters the window before the cut and nothing from it; its control (top 3) enters nothing from it either",
       ({m: v[0] for m, v in rb["leadswap_v2"]["series"].items()}, rb["leadswap_v2_ctrl"]), ({"KXBTC15M": 1}, None))
 arc4 = html.split('id="sw15-archive"')[1]
-check("the Retired Nov 13 block holds A and B (with B's control), dated and credited",
+check("the Retired Nov 13 block holds A and B (B's control inside B's row, 2026-11-29), dated and credited",
       ("<h4>Retired Nov 13</h4>" in arc4, "Retired 2026-11-13 by Olu" in arc4, "S&amp;P 500 favourite, 5 min left" in arc4.split("<h4>Retired Nov 13</h4>")[1][:2500],
-       "Control · the same markets when swappy" in arc4.split("<h4>Retired Nov 13</h4>")[1][:2500]), (True, True, True, True))
+       "the same three markets when swappy (control):" in arc4.split("<h4>Retired Nov 13</h4>")[1][:2500]
+       and "<td>Control · the same markets when swappy" not in arc4), (True, True, True, True))
 check("the workflow was not edited: the same hourly run keeps grading (rows stay, records final)",
       "python3 leadswap_v2.py" in open(".github/workflows/swing15.yml").read(), True)
 check("plain copy: no dollar amount, no guarded phrase, no inline style", (re.search(r"\$\d", html),
