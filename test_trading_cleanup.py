@@ -39,10 +39,10 @@ check("the intro no longer promises a rebound rule and names momentum and the ga
       ("rebound" in lede, "momentum rotation" in lede, "gap log" in lede), (False, True, True))
 tiles = lambda h: dict((t[1], t[0]) for t in re.findall(r'<div class="tile"><b>([^<]*)</b><span>([^<]*)</span>', h))     # noqa: E731
 tb, ta = tiles(before), tiles(after)
-check("before the Dec 4 close: the two momentum rules are scheduled, not running",
-      (tb.get("scheduled · from the 2026-12-04 close"), int(tb["rules running"])), ("2", EB.section_and_counts()[1]))
+check("before the Dec 4 close: the three momentum rules (two Dec 4 rules and the Kalshi 5 twin) are scheduled, not running",
+      (tb.get("scheduled · from the 2026-12-04 close"), int(tb["rules running"])), ("3", EB.section_and_counts()[1]))
 check("from the Dec 4 close they count as running and nothing is scheduled", (ta.get("scheduled"), int(ta["rules running"])),
-      ("0", EB.section_and_counts()[1] + 2))
+      ("0", EB.section_and_counts()[1] + 3))
 check("the start is the first Friday's close, ET", (MB.started(dt.datetime(2026, 12, 4, 20, 59, tzinfo=UTC)), MB.started(dt.datetime(2026, 12, 4, 21, 0, tzinfo=UTC))), (False, True))
 
 print("\nno amounts")
