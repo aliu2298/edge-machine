@@ -112,7 +112,32 @@ def lane_live(key, live_blob):
     spec = PL.OWN_PAIRS.get(key)
     if spec:
         return tally(list((live_blob.get("lanes") or {}).get(spec[0]) or []), True)
-    return tally(list(((live_blob.get("pairs") or {}).get(key) or {}).get("orders") or []), False)
+    rows = list(((live_blob.get("pairs") or {}).get(key) or {}).get("orders") or [])
+    if key in FRESH:                      # a lane relaunched on a fresh record: only the orders from that date (the earlier run is history, lane_earlier)
+        rows = [o for o in rows if str(o.get("ko") or "") >= FRESH[key]]
+    return tally(rows, False)
+
+
+def lane_rows(key, live_blob):
+    """The live rows lane_live counts for one Production pair (own-state trades, or the orders from a fresh record's date)."""
+    live_blob = live_blob or {}
+    spec = PL.OWN_PAIRS.get(key)
+    if spec:
+        return list((live_blob.get("lanes") or {}).get(spec[0]) or [])
+    rows = list(((live_blob.get("pairs") or {}).get(key) or {}).get("orders") or [])
+    return [o for o in rows if str(o.get("ko") or "") >= FRESH[key]] if key in FRESH else rows
+
+
+def lane_earlier(key, live_blob):
+    """(record, first day, last day, fresh-from day) of the earlier live run of a lane relaunched on a fresh record (FRESH), else None. The earlier run leaves the lane's
+    live record and stays on the page as history, as the Production page's "earlier run" line does."""
+    if key not in FRESH or PL.OWN_PAIRS.get(key):
+        return None
+    rows = [o for o in list(((live_blob or {}).get("pairs") or {}).get(key, {}).get("orders") or []) if str(o.get("ko") or "") < FRESH[key]]
+    if not rows:
+        return None
+    sp = _span(rows)
+    return tally(rows, False), sp[0], sp[1], FRESH[key]
 
 
 def combine(parts):
