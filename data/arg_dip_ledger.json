@@ -789,6 +789,58 @@
    "result": "no",
    "title": "Will over 0.5 goals be scored?",
    "version": "argdip-v1"
+  },
+  {
+   "buys": {
+    "55": {
+     "counted": true,
+     "fill_at": 1796000270,
+     "fill_print": 0.52,
+     "fill_volume": 71231.31,
+     "limit": 0.52,
+     "payout": 0.0,
+     "sold": false,
+     "sold_at": null
+    },
+    "65": {
+     "counted": true,
+     "fill_at": 1795999842,
+     "fill_print": 0.62,
+     "fill_volume": 82296.31,
+     "limit": 0.62,
+     "payout": 0.0,
+     "sold": false,
+     "sold_at": null
+    },
+    "75": {
+     "counted": true,
+     "fill_at": 1795999317,
+     "fill_print": 0.7,
+     "fill_volume": 86876.76,
+     "limit": 0.71,
+     "payout": 0.0,
+     "sold": false,
+     "sold_at": null
+    }
+   },
+   "event": "KXARGPREMDIVTOTAL-26NOV29BOCGLP",
+   "id": "KXARGPREMDIVTOTAL-26NOV29BOCGLP-1",
+   "kickoff": 1795995000,
+   "logged": "2026-11-30T02:59:10.095791+00:00",
+   "matchday": "2026-11-29",
+   "p": 0.95,
+   "p_at": 1795991160,
+   "p_bid": 0.94,
+   "p_check": {
+    "how": "print",
+    "last_trade": null,
+    "printed": 1591.39,
+    "status": "verified"
+   },
+   "prints": 1084,
+   "result": "no",
+   "title": "Will over 0.5 goals be scored?",
+   "version": "argdip-v1"
   }
  ],
  "error": null,
@@ -6744,12 +6796,12 @@
   ]
  },
  "lane": "arg_goalless_dip",
- "last_run": "2026-11-29T20:57:57.741177+00:00",
+ "last_run": "2026-11-30T02:59:10.095791+00:00",
  "observations": {
-  "at": "2026-11-29T20:57:57.741177+00:00",
+  "at": "2026-11-30T02:59:10.095791+00:00",
   "errors": [],
-  "new": 0,
-  "skipped": 1,
+  "new": 1,
+  "skipped": 0,
   "waiting": 0
  },
  "seen": {},
@@ -6765,17 +6817,6 @@
   "KXARGPREMDIVTOTAL-26OCT31RIECAT": "pregame ask unverified: 0 contracts traded at or through the ask within 60 minutes (under 10)",
   "KXARGPREMDIVTOTAL-26OCT31VELSLA": "pregame ask unverified: 9.09 contracts traded at or through the ask within 60 minutes (under 10)"
  },
- "upcoming": [
-  {
-   "event": "KXARGPREMDIVTOTAL-26NOV29CARCBAR",
-   "kickoff": 1795982400,
-   "title": "Rosario vs Barracas: Total Goals"
-  },
-  {
-   "event": "KXARGPREMDIVTOTAL-26NOV29BOCGLP",
-   "kickoff": 1795995000,
-   "title": "Boca Juniors vs Gimnasia La Plata: Total Goals"
-  }
- ],
+ "upcoming": [],
  "version": "argdip-v1"
 }
