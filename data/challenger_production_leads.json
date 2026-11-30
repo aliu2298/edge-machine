@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-11-30T21:09:10+00:00",
+ "board_built_at": "2026-11-30T22:01:50+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -14,41 +14,6 @@
  "first_publish_min": 45,
  "late_publication_skipped": 0,
  "leads": {
-  "2026-11-23|Elijah Strode|Juan Miguel Bolivar Idarraga|Elijah Strode to win \u00b7 Challenger underdog who has won here": {
-   "away": "Juan Miguel Bolivar Idarraga",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-23",
-   "edge_at_log": null,
-   "first_seen": "2026-11-23",
-   "headline": "Elijah Strode to win",
-   "home": "Elijah Strode",
-   "id": "2026-11-23|Elijah Strode|Juan Miguel Bolivar Idarraga|Elijah Strode to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-23T21:10Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Elijah Strode v Juan Miguel Bolivar Idarraga",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.61,
-   "published_at": "2026-11-23T22:01:50+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "Elijah Strode to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV23STRBOL",
-    "market": "KXATPCHALLENGERMATCH-26NOV23STRBOL-STR",
-    "outcome": "Elijah Strode",
-    "outcome_side": "yes",
-    "price_at_log": 0.61,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23STRBOL-STR",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "miss"
-  },
   "2026-11-24|Anas Mazdrashki|Nikita Mashtakov|Anas Mazdrashki to win \u00b7 Challenger underdog who has won here": {
    "away": "Nikita Mashtakov",
    "bet": {
@@ -1674,7 +1639,7 @@
    "kickoff": "2026-11-30T22:20Z",
    "lane": "production",
    "last_seen": "2026-11-30",
-   "last_seen_at": "2026-11-30T21:09:10+00:00",
+   "last_seen_at": "2026-11-30T22:01:50+00:00",
    "league": "Tennis",
    "match": "Philip Henning v Petros Tsitsipas",
    "pair": "challenger_won_here|tennis",
@@ -1740,9 +1705,9 @@
    "ready_at": "2026-11-21T00:00:00+00:00",
    "route": "moved by hand on 2026-11-20",
    "routing": {
-    "leads": 49,
+    "leads": 48,
     "problem": null,
-    "routed": 49,
+    "routed": 48,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -1763,5 +1728,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-11-30T21:09:10+00:00"
+ "updated_at": "2026-11-30T22:01:50+00:00"
 }
