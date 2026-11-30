@@ -698,6 +698,10 @@
    "at": "2026-11-25T17:37:54.368468+00:00",
    "pool": "entered"
   },
+  "[\"finance_nc\", \"finance_nc\", [\"KXINXU-26NOV30H1600-T7374.9999\", \"no\"]]": {
+   "at": "2026-11-30T17:37:17.988858+00:00",
+   "pool": "entered"
+  },
   "[\"nfl_tt_ledger.json\", \"nfl_tt_over_3545\", [\"nfl_tt_over_3545:KXNFLTEAMTOTAL-26NOV05JACBAL:BAL\", \"yes\"]]": {
    "at": "2026-11-06T00:37:05.998371+00:00",
    "pool": "entered"
@@ -8293,7 +8297,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-11-30T17:22:07.263203+00:00",
+ "last_run": "2026-11-30T17:37:17.988858+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -19570,14 +19574,14 @@
    ],
    "pid": "[\"culture\", \"rt_model\", [\"KXRT-FUR-82\", \"yes\"]]",
    "price": 0.37,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-11-30T17:25:34.909370+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Culture",
    "src": "culture",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXLALIGAFTTS-26NOV20ATHESP-ESP",
@@ -21431,14 +21435,14 @@
    ],
    "pid": "[\"culture\", \"rt_model\", [\"KXRT-FOC-30\", \"no\"]]",
    "price": 0.4,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-11-30T17:25:34.909370+00:00",
    "side": "no",
    "snapshot": null,
    "sport": "Culture",
    "src": "culture",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXRTTV-BLA-65",
@@ -22049,14 +22053,14 @@
    ],
    "pid": "[\"culture\", \"rt_model\", [\"KXRT-HEX-70\", \"yes\"]]",
    "price": 0.18,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-11-30T17:25:34.909370+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Culture",
    "src": "culture",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXMLSGAME-26NOV28PORDAL-POR",
@@ -24453,6 +24457,29 @@
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXINXU-26NOV30H1600-T7374.9999",
+   "entered_at": "2026-11-30T17:37:17.988858+00:00",
+   "entities": [
+    "S&P 500"
+   ],
+   "id": "superpack:[\"finance_nc\", \"finance_nc\", [\"KXINXU-26NOV30H1600-T7374.9999\", \"no\"]]",
+   "lane": "finance_nc",
+   "logged": "2026-11-30T17:31:22.478780+00:00",
+   "matched": [
+    "S&P 500"
+   ],
+   "pid": "[\"finance_nc\", \"finance_nc\", [\"KXINXU-26NOV30H1600-T7374.9999\", \"no\"]]",
+   "price": 0.9,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Finance",
+   "src": "finance_nc",
    "status": "open"
   }
  ],
