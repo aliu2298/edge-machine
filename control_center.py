@@ -254,6 +254,7 @@ def inputs(runs=False, opener=None):
                 culture=_read_json(os.path.join(ROOT, 'data', 'culture_ledger.json')),
                 soccer_rules=_soccer_rules_states(),
                 nba_value=_read_json(os.path.join(ROOT, 'data', 'nba_value_ledger.json')),
+                qlines=_read_json(os.path.join(ROOT, 'data', 'nba_qlines_ledger.json')),
                 soccer_team_rules=_read_json(os.path.join(ROOT, 'data', 'soccer_team_rules_ledger.json')),
                 o35=_read_json(os.path.join(ROOT, 'data', 'o35_cheap_no_ledger.json')),
                 top5_dip=_read_json(os.path.join(ROOT, 'data', 'top5_dip_live.json')),
@@ -579,7 +580,7 @@ def _age_text(hours):
 
 
 def running_inputs(d, st, blob, now, daily=None, culture=None, soccer_rules=None, nba_value=None,
-                   soccer_team_rules=None, o35=None, nba_wm=None, top5_dip=None, arg_dip=None, challenger=None, gasweek=None):
+                   soccer_team_rules=None, o35=None, nba_wm=None, top5_dip=None, arg_dip=None, challenger=None, gasweek=None, qlines=None):
     """(d, st, blob) with every own-feed Production lane merged in, as the Running list reads them.
 
     Econ Daily, Trump mentions, the soccer rules, the NBA value lanes and T1 publish from their
@@ -598,6 +599,9 @@ def running_inputs(d, st, blob, now, daily=None, culture=None, soccer_rules=None
     if nba_value is not None:
         import nba_value_production
         d, st, blob = nba_value_production.page_inputs(d, st, blob, nba_value, now=now)
+    if qlines is not None:
+        import nba_qlines_production
+        d, st, blob = nba_qlines_production.page_inputs(d, st, blob, qlines, now=now)
     if soccer_team_rules is not None:
         # T1, moved by hand 2026-10-24 (soccer_team_rules_production), from its own ledger.
         import soccer_team_rules_production
@@ -627,7 +631,7 @@ def running_inputs(d, st, blob, now, daily=None, culture=None, soccer_rules=None
 
 
 def model(d, st, blob, now, nba=None, market=None, closes=None, runs=None, status=None, daily=None, culture=None,
-          soccer_rules=None, nba_value=None, soccer_team_rules=None, o35=None, nba_wm=None, top5_dip=None, arg_dip=None, challenger=None, gasweek=None):
+          soccer_rules=None, nba_value=None, soccer_team_rules=None, o35=None, nba_wm=None, top5_dip=None, arg_dip=None, challenger=None, gasweek=None, qlines=None):
     """The Control Center as data. Pure: everything it reads is an argument.
 
     `status` is data/status.json as read (inputs()); it is used only when it
@@ -676,7 +680,7 @@ def model(d, st, blob, now, nba=None, market=None, closes=None, runs=None, statu
                 status=status_word, items=daily_items))
     live_d, live_st, live_blob = running_inputs(d, st, blob, now, daily=daily, culture=culture,
                                                 soccer_rules=soccer_rules, nba_value=nba_value,
-                                                soccer_team_rules=soccer_team_rules, o35=o35, nba_wm=nba_wm, top5_dip=top5_dip, arg_dip=arg_dip, challenger=challenger, gasweek=gasweek)
+                                                soccer_team_rules=soccer_team_rules, o35=o35, nba_wm=nba_wm, top5_dip=top5_dip, arg_dip=arg_dip, challenger=challenger, gasweek=gasweek, qlines=qlines)
     if daily is not None:
         import daily_production  # the pairs tile counts its lanes
     sr_names = []
@@ -686,6 +690,9 @@ def model(d, st, blob, now, nba=None, market=None, closes=None, runs=None, statu
     if nba_value is not None:
         import nba_value_production
         sr_names = sr_names + list(nba_value_production.PAIRS.values())
+    if qlines is not None:
+        import nba_qlines_production
+        sr_names = sr_names + nba_qlines_production.names(now)
     if soccer_team_rules is not None:
         import soccer_team_rules_production
         sr_names += [n for _s, _sp, n in soccer_team_rules_production.PAIRS.values()]
@@ -899,7 +906,7 @@ def _attention_html(items):
 
 
 def page(now, d=None, st=None, blob=None, nba=None, market=None, closes=None, runs=None, extra=None,
-         status=None, daily=None, culture=None, soccer_rules=None, nba_value=None, soccer_team_rules=None, o35=None, nba_wm=None, top5_dip=None, arg_dip=None, challenger=None, gasweek=None):
+         status=None, daily=None, culture=None, soccer_rules=None, nba_value=None, soccer_team_rules=None, o35=None, nba_wm=None, top5_dip=None, arg_dip=None, challenger=None, gasweek=None, qlines=None):
     """public_site/index.html. `extra` is the dict `inputs()` returns, for the tracker build."""
     when = shell_build._now(now)
     d, st, blob = shell_build._load(d, st, blob)
@@ -913,6 +920,7 @@ def page(now, d=None, st=None, blob=None, nba=None, market=None, closes=None, ru
         culture = extra.get("culture") if culture is None else culture
         soccer_rules = extra.get("soccer_rules") if soccer_rules is None else soccer_rules
         nba_value = extra.get("nba_value") if nba_value is None else nba_value
+        qlines = extra.get("qlines") if qlines is None else qlines
         soccer_team_rules = extra.get("soccer_team_rules") if soccer_team_rules is None else soccer_team_rules
         o35 = extra.get("o35") if o35 is None else o35
         nba_wm = extra.get("nba_wm") if nba_wm is None else nba_wm
@@ -921,7 +929,7 @@ def page(now, d=None, st=None, blob=None, nba=None, market=None, closes=None, ru
         challenger = extra.get("challenger") if challenger is None else challenger
         gasweek = extra.get("gasweek") if gasweek is None else gasweek
     m = model(d, st, blob, when, nba=nba, market=market, closes=closes, runs=runs, status=status, daily=daily,
-              culture=culture, soccer_rules=soccer_rules, nba_value=nba_value, soccer_team_rules=soccer_team_rules, o35=o35, nba_wm=nba_wm, top5_dip=top5_dip, arg_dip=arg_dip, challenger=challenger, gasweek=gasweek)
+              culture=culture, soccer_rules=soccer_rules, nba_value=nba_value, soccer_team_rules=soccer_team_rules, o35=o35, nba_wm=nba_wm, top5_dip=top5_dip, arg_dip=arg_dip, challenger=challenger, gasweek=gasweek, qlines=qlines)
     tiles = m["tiles"]
     n_won, n_settled = tiles["landed"]
     healthy, total = tiles["healthy"]

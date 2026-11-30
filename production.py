@@ -189,7 +189,7 @@ def start_verified(q):
                     if isinstance(l, dict)
                     and l.get("start_source", "kalshi_milestone") == "kalshi_milestone"]
         return bool(carriers) and all(l.get("sport") == "cricket" for l in carriers)
-    if q.get("sport") in T.NBA_TT_SPORTS + T.NBA_WM_SPORTS:
+    if q.get("sport") in T.NBA_TT_SPORTS + T.NBA_WM_SPORTS + T.NBA_2H_SPORTS:
         # An NBA tip is ESPN's own scheduled time (nba_value reads it from the scoreboard); a
         # row with no readable tip is held back like any other.
         return _kickoff(q) is not None and q.get("start_source") == "espn"
@@ -426,6 +426,13 @@ def lead_from_quote(q, pair_key, built, kalshi=None):
         team = str(q.get("team_name") or q.get("kalshi_title", "").split(" over ")[0])
         headline = f"{team} over {line:g} points" if q["pick"] == "a" else f"{team} under {line:g} points"
         bet = {"kind": "nba_tt" if q["pick"] == "a" else "nba_tt_no", "n": line, "team": team}
+    elif q["sport"] in T.NBA_2H_SPORTS:
+        # The 2nd-half total of a Kalshi NBA game (overtime counts): YES that it goes over the rung. The claim names the exact rung.
+        home = away = None
+        contest = q.get("label") or q["market_id"]
+        line = float(q["line"])
+        headline = f"2nd half over {line:g} points"
+        bet = {"kind": "nba_2h", "n": line}
     elif q["sport"] in T.NBA_WM_SPORTS:
         # One win margin bucket of a Kalshi NBA game: YES that the team wins by the bucket, or its NO.
         home = away = None
@@ -499,10 +506,10 @@ def lead_from_quote(q, pair_key, built, kalshi=None):
                else f"{date}|{home}|{away}|{headline} · {label}"),
         "date": date, "kickoff": ko.strftime("%Y-%m-%dT%H:%MZ"),
         "league": ("Trump mentions" if q["sport"] in T.MENTION_SPORTS
-                   else "NBA" if q["sport"] in T.NBA_TT_SPORTS + T.NBA_WM_SPORTS
+                   else "NBA" if q["sport"] in T.NBA_TT_SPORTS + T.NBA_WM_SPORTS + T.NBA_2H_SPORTS
                    else S.quote_league(q) or (S.SPORTS.get(q["sport"])
                                               if q["sport"] in T.ROUTED_SPORTS + T.LADDER_SPORTS else None)),
-        "match": (contest if q["sport"] in T.LADDER_SPORTS + T.MENTION_SPORTS + T.NBA_TT_SPORTS + T.NBA_WM_SPORTS else headline) if home is None else f"{home} v {away}",
+        "match": (contest if q["sport"] in T.LADDER_SPORTS + T.MENTION_SPORTS + T.NBA_TT_SPORTS + T.NBA_WM_SPORTS + T.NBA_2H_SPORTS else headline) if home is None else f"{home} v {away}",
         "home": home, "away": away, "headline": headline,
         "bet": bet,
         "status": STATUS.get(q["status"], "void"),
@@ -665,6 +672,19 @@ LATE_MIN = 30
 TARGET_MIN = 60
 # Leave time for feed publication and the follower's ten-minute polling cycle.
 FIRST_PUBLISH_MIN = LATE_MIN + 15
+# A pair whose own rule reads the price 15 to 40 minutes before the tip (nba_qlines' 2H control) can never be 45 minutes ahead, so it has its own pair
+# of numbers: (the follower's cutoff for that pair, the least time left at first publication). The follower repo carries the same cutoff per pair
+# (min_minutes_by_pair). Every other pair keeps LATE_MIN and FIRST_PUBLISH_MIN.
+import nba_qlines_production as _NQP
+TIMING_BY_PAIR = {_NQP.PAIR: (8, 12)}
+
+
+def late_min(pair):
+    return TIMING_BY_PAIR.get(pair, (LATE_MIN, FIRST_PUBLISH_MIN))[0]
+
+
+def first_publish_min(pair):
+    return TIMING_BY_PAIR.get(pair, (LATE_MIN, FIRST_PUBLISH_MIN))[1]
 # First successful feed published with the preventative cutoff (PR #143).
 LATE_PUBLICATION_RESOLVED_BEFORE = "2026-10-15T05:16:01+00:00"
 
@@ -702,7 +722,7 @@ def stamp_timing(leads, previous, logged_at, built):
             continue
         minutes = int((ko - pub).total_seconds() // 60)
         lead["published_min_before_kickoff"] = minutes
-        lead["published_late"] = minutes < LATE_MIN
+        lead["published_late"] = minutes < late_min(lead.get("pair"))
 
 
 def late_issue_active(lead):
@@ -757,11 +777,11 @@ def withhold_new_late_leads(leads, previous, now):
     for lid, lead in list(leads.items()):
         ko = _one_instant(lead.get("kickoff"))
         if lid not in published and lead.get("status") == "pending" and (
-                ko is None or (ko - now).total_seconds() < FIRST_PUBLISH_MIN * 60):
+                ko is None or (ko - now).total_seconds() < first_publish_min(lead.get("pair")) * 60):
             held.setdefault(lid, {k: lead.get(k) for k in
                                   ("id", "pair", "match", "headline", "kickoff")})
             held[lid].setdefault("withheld_at", now.replace(microsecond=0).isoformat())
-            held[lid]["reason"] = f"less than {FIRST_PUBLISH_MIN} minutes left at first publication"
+            held[lid]["reason"] = f"less than {first_publish_min(lead.get('pair'))} minutes left at first publication"
         if lid in held and lid not in published:
             del leads[lid]
     return held
@@ -1408,7 +1428,7 @@ def _bucket_priority_html(group, nba_wm):
     return nba_wm_bucket_priority.note_html(v3, v4)
 
 
-def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=None, nba_value=None, soccer_team_rules=None, o35=None, nba_wm=None, top5_dip=None, arg_dip=None, challenger=None, gasweek=None):
+def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=None, nba_value=None, soccer_team_rules=None, o35=None, nba_wm=None, top5_dip=None, arg_dip=None, challenger=None, gasweek=None, qlines=None):
     """public_site/production.html — shares the Sandbox stylesheet.
 
     Organised as the questions a visitor actually asks, in order: what is in Production and on
@@ -1441,6 +1461,10 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
         # their own ledger (nba_value_ledger).
         import nba_value_production
         d, st, blob = nba_value_production.page_inputs(d, st, blob, nba_value, now=now_dt)
+    if qlines is not None:
+        # The NBA 2H over 100.5 control (nba_qlines_production), from the qlines ledger; nothing until its GO_LIVE.
+        import nba_qlines_production
+        d, st, blob = nba_qlines_production.page_inputs(d, st, blob, qlines, now=now_dt)
     if soccer_team_rules is not None:
         # Team-scoring rule T1, moved by hand 2026-10-24 (soccer_team_rules_production), from its
         # own ledger (data/soccer_team_rules_ledger.json).

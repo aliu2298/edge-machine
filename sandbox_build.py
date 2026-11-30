@@ -2656,7 +2656,7 @@ def production_and_index(now, d, st, blob, extra=None):
     prod = label_cells(production.page(d, st, blob, "", now=now,
                                        daily=extra.get("daily"), culture=extra.get("culture"),
                                        soccer_rules=extra.get("soccer_rules"),
-                                       nba_value=extra.get("nba_value"),
+                                       nba_value=extra.get("nba_value"), qlines=extra.get("qlines"),
                                        soccer_team_rules=extra.get("soccer_team_rules"),
                                        o35=extra.get("o35"), nba_wm=extra.get("nba_wm"),
                                        top5_dip=extra.get("top5_dip"), arg_dip=extra.get("arg_dip"),

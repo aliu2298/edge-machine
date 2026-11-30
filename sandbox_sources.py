@@ -5072,10 +5072,12 @@ OWN_LEDGER_LABELS = {
     "nba_winmargin_v4": "Win margin YES split (v4)",
     "nba_wm_nofade_v4": "Win margin NO fade (v4)",
 }
+import nba_qlines_production as _NQP  # the lane id and name live there, once
+OWN_LEDGER_LABELS[_NQP.LANE] = _NQP.NAME
 
 
 # The sport word a Production pair on its own ledger shows where S.SPORTS has no domain for it.
-OWN_LEDGER_SPORTS = {"nba_tt": "NBA team totals", "nba_wm": "NBA win margin"}
+OWN_LEDGER_SPORTS = {"nba_tt": "NBA team totals", "nba_wm": "NBA win margin", "nba_2h": "NBA 2nd half total"}
 
 
 def feed_binary_leagues():
