@@ -1,0 +1,29 @@
+{
+ "_about": "Lanes Olu has approved that are not betting yet. Production page: 'Approved, going live'. Add a row when a lane is approved, remove it (or leave it: it hides itself) once the lane is in the live list. Keys are pair keys where the lane has one. Percentages only; no dollar amounts.",
+ "lanes": [
+  {
+   "key": "qlines_2H_over_blind|nba_2h",
+   "name": "NBA 2H over 100.5 · every game · Nov 23 rules",
+   "venue": "Kalshi",
+   "stake": "default small stake",
+   "waiting_on": "the go-live time. Deployed, switch off; it moves to the live list the minute the go-live time is set.",
+   "record": "12 paper entries on 6 nights, +30.0% after fees, up in both halves. Every game with a spread of 5c or less; no team filter."
+  },
+  {
+   "key": "momentum_30d_kalshi5",
+   "name": "Momentum 30-day · Kalshi 5 · Nov 30 rules",
+   "venue": "Kalshi Invest stock perps",
+   "stake": "5 positions, fixed size",
+   "waiting_on": "the build to merge, Olu's review, a deploy with the switch off, the first table after the Fri Dec 4 close and Olu's typed yes. Earliest live: the Mon Dec 7 open.",
+   "record": "none yet; the first check is Fri Dec 4."
+  },
+  {
+   "key": "safe_stakes_multis",
+   "name": "Safe Stakes multis · Nov 2 rules",
+   "venue": "Polymarket US",
+   "stake": "small fixed stake",
+   "waiting_on": "Olu's review, the data feed, a first quote request and Olu's typed yes. No date: it cannot go live before the feed exists.",
+   "record": "forward 7–4, about +28% at quoted odds."
+  }
+ ]
+}
