@@ -301,7 +301,9 @@ ok("57.3 / 55" in _text(gcells[2]) and f"{MINUS}1.5" in gcells[2] and "err-ok" i
 ok(f"{MINUS}2.3" not in GRADED and "-2.3" not in GRADED, "the error is never actual minus expected")
 ok("112.3 / 140" in _text(gcells[3]) and "+5.0" in gcells[3] and "err-ok" in gcells[3] and "27.7" not in GRADED,
    "1H shows the file's +5.0 (on the ±5 line, green), not 27.7")
-ok("227.9 / 210" in _text(gcells[4]) and "+4.0" in gcells[4] and f"{MINUS}17.9" not in HTML,
+# Looked for in the game rows only (GRADED), as the check above: the page's live sections can print any figure, and on 2026-11-30 one
+# printed a live "−17.9" elsewhere on the page (data, not this fixture's FT error).
+ok("227.9 / 210" in _text(gcells[4]) and "+4.0" in gcells[4] and f"{MINUS}17.9" not in GRADED,
    "FT shows the file's +4.0")
 ok("nba-more" not in gs, "a results row has no detail chevron")
 # Its numbers are looked for in the game sections only: the Rules and value sections read live ledgers,
