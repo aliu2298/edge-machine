@@ -6,9 +6,11 @@ The card is public copy, the reports are not: a detail that carries a $ amount, 
 phrase the public pages are kept free of is not shown on the card, only its status and component (the full
 line stays in the report).
 """
+import datetime as dt
 import html as _h
 import os
 import re
+from zoneinfo import ZoneInfo
 
 import bot_health
 import sandbox_audit
@@ -20,6 +22,16 @@ VERDICT = re.compile(r"^(All green|\d+ red, \d+ amber)$")
 CHECKED = re.compile(r"^Checked (\d{4}-\d{2}-\d{2} \d{2}:\d{2}) CT$")
 LINE = re.compile(r"^- (green|amber|red) · ([^·]+?) · (.+)$")
 REPO = "https://github.com/aliu2298/edge-machine/blob/main/reports/daily/"
+CT = ZoneInfo("America/Chicago")
+OVERDUE_H = 14          # past this the newest report is not shown as current (2026-11-30): the card says the check is overdue
+
+
+def checked_at(rep, name):
+    """When the report was checked, as an aware datetime: its "Checked" line (CT), else the file's date and slot (7:30 AM / PM CT)."""
+    if rep.get("checked"):
+        return dt.datetime.strptime(rep["checked"], "%Y-%m-%d %H:%M").replace(tzinfo=CT)
+    m = NAME.match(name)
+    return dt.datetime.strptime(m.group(1) + (" 07:30" if m.group(2) == "am" else " 19:30"), "%Y-%m-%d %H:%M").replace(tzinfo=CT)
 
 
 def reports(d=DIR):
@@ -48,7 +60,7 @@ def _public(text):
     return text
 
 
-def card(d=DIR):
+def card(d=DIR, now=None):
     names = reports(d)
     if not names:
         return ('<div class="health-card" id="daily-health"><b>Daily health</b> · <span class="mut">no report yet: '
@@ -70,6 +82,15 @@ def card(d=DIR):
                      + (f' · {_h.escape(det_ok)}' if det_ok else ' · detail in the report') + '</li>')
     tone = "pos" if rep["verdict"] == "All green" else ("neg" if not rep["verdict"].startswith("0 red") else "")
     when = rep["checked"] + " CT" if rep["checked"] else name[:-3]
+    now = now or dt.datetime.now(dt.timezone.utc)
+    age_h = (now - checked_at(rep, name)).total_seconds() / 3600
+    if age_h > OVERDUE_H:
+        # An old red must not read as current: the card leads with "overdue" and keeps the last report's lines in a fold, labelled as such.
+        last = (f'<details class="sm"><summary>What the last report said ({_h.escape(rep["verdict"])}), not current</summary>'
+                f'<ul class="sm">{"".join(items)}</ul></details>' if items else "")
+        return (f'<div class="health-card" id="daily-health"><b>Daily health</b> · <b class="neg">health check overdue</b>'
+                f' · <span class="mut">the newest report was checked {_h.escape(when)}, {age_h:.0f} h ago (one is expected every 12 h) · '
+                f'<a href="{REPO}{_h.escape(name)}">last report</a></span>{last}</div>')
     return (f'<div class="health-card" id="daily-health"><b>Daily health</b> · <b class="{tone}">{_h.escape(rep["verdict"])}</b>'
             f' · <span class="mut">checked {_h.escape(when)} · <a href="{REPO}{_h.escape(name)}">full report</a></span>'
             + (f'<ul class="sm">{"".join(items)}</ul>' if items else "") + '</div>')
