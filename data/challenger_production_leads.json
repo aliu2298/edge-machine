@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-11-30T09:57:06+00:00",
+ "board_built_at": "2026-11-30T11:37:05+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -1659,6 +1659,80 @@
    "sport": "tennis",
    "status": "hit"
   },
+  "2026-11-30|Egor Agafonov|Samir Hamza Reguig|Egor Agafonov to win \u00b7 Challenger underdog who has won here": {
+   "away": "Samir Hamza Reguig",
+   "bet": {
+    "kind": "match_result",
+    "side": "home"
+   },
+   "date": "2026-11-30",
+   "edge_at_log": null,
+   "first_seen": "2026-11-30",
+   "headline": "Egor Agafonov to win",
+   "home": "Egor Agafonov",
+   "id": "2026-11-30|Egor Agafonov|Samir Hamza Reguig|Egor Agafonov to win \u00b7 Challenger underdog who has won here",
+   "kickoff": "2026-11-30T13:10Z",
+   "lane": "production",
+   "last_seen": "2026-11-30",
+   "last_seen_at": "2026-11-30T11:37:05+00:00",
+   "league": "Tennis",
+   "match": "Egor Agafonov v Samir Hamza Reguig",
+   "pair": "challenger_won_here|tennis",
+   "price_at_log": 0.57,
+   "published_at": "2026-11-30T11:37:05+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 92,
+   "route": {
+    "claim": "Egor Agafonov to win",
+    "event": "KXATPCHALLENGERMATCH-26NOV30HAMAGA",
+    "market": "KXATPCHALLENGERMATCH-26NOV30HAMAGA-AGA",
+    "outcome": "Egor Agafonov",
+    "outcome_side": "yes",
+    "price_at_log": 0.57,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30HAMAGA-AGA",
+   "source": "challenger_won_here",
+   "sport": "tennis",
+   "status": "pending"
+  },
+  "2026-11-30|Oskari Paldanius|Denys Molchanov|Oskari Paldanius to win \u00b7 Challenger underdog who has won here": {
+   "away": "Denys Molchanov",
+   "bet": {
+    "kind": "match_result",
+    "side": "home"
+   },
+   "date": "2026-11-30",
+   "edge_at_log": null,
+   "first_seen": "2026-11-30",
+   "headline": "Oskari Paldanius to win",
+   "home": "Oskari Paldanius",
+   "id": "2026-11-30|Oskari Paldanius|Denys Molchanov|Oskari Paldanius to win \u00b7 Challenger underdog who has won here",
+   "kickoff": "2026-11-30T14:10Z",
+   "lane": "production",
+   "last_seen": "2026-11-30",
+   "last_seen_at": "2026-11-30T11:37:05+00:00",
+   "league": "Tennis",
+   "match": "Oskari Paldanius v Denys Molchanov",
+   "pair": "challenger_won_here|tennis",
+   "price_at_log": 0.95,
+   "published_at": "2026-11-30T11:37:05+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 152,
+   "route": {
+    "claim": "Oskari Paldanius to win",
+    "event": "KXATPCHALLENGERMATCH-26NOV30PALMOL",
+    "market": "KXATPCHALLENGERMATCH-26NOV30PALMOL-PAL",
+    "outcome": "Oskari Paldanius",
+    "outcome_side": "yes",
+    "price_at_log": 0.95,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30PALMOL-PAL",
+   "source": "challenger_won_here",
+   "sport": "tennis",
+   "status": "pending"
+  },
   "2026-11-30|Rares Teodor Pieleanu|Joshua Charlton|Rares Teodor Pieleanu to win \u00b7 Challenger underdog who has won here": {
    "away": "Joshua Charlton",
    "bet": {
@@ -1673,8 +1747,6 @@
    "id": "2026-11-30|Rares Teodor Pieleanu|Joshua Charlton|Rares Teodor Pieleanu to win \u00b7 Challenger underdog who has won here",
    "kickoff": "2026-11-30T11:30Z",
    "lane": "production",
-   "last_seen": "2026-11-30",
-   "last_seen_at": "2026-11-30T09:57:06+00:00",
    "league": "Tennis",
    "match": "Rares Teodor Pieleanu v Joshua Charlton",
    "pair": "challenger_won_here|tennis",
@@ -1694,7 +1766,7 @@
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30PIECHA-PIE",
    "source": "challenger_won_here",
    "sport": "tennis",
-   "status": "pending"
+   "status": "hit"
   }
  },
  "pairs": {
@@ -1705,21 +1777,21 @@
    "ready_at": "2026-11-21T00:00:00+00:00",
    "route": "moved by hand on 2026-11-20",
    "routing": {
-    "leads": 48,
+    "leads": 50,
     "problem": null,
-    "routed": 48,
+    "routed": 50,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
     "why": []
    },
    "sandbox_clv": null,
-   "sandbox_n": 49,
-   "sandbox_roi": -0.3434,
-   "sandbox_roi_fee": -0.3615,
+   "sandbox_n": 50,
+   "sandbox_roi": -0.3207,
+   "sandbox_roi_fee": -0.3395,
    "timing": {
     "late": [],
-    "timed": 28,
+    "timed": 30,
     "under_target": 0
    }
   }
@@ -1728,5 +1800,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-11-30T09:57:06+00:00"
+ "updated_at": "2026-11-30T11:37:05+00:00"
 }
