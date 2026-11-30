@@ -1,7 +1,7 @@
 {
  "box_through": "2026-11-30",
  "error": null,
- "last_run": "2026-11-30T23:30:36.606773+00:00",
+ "last_run": "2026-11-30T23:40:19.475378+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -1669,6 +1669,44 @@
    },
    "spread": -5.5,
    "usable": 179
+  },
+  "401910065": {
+   "at": "2026-11-30T23:40:19.475378+00:00",
+   "batch": 2,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_hold": 1,
+    "spotter_spike": 0
+   },
+   "game": "BOS @ DAL",
+   "night": "2026-11-30",
+   "out": 64,
+   "skipped": {
+    "no quote": 6,
+    "outside 5-60c": 85,
+    "wide": 3
+   },
+   "spread": 2.5,
+   "usable": 150
+  },
+  "401910066": {
+   "at": "2026-11-30T23:40:19.475378+00:00",
+   "batch": 2,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_hold": 2,
+    "spotter_spike": 0
+   },
+   "game": "SA @ MIL",
+   "night": "2026-11-30",
+   "out": 64,
+   "skipped": {
+    "no quote": 1,
+    "outside 5-60c": 85,
+    "wide": 6
+   },
+   "spread": 7.5,
+   "usable": 129
   }
  },
  "nights": {
@@ -2897,7 +2935,7 @@
     ]
    },
    "spotter_hold": {
-    "n": 5,
+    "n": 8,
     "players": [
      [
       "3908845",
@@ -2918,6 +2956,18 @@
      [
       "4278073",
       "reb"
+     ],
+     [
+      "4845367",
+      "m3"
+     ],
+     [
+      "4065648",
+      "m3"
+     ],
+     [
+      "4592479",
+      "m3"
      ]
     ]
    },
@@ -11126,6 +11176,86 @@
      "ticker": "KXNBAREB-26NOV30OKCBKN-OKCSGILGEOUSALEXANDER2-4",
      "unit": "rebounds",
      "why": "shots up on last season"
+    },
+    {
+     "bid": 0.42,
+     "edge": 0.0994,
+     "entered": "2026-11-30T23:40:19.475378+00:00",
+     "game": "SA @ MIL",
+     "game_id": "401910066",
+     "id": "spotter_hold:KXNBA3PT-26NOV30SASMIL-SASSCASTLE5-3",
+     "lead_min": 79.7,
+     "night": "2026-11-30",
+     "outs": [
+      "Victor Wembanyama",
+      "Dylan Harper"
+     ],
+     "p": 0.5294,
+     "pid": "4845367",
+     "player": "Stephon Castle",
+     "price": 0.43,
+     "rule": "spotter_hold",
+     "rung": 3,
+     "start": "2026-12-01T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "SA",
+     "ticker": "KXNBA3PT-26NOV30SASMIL-SASSCASTLE5-3",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.39,
+     "edge": 0.0983,
+     "entered": "2026-11-30T23:40:19.475378+00:00",
+     "game": "BOS @ DAL",
+     "game_id": "401910065",
+     "id": "spotter_hold:KXNBA3PT-26NOV30BOSDAL-BOSJTATUM0-4",
+     "lead_min": 79.7,
+     "night": "2026-11-30",
+     "outs": [
+      "Paul George"
+     ],
+     "p": 0.4983,
+     "pid": "4065648",
+     "player": "Jayson Tatum",
+     "price": 0.4,
+     "rule": "spotter_hold",
+     "rung": 4,
+     "start": "2026-12-01T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "BOS",
+     "ticker": "KXNBA3PT-26NOV30BOSDAL-BOSJTATUM0-4",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.43,
+     "edge": 0.0876,
+     "entered": "2026-11-30T23:40:19.475378+00:00",
+     "game": "SA @ MIL",
+     "game_id": "401910066",
+     "id": "spotter_hold:KXNBA3PT-26NOV30SASMIL-SASJCHAMPAGNIE30-4",
+     "lead_min": 79.7,
+     "night": "2026-11-30",
+     "outs": [
+      "Victor Wembanyama",
+      "Dylan Harper"
+     ],
+     "p": 0.5276,
+     "pid": "4592479",
+     "player": "Julian Champagnie",
+     "price": 0.44,
+     "rule": "spotter_hold",
+     "rung": 4,
+     "start": "2026-12-01T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "SA",
+     "ticker": "KXNBA3PT-26NOV30SASMIL-SASJCHAMPAGNIE30-4",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
     }
    ]
   },
@@ -13830,6 +13960,86 @@
      "team": "BKN",
      "ticker": "KXNBAAST-26NOV30OKCBKN-BKNDSHARPE20-4",
      "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.4,
+     "entered": "2026-11-30T23:40:19.475378+00:00",
+     "game": "SA @ MIL",
+     "game_id": "401910066",
+     "id": "spotter_hold_blind:KXNBA3PT-26NOV30SASMIL-SASDFOX4-2",
+     "lead_min": 79.7,
+     "matches": "spotter_hold:KXNBA3PT-26NOV30SASMIL-SASSCASTLE5-3",
+     "night": "2026-11-30",
+     "outs": [
+      "Victor Wembanyama",
+      "Dylan Harper"
+     ],
+     "p": null,
+     "pid": "4066259",
+     "player": "De'Aaron Fox",
+     "price": 0.41,
+     "rule": "spotter_hold_blind",
+     "rung": 2,
+     "start": "2026-12-01T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "SA",
+     "ticker": "KXNBA3PT-26NOV30SASMIL-SASDFOX4-2",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.41,
+     "entered": "2026-11-30T23:40:19.475378+00:00",
+     "game": "BOS @ DAL",
+     "game_id": "401910065",
+     "id": "spotter_hold_blind:KXNBA3PT-26NOV30BOSDAL-BOSDWHITE9-3",
+     "lead_min": 79.7,
+     "matches": "spotter_hold:KXNBA3PT-26NOV30BOSDAL-BOSJTATUM0-4",
+     "night": "2026-11-30",
+     "outs": [
+      "Paul George"
+     ],
+     "p": null,
+     "pid": "3078576",
+     "player": "Derrick White",
+     "price": 0.42,
+     "rule": "spotter_hold_blind",
+     "rung": 3,
+     "start": "2026-12-01T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "BOS",
+     "ticker": "KXNBA3PT-26NOV30BOSDAL-BOSDWHITE9-3",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.4,
+     "entered": "2026-11-30T23:40:19.475378+00:00",
+     "game": "SA @ MIL",
+     "game_id": "401910066",
+     "id": "spotter_hold_blind:KXNBAPTS-26NOV30SASMIL-SASSCASTLE5-25",
+     "lead_min": 79.7,
+     "matches": "spotter_hold:KXNBA3PT-26NOV30SASMIL-SASJCHAMPAGNIE30-4",
+     "night": "2026-11-30",
+     "outs": [
+      "Victor Wembanyama",
+      "Dylan Harper"
+     ],
+     "p": null,
+     "pid": "4845367",
+     "player": "Stephon Castle",
+     "price": 0.41,
+     "rule": "spotter_hold_blind",
+     "rung": 25,
+     "start": "2026-12-01T01:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "SA",
+     "ticker": "KXNBAPTS-26NOV30SASMIL-SASSCASTLE5-25",
+     "unit": "points",
      "why": "drawn at random from this game's rungs at about the pick's price"
     }
    ]
@@ -19871,12 +20081,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-29T02:00:28.605744+00:00",
-   "box": 1,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-11-29T02:30:28.826902+00:00",
    "box": 0,
    "due": 0,
@@ -20175,6 +20379,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-11-30T23:40:19.475378+00:00",
+   "box": 0,
+   "due": 2,
+   "new": 6
   }
  ],
  "schedule": [
