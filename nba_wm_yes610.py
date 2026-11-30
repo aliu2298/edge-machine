@@ -88,17 +88,15 @@ def index_html(state=None, v3p=None):
     state = state if state is not None else load()
     v3p = v3p if v3p is not None else V4.load(None, V4.RULE_V3)
     rs, cs, a, c = summary(state, v3p)
-    same = "the lane's nights"
     body = (f'<tr data-lane="{LANE}"><td><b>{NAME}</b></td><td><a href="./nba.html#wm-yes-610-row">NBA</a></td>'
             f'<td class="num">{a["won"]}/{a["n"]}</td><td class="num">{_pct(a["roi"])}</td><td>{span(rs)}</td>'
-            f'<td>{stage(a["n"])} · read at {READ_N}, judge at {JUDGE_N}</td></tr>'
-            f'<tr data-lane="{LANE}_control"><td><b>{CONTROL_NAME}</b></td><td><a href="./nba.html#wm-yes-610-row">NBA</a></td>'
-            f'<td class="num">{c["won"]}/{c["n"]}</td><td class="num">{_pct(c["roi"])}</td><td>{span(cs) if cs else same}</td>'
-            f'<td>control · pooled</td></tr>')
+            f'<td class="num">{c["won"]}/{c["n"]} · {_pct(c["roi"])}</td>'
+            f'<td>{stage(a["n"])} · read at {READ_N}, judge at {JUDGE_N}</td></tr>')
+    # The control sits inside the lane's row (2026-11-29, Olu: a control is never its own row).
     return ('<section id="wm-yes-610-index"><h2>NBA margin YES 6-10</h2><p class="shell-kicker">The Nov 3 YES split on the 6-10 bucket only, '
             f'fresh from {SINCE} · its control is the full Nov 3 rule (1-5 + 6-10, pooled) on the same nights · paper · not in Production</p>'
             '<div class="tbl"><table class="shadow-index"><tr><th>Lane</th><th>Page</th><th class="num">Won/entries</th><th class="num">Return after fees</th>'
-            '<th>Span</th><th>Status</th></tr>' + body + '</table></div></section>')
+            '<th>Span</th><th class="num">Control: 1-5 + 6-10 pooled, same nights</th><th>Status</th></tr>' + body + '</table></div></section>')
 
 
 def main(argv=None):

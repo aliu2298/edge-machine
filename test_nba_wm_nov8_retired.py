@@ -41,6 +41,13 @@ for anchor, name in (("wm-yes", "NBA margin YES · Nov 8 rules"), ("wm-no", "NBA
 check("the YES live record is labelled won–flat–lost (22 flat exits within 2%)", "YES 147–22–192 (won–flat–lost) +3.4%" in P.RETIRE_REASON, True)
 check("the dated reason shows on both", ret.count("Retired 2026-11-29: the in-game price spike") >= 2 and P.RETIRE_REASON.startswith("Retired 2026-11-29: "), True)
 check("the lanes that read other replays keep running", all(f'id="{a}"' in rules for a in ("wm-yes-610-row", "wm-no85-1h-row")), True)
+tiles = h[h.find('class="tiles sp-tiles"'):h.find('class="tiles sp-tiles"') + 1500]
+check("with no NBA lane live, the live and since-Production tiles are labelled as the retired win margin history",
+      ("earlier live record · win margin Nov 2–28 (retired) · W–F–L" in tiles, "since Production · win margin Nov 2–28 (retired)" in tiles), (True, True))
+import nba_qlines_build as QB
+check("the 2H over control takes the live tile only once the stages file holds it at production",
+      (QB.prod_pair("2H", "over", "v1", {"pairs": {}}), QB.prod_pair("2H", "over", "v1", {"pairs": {"qlines_2H_over_blind|nba_qlines": {"stage": "production"}}}),
+       QB.prod_note("2H", "over", "v1", {"pairs": {}})), (None, "qlines_2H_over_blind|nba_qlines", "chosen for Production, not live yet"))
 check("no name in the copy", bool(re.search(r"\bOlu\b", re.sub(r"<!--.*?-->", "", h))), False)
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
