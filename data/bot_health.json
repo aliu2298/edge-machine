@@ -6,8 +6,8 @@
   "rule": "LOW under the threshold set on the server"
  },
  "engine": {
-  "beat_age_s": 7,
-  "cycle": 11,
+  "beat_age_s": 577,
+  "cycle": 16,
   "last_error": null,
   "mode": "LIVE",
   "service_active": true,
@@ -22,17 +22,17 @@
  "feeds": {
   "production": {
    "actionable": 1,
-   "age_min": 11,
+   "age_min": 19,
    "leads": 21,
    "problems": 0,
    "status": "HTTP 200"
   },
   "production_challenger": {
    "actionable": 0,
-   "age_min": 7,
+   "age_min": 21,
    "leads": 47,
    "problems": 0,
-   "status": "HTTP 200"
+   "status": "HTTP 304 (cached)"
   },
   "production_econ": {
    "actionable": 0,
@@ -43,10 +43,10 @@
   },
   "production_gas_week": {
    "actionable": 0,
-   "age_min": 7,
+   "age_min": 21,
    "leads": 0,
    "problems": 0,
-   "status": "HTTP 200"
+   "status": "HTTP 304 (cached)"
   },
   "production_nba_value": {
    "actionable": 0,
@@ -81,10 +81,10 @@
   "today": "down",
   "yesterday": "up"
  },
- "published_at": "2026-11-30T06:23:01+00:00",
+ "published_at": "2026-11-30T07:23:02+00:00",
  "schema": 1,
  "server": {
-  "backup_age_h": 4.1,
+  "backup_age_h": 0.9,
   "disk_pct": 36,
   "jobs": {
    "bot-backup": {
@@ -100,6 +100,6 @@
     "timer": "active"
    }
   },
-  "mem_free_mb": 545
+  "mem_free_mb": 544
  }
 }
