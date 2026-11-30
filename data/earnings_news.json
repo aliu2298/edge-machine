@@ -1,32 +1,6 @@
 {
  "calendar": [
   {
-   "date": "2026-11-19",
-   "eps_forecast": "$1.56",
-   "fiscal_q": "Sep/2026",
-   "kpi": [],
-   "mentions": [],
-   "n_ests": "2",
-   "name": "Alibaba Group Holding Limited",
-   "perp": "KXBABAPERP",
-   "sym": "BABA",
-   "time": "pre-market"
-  },
-  {
-   "date": "2026-11-19",
-   "eps_forecast": "$0.64",
-   "fiscal_q": "Oct/2026",
-   "kpi": [],
-   "mentions": [
-    "KXEARNINGSMENTIONWMT-26NOV19"
-   ],
-   "n_ests": "13",
-   "name": "Walmart Inc.",
-   "perp": "KXWMTPERP",
-   "sym": "WMT",
-   "time": "pre-market"
-  },
-  {
    "date": "2026-11-24",
    "eps_forecast": "$3.89",
    "fiscal_q": "Oct/2026",
@@ -194,7 +168,7 @@
    "time": "after-hours"
   }
  ],
- "calendar_at": "2026-11-30T04:00:34Z",
+ "calendar_at": "2026-11-30T05:00:30Z",
  "kpi_reads": [
   {
    "at": "2026-11-07T03:49:31Z",
@@ -7677,9 +7651,19 @@
     "width": 737179.487179488
    },
    "sym": "COST"
+  },
+  {
+   "at": "2026-11-30T05:01:22Z",
+   "event": "KXCOST-26DECCARDS",
+   "read": {
+    "median": 151400000.0,
+    "rungs": 10,
+    "width": 737179.487179488
+   },
+   "sym": "COST"
   }
  ],
- "last_run": "2026-11-30T04:01:30Z",
+ "last_run": "2026-11-30T05:01:25Z",
  "predictions": [
   {
    "call": {
