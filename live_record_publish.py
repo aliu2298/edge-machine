@@ -44,7 +44,7 @@ REASONS = (
     (r"exchange rejected|shard", "exchange rejected"),
     (r"halted|not listed", "market not open"),
 )
-FIELDS = {"id", "ko", "side", "st", "w", "r"}
+FIELDS = {"id", "ko", "side", "st", "w", "r", "at"}      # at = the day the order was placed (optional; the page's "last bet" reads it)
 # An own-state lane row also carries the legs it sold ("", "2x", "3x", "2x+3x", "sold"), the same entry held to settlement (YES split only)
 # and where its sells come from: "fills" (the sell fills the follower logged) or "reconstructed" (data/live_reconstructed.json).
 LANE_FIELDS = FIELDS | {"legs", "hold_r", "src", "g"}      # g = the same trade's return before any fee
@@ -155,6 +155,8 @@ def order_row(key, o, res, kres=None, fills=None):
         qty, px, fee = booked
     state = o.get("order_state")
     base = dict(id=lead.get("sandbox_quote") or "", ko=str(lead.get("kickoff") or "")[:16], side=str(o.get("side") or "").lower() or None)
+    if str(o.get("claimed_at") or "")[:10]:
+        base["at"] = str(o["claimed_at"])[:10]
     if o.get("state") == "unfilled" or state in ("ORDER_STATE_CANCELED", "ORDER_STATE_EXPIRED") and not qty:
         return dict(base, st="unfilled", w=None, r=None), None
     if not qty or not px or state is None:

@@ -1627,7 +1627,7 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
                     if no_orders:
                         no_order_rows.append((name(key), PL.no_orders_reason(key, live_data["refused"], len(mine))))
             early = early_state(pair, live["n"])
-            overview_pairs[key] = dict(name=name(key), market=sport_of(key), paper=whole, clv=(clv if whole.get("clv") is not None else None),
+            overview_pairs[key] = dict(name=name(key), since=entered_at(pair_orig), market=sport_of(key), paper=whole, clv=(clv if whole.get("clv") is not None else None),
                                        rule=(S.SOURCES.get(source) or {}).get("note"), note=_overview_note(key, raised_at, v3_since, v4_since, older_keys))
             live_gap_rows.append((name(key), key, paper_since["n"], paper_since["roi_fee"] if paper_since["n"] else None, live_data))
             if raised_at:

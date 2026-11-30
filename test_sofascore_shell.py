@@ -222,7 +222,7 @@ def _check_chrome(html, why, placeholders=True):
     ok(">Live <span class=\"count\">" in html and ">Settled <span class=\"count\">" in html
        and ">Upcoming <span class=\"count\">" in html,
        f"{why} counts each Running filter")
-    eq(html.count('</span><span class="sr-only"> paper bets</span></button>'), 3,
+    eq(html.count('</span><span class="sr-only"> paper bets</span></button>') + html.count('</span><span class="sr-only"> paper bet</span></button>'), 3,
        f"{why} each filter count is read as paper bets")
     ok('class="bet-chip"' not in html and "No open or recent paper bets yet." not in html
        and 'id="bets-roll-title"' not in html,

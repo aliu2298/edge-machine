@@ -109,5 +109,18 @@ check("while a standard pair with an unplaceable recent bet is still flagged",
       _P.pair_health("x|soccer_o05", [dict(logged="2026-11-27T10:00:00+00:00", sport="soccer_o05")], 0, {"x|soccer_o05": {}},
                      now=_dt.datetime(2026, 11, 28, tzinfo=_dt.timezone.utc))[0], "bad")
 
+print("\nthe 2026-11-29 page fixes")
+_today = "2026-11-30"
+_rows = [dict(ko="2026-11-20T15:00", at="2026-11-20"), dict(ko="2026-12-01T19:30", at="2026-11-30", st="open")]
+check("'last bet' is the day the order was placed, not a future kickoff", PO._span(_rows, today=_today)[1], "2026-11-30")
+check("a row with no placed day and a future kickoff is never a 'last bet'", PO._span([dict(ko="2026-12-01T19:30")], today=_today)[1], None)
+check("a past kickoff still counts when no placed day is recorded", PO._span([dict(ko="2026-11-20T15:00")], today=_today)[1], "2026-11-20T15:00")
+check("the first kickoff is unchanged", PO._span(_rows, today=_today)[0], "2026-11-20T15:00")
+check("a lane with no live bet yet is dated by the day it entered Production",
+      PO.dated_name(dict(name="Team scores 2+ form rule", since=None, listed="2026-11-14T06:00:00+00:00")), "Team scores 2+ form rule · from Nov 14")
+check("a lane with live bets is dated by its first bet", PO.dated_name(dict(name="X", since="2026-11-21T12:00", listed="2026-11-14T06:00:00+00:00")), "X · from Nov 21")
+import sandbox_sources as _S
+check("the crypto No 70-80 rule says it moved to Production", "moved to Production 2026-10-20" in _S.SOURCES["crypto_fav_band_below"]["note"].split(". ")[0], True)
+
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)

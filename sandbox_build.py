@@ -2479,6 +2479,41 @@ TRADING_LEDE = ("Paper lanes: earnings and news calls on Kalshi Invest stocks, a
                 "Below them, the Kalshi Invest gap log (observation only). Paper only. Retired lanes and their records are at the bottom.")
 
 
+def trading_totals(now=None):
+    """What the Trading page's own tiles say (2026-11-29): rules running, settled entries, open now and the newest read of any running lane.
+    The Home card reads this instead of the stock-rule ledger the page keeps under Retired. Each lane is read the way the page reads it;
+    a lane that cannot be read counts nothing. -> dict(rules, settled, open, last_run)."""
+    now_dt = now or datetime.now(timezone.utc)
+    if now_dt.tzinfo is None:
+        now_dt = now_dt.replace(tzinfo=timezone.utc)
+    run_rules, run_settled = _running_counts()
+    try:
+        import momentum_rot_build
+        mom_rules, mom_closed = momentum_rot_build.counts()
+        if momentum_rot_build.started(now_dt):
+            run_rules, run_settled = run_rules + mom_rules, run_settled + mom_closed
+    except Exception:                                           # noqa: BLE001
+        pass
+    inv_rules = inv_settled = inv_open = en_rules = en_settled = en_open = 0
+    last = []
+    try:
+        import invest_build
+        import invest as I
+        _h, inv_rules, inv_settled, inv_open = invest_build.section_and_counts()
+        last.append(I.load().get("last_run"))
+    except Exception:                                           # noqa: BLE001
+        pass
+    try:
+        import earnings_news as E
+        import earnings_news_build
+        _h, en_rules, en_settled, en_open = earnings_news_build.section_and_counts()
+        last.append(E.load().get("last_run"))
+    except Exception:                                           # noqa: BLE001
+        pass
+    return dict(rules=run_rules + inv_rules + en_rules, settled=run_settled + inv_settled + en_settled,
+                open=inv_open + en_open, last_run=max([x for x in last if x] or [None], default=None))
+
+
 def trading_page(now=None):
     """public_site/trading.html — the paper trading lanes, on their own page.
 
