@@ -627,7 +627,7 @@ def spec(rows_, details):
         rule_name=lambda r: r.get("label") or r["name"], market=lambda d, r: r.get("market") or "",
         definition=lambda d, r: r.get("detail_html") or (figures_line(r) + details.get(r["name"], "")), recent=None,
         record_head="Record", compact=True, grid="index", group_sandbox=True,
-        extra_cols=(("market", "Stage", stage_cell), ("roi", "v control", NI.control_cell), ("roi", "Settled · read", read_cell)))
+        extra_cols=(("market", "Stage", stage_cell), ("roi", "Control", NI.control_cell), ("roi", "Settled · read", read_cell)))
 
 
 def rules_section(chaos=None, nofade=None, v3=None, live=None, now=None, v4=None, v4p=None, v3p=None, v5y=None, moved_out=None):

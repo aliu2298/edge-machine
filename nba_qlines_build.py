@@ -44,7 +44,7 @@ BF_TAG = f" · incl. {day(Q.BACKFILL_DAY)} backfill"        # follows the name o
 
 # Each rule is named by the day its rules started (2026-11-29, Olu via the coordinator: dated names, not version numbers).
 KINDS = (("v1", f"{day(Q.REGISTERED)} rules"), ("cushion", f"{day(V2_RULES_DAY)} cushion rules"), ("value", f"{day(V2_RULES_DAY)} value rules"),
-         ("control", "control"))
+         ("control", "every game (control)"))
 EARLY = 10                                     # rules with fewer settled live entries sit below the "Too early" divider
 
 
@@ -81,14 +81,40 @@ def has_backfill(picks):
     return any(p.get("backfilled") for p in picks)
 
 
-def live_stats(picks):
-    """Won, lost, ROI after fees (sum profit / sum price + fee in), settled, open, first live night and nights, over the live entries only."""
-    lp = live(picks)
+def live_stats(picks, backfill=False):
+    """Won, lost, ROI after fees (sum profit / sum price + fee in), settled, open, first live night and nights, over the live entries only
+    (with `backfill`, the backfilled first slate too)."""
+    lp = list(picks) if backfill else live(picks)
     done = [p for p in lp if p.get("profit") is not None]
     cost = sum(p["price"] + (p["fee_in"] if p.get("fee_in") is not None else Q.fee(p["price"])) for p in done)
     nights = sorted({p["night"] for p in lp})
     return dict(won=sum(1 for p in done if p["profit"] > 0), n=len(done), open=sum(1 for p in lp if p.get("status") == "open"),
                 roi=(sum(p["profit"] for p in done) / cost) if cost else None, since=nights[0] if nights else None, nights=len(nights), entries=len(lp))
+
+
+# 2026-11-29 (Olu via the coordinator): a rule and its control are ONE row. The control is the same section and direction bet in every game,
+# read in the same window with the same spread gate, counted from the night the rule started (the Nov 25 rules from Nov 25), so the two
+# records cover the same nights. No control is ever its own row.
+RULE_START = {"v1": Q.REGISTERED, "cushion": V2_RULES_DAY, "value": V2_RULES_DAY}
+# A control whose every-game record is in Production (2026-11-29, Olu): the 2H over line in every game. The 90% filter stays Sandbox paper.
+PROD_CONTROL = {("2H", "over", "v1"): "NBA 2H over 100.5 · every game · Nov 23 rules"}
+FILTER_LABEL, CONTROL_LABEL = f"with {Q.THRESHOLD * 100:.0f}% filter", "every game (control)"
+
+
+def control_picks(state, sec, d, kind):
+    """The control's entries on the rule's nights: the blind lane from the night the rule started."""
+    return [p for p in _picks(state, rule_id(sec, d, "control")) if p.get("night", "") >= RULE_START[kind]]
+
+
+def pair(state, sec, d, kind):
+    """The rule and its control side by side: {live, all} x {rule, control}; `all` includes the backfilled first slate."""
+    rp, cp = _picks(state, rule_id(sec, d, kind)), control_picks(state, sec, d, kind)
+    return dict(rule=live_stats(rp), control=live_stats(cp), rule_all=live_stats(rp, True), control_all=live_stats(cp, True),
+                backfill=has_backfill(rp) or has_backfill(cp))
+
+
+def wl(s):
+    return f"{s['won']}–{s['n'] - s['won']}"
 
 
 def ranked(items):
@@ -97,43 +123,49 @@ def ranked(items):
     return (sorted([it for it in items if it["s"]["n"] >= EARLY], key=key), sorted([it for it in items if it["s"]["n"] < EARLY], key=key))
 
 
-def live_items(state, controls=False):
-    """One item per rule with at least one live entry: the controls (qlines_*_blind) or the team-selected picks (v1, v2 cushion, v2 value)."""
-    kinds = ("control",) if controls else ("v1", "cushion", "value")
+def live_items(state):
+    """One item per rule with at least one live entry, its control beside it (pair()); ranked on the rule's own live record."""
     out = []
     for sec in Q.SECTIONS:
         for d in Q.DIRS:
-            for kind in kinds:
-                rid = rule_id(sec, d, kind)
-                st = live_stats(_picks(state, rid))
-                if st["entries"]:
-                    out.append(dict(rule=rid, name=line_name(state, sec, d, kind), s=st))
+            for kind in ("v1", "cushion", "value"):
+                pr = pair(state, sec, d, kind)
+                if pr["rule"]["entries"]:
+                    out.append(dict(rule=rule_id(sec, d, kind), name=line_name(state, sec, d, kind), s=pr["rule"], c=pr["control"],
+                                    prod=PROD_CONTROL.get((sec, d, kind))))
     return out
 
 
-def live_table(state, controls=False):
-    """The ranked live table, re-ranked on every build. No amounts: record, ROI after fees, settled, open, since."""
-    read, early = ranked(live_items(state, controls))
-    cols = 6
-    row = lambda it: (f'<tr data-rule="{esc(it["rule"])}"><td><b>{esc(it["name"])}</b></td><td class="num">{it["s"]["won"]}–{it["s"]["n"] - it["s"]["won"]}</td>'   # noqa: E731
-                      f'<td class="num">{_pct(it["s"]["roi"], True)}</td><td class="num">{it["s"]["n"]}</td><td class="num">{it["s"]["open"]}</td>'
+def live_table(state):
+    """The ranked live table, re-ranked on every build: one row per rule, its control beside it. No amounts: record, ROI after fees, settled."""
+    read, early = ranked(live_items(state))
+    cols = 9
+    row = lambda it: (f'<tr data-rule="{esc(it["rule"])}"><td><b>{esc(it["name"])}</b>'   # noqa: E731
+                      + (f'<br><span class="sm mut">every game (control) is in Production as {esc(it["prod"])}</span>' if it.get("prod") else "")
+                      + f'</td><td class="num">{wl(it["s"])}</td>'
+                      f'<td class="num">{_pct(it["s"]["roi"], True)}</td><td class="num">{it["s"]["n"]}</td>'
+                      f'<td class="num">{wl(it["c"])}</td><td class="num">{_pct(it["c"]["roi"], True)}</td><td class="num">{it["c"]["n"]}</td>'
+                      f'<td class="num">{it["s"]["open"]}</td>'
                       f'<td>{esc(it["s"]["since"] or "—")} · {it["s"]["nights"]} night{"" if it["s"]["nights"] == 1 else "s"}</td></tr>')
     body = "".join(row(it) for it in read)
     if early:
         body += f'<tr class="divider"><td colspan="{cols}" class="mut"><b>Too early (under {EARLY} settled)</b></td></tr>' + "".join(row(it) for it in early)
     if not body:
         body = f'<tr><td colspan="{cols}" class="mut">No live entry yet.</td></tr>'
-    title, ident = ("Controls (every game's line)", "qlines-live-controls") if controls else ("Club 90 picks", "qlines-live-picks")
-    return (f'<h3 class="sm" id="{ident}">{title}</h3><div class="tbl"><table class="qline-live"><tr><th>Line</th><th class="num">Record W–L</th>'
-            '<th class="num">ROI after fees</th><th class="num">Settled</th><th class="num">Open</th><th>Since</th></tr>' + body + '</table></div>')
+    f, c = FILTER_LABEL.capitalize(), CONTROL_LABEL.capitalize()
+    return (f'<h3 class="sm" id="qlines-live-picks">Club 90 rules, each beside its control</h3><div class="tbl"><table class="qline-live"><tr><th>Line</th>'
+            f'<th class="num">{f} · W–L</th><th class="num">{f} · ROI after fees</th><th class="num">{f} · settled</th>'
+            f'<th class="num">{c} · W–L</th><th class="num">{c} · ROI after fees</th><th class="num">{c} · settled</th>'
+            '<th class="num">Open</th><th>Since</th></tr>' + body + '</table></div>')
 
 
 def live_tables(state):
     """The top of the Club 90 section (2026-11-28): live paper entries only, from each rule's first live night, ranked best ROI first."""
     every = [p for v in (state.get("rules") or {}).values() for p in v.get("picks") or []]
     left = f" (the backfilled first slate, {esc(Q.BACKFILL_DAY)}, is left out)" if has_backfill(every) else ""
-    return (f'<div id="qlines-live"><p class="sm mut">Live paper entries only{left} · ranked by ROI after fees on every build · '
-            f'under {EARLY} settled sits below the divider</p>{live_table(state)}{live_table(state, True)}</div>')
+    return (f'<div id="qlines-live"><p class="sm mut">Live paper entries only{left} · ranked by the rule\'s own ROI after fees on every build · '
+            f'each rule sits beside its control (the same line in every game, same window and spread gate, from the night the rule started) · '
+            f'under {EARLY} settled sits below the divider</p>{live_table(state)}</div>')
 
 
 def _picks(state, ln):

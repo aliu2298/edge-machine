@@ -27,7 +27,7 @@ def read_text(n, per=30):
 
 
 def stage_text(kind):
-    return "Sandbox · control" if kind == "control" else "Sandbox · paper"
+    return "Sandbox · paper"
 
 
 def lane_ids(sec, d):
@@ -35,45 +35,69 @@ def lane_ids(sec, d):
 
 
 def rows(state):
-    """One row per section, direction and rule (the Nov 23, Nov 25 cushion and Nov 25 value rules) and the control: 48 in all."""
+    """One row per section, direction and rule (the Nov 23, Nov 25 cushion and Nov 25 value rules): 36 in all. Each row is the rule WITH its
+    control (2026-11-29, Olu: a control on its own row read as a lane): the record and rank are the rule's live entries with the 90% filter;
+    the control (the same line in every game, same window and gate, from the night the rule started) sits in the control cell and the details;
+    the read cell keeps both the live record and the one with the backfilled first slate."""
     out = []
     for sec in Q.SECTIONS:
         for d in Q.DIRS:
             ids = lane_ids(sec, d)
-            ctl = P.stats(B._picks(state, ids["control"]), Q.cost)
-            for kind, label in VKIND:
-                picks = B._picks(state, ids[kind])
-                s = P.stats(picks, Q.cost)
+            for kind, _label in VKIND:
+                if kind == "control":
+                    continue
+                pr = B.pair(state, sec, d, kind)
+                s, c = pr["rule"], pr["control"]
                 line = Q.LINES[sec][d]
-                a = dict(n=s["n"], won=s["won"], n_price=0, roi_fee=s["ret"], expected=None, unit="bet")
-                name = ids[kind]
-                # The whole record, backfill included: the name says so and the read states its span (2026-11-29), so it never shares a name
-                # with the live-only row of the same rule in the Club 90 tables.
-                title = B.line_name(state, sec, d, kind, pooled=True)
-                sp = B.span(picks)
-                inc = f" · {sp}" if sp and B.has_backfill(picks) else ""
+                a = dict(n=s["n"], won=s["won"], n_price=0, roi_fee=s["roi"], expected=None, unit="bet")
+                title = B.line_name(state, sec, d, kind)
+                read = f'{read_text(s["n"])} · live {B.wl(s)}'
+                if pr["backfill"]:
+                    read += f' · incl. {B.day(Q.BACKFILL_DAY)} backfill {B.wl(pr["rule_all"])}'
                 out.append(dict(
-                    name=name, sport="nba_qlines", meta=dict(label=title, kind="Rule"), a=a, prod=False, open=s["open"], since=Q.REGISTERED,
-                    v=verdict(s["n"], s["ret"]), label=title, market=f"{Q.NAMES[sec].capitalize()} total {d} {line:g}",
-                    stage_text=stage_text(kind), control=None if kind == "control" else ctl, read=read_text(s["n"]) + inc,
-                    detail_html=detail(state, sec, d, kind, picks)))
+                    name=ids[kind], sport="nba_qlines", meta=dict(label=title, kind="Rule"), a=a, prod=False, open=s["open"], since=B.RULE_START[kind],
+                    v=verdict(s["n"], s["roi"]), label=title, market=f"{Q.NAMES[sec].capitalize()} total {d} {line:g}",
+                    stage_text=stage_text(kind), read=read,
+                    control=dict(n=c["n"], won=c["won"], ret=c["roi"], label="every game · in Production" if B.PROD_CONTROL.get((sec, d, kind)) else "every game"),
+                    detail_html=detail(state, sec, d, kind, pr)))
     return out
 
 
-def detail(state, sec, d, kind, picks):
+def side_by_side(pr):
+    """The rule and its control as two rows: live, and (when the first slate was backfilled) with the backfill too."""
+    cols = [("Live", "rule", "control")] + ([(f"Incl. {B.day(Q.BACKFILL_DAY)} backfill", "rule_all", "control_all")] if pr["backfill"] else [])
+    head = "".join(f'<th class="num">{t} · W–L</th><th class="num">{t} · ROI after fees</th><th class="num">{t} · settled</th>' for t, _r, _c in cols)
+    row = lambda label, k: (f'<tr><td><b>{label}</b></td>' + "".join(   # noqa: E731
+        f'<td class="num">{B.wl(pr[x])}</td><td class="num">{B._pct(pr[x]["roi"], True)}</td><td class="num">{pr[x]["n"]}</td>'
+        for x in (c[k] for c in cols)) + "</tr>")
+    return (f'<div class="tbl"><table class="qline-pair"><tr><th>Record</th>{head}</tr>'
+            f'{row(B.FILTER_LABEL.capitalize(), 1)}{row(B.CONTROL_LABEL.capitalize(), 2)}</table></div>')
+
+
+def detail(state, sec, d, kind, pr):
     line = Q.LINES[sec][d]
     what = {"v1": f"Bets the {d} {line:g} line when a team clears it at {Q.THRESHOLD * 100:.0f}% or better over {Q.MIN_GAMES}+ games before tonight; the nearest rung 1 to 3 points harder if it is not listed.",
             "cushion": f"Same gate as the {B.day(Q.REGISTERED)} rules; bets the hardest listed rung the team still clears at {Q.THRESHOLD * 100:.0f}% over {Q.V2_MIN_GAMES}+ games.",
-            "value": f"Same gate as the {B.day(Q.REGISTERED)} rules; bets the rung with the biggest hit rate minus cost, {Q.V2_VALUE_MIN * 100:.0f} points or more.",
-            "control": f"The {d} {line:g} line in every game that night, qualifying or not, read at the same moment as the lane."}[kind]
+            "value": f"Same gate as the {B.day(Q.REGISTERED)} rules; bets the rung with the biggest hit rate minus cost, {Q.V2_VALUE_MIN * 100:.0f} points or more."}[kind]
+    ctl = (f"Its control: the {d} {line:g} line in every game, qualifying or not, read at the same moment with the same spread gate, "
+           f"from {B.day(B.RULE_START[kind])}.")
+    prod = B.PROD_CONTROL.get((sec, d, kind))
+    if prod:
+        ctl += f" The every-game record is the one in Production, as {prod}; the {Q.THRESHOLD * 100:.0f}% filter stays Sandbox paper."
+    picks = B._picks(state, B.rule_id(sec, d, kind))
     rows_ = [dict(p, line=p.get("line", line)) for p in picks]
-    bets = P.bets_block(rows_, lambda p: B.game_name(p["game"]), lambda p: f"{B.version_of(p) if kind != 'control' else 'control'} · {p['section']} {p['direction']} {p['rung']:g}",
+    bets = P.bets_block(rows_, lambda p: B.game_name(p["game"]), lambda p: f"{B.version_of(p)} · {p['section']} {p['direction']} {p['rung']:g}",
                         lambda p: p.get("ret"), limit=20)
-    return (f'<p class="sm">{what} Paper only; the ask is read 15 to 40 minutes before the tip, spread 5c or less, held to settlement. Read at {Q.REVIEW_AT[0]} settled, then {Q.REVIEW_AT[1]}.</p>{bets}')
+    cp = [dict(p, line=p.get("line", line)) for p in B.control_picks(state, sec, d, kind)]
+    cbets = P.bets_block(cp, lambda p: B.game_name(p["game"]), lambda p: f"every game · {p['section']} {p['direction']} {p['rung']:g}", lambda p: p.get("ret"), limit=20)
+    return (f'<p class="sm">{what} {ctl} Paper only; the ask is read 15 to 40 minutes before the tip, spread 5c or less, held to settlement. '
+            f'Read at {Q.REVIEW_AT[0]} settled, then {Q.REVIEW_AT[1]}.</p>{side_by_side(pr)}{bets}'
+            f'<details class="section-disclosure"><summary><b>Control bets</b><span>{B.CONTROL_LABEL}, newest first</span></summary>{cbets}</details>')
 
 
 def control_cell(row):
     c = row.get("control")
     if row.get("stage_text") is None or c is None:
         return "—"
-    return f'{P.wl(c)} · {P.pct(c["ret"])}'
+    lead = f'{c["label"]}: ' if c.get("label") else ""
+    return f'{lead}{P.wl(c)} · {P.pct(c["ret"])} · {c["n"]} settled'
