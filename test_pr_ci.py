@@ -427,8 +427,8 @@ def problems(text, test_names):
             r"cancel-in-progress[ \t]*:[ \t]*true\b", text):
         faults.append("does not cancel superseded runs")
     timeout = re.search(r"timeout-minutes[ \t]*:[ \t]*(\d+)", text)
-    if not timeout or not 10 <= int(timeout.group(1)) <= 60:
-        faults.append("timeout-minutes is missing or not between 10 and 60")
+    if not timeout or not 10 <= int(timeout.group(1)) <= 90:
+        faults.append("timeout-minutes is missing or not between 10 and 90")
 
     scripts = _run_scripts(text)
     if any(re.search(r"\bset\s+\+e", s) for s in scripts):

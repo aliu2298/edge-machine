@@ -11,7 +11,9 @@ import earnings_news as E
 
 SECTION_ID = "earnings-news"
 TITLE = "Earnings & news calls (paper)"
-HEAD = ("Family", "Venue", "Settled", "Win", "Avg net", "z", "Status")
+HEAD = ("Family", "Venue", "Settled", "Win", "Avg net", "z", "Every reporting stock (comparison)", "Status")
+# 2026-11-29 (Olu): a comparison line is never its own row. "Buy every reporting stock" sits inside each family it judges, beside its record.
+JUDGED = ("kpi_drift", "post_drift", "sentiment")
 
 DEFS = {
     "kpi_drift": "Kalshi's quarterly KPI ladder for the stock (for example, Home Depot customer transactions) is read "
@@ -165,9 +167,9 @@ def _family_row(key, s, preds, comp=None):
               ("v SPY Up", f'{_pct(vs["spy"]["mean"])} a call · z {_z(vs["spy"]["z"])} · n {vs["spy"]["n"]}')]
     if key == "sentiment":
         params.append(("Fade (other side)", f'{_pct(s.get("fade_avg_net"))} avg net'))
-    if comp and s.get("role") == "running" and key in ("kpi_drift", "post_drift"):
-        params.append(("v buying every reporting stock", f'{_pct(comp.get("avg_net"))} avg net on {comp.get("settled", 0)} '
-                                                         f'settled (the comparison line)'))
+    if comp and s.get("role") == "running" and key in JUDGED:
+        params.append(("Every reporting stock (comparison)", f'{comp.get("settled", 0)} settled, avg net {_pct(comp.get("avg_net"))}: '
+                                                              f'{DEFS["runup"]}'))
     if s.get("void"):
         params.append(("Void", f'{s["void"]} (report date moved)'))
     dl = '<dl class="sp-params">' + "".join(f"<dt>{esc(k)}</dt><dd>{esc(v)}</dd>" for k, v in params) + "</dl>"
@@ -183,7 +185,9 @@ def _family_row(key, s, preds, comp=None):
     else:
         status = _sig(f'judged after {E.JUDGE_AFTER[5:].replace("-", "/")} · {s["settled"]} settled · {span(preds)}', "n")
         label = NAMES[key]
-    cells = [str(s["settled"]), _pct(s["win"], sign=False), _pct(s["avg_net"]), _z(min(zs) if zs else None), status]
+    cmp_cell = (f'{comp.get("settled", 0)} settled, avg net {_pct(comp.get("avg_net"))}'
+                if comp and s.get("role") == "running" and key in JUDGED else "—")
+    cells = [str(s["settled"]), _pct(s["win"], sign=False), _pct(s["avg_net"]), _z(min(zs) if zs else None), cmp_cell, status]
     return _rule(key, label, cells, body)
 
 
@@ -250,17 +254,17 @@ def section_and_counts(state=None, now=None):
     running = [k for k in E.FAMILIES if summ[k].get("role") == "running"]
     read, early = ranked(running, summ)
     row = lambda k: _family_row(k, summ[k], [p for p in state["predictions"] if p["family"] == k], comp)    # noqa: E731
-    rows = ([row(k) for k in read] + ([divider(f"Too early (under {EARLY} settled)")] + [row(k) for k in early] if early else [])
-            + [divider("Comparison line")] + [row(k) for k in E.FAMILIES if summ[k].get("role") == "comparison"])
+    rows = [row(k) for k in read] + ([divider(f"Too early (under {EARLY} settled)")] + [row(k) for k in early] if early else [])
     caveat = (f'<details class="fold"><summary>Read this first: a headline is not an edge</summary>'
               f'<p class="sm">{esc(CAVEAT)}</p></details>')
-    judged = (f'<p class="sm en-judged">Judged after the Nov 12 – Dec 1 earnings run. The comparison line buys every '
-              f'reporting stock with no selection: the baseline the others must beat. (Changes of 2026-11-11: '
+    judged = (f'<p class="sm en-judged">Judged after the Nov 12 – Dec 1 earnings run. Each earnings family is read beside '
+              f'every reporting stock (comparison): every stock with a report coming up, bought with no selection, the baseline it '
+              f'must beat. (Changes of 2026-11-11: '
               f'{esc(E.ADDENDUM)}.)</p>')
     inner = (last_run_line(state, now) + judged + caveat
              + f'<div class="sp-rules-list" data-list="earnings-news">{_head_line()}{"".join(rows)}</div>'
              + _calendar_fold(state) + _method_fold())
-    count = f"{len(running)} running · 1 comparison line · paper · 1x"
+    count = f"{len(running)} running · paper · 1x"
     html = (f'<section id="{SECTION_ID}"><div class="sp-section-head"><h2>{esc(TITLE)}</h2>'
             f'<span class="sm mut">{esc(count)}</span></div>{inner}</section>')
     settled = sum(summ[k]["settled"] for k in running)

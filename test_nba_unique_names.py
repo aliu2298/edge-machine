@@ -29,6 +29,8 @@ def text(x):
 def named_records(h):
     """[(name, W–L)] for every row on the page that shows a name and a won–lost record: the index rows (sp-line summaries) and table rows."""
     out = []
+    # A rule's own side-by-side table (its filtered record beside its control, 2026-11-29) names sub-rows, not lanes: left out.
+    h = re.sub(r'<table class="qline-pair">.*?</table>', "", h, flags=re.S)
     for m in re.finditer(r'<summary class="sp-line[^"]*">(.*?)</summary>', h, re.S):
         name = re.search(r'<b class="sp-name"[^>]*>(.*?)</b>', m.group(1), re.S)
         rec = re.search(r'data-l="Record">\s*(\d+[–-]\d+)', m.group(1))
@@ -52,18 +54,21 @@ state = {"rules": {"qlines_1Q_under_blind": {"picks": [P("2026-11-23", "won", Tr
                    "qlines_1Q_under": {"picks": [P("2026-11-24", "won", rule="qlines_1Q_under")]}}}
 
 print("names")
-check("the rules are dated, not numbered", [l for _, l in B.KINDS], ["Nov 23 rules", "Nov 25 cushion rules", "Nov 25 value rules", "control"])
+check("the rules are dated, not numbered; the control is named for what it is", [l for _, l in B.KINDS],
+      ["Nov 23 rules", "Nov 25 cushion rules", "Nov 25 value rules", "every game (control)"])
 check("the start days are the ledger's: v1 on its registration, v2 on its pre-registration", (Q.REGISTERED, B.V2_RULES_DAY), ("2026-11-23", "2026-11-25"))
-check("the live-only name is plain; the pooled record names the backfill",
+check("a pooled record names the backfill it pools in",
       (B.line_name(state, "1Q", "under", "control"), B.line_name(state, "1Q", "under", "control", pooled=True)),
-      ("1Q under 59.5 · control", "1Q under 59.5 · control · incl. Nov 23 backfill"))
+      ("1Q under 59.5 · every game (control)", "1Q under 59.5 · every game (control) · incl. Nov 23 backfill"))
 check("a rule with no backfilled entry keeps the plain name either way",
       B.line_name(state, "1Q", "under", "v1", pooled=True), "1Q under 59.5 · Nov 23 rules")
-row = next(r for r in NI.rows(state) if r["name"] == "qlines_1Q_under_blind")
-check("the index row is the pooled record: its name says so and its read states the span",
-      (row["label"], row["a"]["n"], row["read"].endswith("· Nov 23 to Nov 24")), ("1Q under 59.5 · control · incl. Nov 23 backfill", 2, True))
-check("the live table counts the live entry only, under the plain name",
-      [(it["name"], it["s"]["n"]) for it in B.live_items(state, True)], [("1Q under 59.5 · control", 1)])
+rows_ = NI.rows(state)
+row = next(r for r in rows_ if r["name"] == "qlines_1Q_under")
+check("no control is its own Rules row (2026-11-29): it sits inside the rule's row, live and with the backfill",
+      (any(r["name"].endswith("_blind") for r in rows_), row["label"], row["a"]["n"], row["control"]["n"], row["read"]),
+      (False, "1Q under 59.5 · Nov 23 rules", 1, 1, "1 of 10 · live 1–0 · incl. Nov 23 backfill 1–0"))
+check("the live table names the rule the same way, its control beside it",
+      [(it["name"], it["s"]["n"], it["c"]["n"]) for it in B.live_items(state)], [("1Q under 59.5 · Nov 23 rules", 1, 1)])
 check("the margin rule sets are dated", (NL.WM_RULES[4], NL.WM_RULES[3], NL.WM_RULES[2], Y610.CONTROL_NAME),
       ("Nov 8 rules", "Nov 3 rules", "Nov 2 rules", "NBA margin YES · Nov 3 rules · 1-5 + 6-10 pooled (control)"))
 
