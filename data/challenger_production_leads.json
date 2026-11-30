@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-11-30T17:02:24+00:00",
+ "board_built_at": "2026-11-30T17:02:58+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -1604,11 +1604,11 @@
    "kickoff": "2026-11-30T18:00Z",
    "lane": "production",
    "last_seen": "2026-11-30",
-   "last_seen_at": "2026-11-30T17:02:24+00:00",
+   "last_seen_at": "2026-11-30T17:02:58+00:00",
    "league": "Tennis",
    "match": "Alexander Bernard v Lorenzo Claverie",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.39,
+   "price_at_log": 0.4,
    "published_at": "2026-11-30T15:02:37+00:00",
    "published_late": false,
    "published_min_before_kickoff": 177,
@@ -1618,7 +1618,7 @@
     "market": "KXATPCHALLENGERMATCH-26NOV30CLABER-BER",
     "outcome": "Alexander Bernard",
     "outcome_side": "yes",
-    "price_at_log": 0.39,
+    "price_at_log": 0.4,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30CLABER-BER",
@@ -1640,8 +1640,6 @@
    "id": "2026-11-30|Brandon Perez|Luciano Emanuel Ambrogi|Brandon Perez to win \u00b7 Challenger underdog who has won here",
    "kickoff": "2026-11-30T18:00Z",
    "lane": "production",
-   "last_seen": "2026-11-30",
-   "last_seen_at": "2026-11-30T17:02:24+00:00",
    "league": "Tennis",
    "match": "Brandon Perez v Luciano Emanuel Ambrogi",
    "pair": "challenger_won_here|tennis",
@@ -1661,7 +1659,7 @@
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30AMBPER-PER",
    "source": "challenger_won_here",
    "sport": "tennis",
-   "status": "pending"
+   "status": "miss"
   },
   "2026-11-30|Egor Agafonov|Samir Hamza Reguig|Egor Agafonov to win \u00b7 Challenger underdog who has won here": {
    "away": "Samir Hamza Reguig",
@@ -1713,7 +1711,7 @@
    "kickoff": "2026-11-30T19:10Z",
    "lane": "production",
    "last_seen": "2026-11-30",
-   "last_seen_at": "2026-11-30T17:02:24+00:00",
+   "last_seen_at": "2026-11-30T17:02:58+00:00",
    "league": "Tennis",
    "match": "Gray Voelzke v Tomas Farjat",
    "pair": "challenger_won_here|tennis",
@@ -1785,7 +1783,7 @@
    "kickoff": "2026-11-30T19:10Z",
    "lane": "production",
    "last_seen": "2026-11-30",
-   "last_seen_at": "2026-11-30T17:02:24+00:00",
+   "last_seen_at": "2026-11-30T17:02:58+00:00",
    "league": "Tennis",
    "match": "Patricio Alvarado v Jesse Flores",
    "pair": "challenger_won_here|tennis",
@@ -1860,9 +1858,9 @@
     "why": []
    },
    "sandbox_clv": null,
-   "sandbox_n": 52,
-   "sandbox_roi": -0.3266,
-   "sandbox_roi_fee": -0.3448,
+   "sandbox_n": 53,
+   "sandbox_roi": -0.3391,
+   "sandbox_roi_fee": -0.357,
    "timing": {
     "late": [],
     "timed": 33,
@@ -1874,5 +1872,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-11-30T17:02:24+00:00"
+ "updated_at": "2026-11-30T17:02:58+00:00"
 }
