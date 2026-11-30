@@ -168,7 +168,7 @@
    "time": "after-hours"
   }
  ],
- "calendar_at": "2026-11-30T20:00:33Z",
+ "calendar_at": "2026-11-30T21:00:37Z",
  "kpi_reads": [
   {
    "at": "2026-11-07T03:49:31Z",
@@ -7821,9 +7821,19 @@
     "width": 737179.487179488
    },
    "sym": "COST"
+  },
+  {
+   "at": "2026-11-30T21:01:34Z",
+   "event": "KXCOST-26DECCARDS",
+   "read": {
+    "median": 151400000.0,
+    "rungs": 10,
+    "width": 737179.487179488
+   },
+   "sym": "COST"
   }
  ],
- "last_run": "2026-11-30T20:02:07Z",
+ "last_run": "2026-11-30T21:01:40Z",
  "predictions": [
   {
    "call": {
@@ -9023,7 +9033,9 @@
   },
   {
    "call": {
-    "status": "pending"
+    "entry": 9.415,
+    "entry_ts": 1796070120,
+    "status": "open"
    },
    "crowd_up": 0.688,
    "day": "2026-11-30",
@@ -9036,12 +9048,12 @@
    "random_side": 1,
    "reason": "Kalshi traders 69% Up on 24h taker volume.",
    "side": 1,
-   "status": "pending",
+   "status": "open",
    "sym": "AMGN"
   },
   {
    "call": {
-    "status": "pending"
+    "status": "no_fill"
    },
    "crowd_up": 0.243,
    "day": "2026-11-30",
@@ -9054,12 +9066,14 @@
    "random_side": -1,
    "reason": "Kalshi traders 24% Up on 24h taker volume.",
    "side": -1,
-   "status": "pending",
+   "status": "no_fill",
    "sym": "NEM"
   },
   {
    "call": {
-    "status": "pending"
+    "entry": 14.6705,
+    "entry_ts": 1796068920,
+    "status": "open"
    },
    "crowd_up": 0.765,
    "day": "2026-11-30",
@@ -9072,7 +9086,7 @@
    "random_side": 1,
    "reason": "Kalshi traders 76% Up on 24h taker volume.",
    "side": 1,
-   "status": "pending",
+   "status": "open",
    "sym": "SPY"
   }
  ],
