@@ -799,6 +799,27 @@ def _tile(value, label):
     return f'<div class="tile"><b>{value}</b><span>{esc(label)}</span></div>'
 
 
+def _count_note():
+    """One closed fold under the tiles: what counts as in Production (pairs v own-feed lanes)."""
+    import production
+    return (f'<details class="fold cc-count-note"><summary class="sm">What counts as in Production</summary>'
+            f'<p class="sm mut">{esc(production.COUNT_NOTE)}</p></details>')
+
+
+def _tile_agrees(n):
+    """' (the tile above)' when the shared Production count is n; else say what the tile counts, so two numbers never disagree silently."""
+    import production
+    value, sub = production.count_tile(n)
+    return " (the tile above)" if value == n or sub is None else f"; the tile above counts every Production lane, {value} ({sub})"
+
+
+def _prod_tile(fallback):
+    """The 'in Production' tile: the Production page's own count (production.count_tile), the same number on every page."""
+    import production
+    value, sub = production.count_tile(fallback)
+    return _tile(value, "in Production" + (f" · {sub}" if sub else ""))
+
+
 def _area_card(area, now):
     status = area["status"]
     chip = f'<span class="sig {STATUS_CHIP[status]}">{STATUS_LABEL[status]}</span>'
@@ -867,9 +888,12 @@ def _scorecard_html(entries, outside=(), left=()):
     outside_note = (f'<p class="sm mut cc-prod-note">Production {counts["production"]} lists the sports pairs; '
                     f'{" and ".join(esc(x) for x in outside)} {"is" if len(outside) == 1 else "are"} also in Production through '
                     f'{"its" if len(outside) == 1 else "their"} own feed, '
-                    f'which makes the {counts["production"] + len(outside)} in the tile above.</p>' if outside else "")
+                    f'which makes {counts["production"] + len(outside)}{_tile_agrees(counts["production"] + len(outside))}.</p>' if outside else "")
     # Own-feed lanes taken out of Production by hand (Trump mentions, 2026-10-26): not in any count.
-    outside_note += "".join(f'<p class="sm mut cc-prod-left">{esc(x)}</p>' for x in left)
+    # A lane retired with a closed tab (Trump mentions, Culture 2026-11-28) links to its tab's Archives entry.
+    outside_note += "".join(f'<p class="sm mut cc-prod-left">{esc(x)}'
+                            + (' <a href="./sandbox.html#archived-culture">Culture on the Archives page</a>' if "Culture" in x else "")
+                            + '</p>' for x in left)
     chips = "".join(
         f'<button type="button" data-value="{key}" aria-pressed="{"true" if key == "all" else "false"}">'
         f'{esc(label)} <span class="count">{counts[key]}</span></button>'
@@ -941,12 +965,13 @@ def page(now, d=None, st=None, blob=None, nba=None, market=None, closes=None, ru
     body = f"""<h1 class="sr-only">Edge Machine · Control Center</h1>
 <section id="overview" class="cc-overview" aria-label="Overview">
 <div class="tiles">
-{_tile(tiles['pairs'], 'pairs in Production')}
+{_prod_tile(tiles['pairs'])}
 {_tile(tiles['open'], 'open bets')}
 {_tile(f'{n_won}/{n_settled}', f'landed · last {window_days()} days')}
 {_tile(f'{healthy} of {total}', 'areas healthy')}
 {_tile(tiles['attention'], 'needs attention')}
 </div>
+{_count_note()}
 </section>
 
 <section id="areas" aria-labelledby="areas-title">

@@ -1428,6 +1428,34 @@ def _bucket_priority_html(group, nba_wm):
     return nba_wm_bucket_priority.note_html(v3, v4)
 
 
+# 2026-11-29: ONE Production count for every page (Home tile, Production page, Sandbox tile). The Production page's overview is the
+# source: lanes running (a live bet on record) + lanes waiting for a first bet. production.page() fills LAST_COUNT as it builds, and
+# the Home and Sandbox tiles, built after it in the same run, read it through count_tile(). A page built alone falls back to its own count.
+LAST_COUNT = {}
+COUNT_NOTE = ("A Production lane is one rule placing live bets: a pair from the main feed (a rule on one sport) or a lane with its own "
+              "feed (Econ Daily, the soccer label rules, the dips, AAA gas, the S&P 500 opening sweep). Running means it has a live bet on "
+              "record; waiting means it is listed but has not bet yet.")
+
+
+def count_of(overview):
+    """dict(total, running, waiting) from PO.build()'s tiles."""
+    t = (overview or {}).get("tiles") or {}
+    running, waiting = int(t.get("n_running") or 0), int(t.get("n_waiting") or 0)
+    return dict(total=running + waiting, running=running, waiting=waiting)
+
+
+def count_label(c):
+    """'14 running + 3 waiting for a first bet' (the waiting part only when there is one)."""
+    return f'{c["running"]} running' + (f' + {c["waiting"]} waiting for a first bet' if c.get("waiting") else "")
+
+
+def count_tile(fallback=None):
+    """(value, sub-label) for an 'in Production' tile: the shared count when this run built the Production page, else `fallback`."""
+    if LAST_COUNT:
+        return LAST_COUNT["total"], count_label(LAST_COUNT)
+    return fallback, None
+
+
 def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=None, nba_value=None, soccer_team_rules=None, o35=None, nba_wm=None, top5_dip=None, arg_dip=None, challenger=None, gasweek=None, qlines=None):
     """public_site/production.html — shares the Sandbox stylesheet.
 
@@ -1536,6 +1564,10 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
 
     # ---- the pairs, each with the evidence it was moved on and what it has done since ----
     live_blob = PL.load()
+    # The S&P 500 opening sweep's live rows come from its own executor's public decisions (2026-11-29): an own-state lane like the dips.
+    _sw = PL.sp_sweep_rows()
+    if _sw:
+        live_blob = dict(live_blob or {}, lanes=dict((live_blob or {}).get("lanes") or {}, **{PL.SP_SWEEP_LANE: _sw}))
     # The pairs the follower runs from its own state files read their live trades (production_live.OWN_PAIRS); a pair that ended when its next
     # version started (NBA win margin version 2) is listed in an "Older versions" fold inside its sport's block, not as an active pair.
     v3_since = ((nba_wm or {}).get("v3") or {}).get("since")
@@ -1810,6 +1842,8 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
     # replaced it. The argument stays so existing callers do not break.
     del style
     overview = PO.build(live_blob, overview_pairs, now_dt)
+    LAST_COUNT.clear()
+    LAST_COUNT.update(count_of(overview))
     body = f"""<h1>Production</h1>
 <p class="lede">Every lane that places live bets, with its record counted from its first live bet. Live is what was actually bet; Paper is the same rule graded without betting. Percentages are the return per unit staked, after fees.</p>
 
@@ -1823,7 +1857,7 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
 <section id="pairs">
 <details class="fold sec"><summary><h2>Full table</h2> <span class="mut sm">· {len(pairs)}{f' · {n_early} early' if n_early else ''} · {len(groups)} sport{'s' if len(groups) != 1 else ''}</span></summary>
 <div class="tiles">
-<div class="tile"><b>{len(pairs)}</b><span>pairs in Production (running + waiting for a first bet)</span></div>
+<div class="tile"><b>{LAST_COUNT["total"]}</b><span>in Production · {esc(count_label(LAST_COUNT))}</span></div>
 <div class="tile"><b>{len(upcoming)}</b><span>leads still to come</span></div>
 <div class="tile"><b>{hits}/{len(landed)}</b><span>recent leads landed</span></div>
 <div class="tile"><b class="when">{esc(nxt)}</b><span>{'next lead (CT)' if upcoming else 'next lead · none logged yet'}</span></div>

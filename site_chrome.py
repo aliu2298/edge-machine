@@ -14,7 +14,9 @@ SITE_NAME = "Edge Machine"
 SITE_URL = "https://aliu2298.github.io/edge-machine/"
 
 PAGES = (
-    ("sandbox", "Archives", "./sandbox.html"),
+    # 2026-11-29: the pill says where it goes: sandbox.html is the Sandbox (its title and heading). Its archive of retired tabs and
+    # lanes is a section on it (#archived-tabs); Method is its method section. Only the page itself is ever current.
+    ("sandbox", "Sandbox", "./sandbox.html"),
     ("production", "Production", "./production.html"),
     ("trading", "Trading", "./trading.html"),
     ("nba", "NBA", "./nba.html"),
