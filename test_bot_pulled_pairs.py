@@ -28,11 +28,11 @@ def listed(key):
 print("a pair the follower refuses by name is not listed in Production")
 ok(len(set(BP.PULLED_PAIRS)) == len(BP.PULLED_PAIRS), "the mirror has no duplicate")
 bad = [k for k in BP.PULLED_PAIRS if listed(k)]
-ok(not bad, f"no bot-pulled pair is listed in Production (listed: {bad})")
+ok(not bad, f"no follower-pulled pair is listed in Production (listed: {bad})")
 # The tracker only demotes a pair that is NOT in PAIR_OVERRIDES (sandbox_track.evaluate_stages): a pulled pair with a leftover listing is never demoted.
 left = [k for k in BP.PULLED_PAIRS if k in T.PAIR_OVERRIDES and k in T.PAIR_REMOVALS
         and T.PAIR_REMOVALS[k].get("removed_on", "") >= T.PAIR_OVERRIDES[k].get("moved_on", "")]
-ok(not left, f"no bot-pulled pair keeps a stale listing beside its removal (stale: {left})")
+ok(not left, f"no follower-pulled pair keeps a stale listing beside its removal (stale: {left})")
 lanes = G.production_lanes()
 ok(not [k for k in BP.PULLED_PAIRS if k in lanes], "promotion_gate.production_lanes() names none of them")
 ok("team2_form_l10|soccer_team2_intl" in BP.PULLED_PAIRS and "team2_form_l10|soccer_team2_intl" not in T.PAIR_OVERRIDES,
