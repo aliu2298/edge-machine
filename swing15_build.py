@@ -754,6 +754,21 @@ def lsb2_card(state):
     return _card(row, split)
 
 
+LIVE_SWEEP_NAME = "S&P 500 opening sweep, 10c sell 3x · from Nov 18"
+
+
+def _live_sweep():
+    """The 10c level's live record (production_live.sp_sweep_rows, the executor's public decisions), as the Production page counts it; None
+    when there is no live row."""
+    try:
+        import production_live as PL
+        import production_overview as PO
+        rows = PL.sp_sweep_rows()
+        return PO.tally(rows, True) if rows else None
+    except Exception:                                           # noqa: BLE001
+        return None
+
+
 def live_trial_html(C2, led, path=None):
     """The 10c row's live trial (the live executor, Production from 2026-11-17): the executor's own decision rows against the paper row, same windows.
     Percentages, cents and seconds only; the return is before the exit fee."""
@@ -833,6 +848,26 @@ def c2_block(state, parts=True):
                 f'"the opening has gone" if it gets fewer than one bet a trading day over any ten trading days.</p>{tbl}'
                 f'<p class="sm mut">Windows with a print through 10c or 90c in the first 5 minutes, by day: {esc(sweeps)}.</p>'
                 + (live_trial_html(C2, led) if lv == "10" else ""))
+        live = _live_sweep() if lv == "10" else None
+        if live is not None:
+            # 2026-11-29: the 10c level is LIVE in Production on Kalshi since Nov 18 (its own executor): ONE row, live first, the paper record
+            # from Nov 14 beside it as its comparison (not a separate row), stage Production.
+            ln = live["n"]
+            body = body.replace(f' · Kalshi 15-minute windows · paper · {esc(C2.VERSION)}</p>',
+                                ' · Kalshi 15-minute windows · Production · live from Nov 18 · the paper record from Nov 14 is its comparison · '
+                                f'{esc(C2.VERSION)}</p>', 1)
+            row = (f'<details class="sp-rule{"" if ln >= 10 else " is-early"}" id="sw15-c2_{lv}" data-source="sw15c2_{lv}" data-sport="sw15c2" data-scope="clubs" data-stage="production">'
+                   f'<summary class="sp-line"><span class="sp-cell sp-c-name"><span class="sp-chev" aria-hidden="true">›</span><b class="sp-name" title="{esc(LIVE_SWEEP_NAME)}">{esc(LIVE_SWEEP_NAME)}</b>'
+                   f'<span class="sp-badge">Production · live</span><span class="sr-only"> · Rule details</span></span>'
+                   f'<span class="sp-cell sp-c-market" data-l="Paper from Nov 14"><span class="mut" title="The same rule on paper from Nov 14, bids up {C2.HEADLINE} seconds after the open">'
+                   f'paper {pct(h["roi"]) if n else "—"} on {n}</span></span>'
+                   f'<span class="sp-cell num" data-l="Live record">{live["won"]}–{live["lost"]}{f" · {live["flat"]} flat" if live["flat"] else ""}</span>'
+                   f'<span class="sp-cell num" data-l="Live return"><span class="{"mut" if ln < 10 else "pos" if (live["roi"] or 0) > 0 else "neg"}">{pct(live["roi"]) if ln else "—"}</span></span>'
+                   f'<span class="sp-cell num" data-l="Won v priced">live, before the exit fee</span>'
+                   f'<span class="sp-cell num" data-l="Evidence">{min(ln, 30)}/30</span>'
+                   f'<span class="sp-cell sp-c-verdict" data-l="Status"><span class="sig y">Production · live</span></span></summary><div class="sp-details-body">{body}</div></details>')
+            cards.append(row)
+            continue
         row = (f'<details class="sp-rule{"" if n >= 10 else " is-early"}" id="sw15-c2_{lv}" data-source="sw15c2_{lv}" data-sport="sw15c2" data-scope="clubs" data-stage="sandbox">'
                f'<summary class="sp-line"><span class="sp-cell sp-c-name"><span class="sp-chev" aria-hidden="true">›</span><b class="sp-name" title="{esc(C2.LABELS[lv])}">{esc(C2.LABELS[lv])}</b>'
                f'<span class="sr-only"> · Rule details</span></span>'

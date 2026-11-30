@@ -48,7 +48,7 @@ ok([(r["name"], r["v"]) for r in listed] == [("corners_ucl_fade", "nobets")], "c
 entries = CC.scorecard_rows(listed)
 html = CC._scorecard_html(entries, ["Econ Daily favourite band"])
 ok("Production 1 lists the sports pairs; Econ Daily favourite band is also in Production through its own feed, "
-   "which makes the 2 in the tile above." in html, "the scorecard says why its Production count is one under the tile")
+   "which makes 2 (the tile above)." in html, "the scorecard says why its Production count is one under the tile")
 ok("cc-prod-note" not in CC._scorecard_html(entries), "and says nothing when nothing sits outside it")
 
 print("\n3. market labels follow the side the lane bets")

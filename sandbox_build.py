@@ -2283,12 +2283,13 @@ def _sandbox_html(d, st, now_dt, full=None):
 <p class="lede">Which rules and tipsters are making money, and which are failing. Every one is backed at real prices and settled on real results. Paper only.</p>
 {daily_health_card()}
 <div class="tiles">
-<div class="tile"><b>{in_prod}</b><span>in Production</span></div>
+{_prod_tile(in_prod)}
 <div class="tile"><b class="{'pos' if vc['proven'] + vc['working'] else ''}">{vc['proven'] + vc['working']}</b><span>working (30+ bets)</span></div>
 <div class="tile"><b>{vc['promising']}</b><span>promising (10+ bets)</span></div>
 <div class="tile"><b class="{'neg' if vc['noedge'] else ''}">{vc['noedge']}</b><span>no edge</span></div>
 <div class="tile"><b>{n_live:,}</b><span>bets running</span></div>
 </div>
+{_count_note()}
 {feed_health(d)}
 
 {sport_index(shown)}
@@ -2608,6 +2609,24 @@ with its lean, <i>Promising</i> or <i>Behind</i>; under {MT.EARLY_N} a rule is o
     )
 
 
+def _count_note():
+    """What counts as in Production, one closed fold under the tiles (the same words as Home)."""
+    import production
+    return (f'<details class="fold"><summary class="sm">What counts as in Production</summary>'
+            f'<p class="sm mut">{esc(production.COUNT_NOTE)}</p></details>')
+
+
+# Set by main() around the Sandbox render only (it builds Production first); a Sandbox built any other way shows its own count.
+PROD_COUNT = {}
+
+
+def _prod_tile(fallback):
+    """The 'in Production' tile: the Production page's own count (production.count_tile), the same number on Home and Production."""
+    import production
+    value, sub = production.count_tile(fallback, PROD_COUNT)
+    return (f'<div class="tile"><b>{value}</b><span>in Production{(" · " + esc(sub)) if sub else ""}</span></div>')
+
+
 def not_found_page(now=None):
     """public_site/404.html — GitHub Pages serves it for any missing path.
 
@@ -2616,10 +2635,15 @@ def not_found_page(now=None):
     """
     now_dt = _as_now(now)
     root = site_chrome.SITE_URL
-    links = "".join(
-        f'<li><a href="{esc(root + file)}">{esc(label)}</a></li>'
-        for key, label, _href in site_chrome.PAGES
-        for file in (site_chrome.PAGE_FILES.get(key),) if file)
+    # The live nav, in its order (2026-11-29): what the header shows, Method included, then the archived tabs, whose pages are still
+    # built, each marked archived. Generated, so a tab closed or added changes this list on the next build.
+    live = site_chrome.shown_pages("index")
+    links = "".join(f'<li><a href="{esc(root + href[2:])}">{esc(label)}</a></li>' for _key, label, href in live)
+    shown = {k for k, _l, _h in live}
+    gone = [(k, l) for k, l, _h in site_chrome.PAGES if k not in shown and site_chrome.PAGE_FILES.get(k)]
+    if gone:
+        links += ('<li>Archived: ' + ", ".join(f'<a href="{esc(root + site_chrome.PAGE_FILES[k])}">{esc(l)}</a>' for k, l in gone)
+                  + '</li>')
     body = f"""<h1>Page not found</h1>
 <p class="lede">Nothing is published at this address. The pages are rebuilt by GitHub Actions, so a link that worked once may have moved.</p>
 <div class="note"><b>Go to:</b>
@@ -2661,24 +2685,30 @@ def production_and_index(now, d, st, blob, extra=None):
                                        top5_dip=extra.get("top5_dip"), arg_dip=extra.get("arg_dip"),
                                        challenger=extra.get("challenger"),
                                        gasweek=extra.get("gasweek")))
-    index = control_center.page(now, d=d, st=st, blob=blob, extra=extra)
+    # The Production page's own count (2026-11-29), passed on so Home and the Sandbox show the same Production number.
+    index = control_center.page(now, d=d, st=st, blob=blob, extra=extra, prod_count=dict(production.LAST_COUNT))
     return prod, index
 
 
 def main():
     now = datetime.now(timezone.utc)
-    sandbox, index, weeks = render_pages(now)
-    _write(OUT, label_cells(sandbox))
-    print(f"wrote {OUT}")
     import production
     prod_out = os.path.join(os.path.dirname(OUT), "production.html")
     index_out = os.path.join(os.path.dirname(OUT), "index.html")
     # The tracker build is the one that reads the last workflow runs for the Control
     # Center's attention list; a fixture build passes its own inputs and reads nothing.
+    # Production is built first (2026-11-29): its count (production.LAST_COUNT) is the one the Sandbox tile shows.
     import control_center
     prod_html, index_html = production_and_index(
         now, T.load(), T.load_stages(), production.load_feed(),
         extra=control_center.inputs(runs=os.environ.get("EDGE_SKIP_RUNS") != "1"))
+    PROD_COUNT.update(production.LAST_COUNT)          # the Sandbox tile shows the Production page's own count, for this render only
+    try:
+        sandbox, index, weeks = render_pages(now)
+    finally:
+        PROD_COUNT.clear()
+    _write(OUT, label_cells(sandbox))
+    print(f"wrote {OUT}")
     _write(prod_out, prod_html)
     print(f"wrote {prod_out}")
     _write(index_out, index_html)

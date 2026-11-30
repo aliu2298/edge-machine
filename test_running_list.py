@@ -769,13 +769,26 @@ prod_html, index_html = sandbox_build.production_and_index(
     NOW, fixture_d, fixture_st, fixture_blob)
 prod_tiles = shell_build.tiles_html(prod_html)
 index_tiles = shell_build.tiles_html(index_html)
+# 2026-11-29: one Production count. In the tracker build the root's tile is the Production page's own overview count, labelled
+# "in Production · N running + N waiting for a first bet"; built alone it keeps "pairs in Production". These read both as one key, and the
+# Production page's overview total (its "N running + N waiting" line) as the number the root must show.
+def _home_map(m):
+    return {("pairs in Production" if k.startswith("in Production") else k): v for k, v in m.items()}
+
+
+def _overview_total(html):
+    m = re.search(r"· (\d+) running(?: \+ (\d+) waiting for a first bet)?", html)
+    return str(int(m.group(1)) + int(m.group(2) or 0)) if m else None
+
+
 _TILE = re.compile(r'<div class="tile"><b(?: class="when")?>(.*?)</b><span>(.*?)</span></div>')
 _index_tile_map = {label: value for value, label in _TILE.findall(index_tiles)}
 _prod_tile_map = {label: value for value, label in _TILE.findall(prod_tiles)}
+_index_tile_map = _home_map(_index_tile_map)
 eq(list(_index_tile_map), ["pairs in Production", "open bets", "landed · last 14 days", "areas healthy", "needs attention"],
    "the shared pass writes the Control Center's five tiles on the root")
-eq(_index_tile_map["pairs in Production"], _prod_tile_map["pairs in Production (running + waiting for a first bet)"],
-   "the pairs tile agrees with production.html's")
+eq(_index_tile_map["pairs in Production"], _overview_total(prod_html),
+   "the root's Production tile is production.html's own overview count")
 ok("leads still to come" in _prod_tile_map and "leads still to come" not in _index_tile_map,
    "production.html keeps its lead tiles; the root does not copy them")
 prod_stamp = re.search(r'<time datetime="([^"]+)"', prod_html)
@@ -1182,8 +1195,8 @@ _committed_tiles = {label: value for value, label in _TILE.findall(shell_build.t
 _prod_tiles_map = {label: value for value, label in _TILE.findall(shell_build.tiles_html(_prod_committed))}
 _NEW_PAIRS = "pairs in Production (running + waiting for a first bet)"
 # The committed production.html carries the old label until the tracker rebuilds it.
-eq(_committed_tiles.get("pairs in Production"),
-   _prod_tiles_map.get(_NEW_PAIRS, _prod_tiles_map.get("pairs in Production")),
+eq(_home_map(_committed_tiles).get("pairs in Production"),
+   _overview_total(_prod_committed) or _prod_tiles_map.get(_NEW_PAIRS, _prod_tiles_map.get("pairs in Production")),
    "committed index.html and production.html agree on the pairs in Production")
 _landed_m = re.search(r'<div class="tile"><b>(\d+)/(\d+)</b><span>landed · last 14 days</span></div>',
                       _committed)
