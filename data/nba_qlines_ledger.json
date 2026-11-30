@@ -8,9 +8,9 @@
  },
  "error": null,
  "games_through": "2026-11-29",
- "last_live_read": "2026-11-30T01:00:31.311583+00:00",
- "last_run": "2026-11-30T01:15:27.891286+00:00",
- "last_settle": "2026-11-30T01:15:27.891286+00:00",
+ "last_live_read": "2026-11-30T01:30:29.473358+00:00",
+ "last_run": "2026-11-30T01:30:29.473358+00:00",
+ "last_settle": "2026-11-30T01:30:29.473358+00:00",
  "looks": {
   "401909314": {
    "at": "2026-11-24T23:30:33.063986+00:00",
@@ -1180,6 +1180,32 @@
    "night": "2026-11-29",
    "priced": 12,
    "skipped": {}
+  },
+  "401910060": {
+   "at": "2026-11-30T01:30:29.473358+00:00",
+   "entered": {
+    "1H over": 1,
+    "1H over blind": 1,
+    "1H under blind": 1,
+    "1Q over blind": 1,
+    "1Q under blind": 1,
+    "2Q over blind": 1,
+    "2Q under": 1,
+    "2Q under blind": 1,
+    "3Q under blind": 1,
+    "4Q under": 1,
+    "4Q under blind": 1
+   },
+   "game": "MIN @ SAC",
+   "lead_min": 29.5,
+   "night": "2026-11-29",
+   "priced": 8,
+   "skipped": {
+    "2H over: wide": 1,
+    "2H under: wide": 1,
+    "3Q over: wide": 1,
+    "4Q over: wide": 1
+   }
   }
  },
  "registered": "2026-11-23",
@@ -1321,6 +1347,33 @@
      "ticker": "KXNBA1HTOTAL-26NOV29BOSSAS-106",
      "v1_line": 104.5,
      "value": 0.2145
+    },
+    {
+     "ask": 0.49,
+     "bid": 0.48,
+     "direction": "over",
+     "entered": "2026-11-30T01:30:29.473358+00:00",
+     "game": "MIN @ SAC",
+     "game_id": "401910060",
+     "games": 18,
+     "id": "nba_qlines_v2_1H_over_cushion:KXNBA1HTOTAL-26NOV29MINSAC-107",
+     "kind": "cushion",
+     "lead_min": 29.5,
+     "line": 104.5,
+     "night": "2026-11-29",
+     "offset": 2.0,
+     "price": 0.49,
+     "rate": 0.9444,
+     "rule": "nba_qlines_v2_1H_over_cushion",
+     "rung": 106.5,
+     "section": "1H",
+     "side": "yes",
+     "start": "2026-11-30T02:00:00+00:00",
+     "status": "open",
+     "team": "SAC",
+     "ticker": "KXNBA1HTOTAL-26NOV29MINSAC-107",
+     "v1_line": 104.5,
+     "value": 0.4369
     }
    ]
   },
@@ -1529,6 +1582,33 @@
      "ticker": "KXNBA1HTOTAL-26NOV29PHXUTA-104",
      "v1_line": 104.5,
      "value": 0.1236
+    },
+    {
+     "ask": 0.49,
+     "bid": 0.48,
+     "direction": "over",
+     "entered": "2026-11-30T01:30:29.473358+00:00",
+     "game": "MIN @ SAC",
+     "game_id": "401910060",
+     "games": 18,
+     "id": "nba_qlines_v2_1H_over_value:KXNBA1HTOTAL-26NOV29MINSAC-107",
+     "kind": "value",
+     "lead_min": 29.5,
+     "line": 104.5,
+     "night": "2026-11-29",
+     "offset": 2.0,
+     "price": 0.49,
+     "rate": 0.9444,
+     "rule": "nba_qlines_v2_1H_over_value",
+     "rung": 106.5,
+     "section": "1H",
+     "side": "yes",
+     "start": "2026-11-30T02:00:00+00:00",
+     "status": "open",
+     "team": "SAC",
+     "ticker": "KXNBA1HTOTAL-26NOV29MINSAC-107",
+     "v1_line": 104.5,
+     "value": 0.4369
     }
    ]
   },
@@ -1569,8 +1649,10 @@
      "value": 0.2491
     },
     {
+     "actual": 123,
      "ask": 0.28,
      "bid": 0.26,
+     "cleared": -3.5,
      "direction": "under",
      "entered": "2026-11-29T22:30:29.350999+00:00",
      "fee_in": 0.0135,
@@ -1639,8 +1721,10 @@
      "value": 0.2491
     },
     {
+     "actual": 123,
      "ask": 0.28,
      "bid": 0.26,
+     "cleared": -3.5,
      "direction": "under",
      "entered": "2026-11-29T22:30:29.350999+00:00",
      "fee_in": 0.0135,
@@ -2273,8 +2357,10 @@
      "value": 0.0884
     },
     {
+     "actual": 47,
      "ask": 0.12,
      "bid": 0.1,
+     "cleared": 16.5,
      "direction": "under",
      "entered": "2026-11-29T22:30:29.350999+00:00",
      "fee_in": 0.0063,
@@ -2330,6 +2416,33 @@
      "ticker": "KXNBA2QTOTAL-26NOV29LACGSW-64",
      "v1_line": 63.5,
      "value": -0.006
+    },
+    {
+     "ask": 0.12,
+     "bid": 0.09,
+     "direction": "under",
+     "entered": "2026-11-30T01:30:29.473358+00:00",
+     "game": "MIN @ SAC",
+     "game_id": "401910060",
+     "games": 20,
+     "id": "nba_qlines_v2_2Q_under_cushion:KXNBA2QTOTAL-26NOV29MINSAC-63",
+     "kind": "cushion",
+     "lead_min": 29.5,
+     "line": 63.5,
+     "night": "2026-11-29",
+     "offset": 1.0,
+     "price": 0.91,
+     "rate": 0.9,
+     "rule": "nba_qlines_v2_2Q_under_cushion",
+     "rung": 62.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-11-30T02:00:00+00:00",
+     "status": "open",
+     "team": "MIN",
+     "ticker": "KXNBA2QTOTAL-26NOV29MINSAC-63",
+     "v1_line": 63.5,
+     "value": -0.0158
     }
    ]
   },
@@ -2904,6 +3017,33 @@
      "ticker": "KXNBA4QTOTAL-26NOV29NOPPOR-63",
      "v1_line": 62.5,
      "value": 0.0694
+    },
+    {
+     "ask": 0.23,
+     "bid": 0.2,
+     "direction": "under",
+     "entered": "2026-11-30T01:30:29.473358+00:00",
+     "game": "MIN @ SAC",
+     "game_id": "401910060",
+     "games": 20,
+     "id": "nba_qlines_v2_4Q_under_cushion:KXNBA4QTOTAL-26NOV29MINSAC-62",
+     "kind": "cushion",
+     "lead_min": 29.5,
+     "line": 62.5,
+     "night": "2026-11-29",
+     "offset": 1.0,
+     "price": 0.8,
+     "rate": 0.9,
+     "rule": "nba_qlines_v2_4Q_under_cushion",
+     "rung": 61.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2026-11-30T02:00:00+00:00",
+     "status": "open",
+     "team": "MIN",
+     "ticker": "KXNBA4QTOTAL-26NOV29MINSAC-62",
+     "v1_line": 62.5,
+     "value": 0.0888
     }
    ]
   },
@@ -2935,6 +3075,33 @@
      "ticker": "KXNBA4QTOTAL-26NOV29NOPPOR-63",
      "v1_line": 62.5,
      "value": 0.0694
+    },
+    {
+     "ask": 0.23,
+     "bid": 0.2,
+     "direction": "under",
+     "entered": "2026-11-30T01:30:29.473358+00:00",
+     "game": "MIN @ SAC",
+     "game_id": "401910060",
+     "games": 20,
+     "id": "nba_qlines_v2_4Q_under_value:KXNBA4QTOTAL-26NOV29MINSAC-62",
+     "kind": "value",
+     "lead_min": 29.5,
+     "line": 62.5,
+     "night": "2026-11-29",
+     "offset": 1.0,
+     "price": 0.8,
+     "rate": 0.9,
+     "rule": "nba_qlines_v2_4Q_under_value",
+     "rung": 61.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2026-11-30T02:00:00+00:00",
+     "status": "open",
+     "team": "MIN",
+     "ticker": "KXNBA4QTOTAL-26NOV29MINSAC-62",
+     "v1_line": 62.5,
+     "value": 0.0888
     }
    ]
   },
@@ -3562,6 +3729,35 @@
       "UTAH": "17/20"
      },
      "ticker": "KXNBA1HTOTAL-26NOV29PHXUTA-106"
+    },
+    {
+     "ask": 0.56,
+     "bid": 0.54,
+     "direction": "over",
+     "entered": "2026-11-30T01:30:29.473358+00:00",
+     "game": "MIN @ SAC",
+     "game_id": "401910060",
+     "id": "qlines_1H_over:KXNBA1HTOTAL-26NOV29MINSAC-105",
+     "lead_min": 29.5,
+     "line": 104.5,
+     "matches": "qlines_1H_over_blind:KXNBA1HTOTAL-26NOV29MINSAC-105",
+     "night": "2026-11-29",
+     "offset": 0,
+     "price": 0.56,
+     "qualifying": [
+      "SAC"
+     ],
+     "rule": "qlines_1H_over",
+     "rung": 104.5,
+     "section": "1H",
+     "side": "yes",
+     "start": "2026-11-30T02:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIN": "13/20",
+      "SAC": "17/18"
+     },
+     "ticker": "KXNBA1HTOTAL-26NOV29MINSAC-105"
     }
    ]
   },
@@ -4991,6 +5187,31 @@
       "LAC": "10/18"
      },
      "ticker": "KXNBA1HTOTAL-26NOV29LACGSW-105"
+    },
+    {
+     "ask": 0.56,
+     "bid": 0.54,
+     "direction": "over",
+     "entered": "2026-11-30T01:30:29.473358+00:00",
+     "game": "MIN @ SAC",
+     "game_id": "401910060",
+     "id": "qlines_1H_over_blind:KXNBA1HTOTAL-26NOV29MINSAC-105",
+     "lead_min": 29.5,
+     "line": 104.5,
+     "night": "2026-11-29",
+     "offset": 0,
+     "price": 0.56,
+     "rule": "qlines_1H_over_blind",
+     "rung": 104.5,
+     "section": "1H",
+     "side": "yes",
+     "start": "2026-11-30T02:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIN": "13/20",
+      "SAC": "17/18"
+     },
+     "ticker": "KXNBA1HTOTAL-26NOV29MINSAC-105"
     }
    ]
   },
@@ -5105,8 +5326,10 @@
      "ticker": "KXNBA1HTOTAL-26NOV27MIANYK-120"
     },
     {
+     "actual": 123,
      "ask": 0.28,
      "bid": 0.26,
+     "cleared": -3.5,
      "direction": "under",
      "entered": "2026-11-29T22:30:29.350999+00:00",
      "fee_in": 0.0135,
@@ -6566,6 +6789,31 @@
       "LAC": "13/18"
      },
      "ticker": "KXNBA1HTOTAL-26NOV29LACGSW-119"
+    },
+    {
+     "ask": 0.16,
+     "bid": 0.13,
+     "direction": "under",
+     "entered": "2026-11-30T01:30:29.473358+00:00",
+     "game": "MIN @ SAC",
+     "game_id": "401910060",
+     "id": "qlines_1H_under_blind:KXNBA1HTOTAL-26NOV29MINSAC-119",
+     "lead_min": 29.5,
+     "line": 119.5,
+     "night": "2026-11-29",
+     "offset": 1,
+     "price": 0.87,
+     "rule": "qlines_1H_under_blind",
+     "rung": 118.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-11-30T02:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIN": "16/20",
+      "SAC": "9/18"
+     },
+     "ticker": "KXNBA1HTOTAL-26NOV29MINSAC-119"
     }
    ]
   },
@@ -8069,6 +8317,31 @@
       "LAC": "10/18"
      },
      "ticker": "KXNBA1QTOTAL-26NOV29LACGSW-53"
+    },
+    {
+     "ask": 0.55,
+     "bid": 0.54,
+     "direction": "over",
+     "entered": "2026-11-30T01:30:29.473358+00:00",
+     "game": "MIN @ SAC",
+     "game_id": "401910060",
+     "id": "qlines_1Q_over_blind:KXNBA1QTOTAL-26NOV29MINSAC-53",
+     "lead_min": 29.5,
+     "line": 51.5,
+     "night": "2026-11-29",
+     "offset": 1,
+     "price": 0.55,
+     "rule": "qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "yes",
+     "start": "2026-11-30T02:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIN": "15/20",
+      "SAC": "15/18"
+     },
+     "ticker": "KXNBA1QTOTAL-26NOV29MINSAC-53"
     }
    ]
   },
@@ -9648,6 +9921,31 @@
       "LAC": "14/18"
      },
      "ticker": "KXNBA1QTOTAL-26NOV29LACGSW-59"
+    },
+    {
+     "ask": 0.29,
+     "bid": 0.27,
+     "direction": "under",
+     "entered": "2026-11-30T01:30:29.473358+00:00",
+     "game": "MIN @ SAC",
+     "game_id": "401910060",
+     "id": "qlines_1Q_under_blind:KXNBA1QTOTAL-26NOV29MINSAC-59",
+     "lead_min": 29.5,
+     "line": 59.5,
+     "night": "2026-11-29",
+     "offset": 1,
+     "price": 0.73,
+     "rule": "qlines_1Q_under_blind",
+     "rung": 58.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-11-30T02:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIN": "14/20",
+      "SAC": "10/18"
+     },
+     "ticker": "KXNBA1QTOTAL-26NOV29MINSAC-59"
     }
    ]
   },
@@ -10110,6 +10408,7 @@
      "bid": 0.65,
      "direction": "over",
      "entered": "2026-11-29T22:30:29.350999+00:00",
+     "fee_in": 0.0153,
      "game": "ATL @ NY",
      "game_id": "401910056",
      "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26NOV29ATLNYK-101",
@@ -10117,13 +10416,17 @@
      "line": 100.5,
      "night": "2026-11-29",
      "offset": 0,
+     "payout": 1.0,
      "price": 0.68,
+     "profit": 0.3047,
+     "ret": 0.4382,
      "rule": "qlines_2H_over_blind",
      "rung": 100.5,
      "section": "2H",
+     "settled": "2026-11-30T01:30:29.473358+00:00",
      "side": "yes",
      "start": "2026-11-29T23:00:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "ATL": "13/18",
       "NY": "13/19"
@@ -12227,6 +12530,31 @@
       "LAC": "10/18"
      },
      "ticker": "KXNBA2QTOTAL-26NOV29LACGSW-52"
+    },
+    {
+     "ask": 0.62,
+     "bid": 0.57,
+     "direction": "over",
+     "entered": "2026-11-30T01:30:29.473358+00:00",
+     "game": "MIN @ SAC",
+     "game_id": "401910060",
+     "id": "qlines_2Q_over_blind:KXNBA2QTOTAL-26NOV29MINSAC-51",
+     "lead_min": 29.5,
+     "line": 50.5,
+     "night": "2026-11-29",
+     "offset": 0,
+     "price": 0.62,
+     "rule": "qlines_2Q_over_blind",
+     "rung": 50.5,
+     "section": "2Q",
+     "side": "yes",
+     "start": "2026-11-30T02:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIN": "17/20",
+      "SAC": "15/18"
+     },
+     "ticker": "KXNBA2QTOTAL-26NOV29MINSAC-51"
     }
    ]
   },
@@ -12601,8 +12929,10 @@
      "ticker": "KXNBA2QTOTAL-26NOV28PHIHOU-64"
     },
     {
+     "actual": 47,
      "ask": 0.12,
      "bid": 0.1,
+     "cleared": 16.5,
      "direction": "under",
      "entered": "2026-11-29T22:30:29.350999+00:00",
      "fee_in": 0.0063,
@@ -12662,6 +12992,35 @@
       "LAC": "13/18"
      },
      "ticker": "KXNBA2QTOTAL-26NOV29LACGSW-64"
+    },
+    {
+     "ask": 0.12,
+     "bid": 0.09,
+     "direction": "under",
+     "entered": "2026-11-30T01:30:29.473358+00:00",
+     "game": "MIN @ SAC",
+     "game_id": "401910060",
+     "id": "qlines_2Q_under:KXNBA2QTOTAL-26NOV29MINSAC-63",
+     "lead_min": 29.5,
+     "line": 63.5,
+     "matches": "qlines_2Q_under_blind:KXNBA2QTOTAL-26NOV29MINSAC-63",
+     "night": "2026-11-29",
+     "offset": 1,
+     "price": 0.91,
+     "qualifying": [
+      "MIN"
+     ],
+     "rule": "qlines_2Q_under",
+     "rung": 62.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-11-30T02:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIN": "18/20",
+      "SAC": "11/18"
+     },
+     "ticker": "KXNBA2QTOTAL-26NOV29MINSAC-63"
     }
    ]
   },
@@ -13941,6 +14300,31 @@
       "LAC": "13/18"
      },
      "ticker": "KXNBA2QTOTAL-26NOV29LACGSW-64"
+    },
+    {
+     "ask": 0.12,
+     "bid": 0.09,
+     "direction": "under",
+     "entered": "2026-11-30T01:30:29.473358+00:00",
+     "game": "MIN @ SAC",
+     "game_id": "401910060",
+     "id": "qlines_2Q_under_blind:KXNBA2QTOTAL-26NOV29MINSAC-63",
+     "lead_min": 29.5,
+     "line": 63.5,
+     "night": "2026-11-29",
+     "offset": 1,
+     "price": 0.91,
+     "rule": "qlines_2Q_under_blind",
+     "rung": 62.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-11-30T02:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIN": "18/20",
+      "SAC": "11/18"
+     },
+     "ticker": "KXNBA2QTOTAL-26NOV29MINSAC-63"
     }
    ]
   },
@@ -15427,6 +15811,7 @@
      "bid": 0.55,
      "direction": "over",
      "entered": "2026-11-29T22:30:29.350999+00:00",
+     "fee_in": 0.017,
      "game": "NO @ POR",
      "game_id": "401910058",
      "id": "qlines_3Q_over_blind:KXNBA3QTOTAL-26NOV29NOPPOR-55",
@@ -15434,13 +15819,17 @@
      "line": 53.5,
      "night": "2026-11-29",
      "offset": 1,
+     "payout": 0.0,
      "price": 0.59,
+     "profit": -0.607,
+     "ret": -1.0,
      "rule": "qlines_3Q_over_blind",
      "rung": 54.5,
      "section": "3Q",
+     "settled": "2026-11-30T01:30:29.473358+00:00",
      "side": "yes",
      "start": "2026-11-29T23:00:00+00:00",
-     "status": "open",
+     "status": "lost",
      "teams": {
       "NO": "13/20",
       "POR": "14/19"
@@ -16840,6 +17229,7 @@
      "bid": 0.13,
      "direction": "under",
      "entered": "2026-11-29T22:30:29.350999+00:00",
+     "fee_in": 0.008,
      "game": "NO @ POR",
      "game_id": "401910058",
      "id": "qlines_3Q_under_blind:KXNBA3QTOTAL-26NOV29NOPPOR-65",
@@ -16847,13 +17237,17 @@
      "line": 64.5,
      "night": "2026-11-29",
      "offset": 0,
+     "payout": 1.0,
      "price": 0.87,
+     "profit": 0.122,
+     "ret": 0.139,
      "rule": "qlines_3Q_under_blind",
      "rung": 64.5,
      "section": "3Q",
+     "settled": "2026-11-30T01:30:29.473358+00:00",
      "side": "no",
      "start": "2026-11-29T23:00:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "NO": "14/20",
       "POR": "15/19"
@@ -16884,6 +17278,31 @@
       "LAC": "13/18"
      },
      "ticker": "KXNBA3QTOTAL-26NOV29LACGSW-65"
+    },
+    {
+     "ask": 0.23,
+     "bid": 0.2,
+     "direction": "under",
+     "entered": "2026-11-30T01:30:29.473358+00:00",
+     "game": "MIN @ SAC",
+     "game_id": "401910060",
+     "id": "qlines_3Q_under_blind:KXNBA3QTOTAL-26NOV29MINSAC-64",
+     "lead_min": 29.5,
+     "line": 64.5,
+     "night": "2026-11-29",
+     "offset": 1,
+     "price": 0.8,
+     "rule": "qlines_3Q_under_blind",
+     "rung": 63.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-11-30T02:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIN": "17/20",
+      "SAC": "14/18"
+     },
+     "ticker": "KXNBA3QTOTAL-26NOV29MINSAC-64"
     }
    ]
   },
@@ -18020,6 +18439,7 @@
      "bid": 0.59,
      "direction": "over",
      "entered": "2026-11-29T22:30:29.350999+00:00",
+     "fee_in": 0.0164,
      "game": "ATL @ NY",
      "game_id": "401910056",
      "id": "qlines_4Q_over_blind:KXNBA4QTOTAL-26NOV29ATLNYK-50",
@@ -18027,13 +18447,17 @@
      "line": 48.5,
      "night": "2026-11-29",
      "offset": 1,
+     "payout": 1.0,
      "price": 0.63,
+     "profit": 0.3536,
+     "ret": 0.547,
      "rule": "qlines_4Q_over_blind",
      "rung": 49.5,
      "section": "4Q",
+     "settled": "2026-11-30T01:30:29.473358+00:00",
      "side": "yes",
      "start": "2026-11-29T23:00:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "ATL": "13/18",
       "NY": "9/19"
@@ -18481,6 +18905,36 @@
       "POR": "18/19"
      },
      "ticker": "KXNBA4QTOTAL-26NOV29NOPPOR-63"
+    },
+    {
+     "ask": 0.23,
+     "bid": 0.2,
+     "direction": "under",
+     "entered": "2026-11-30T01:30:29.473358+00:00",
+     "game": "MIN @ SAC",
+     "game_id": "401910060",
+     "id": "qlines_4Q_under:KXNBA4QTOTAL-26NOV29MINSAC-62",
+     "lead_min": 29.5,
+     "line": 62.5,
+     "matches": "qlines_4Q_under_blind:KXNBA4QTOTAL-26NOV29MINSAC-62",
+     "night": "2026-11-29",
+     "offset": 1,
+     "price": 0.8,
+     "qualifying": [
+      "SAC",
+      "MIN"
+     ],
+     "rule": "qlines_4Q_under",
+     "rung": 61.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2026-11-30T02:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIN": "19/20",
+      "SAC": "17/18"
+     },
+     "ticker": "KXNBA4QTOTAL-26NOV29MINSAC-62"
     }
    ]
   },
@@ -19655,17 +20109,36 @@
       "LAC": "14/18"
      },
      "ticker": "KXNBA4QTOTAL-26NOV29LACGSW-63"
+    },
+    {
+     "ask": 0.23,
+     "bid": 0.2,
+     "direction": "under",
+     "entered": "2026-11-30T01:30:29.473358+00:00",
+     "game": "MIN @ SAC",
+     "game_id": "401910060",
+     "id": "qlines_4Q_under_blind:KXNBA4QTOTAL-26NOV29MINSAC-62",
+     "lead_min": 29.5,
+     "line": 62.5,
+     "night": "2026-11-29",
+     "offset": 1,
+     "price": 0.8,
+     "rule": "qlines_4Q_under_blind",
+     "rung": 61.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2026-11-30T02:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIN": "19/20",
+      "SAC": "17/18"
+     },
+     "ticker": "KXNBA4QTOTAL-26NOV29MINSAC-62"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-11-26T05:00:34.515767+00:00",
-   "due": 0,
-   "games": 1,
-   "new": 0
-  },
   {
    "at": "2026-11-26T05:18:13.964297+00:00",
    "due": 0,
@@ -19965,6 +20438,12 @@
    "due": 0,
    "games": 0,
    "new": 0
+  },
+  {
+   "at": "2026-11-30T01:30:29.473358+00:00",
+   "due": 1,
+   "games": 2,
+   "new": 16
   }
  ],
  "schedule": [
