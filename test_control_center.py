@@ -379,12 +379,10 @@ ok('<link rel="stylesheet" href="./control.css">' in html and 'href="./site.css"
    "it links the shared stylesheet and the Control Center's own")
 ok(os.path.isfile(os.path.join(ROOT, "public_site", "control.css")), "control.css is on disk")
 tiles = re.findall(r'<div class="tile"><b>([^<]*)</b><span>([^<]*)</span></div>', html)
-# 2026-11-29: one Production count everywhere; "in Production", with "N running + N waiting" when the Production page was built first.
-_lab = lambda x: x.split(" · ")[0] if x.startswith("in Production") else x      # noqa: E731
-eq([_lab(t[1]) for t in tiles], ["in Production", "open bets", "landed · last 14 days", "areas healthy", "needs attention"],
+eq([t[1] for t in tiles], ["pairs in Production", "open bets", "landed · last 14 days", "areas healthy", "needs attention"],
    "five tiles, in order")
-tile_of = {_lab(label): value for value, label in tiles}
-eq(tile_of["in Production"], "1", "the Production tile (this page built alone: its own count)")
+tile_of = {label: value for value, label in tiles}
+eq(tile_of["pairs in Production"], "1", "the pairs tile")
 ok("What counts as in Production" in html, "a closed fold says what counts as in Production (pairs v own-feed lanes)")
 eq(tile_of["open bets"], "2", "the open tile")
 eq(tile_of["needs attention"], "6", "the attention tile")

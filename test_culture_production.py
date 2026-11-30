@@ -110,7 +110,7 @@ d0, st0, b0 = {"quotes": []}, {"pairs": {}}, {"leads": {}, "pairs": {}}
 check("page inputs add nothing once it is out", CP.page_inputs(d0, st0, b0, out_state, now=OUT), (d0, st0, b0))
 ph = P.page({"quotes": []}, {"pairs": {}}, {"leads": {}, "pairs": {}}, "", now=OUT, culture=out_state)
 check("the Production page says when it left and on what record, and lists no Trump mentions pair",
-      ("Trump mentions left Production on 2026-10-26 (moved 2026-10-20)" in ph, "</b><span>in Production · " in ph,
+      ("Trump mentions left Production on 2026-10-26 (moved 2026-10-20)" in ph, "<b>0</b><span>pairs in Production" in ph,
        "Trump does not say" in ph), (True, True, False))
 import control_center as CC
 m = CC.model({"quotes": [], "coverage": {}}, {"pairs": {}}, {"leads": {}, "pairs": {}}, OUT, culture=out_state)

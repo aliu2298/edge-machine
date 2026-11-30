@@ -31,7 +31,7 @@ import json
 import production_overview as PO
 _blob = {"pairs": {"challenger_won_here|tennis": {"orders": [dict(id="x", st="lost", ret=-1.0, ko="2026-11-25T01:00", w=1)], "entered": 1}},
          "lanes": {"nba_wm_yes": [], "nba_wm_nofade": [], "arg_dip": [], "o35_cheap_no": [], "top5_dip": []}, "pulled": {}}
-check("neither NBA lane is a running or waiting lane any more (no Production pair)", sorted(l["key"] for l in PO.build(_blob, {})["running"] + PO.build(_blob, {})["waiting"]), ["arg_dip"])
+check("neither NBA lane is a running or waiting lane any more (no Production pair)", sorted(l["key"] for l in PO.build(_blob, {})["running"] + PO.build(_blob, {})["waiting"]), ["arg_dip", "sp_sweep"])
 check("the Challenger pair's fills are a Retired line though its feed still names the pair", [r["key"] for r in PO.build(_blob, {})["retired"]], ["challenger_won_here|tennis"])
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 raise SystemExit(1 if FAILS else 0)

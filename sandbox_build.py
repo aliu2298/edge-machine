@@ -2616,10 +2616,14 @@ def _count_note():
             f'<p class="sm mut">{esc(production.COUNT_NOTE)}</p></details>')
 
 
+# Set by main() around the Sandbox render only (it builds Production first); a Sandbox built any other way shows its own count.
+PROD_COUNT = {}
+
+
 def _prod_tile(fallback):
     """The 'in Production' tile: the Production page's own count (production.count_tile), the same number on Home and Production."""
     import production
-    value, sub = production.count_tile(fallback)
+    value, sub = production.count_tile(fallback, PROD_COUNT)
     return (f'<div class="tile"><b>{value}</b><span>in Production{(" · " + esc(sub)) if sub else ""}</span></div>')
 
 
@@ -2681,7 +2685,8 @@ def production_and_index(now, d, st, blob, extra=None):
                                        top5_dip=extra.get("top5_dip"), arg_dip=extra.get("arg_dip"),
                                        challenger=extra.get("challenger"),
                                        gasweek=extra.get("gasweek")))
-    index = control_center.page(now, d=d, st=st, blob=blob, extra=extra)
+    # The Production page's own count (2026-11-29), passed on so Home and the Sandbox show the same Production number.
+    index = control_center.page(now, d=d, st=st, blob=blob, extra=extra, prod_count=dict(production.LAST_COUNT))
     return prod, index
 
 
@@ -2697,7 +2702,11 @@ def main():
     prod_html, index_html = production_and_index(
         now, T.load(), T.load_stages(), production.load_feed(),
         extra=control_center.inputs(runs=os.environ.get("EDGE_SKIP_RUNS") != "1"))
-    sandbox, index, weeks = render_pages(now)
+    PROD_COUNT.update(production.LAST_COUNT)          # the Sandbox tile shows the Production page's own count, for this render only
+    try:
+        sandbox, index, weeks = render_pages(now)
+    finally:
+        PROD_COUNT.clear()
     _write(OUT, label_cells(sandbox))
     print(f"wrote {OUT}")
     _write(prod_out, prod_html)

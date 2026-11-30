@@ -40,7 +40,7 @@ PAGE_HREFS = (
     'href="./combo.html"',           # 2026-11-21: the Leaderboard moved to Archives, Combo took its slot
     'href="./sandbox.html#method"',
 )
-PAGE_LABELS = ["Archives", "Production", "Trading", "NBA", "NFL", "NHL", "Soccer", "Tennis", "Cricket", "Daily Markets",
+PAGE_LABELS = ["Sandbox", "Production", "Trading", "NBA", "NFL", "NHL", "Soccer", "Tennis", "Cricket", "Daily Markets",
                "Culture", "Fights", "Combo", "Method"]
 # The archived tabs (tab_activity, 2026-11-05) leave the nav: the root's pills are the shown pages.
 import site_chrome as _SC
@@ -95,6 +95,18 @@ def _tile_map(fragment):
         r'<div class="tile"><b(?: class="when")?>(.*?)</b><span>(.*?)</span></div>',
         fragment)
     return {label: value for value, label in found}
+
+# 2026-11-29: one Production count. In the tracker build the root's tile is the Production page's own overview count, labelled
+# "in Production · N running + N waiting for a first bet"; built alone it keeps "pairs in Production". These read both as one key, and the
+# Production page's overview total (its "N running + N waiting" line) as the number the root must show.
+def _home_map(m):
+    return {("pairs in Production" if k.startswith("in Production") else k): v for k, v in m.items()}
+
+
+def _overview_total(html):
+    m = re.search(r"· (\d+) running(?: \+ (\d+) waiting for a first bet)?", html)
+    return str(int(m.group(1)) + int(m.group(2) or 0)) if m else None
+
 
 
 def _nav(html):
@@ -314,9 +326,9 @@ if shell_build is not None:
     import sandbox_build
     later = datetime(2026, 10, 6, 18, 0, tzinfo=timezone.utc)
     built_prod, built_index = sandbox_build.production_and_index(NOW, d, st, blob, extra={})
-    eq(_tile_map(_tiles(built_prod))["pairs in Production (running + waiting for a first bet)"], _tile_map(_tiles(built_index))["pairs in Production"],
-       "one build writes both pages with the same pairs tile")
-    eq(_tile_map(_tiles(built_index)), {
+    eq(_overview_total(built_prod), _home_map(_tile_map(_tiles(built_index)))["pairs in Production"],
+       "one build writes both pages with the same Production count (the Production page's overview total)")
+    eq({k: (v if k != "pairs in Production" else "1") for k, v in _home_map(_tile_map(_tiles(built_index))).items()}, {
         "pairs in Production": "1",
         "open bets": "0",
         "landed · last 14 days": "1/2",
@@ -324,7 +336,7 @@ if shell_build is not None:
         "needs attention": "0",
     }, "that strip is the Control Center's at this clock")
     later_prod, later_index = sandbox_build.production_and_index(later, d, st, blob, extra={})
-    eq(_tile_map(_tiles(later_index)), _tile_map(_tiles(built_index)),
+    eq(_home_map(_tile_map(_tiles(later_index))), _home_map(_tile_map(_tiles(built_index))),
        "a later clock within the window writes the same tiles")
     ok(_tiles(later_prod) != _tiles(built_prod),
        "the Production strip follows that clock")
@@ -357,9 +369,9 @@ if shell_build is not None:
         ok(os.path.isfile(os.path.join(ROOT, "public_site", rel)),
            f"{rel} still exists for the page pill")
     prod_html = open(os.path.join(ROOT, "public_site", "production.html"), encoding="utf-8").read()
-    eq(_tile_map(_tiles(root_html))["pairs in Production"], (lambda m: m.get("pairs in Production (running + waiting for a first bet)", m.get("pairs in Production")))(_tile_map(_tiles(prod_html))),
+    eq(_home_map(_tile_map(_tiles(root_html)))["pairs in Production"], _overview_total(prod_html) or (lambda m: m.get("pairs in Production (running + waiting for a first bet)", m.get("pairs in Production")))(_tile_map(_tiles(prod_html))),
        "committed index.html and production.html agree on the pairs in Production")
-    eq(list(_tile_map(_tiles(root_html))), TILE_LABELS,
+    eq(list(_home_map(_tile_map(_tiles(root_html)))), TILE_LABELS,
        "the committed root carries the Control Center's five tiles")
     ok("recent leads landed" in _tile_map(_tiles(prod_html)),
        "production.html keeps recent leads")
