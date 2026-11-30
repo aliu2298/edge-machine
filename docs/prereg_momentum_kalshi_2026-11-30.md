@@ -59,7 +59,7 @@ here, after the first-five-minutes spreads are read and before the first order. 
 
 ## Other positions in the same account
 
-The lane trades in the main account, which also holds positions the lane did not open.
+The lane trades in an account that may also hold positions the lane did not open.
 
 - The lane keeps its own quantity for each perp. Its record counts only that quantity.
 - A perp already held long may still be bought: the lane's quantity sits on top.
