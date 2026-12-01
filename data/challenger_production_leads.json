@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-12-01T04:49:10+00:00",
+ "board_built_at": "2026-12-01T05:01:26+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -1064,41 +1064,6 @@
    "sport": "tennis",
    "status": "hit"
   },
-  "2026-11-24|Zane Stevens|Hayden Jones|Zane Stevens to win \u00b7 Challenger underdog who has won here": {
-   "away": "Hayden Jones",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "Zane Stevens to win",
-   "home": "Zane Stevens",
-   "id": "2026-11-24|Zane Stevens|Hayden Jones|Zane Stevens to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T04:50Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Zane Stevens v Hayden Jones",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.01,
-   "published_at": "2026-11-24T02:01:28+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 168,
-   "route": {
-    "claim": "Zane Stevens to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV23STEJON",
-    "market": "KXATPCHALLENGERMATCH-26NOV23STEJON-STE",
-    "outcome": "Zane Stevens",
-    "outcome_side": "yes",
-    "price_at_log": 0.01,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23STEJON-STE",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "miss"
-  },
   "2026-11-25|Nicolas Zanellato|Leonardo Storck Franca|Nicolas Zanellato to win \u00b7 Challenger underdog who has won here": {
    "away": "Leonardo Storck Franca",
    "bet": {
@@ -1493,9 +1458,9 @@
    "ready_at": "2026-11-21T00:00:00+00:00",
    "route": "moved by hand on 2026-11-20",
    "routing": {
-    "leads": 42,
+    "leads": 41,
     "problem": null,
-    "routed": 42,
+    "routed": 41,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -1507,7 +1472,7 @@
    "sandbox_roi_fee": -0.3694,
    "timing": {
     "late": [],
-    "timed": 24,
+    "timed": 23,
     "under_target": 0
    }
   }
@@ -1516,5 +1481,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-01T04:49:10+00:00"
+ "updated_at": "2026-12-01T05:01:26+00:00"
 }
