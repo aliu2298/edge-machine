@@ -853,6 +853,7 @@ def c2_block(state, parts=True):
             # 2026-11-29: the 10c level is LIVE in Production on Kalshi since Nov 18 (its own executor): ONE row, live first, the paper record
             # from Nov 14 beside it as its comparison (not a separate row), stage Production.
             ln = live["n"]
+            body = body.replace(f'<b>{esc(C2.LABELS[lv])}</b>', f'<b>{esc(LIVE_SWEEP_NAME)}</b>', 1)
             body = body.replace(f' · Kalshi 15-minute windows · paper · {esc(C2.VERSION)}</p>',
                                 ' · Kalshi 15-minute windows · Production · live from Nov 18 · the paper record from Nov 14 is its comparison · '
                                 f'{esc(C2.VERSION)}</p>', 1)
@@ -862,6 +863,9 @@ def c2_block(state, parts=True):
                    f'<span class="sp-cell sp-c-market" data-l="Paper from Nov 14"><span class="mut" title="The same rule on paper from Nov 14, bids up {C2.HEADLINE} seconds after the open">'
                    f'paper {h["sold"]}–{n - h["sold"]} · {pct(h["roi"]) if n else "—"} on {n}</span></span>'
                    f'<span class="sp-cell num" data-l="Live record">{live["won"]}–{live["lost"]}{f" · {live["flat"]} flat" if live["flat"] else ""}</span>'
+                   # the paper record (from Nov 14) in the cells the Daily Markets scoreboard reads as the paper side; the live side it reads itself
+                   f'<span class="sp-cell num" data-l="Record">{h["sold"]}–{n - h["sold"]}</span>'
+                   f'<span class="sp-cell num" data-l="Return after fees">{pct(h["roi"]) if n else "—"}</span>'
                    f'<span class="sp-cell num" data-l="Live return"><span class="{"mut" if ln < 10 else "pos" if (live["roi"] or 0) > 0 else "neg"}">{pct(live["roi"]) if ln else "—"}</span></span>'
                    f'<span class="sp-cell num" data-l="Won v priced">live, before the exit fee</span>'
                    f'<span class="sp-cell num" data-l="Evidence">{min(ln, 30)}/30</span>'
@@ -1320,7 +1324,9 @@ def section(state=None):
         import sw15keep as K
         import leadswap_v2 as V2
         import sw15c2 as C2
-        intro = (f'<p class="scope sw15-intro">Paper · one rule · C v2, the S&amp;P 500 opening sweep (10c row), fresh from '
+        # 2026-11-29: the 10c row is live in Production from Nov 18; its paper record (from Nov 14) is its comparison.
+        intro = (f'<p class="scope sw15-intro">' + ('Production · live from Nov 18 · ' if _live_sweep() else 'Paper · ')
+                 + f'one rule · C v2, the S&amp;P 500 opening sweep (10c row), paper from '
                  f'{esc(_start(C2.FROM))} · read once, at 40 bets · A, B and C v1 retired Nov 13; the 15c and 25c rows retired Nov 18</p>')
         how = ('<details class="fold sw15-how"><summary>How the record is kept</summary>'
                + "".join(n if n.startswith("<") else f'<p class="sm">{esc(n)}</p>' for n in notes)

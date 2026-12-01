@@ -125,7 +125,8 @@ for m in prod_rows:
     src = re.search(r'data-source="([^"]+)"', m).group(1)
     row = SB.parse(m + "</details>")
     key = lane_names.PAIRS.get(src) or f'{src}|{row["sport"]}'
-    want = PO.lane_live(key, blob)
+    # an own-state lane (the S&P 500 opening sweep) is counted from its executor's own rows, as the Production page counts it
+    want = PO.tally(PL.sp_sweep_rows(), True) if lane_names.OWN_LIVE.get(src) == "sp_sweep" else PO.lane_live(key, blob)
     got = re.search(r'Live (\d+)–(\d+)|Live 0 settled', m)
     check(f"{src}: its live record is the Production page's own (production_overview.lane_live)",
           (int(got.group(1)), int(got.group(2))) if got.group(1) else (0, 0), (want["won"], want["lost"]))
