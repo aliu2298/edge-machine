@@ -8,6 +8,7 @@ line stays in the report).
 """
 import datetime as dt
 import html as _h
+import json
 import os
 import re
 from zoneinfo import ZoneInfo
@@ -96,8 +97,30 @@ def card(d=DIR, now=None):
             + (f'<ul class="sm">{"".join(items)}</ul>' if items else "") + '</div>')
 
 
+GAP_PATH = os.path.join(ROOT, "data", "feed_gap.json")
+
+
+def heartbeat_banner(path=GAP_PATH):
+    """A banner when the feeds heartbeat has gone quiet (data/feed_gap.json, heartbeat_status amber; 2026-12-01). Same style as the
+    overdue health card. "" when it is green, missing or unreadable."""
+    try:
+        with open(path) as f:
+            g = json.load(f)
+    except (OSError, ValueError):
+        return ""
+    if not isinstance(g, dict) or g.get("heartbeat_status") != "amber":
+        return ""
+    try:
+        hours = float(g.get("heartbeat_gap_hours"))
+    except (TypeError, ValueError):
+        return ""
+    return (f'<div class="health-card" id="heartbeat-gap"><b>Feeds</b> · <b class="neg">feed refresh overdue</b>'
+            f' · <span class="mut">the lane feeds were last refreshed about {hours:.0f} h ago (one is expected every 30 minutes), '
+            f'so a lane may not have published a bet it qualified for.</span></div>')
+
+
 def safe_card(d=DIR):
     try:
-        return card(d)
+        return card(d) + heartbeat_banner()
     except Exception:                                           # noqa: BLE001
         return ""
