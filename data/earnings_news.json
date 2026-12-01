@@ -168,7 +168,7 @@
    "time": "after-hours"
   }
  ],
- "calendar_at": "2026-12-01T20:00:43Z",
+ "calendar_at": "2026-12-01T21:00:34Z",
  "kpi_reads": [
   {
    "at": "2026-11-07T03:49:31Z",
@@ -8081,9 +8081,19 @@
     "width": 737179.487179488
    },
    "sym": "COST"
+  },
+  {
+   "at": "2026-12-01T21:01:28Z",
+   "event": "KXCOST-26DECCARDS",
+   "read": {
+    "median": 151400000.0,
+    "rungs": 10,
+    "width": 737179.487179488
+   },
+   "sym": "COST"
   }
  ],
- "last_run": "2026-12-01T20:02:46Z",
+ "last_run": "2026-12-01T21:01:41Z",
  "predictions": [
   {
    "call": {
@@ -9285,7 +9295,7 @@
    "call": {
     "entry": 9.415,
     "entry_ts": 1796070120,
-    "status": "open"
+    "status": "exit_no_fill"
    },
    "crowd_up": 0.688,
    "day": "2026-11-30",
@@ -9298,7 +9308,7 @@
    "random_side": 1,
    "reason": "Kalshi traders 69% Up on 24h taker volume.",
    "side": 1,
-   "status": "open",
+   "status": "exit_no_fill",
    "sym": "AMGN"
   },
   {
@@ -9320,28 +9330,59 @@
    "sym": "NEM"
   },
   {
+   "baselines": {
+    "random": {
+     "entry": 14.6705,
+     "entry_ts": 1796068920,
+     "exit": 14.7872,
+     "exit_ts": 1796156160,
+     "net": 0.005555,
+     "status": "settled"
+    },
+    "spy": {
+     "entry": 14.6705,
+     "entry_ts": 1796068920,
+     "exit": 14.7872,
+     "exit_ts": 1796156160,
+     "net": 0.005555,
+     "status": "settled"
+    },
+    "up": {
+     "entry": 14.6705,
+     "entry_ts": 1796068920,
+     "exit": 14.7872,
+     "exit_ts": 1796156160,
+     "net": 0.005555,
+     "status": "settled"
+    }
+   },
    "call": {
     "entry": 14.6705,
     "entry_ts": 1796068920,
-    "status": "open"
+    "exit": 14.7872,
+    "exit_ts": 1796156160,
+    "net": 0.005555,
+    "status": "settled"
    },
    "crowd_up": 0.765,
    "day": "2026-11-30",
    "entry_due": "2026-11-30T20:01:27Z",
    "exit_due": "2026-12-01T20:01:00Z",
    "family": "sentiment",
+   "graded_at": "2026-12-01T21:01:29Z",
    "id": "sentiment:SPY:2026-11-30",
    "logged_at": "2026-11-30T20:01:27Z",
+   "net": 0.005555,
    "perp": "KXSPYPERP",
    "random_side": 1,
    "reason": "Kalshi traders 76% Up on 24h taker volume.",
    "side": 1,
-   "status": "open",
+   "status": "settled",
    "sym": "SPY"
   },
   {
    "call": {
-    "status": "pending"
+    "status": "no_fill"
    },
    "crowd_up": 0.672,
    "day": "2026-12-01",
@@ -9354,12 +9395,12 @@
    "random_side": -1,
    "reason": "Kalshi traders 67% Up on 24h taker volume.",
    "side": 1,
-   "status": "pending",
+   "status": "no_fill",
    "sym": "ADP"
   },
   {
    "call": {
-    "status": "pending"
+    "status": "no_fill"
    },
    "crowd_up": 0.676,
    "day": "2026-12-01",
@@ -9372,7 +9413,7 @@
    "random_side": -1,
    "reason": "Kalshi traders 68% Up on 24h taker volume.",
    "side": 1,
-   "status": "pending",
+   "status": "no_fill",
    "sym": "UNH"
   }
  ],
