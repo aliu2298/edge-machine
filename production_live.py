@@ -17,7 +17,8 @@ PATH = os.path.join(ROOT, "data", "live_record.json")
 GAP_BETS = 1.0              # a gap beyond about one bet is explained
 SETTLED = ("won", "lost")
 LANE_NAMES = {"o35_cheap_no": "Over 3.5 cheap NO", "nba_wm_yes": "NBA margin YES · all live since Nov 3 (pooled rules)", "nba_wm_nofade": "NBA margin NO · all live since Nov 3 (pooled rules)",
-              "top5_dip": "Top-5 goalless dip", "arg_dip": "Argentina goalless dip"}
+              "top5_dip": "Top-5 goalless dip", "arg_dip": "Argentina goalless dip",
+              "sp_sweep": "S&P 500 opening sweep, 10c sell 3x · from Nov 18"}
 CLUSTERED = ("commodities_fav", "crypto_fav")    # the paper record counts one result per market-day (a day's rungs grade together)
 EXITS = {"o35_cheap_no", "nba_wm_yes"}      # lanes that sell early: an export from before the trades schema counted only their held-to-settle bets
 # The Production pairs the follower runs from its own state files (no orders_placed rows), and the live rows each reads: pair key -> (lane in
@@ -116,6 +117,51 @@ def own_rows(live_blob, key, v3_since=None, v4_since=None):
     if lane in OWN_FROM:                 # relaunched on a fresh record: the earlier run is history (production_overview.build)
         return [r for r in rows if str(r.get("ko") or "")[:10] >= OWN_FROM[lane]]
     return list(rows)
+
+
+# 2026-11-29: every LIVE feed the site publishes (an executor's decisions or a live ledger snapshot in data/) and the own-state lane(s) it
+# belongs to. test_live_lanes_listed.py fails if a data/*_decisions.json or data/*_live.json file is not here, or if a lane here is missing
+# from production.html (running, waiting or retired), so a live lane cannot go unlisted again.
+LIVE_FEEDS = {
+    "arg_dip_decisions.json": ("arg_dip",), "arg_dip_live.json": ("arg_dip",),
+    "top5_dip_decisions.json": ("top5_dip",), "top5_dip_live.json": ("top5_dip",),
+    "nba_wm_decisions.json": ("nba_wm_yes", "nba_wm_nofade"),
+    "sp_sweep_decisions.json": ("sp_sweep",),
+}
+# The S&P 500 opening sweep (lane sp_sweep_10c), LIVE on Kalshi since 2026-11-18 from its own executor: its whitelisted public decision
+# rows (sp_sweep_publish.py -> data/sp_sweep_decisions.json) are its live record. One entered window = one trade.
+SP_SWEEP_PATH = os.path.join(ROOT, "data", "sp_sweep_decisions.json")
+SP_SWEEP_FROM = "2026-11-18"
+SP_SWEEP_LANE = "sp_sweep"
+
+
+def sp_sweep_rows(path=None):
+    """The sweep's entered windows as own-state trade rows (id, ko, side, st, r, g, w): r = (sold x sold price + the rest paid at settlement)
+    / cost - 1, the executor's own figures. The entry is a resting bid (no fee); the exit fee is not in its rows, so r is before it.
+    A window not yet settled and not fully sold is open."""
+    try:
+        with open(path or SP_SWEEP_PATH) as f:
+            dec = (json.load(f) or {}).get("decisions") or {}
+    except (OSError, ValueError):
+        return []
+    out = []
+    for key, d in sorted(dec.items(), key=lambda kv: str(kv[1].get("open") or "")):
+        if d.get("outcome") != "entered" or not d.get("fill_side"):
+            continue
+        q, px = float(d.get("qty") or 0), float(d.get("fill_price") or 0)
+        if q <= 0 or px <= 0:
+            continue
+        sold = float(d.get("sold") or 0)
+        done = sold >= q - 1e-9 or d.get("result") in ("yes", "no")
+        row = dict(id=str(d.get("ticker") or key), ko=str(d.get("open") or "")[:16], side=d["fill_side"], w=round(q * px, 4), src="decisions")
+        if not done:
+            out.append(dict(row, st="open", r=None, g=None))
+            continue
+        held = max(0.0, q - sold)
+        pay = sold * float(d.get("sold_price") or 0) + held * (1.0 if d.get("result") == d["fill_side"] else 0.0)
+        r = pay / (q * px) - 1.0
+        out.append(dict(row, st="flat" if abs(r) <= 0.02 else "won" if r > 0 else "lost", r=round(r, 4), g=round(r, 4)))
+    return out
 
 
 FLAT = 0.02                 # flat (F): within +-2% of cost before OR after fees; W: above +2% after fees and not flat; L: the rest

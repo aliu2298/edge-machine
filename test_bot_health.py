@@ -121,7 +121,9 @@ with tempfile.TemporaryDirectory() as d:
         "- amber · Chaos replay · last run 26 h ago\n- red · Trading engine · not cycling for 12 min\n"
         f"- amber · {GUARDED.title()} engine · the {GUARDED} is stale\n")
     open(os.path.join(d, "notes.md"), "w").write("not a report")
-    c = DH.card(d)
+    import datetime as _dt
+    NOW = _dt.datetime(2026, 10, 31, 13, 0, tzinfo=_dt.timezone.utc)          # 08:00 CDT, half an hour after the 07:30 CT report
+    c = DH.card(d, now=NOW)
     t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", c))
     check("the newest report (am of the 31st after pm of the 30th), its verdict and time",
           ("1 red, 2 amber" in t, "checked 2026-10-31 07:30 CT" in t, "2026-10-31-am.md" in c), (True, True, True))
@@ -129,6 +131,16 @@ with tempfile.TemporaryDirectory() as d:
           re.findall(r'<li class="(\w+)">', c), ["red", "amber", "amber"])
     check("a line the public pages cannot carry shows only its status", "a component · detail in the report" in t, True)
     check("the card passes the copy guard and the money guard", (sandbox_audit.COPY_RE.search(t), H.guard(t)), (None, []))
+    # 2026-11-30: a report older than 14 h is not shown as current; the card says the check is overdue and folds the old lines away.
+    old = DH.card(d, now=NOW + _dt.timedelta(hours=19.5))
+    to = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", old))
+    check("past 14 h the card leads with 'health check overdue', the report's age and a link to it",
+          ("health check overdue" in to, "20 h ago" in to, "2026-10-31-am.md" in old), (True, True, True))
+    check("the old reds sit in a fold labelled as the last report, not current; the verdict is not the headline",
+          ("not current</summary>" in old, old.index("<details") < old.index('<li class="red">'), '<b class="neg">1 red, 2 amber</b>' in old), (True, True, False))
+    check("at 14 h it is still current", "health check overdue" in DH.card(d, now=NOW + _dt.timedelta(hours=13.4)), False)
+    check("a report with no Checked line is aged from its slot (am = 07:30 CT)",
+          DH.checked_at(dict(checked=None), "2026-10-31-pm.md").isoformat(), "2026-10-31T19:30:00-05:00")
     open(os.path.join(d, "2026-11-01-am.md"), "w").write("Everything fine\n")
     check("a newest report out of format says so", "not in the expected format" in DH.card(d), True)
 import sandbox_build
