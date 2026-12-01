@@ -2,12 +2,12 @@
  "balances": {
   "kalshi": "OK",
   "polymarket": "unknown",
-  "read_at": "2026-11-30T00:08",
+  "read_at": "2026-12-01T00:05",
   "rule": "LOW under the threshold set on the server"
  },
  "engine": {
-  "beat_age_s": 513,
-  "cycle": 111,
+  "beat_age_s": 474,
+  "cycle": 117,
   "last_error": null,
   "mode": "LIVE",
   "service_active": true,
@@ -78,13 +78,13 @@
   "kalshi": 6
  },
  "pnl_sign": {
-  "today": "down",
-  "yesterday": "up"
+  "today": "flat",
+  "yesterday": "down"
  },
- "published_at": "2026-11-30T23:23:02+00:00",
+ "published_at": "2026-12-01T00:23:01+00:00",
  "schema": 1,
  "server": {
-  "backup_age_h": 16.9,
+  "backup_age_h": 17.9,
   "disk_pct": 36,
   "jobs": {
    "bot-backup": {
@@ -100,6 +100,6 @@
     "timer": "active"
    }
   },
-  "mem_free_mb": 506
+  "mem_free_mb": 515
  }
 }
