@@ -97,32 +97,30 @@ def live_stats(picks, backfill=False):
 # records cover the same nights. No control is ever its own row.
 RULE_START = {"v1": Q.REGISTERED, "cushion": V2_RULES_DAY, "value": V2_RULES_DAY}
 # A control chosen for Production (2026-11-29, Olu): the 2H over line in every game. The 90% filter stays Sandbox paper. The page says "in
-# Production" only once the stages file holds a Production pair for the control's lane; until then "chosen for Production, not live yet".
+# Production" only once nba_qlines_production.pairs() lists the pair (own-feed lanes are never in data/stages.json; it lists it from GO_LIVE).
 PROD_CONTROL = {("2H", "over", "v1"): "NBA 2H over 100.5 · every game · Nov 23 rules"}
-PROD_CONTROL_LANE = {("2H", "over", "v1"): "qlines_2H_over_blind"}
 
 
-def prod_pair(sec, d, kind, stages=None):
-    """The Production pair key (lane|sport) of this rule's control when the stages file has it at stage production, else None."""
-    lane = PROD_CONTROL_LANE.get((sec, d, kind))
-    if not lane:
+def prod_pair(sec, d, kind, now=None, listing=None):
+    """The Production pair key (lane|sport) of this rule's control once it is live (nba_qlines_production.pairs()), else None.
+    `listing` stands in for that pairs() dict in tests."""
+    if (sec, d, kind) not in PROD_CONTROL:
         return None
-    if stages is None:
-        try:
-            import json
-            with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "stages.json")) as f:
-                stages = json.load(f)
-        except Exception:                                       # noqa: BLE001
-            stages = {}
-    pairs = stages.get("pairs", stages) if isinstance(stages, dict) else {}
-    return next((k for k, v in pairs.items() if k.split("|")[0] == lane and isinstance(v, dict) and v.get("stage") == "production"), None)
+    try:
+        import nba_qlines_production as QP
+        ps = listing if listing is not None else QP.pairs(now)
+        return QP.PAIR if QP.PAIR in (ps or {}) else None
+    except Exception:                                           # noqa: BLE001
+        return None
 
 
-def prod_note(sec, d, kind, stages=None):
+def prod_note(sec, d, kind, now=None, listing=None):
     """'in Production' / 'chosen for Production, not live yet' for a control picked for Production, else ''."""
     if (sec, d, kind) not in PROD_CONTROL:
         return ""
-    return "in Production" if prod_pair(sec, d, kind, stages) else "chosen for Production, not live yet"
+    return "in Production" if prod_pair(sec, d, kind, now, listing) else "chosen for Production, not live yet"
+
+
 FILTER_LABEL, CONTROL_LABEL = f"with {Q.THRESHOLD * 100:.0f}% filter", "every game (control)"
 
 
