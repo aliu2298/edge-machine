@@ -213,10 +213,20 @@ publish_ledger() {
   if ! python3 momentum_rot.py; then
     echo "momentum_rot failed — continuing to publish the ledger"
   fi
+  # Momentum 30-day, Kalshi 5 (momentum_k5.py): the paper twin's replay and the Friday table. No order, no key beyond the
+  # market-data one. Non-fatal for the same reason.
+  if ! python3 momentum_k5.py; then
+    echo "momentum_k5 failed — continuing to publish the ledger"
+  fi
   git add -- data/market_ledger.json
   if [ -f data/momentum_rot_ledger.json ]; then
     git add -- data/momentum_rot_ledger.json
   fi
+  for f in data/momentum_k5_ledger.json data/momentum_k5_leads.json; do
+    if [ -f "$f" ]; then
+      git add -- "$f"
+    fi
+  done
   if [ -f data/sp500.json ]; then
     git add -- data/sp500.json
   fi
@@ -341,7 +351,7 @@ staged_only_ledger() {
     [ -z "$f" ] && continue
     any=1
     case "$f" in
-      data/market_ledger.json|data/sp500.json|data/market_fills.json|data/momentum_rot_ledger.json) ;;
+      data/market_ledger.json|data/sp500.json|data/market_fills.json|data/momentum_rot_ledger.json|data/momentum_k5_ledger.json|data/momentum_k5_leads.json) ;;
       *)
         echo "refusing: staged path ${f} is not ledger data"
         return 1
@@ -381,7 +391,7 @@ ledger_files_are_pushable() {
       # :oldmode newmode oldsha newsha status
       read -r oldmode newmode _ _ status <<< "${meta#:}"
       case "$path" in
-        data/market_ledger.json|data/sp500.json|data/market_fills.json|data/momentum_rot_ledger.json) ;;
+        data/market_ledger.json|data/sp500.json|data/market_fills.json|data/momentum_rot_ledger.json|data/momentum_k5_ledger.json|data/momentum_k5_leads.json) ;;
         *)
           echo "refusing: commit ${c} touches ${path}, not only ledger data"
           return 1
@@ -452,7 +462,7 @@ ahead_is_ledger_only() {
     while IFS= read -r f; do
       [ -z "$f" ] && continue
       case "$f" in
-        data/market_ledger.json|data/sp500.json|data/market_fills.json|data/momentum_rot_ledger.json) ;;
+        data/market_ledger.json|data/sp500.json|data/market_fills.json|data/momentum_rot_ledger.json|data/momentum_k5_ledger.json|data/momentum_k5_leads.json) ;;
         *)
           echo "refusing: commit ${c} touches ${f}, not only ledger data"
           return 1

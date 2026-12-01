@@ -1755,7 +1755,7 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
             f'<div class="tbl"><table>{pairs_head}{rows}</table></div>'
             + PL.details_fold(own_items.get(g, [])) + _bucket_priority_html(g, nba_wm) + f'{older_html}</details>')
     pairs_html = ("".join(sections) + PL.gap_section(live_gap_rows, paper_bets, {l.get('sandbox_quote') for l in leads if l.get('sandbox_quote')},
-                                                                  _feed_from(leads), horizon=(now_dt - datetime.timedelta(days=KEEP_SETTLED_DAYS)).isoformat()) + PL.no_orders_fold(no_order_rows) + PL.lanes_table(live_blob) + PL.pulled_table(live_blob, name) + PL.raised_fold(raised_rows) +
+                                                                  _feed_from(leads), horizon=(now_dt - datetime.timedelta(days=KEEP_SETTLED_DAYS)).isoformat()) + PL.no_orders_fold(no_order_rows) + PL.momentum_table(live_blob) + PL.lanes_table(live_blob) + PL.pulled_table(live_blob, name) + PL.raised_fold(raised_rows) +
                   ('<p class="sm mut">Since Production is the follower\'s own fills, priced from the exchange\'s fills and fees and counted from the pair\'s Production date (or its stake raise), return per unit staked after fees, '
                    f'read {esc((live_blob or {}).get("generated") or "not yet")}. Paper is the Sandbox grade of the same bets, kept in the Sandbox record.</p>' if live_blob else "") +
                   '<p class="sm mut">Reaches the feed counts the pair\'s bets the feed could publish. A tip is unreachable when no Kalshi or Polymarket US market was listed for it, or its Kalshi market had no verified start time, so it stays in the Sandbox record and the feed cannot carry it.</p>'

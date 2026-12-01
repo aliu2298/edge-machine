@@ -17,8 +17,12 @@ EARLY_N = 10                         # under this many settled bets a return is 
 # The own-state lanes the follower runs from its own state files, and the lane a Production pair's live bets are read from.
 OWN_RUNNING = ("arg_dip", "sp_sweep")     # sp_sweep: the S&P 500 opening sweep, live on Kalshi since 2026-11-18 (its own executor)           # nba_wm_yes and nba_wm_nofade went back to the Sandbox 2026-11-28: their live fills are Retired lines
 OWN_RETIRED = ("o35_cheap_no", "top5_dip", "nba_wm_yes", "nba_wm_nofade")
-OWN_GROUP = {"sp_sweep": "Crypto · Econ · S&P", "nba_wm_yes": "NBA", "nba_wm_nofade": "NBA", "arg_dip": "Soccer", "o35_cheap_no": "Soccer", "top5_dip": "Soccer"}
+# momentum_k5 (Kalshi stock perps) has its group and rule here but is NOT in OWN_RUNNING: it joins that list, and production_live.LIVE_FEEDS,
+# in the same change that takes it live, so it is never listed as a Production lane before it is one.
+OWN_GROUP = {"momentum_k5": "Crypto · Econ · S&P", "sp_sweep": "Crypto · Econ · S&P", "nba_wm_yes": "NBA", "nba_wm_nofade": "NBA", "arg_dip": "Soccer", "o35_cheap_no": "Soccer", "top5_dip": "Soccer"}
 OWN_RULE = {
+    "momentum_k5": ("Holds up to five S&P 500 stocks that are up over every window from three years to one week, as Kalshi stock perps; "
+                    "checked each Friday close, sold when the 21-day return is 0 or below. Its paper twin and SPY sit in the same row."),
     "sp_sweep": ("Rests a 10c bid on both sides of each S&P 500 15-minute window at the open and sells a fill at 3x; the paper record "
                  "from Nov 14 is its comparison on the Daily Markets page. The return is before the exit fee."),
     "nba_wm_yes": "Backs the Yes side of an NBA win-margin bracket and sells in two parts on the way up.",

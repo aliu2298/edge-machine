@@ -109,6 +109,32 @@ def _card(v, r):
             f'{_stats_table(r)}{ref}{_pending(r)}{_holdings(r)}{_trades(r)}</div>')
 
 
+def k5_card(state=None):
+    """The Kalshi 5 rule's paper twin (momentum_k5.py): the same table as the other rules, on its own universe. "" when unavailable."""
+    try:
+        import momentum_k5 as K
+        state = K.load() if state is None else state
+        b, r = K.BACKTEST, state.get("result")
+        ref = (f'<b>Replay reference, not part of the record:</b> {b["cagr"] * 100:.1f}% a year · {b["maxdd"] * 100:.0f}% max drawdown · '
+               f'Sharpe {b["sharpe"]:.2f} against SPY\'s {b["spy_sharpe"]:.2f} (Jan 2024 to Nov 2026, 10 bp a side, {b["holdings"]} holdings, '
+               f'the list of stocks as it stood in Nov 2026).')
+        rule = ('The 30-day rule on a smaller list: only S&amp;P 500 stocks that also trade as a stock perp on Kalshi, five holdings. '
+                'Exit when the 21-day return is 0 or below, then fill from the names up over every window, best 63-day return first. '
+                'This is the paper twin: ideal fills at the stock\'s next open, 10 bp a side. It never skips a name.')
+        if not r:
+            return (f'<div class="mom-card" id="{esc(K.LANE)}"><h3>{esc(K.NAME)} {L.sig("scheduled", "n")}</h3>'
+                    f'<p class="sm mut">Rule id {esc(K.LANE)} · from the {esc(K.START_CHECK)} close · none yet</p>'
+                    f'<p class="sm">{rule}</p><p class="sm mut">{ref}</p></div>')
+        v_ = r["verdict"]
+        note = state.get("note")
+        return (f'<div class="mom-card" id="{esc(K.LANE)}"><h3>{esc(K.NAME)} {L.sig(v_["text"], v_["tone"])}</h3>'
+                f'<p class="sm mut">Rule id {esc(K.LANE)} · paper twin · {esc(span(r))}</p><p class="sm">{rule}</p>'
+                f'{_stats_table(r)}<p class="sm mut">{ref}</p>{f"<p class=sm>{esc(note)}</p>" if note else ""}'
+                f'{_pending(r)}{_holdings(r)}{_trades(r)}</div>')
+    except Exception:                                            # noqa: BLE001  the other rules' cards never depend on this one
+        return ""
+
+
 def section(state=None):
     state = M.load() if state is None else state
     res = state.get("results") or {}
@@ -121,7 +147,8 @@ def section(state=None):
             inner += (f'<p class="sm mut"><b>{esc(NAMES[v])}</b> (rule id {esc(v)}) · scheduled, from the {esc(M.START_CHECK)} close · '
                       f'Backtest reference, not part of the record: {b["cagr"] * 100:.1f}% a year · '
                       f'{b["maxdd"] * 100:.0f}% max drawdown · Sharpe {b["sharpe"]:.2f} ({b["holdings"]} holdings, the index as it was each day).</p>')
-        return L.section(SECTION_ID, "Momentum rotation (paper)", "2 rules · starts " + esc(M.START_CHECK), inner)
+        inner += k5_card()
+        return L.section(SECTION_ID, "Momentum rotation (paper)", "3 rules · starts " + esc(M.START_CHECK), inner)
     read, early = ranked(res)
     cards = "".join(_card(v, res[v]) for v in read)
     if early:
@@ -134,7 +161,7 @@ held; the random shadow keeps the same slot count and exit rule but fills random
 book). The record is replayed from {esc(M.START_CHECK)} on every run from adjusted prices, so a dividend cannot drift an old entry.
 Review at {M.REVIEW_TRADES} closed trades or {M.REVIEW_MONTHS} months: it passes only if its Sharpe beats both SPY and its
 random shadow; otherwise it stays paper or retires. Last bar read: {esc(state.get("last_bar") or "none yet")}.</div>""", cls="fold trade-method")
-    return L.section(SECTION_ID, "Momentum rotation (paper)", f"2 rules · from {esc(M.START_CHECK)}", cards + note)
+    return L.section(SECTION_ID, "Momentum rotation (paper)", f"3 rules · from {esc(M.START_CHECK)}", cards + k5_card() + note)
 
 
 def safe_section():
@@ -149,4 +176,10 @@ def counts(state=None):
     """(rules running, closed trades) for the Trading page's header tiles."""
     state = M.load() if state is None else state
     res = state.get("results") or {}
-    return len(M.VARIANTS), sum(r.get("closed", 0) for r in res.values())
+    n, closed = len(M.VARIANTS), sum(r.get("closed", 0) for r in res.values())
+    try:
+        import momentum_k5 as K
+        n, closed = n + 1, closed + ((K.load().get("result") or {}).get("closed", 0))
+    except Exception:                                            # noqa: BLE001
+        pass
+    return n, closed
