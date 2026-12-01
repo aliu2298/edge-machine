@@ -42,8 +42,10 @@ check("the YES live record is labelled won–flat–lost (22 flat exits within 2
 check("the dated reason shows on both", ret.count("Retired 2026-11-29: the in-game price spike") >= 2 and P.RETIRE_REASON.startswith("Retired 2026-11-29: "), True)
 check("the lanes that read other replays keep running", all(f'id="{a}"' in rules for a in ("wm-yes-610-row", "wm-no85-1h-row")), True)
 tiles = h[h.find('class="tiles sp-tiles"'):h.find('class="tiles sp-tiles"') + 1500]
-check("with no NBA lane live, the live and since-Production tiles are labelled as the retired win margin history",
-      ("win margin, retired · W–F–L" in tiles, "since Production" in tiles), (True, False))      # 2026-11-30: three short tiles
+import nba_qlines_production as _QP
+_live = _QP.PAIR in (_QP.pairs() or {})                   # 2026-12-01: the 2H over line in every game takes the live tile once listed
+check("the live tile is the retired win margin history while no NBA lane is live, the 2H over line once it is; no since-Production tile",
+      ("win margin, retired · W–F–L" in tiles, "2H over every game · live" in tiles, "since Production" in tiles), (not _live, _live, False))
 import nba_qlines_build as QB
 check("the 2H over control takes the live tile only once nba_qlines_production lists its pair (never data/stages.json)",
       (QB.prod_pair("2H", "over", "v1", listing={}), QB.prod_pair("2H", "over", "v1", listing={"qlines_2H_over_blind|nba_2h": {"stage": "production"}}),
