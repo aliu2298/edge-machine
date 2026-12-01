@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-12-01T18:28:17+00:00",
+ "board_built_at": "2026-12-01T18:30:47+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -150,41 +150,6 @@
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24BOLAMB-BOL",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "miss"
-  },
-  "2026-11-24|Niklas Schell|Filippo Romano|Niklas Schell to win \u00b7 Challenger underdog who has won here": {
-   "away": "Filippo Romano",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "Niklas Schell to win",
-   "home": "Niklas Schell",
-   "id": "2026-11-24|Niklas Schell|Filippo Romano|Niklas Schell to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T18:30Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Niklas Schell v Filippo Romano",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.12,
-   "published_at": "2026-11-24T19:07:36+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "Niklas Schell to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV24SCHROM",
-    "market": "KXATPCHALLENGERMATCH-26NOV24SCHROM-SCH",
-    "outcome": "Niklas Schell",
-    "outcome_side": "yes",
-    "price_at_log": 0.12,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24SCHROM-SCH",
    "source": "challenger_won_here",
    "sport": "tennis",
    "status": "miss"
@@ -784,6 +749,43 @@
    "sport": "tennis",
    "status": "hit"
   },
+  "2026-12-01|Axel Nefve|Victor Pagotto|Axel Nefve to win \u00b7 Challenger underdog who has won here": {
+   "away": "Victor Pagotto",
+   "bet": {
+    "kind": "match_result",
+    "side": "home"
+   },
+   "date": "2026-12-01",
+   "edge_at_log": null,
+   "first_seen": "2026-12-01",
+   "headline": "Axel Nefve to win",
+   "home": "Axel Nefve",
+   "id": "2026-12-01|Axel Nefve|Victor Pagotto|Axel Nefve to win \u00b7 Challenger underdog who has won here",
+   "kickoff": "2026-12-01T21:30Z",
+   "lane": "production",
+   "last_seen": "2026-12-01",
+   "last_seen_at": "2026-12-01T18:30:47+00:00",
+   "league": "Tennis",
+   "match": "Axel Nefve v Victor Pagotto",
+   "pair": "challenger_won_here|tennis",
+   "price_at_log": 0.64,
+   "published_at": "2026-12-01T18:30:47+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 179,
+   "route": {
+    "claim": "Axel Nefve to win",
+    "event": "KXATPCHALLENGERMATCH-26DEC01NEFPAG",
+    "market": "KXATPCHALLENGERMATCH-26DEC01NEFPAG-NEF",
+    "outcome": "Axel Nefve",
+    "outcome_side": "yes",
+    "price_at_log": 0.64,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01NEFPAG-NEF",
+   "source": "challenger_won_here",
+   "sport": "tennis",
+   "status": "pending"
+  },
   "2026-12-01|Cem Ilkel|Radu Albot|Cem Ilkel to win \u00b7 Challenger underdog who has won here": {
    "away": "Radu Albot",
    "bet": {
@@ -974,11 +976,11 @@
    "kickoff": "2026-12-01T20:20Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T18:28:17+00:00",
+   "last_seen_at": "2026-12-01T18:30:47+00:00",
    "league": "Tennis",
    "match": "Ignacio Antonio Becerra Otarola v Javier Barranco Cosano",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.13,
+   "price_at_log": 0.15,
    "published_at": "2026-12-01T17:30:41+00:00",
    "published_late": false,
    "published_min_before_kickoff": 169,
@@ -988,7 +990,7 @@
     "market": "KXATPCHALLENGERMATCH-26DEC01BARBEC-BEC",
     "outcome": "Ignacio Antonio Becerra Otarola",
     "outcome_side": "yes",
-    "price_at_log": 0.13,
+    "price_at_log": 0.15,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01BARBEC-BEC",
@@ -1046,11 +1048,11 @@
    "kickoff": "2026-12-01T19:10Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T18:28:17+00:00",
+   "last_seen_at": "2026-12-01T18:30:47+00:00",
    "league": "Tennis",
    "match": "Luciano Emanuel Ambrogi v Samuel Heredia",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.31,
+   "price_at_log": 0.25,
    "published_at": "2026-12-01T16:14:53+00:00",
    "published_late": false,
    "published_min_before_kickoff": 175,
@@ -1060,7 +1062,7 @@
     "market": "KXATPCHALLENGERMATCH-26DEC01AMBHER-AMB",
     "outcome": "Luciano Emanuel Ambrogi",
     "outcome_side": "yes",
-    "price_at_log": 0.31,
+    "price_at_log": 0.25,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01AMBHER-AMB",
@@ -1398,11 +1400,11 @@
    "kickoff": "2026-12-01T19:10Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T18:28:17+00:00",
+   "last_seen_at": "2026-12-01T18:30:47+00:00",
    "league": "Tennis",
    "match": "Tomas Farjat v Ignacio Monzon",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.46,
+   "price_at_log": 0.47,
    "published_at": "2026-12-01T16:14:53+00:00",
    "published_late": false,
    "published_min_before_kickoff": 175,
@@ -1412,7 +1414,7 @@
     "market": "KXATPCHALLENGERMATCH-26DEC01MONFAR-FAR",
     "outcome": "Tomas Farjat",
     "outcome_side": "yes",
-    "price_at_log": 0.46,
+    "price_at_log": 0.47,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01MONFAR-FAR",
@@ -1478,7 +1480,7 @@
    "sandbox_roi_fee": -0.4051,
    "timing": {
     "late": [],
-    "timed": 30,
+    "timed": 31,
     "under_target": 1
    }
   }
@@ -1497,5 +1499,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-01T18:28:17+00:00"
+ "updated_at": "2026-12-01T18:30:47+00:00"
 }
