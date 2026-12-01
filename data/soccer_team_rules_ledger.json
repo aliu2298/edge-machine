@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-01T21:02:13.428183+00:00",
+ "last_run": "2026-12-01T22:02:30.282637+00:00",
  "rules": {
   "T1": {
    "picks": [
@@ -6194,11 +6194,14 @@
      "logged": "2026-12-01T18:32:36.046563+00:00",
      "match": "Coventry City v Ipswich Town",
      "opponent": "Ipswich Town",
+     "payout": 1.0,
      "price": 0.82,
+     "profit": 20.43,
      "rule": "T7",
+     "settled": "2026-12-01T22:02:30.282637+00:00",
      "side": "no",
      "start": "2026-12-01T20:00Z",
-     "status": "open",
+     "status": "won",
      "sub": "Coventry over 2.5 goals",
      "team": "Coventry City",
      "team_side": "home",
@@ -6221,11 +6224,14 @@
      "logged": "2026-12-01T18:32:36.046563+00:00",
      "match": "Coventry City v Ipswich Town",
      "opponent": "Coventry City",
+     "payout": 1.0,
      "price": 0.86,
+     "profit": 15.15,
      "rule": "T7",
+     "settled": "2026-12-01T22:02:30.282637+00:00",
      "side": "no",
      "start": "2026-12-01T20:00Z",
-     "status": "open",
+     "status": "won",
      "sub": "Ipswich Town over 2.5 goals",
      "team": "Ipswich Town",
      "team_side": "away",
@@ -6626,14 +6632,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-28T21:16:49.125888+00:00",
-   "candidates": 0,
-   "due": 0,
-   "labelled": 0,
-   "matched": 0,
-   "new": 0
-  },
-  {
    "at": "2026-11-28T22:02:03.875750+00:00",
    "candidates": 1,
    "due": 1,
@@ -7027,6 +7025,14 @@
   },
   {
    "at": "2026-12-01T21:02:13.428183+00:00",
+   "candidates": 0,
+   "due": 0,
+   "labelled": 0,
+   "matched": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-01T22:02:30.282637+00:00",
    "candidates": 0,
    "due": 0,
    "labelled": 0,
