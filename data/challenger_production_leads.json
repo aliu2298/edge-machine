@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-12-01T08:01:30+00:00",
+ "board_built_at": "2026-12-01T08:40:44+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -1308,6 +1308,80 @@
    "source": "challenger_won_here",
    "sport": "tennis",
    "status": "hit"
+  },
+  "2026-12-01|Cem Ilkel|Radu Albot|Cem Ilkel to win \u00b7 Challenger underdog who has won here": {
+   "away": "Radu Albot",
+   "bet": {
+    "kind": "match_result",
+    "side": "home"
+   },
+   "date": "2026-12-01",
+   "edge_at_log": null,
+   "first_seen": "2026-12-01",
+   "headline": "Cem Ilkel to win",
+   "home": "Cem Ilkel",
+   "id": "2026-12-01|Cem Ilkel|Radu Albot|Cem Ilkel to win \u00b7 Challenger underdog who has won here",
+   "kickoff": "2026-12-01T11:30Z",
+   "lane": "production",
+   "last_seen": "2026-12-01",
+   "last_seen_at": "2026-12-01T08:40:44+00:00",
+   "league": "Tennis",
+   "match": "Cem Ilkel v Radu Albot",
+   "pair": "challenger_won_here|tennis",
+   "price_at_log": 0.44,
+   "published_at": "2026-12-01T08:40:44+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 169,
+   "route": {
+    "claim": "Cem Ilkel to win",
+    "event": "KXATPCHALLENGERMATCH-26DEC01ALBILK",
+    "market": "KXATPCHALLENGERMATCH-26DEC01ALBILK-ILK",
+    "outcome": "Cem Ilkel",
+    "outcome_side": "yes",
+    "price_at_log": 0.44,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01ALBILK-ILK",
+   "source": "challenger_won_here",
+   "sport": "tennis",
+   "status": "pending"
+  },
+  "2026-12-01|Rares Teodor Pieleanu|Aidan McHugh|Rares Teodor Pieleanu to win \u00b7 Challenger underdog who has won here": {
+   "away": "Aidan McHugh",
+   "bet": {
+    "kind": "match_result",
+    "side": "home"
+   },
+   "date": "2026-12-01",
+   "edge_at_log": null,
+   "first_seen": "2026-12-01",
+   "headline": "Rares Teodor Pieleanu to win",
+   "home": "Rares Teodor Pieleanu",
+   "id": "2026-12-01|Rares Teodor Pieleanu|Aidan McHugh|Rares Teodor Pieleanu to win \u00b7 Challenger underdog who has won here",
+   "kickoff": "2026-12-01T11:30Z",
+   "lane": "production",
+   "last_seen": "2026-12-01",
+   "last_seen_at": "2026-12-01T08:40:44+00:00",
+   "league": "Tennis",
+   "match": "Rares Teodor Pieleanu v Aidan McHugh",
+   "pair": "challenger_won_here|tennis",
+   "price_at_log": 0.28,
+   "published_at": "2026-12-01T08:40:44+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 169,
+   "route": {
+    "claim": "Rares Teodor Pieleanu to win",
+    "event": "KXATPCHALLENGERMATCH-26DEC01MCHPIE",
+    "market": "KXATPCHALLENGERMATCH-26DEC01MCHPIE-PIE",
+    "outcome": "Rares Teodor Pieleanu",
+    "outcome_side": "yes",
+    "price_at_log": 0.28,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01MCHPIE-PIE",
+   "source": "challenger_won_here",
+   "sport": "tennis",
+   "status": "pending"
   }
  },
  "pairs": {
@@ -1318,9 +1392,9 @@
    "ready_at": "2026-11-21T00:00:00+00:00",
    "route": "moved by hand on 2026-11-20",
    "routing": {
-    "leads": 37,
+    "leads": 39,
     "problem": null,
-    "routed": 37,
+    "routed": 39,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -1332,7 +1406,7 @@
    "sandbox_roi_fee": -0.3694,
    "timing": {
     "late": [],
-    "timed": 21,
+    "timed": 23,
     "under_target": 0
    }
   }
@@ -1341,5 +1415,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-01T08:01:30+00:00"
+ "updated_at": "2026-12-01T08:40:44+00:00"
 }
