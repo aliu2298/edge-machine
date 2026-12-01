@@ -62,61 +62,17 @@ def method(idle):
 
 # Plain-English names (2026-11-11, Olu: "plain-English rule names"): a team's label read as words. O+ / O- = scores at least / less
 # than its league's average, D+ / D- = concedes at least / less. The codes stay inside each rule's fold.
-_O = {"O+": "attacking", "O-": "low-scoring"}
-_D = {"D+": "leaky", "D-": "tight"}
+import rule_names as RN
 
-
-def label_words(part):
-    """'O+D-' -> 'attacking, tight'; 'O+' -> 'attacking'; 'D-' -> 'tight'."""
-    part = part.replace("−", "-")
-    if len(part) == 4:
-        return f"{_O[part[:2]]}, {_D[part[2:]]}"
-    return _O.get(part) or _D[part]
-
-
-def _a(words):
-    return ("an " if words[0] in "aeiou" else "a ") + words
-
-
-def test_words(test):
-    """A match test in words: 'two attacking, tight sides meet', 'a tight side meets an attacking one', 'either side is low-scoring'."""
-    if test[0] == "either":
-        return f"either side is {label_words(test[1])}"
-    _, x, y = test
-    if x == y:
-        return f"two {label_words(x)} sides meet"
-    return f"{_a(label_words(x))} side meets {_a(label_words(y))} one"
+label_words = RN.label_words
+_a = RN._a
+test_words = RN.test_words
 
 
 def plain_name(row):
-    """The plain-English name of a label rule (sr_*), a team rule (st_*) or T1-M's readout; None for any other row."""
-    import soccer_rules as SR
-    import soccer_team_rules as TR
-    name = row.get("name") or ""
-    t1 = test_words(("pair", "O+D-", "O+D-"))
-    if name.startswith("sr_"):
-        r = SR.RULES.get(name[3:].upper())
-        if not r:
-            return None
-        where = "Every BTTS league" if r["league"] == SR.ALL else r["league"]
-        bet = (f'Both teams to score {"YES" if r["side"] == "yes" else "NO"}' if r.get("market") == "btts"
-               else f'{"Over" if r["side"] == "yes" else "Under"} {r["line"]}')
-        return f"{where} · {bet} when {test_words(r['test'])}"
-    if name == "t1m_sell15":
-        return f"Over 3.5 when {t1}, sold at 1.5x (readout)"
-    if name == "st_t1h":
-        return f"Home side scores 2+ when {t1}"
-    if name == "st_t1m":
-        return f"Over 3.5 when {t1}"
-    if name.startswith("st_"):
-        r = TR.RULES.get(name[3:].upper())
-        if not r:
-            return None
-        bet = f"scores {r['goals']}+" if r["side"] == "yes" else f"held under {r['goals']}"
-        if r["own"] == r["opp"]:
-            return f"Team {bet} when two {label_words(r['own'])} sides meet"
-        return f"{_a(label_words(r['own'])).capitalize()} side {bet} v {_a(label_words(r['opp']))} one"
-    return None
+    """The plain-English name of a label rule (sr_*), a team rule (st_*) or T1-M's readout; None for any other row. One map (rule_names.py)
+    for the Soccer and Production pages."""
+    return RN.plain_for(row.get("name") or "")
 
 
 def rule_name(row):
