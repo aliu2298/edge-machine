@@ -125,5 +125,31 @@ check("a waiting lane's name is dated by the day it entered Production (the Inte
 import sandbox_sources as _S
 check("the crypto No 70-80 rule says it moved to Production", "moved to Production 2026-10-20" in _S.SOURCES["crypto_fav_band_below"]["note"].split(". ")[0], True)
 
+print("\nApproved, going live (2026-11-30)")
+_reg = [dict(key="a|x", name="Lane A", venue="Kalshi", stake="small", waiting_on="the switch", record="3-0, +20.0% after fees"),
+        dict(key="b|y", name="Lane B", venue="Polymarket US", stake="small", waiting_on="Olu's review")]
+_empty = dict(running=[], waiting=[], retired=[], tiles=dict())
+check("a registry lane that is not in the live list shows in the section", [r["key"] for r in PO.approved_rows(_empty, _reg)], ["a|x", "b|y"])
+check("a lane running now leaves the section", [r["key"] for r in PO.approved_rows(dict(_empty, running=[dict(key="a|x")]), _reg)], ["b|y"])
+check("a lane waiting for its first bet leaves it too", [r["key"] for r in PO.approved_rows(dict(_empty, waiting=[dict(key="b|y")]), _reg)], ["a|x"])
+check("a lane in both lists is never shown twice", PO.approved_rows(dict(_empty, running=[dict(key="a|x")], waiting=[dict(key="b|y")]), _reg), [])
+_h2 = PO.section_html(dict(_empty), approved=_reg)
+check("the section is first and names each approved lane with venue, what it waits on and the record",
+      ("Approved, going live" in _h2 and "Lane A" in _h2 and "Polymarket US" in _h2 and "Waiting on: the switch" in _h2 and "3-0, +20.0% after fees" in _h2), True)
+check("it counts the lanes apart from running and waiting", "2 lanes approved, not betting yet (not counted as running or waiting for a first bet)" in _h2, True)
+check("no section when nothing is approved", "Approved, going live" in PO.section_html(dict(_empty), approved=[]), False)
+_h3 = PO.section_html(dict(_empty, running=[dict(key="a|x", name="Lane A", group="Soccer", rows=[], live=dict(n=0, open=0, flat=0, won=0, lost=0, roi=None), paper=None,
+                                                     since=None, last=None, notes=[], rule="", market="", own=False, clv=None)]), approved=_reg)
+check("a lane in the live list is absent from the approved section", 'data-key="a|x"' in _h3, False)
+import tempfile, json as _json, os as _os
+_f = _os.path.join(tempfile.mkdtemp(), "approved.json")
+open(_f, "w").write(_json.dumps({"lanes": _reg + [dict(name="no key")]}))
+check("the registry loads from a file; a row with no key is ignored", [r["key"] for r in PO.load_approved(_f)], ["a|x", "b|y"])
+check("a missing file is an empty registry", PO.load_approved(_os.path.join(_os.path.dirname(_f), "nope.json")), [])
+_real = PO.load_approved()
+check("the shipped registry carries the three approved lanes, each with the fields the row needs",
+      ([r["key"] for r in _real], all(r.get("venue") and r.get("waiting_on") for r in _real)),
+      (["qlines_2H_over_blind|nba_2h", "momentum_k5", "safe_stakes_multis"], True))
+
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)

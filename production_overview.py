@@ -9,6 +9,8 @@ Read-only: nothing here touches a lane, a stake or an order.
 """
 import datetime as dt
 import html as _h
+import json
+import os
 
 import production_live as PL
 
@@ -433,12 +435,54 @@ def tiles_html(model):
             + '</div>')
 
 
-def section_html(model, now=None):
-    """The lane section: sport groups of running lanes, then 'Waiting for the first live bet', then 'Retired lanes'. Every group folds."""
+APPROVED_PATH = os.path.join(PL.ROOT, "data", "approved_lanes.json")
+
+
+def load_approved(path=None):
+    """The lanes Olu has approved that are not betting yet (data/approved_lanes.json, a list of dicts with key, name, venue, stake, waiting_on, record).
+    Any session that builds or ships a lane adds its row there and removes it when the lane is in the live list. [] when the file is missing."""
+    try:
+        with open(path or APPROVED_PATH) as f:
+            rows = json.load(f)
+    except (OSError, ValueError):
+        return []
+    rows = rows.get("lanes") if isinstance(rows, dict) else rows
+    return [r for r in (rows or []) if isinstance(r, dict) and r.get("key") and r.get("name")]
+
+
+def approved_rows(model, approved):
+    """The registry rows still to show: a lane is listed here until it is in the live list (running or waiting for a first bet), never in both."""
+    live = {l["key"] for l in (model.get("running") or []) + (model.get("waiting") or [])}
+    return [r for r in approved if r["key"] not in live]
+
+
+def approved_html(rows):
+    """'Approved, going live': one row per approved lane that is not betting yet. Counted apart from running and waiting-for-a-first-bet lanes."""
+    if not rows:
+        return ""
+    def row(r):
+        bits = [r.get("venue"), r.get("stake")]
+        # venue and stake sit in the body: the summary row is a fixed grid (name, W-L, return, paper) and long text there overflows a phone
+        body = [f'<p class="sm">{" · ".join(esc(b) for b in bits if b)}</p>'] if any(bits) else []
+        body.append(f'<p class="sm">Waiting on: {esc(r.get("waiting_on") or "—")}</p>')
+        if r.get("record"):
+            body.append(f'<p class="sm mut">Paper / control record so far: {esc(r["record"])}</p>')
+        if r.get("note"):
+            body.append(f'<p class="sm mut">{esc(r["note"])}</p>')
+        return (f'<details class="lane approved-lane" data-key="{esc(r["key"])}"><summary><span class="ln">{esc(r["name"])}</span>'
+                f'<span class="lw mut">0–0</span><span class="lr mut">—</span><span class="lp mut">—</span></summary><div class="lane-body">{"".join(body)}</div></details>')
+    return (f'<details class="fold lanes approved" id="approved" open><summary><h3>Approved, going live</h3>'
+            f'<span class="mut sm">· {len(rows)} lane{"s" if len(rows) != 1 else ""} approved, not betting yet (not counted as running or waiting for a first bet)</span></summary>'
+            f'{"".join(row(r) for r in rows)}</details>')
+
+
+def section_html(model, now=None, approved=None):
+    """The lane section: 'Approved, going live' first, then sport groups of running lanes, 'Waiting for the first live bet', and 'Retired lanes'. Every group folds."""
     by = {g: [] for g in GROUPS}
     for l in model["running"]:
         by.setdefault(l["group"], []).append(l)
-    parts = [_group(g, by[g], now=now) for g in GROUPS if by.get(g)]
+    parts = [approved_html(approved_rows(model, load_approved() if approved is None else approved))]
+    parts += [_group(g, by[g], now=now) for g in GROUPS if by.get(g)]
     parts += [_group(g, ls, now=now) for g, ls in by.items() if g not in GROUPS and ls]
     if model["waiting"]:
         w = model["waiting"]
