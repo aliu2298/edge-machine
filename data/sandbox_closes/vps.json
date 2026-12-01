@@ -1,15 +1,5 @@
 {
  "closes": {
-  "commod_fav_band:KXWTI-26NOV2014-T81.49": {
-   "at": "2026-11-20T18:45:25+00:00",
-   "lead_min": 14.6,
-   "price": 0.99
-  },
-  "commod_nc_yes:KXWTI-26NOV2014-T81.99": {
-   "at": "2026-11-20T18:45:25+00:00",
-   "lead_min": 14.6,
-   "price": 0.98
-  },
   "corners_fav_no:KXEPLCORNERS-26NOV21NEWARS-12": {
    "at": "2026-11-21T17:18:50+00:00",
    "lead_min": 11.2,
@@ -115,11 +105,6 @@
    "lead_min": 11.5,
    "price": 0.42
   },
-  "corners_total_under:KXLALIGACORNERS-26NOV20ATHESP-10": {
-   "at": "2026-11-20T19:45:31+00:00",
-   "lead_min": 14.5,
-   "price": 0.44
-  },
   "corners_total_under:KXLALIGACORNERS-26NOV21RMARCC-8": {
    "at": "2026-11-21T19:49:41+00:00",
    "lead_min": 10.3,
@@ -144,11 +129,6 @@
    "at": "2026-11-25T19:50:14+00:00",
    "lead_min": 9.8,
    "price": 0.85
-  },
-  "crypto_fav_band_below:KXBTCD-26NOV2017-T59499.99": {
-   "at": "2026-11-20T20:00:33+00:00",
-   "lead_min": 4.4,
-   "price": 0.9
   },
   "crypto_fav_band_below:KXBTCD-26NOV2117-T60499.99": {
    "at": "2026-11-21T20:04:43+00:00",
@@ -190,10 +170,10 @@
    "lead_min": 10.7,
    "price": 0.96
   },
-  "crypto_fav_band_below:KXETHD-26NOV2017-T1619.99": {
-   "at": "2026-11-20T20:00:33+00:00",
-   "lead_min": 4.4,
-   "price": 0.73
+  "crypto_fav_band_below:KXBTCD-26NOV3017-T58749.99": {
+   "at": "2026-11-30T20:00:24+00:00",
+   "lead_min": 4.6,
+   "price": 0.93
   },
   "crypto_fav_band_below:KXETHD-26NOV2217-T1719.99": {
    "at": "2026-11-22T19:54:08+00:00",
@@ -209,6 +189,11 @@
    "at": "2026-11-25T19:50:14+00:00",
    "lead_min": 14.8,
    "price": 0.69
+  },
+  "crypto_fav_band_below:KXETHD-26NOV3017-T1639.99": {
+   "at": "2026-11-30T20:00:24+00:00",
+   "lead_min": 4.6,
+   "price": 0.9
   },
   "crypto_fav_band_below:KXHYPED-26NOV2217-T62.9999": {
    "at": "2026-11-22T19:54:08+00:00",
@@ -260,6 +245,11 @@
    "lead_min": 10.7,
    "price": 0.95
   },
+  "crypto_fav_band_below:KXSOLD-26NOV3017-T70.9999": {
+   "at": "2026-11-30T20:00:24+00:00",
+   "lead_min": 4.6,
+   "price": 0.89
+  },
   "crypto_fav_band_below:KXXRPD-26NOV2117-T0.9399": {
    "at": "2026-11-21T20:04:43+00:00",
    "lead_min": 0.3,
@@ -280,11 +270,6 @@
    "lead_min": 2.1,
    "price": 0.64
   },
-  "crypto_fav_band_v2:KXBTCD-26NOV2017-T57499.99": {
-   "at": "2026-11-20T20:00:33+00:00",
-   "lead_min": 4.4,
-   "price": 0.87
-  },
   "crypto_fav_band_v2:KXBTCD-26NOV2117-T59749.99": {
    "at": "2026-11-21T20:04:43+00:00",
    "lead_min": 0.3,
@@ -294,11 +279,6 @@
    "at": "2026-11-22T19:54:08+00:00",
    "lead_min": 10.9,
    "price": 0.86
-  },
-  "crypto_fav_band_v2:KXETHD-26NOV2017-T1579.99": {
-   "at": "2026-11-20T20:00:33+00:00",
-   "lead_min": 4.4,
-   "price": 0.82
   },
   "crypto_fav_band_v2:KXHYPED-26NOV2117-T60.9999": {
    "at": "2026-11-21T20:04:43+00:00",
@@ -359,11 +339,6 @@
    "at": "2026-11-21T17:18:50+00:00",
    "lead_min": 11.2,
    "price": 0.73
-  },
-  "ftts_no_70_80:KXLALIGAFTTS-26NOV20ATHESP-ESP": {
-   "at": "2026-11-20T19:45:31+00:00",
-   "lead_min": 14.5,
-   "price": 0.77
   },
   "ftts_no_70_80:KXLALIGAFTTS-26NOV22GETATM-GET": {
    "at": "2026-11-22T19:54:08+00:00",
@@ -429,6 +404,11 @@
    "at": "2026-11-29T16:53:50+00:00",
    "lead_min": 6.2,
    "price": 0.78
+  },
+  "ftts_no_70_80:KXSERIEAFTTS-26NOV30CAGACM-CAG": {
+   "at": "2026-11-30T19:30:19+00:00",
+   "lead_min": 14.7,
+   "price": 0.7
   },
   "ftts_no_70_80:KXUCLFTTS-26NOV24ARSBVB-BVB": {
    "at": "2026-11-24T19:46:48+00:00",
@@ -510,6 +490,11 @@
    "lead_min": 13.0,
    "price": 0.54
   },
+  "liga_btts_even:KXLALIGABTTS-26NOV30ESPGET-BTTS": {
+   "at": "2026-11-30T19:45:23+00:00",
+   "lead_min": 14.6,
+   "price": 0.47
+  },
   "liga_u15_dog_24h:KXLALIGATOTAL-26NOV21RMARCC-2": {
    "at": "2026-11-21T19:49:41+00:00",
    "lead_min": 10.3,
@@ -575,11 +560,6 @@
    "lead_min": 13.1,
    "price": 0.62
   },
-  "team2_ranked:KXLALIGATEAMTOTAL-26NOV20ATHESP-ATH2": {
-   "at": "2026-11-20T19:45:31+00:00",
-   "lead_min": 14.5,
-   "price": 0.64
-  },
   "team2_ranked:KXLALIGATEAMTOTAL-26NOV21RVCVCF-RVC2": {
    "at": "2026-11-21T15:03:31+00:00",
    "lead_min": 11.5,
@@ -594,6 +574,11 @@
    "at": "2026-11-29T12:53:03+00:00",
    "lead_min": 6.9,
    "price": 0.41
+  },
+  "team2_ranked:KXLALIGATEAMTOTAL-26NOV30ESPGET-ESP2": {
+   "at": "2026-11-30T19:45:23+00:00",
+   "lead_min": 14.6,
+   "price": 0.4
   },
   "team2_ranked:KXLIGUE1TEAMTOTAL-26NOV21LILOL-LIL2": {
    "at": "2026-11-21T19:34:37+00:00",
@@ -615,6 +600,11 @@
    "lead_min": 7.3,
    "price": 0.49
   },
+  "team2_ranked:KXSERIEATEAMTOTAL-26NOV30CAGACM-ACM2": {
+   "at": "2026-11-30T19:30:19+00:00",
+   "lead_min": 14.7,
+   "price": 0.57
+  },
   "team2_ranked:KXUELTEAMTOTAL-26NOV26JUVOMO-JUV2": {
    "at": "2026-11-26T19:54:59+00:00",
    "lead_min": 5.0,
@@ -631,5 +621,5 @@
    "price": 0.76
   }
  },
- "updated": "2026-11-30T00:41:08+00:00"
+ "updated": "2026-11-30T20:15:28+00:00"
 }

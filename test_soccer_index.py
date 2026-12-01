@@ -98,7 +98,7 @@ for ident in ("production", "sandbox", "club82"):
             bad.append((name, n, v))
     check(f"{ident}: each verdict agrees with the settled count beside it", bad, [])
 prod_rows, _s = table_rows(page, "production")
-check("a Production row says which record it reads", all(c["Stage"] in ("Production · live", "Production · paper only") for n_, c in prod_rows if n_ != "--divider--"), True)
+check("a Production row says which record it reads", all(c["Stage"] in ("Production · live", "Production · no live bet yet") or c["Stage"].startswith("Production · fresh live record from") for n_, c in prod_rows if n_ != "--divider--"), True)
 
 print("\nClub 82 is a ranked table in the index")
 club, _s = table_rows(page, "club82")
@@ -120,6 +120,29 @@ check("a control shows inside the lane it judges, beside the filtered record", "
 check("and in the lane's details", "(control):" in page[page.find('data-source="btts_sa_all"'):page.find('data-source="btts_sa_all"') + 6000], True)
 fold_in, folded = LC.fold([dict(name="a", a=dict(n=4, won=2, roi_fee=0.1)), dict(name="c", a=dict(n=30, won=15, roi_fee=0.0))], {"c": dict(label="every match", parents=["a", "b"])})
 check("fold removes the control row and hangs it on its parent", ([r["name"] for r in fold_in], fold_in[0]["controls"][0]["label"], len(folded)), (["a"], "every match", 1))
+
+print("\na lane relaunched on a fresh live record (2026-11-30)")
+from unittest.mock import patch
+import production_overview as PO
+fake = {"pairs": {"o15_ranked|soccer_o15_intl": {"orders": [
+    dict(id="a", ko="2026-10-02T19:00", st="won", r=0.5, w=1.0), dict(id="b", ko="2026-10-03T19:00", st="won", r=0.4, w=1.0),
+    dict(id="c", ko="2026-10-06T19:00", st="lost", r=-1.0, w=1.0)]}}, "lanes": {}}
+row = dict(name="o15_ranked", sport="soccer_o15_intl", prod=True, a=dict(n=36, won=30, roi_fee=0.1, n_price=0), v="proven", meta={}, since=None,
+           _live=PO.lane_live("o15_ranked|soccer_o15_intl", fake))
+with patch("production_live.load", return_value=fake):
+    shown = SI.display(row, "Over 1.5, ranked", {})
+check("the live record is the fresh one: none yet is a 0, not the earlier run", (shown["a"]["n"], shown["v"], shown["read"].startswith("0 of 10")), (0, "early", True))
+check("the stage and the span say when it starts", (shown["stage_text"], shown["span"]), ("Production · fresh live record from Nov 22", "from Nov 22"))
+check("the earlier run is a labelled line inside the lane", ("earlier run (Oct 2 – Oct 6):" in shown["earlier_html"], "2–1" in shown["earlier_html"]), (True, True))
+check("no Production row's stage is called 'paper only'", [c["Stage"] for n_, c in prod_rows if n_ != "--divider--" and "paper only" in c["Stage"].lower()], [])
+
+print("\nthe Sandbox index reads a Production lane's live record, with its dated name")
+import sandbox_build as SB
+live_row = dict(name="crypto_fav_band_below", sport="crypto_fav", prod=True, meta=dict(label="Crypto favourite band, below"), a=dict(n=42, won=30, roi_fee=0.117), v="working")
+fake2 = {"pairs": {"crypto_fav_band_below|crypto_fav": {"orders": [dict(id=str(i), ko=f"2026-10-{22 + i % 5}T19:00", st="won" if i % 3 else "lost", r=0.2 if i % 3 else -1.0, w=1.0) for i in range(12)]}}, "lanes": {}}
+name_, roi_, n_, basis_ = SB.index_figure(live_row, fake2)
+check("a Production lane with live bets reads live, its name dated by the day the live record starts", (name_, n_, basis_), ("Crypto favourite band, below · from Oct 22", 12, "live"))
+check("a Sandbox lane reads its paper record", SB.index_figure(dict(live_row, prod=False), fake2), ("Crypto favourite band, below", 0.117, 42, "paper"))
 
 print("\nnames and spans")
 all_names = [H.unescape(x) for x in re.findall(r'<b class="sp-name" title="([^"]*)"', page)]

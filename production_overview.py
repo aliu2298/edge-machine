@@ -15,10 +15,16 @@ import production_live as PL
 GROUPS = ("NBA", "Soccer", "Crypto · Econ · S&P")
 EARLY_N = 10                         # under this many settled bets a return is grey ("too early")
 # The own-state lanes the follower runs from its own state files, and the lane a Production pair's live bets are read from.
-OWN_RUNNING = ("arg_dip",)           # nba_wm_yes and nba_wm_nofade went back to the Sandbox 2026-11-28: their live fills are Retired lines
+OWN_RUNNING = ("arg_dip", "sp_sweep")     # sp_sweep: the S&P 500 opening sweep, live on Kalshi since 2026-11-18 (its own executor)           # nba_wm_yes and nba_wm_nofade went back to the Sandbox 2026-11-28: their live fills are Retired lines
 OWN_RETIRED = ("o35_cheap_no", "top5_dip", "nba_wm_yes", "nba_wm_nofade")
-OWN_GROUP = {"nba_wm_yes": "NBA", "nba_wm_nofade": "NBA", "arg_dip": "Soccer", "o35_cheap_no": "Soccer", "top5_dip": "Soccer"}
+# momentum_k5 (Kalshi stock perps) has its group and rule here but is NOT in OWN_RUNNING: it joins that list, and production_live.LIVE_FEEDS,
+# in the same change that takes it live, so it is never listed as a Production lane before it is one.
+OWN_GROUP = {"momentum_k5": "Crypto · Econ · S&P", "sp_sweep": "Crypto · Econ · S&P", "nba_wm_yes": "NBA", "nba_wm_nofade": "NBA", "arg_dip": "Soccer", "o35_cheap_no": "Soccer", "top5_dip": "Soccer"}
 OWN_RULE = {
+    "momentum_k5": ("Holds up to five S&P 500 stocks that are up over every window from three years to one week, as Kalshi stock perps; "
+                    "checked each Friday close, sold when the 21-day return is 0 or below. Its paper twin and SPY sit in the same row."),
+    "sp_sweep": ("Rests a 10c bid on both sides of each S&P 500 15-minute window at the open and sells a fill at 3x; the paper record "
+                 "from Nov 14 is its comparison on the Daily Markets page. The return is before the exit fee."),
     "nba_wm_yes": "Backs the Yes side of an NBA win-margin bracket and sells in two parts on the way up.",
     "nba_wm_nofade": "Backs No on an NBA win-margin bracket the market overrates.",
     "arg_dip": "Buys over 0.5 goals in an Argentine league match that stays goalless, at a price below its pre-match level, and sells back.",
@@ -112,7 +118,32 @@ def lane_live(key, live_blob):
     spec = PL.OWN_PAIRS.get(key)
     if spec:
         return tally(list((live_blob.get("lanes") or {}).get(spec[0]) or []), True)
-    return tally(list(((live_blob.get("pairs") or {}).get(key) or {}).get("orders") or []), False)
+    rows = list(((live_blob.get("pairs") or {}).get(key) or {}).get("orders") or [])
+    if key in FRESH:                      # a lane relaunched on a fresh record: only the orders from that date (the earlier run is history, lane_earlier)
+        rows = [o for o in rows if str(o.get("ko") or "") >= FRESH[key]]
+    return tally(rows, False)
+
+
+def lane_rows(key, live_blob):
+    """The live rows lane_live counts for one Production pair (own-state trades, or the orders from a fresh record's date)."""
+    live_blob = live_blob or {}
+    spec = PL.OWN_PAIRS.get(key)
+    if spec:
+        return list((live_blob.get("lanes") or {}).get(spec[0]) or [])
+    rows = list(((live_blob.get("pairs") or {}).get(key) or {}).get("orders") or [])
+    return [o for o in rows if str(o.get("ko") or "") >= FRESH[key]] if key in FRESH else rows
+
+
+def lane_earlier(key, live_blob):
+    """(record, first day, last day, fresh-from day) of the earlier live run of a lane relaunched on a fresh record (FRESH), else None. The earlier run leaves the lane's
+    live record and stays on the page as history, as the Production page's "earlier run" line does."""
+    if key not in FRESH or PL.OWN_PAIRS.get(key):
+        return None
+    rows = [o for o in list(((live_blob or {}).get("pairs") or {}).get(key, {}).get("orders") or []) if str(o.get("ko") or "") < FRESH[key]]
+    if not rows:
+        return None
+    sp = _span(rows)
+    return tally(rows, False), sp[0], sp[1], FRESH[key]
 
 
 def combine(parts):
