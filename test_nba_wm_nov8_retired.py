@@ -42,12 +42,14 @@ check("the YES live record is labelled won–flat–lost (22 flat exits within 2
 check("the dated reason shows on both", ret.count("Retired 2026-11-29: the in-game price spike") >= 2 and P.RETIRE_REASON.startswith("Retired 2026-11-29: "), True)
 check("the lanes that read other replays keep running", all(f'id="{a}"' in rules for a in ("wm-yes-610-row", "wm-no85-1h-row")), True)
 tiles = h[h.find('class="tiles sp-tiles"'):h.find('class="tiles sp-tiles"') + 1500]
-check("with no NBA lane live, the live and since-Production tiles are labelled as the retired win margin history",
-      ("earlier live record · win margin Nov 2–28 (retired) · W–F–L" in tiles, "since Production · win margin Nov 2–28 (retired)" in tiles), (True, True))
+import nba_qlines_production as _QP
+_live = _QP.PAIR in (_QP.pairs() or {})                   # 2026-12-01: the 2H over line in every game takes the live tile once listed
+check("the live tile is the retired win margin history while no NBA lane is live, the 2H over line once it is; no since-Production tile",
+      ("win margin, retired · W–F–L" in tiles, "2H over every game · live" in tiles, "since Production" in tiles), (not _live, _live, False))
 import nba_qlines_build as QB
-check("the 2H over control takes the live tile only once the stages file holds it at production",
-      (QB.prod_pair("2H", "over", "v1", {"pairs": {}}), QB.prod_pair("2H", "over", "v1", {"pairs": {"qlines_2H_over_blind|nba_qlines": {"stage": "production"}}}),
-       QB.prod_note("2H", "over", "v1", {"pairs": {}})), (None, "qlines_2H_over_blind|nba_qlines", "chosen for Production, not live yet"))
+check("the 2H over control takes the live tile only once nba_qlines_production lists its pair (never data/stages.json)",
+      (QB.prod_pair("2H", "over", "v1", listing={}), QB.prod_pair("2H", "over", "v1", listing={"qlines_2H_over_blind|nba_2h": {"stage": "production"}}),
+       QB.prod_note("2H", "over", "v1", listing={})), (None, "qlines_2H_over_blind|nba_2h", "chosen for Production, not live yet"))
 check("no name in the copy", bool(re.search(r"\bOlu\b", re.sub(r"<!--.*?-->", "", h))), False)
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")

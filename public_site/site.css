@@ -2208,3 +2208,18 @@ details.fold.sp-sandbox > summary h3 { white-space: normal; overflow-wrap: anywh
 @media (max-width: 560px) {
   .sp-line.is-index { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+/* NBA Rules as one open table (2026-11-30, nba_simple.py): Rule | Live W–L | Live ROI | Control W–L | Control ROI | Settled.
+   Numbers never wrap or truncate; the name wraps. */
+.sp-line.is-simple { grid-template-columns: minmax(240px, 1fr) 78px 78px 96px 96px 72px; }
+.sp-line.is-simple .sp-cell.num { white-space: nowrap; overflow: visible; text-overflow: clip; }
+.sp-line.is-simple .sp-name { white-space: normal; overflow: visible; line-height: 1.3; }
+.sp-line.is-simple .sp-c-name { flex-wrap: wrap; }
+.sp-line.is-simple .sp-badges { padding-left: 6px; }
+.tag-early { color: var(--dim); }
+.nba-facts dd .sig { white-space: normal; }
+@media (max-width: 720px) {
+  .sp-line.is-simple { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px 10px; padding: 9px 12px; }
+  .sp-line.is-simple .sp-c-name { grid-column: 1 / -1; }
+  .sp-line.is-simple.sp-head-line { display: none; }
+}

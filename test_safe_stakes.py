@@ -1,0 +1,79 @@
+#!/usr/bin/env python3
+"""Offline checks (2026-11-30): the Safe Stakes ledger, its leads feed (the follower's shape), and its row on the Soccer page."""
+import copy
+import datetime as dt
+import json
+import sys
+
+import safe_stakes as S
+import safe_stakes_build as SB
+
+FAILS = []
+
+
+def check(label, got, want):
+    ok = got == want
+    print(f"  {'ok  ' if ok else 'FAIL'} {label}" + ("" if ok else f" (got {got!r}, want {want!r})"))
+    if not ok:
+        FAILS.append(label)
+
+
+led = S.load()
+print("the ledger")
+check("12 posts: 11 multis and the one single", (len(S.posts_of(led, "multi")), len(S.posts_of(led, "single"))), (11, 1))
+check("every post in the ledger is valid", [p["id"] for p in led["posts"] if S.problems(p)], [])
+st = S.stats(S.posts_of(led, "multi"))
+check("the multis' record is 7-4 and about +28% flat at the quoted odds", (st["won"], st["n"], round(st["roi"] * 100, 1)), (7, 11, 27.9))
+check("the single is tracked apart: 0-1", (lambda x: (x["won"], x["n"]))(S.stats(S.posts_of(led, "single"))), (0, 1))
+
+print("\nthe feed")
+now = dt.datetime(2026, 11, 30, 12, 0, tzinfo=dt.timezone.utc)
+check("no open multi, so no lead (a graded post is never a lead)", S.feed(led, now)["leads"], [])
+post = dict(id="ss-test", type="multi", posted_utc="2026-11-30T13:10Z", first_kickoff_utc="2026-12-01T20:00Z", quoted_odds=2.0, legs=[
+    dict(league="Champions League", home="Arsenal", away="Dortmund", kickoff="2026-12-01T20:00Z", kind="match_result", team="Arsenal", text="Arsenal win v Dortmund"),
+    dict(league="Champions League", home="Real Madrid", away="PSV", kickoff="2026-12-01T20:00Z", kind="total_gte", n=3, text="Real Madrid v PSV over 2.5 goals")])
+l2 = copy.deepcopy(led)
+check("a valid post is added once", (S.add_post(l2, post), S.add_post(l2, post)), (True, False))
+f = S.feed(l2, dt.datetime(2026, 11, 30, 14, 0, tzinfo=dt.timezone.utc))
+check("it becomes the one lead, in the follower's shape", (f["lane"], [x["id"] for x in f["leads"]], sorted(f["leads"][0]), f["leads"][0]["legs"][1]["n"]),
+      ("safe_stakes", ["ss-test"], sorted(["id", "type", "posted_utc", "first_kickoff_utc", "quoted_odds", "legs"]), 3))
+check("updated_at is a UTC stamp", f["updated_at"], "2026-11-30T14:00:00Z")
+check("a lead drops out at its first kickoff", S.feed(l2, dt.datetime(2026, 12, 1, 20, 0, tzinfo=dt.timezone.utc))["leads"], [])
+late = dict(post, id="ss-late", posted_utc="2026-12-01T21:00Z")
+l3 = copy.deepcopy(led); S.add_post(l3, late)
+check("a post made after its first kickoff is never a lead", S.feed(l3, dt.datetime(2026, 11, 30, 14, 0, tzinfo=dt.timezone.utc))["leads"], [])
+single = dict(post, id="ss-single", type="single", legs=post["legs"][:1])
+l4 = copy.deepcopy(led); S.add_post(l4, single)
+check("a single is never a lead (multis only)", S.feed(l4, dt.datetime(2026, 11, 30, 14, 0, tzinfo=dt.timezone.utc))["leads"], [])
+l5 = copy.deepcopy(l2); S.grade(l5, "ss-test", "W")
+check("a graded post leaves the feed and joins the record", (S.feed(l5, dt.datetime(2026, 11, 30, 14, 0, tzinfo=dt.timezone.utc))["leads"], S.stats(S.posts_of(l5, "multi"))["n"]), ([], 12))
+
+print("\nvalidation")
+for label, bad in (("a team leg without a team", dict(post, legs=[dict(post["legs"][0], team=None), post["legs"][1]])),
+                   ("a total without n", dict(post, legs=[post["legs"][0], dict(post["legs"][1], n=None)])),
+                   ("an unknown kind", dict(post, legs=[post["legs"][0], dict(post["legs"][1], kind="corners")])),
+                   ("a one-leg multi", dict(post, legs=post["legs"][:1])), ("odds of 1.0", dict(post, quoted_odds=1.0))):
+    check(f"rejects {label}", bool(S.problems(bad)), True)
+try:
+    S.add_post(copy.deepcopy(led), dict(post, legs=[]))
+    got = "accepted"
+except ValueError:
+    got = "refused"
+check("add_post refuses a bad post", got, "refused")
+
+print("\nthe committed feed file and the page row")
+with open(S.FEED, encoding="utf-8") as fh:
+    committed = json.load(fh)
+check("the committed feed has the follower's top-level keys", sorted(committed), ["lane", "leads", "updated_at"])
+row = SB.rows(led)[0]
+check("one Soccer row, Sandbox paper, named with its start date", (row["name"], row["prod"], row["meta"]["label"]), ("safe_stakes_multis", False, "Safe Stakes · multis · from Nov 2"))
+check("its record is the multis' record", (row["a"]["won"], row["a"]["n"], round(row["a"]["roi_fee"] * 100, 1)), (7, 11, 27.9))
+import soccer_build
+import re
+page = soccer_build.build()
+check("the Soccer page carries it, with no dollar amount and no Kalshi routing", ('data-source="safe_stakes_multis"' in page, "Kalshi" in SB.rows(led)[0]["own"]["details"].replace("never Kalshi", "")), (True, False))
+
+if FAILS:
+    print(f"\nFAILED {len(FAILS)}")
+    sys.exit(1)
+print("\nPASSED")

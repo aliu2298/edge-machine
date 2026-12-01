@@ -2148,6 +2148,12 @@
    "pair": "mls_fade_home|soccer_p05",
    "reason": "taken off the Production list by hand, record kept",
    "to": "sandbox"
+  },
+  {
+   "at": "2026-11-16T00:00:00+00:00",
+   "pair": "team2_form_l10|soccer_team2_intl",
+   "reason": "taken off the Production list by hand, record kept",
+   "to": "sandbox"
   }
  ],
  "pairs": {
@@ -2382,24 +2388,9 @@
    "stage": "sandbox"
   },
   "team2_form_l10|soccer_team2_intl": {
-   "by_hand": "2026-11-06",
-   "entry": {
-    "base_roi": -0.2498,
-    "clv": 0.01,
-    "clv_n": 1,
-    "n": 1,
-    "own_roi": 0.2346,
-    "roi": 0.2346,
-    "roi_fee": 0.2184,
-    "span_days": 0.0,
-    "weeks": 0,
-    "z": 0.4843
-   },
-   "entry_since": null,
-   "promoted_at": "2026-11-06T21:10:55+00:00",
-   "ready_at": "2026-11-06T21:10:55+00:00",
-   "ready_since": "2026-11-06T21:10:55+00:00",
-   "stage": "production"
+   "demoted_at": "2026-11-16T00:00:00+00:00",
+   "since": null,
+   "stage": "sandbox"
   },
   "team2_ranked|soccer_team2": {
    "demoted_at": "2026-11-25T00:00:00+00:00",
@@ -2506,5 +2497,5 @@
    "stage": "production"
   }
  },
- "updated": "2026-12-01T04:14:13+00:00"
+ "updated": "2026-12-01T06:22:57+00:00"
 }

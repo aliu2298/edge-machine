@@ -285,6 +285,26 @@ def yes610_rows(y610, v3p):
                  read=f'{NI.read_text(a["n"])} · {Y610.span(rs)}')]
 
 
+def prod_rows(live, now=None, listing=None):
+    """The NBA lane in Production (2026-11-30): the 2H over line in every game, once nba_qlines_production lists its pair. Its row sits at the
+    top of the Rules table with a "Live · Production" tag and the follower's live record; it IS the control, so it has none of its own."""
+    import nba_qlines_build as QB
+    import production_live as PL
+    key = QB.prod_pair("2H", "over", "v1", now, listing)
+    if not key:
+        return []
+    import nba_qlines_production as QP
+    r = PL.record(((live or {}).get("pairs") or {}).get(key, {}).get("orders") or [])
+    a = dict(n=r["n"], won=r["won"], n_price=0, roi_fee=r["roi"], expected=None, unit="bet")
+    since = str(QP.GO_LIVE or "")[:10]
+    return [dict(name=key.split("|")[0], sport=key.split("|")[1], meta=dict(label=QP.NAME, kind="Rule"), a=a, prod=True, open=r["open"], since=since,
+                 v="early" if r["n"] < 10 else "promising" if (r["roi"] or 0) > 0 else "behind", anchor="qlines-2h-prod", label=QP.NAME,
+                 market="2nd half total over 100.5 · every game", stage_text="Production · live", control=None,
+                 read=f'{r["n"]} settled live since {since}' if since else f'{r["n"]} settled live',
+                 detail_html=(f'<p class="sm">{esc(QP.NOTE)}. Traded live from {esc(since or "its first slate")}; the record is the follower\'s own fills '
+                              'after fees. Its paper record and the 90% filter beside it are the 2H over rows below and on the Production page.</p>'))]
+
+
 def no85_rows(nofade):
     """The NBA margin NO · first hour 85% · Nov 30 rules row (2026-11-29): a filter on the NO fade replay, its blind set (the same bid at any
     time) as the control, the date span in the read cell. Games with a fill are the unit."""
@@ -579,20 +599,20 @@ def tiles(rows_, d, st, live, v3=None, v4p=None):
         # 2026-11-29: no win margin lane is live, so these tiles are history; a live NBA lane (the 2H over control) takes the live tile.
         hist = f"win margin Nov 2–{int(P.ENDED_ON[-2:])} (retired)"
         prod_label, rec_tile = f"since Production · {hist}", tennis_cards.record_tile(rec, f"since Production · {hist} · entries")
-        live_label = f"earlier live record · {hist} · W–F–L"
+        live_label = "win margin, retired · W–F–L"
         import nba_qlines_build as QB
         key = QB.prod_pair("2H", "over", "v1")
         if key:
             o2 = ((live or {}).get("pairs") or {}).get(key, {}).get("orders") or []
             r2 = PL.record(o2)
             live_big = f'{r2["won"]}–{r2["lost"]}' if r2["n"] else "—"
-            live_label = f'live record · {QB.PROD_CONTROL[("2H", "over", "v1")]}'
+            live_label = "2H over every game · live"
             lrec = r2
+    # 2026-11-30 (Olu: simple reads): three tiles, short labels. Open bets counts every running rule's open entries and live orders.
+    open_n = (lrec["open"] if lrec else 0) + sum(int(r.get("open") or 0) for r in rows_ if r.get("v") != "retired")
     return ('<div class="tiles sp-tiles">'
-            f'<div class="tile"><b>{lrec["open"] if lrec else 0}</b><span>open bets · live</span></div>'
-            f'<div class="tile"><b>{sum(1 for r in rows_ if r.get("v") != "retired")}</b><span>active lanes</span></div>'
-            f'{rec_tile}'
-            f'<div class="tile">{roi}<span>ROI after fees · {esc(prod_label)}</span></div>'
+            f'<div class="tile"><b>{open_n}</b><span>open bets</span></div>'
+            f'<div class="tile"><b>{sum(1 for r in rows_ if r.get("v") != "retired")}</b><span>rules running</span></div>'
             f'<div class="tile"><b>{esc(live_big)}</b><span>{esc(live_label)}</span></div></div>')
 
 
@@ -641,6 +661,8 @@ def spec(rows_, details):
         rule_name=lambda r: r.get("label") or r["name"], market=lambda d, r: r.get("market") or "",
         definition=lambda d, r: r.get("detail_html") or (figures_line(r) + details.get(r["name"], "")), recent=None,
         record_head="Record", compact=True, grid="index", group_sandbox=True,
+        # 2026-11-30 (Olu: "very simple reads"): the Rules section is one open table, six columns (nba_simple.py).
+        rules_fn=__import__("nba_simple").rules_html,
         extra_cols=(("market", "Stage", stage_cell), ("roi", "Control", NI.control_cell), ("roi", "Settled · read", read_cell)))
 
 
@@ -689,8 +711,8 @@ def rules_section(chaos=None, nofade=None, v3=None, live=None, now=None, v4=None
         # 2026-11-28 (Olu): the version 3, 75% and version 5 paper rows are comparisons with no edge: they go to the page's Retired block, records and details intact.
         cmp_ids = {YES3P_ID, NO75_ID, YES5_ID, NO5_ID, YES_ID, NO_ID}       # + the two Nov 8 rules, retired 2026-11-29
         moved = [r for r in rows_ if r["name"] in cmp_ids]
-        keep = [r for r in rows_ if r["name"] not in cmp_ids]
-        head = tiles([r for r in keep if r["sport"] == "nba_wm"], d, st, live, v3, v4p) + SP.filters_html(sp, keep)
+        keep = prod_rows(live, now) + [r for r in rows_ if r["name"] not in cmp_ids]
+        head = tiles([r for r in keep if r.get("v") != "retired"], d, st, live, v3, v4p)
         moved_out.append(f'<div class="sp-rules-list" data-list="retired">{SP.list_head(False, sp=sp)}' + "".join(SP.rule_row(sp, d, r, now, False, []) for r in moved) + "</div>" if moved else "")
         return head, SP.rules_html(sp, d, keep, now, []), rows_
     head = tiles(rows_, d, st, live, v3, v4p) + SP.filters_html(sp, rows_)

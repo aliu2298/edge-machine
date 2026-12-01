@@ -1,0 +1,427 @@
+{
+ "lane": "safe_stakes",
+ "source": "instagram.com/safestakess",
+ "rules": "~/edge-research/safestakes_2026-11-02/FORWARD_PREREGISTERED.md",
+ "counted_from": "2026-11-02",
+ "posts": [
+  {
+   "id": "DfP5V7IxtpY",
+   "type": "multi",
+   "posted_utc": "2026-11-02T17:58Z",
+   "first_kickoff_utc": "2026-11-03",
+   "quoted_odds": 2.0,
+   "result": "W",
+   "legs": [
+    {
+     "league": "Champions League",
+     "home": "Barcelona",
+     "away": "Aston Villa",
+     "kickoff": "2026-11-03",
+     "kind": "match_result",
+     "text": "Barcelona win v Aston Villa",
+     "team": "Barcelona"
+    },
+    {
+     "league": "Champions League",
+     "home": "Villarreal",
+     "away": "Paris Saint-Germain",
+     "kickoff": "2026-11-03",
+     "kind": "match_result",
+     "text": "PSG win at Villarreal",
+     "team": "Paris Saint-Germain"
+    }
+   ]
+  },
+  {
+   "id": "DfSl3voxfLU",
+   "type": "multi",
+   "posted_utc": "2026-11-03T19:05Z",
+   "first_kickoff_utc": "2026-11-04",
+   "quoted_odds": 2.07,
+   "result": "W",
+   "legs": [
+    {
+     "league": "Champions League",
+     "home": "AEK Athens",
+     "away": "Real Madrid",
+     "kickoff": "2026-11-04",
+     "kind": "match_result",
+     "text": "Real Madrid win v AEK",
+     "team": "Real Madrid"
+    },
+    {
+     "league": "Champions League",
+     "home": "Slavia Prague",
+     "away": "Arsenal",
+     "kickoff": "2026-11-04",
+     "kind": "match_result",
+     "text": "Arsenal win at Slavia",
+     "team": "Arsenal"
+    },
+    {
+     "league": "Champions League",
+     "home": "RB Leipzig",
+     "away": "Manchester City",
+     "kickoff": "2026-11-04",
+     "kind": "team_gte",
+     "text": "Man City over 1.5 team goals at Leipzig",
+     "team": "Manchester City",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "DfaMF42ROE_",
+   "type": "multi",
+   "posted_utc": "2026-11-06T17:55Z",
+   "first_kickoff_utc": "2026-11-07",
+   "quoted_odds": 2.0,
+   "result": "W",
+   "legs": [
+    {
+     "league": "Premier League",
+     "home": "Arsenal",
+     "away": "Hull City",
+     "kickoff": "2026-11-07",
+     "kind": "match_result",
+     "text": "Arsenal win v Hull",
+     "team": "Arsenal"
+    },
+    {
+     "league": "La Liga",
+     "home": "Valencia",
+     "away": "Real Madrid",
+     "kickoff": "2026-11-07",
+     "kind": "match_result",
+     "text": "Real Madrid win at Valencia",
+     "team": "Real Madrid"
+    },
+    {
+     "league": "Bundesliga",
+     "home": "Mainz",
+     "away": "Bayern Munich",
+     "kickoff": "2026-11-07",
+     "kind": "match_result",
+     "text": "Bayern win at Mainz",
+     "team": "Bayern Munich"
+    }
+   ]
+  },
+  {
+   "id": "DfcxH13xHFI",
+   "type": "multi",
+   "posted_utc": "2026-11-07T17:57Z",
+   "first_kickoff_utc": "2026-11-08",
+   "quoted_odds": 2.0,
+   "result": "L",
+   "legs": [
+    {
+     "league": "Premier League",
+     "home": "Manchester United",
+     "away": "Aston Villa",
+     "kickoff": "2026-11-08",
+     "kind": "btts",
+     "text": "Man Utd v Aston Villa both teams to score"
+    },
+    {
+     "league": "Premier League",
+     "home": "Sunderland",
+     "away": "Chelsea",
+     "kickoff": "2026-11-08",
+     "kind": "team_gte",
+     "text": "Chelsea over 0.5 goals at Sunderland",
+     "team": "Chelsea",
+     "n": 1
+    },
+    {
+     "league": "Premier League",
+     "home": "Crystal Palace",
+     "away": "Liverpool",
+     "kickoff": "2026-11-08",
+     "kind": "team_gte",
+     "text": "Liverpool over 0.5 goals at Crystal Palace",
+     "team": "Liverpool",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "Dfo_YgYRuwN",
+   "type": "multi",
+   "posted_utc": "2026-11-12T11:52Z",
+   "first_kickoff_utc": "2026-11-12T19:45Z",
+   "quoted_odds": 2.0,
+   "result": "W",
+   "legs": [
+    {
+     "league": "UEFA Nations League",
+     "home": "England",
+     "away": "Croatia",
+     "kickoff": "2026-11-12T19:45Z",
+     "kind": "match_result",
+     "text": "England win v Croatia",
+     "team": "England"
+    },
+    {
+     "league": "UEFA Nations League",
+     "home": "Italy",
+     "away": "France",
+     "kickoff": "2026-11-12T19:45Z",
+     "kind": "team_gte",
+     "text": "France over 0.5 team goals at Italy",
+     "team": "France",
+     "n": 1
+    },
+    {
+     "league": "UEFA Nations League",
+     "home": "Czechia",
+     "away": "Spain",
+     "kickoff": "2026-11-12T19:45Z",
+     "kind": "team_gte",
+     "text": "Spain over 1.5 team goals at Czechia",
+     "team": "Spain",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "DfuPjkpxtrO",
+   "type": "multi",
+   "posted_utc": "2026-11-14T12:49Z",
+   "first_kickoff_utc": "2026-11-14T17:00Z",
+   "quoted_odds": 2.0,
+   "result": "L",
+   "legs": [
+    {
+     "league": "UEFA Nations League",
+     "home": "Romania",
+     "away": "Poland",
+     "kickoff": "2026-11-14T19:45Z",
+     "kind": "double_chance",
+     "text": "Poland or draw at Romania",
+     "team": "Poland"
+    },
+    {
+     "league": "UEFA Nations League",
+     "home": "Romania",
+     "away": "Poland",
+     "kickoff": "2026-11-14T19:45Z",
+     "kind": "team_gte",
+     "text": "Poland over 0.5 team goals at Romania",
+     "team": "Poland",
+     "n": 1
+    },
+    {
+     "league": "UEFA Nations League",
+     "home": "Portugal",
+     "away": "Denmark",
+     "kickoff": "2026-11-14T19:45Z",
+     "kind": "double_chance",
+     "text": "Portugal or draw v Denmark",
+     "team": "Portugal"
+    },
+    {
+     "league": "UEFA Nations League",
+     "home": "Portugal",
+     "away": "Denmark",
+     "kickoff": "2026-11-14T19:45Z",
+     "kind": "team_gte",
+     "text": "Portugal over 0.5 team goals v Denmark",
+     "team": "Portugal",
+     "n": 1
+    },
+    {
+     "league": "UEFA Nations League",
+     "home": "Norway",
+     "away": "Wales",
+     "kickoff": "2026-11-14T17:00Z",
+     "kind": "match_result",
+     "text": "Norway win v Wales",
+     "team": "Norway"
+    }
+   ]
+  },
+  {
+   "id": "Df13vlmRBEU",
+   "type": "multi",
+   "posted_utc": "2026-11-17T11:56Z",
+   "first_kickoff_utc": "2026-11-17T19:45Z",
+   "quoted_odds": 2.0,
+   "result": "W",
+   "legs": [
+    {
+     "league": "UEFA Nations League",
+     "home": "Wales",
+     "away": "Portugal",
+     "kickoff": "2026-11-17T19:45Z",
+     "kind": "match_result",
+     "text": "Portugal win at Wales",
+     "team": "Portugal"
+    },
+    {
+     "league": "UEFA Nations League",
+     "home": "Denmark",
+     "away": "Norway",
+     "kickoff": "2026-11-17T19:45Z",
+     "kind": "btts",
+     "text": "Denmark v Norway both teams to score"
+    }
+   ]
+  },
+  {
+   "id": "Df-Wg_ux1cD",
+   "type": "multi",
+   "posted_utc": "2026-11-20T18:59Z",
+   "first_kickoff_utc": "2026-11-21T12:30Z",
+   "quoted_odds": 2.0,
+   "result": "L",
+   "legs": [
+    {
+     "league": "Premier League",
+     "home": "Manchester City",
+     "away": "Fulham",
+     "kickoff": "2026-11-21T12:30Z",
+     "kind": "match_result",
+     "text": "Man City win v Fulham",
+     "team": "Manchester City"
+    },
+    {
+     "league": "Premier League",
+     "home": "Chelsea",
+     "away": "Leeds United",
+     "kickoff": "2026-11-21",
+     "kind": "double_chance",
+     "text": "Chelsea or draw v Leeds",
+     "team": "Chelsea"
+    },
+    {
+     "league": "La Liga",
+     "home": "Real Madrid",
+     "away": "Celta Vigo",
+     "kickoff": "2026-11-21",
+     "kind": "match_result",
+     "text": "Real Madrid win v Celta Vigo",
+     "team": "Real Madrid"
+    }
+   ]
+  },
+  {
+   "id": "DgCtM6bRva3",
+   "type": "multi",
+   "posted_utc": "2026-11-22T11:35Z",
+   "first_kickoff_utc": "2026-11-22T16:30Z",
+   "quoted_odds": 2.0,
+   "result": "W",
+   "legs": [
+    {
+     "league": "Premier League",
+     "home": "Liverpool",
+     "away": "Manchester United",
+     "kickoff": "2026-11-22T16:30Z",
+     "kind": "total_gte",
+     "text": "Liverpool v Man Utd over 1.5 goals",
+     "n": 2
+    },
+    {
+     "league": "Premier League",
+     "home": "Liverpool",
+     "away": "Manchester United",
+     "kickoff": "2026-11-22T16:30Z",
+     "kind": "other",
+     "text": "Liverpool 5+ corners"
+    },
+    {
+     "league": "Premier League",
+     "home": "Liverpool",
+     "away": "Manchester United",
+     "kickoff": "2026-11-22T16:30Z",
+     "kind": "other",
+     "text": "both teams to receive a card"
+    }
+   ]
+  },
+  {
+   "id": "DgF-KLexu1G",
+   "type": "multi",
+   "posted_utc": "2026-11-23T17:59Z",
+   "first_kickoff_utc": "2026-11-24T20:00Z",
+   "quoted_odds": 2.01,
+   "result": "L",
+   "legs": [
+    {
+     "league": "Champions League",
+     "home": "Arsenal",
+     "away": "Dortmund",
+     "kickoff": "2026-11-24T20:00Z",
+     "kind": "match_result",
+     "text": "Arsenal win v Dortmund",
+     "team": "Arsenal"
+    },
+    {
+     "league": "Champions League",
+     "home": "Real Madrid",
+     "away": "PSV",
+     "kickoff": "2026-11-24T20:00Z",
+     "kind": "match_result",
+     "text": "Real Madrid win v PSV",
+     "team": "Real Madrid"
+    },
+    {
+     "league": "Champions League",
+     "home": "Slovan Bratislava",
+     "away": "Real Betis",
+     "kickoff": "2026-11-24T20:00Z",
+     "kind": "match_result",
+     "text": "Real Betis win at Slovan Bratislava",
+     "team": "Real Betis"
+    }
+   ]
+  },
+  {
+   "id": "DgK5gVyxRjX",
+   "type": "multi",
+   "posted_utc": "2026-11-25T15:54Z",
+   "first_kickoff_utc": "2026-11-25T20:00Z",
+   "quoted_odds": 2.0,
+   "result": "W",
+   "legs": [
+    {
+     "league": "Champions League",
+     "home": "Sporting CP",
+     "away": "Manchester United",
+     "kickoff": "2026-11-25T20:00Z",
+     "kind": "btts",
+     "text": "Sporting CP v Man Utd both teams to score"
+    },
+    {
+     "league": "Champions League",
+     "home": "Paris Saint-Germain",
+     "away": "Roma",
+     "kickoff": "2026-11-25T20:00Z",
+     "kind": "total_gte",
+     "text": "PSG v Roma over 2.5 goals",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "id": "DgS1_6ExB1k",
+   "type": "single",
+   "posted_utc": "2026-11-28T17:58Z",
+   "first_kickoff_utc": "2026-11-29T16:30Z",
+   "quoted_odds": 2.0,
+   "result": "L",
+   "legs": [
+    {
+     "league": "Premier League",
+     "home": "Arsenal",
+     "away": "Manchester City",
+     "kickoff": "2026-11-29T16:30Z",
+     "kind": "match_result",
+     "text": "Arsenal win v Man City",
+     "team": "Arsenal"
+    }
+   ]
+  }
+ ]
+}

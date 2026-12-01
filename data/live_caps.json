@@ -62,6 +62,11 @@
    "cap": 0.85,
    "max_ask": 0.84
   },
+  "qlines_2H_over_blind|nba_2h": {
+   "band": null,
+   "cap": 0.95,
+   "max_ask": 0.94
+  },
   "sr_a2|soccer_u35": {
    "band": [
     0.01,
@@ -118,11 +123,6 @@
    "max_ask": 0.87,
    "raised_at": "2026-11-08T08:07:13+00:00"
   },
-  "team2_form_l10|soccer_team2_intl": {
-   "band": null,
-   "cap": 0.85,
-   "max_ask": 0.84
-  },
   "u35_low_scoring|soccer_u35_cup": {
    "band": null,
    "cap": 0.92,
@@ -135,5 +135,5 @@
    "raised_at": "2026-11-08T08:07:13+00:00"
   }
  },
- "generated": "2026-12-01T04:07Z"
+ "generated": "2026-12-01T06:07Z"
 }

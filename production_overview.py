@@ -19,8 +19,12 @@ EARLY_N = 10                         # under this many settled bets a return is 
 # The own-state lanes the follower runs from its own state files, and the lane a Production pair's live bets are read from.
 OWN_RUNNING = ("arg_dip", "sp_sweep")     # sp_sweep: the S&P 500 opening sweep, live on Kalshi since 2026-11-18 (its own executor)           # nba_wm_yes and nba_wm_nofade went back to the Sandbox 2026-11-28: their live fills are Retired lines
 OWN_RETIRED = ("o35_cheap_no", "top5_dip", "nba_wm_yes", "nba_wm_nofade")
-OWN_GROUP = {"sp_sweep": "Crypto · Econ · S&P", "nba_wm_yes": "NBA", "nba_wm_nofade": "NBA", "arg_dip": "Soccer", "o35_cheap_no": "Soccer", "top5_dip": "Soccer"}
+# momentum_k5 (Kalshi stock perps) has its group and rule here but is NOT in OWN_RUNNING: it joins that list, and production_live.LIVE_FEEDS,
+# in the same change that takes it live, so it is never listed as a Production lane before it is one.
+OWN_GROUP = {"momentum_k5": "Crypto · Econ · S&P", "sp_sweep": "Crypto · Econ · S&P", "nba_wm_yes": "NBA", "nba_wm_nofade": "NBA", "arg_dip": "Soccer", "o35_cheap_no": "Soccer", "top5_dip": "Soccer"}
 OWN_RULE = {
+    "momentum_k5": ("Holds up to five S&P 500 stocks that are up over every window from three years to one week, as Kalshi stock perps; "
+                    "checked each Friday close, sold when the 21-day return is 0 or below. Its paper twin and SPY sit in the same row."),
     "sp_sweep": ("Rests a 10c bid on both sides of each S&P 500 15-minute window at the open and sells a fill at 3x; the paper record "
                  "from Nov 14 is its comparison on the Daily Markets page. The return is before the exit fee."),
     "nba_wm_yes": "Backs the Yes side of an NBA win-margin bracket and sells in two parts on the way up.",
@@ -316,11 +320,26 @@ def _ago(when, now=None):
 
 def dated_name(l):
     """A running lane's display name (2026-11-28): its plain name plus the day its live record starts, so two lanes never share a name."""
+    import rule_names as RN
     nm = str(l["name"])
+    src, _, sport = str(l.get("key") or "").partition("|")
+    if RN.plain_for(src):                                   # one name map for Production and Soccer (rule_names.py)
+        nm = RN.plain_for(src)
+    if " · from " not in nm and RN.start_day(src, sport or None):   # dated by the day the lane's paper record began, the day Soccer prints
+        return RN.dated(nm, src, sport or None)
     start = l.get("since") or l.get("listed")      # a lane with no live bet yet is dated by the day it entered Production
     if start and " · from " not in nm:
         nm += f" · from {_day(start)}"
     return nm
+
+
+def retired_name(l):
+    """A retired lane's name: the shared plain name and its dated form where rule_names knows the lane, else the name it was retired under."""
+    import rule_names as RN
+    src, _, sport = str(l.get("key") or "").partition("|")
+    if RN.plain_for(src):
+        return RN.dated(RN.plain_for(src), src, sport or None)
+    return str(l["name"])
 
 
 def _lane(l, retired=False, now=None):
@@ -354,7 +373,7 @@ def _lane(l, retired=False, now=None):
     tag = ""
     if not retired and l.get("last") and _ago(l["last"], now):
         tag = f' <span class="sm mut">· last bet {esc(_ago(l["last"], now))}</span>'
-    return (f'<details class="lane"><summary><span class="ln">{esc(l["name"] if retired else dated_name(l))}{tag}</span>'
+    return (f'<details class="lane"><summary><span class="ln">{esc(retired_name(l) if retired else dated_name(l))}{tag}</span>'
             f'<span class="lw">{live["won"]}–{live["lost"]}</span><span class="lr">{_pct(live["roi"], live["n"])}</span>{paper}</summary>'
             f'<div class="lane-body">{body}</div></details>')
 
@@ -396,7 +415,7 @@ def _waiting_lane(l):
         lines.append(f'<p class="sm">Rule: {esc(l["rule"])}</p>')
     if paper.get("n"):
         lines.append(f'<p class="sm mut">Paper (same rule, graded without placing bets): {_paper_wl(paper)}.</p>')
-    return (f'<details class="lane"><summary><span class="ln">{esc(l["name"])}</span><span class="lw mut">0–0</span>'
+    return (f'<details class="lane"><summary><span class="ln">{esc(dated_name(l))}</span><span class="lw mut">0–0</span>'
             f'<span class="lr mut">—</span><span class="lp mut">{esc(_paper_wl(paper))}</span></summary><div class="lane-body">{"".join(lines)}</div></details>')
 
 

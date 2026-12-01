@@ -31,7 +31,7 @@ PAIR = f"{LANE}|{SPORT}"
 # Olu's final decision (2026-11-30): the control, every game. NAME stays distinct from the Sandbox 90% rule "2H over 100.5/101.5 · Nov 23 rules".
 NAME = "NBA 2H over 100.5 · every game · Nov 23 rules"
 REGISTERED = "2026-11-23"
-GO_LIVE = None                         # the one constant: the go-live minute, e.g. "2026-11-30T20:00:00+00:00"
+GO_LIVE = "2026-12-01T12:00:00+00:00"        # the go-live minute (Olu: typed yes 2026-11-30); the follower switch is on before it; rows entered before it are history, not Production record
 HEALTHY_HOURS = 3
 PAIRS = {LANE: NAME}
 NOTE = "Every game with a spread of 5c or less; no team filter"

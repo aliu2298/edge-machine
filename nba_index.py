@@ -40,6 +40,10 @@ def rows(state):
     the control (the same line in every game, same window and gate, from the night the rule started) sits in the control cell and the details;
     the read cell keeps both the live record and the one with the backfilled first slate."""
     out = []
+    try:
+        games = Q.load_games()["games"]
+    except Exception:                                           # noqa: BLE001
+        games = None
     for sec in Q.SECTIONS:
         for d in Q.DIRS:
             ids = lane_ids(sec, d)
@@ -59,7 +63,7 @@ def rows(state):
                     v=verdict(s["n"], s["roi"]), label=title, market=f"{Q.NAMES[sec].capitalize()} total {d} {line:g}",
                     stage_text=stage_text(kind), read=read,
                     control=dict(n=c["n"], won=c["won"], ret=c["roi"], label=("every game · " + B.prod_note(sec, d, kind)) if B.PROD_CONTROL.get((sec, d, kind)) else "every game"),
-                    detail_html=detail(state, sec, d, kind, pr)))
+                    detail_html=detail(state, sec, d, kind, pr, games)))
     return out
 
 
@@ -74,7 +78,7 @@ def side_by_side(pr):
             f'{row(B.FILTER_LABEL.capitalize(), 1)}{row(B.CONTROL_LABEL.capitalize(), 2)}</table></div>')
 
 
-def detail(state, sec, d, kind, pr):
+def detail(state, sec, d, kind, pr, games=None):
     line = Q.LINES[sec][d]
     what = {"v1": f"Bets the {d} {line:g} line when a team clears it at {Q.THRESHOLD * 100:.0f}% or better over {Q.MIN_GAMES}+ games before tonight; the nearest rung 1 to 3 points harder if it is not listed.",
             "cushion": f"Same gate as the {B.day(Q.REGISTERED)} rules; bets the hardest listed rung the team still clears at {Q.THRESHOLD * 100:.0f}% over {Q.V2_MIN_GAMES}+ games.",
@@ -93,7 +97,19 @@ def detail(state, sec, d, kind, pr):
     cbets = P.bets_block(cp, lambda p: B.game_name(p["game"]), lambda p: f"every game · {p['section']} {p['direction']} {p['rung']:g}", lambda p: p.get("ret"), limit=20)
     return (f'<p class="sm">{what} {ctl} Paper only; the ask is read 15 to 40 minutes before the tip, spread 5c or less, held to settlement. '
             f'Read at {Q.REVIEW_AT[0]} settled, then {Q.REVIEW_AT[1]}.</p>{side_by_side(pr)}{bets}'
-            f'<details class="section-disclosure"><summary><b>Control bets</b><span>{B.CONTROL_LABEL}, newest first</span></summary>{cbets}</details>')
+            f'<details class="section-disclosure"><summary><b>Control bets</b><span>{B.CONTROL_LABEL}, newest first</span></summary>{cbets}</details>'
+            + _cushions(state, sec, d, games))
+
+
+def _cushions(state, sec, d, games):
+    """The team cushions for this section and direction (2026-11-30: in the row's details, not a page fold)."""
+    if not games:
+        return ""
+    try:
+        return (f'<details class="section-disclosure"><summary><b>Team cushions</b><span>hit rate at the line, median cushion, safe line</span></summary>'
+                f'{B.cushion_table(games, sec, d, state)}</details>')
+    except Exception:                                           # noqa: BLE001
+        return ""
 
 
 def control_cell(row):

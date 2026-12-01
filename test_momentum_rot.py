@@ -152,7 +152,10 @@ ok("$" not in html.replace("&amp;", ""), "percentages only, no dollar amounts")
 import sandbox_audit as A
 ok(not A.COPY_RE.search(html) and not A.COPY_RE.search(open("momentum_rot.py").read()) and not A.COPY_RE.search(open("docs/prereg_momentum_rotation_2026-11-28.md").read()),
    "public copy passes the guard")
-ok(B.counts(state) == (2, state["results"]["momentum_rot_30"]["closed"] + state["results"]["momentum_rot_90"]["closed"]), "the page counts two rules and their closed trades")
+import momentum_k5 as K                                         # noqa: E402  the Kalshi 5 twin is the section's third rule
+k5_closed = (K.load().get("result") or {}).get("closed", 0)
+ok(B.counts(state) == (3, state["results"]["momentum_rot_30"]["closed"] + state["results"]["momentum_rot_90"]["closed"] + k5_closed),
+   "the page counts three rules (the two Dec 4 rules and the Kalshi 5 twin) and their closed trades")
 
 print()
 if FAILS:

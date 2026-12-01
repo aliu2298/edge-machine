@@ -18,7 +18,9 @@ GAP_BETS = 1.0              # a gap beyond about one bet is explained
 SETTLED = ("won", "lost")
 LANE_NAMES = {"o35_cheap_no": "Over 3.5 cheap NO", "nba_wm_yes": "NBA margin YES · all live since Nov 3 (pooled rules)", "nba_wm_nofade": "NBA margin NO · all live since Nov 3 (pooled rules)",
               "top5_dip": "Top-5 goalless dip", "arg_dip": "Argentina goalless dip",
-              "sp_sweep": "S&P 500 opening sweep, 10c sell 3x · from Nov 18"}
+              "sp_sweep": "S&P 500 opening sweep, 10c sell 3x · from Nov 18",
+              "momentum_k5": "Momentum 30-day · Kalshi 5 · Nov 30 rules"}
+MOMENTUM = "momentum_k5"            # a book of holdings, not single bets: it has its own row with its paper twin and SPY beside it (momentum_table)
 CLUSTERED = ("commodities_fav", "crypto_fav")    # the paper record counts one result per market-day (a day's rungs grade together)
 EXITS = {"o35_cheap_no", "nba_wm_yes"}      # lanes that sell early: an export from before the trades schema counted only their held-to-settle bets
 # The Production pairs the follower runs from its own state files (no orders_placed rows), and the live rows each reads: pair key -> (lane in
@@ -467,6 +469,35 @@ def raised_fold(rows):
             '<p class="sm mut">Entry to the raise. The Since Production columns above count from the raise.</p></details>')
 
 
+def momentum_table(live_blob, twin=None):
+    """The Kalshi 5 momentum lane, live, with its controls inside the same row: the paper twin (the same rule with ideal fills), SPY held
+    and the random shadow, all from the twin's ledger (momentum_k5.py). "" until the lane has a live trade. Percentages only."""
+    rows = ((live_blob or {}).get("lanes") or {}).get(MOMENTUM) or []
+    if not rows or not current_schema(rows):
+        return ""
+    try:
+        import momentum_k5 as K
+        res = (K.load() if twin is None else twin).get("result") or {}
+    except Exception:                                            # noqa: BLE001  the live record never depends on the twin being readable
+        res = {}
+    st = res.get("stats") or {}
+    pct = lambda v: "—" if v is None else f"{v * 100:+.1f}%"     # noqa: E731
+    rec = own_summary(rows)
+    since = min(str(r.get("ko") or "")[:10] for r in rows)
+    gone = sum(1 for r in rows if r["st"] == "unconfirmed")
+    cells = "".join(f'<td class="num">{pct((st.get(k) or {}).get("ret"))}</td>' for k in ("lane", "spy", "random"))
+    note = (f'Live is the lane\'s own fills on Kalshi stock perps, after fees and funding, as a return on each closed trade (stake-weighted). '
+            f'{rec["open"]} holding{"" if rec["open"] == 1 else "s"} open. The paper twin is the same rule with ideal fills at the stock\'s next open; '
+            f'it never skips a name. The twin, SPY and the random shadow are whole-book returns since the first check, so the gap between Live '
+            f'and the twin is only a rough read of the cost of trading it until more trades have closed.'
+            + (f' {gone} trade{"" if gone == 1 else "s"} closed outside the lane and counted in no bucket.' if gone else ""))
+    return ('<div class="tbl"><table><thead><tr><th>Lane</th><th class="num">Live W–F–L</th><th class="num">Live return</th>'
+            '<th class="num">Paper twin</th><th class="num">SPY held</th><th class="num">Random shadow</th></tr></thead><tbody>'
+            f'<tr><td><b>{esc(LANE_NAMES[MOMENTUM])}</b><br><span class="sm mut">Live since {esc(since)}</span></td>'
+            f'<td class="num"><b>{wfl(rec)}</b></td><td class="num">{pct(rec["roi"])}</td>{cells}</tr></tbody></table></div>'
+            f'<p class="sm mut">{esc(FLAT_NOTE)}. {note}</p>')
+
+
 def lanes_table(live_blob):
     """The own-state lanes (o35, nba_wm, the top-5 dip), live only: their paper record sits on their own lane pages.
 
@@ -477,7 +508,7 @@ def lanes_table(live_blob):
         return ""
     body, notes = "", []
     for lane, rows in live_blob["lanes"].items():
-        if not rows or not current_schema(rows):
+        if not rows or not current_schema(rows) or lane == MOMENTUM:      # the momentum lane has its own row (momentum_table)
             continue
         parts = [(LANE_NAMES.get(lane, lane) + (f" · back in the Sandbox {ENDED_LANES[lane]}" if lane in ENDED_LANES else ""), rows)]
         if lane in OWN_FROM:               # a fresh record from OWN_FROM: the earlier run is its own line
