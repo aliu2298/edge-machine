@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-12-01T16:33:29+00:00",
+ "board_built_at": "2026-12-01T16:43:05+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -868,8 +868,6 @@
    "id": "2026-12-01|Diego Fernandez Flores|Victor Braga|Diego Fernandez Flores to win \u00b7 Challenger underdog who has won here",
    "kickoff": "2026-12-01T18:00Z",
    "lane": "production",
-   "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T16:33:29+00:00",
    "league": "Tennis",
    "match": "Diego Fernandez Flores v Victor Braga",
    "pair": "challenger_won_here|tennis",
@@ -889,7 +887,7 @@
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01FERBRA-FER",
    "source": "challenger_won_here",
    "sport": "tennis",
-   "status": "pending"
+   "status": "hit"
   },
   "2026-12-01|Dominik Recek|Max Wiskandt|Dominik Recek to win \u00b7 Challenger underdog who has won here": {
    "away": "Max Wiskandt",
@@ -941,11 +939,11 @@
    "kickoff": "2026-12-01T19:10Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T16:33:29+00:00",
+   "last_seen_at": "2026-12-01T16:43:05+00:00",
    "league": "Tennis",
    "match": "Federico Aguilar Cardozo v Gonzalo Villanueva",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.23,
+   "price_at_log": 0.24,
    "published_at": "2026-12-01T16:14:53+00:00",
    "published_late": false,
    "published_min_before_kickoff": 175,
@@ -955,7 +953,7 @@
     "market": "KXATPCHALLENGERMATCH-26DEC01VILAGU-AGU",
     "outcome": "Federico Aguilar Cardozo",
     "outcome_side": "yes",
-    "price_at_log": 0.23,
+    "price_at_log": 0.24,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01VILAGU-AGU",
@@ -977,8 +975,6 @@
    "id": "2026-12-01|Fermin Tenti|Murkel Dellien|Fermin Tenti to win \u00b7 Challenger underdog who has won here",
    "kickoff": "2026-12-01T18:00Z",
    "lane": "production",
-   "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T16:33:29+00:00",
    "league": "Tennis",
    "match": "Fermin Tenti v Murkel Dellien",
    "pair": "challenger_won_here|tennis",
@@ -998,7 +994,7 @@
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01TENDEV-TEN",
    "source": "challenger_won_here",
    "sport": "tennis",
-   "status": "pending"
+   "status": "miss"
   },
   "2026-12-01|Ivan Dreycopp|Bautista de la Pena|Ivan Dreycopp to win \u00b7 Challenger underdog who has won here": {
    "away": "Bautista de la Pena",
@@ -1015,7 +1011,7 @@
    "kickoff": "2026-12-01T19:10Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T16:33:29+00:00",
+   "last_seen_at": "2026-12-01T16:43:05+00:00",
    "league": "Tennis",
    "match": "Ivan Dreycopp v Bautista de la Pena",
    "pair": "challenger_won_here|tennis",
@@ -1052,7 +1048,7 @@
    "kickoff": "2026-12-01T19:10Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T16:33:29+00:00",
+   "last_seen_at": "2026-12-01T16:43:05+00:00",
    "league": "Tennis",
    "match": "Luciano Emanuel Ambrogi v Samuel Heredia",
    "pair": "challenger_won_here|tennis",
@@ -1369,7 +1365,7 @@
    "kickoff": "2026-12-01T19:10Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T16:33:29+00:00",
+   "last_seen_at": "2026-12-01T16:43:05+00:00",
    "league": "Tennis",
    "match": "Tomas Farjat v Ignacio Monzon",
    "pair": "challenger_won_here|tennis",
@@ -1444,9 +1440,9 @@
     "why": []
    },
    "sandbox_clv": null,
-   "sandbox_n": 68,
-   "sandbox_roi": -0.4069,
-   "sandbox_roi_fee": -0.424,
+   "sandbox_n": 70,
+   "sandbox_roi": -0.4095,
+   "sandbox_roi_fee": -0.4262,
    "timing": {
     "late": [],
     "timed": 29,
@@ -1468,5 +1464,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-01T16:33:29+00:00"
+ "updated_at": "2026-12-01T16:43:05+00:00"
 }
