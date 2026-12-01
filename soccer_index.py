@@ -279,6 +279,14 @@ def _table(sp, d, now, ident, title, hint, rows, scoped, divider=True):
             f'<div class="sp-rules-list" data-list="{ident}">{SP.list_head(scoped, sp=sp)}{body}</div></details>')
 
 
+def running_counts(rows, club_state=None):
+    """(Production, Sandbox, Club 82) counts of the rules the Rules list shows as running: the same filter and control fold rules_section uses."""
+    live = [r for r in rows if r.get("v") != "retired" and not r.get("gone")]
+    live, _ = LC.fold(live, CONTROLS)
+    prod = sum(1 for r in live if r.get("prod"))
+    return prod, len(live) - prod, len(club82_rows(club_state)) if club_state is not None else 0
+
+
 def rules_section(sp, d, rows, now, ev_list, club_state=None):
     """The Rules section: Production, Sandbox, Club 82, each one ranked open table; Retired rules stay in their own fold."""
     spans = spans_by_source(d)
