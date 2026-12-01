@@ -123,6 +123,11 @@ gas = {"quotes": {"g": dict(status="open", market_id="KXAAAGASW-26NOV30-3.4800",
 check("a pick whose market has not closed is not stuck; 12h after the close it is",
       ([t for t, h in SP.scan(gas, at(2026, 11, 25, 8, 30), 12.0)[0]], [t for t, h in SP.scan(gas, at(2026, 11, 30, 17, 30), 12.0)[0]]),
       ([], ["KXAAAGASW-26NOV30-3.4800"]))
+# 2026-12-01: an earnings_news sentiment pick (day Nov 30, held until exit_due Dec 1 20:01Z) was reported stuck 15h before its exit.
+sent = {"predictions": [dict(status="open", id="sentiment:SPY:2026-11-30", day="2026-11-30", exit_due="2026-12-01T20:01:00Z")]}
+check("a pick held to its exit_due is not stuck before it; 12h after it is",
+      ([t for t, h in SP.scan(sent, at(2026, 12, 1, 14, 30), 12.0)[0]], [t for t, h in SP.scan(sent, at(2026, 12, 2, 8, 30), 12.0)[0]]),
+      ([], ["sentiment:SPY:2026-11-30"]))
 d2 = tempfile.mkdtemp()
 os.makedirs(os.path.join(d2, "data"))
 json.dump(data, open(os.path.join(d2, "data", "x_ledger.json"), "w"))
