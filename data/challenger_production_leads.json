@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-12-01T17:09:36+00:00",
+ "board_built_at": "2026-12-01T17:30:41+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -153,41 +153,6 @@
    "source": "challenger_won_here",
    "sport": "tennis",
    "status": "miss"
-  },
-  "2026-11-24|Mathieu Scaglia|Wissam Abderrahman|Mathieu Scaglia to win \u00b7 Challenger underdog who has won here": {
-   "away": "Wissam Abderrahman",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "Mathieu Scaglia to win",
-   "home": "Mathieu Scaglia",
-   "id": "2026-11-24|Mathieu Scaglia|Wissam Abderrahman|Mathieu Scaglia to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T17:20Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Mathieu Scaglia v Wissam Abderrahman",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.63,
-   "published_at": "2026-11-24T18:01:56+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "Mathieu Scaglia to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV24SCAABD",
-    "market": "KXATPCHALLENGERMATCH-26NOV24SCAABD-SCA",
-    "outcome": "Mathieu Scaglia",
-    "outcome_side": "yes",
-    "price_at_log": 0.63,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24SCAABD-SCA",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "hit"
   },
   "2026-11-24|Niklas Schell|Filippo Romano|Niklas Schell to win \u00b7 Challenger underdog who has won here": {
    "away": "Filippo Romano",
@@ -974,11 +939,11 @@
    "kickoff": "2026-12-01T19:10Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T17:09:36+00:00",
+   "last_seen_at": "2026-12-01T17:30:41+00:00",
    "league": "Tennis",
    "match": "Federico Aguilar Cardozo v Gonzalo Villanueva",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.1,
+   "price_at_log": 0.04,
    "published_at": "2026-12-01T16:14:53+00:00",
    "published_late": false,
    "published_min_before_kickoff": 175,
@@ -988,7 +953,7 @@
     "market": "KXATPCHALLENGERMATCH-26DEC01VILAGU-AGU",
     "outcome": "Federico Aguilar Cardozo",
     "outcome_side": "yes",
-    "price_at_log": 0.1,
+    "price_at_log": 0.04,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01VILAGU-AGU",
@@ -1031,6 +996,43 @@
    "sport": "tennis",
    "status": "miss"
   },
+  "2026-12-01|Ignacio Antonio Becerra Otarola|Javier Barranco Cosano|Ignacio Antonio Becerra Otarola to win \u00b7 Challenger underdog who has won here": {
+   "away": "Javier Barranco Cosano",
+   "bet": {
+    "kind": "match_result",
+    "side": "home"
+   },
+   "date": "2026-12-01",
+   "edge_at_log": null,
+   "first_seen": "2026-12-01",
+   "headline": "Ignacio Antonio Becerra Otarola to win",
+   "home": "Ignacio Antonio Becerra Otarola",
+   "id": "2026-12-01|Ignacio Antonio Becerra Otarola|Javier Barranco Cosano|Ignacio Antonio Becerra Otarola to win \u00b7 Challenger underdog who has won here",
+   "kickoff": "2026-12-01T20:20Z",
+   "lane": "production",
+   "last_seen": "2026-12-01",
+   "last_seen_at": "2026-12-01T17:30:41+00:00",
+   "league": "Tennis",
+   "match": "Ignacio Antonio Becerra Otarola v Javier Barranco Cosano",
+   "pair": "challenger_won_here|tennis",
+   "price_at_log": 0.13,
+   "published_at": "2026-12-01T17:30:41+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 169,
+   "route": {
+    "claim": "Ignacio Antonio Becerra Otarola to win",
+    "event": "KXATPCHALLENGERMATCH-26DEC01BARBEC",
+    "market": "KXATPCHALLENGERMATCH-26DEC01BARBEC-BEC",
+    "outcome": "Ignacio Antonio Becerra Otarola",
+    "outcome_side": "yes",
+    "price_at_log": 0.13,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01BARBEC-BEC",
+   "source": "challenger_won_here",
+   "sport": "tennis",
+   "status": "pending"
+  },
   "2026-12-01|Ivan Dreycopp|Bautista de la Pena|Ivan Dreycopp to win \u00b7 Challenger underdog who has won here": {
    "away": "Bautista de la Pena",
    "bet": {
@@ -1046,11 +1048,11 @@
    "kickoff": "2026-12-01T19:10Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T17:09:36+00:00",
+   "last_seen_at": "2026-12-01T17:30:41+00:00",
    "league": "Tennis",
    "match": "Ivan Dreycopp v Bautista de la Pena",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.93,
+   "price_at_log": 0.95,
    "published_at": "2026-12-01T16:14:53+00:00",
    "published_late": false,
    "published_min_before_kickoff": 175,
@@ -1060,7 +1062,7 @@
     "market": "KXATPCHALLENGERMATCH-26DEC01DREDE-DRE",
     "outcome": "Ivan Dreycopp",
     "outcome_side": "yes",
-    "price_at_log": 0.93,
+    "price_at_log": 0.95,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01DREDE-DRE",
@@ -1083,11 +1085,11 @@
    "kickoff": "2026-12-01T19:10Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T17:09:36+00:00",
+   "last_seen_at": "2026-12-01T17:30:41+00:00",
    "league": "Tennis",
    "match": "Luciano Emanuel Ambrogi v Samuel Heredia",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.67,
+   "price_at_log": 0.71,
    "published_at": "2026-12-01T16:14:53+00:00",
    "published_late": false,
    "published_min_before_kickoff": 175,
@@ -1097,7 +1099,7 @@
     "market": "KXATPCHALLENGERMATCH-26DEC01AMBHER-AMB",
     "outcome": "Luciano Emanuel Ambrogi",
     "outcome_side": "yes",
-    "price_at_log": 0.67,
+    "price_at_log": 0.71,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01AMBHER-AMB",
@@ -1136,6 +1138,41 @@
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01SCHTAL-TAL",
+   "source": "challenger_won_here",
+   "sport": "tennis",
+   "status": "hit"
+  },
+  "2026-12-01|Marwan Ehab|Ivan Marrero Curbelo|Marwan Ehab to win \u00b7 Challenger underdog who has won here": {
+   "away": "Ivan Marrero Curbelo",
+   "bet": {
+    "kind": "match_result",
+    "side": "home"
+   },
+   "date": "2026-12-01",
+   "edge_at_log": null,
+   "first_seen": "2026-12-01",
+   "headline": "Marwan Ehab to win",
+   "home": "Marwan Ehab",
+   "id": "2026-12-01|Marwan Ehab|Ivan Marrero Curbelo|Marwan Ehab to win \u00b7 Challenger underdog who has won here",
+   "kickoff": "2026-12-01T15:30Z",
+   "lane": "production",
+   "league": "Tennis",
+   "match": "Marwan Ehab v Ivan Marrero Curbelo",
+   "pair": "challenger_won_here|tennis",
+   "price_at_log": 0.53,
+   "published_at": "2026-12-01T17:30:41+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": null,
+   "route": {
+    "claim": "Marwan Ehab to win",
+    "event": "KXATPCHALLENGERMATCH-26DEC01EHAMAR",
+    "market": "KXATPCHALLENGERMATCH-26DEC01EHAMAR-EHA",
+    "outcome": "Marwan Ehab",
+    "outcome_side": "yes",
+    "price_at_log": 0.53,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01EHAMAR-EHA",
    "source": "challenger_won_here",
    "sport": "tennis",
    "status": "hit"
@@ -1400,11 +1437,11 @@
    "kickoff": "2026-12-01T19:10Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T17:09:36+00:00",
+   "last_seen_at": "2026-12-01T17:30:41+00:00",
    "league": "Tennis",
    "match": "Tomas Farjat v Ignacio Monzon",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.5,
+   "price_at_log": 0.53,
    "published_at": "2026-12-01T16:14:53+00:00",
    "published_late": false,
    "published_min_before_kickoff": 175,
@@ -1414,7 +1451,7 @@
     "market": "KXATPCHALLENGERMATCH-26DEC01MONFAR-FAR",
     "outcome": "Tomas Farjat",
     "outcome_side": "yes",
-    "price_at_log": 0.5,
+    "price_at_log": 0.53,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01MONFAR-FAR",
@@ -1466,21 +1503,21 @@
    "ready_at": "2026-11-21T00:00:00+00:00",
    "route": "moved by hand on 2026-11-20",
    "routing": {
-    "leads": 41,
+    "leads": 42,
     "problem": null,
-    "routed": 41,
+    "routed": 42,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
     "why": []
    },
    "sandbox_clv": null,
-   "sandbox_n": 71,
-   "sandbox_roi": -0.4031,
-   "sandbox_roi_fee": -0.4196,
+   "sandbox_n": 72,
+   "sandbox_roi": -0.3855,
+   "sandbox_roi_fee": -0.4025,
    "timing": {
     "late": [],
-    "timed": 29,
+    "timed": 30,
     "under_target": 1
    }
   }
@@ -1499,5 +1536,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-01T17:09:36+00:00"
+ "updated_at": "2026-12-01T17:30:41+00:00"
 }
