@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-12-01T18:09:58+00:00",
+ "board_built_at": "2026-12-01T18:15:33+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -1009,7 +1009,7 @@
    "kickoff": "2026-12-01T20:20Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T18:09:58+00:00",
+   "last_seen_at": "2026-12-01T18:15:33+00:00",
    "league": "Tennis",
    "match": "Ignacio Antonio Becerra Otarola v Javier Barranco Cosano",
    "pair": "challenger_won_here|tennis",
@@ -1081,11 +1081,11 @@
    "kickoff": "2026-12-01T19:10Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T18:09:58+00:00",
+   "last_seen_at": "2026-12-01T18:15:33+00:00",
    "league": "Tennis",
    "match": "Luciano Emanuel Ambrogi v Samuel Heredia",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.31,
+   "price_at_log": 0.37,
    "published_at": "2026-12-01T16:14:53+00:00",
    "published_late": false,
    "published_min_before_kickoff": 175,
@@ -1095,7 +1095,7 @@
     "market": "KXATPCHALLENGERMATCH-26DEC01AMBHER-AMB",
     "outcome": "Luciano Emanuel Ambrogi",
     "outcome_side": "yes",
-    "price_at_log": 0.31,
+    "price_at_log": 0.37,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01AMBHER-AMB",
@@ -1433,11 +1433,11 @@
    "kickoff": "2026-12-01T19:10Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T18:09:58+00:00",
+   "last_seen_at": "2026-12-01T18:15:33+00:00",
    "league": "Tennis",
    "match": "Tomas Farjat v Ignacio Monzon",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.41,
+   "price_at_log": 0.5,
    "published_at": "2026-12-01T16:14:53+00:00",
    "published_late": false,
    "published_min_before_kickoff": 175,
@@ -1447,7 +1447,7 @@
     "market": "KXATPCHALLENGERMATCH-26DEC01MONFAR-FAR",
     "outcome": "Tomas Farjat",
     "outcome_side": "yes",
-    "price_at_log": 0.41,
+    "price_at_log": 0.5,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01MONFAR-FAR",
@@ -1532,5 +1532,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-01T18:09:58+00:00"
+ "updated_at": "2026-12-01T18:15:33+00:00"
 }
