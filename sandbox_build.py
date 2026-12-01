@@ -2848,7 +2848,7 @@ def production_and_index(now, d, st, blob, extra=None):
                                        challenger=extra.get("challenger"),
                                        gasweek=extra.get("gasweek")))
     # The Production page's own count (2026-11-29), passed on so Home and the Sandbox show the same Production number.
-    index = control_center.page(now, d=d, st=st, blob=blob, extra=extra, prod_count=dict(production.LAST_COUNT))
+    index = control_center.page(now, d=d, st=st, blob=blob, extra=extra, prod_count=dict(production.LAST_COUNT), prod_lanes=dict(production.LAST_LANES))
     return prod, index
 
 

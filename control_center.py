@@ -754,6 +754,7 @@ def model(d, st, blob, now, nba=None, market=None, closes=None, runs=None, statu
                       + [FN.LABEL] if daily is not None else [])
                      + (["Trump mentions"] if culture_listed else [])
                      + sr_names,
+        prod_pair_keys=sorted(pairs),
         prod_left=culture_left,
         runs_read=runs is not None, status_read=status is not None,
     )
@@ -885,6 +886,15 @@ def _scorecard_row(e):
             f'<td class="cc-verdict">{SP.verdict_badge(r)}</td></tr>')
 
 
+def _shared_outside(m, prod_lanes):
+    """The own-feed Production lanes the scorecard note lists. In the tracker build (the Production page's lanes passed in, like prod_count) they carry the names
+    production.html prints (PO.dated_name, the shared name map); built alone, the lanes' own labels."""
+    if not prod_lanes:
+        return list(m.get("prod_outside") or ())
+    keys = set(m.get("prod_pair_keys") or ())
+    return [l["name"] for k, l in prod_lanes.items() if k not in keys]
+
+
 def _scorecard_html(entries, outside=(), left=(), prod_count=None):
     if not entries:
         return '<p class="shell-empty">No rule has a record yet.</p>'
@@ -936,7 +946,7 @@ def _attention_html(items):
 
 
 def page(now, d=None, st=None, blob=None, nba=None, market=None, closes=None, runs=None, extra=None,
-         status=None, daily=None, culture=None, soccer_rules=None, nba_value=None, soccer_team_rules=None, o35=None, nba_wm=None, top5_dip=None, arg_dip=None, challenger=None, gasweek=None, qlines=None, prod_count=None):
+         status=None, daily=None, culture=None, soccer_rules=None, nba_value=None, soccer_team_rules=None, o35=None, nba_wm=None, top5_dip=None, arg_dip=None, challenger=None, gasweek=None, qlines=None, prod_count=None, prod_lanes=None):
     """public_site/index.html. `extra` is the dict `inputs()` returns, for the tracker build. `prod_count` is the Production page's own count
     (production.count_of), passed by the build that just rendered it, so every page shows one Production number (2026-11-29)."""
     when = shell_build._now(now)
@@ -1038,7 +1048,7 @@ def page(now, d=None, st=None, blob=None, nba=None, market=None, closes=None, ru
 
 <section id="scorecard" aria-labelledby="scorecard-title" class="cc-scorecard-section">
 <div class="pane-head"><h2 id="scorecard-title">Rule scorecard</h2> <span class="mut sm">· {len(m['scorecard'])} rules</span></div>
-{_scorecard_html(m['scorecard'], list(m.get('prod_outside') or ()), m.get('prod_left') or (), prod_count)}
+{_scorecard_html(m['scorecard'], _shared_outside(m, prod_lanes), m.get('prod_left') or (), prod_count)}
 </section>
 <footer>Read-only static export · rebuilt by GitHub Actions · research, not betting advice.</footer>
 """

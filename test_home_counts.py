@@ -32,6 +32,19 @@ fallback = CC._lane_area("soccer", "Soccer", [], [], {}, now)["coverage"]
 check("with no Soccer page built, the card says it counts main-feed rules", "main-feed rules" in fallback, True)
 
 import production
+import sandbox_build as SB
+import html as H
+d, st = SB.T.load(), SB.T.load_stages()
+_, home = SB.production_and_index(now, d, st, production.load_feed(), extra=CC.inputs(runs=False))
+note = re.search(r'<p class="sm mut cc-prod-note">(.*?)</p>', home, re.S)
+text = H.unescape(re.sub(r"<[^>]+>", "", note.group(1))) if note else ""
+check("Home's Production note is printed", bool(note), True)
+shown = {l["name"] for l in production.LAST_LANES.values()}
+mid = text.split("lists the sports pairs; ", 1)[-1].split(" are also in Production", 1)[0].split(" is also in Production", 1)[0]
+named = [x for x in shown if x in mid]
+check("every own-feed lane Home names is a name production.html prints", sum(len(x) for x in named) >= len(mid.replace(" and ", "")) - 2 * len(named), True)
+check("no old shorthand in Home's note", any(w in text for w in ("O−D−", "O+D−", "O+D+", "O−D+", "Near-certain ·", "· 3h and")), False)
+
 src = open(production.__file__, encoding="utf-8").read()
 check("Production's pairs table says its count is the main-feed pairs and why the lanes count differs", 'data-count-note="pairs"' in src and "differ on purpose" in src, True)
 
