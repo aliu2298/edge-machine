@@ -216,15 +216,30 @@
   "KXINX15M-26DEC011315-15": {
    "bot_version": "spsweep-live-v1",
    "day": "2026-12-01",
-   "decided_at": "2026-12-01T18:00:00+00:00",
+   "decided_at": "2026-12-01T18:15:21+00:00",
    "lane": "sp_sweep_10c",
    "limit": 0.1,
    "open": "2026-12-01T18:00:00+00:00",
-   "outcome": "entered",
+   "outcome": "no_fill",
    "rest_s": 0.38,
+   "result": "yes",
    "rule_ok": true,
    "target": 0.3,
    "ticker": "KXINX15M-26DEC011315-15",
+   "why": null
+  },
+  "KXINX15M-26DEC011330-30": {
+   "bot_version": "spsweep-live-v1",
+   "day": "2026-12-01",
+   "decided_at": "2026-12-01T18:15:05+00:00",
+   "lane": "sp_sweep_10c",
+   "limit": 0.1,
+   "open": "2026-12-01T18:15:00+00:00",
+   "outcome": "entered",
+   "rest_s": 6.4,
+   "rule_ok": true,
+   "target": 0.3,
+   "ticker": "KXINX15M-26DEC011330-30",
    "why": null
   },
   "KXINX15M-26NOV181000-00": {
@@ -3211,6 +3226,6 @@
    "why": null
   }
  },
- "updated_at": "2026-12-01T18:00:36+00:00",
+ "updated_at": "2026-12-01T18:15:21+00:00",
  "version": 1
 }
