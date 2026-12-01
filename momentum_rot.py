@@ -170,8 +170,9 @@ def rng_for(variant, day):
     return random.Random(f"{VERSION}|{variant}|{day}")
 
 
-def _orders(data, i, cfg, variant, day, hold, snapshots, mode):
-    """The check-day orders for the next open: (sells, buys), from closes through day i only."""
+def _orders(data, i, cfg, variant, day, hold, snapshots, mode, rng=None):
+    """The check-day orders for the next open: (sells, buys), from closes through day i only. `rng` (day -> random.Random) is
+    for a sibling rule with its own seed (momentum_k5.py); left out, the seed is this version's, as registered."""
     sells = [s for s in hold if not (data.ret(s, i, cfg["exit_days"]) or 0) > 0]
     kept = len(hold) - len(sells)
     cand = candidates(data, i, snapshots.get(day) or [], set(hold))
@@ -180,11 +181,11 @@ def _orders(data, i, cfg, variant, day, hold, snapshots, mode):
         return sells, []
     if mode == "random":
         cand = sorted(cand)
-        return sells, rng_for(variant, day).sample(cand, min(slots, len(cand)))
+        return sells, (rng(day) if rng else rng_for(variant, day)).sample(cand, min(slots, len(cand)))
     return sells, cand[:slots]
 
 
-def replay(data, cfg, variant, snapshots, start_check=START_CHECK, mode="rank", bps=BPS):
+def replay(data, cfg, variant, snapshots, start_check=START_CHECK, mode="rank", bps=BPS, rng=None):
     """Replay one book. mode "rank" is the rule; "random" fills random eligible names. Returns a dict:
     equity [(date, value)], holdings, trades (closed), pending (orders for the next open, or None)."""
     checks = set(check_days(data.dates, start_check))
@@ -238,7 +239,7 @@ def replay(data, cfg, variant, snapshots, start_check=START_CHECK, mode="rank", 
         equity.append((day, cash + sum(sh * last_close.get(s, ep) for s, (sh, ed, ep, amt) in hold.items())))
         # 4) a check day: the orders for the next open (kept as pending when this is the newest bar)
         if day in checks:
-            sells, buys = _orders(data, i, cfg, variant, day, hold, snapshots, mode)
+            sells, buys = _orders(data, i, cfg, variant, day, hold, snapshots, mode, rng)
             pending = (sells, buys) if (sells or buys) else None
     held = []
     for s, (sh, ed, ep, amt) in hold.items():
