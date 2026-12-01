@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-12-01T20:54:49+00:00",
+ "board_built_at": "2026-12-01T21:00:54+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -519,7 +519,7 @@
    "kickoff": "2026-12-01T22:10Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T20:54:49+00:00",
+   "last_seen_at": "2026-12-01T21:00:54+00:00",
    "league": "Tennis",
    "match": "Adhithya Ganesan v Franco Agamenone",
    "pair": "challenger_won_here|tennis",
@@ -556,7 +556,7 @@
    "kickoff": "2026-12-01T21:30Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T20:54:49+00:00",
+   "last_seen_at": "2026-12-01T21:00:54+00:00",
    "league": "Tennis",
    "match": "Axel Nefve v Victor Pagotto",
    "pair": "challenger_won_here|tennis",
@@ -1242,6 +1242,80 @@
    "source": "challenger_won_here",
    "sport": "tennis",
    "status": "miss"
+  },
+  "2026-12-02|Alessio Vasquez|Thomas Menzel|Alessio Vasquez to win \u00b7 Challenger underdog who has won here": {
+   "away": "Thomas Menzel",
+   "bet": {
+    "kind": "match_result",
+    "side": "home"
+   },
+   "date": "2026-12-02",
+   "edge_at_log": null,
+   "first_seen": "2026-12-01",
+   "headline": "Alessio Vasquez to win",
+   "home": "Alessio Vasquez",
+   "id": "2026-12-02|Alessio Vasquez|Thomas Menzel|Alessio Vasquez to win \u00b7 Challenger underdog who has won here",
+   "kickoff": "2026-12-02T00:00Z",
+   "lane": "production",
+   "last_seen": "2026-12-01",
+   "last_seen_at": "2026-12-01T21:00:54+00:00",
+   "league": "Tennis",
+   "match": "Alessio Vasquez v Thomas Menzel",
+   "pair": "challenger_won_here|tennis",
+   "price_at_log": 0.82,
+   "published_at": "2026-12-01T21:00:54+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 179,
+   "route": {
+    "claim": "Alessio Vasquez to win",
+    "event": "KXATPCHALLENGERMATCH-26DEC01VAAMEN",
+    "market": "KXATPCHALLENGERMATCH-26DEC01VAAMEN-VAA",
+    "outcome": "Alessio Vasquez",
+    "outcome_side": "yes",
+    "price_at_log": 0.82,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01VAAMEN-VAA",
+   "source": "challenger_won_here",
+   "sport": "tennis",
+   "status": "pending"
+  },
+  "2026-12-02|Sergio Luis Hernandez Ramirez|Pedro Sakamoto|Sergio Luis Hernandez Ramirez to win \u00b7 Challenger underdog who has won here": {
+   "away": "Pedro Sakamoto",
+   "bet": {
+    "kind": "match_result",
+    "side": "home"
+   },
+   "date": "2026-12-02",
+   "edge_at_log": null,
+   "first_seen": "2026-12-01",
+   "headline": "Sergio Luis Hernandez Ramirez to win",
+   "home": "Sergio Luis Hernandez Ramirez",
+   "id": "2026-12-02|Sergio Luis Hernandez Ramirez|Pedro Sakamoto|Sergio Luis Hernandez Ramirez to win \u00b7 Challenger underdog who has won here",
+   "kickoff": "2026-12-02T00:00Z",
+   "lane": "production",
+   "last_seen": "2026-12-01",
+   "last_seen_at": "2026-12-01T21:00:54+00:00",
+   "league": "Tennis",
+   "match": "Sergio Luis Hernandez Ramirez v Pedro Sakamoto",
+   "pair": "challenger_won_here|tennis",
+   "price_at_log": 0.2,
+   "published_at": "2026-12-01T21:00:54+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 179,
+   "route": {
+    "claim": "Sergio Luis Hernandez Ramirez to win",
+    "event": "KXATPCHALLENGERMATCH-26DEC01SAKHER",
+    "market": "KXATPCHALLENGERMATCH-26DEC01SAKHER-HER",
+    "outcome": "Sergio Luis Hernandez Ramirez",
+    "outcome_side": "yes",
+    "price_at_log": 0.2,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01SAKHER-HER",
+   "source": "challenger_won_here",
+   "sport": "tennis",
+   "status": "pending"
   }
  },
  "pairs": {
@@ -1252,9 +1326,9 @@
    "ready_at": "2026-11-21T00:00:00+00:00",
    "route": "moved by hand on 2026-11-20",
    "routing": {
-    "leads": 35,
+    "leads": 37,
     "problem": null,
-    "routed": 35,
+    "routed": 37,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -1266,7 +1340,7 @@
    "sandbox_roi_fee": -0.428,
    "timing": {
     "late": [],
-    "timed": 30,
+    "timed": 32,
     "under_target": 1
    }
   }
@@ -1285,5 +1359,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-01T20:54:49+00:00"
+ "updated_at": "2026-12-01T21:00:54+00:00"
 }

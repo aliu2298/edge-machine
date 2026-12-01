@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-01T20:54:49+00:00",
+ "last_run": "2026-12-01T21:00:54+00:00",
  "quotes": {
   "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01ALBILK-ILK": {
    "bet": true,
@@ -677,6 +677,51 @@
    "url": "",
    "venue": "kalshi"
   },
+  "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01SAKHER-HER": {
+   "bet": true,
+   "date": "2026-12-02",
+   "edge": null,
+   "event": "KXATPCHALLENGERMATCH-26DEC01SAKHER",
+   "id": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01SAKHER-HER",
+   "kalshi_title": "Sergio Luis Hernandez Ramirez wins",
+   "label": "Sergio Luis Hernandez Ramirez v Pedro Sakamoto",
+   "league": "Tennis",
+   "logged": "2026-12-01T21:00:44+00:00",
+   "market_id": "KXATPCHALLENGERMATCH-26DEC01SAKHER",
+   "opponent": "Pedro Sakamoto",
+   "pick": "a",
+   "pnl": 0.0,
+   "price": 0.2,
+   "price_a": 0.2,
+   "price_b": null,
+   "price_draw": null,
+   "prob_a": null,
+   "result": null,
+   "rule": "won_here",
+   "settle_px": null,
+   "settled": null,
+   "side_a": "Sergio Luis Hernandez Ramirez",
+   "side_b": "Pedro Sakamoto",
+   "source": "challenger_won_here",
+   "sport": "tennis",
+   "stake": 100.0,
+   "start": "2026-12-02T00:00:00+00:00",
+   "start_source": "kalshi_challenger",
+   "status": "open",
+   "team": "Sergio Luis Hernandez Ramirez",
+   "tickers": {
+    "a": "KXATPCHALLENGERMATCH-26DEC01SAKHER-HER",
+    "b": "KXATPCHALLENGERMATCH-26DEC01SAKHER-SAK"
+   },
+   "titles": {
+    "a": "Sergio Luis Hernandez Ramirez",
+    "b": "Pedro Sakamoto"
+   },
+   "tournament": "ATP Challenger Bogota (Los Lagartos)",
+   "untraded": false,
+   "url": "",
+   "venue": "kalshi"
+  },
   "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01SCHTAL-TAL": {
    "bet": true,
    "date": "2026-12-01",
@@ -898,6 +943,51 @@
     "b": "Vadym Ursu"
    },
    "tournament": "ATP Challenger Trnava",
+   "untraded": false,
+   "url": "",
+   "venue": "kalshi"
+  },
+  "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01VAAMEN-VAA": {
+   "bet": true,
+   "date": "2026-12-02",
+   "edge": null,
+   "event": "KXATPCHALLENGERMATCH-26DEC01VAAMEN",
+   "id": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01VAAMEN-VAA",
+   "kalshi_title": "Alessio Vasquez wins",
+   "label": "Alessio Vasquez v Thomas Menzel",
+   "league": "Tennis",
+   "logged": "2026-12-01T21:00:44+00:00",
+   "market_id": "KXATPCHALLENGERMATCH-26DEC01VAAMEN",
+   "opponent": "Thomas Menzel",
+   "pick": "a",
+   "pnl": 0.0,
+   "price": 0.82,
+   "price_a": 0.82,
+   "price_b": null,
+   "price_draw": null,
+   "prob_a": null,
+   "result": null,
+   "rule": "won_here",
+   "settle_px": null,
+   "settled": null,
+   "side_a": "Alessio Vasquez",
+   "side_b": "Thomas Menzel",
+   "source": "challenger_won_here",
+   "sport": "tennis",
+   "stake": 100.0,
+   "start": "2026-12-02T00:00:00+00:00",
+   "start_source": "kalshi_challenger",
+   "status": "open",
+   "team": "Alessio Vasquez",
+   "tickers": {
+    "a": "KXATPCHALLENGERMATCH-26DEC01VAAMEN-VAA",
+    "b": "KXATPCHALLENGERMATCH-26DEC01VAAMEN-MEN"
+   },
+   "titles": {
+    "a": "Alessio Vasquez",
+    "b": "Thomas Menzel"
+   },
+   "tournament": "ATP Challenger Temuco",
    "untraded": false,
    "url": "",
    "venue": "kalshi"
