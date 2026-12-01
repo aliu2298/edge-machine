@@ -53,6 +53,14 @@ def pct(text):
 
 page = soccer_build.build()
 
+# the top tile and the Rules list count the same running set (2026-12-01): retired rows out, Club 82 in
+_tile = re.search(r'<div class="tile"><b>(\d+)</b><span>rules · (\d+) Production · (\d+) Sandbox · (\d+) Club 82</span>', page)
+_head = re.search(r'<h2>Rules</h2><span class="sm mut">(\d+) Production · (\d+) Sandbox · (\d+) Club 82', page)
+check("the rules tile is there with a Club 82 count", bool(_tile and _head), True)
+if _tile and _head:
+    check("tile Production/Sandbox/Club 82 equal the Rules list's", tuple(map(int, _tile.groups()[1:])), tuple(map(int, _head.groups())))
+    check("tile total is the sum of the list's three tables", int(_tile.group(1)), sum(map(int, _head.groups())))
+
 print("no money amount on a public page")
 check("the Soccer page has no $ amount", MONEY.findall(page), [])
 nba = nba_pace_build.build()

@@ -204,7 +204,7 @@ def build(d=None, st=None, now=None, own_lanes=True):
         rule_name=rule_name, market=market, definition=definition,
         recent=recent, method=method(idle), retired=retired,
         **dict(LAYOUT, **({} if not LAYOUT else dict(
-            extra_cols=STAGE_COLS, rules_fn=lambda sp_, d_, rows_, now_, ev_: SI.rules_section(sp_, d_, rows_, now_, ev_, club_state=_club_state(own_lanes))))))
+            extra_cols=STAGE_COLS, rules_count=lambda rows_: SI.running_counts(rows_, _club_state(own_lanes)), rules_fn=lambda sp_, d_, rows_, now_, ev_: SI.rules_section(sp_, d_, rows_, now_, ev_, club_state=_club_state(own_lanes))))))
     page = SP.page(sp, d, st, now, rows=rows, idle=idle)
     return SP.public_copy(page)
 

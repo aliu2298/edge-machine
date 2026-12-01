@@ -373,6 +373,8 @@ def live_tiles(sp, rows, open_n):
     import production_overview as PO
     prod = [r for r in rows if r.get("prod")]
     sand = [r for r in rows if not r.get("prod") and r.get("v") != "retired"]
+    counts = sp["rules_count"](rows) if sp.get("rules_count") else None        # a page whose Rules list counts differently (Soccer: folded controls, Club 82)
+    n_prod, n_sand, n_club = counts if counts else (len(prod), len(sand), 0)
     live = PO.combine([r["_live"] for r in prod if r.get("_live")])
     paper = production._group_record([r["_paper"] for r in prod if r.get("_paper")])
     pn = int(paper.get("n") or 0)
@@ -387,7 +389,7 @@ def live_tiles(sp, rows, open_n):
     return (
         '<div class="tiles sp-tiles">'
         f'<div class="tile"><b>{open_n}</b><span>open picks</span></div>'
-        f'<div class="tile"><b>{len(prod) + len(sand)}</b><span>rules · {len(prod)} Production · {len(sand)} Sandbox</span></div>'
+        f'<div class="tile"><b>{n_prod + n_sand + n_club}</b><span>rules · {n_prod} Production · {n_sand} Sandbox{f" · {n_club} Club 82" if n_club else ""}</span></div>'
         f'<div class="tile"><b>{esc(rec)}</b><span>Live · from the first live bet · {len(prod)} rules</span></div>'
         f'<div class="tile"><b class="{roi_class}">{roi_text}</b><span>Live ROI after fees</span>'
         f'<small class="mut tile-sub">{paper_line}</small></div></div>')
