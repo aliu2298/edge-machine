@@ -97,22 +97,23 @@ def card(d=DIR, now=None):
             + (f'<ul class="sm">{"".join(items)}</ul>' if items else "") + '</div>')
 
 
+HEARTBEAT_LIMIT_H = 1.5
 GAP_PATH = os.path.join(ROOT, "data", "feed_gap.json")
 
 
-def heartbeat_banner(path=GAP_PATH):
-    """A banner when the feeds heartbeat has gone quiet (data/feed_gap.json, heartbeat_status amber; 2026-12-01). Same style as the
-    overdue health card. "" when it is green, missing or unreadable."""
+def heartbeat_banner(path=GAP_PATH, now=None):
+    """A banner while the feeds heartbeat is CURRENTLY quiet: now (the page build) minus the newest restamp that data/feed_gap.json records
+    (heartbeat_last) is over HEARTBEAT_LIMIT_H. A gap that has closed shows nothing; the file stops being rewritten if the heartbeat
+    dies, so the age is judged here, not read from a stored status. "" when fresh, missing or unreadable (2026-12-01)."""
     try:
         with open(path) as f:
             g = json.load(f)
-    except (OSError, ValueError):
+        last = dt.datetime.fromisoformat(str(g.get("heartbeat_last")).replace("Z", "+00:00"))
+    except (OSError, ValueError, TypeError, AttributeError):
         return ""
-    if not isinstance(g, dict) or g.get("heartbeat_status") != "amber":
-        return ""
-    try:
-        hours = float(g.get("heartbeat_gap_hours"))
-    except (TypeError, ValueError):
+    now = now or dt.datetime.now(dt.timezone.utc)
+    hours = (now - (last if last.tzinfo else last.replace(tzinfo=dt.timezone.utc))).total_seconds() / 3600
+    if hours <= HEARTBEAT_LIMIT_H:
         return ""
     return (f'<div class="health-card" id="heartbeat-gap"><b>Feeds</b> · <b class="neg">feed refresh overdue</b>'
             f' · <span class="mut">the lane feeds were last refreshed about {hours:.0f} h ago (one is expected every 30 minutes), '

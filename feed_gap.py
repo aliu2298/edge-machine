@@ -39,6 +39,18 @@ def status(times, now, gap_hours=GAP_HOURS):
                 gap_to=worst[1].replace(microsecond=0).isoformat())
 
 
+def heartbeat_fields(times, now, gap_hours=None):
+    """The heartbeat's CURRENT state: amber only while the newest restamp is older than the limit (a past gap that has closed is not live).
+    heartbeat_last lets a page judge the age at its own build time; heartbeat_worst_gap_hours is the largest past gap, for the report only."""
+    limit = HEARTBEAT_GAP_HOURS if gap_hours is None else gap_hours
+    last = max(times) if times else None
+    age = (now - last).total_seconds() / 3600 if last else float(WINDOW_HOURS)
+    worst = max(gaps(times, now), key=lambda g: g[2])
+    return dict(heartbeat_status="amber" if age > limit else "green", heartbeat_gap_hours=round(age, 1),
+                heartbeat_last=last.replace(microsecond=0).isoformat() if last else None,
+                heartbeat_worst_gap_hours=round(worst[2], 1))
+
+
 def fetch_builds(now, opener=urllib.request.urlopen, path=None):
     since = (now - dt.timedelta(hours=WINDOW_HOURS + 2)).strftime("%Y-%m-%dT%H:%M:%SZ")
     out, page = [], 1
@@ -64,10 +76,9 @@ def main():
         return 0
     s = status(times, now)
     try:                                                          # the heartbeat-written feeds: one restamped file stands for all of them
-        hb = status(fetch_builds(now, path=HEARTBEAT_FEED), now, gap_hours=HEARTBEAT_GAP_HOURS)
-        s.update(heartbeat_status=hb["status"], heartbeat_gap_hours=hb["gap_hours"], heartbeat_gap_from=hb["gap_from"], heartbeat_gap_to=hb["gap_to"])
-        if hb["status"] == "amber":
-            print(f"::warning title=Feeds heartbeat stalled::{hb['gap_hours']}h without a restamp ({hb['gap_from']} to {hb['gap_to']})")
+        s.update(heartbeat_fields(fetch_builds(now, path=HEARTBEAT_FEED), now))
+        if s["heartbeat_status"] == "amber":
+            print(f"::warning title=Feeds heartbeat stalled::no restamp for {s['heartbeat_gap_hours']}h (last {s['heartbeat_last']})")
     except Exception as e:                                      # noqa: BLE001
         print(f"::notice title=Heartbeat gap check skipped::{type(e).__name__}")
     os.makedirs(os.path.dirname(PATH), exist_ok=True)
