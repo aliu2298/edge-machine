@@ -394,7 +394,7 @@ def _waiting_lane(l):
         lines.append(f'<p class="sm">Rule: {esc(l["rule"])}</p>')
     if paper.get("n"):
         lines.append(f'<p class="sm mut">Paper (same rule, graded without placing bets): {_paper_wl(paper)}.</p>')
-    return (f'<details class="lane"><summary><span class="ln">{esc(l["name"])}</span><span class="lw mut">0–0</span>'
+    return (f'<details class="lane"><summary><span class="ln">{esc(dated_name(l))}</span><span class="lw mut">0–0</span>'
             f'<span class="lr mut">—</span><span class="lp mut">{esc(_paper_wl(paper))}</span></summary><div class="lane-body">{"".join(lines)}</div></details>')
 
 

@@ -119,6 +119,9 @@ check("the first kickoff is unchanged", PO._span(_rows, today=_today)[0], "2026-
 check("a lane with no live bet yet is dated by the day it entered Production",
       PO.dated_name(dict(name="Team scores 2+ form rule", since=None, listed="2026-11-14T06:00:00+00:00")), "Team scores 2+ form rule · from Nov 14")
 check("a lane with live bets is dated by its first bet", PO.dated_name(dict(name="X", since="2026-11-21T12:00", listed="2026-11-14T06:00:00+00:00")), "X · from Nov 21")
+check("a waiting lane's name is dated by the day it entered Production (the Internationals lanes had none)",
+      "Team scores 2+ form rule · from Nov 14" in PO._waiting_lane(dict(name="Team scores 2+ form rule", since=None, listed="2026-11-14T06:00:00+00:00",
+                                                                         live=dict(open=0), paper={}, notes=[], rule="")), True)
 import sandbox_sources as _S
 check("the crypto No 70-80 rule says it moved to Production", "moved to Production 2026-10-20" in _S.SOURCES["crypto_fav_band_below"]["note"].split(". ")[0], True)
 
