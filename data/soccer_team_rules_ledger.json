@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-11-30T19:17:13.009142+00:00",
+ "last_run": "2026-12-01T18:32:36.046563+00:00",
  "rules": {
   "T1": {
    "picks": [
@@ -6178,6 +6178,60 @@
      "ticker": "KXEPLTEAMTOTAL-26NOV28LEECOV-COV3",
      "title": "Will Coventry score over 2.5 goals?",
      "why": "Coventry City O+D+ v Leeds United O+D+ \u00b7 3+ NO 0.96"
+    },
+    {
+     "ask": 0.2,
+     "bid": 0.18,
+     "event": "KXEPLTEAMTOTAL-26DEC01COVIPS",
+     "group": "C",
+     "id": "T7:KXEPLTEAMTOTAL-26DEC01COVIPS:home",
+     "labels": {
+      "opp": "O+D+",
+      "own": "O+D+"
+     },
+     "league": "Premier League",
+     "line": 2.5,
+     "logged": "2026-12-01T18:32:36.046563+00:00",
+     "match": "Coventry City v Ipswich Town",
+     "opponent": "Ipswich Town",
+     "price": 0.82,
+     "rule": "T7",
+     "side": "no",
+     "start": "2026-12-01T20:00Z",
+     "status": "open",
+     "sub": "Coventry over 2.5 goals",
+     "team": "Coventry City",
+     "team_side": "home",
+     "ticker": "KXEPLTEAMTOTAL-26DEC01COVIPS-COV3",
+     "title": "Will Coventry score over 2.5 goals?",
+     "why": "Coventry City O+D+ v Ipswich Town O+D+ \u00b7 3+ NO 0.82"
+    },
+    {
+     "ask": 0.16,
+     "bid": 0.14,
+     "event": "KXEPLTEAMTOTAL-26DEC01COVIPS",
+     "group": "C",
+     "id": "T7:KXEPLTEAMTOTAL-26DEC01COVIPS:away",
+     "labels": {
+      "opp": "O+D+",
+      "own": "O+D+"
+     },
+     "league": "Premier League",
+     "line": 2.5,
+     "logged": "2026-12-01T18:32:36.046563+00:00",
+     "match": "Coventry City v Ipswich Town",
+     "opponent": "Coventry City",
+     "price": 0.86,
+     "rule": "T7",
+     "side": "no",
+     "start": "2026-12-01T20:00Z",
+     "status": "open",
+     "sub": "Ipswich Town over 2.5 goals",
+     "team": "Ipswich Town",
+     "team_side": "away",
+     "ticker": "KXEPLTEAMTOTAL-26DEC01COVIPS-IPS3",
+     "title": "Will Ipswich Town score over 2.5 goals?",
+     "why": "Ipswich Town O+D+ v Coventry City O+D+ \u00b7 3+ NO 0.86"
     }
    ]
   },
@@ -6571,14 +6625,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-11-28T19:01:53.594830+00:00",
-   "candidates": 5,
-   "due": 7,
-   "labelled": 7,
-   "matched": 5,
-   "new": 0
-  },
   {
    "at": "2026-11-28T19:17:00.369831+00:00",
    "candidates": 4,
@@ -6978,6 +7024,14 @@
    "labelled": 2,
    "matched": 1,
    "new": 0
+  },
+  {
+   "at": "2026-12-01T18:32:36.046563+00:00",
+   "candidates": 1,
+   "due": 1,
+   "labelled": 1,
+   "matched": 1,
+   "new": 2
   }
  ],
  "version": "soccer-team-rules-v1"
