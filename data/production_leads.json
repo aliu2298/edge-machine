@@ -1,5 +1,5 @@
 {
- "board_built_at": "2026-12-01T20:50:47+00:00",
+ "board_built_at": "2026-12-01T21:05:50+00:00",
  "corners_selections": {
   "kalshi:26NOV24RMAPSV": "2026-11-24|Real Madrid|PSV Eindhoven|10+ corners \u00b7 Corners total fade, Champions League",
   "kalshi:26NOV25SPOMUN": "2026-11-25|Sporting CP|Manchester United|7+ corners \u00b7 Corners total fade, Champions League",
@@ -793,7 +793,7 @@
    "kickoff": "2026-12-01T22:05Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T20:50:47+00:00",
+   "last_seen_at": "2026-12-01T21:05:50+00:00",
    "league": "Crypto \u00b7 Favourite band",
    "match": "Bitcoin price on Dec 1, 2026",
    "pair": "crypto_fav_band_below|crypto_fav",
@@ -830,7 +830,7 @@
    "kickoff": "2026-12-01T22:05Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T20:50:47+00:00",
+   "last_seen_at": "2026-12-01T21:05:50+00:00",
    "league": "Crypto \u00b7 Favourite band",
    "match": "HYPE price on Dec 1, 2026",
    "pair": "crypto_fav_band_below|crypto_fav",
@@ -867,7 +867,7 @@
    "kickoff": "2026-12-01T22:05Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T20:50:47+00:00",
+   "last_seen_at": "2026-12-01T21:05:50+00:00",
    "league": "Crypto \u00b7 Favourite band",
    "match": "SOL price on Dec 1, 2026",
    "pair": "crypto_fav_band_below|crypto_fav",
@@ -888,6 +888,41 @@
    "source": "crypto_fav_band_below",
    "sport": "crypto_fav",
    "status": "pending"
+  },
+  "2026-12-01|Willem II|Excelsior|Under 3.5 goals \u00b7 Under 3.5 low-scoring rule": {
+   "away": "Excelsior",
+   "bet": {
+    "kind": "total_lte",
+    "n": 3
+   },
+   "date": "2026-12-01",
+   "edge_at_log": null,
+   "first_seen": "2026-11-30",
+   "headline": "Under 3.5 goals",
+   "home": "Willem II",
+   "id": "2026-12-01|Willem II|Excelsior|Under 3.5 goals \u00b7 Under 3.5 low-scoring rule",
+   "kickoff": "2026-12-01T19:00Z",
+   "lane": "production",
+   "league": "KNVB Cup",
+   "match": "Willem II v Excelsior",
+   "pair": "u35_low_scoring|soccer_u35_cup",
+   "price_at_log": 0.67,
+   "published_at": "2026-12-01T21:05:50+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": null,
+   "route": {
+    "claim": "Under 3.5 goals",
+    "event": "KXKNVBCUPTOTAL-26DEC01WILEXC",
+    "market": "KXKNVBCUPTOTAL-26DEC01WILEXC-4",
+    "outcome": "Reg Time: Over 3.5 goals scored",
+    "outcome_side": "no",
+    "price_at_log": 0.67,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "u35_low_scoring:KXKNVBCUPTOTAL-26DEC01WILEXC-4",
+   "source": "u35_low_scoring",
+   "sport": "soccer_u35_cup",
+   "status": "hit"
   }
  },
  "pairs": {
@@ -998,18 +1033,18 @@
    "ready_at": "2026-11-06T21:10:55+00:00",
    "route": "moved by hand on 2026-11-06",
    "routing": {
-    "leads": 1,
+    "leads": 2,
     "problem": null,
-    "routed": 1,
+    "routed": 2,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
     "why": []
    },
-   "sandbox_clv": 0.0,
-   "sandbox_n": 2,
-   "sandbox_roi": -0.3589,
-   "sandbox_roi_fee": -0.3687,
+   "sandbox_clv": 0.01,
+   "sandbox_n": 3,
+   "sandbox_roi": -0.0751,
+   "sandbox_roi_fee": -0.0929,
    "timing": {
     "late": [],
     "timed": 0,
@@ -1046,5 +1081,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-01T20:50:47+00:00"
+ "updated_at": "2026-12-01T21:05:50+00:00"
 }
