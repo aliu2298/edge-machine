@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-12-01T18:54:36+00:00",
+ "board_built_at": "2026-12-01T19:00:41+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -150,76 +150,6 @@
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24BOLAMB-BOL",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "miss"
-  },
-  "2026-11-24|Ofek Shimanov|Lucas Andrade Da Silva|Ofek Shimanov to win \u00b7 Challenger underdog who has won here": {
-   "away": "Lucas Andrade Da Silva",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "Ofek Shimanov to win",
-   "home": "Ofek Shimanov",
-   "id": "2026-11-24|Ofek Shimanov|Lucas Andrade Da Silva|Ofek Shimanov to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T19:00Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Ofek Shimanov v Lucas Andrade Da Silva",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.01,
-   "published_at": "2026-11-24T16:02:03+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 177,
-   "route": {
-    "claim": "Ofek Shimanov to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV24ANDSHI",
-    "market": "KXATPCHALLENGERMATCH-26NOV24ANDSHI-SHI",
-    "outcome": "Ofek Shimanov",
-    "outcome_side": "yes",
-    "price_at_log": 0.01,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24ANDSHI-SHI",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "miss"
-  },
-  "2026-11-24|Rafael Botran Neutze|Theodore Dean|Rafael Botran Neutze to win \u00b7 Challenger underdog who has won here": {
-   "away": "Theodore Dean",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "Rafael Botran Neutze to win",
-   "home": "Rafael Botran Neutze",
-   "id": "2026-11-24|Rafael Botran Neutze|Theodore Dean|Rafael Botran Neutze to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T19:00Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Rafael Botran Neutze v Theodore Dean",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.05,
-   "published_at": "2026-11-24T16:02:03+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 177,
-   "route": {
-    "claim": "Rafael Botran Neutze to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV24BOTDEA",
-    "market": "KXATPCHALLENGERMATCH-26NOV24BOTDEA-BOT",
-    "outcome": "Rafael Botran Neutze",
-    "outcome_side": "yes",
-    "price_at_log": 0.05,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24BOTDEA-BOT",
    "source": "challenger_won_here",
    "sport": "tennis",
    "status": "miss"
@@ -694,7 +624,7 @@
    "kickoff": "2026-12-01T21:30Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T18:54:36+00:00",
+   "last_seen_at": "2026-12-01T19:00:41+00:00",
    "league": "Tennis",
    "match": "Axel Nefve v Victor Pagotto",
    "pair": "challenger_won_here|tennis",
@@ -906,11 +836,11 @@
    "kickoff": "2026-12-01T20:20Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T18:54:36+00:00",
+   "last_seen_at": "2026-12-01T19:00:41+00:00",
    "league": "Tennis",
    "match": "Ignacio Antonio Becerra Otarola v Javier Barranco Cosano",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.08,
+   "price_at_log": 0.13,
    "published_at": "2026-12-01T17:30:41+00:00",
    "published_late": false,
    "published_min_before_kickoff": 169,
@@ -920,7 +850,7 @@
     "market": "KXATPCHALLENGERMATCH-26DEC01BARBEC-BEC",
     "outcome": "Ignacio Antonio Becerra Otarola",
     "outcome_side": "yes",
-    "price_at_log": 0.08,
+    "price_at_log": 0.13,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01BARBEC-BEC",
@@ -978,11 +908,11 @@
    "kickoff": "2026-12-01T19:10Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T18:54:36+00:00",
+   "last_seen_at": "2026-12-01T19:00:41+00:00",
    "league": "Tennis",
    "match": "Luciano Emanuel Ambrogi v Samuel Heredia",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.3,
+   "price_at_log": 0.04,
    "published_at": "2026-12-01T16:14:53+00:00",
    "published_late": false,
    "published_min_before_kickoff": 175,
@@ -992,7 +922,7 @@
     "market": "KXATPCHALLENGERMATCH-26DEC01AMBHER-AMB",
     "outcome": "Luciano Emanuel Ambrogi",
     "outcome_side": "yes",
-    "price_at_log": 0.3,
+    "price_at_log": 0.04,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01AMBHER-AMB",
@@ -1330,11 +1260,11 @@
    "kickoff": "2026-12-01T19:10Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T18:54:36+00:00",
+   "last_seen_at": "2026-12-01T19:00:41+00:00",
    "league": "Tennis",
    "match": "Tomas Farjat v Ignacio Monzon",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.12,
+   "price_at_log": 0.01,
    "published_at": "2026-12-01T16:14:53+00:00",
    "published_late": false,
    "published_min_before_kickoff": 175,
@@ -1344,7 +1274,7 @@
     "market": "KXATPCHALLENGERMATCH-26DEC01MONFAR-FAR",
     "outcome": "Tomas Farjat",
     "outcome_side": "yes",
-    "price_at_log": 0.12,
+    "price_at_log": 0.01,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01MONFAR-FAR",
@@ -1396,9 +1326,9 @@
    "ready_at": "2026-11-21T00:00:00+00:00",
    "route": "moved by hand on 2026-11-20",
    "routing": {
-    "leads": 39,
+    "leads": 37,
     "problem": null,
-    "routed": 39,
+    "routed": 37,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -1410,7 +1340,7 @@
    "sandbox_roi_fee": -0.4051,
    "timing": {
     "late": [],
-    "timed": 31,
+    "timed": 29,
     "under_target": 1
    }
   }
@@ -1429,5 +1359,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-01T18:54:36+00:00"
+ "updated_at": "2026-12-01T19:00:41+00:00"
 }
