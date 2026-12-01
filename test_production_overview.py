@@ -146,7 +146,7 @@ check("a missing file is an empty registry", PO.load_approved(_os.path.join(_os.
 _real = PO.load_approved()
 check("the shipped registry carries the three approved lanes, each with the fields the row needs",
       ([r["key"] for r in _real], all(r.get("venue") and r.get("waiting_on") for r in _real)),
-      (["qlines_2H_over_blind|nba_2h", "momentum_30d_kalshi5", "safe_stakes_multis"], True))
+      (["qlines_2H_over_blind|nba_2h", "momentum_k5", "safe_stakes_multis"], True))
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)
