@@ -1,7 +1,7 @@
 {
  "board_built_at": "2026-12-01T17:01:08+00:00",
  "collector_error": null,
- "collector_healthy": false,
+ "collector_healthy": true,
  "corners_selections": {},
  "first_publish_min": 45,
  "late_publication_skipped": 0,
@@ -425,6 +425,76 @@
    "source": "finance_spx_nc_no",
    "sport": "finance_daily",
    "status": "hit"
+  },
+  "2026-12-01|KXAAAGASD-26DEC01-3.4850|Above 3.4850 at the close \u00b7 Near-certain \u00b7 last hour \u00b7 YES": {
+   "away": null,
+   "bet": {
+    "kind": "ladder",
+    "side": "yes"
+   },
+   "date": "2026-12-01",
+   "edge_at_log": null,
+   "first_seen": "2026-12-01",
+   "headline": "Above 3.4850 at the close",
+   "home": null,
+   "id": "2026-12-01|KXAAAGASD-26DEC01-3.4850|Above 3.4850 at the close \u00b7 Near-certain \u00b7 last hour \u00b7 YES",
+   "kickoff": "2026-12-01T04:59Z",
+   "lane": "production",
+   "league": "Econ Daily",
+   "match": "US gas price (AAA national average)",
+   "pair": "econ_nc_yes|econ_daily",
+   "price_at_log": 0.98,
+   "published_at": "2026-12-01T17:01:08+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": null,
+   "route": {
+    "claim": "Above 3.4850 at the close",
+    "event": "KXAAAGASD-26DEC01",
+    "market": "KXAAAGASD-26DEC01-3.4850",
+    "outcome": "Above 3.4850",
+    "outcome_side": "yes",
+    "price_at_log": 0.98,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "econ_nc_yes:KXAAAGASD-26DEC01-3.4850",
+   "source": "econ_nc_yes",
+   "sport": "econ_daily",
+   "status": "hit"
+  },
+  "2026-12-01|KXDIESELD-26DEC01-T5.610|Above $5.610 at the close \u00b7 Near-certain \u00b7 last hour \u00b7 YES": {
+   "away": null,
+   "bet": {
+    "kind": "ladder",
+    "side": "yes"
+   },
+   "date": "2026-12-01",
+   "edge_at_log": null,
+   "first_seen": "2026-12-01",
+   "headline": "Above $5.610 at the close",
+   "home": null,
+   "id": "2026-12-01|KXDIESELD-26DEC01-T5.610|Above $5.610 at the close \u00b7 Near-certain \u00b7 last hour \u00b7 YES",
+   "kickoff": "2026-12-01T04:59Z",
+   "lane": "production",
+   "league": "Econ Daily",
+   "match": "Diesel price (daily)",
+   "pair": "econ_nc_yes|econ_daily",
+   "price_at_log": 0.98,
+   "published_at": "2026-12-01T17:01:08+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": null,
+   "route": {
+    "claim": "Above $5.610 at the close",
+    "event": "KXDIESELD-26DEC01",
+    "market": "KXDIESELD-26DEC01-T5.610",
+    "outcome": "Above $5.610",
+    "outcome_side": "yes",
+    "price_at_log": 0.98,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "econ_nc_yes:KXDIESELD-26DEC01-T5.610",
+   "source": "econ_nc_yes",
+   "sport": "econ_daily",
+   "status": "hit"
   }
  },
  "pairs": {
@@ -435,18 +505,18 @@
    "ready_at": "2026-10-20T05:00:00+00:00",
    "route": "moved by hand on 2026-10-20",
    "routing": {
-    "leads": 9,
+    "leads": 11,
     "problem": null,
-    "routed": 9,
+    "routed": 11,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
     "why": []
    },
    "sandbox_clv": null,
-   "sandbox_n": 22,
-   "sandbox_roi": 0.0498,
-   "sandbox_roi_fee": 0.0463,
+   "sandbox_n": 24,
+   "sandbox_roi": 0.0473,
+   "sandbox_roi_fee": 0.0441,
    "timing": {
     "late": [],
     "timed": 0,
