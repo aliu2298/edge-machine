@@ -184,11 +184,39 @@ def swing15_stats(inner):
     weighted by bets (a unit stake each)."""
     won = lost = 0
     num = den = 0.0
+    live_rec = {}
     live = inner.split('<div class="sw15-lane">')[1] if '<div class="sw15-lane">' in inner else inner     # the running rules, not the archive lane
     for m in re.finditer(r'<details class="sp-rule[^"]*" id="sw15-[^"]*".*?</summary>', live, re.S):
         row = m.group(0)
         cells = {k: _text(v) for k, v in re.findall(r'data-l="([^"]+)">(.*?)</span>(?=<span class="sp-cell|</summary>)', row, re.S)}
         status = cells.get("Status", "").lower()
+        if 'data-stage="production"' in row:                    # the live S&P sweep (2026-11-29): its live record apart, its paper one beside it
+            lr = WL_RE.match(cells.get("Live record", ""))
+            lrv = cells.get("Live return", "").replace("−", "-").replace("%", "")
+            if lr:
+                lw, ll = int(lr.group(1)), int(lr.group(2))
+                try:
+                    lroi = float(lrv) / 100
+                except ValueError:
+                    lroi = None
+                lv = live_rec.setdefault("x", dict(won=0, lost=0, n=0, num=0.0, den=0.0))
+                lv["won"] += lw
+                lv["lost"] += ll
+                lv["n"] += lw + ll
+                if lroi is not None:
+                    lv["num"] += (lw + ll) * lroi
+                    lv["den"] += lw + ll
+            pm = re.match(r"paper (\d+)–(\d+) · ([+−-]?[\d.]+)%", cells.get("Paper from Nov 14", ""))
+            if pm:
+                w, l = int(pm.group(1)), int(pm.group(2))
+                won += w
+                lost += l
+                try:
+                    num += (w + l) * float(pm.group(3).replace("−", "-"))
+                    den += w + l
+                except ValueError:
+                    pass
+            continue
         rec = WL_RE.match(cells.get("Record", ""))
         if not rec or status.startswith("observation") or status.startswith("watch"):
             continue
@@ -201,8 +229,12 @@ def swing15_stats(inner):
             den += w + l
         except ValueError:
             pass
-    return dict(rules=None, open=None, won=won if won + lost else None, lost=lost, wl=f"{won}–{lost}", label="",
-                roi=(f"{num / den:+.1f}%".replace("-", "−") if den else None))
+    out = dict(rules=None, open=None, won=won if won + lost else None, lost=lost, wl=f"{won}–{lost}", label="",
+               roi=(f"{num / den:+.1f}%".replace("-", "−") if den else None))
+    if live_rec:
+        x = live_rec["x"]
+        out["live"] = dict(won=x["won"], lost=x["lost"], n=x["n"], roi=(x["num"] / x["den"] if x["den"] else None))
+    return out
 
 
 def _events_fold(body, group):
@@ -301,8 +333,10 @@ def swing15_html():
     m = re.match(r'\s*<h2 class="dm-title">(.*?)</h2>', inner, re.S)
     title = _text(m.group(1)) if m else "15-Minute"
     rest = inner[m.end():] if m else inner
+    # 2026-11-29: the S&P 500 opening sweep is LIVE in Production (from Nov 18): the section says so instead of "paper".
+    stage = "Production · live" if 'data-stage="production"' in inner else "paper"
     shell = (f'<details class="fold sec dm-sec"><summary><h2 class="dm-title">{esc(title)}</h2>'
-             f'<span class="mut sm">· paper · {esc(sum_line(stats))}</span></summary>\n{rest.strip()}\n</details>')
+             f'<span class="mut sm">· {stage} · {esc(sum_line(stats))}</span></summary>\n{rest.strip()}\n</details>')
     swing15_html.stats = stats
     return f'<section id="swing15" class="dm-group" data-sp-group="swing15">\n{shell}\n</section>'
 

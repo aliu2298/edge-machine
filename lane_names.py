@@ -36,6 +36,10 @@ LANES = {
     "swing15_s2": ("15-minute favourite at the start", "2026-11-09", "15-Minute"),
     "swing15_s3": ("15-minute favourite at 5 minutes left", "2026-11-09", "15-Minute"),
 }
+# A lane that went LIVE later than its paper rule started (2026-11-29): its name carries the live date, its paper record keeps `start`.
+LIVE_FROM = {"sw15c2_10": "2026-11-18"}
+# A lane whose live record is an own-state lane read from its executor's public decisions (production_live), not an order-placing pair.
+OWN_LIVE = {"sw15c2_10": "sp_sweep"}
 # The Production pair a lane's live record is read under, where it is not "<source>|<the row's sport>".
 PAIRS = {
     "crypto_fav_band_below": "crypto_fav_band_below|crypto_fav", "econ_nc_yes": "econ_nc_yes|econ_daily",
@@ -51,7 +55,7 @@ def day(iso):
 def display(source):
     """'Crypto favourite band, No 70–80 · from Oct 18', or None for a source with no registered name."""
     x = LANES.get(source)
-    return f"{x[0]} · from {day(x[1])}" if x else None
+    return f"{x[0]} · from {day(LIVE_FROM.get(source) or x[1])}" if x else None
 
 
 def start(source):
