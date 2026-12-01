@@ -16,6 +16,8 @@ import urllib.request
 ROOT = os.path.dirname(os.path.abspath(__file__))
 PATH = os.path.join(ROOT, "data", "feed_gap.json")
 FEED = "data/production_leads.json"
+HEARTBEAT_FEED = "data/nba_qlines_production_leads.json"     # restamped by every Feeds heartbeat run (2026-12-01)
+HEARTBEAT_GAP_HOURS = 1.5
 REPO = "aliu2298/edge-machine"
 GAP_HOURS = 2.0
 WINDOW_HOURS = 24
@@ -37,11 +39,11 @@ def status(times, now, gap_hours=GAP_HOURS):
                 gap_to=worst[1].replace(microsecond=0).isoformat())
 
 
-def fetch_builds(now, opener=urllib.request.urlopen):
+def fetch_builds(now, opener=urllib.request.urlopen, path=None):
     since = (now - dt.timedelta(hours=WINDOW_HOURS + 2)).strftime("%Y-%m-%dT%H:%M:%SZ")
     out, page = [], 1
     while page <= 5:
-        url = f"https://api.github.com/repos/{REPO}/commits?path={FEED}&since={since}&per_page=100&page={page}"
+        url = f"https://api.github.com/repos/{REPO}/commits?path={path or FEED}&since={since}&per_page=100&page={page}"
         req = urllib.request.Request(url, headers={"Accept": "application/vnd.github+json",
                                                     **({"Authorization": "Bearer " + os.environ["GH_AUTH"]} if os.environ.get("GH_AUTH") else {})})
         with opener(req, timeout=30) as r:
@@ -61,6 +63,13 @@ def main():
         print(f"::notice title=Feed gap check skipped::{type(e).__name__}")
         return 0
     s = status(times, now)
+    try:                                                          # the heartbeat-written feeds: one restamped file stands for all of them
+        hb = status(fetch_builds(now, path=HEARTBEAT_FEED), now, gap_hours=HEARTBEAT_GAP_HOURS)
+        s.update(heartbeat_status=hb["status"], heartbeat_gap_hours=hb["gap_hours"], heartbeat_gap_from=hb["gap_from"], heartbeat_gap_to=hb["gap_to"])
+        if hb["status"] == "amber":
+            print(f"::warning title=Feeds heartbeat stalled::{hb['gap_hours']}h without a restamp ({hb['gap_from']} to {hb['gap_to']})")
+    except Exception as e:                                      # noqa: BLE001
+        print(f"::notice title=Heartbeat gap check skipped::{type(e).__name__}")
     os.makedirs(os.path.dirname(PATH), exist_ok=True)
     with open(PATH, "w") as f:
         json.dump(s, f, indent=1)

@@ -6,6 +6,12 @@ on:
     # Tracker and the lane workflows run many times a day, and a run of any of them restamps the feeds.
     - cron: '7,37 * * * *'
   workflow_dispatch:
+  # A second clock that does not ride a workflow chain (2026-12-01): the VPS pushes a lane-window stamp every 15-60 minutes, and GitHub
+  # stopped running this workflow after tracker completions for 4h (10:19Z-14:31Z). The 20-minute hold below keeps a burst to one write.
+  push:
+    branches: [main]
+    paths:
+      - "data/*_window/**"
   workflow_run:
     workflows:
       - "Sandbox Tracker"
