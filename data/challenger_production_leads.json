@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-12-01T15:42:52+00:00",
+ "board_built_at": "2026-12-01T16:09:45+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -904,11 +904,11 @@
    "kickoff": "2026-12-01T18:00Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T15:42:52+00:00",
+   "last_seen_at": "2026-12-01T16:09:45+00:00",
    "league": "Tennis",
    "match": "Diego Fernandez Flores v Victor Braga",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.97,
+   "price_at_log": 1.0,
    "published_at": "2026-12-01T15:10:42+00:00",
    "published_late": false,
    "published_min_before_kickoff": 169,
@@ -918,7 +918,7 @@
     "market": "KXATPCHALLENGERMATCH-26DEC01FERBRA-FER",
     "outcome": "Diego Fernandez Flores",
     "outcome_side": "yes",
-    "price_at_log": 0.97,
+    "price_at_log": 1.0,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01FERBRA-FER",
@@ -976,7 +976,7 @@
    "kickoff": "2026-12-01T18:00Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T15:42:52+00:00",
+   "last_seen_at": "2026-12-01T16:09:45+00:00",
    "league": "Tennis",
    "match": "Fermin Tenti v Murkel Dellien",
    "pair": "challenger_won_here|tennis",
@@ -1355,5 +1355,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-01T15:42:52+00:00"
+ "updated_at": "2026-12-01T16:09:45+00:00"
 }
