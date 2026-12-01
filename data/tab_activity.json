@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T07:12Z",
+ "generated": "2026-12-01T07:26Z",
  "rule": "active = not retired, not a baseline, a bet or an open pick in its current record window",
  "tabs": {
   "commodities": {
@@ -56,6 +56,7 @@
   "nba": {
    "active": [
     "nba_winmargin_live",
+    "nba_wm_no85_1h",
     "nba_wm_nofade",
     "nba_wm_nofade_75",
     "nba_wm_nofade_v5",
