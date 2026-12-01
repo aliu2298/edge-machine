@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-12-01T18:02:20+00:00",
+ "board_built_at": "2026-12-01T18:09:58+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -938,8 +938,6 @@
    "id": "2026-12-01|Federico Aguilar Cardozo|Gonzalo Villanueva|Federico Aguilar Cardozo to win \u00b7 Challenger underdog who has won here",
    "kickoff": "2026-12-01T19:10Z",
    "lane": "production",
-   "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T18:02:20+00:00",
    "league": "Tennis",
    "match": "Federico Aguilar Cardozo v Gonzalo Villanueva",
    "pair": "challenger_won_here|tennis",
@@ -959,7 +957,7 @@
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01VILAGU-AGU",
    "source": "challenger_won_here",
    "sport": "tennis",
-   "status": "pending"
+   "status": "miss"
   },
   "2026-12-01|Fermin Tenti|Murkel Dellien|Fermin Tenti to win \u00b7 Challenger underdog who has won here": {
    "away": "Murkel Dellien",
@@ -1011,7 +1009,7 @@
    "kickoff": "2026-12-01T20:20Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T18:02:20+00:00",
+   "last_seen_at": "2026-12-01T18:09:58+00:00",
    "league": "Tennis",
    "match": "Ignacio Antonio Becerra Otarola v Javier Barranco Cosano",
    "pair": "challenger_won_here|tennis",
@@ -1047,8 +1045,6 @@
    "id": "2026-12-01|Ivan Dreycopp|Bautista de la Pena|Ivan Dreycopp to win \u00b7 Challenger underdog who has won here",
    "kickoff": "2026-12-01T19:10Z",
    "lane": "production",
-   "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T18:02:20+00:00",
    "league": "Tennis",
    "match": "Ivan Dreycopp v Bautista de la Pena",
    "pair": "challenger_won_here|tennis",
@@ -1068,7 +1064,7 @@
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01DREDE-DRE",
    "source": "challenger_won_here",
    "sport": "tennis",
-   "status": "pending"
+   "status": "hit"
   },
   "2026-12-01|Luciano Emanuel Ambrogi|Samuel Heredia|Luciano Emanuel Ambrogi to win \u00b7 Challenger underdog who has won here": {
    "away": "Samuel Heredia",
@@ -1085,11 +1081,11 @@
    "kickoff": "2026-12-01T19:10Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T18:02:20+00:00",
+   "last_seen_at": "2026-12-01T18:09:58+00:00",
    "league": "Tennis",
    "match": "Luciano Emanuel Ambrogi v Samuel Heredia",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.3,
+   "price_at_log": 0.31,
    "published_at": "2026-12-01T16:14:53+00:00",
    "published_late": false,
    "published_min_before_kickoff": 175,
@@ -1099,7 +1095,7 @@
     "market": "KXATPCHALLENGERMATCH-26DEC01AMBHER-AMB",
     "outcome": "Luciano Emanuel Ambrogi",
     "outcome_side": "yes",
-    "price_at_log": 0.3,
+    "price_at_log": 0.31,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01AMBHER-AMB",
@@ -1437,11 +1433,11 @@
    "kickoff": "2026-12-01T19:10Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T18:02:20+00:00",
+   "last_seen_at": "2026-12-01T18:09:58+00:00",
    "league": "Tennis",
    "match": "Tomas Farjat v Ignacio Monzon",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.38,
+   "price_at_log": 0.41,
    "published_at": "2026-12-01T16:14:53+00:00",
    "published_late": false,
    "published_min_before_kickoff": 175,
@@ -1451,7 +1447,7 @@
     "market": "KXATPCHALLENGERMATCH-26DEC01MONFAR-FAR",
     "outcome": "Tomas Farjat",
     "outcome_side": "yes",
-    "price_at_log": 0.38,
+    "price_at_log": 0.41,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01MONFAR-FAR",
@@ -1512,9 +1508,9 @@
     "why": []
    },
    "sandbox_clv": null,
-   "sandbox_n": 72,
-   "sandbox_roi": -0.3855,
-   "sandbox_roi_fee": -0.4025,
+   "sandbox_n": 74,
+   "sandbox_roi": -0.3885,
+   "sandbox_roi_fee": -0.4051,
    "timing": {
     "late": [],
     "timed": 30,
@@ -1536,5 +1532,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-01T18:02:20+00:00"
+ "updated_at": "2026-12-01T18:09:58+00:00"
 }
