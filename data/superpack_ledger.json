@@ -8497,7 +8497,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-01T01:36:23.948751+00:00",
+ "last_run": "2026-12-01T01:50:52.243935+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -24673,14 +24673,14 @@
    ],
    "pid": "[\"finance_nc\", \"finance_nc\", [\"KXINXU-26NOV30H1600-T7374.9999\", \"no\"]]",
    "price": 0.9,
-   "profit": null,
+   "profit": 0.1034,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-01T01:31:16.501375+00:00",
    "side": "no",
    "snapshot": null,
    "sport": "Finance",
    "src": "finance_nc",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXBTCD-26NOV3017-T58749.99",
