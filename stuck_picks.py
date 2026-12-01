@@ -39,7 +39,14 @@ PERP_MAX_DAYS = 9
 
 
 def start_of(row):
-    """The row's start as an aware datetime, or None. A bare `day` counts as the end of that UTC day."""
+    """The row's start as an aware datetime, or None. A bare `day` counts as the end of that UTC day.
+    A row with an `exit_due` (earnings_news sentiment: logged on `day`, held 24h) cannot settle before it: count from the later."""
+    s = _start_of(row)
+    x = _when(row["exit_due"]) if row.get("exit_due") else None
+    return max(s, x) if s and x else s or x
+
+
+def _start_of(row):
     if str(row.get("ticker") or "").endswith("PERP") and isinstance(row.get("entry_ts"), (int, float)):
         return dt.datetime.fromtimestamp(row["entry_ts"], dt.timezone.utc) + dt.timedelta(days=PERP_MAX_DAYS)
     for k in START_KEYS:
