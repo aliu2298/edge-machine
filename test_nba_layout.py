@@ -40,9 +40,12 @@ check("one index (2026-11-28): the rules table of every lane, the Club 90 summar
 check("the jump pills: Rules, Club 90, Observation, Retired, Method",
       re.findall(r'href="#([^"]+)"', re.findall(r'<nav class="toc".*?</nav>', page, re.S)[0]), ["rules", "qlines", "observation", "retired", "method"])
 # 2026-11-30 (Olu: simple reads): three tiles with short labels; the live one is the retired win margin history until a lane is live.
-check("three tiles: open bets, rules running, the live record",
+# 2026-12-01: the 2H over line in every game is live from nba_qlines_production.GO_LIVE; once its pair is listed it takes the live tile.
+import nba_qlines_production as QP
+PROD_LIVE = QP.PAIR in (QP.pairs() or {})
+check("three tiles: open bets, rules running, the live record (the 2H over line once it is listed, else the retired win margin history)",
       [re.sub(r"<[^>]+>", "", t) for t in re.findall(r'<div class="tile"><b[^>]*>.*?</b><span>(.*?)</span>', main)][:4],
-      ["open bets", "rules running", "win margin, retired · W–F–L"])
+      ["open bets", "rules running", "2H over every game · live" if PROD_LIVE else "win margin, retired · W–F–L"])
 check("no filter chips: one table", ('data-filter="stage"' in main, 'data-filter="scope"' in main), (False, False))
 
 sp = main[main.find('<section id="spotter"'):main.find('<section id="tracker"')]
@@ -57,8 +60,9 @@ r_prod = main[main.find('<section id="rules"'):main.find('<section id="spotter"'
 ret_block = main[main.find('<section id="retired"'):main.find('<section id="method"')]
 r = r_prod + ret_block          # 2026-11-28: the version 3, 75% and version 5 paper rows moved from the Sandbox fold into the Retired block, records and details intact
 rule_rows = re.findall(r'<details class="sp-rule[^"]*" id="([^"]+)" data-source="([^"]+)"[^>]*data-stage="(\w+)"', r)
-check("no Production row since 2026-11-28 (both win margin lanes went back to the Sandbox; their rows keep #wm-yes and #wm-no)",
-      (sorted(x for x in rule_rows if x[2] == "production"), sorted(x[0] for x in rule_rows if x[0] in ("wm-yes", "wm-no"))), ([], ["wm-no", "wm-yes"]))
+check("the only Production row is the 2H over line in every game, once listed (the win margin lanes went back to the Sandbox 2026-11-28; their rows keep #wm-yes and #wm-no)",
+      (sorted(x for x in rule_rows if x[2] == "production"), sorted(x[0] for x in rule_rows if x[0] in ("wm-yes", "wm-no"))),
+      ([("qlines-2h-prod", "qlines_2H_over_blind", "production")] if PROD_LIVE else [], ["wm-no", "wm-yes"]))
 check("the four paper comparison rows (version 3 YES, 75% NO bid, version 5 YES and NO) are in the Retired block, not the Rules section",
       (sorted((x[1], x[2]) for x in rule_rows if x[2] == "sandbox" and x[1] in ("nba_wm_nofade_75", "nba_wm_nofade_v5", "nba_wm_yes_v3", "nba_wm_yes_v5")), 'id="wm-comparisons"' in ret_block,
        any(x in r_prod for x in ("wm-yes-v3-paper-row", "wm-no-75-row", "wm-no-v5-row", "wm-yes-v5-row"))),
@@ -66,9 +70,11 @@ check("the four paper comparison rows (version 3 YES, 75% NO bid, version 5 YES 
 check("columns (2026-11-30, Olu: simple reads): rule, live W–L, live ROI, control W–L, control ROI, settled",
       [re.sub(r"<[^>]+>", "", c) for c in re.findall(r'<span class="sp-cell[^"]*">(.*?)</span>', r_prod[r_prod.find("sp-head-line"):r_prod.find("</div>", r_prod.find("sp-head-line"))])],
       ["Rule", "Live W–L", "Live ROI", "Control W–L", "Control ROI", "Settled"])
-check("the Rules section is ONE open table, no fold: Club 90's 36 rules and the margin paper lanes, nothing in Production",
-      ('data-list="rules"' in r_prod, r_prod[:r_prod.find('data-list="rules"')].count('<details'), len(re.findall(r'data-sport="nba_qlines"', r_prod)), "0 in Production" in r_prod,
-       len(re.findall(r'class="sp-rule nba-simple', r_prod))), (True, 0, 36, True, 38))
+check("the Rules section is ONE open table, no fold: Club 90's 36 rules, the margin paper lanes, and the 2H over Production row on top once listed",
+      ('data-list="rules"' in r_prod, r_prod[:r_prod.find('data-list="rules"')].count('<details'), len(re.findall(r'data-sport="nba_qlines"', r_prod)),
+       f"{1 if PROD_LIVE else 0} in Production" in r_prod, len(re.findall(r'class="sp-rule nba-simple', r_prod)),
+       re.search(r'class="sp-rule nba-simple[^"]*"(?: id="([^"]+)")?', r_prod).group(1) == "qlines-2h-prod", "Live · Production" in r_prod),
+      (True, 0, 36, True, 39 if PROD_LIVE else 38, PROD_LIVE, PROD_LIVE))
 v3 = V3.load()
 _v4p = V4P.load()
 cur = _v4p if _v4p.get("since") else v3     # the record the page headlines: version 4 once it has a first night, else version 3
