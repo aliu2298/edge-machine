@@ -84,7 +84,8 @@ check("the pre-registration doc exists", os.path.exists(M.PREREG), True)
 
 print("\npaper only")
 hits = [p for p in glob.glob("*.py") + glob.glob("data/*.json") + glob.glob(".github/workflows/*.yml")
-        if not p.startswith(("test_", "nba_wm_no85_1h", "nba_page", "sandbox_build")) and M.LANE in open(p, encoding="utf-8", errors="ignore").read()]
+        if not p.startswith(("test_", "nba_wm_no85_1h", "nba_page", "sandbox_build", "data/tab_activity.json"))   # tab_activity: the tracker's which-lanes-are-active snapshot, not a feed
+        and M.LANE in open(p, encoding="utf-8", errors="ignore").read()]
 check("no feed, Production file or workflow names the lane", hits, [])
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
