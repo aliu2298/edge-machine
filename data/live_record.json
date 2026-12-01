@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T17:07Z",
+ "generated": "2026-12-01T18:07Z",
  "lane_note": "own-state lanes: each entry as a trade after fees (the lane's own fill, the sells it logged, the unsold remainder at the market's settled result); a bet is flat when exited at cost (within +-2% before or after fees), won above +2% after fees, else lost. Entries with a tip before 2026-11-06 18:07Z are reconstructed from the exchange order list; later ones use the sell fills the follower logged",
  "lanes": {
   "arg_dip": [
@@ -7020,14 +7020,19 @@
    ],
    "refused": {
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01ALBILK-ILK": "outside the price band",
+    "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01AMBHER-AMB": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01BRUSAV-SAV": "price above the cap",
+    "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01DREDE-DRE": "price above the cap",
+    "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01EHAMAR-EHA": "other",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01GUTFAU-GUT": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01HUSMAR-MAR": "other",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01MAKSCI-SCI": "price above the cap",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01MCHPIE-PIE": "other",
+    "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01MONFAR-FAR": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01SCHTAL-TAL": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01SELHAM-HAM": "price above the cap",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01URSBAU-BAU": "outside the price band",
+    "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01VILAGU-AGU": "price above the cap",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01WISREC-REC": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24ANDSHI-SHI": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24BOLAMB-BOL": "outside the price band",
@@ -7036,7 +7041,6 @@
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24LADLF-DLF": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24NEFRUB-NEF": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24SARCIG-CIG": "outside the price band",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24SCAABD-SCA": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV25ZANSTO-ZAN": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV29JONTAR-JON": "price above the cap",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV29RAQWHI-RAQ": "price above the cap",
@@ -7045,6 +7049,7 @@
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30FARVOE-VOE": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30FLOALV-ALV": "other",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30HAMAGA-AGA": "outside the price band",
+    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30HENTSI-HEN": "price above the cap",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30PALMOL-PAL": "price above the cap",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30PIECHA-PIE": "outside the price band"
    }
@@ -7632,7 +7637,7 @@
      "r": 0.1269,
      "side": "no",
      "st": "won",
-     "w": 0.95
+     "w": 0.9
     },
     {
      "at": "2026-11-11",
@@ -7641,7 +7646,7 @@
      "r": 0.1034,
      "side": "no",
      "st": "won",
-     "w": 0.97
+     "w": 0.92
     },
     {
      "at": "2026-11-12",
@@ -7650,7 +7655,7 @@
      "r": 0.07,
      "side": "no",
      "st": "won",
-     "w": 1.0
+     "w": 0.95
     },
     {
      "at": "2026-11-16",
@@ -7659,7 +7664,7 @@
      "r": 0.0808,
      "side": "no",
      "st": "won",
-     "w": 0.99
+     "w": 0.94
     },
     {
      "at": "2026-11-19",
@@ -7668,7 +7673,7 @@
      "r": 0.019,
      "side": "no",
      "st": "won",
-     "w": 1.05
+     "w": 1.0
     },
     {
      "at": "2026-11-20",
@@ -7677,7 +7682,7 @@
      "r": 0.019,
      "side": "no",
      "st": "won",
-     "w": 1.05
+     "w": 1.0
     },
     {
      "at": "2026-11-24",
@@ -7686,7 +7691,16 @@
      "r": 0.0605,
      "side": "no",
      "st": "won",
-     "w": 10.09
+     "w": 9.61
+    },
+    {
+     "at": "2026-12-01",
+     "id": "finance_spx_nc_no:KXINXU-26DEC01H1600-T7439.9999",
+     "ko": "2026-12-01T21:00",
+     "r": null,
+     "side": "no",
+     "st": "open",
+     "w": 9.81
     }
    ],
    "refused": {
