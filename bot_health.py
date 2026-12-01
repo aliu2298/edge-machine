@@ -170,11 +170,40 @@ def risk_part(st, risk_day, projection, low_usd, now):
                 pnl_sign=dict(today=_sign(pnl_today), yesterday=_sign(yday.get("pnl")) if yday else "unknown"))
 
 
-def build(now, st, service_active, ledger_rows, risk_day, projection, server, low_usd=50.0):
+# The server watch (2026-12-01): a small script on the server compares the login key, the scheduled jobs, the service files,
+# the login users and the source of each login with an accepted baseline, and writes a status file. Only a status and these
+# fixed reasons are ever published: no address, no file name, no account name. The detail stays on the server.
+WATCH_REASONS = ("login key changed", "scheduled jobs changed", "service files changed", "login users changed",
+                 "login record changed", "new login source")
+WATCH_STALE_MIN = 45        # the watch writes every 10 minutes; a status older than this means it has stopped
+
+
+def security_part(status, folder_exists, now):
+    """dict(status green|red|unknown, reasons, checked_age_min) from the watch's status file (None when it is missing or
+    unreadable). Pure. A reason outside the fixed set is never passed on, whatever the file says."""
+    if not isinstance(status, dict):
+        if folder_exists:
+            return dict(status="red", reasons=["server watch has stopped"], checked_age_min=None)
+        return dict(status="unknown", reasons=["server watch not set up"], checked_age_min=None)
+    age = _age_s(status.get("checked_at"), now)
+    mins = None if age is None else age // 60
+    if age is None or age > WATCH_STALE_MIN * 60:
+        return dict(status="red", reasons=["server watch has stopped"], checked_age_min=mins)
+    said = status.get("reasons") if isinstance(status.get("reasons"), list) else []
+    reasons = [r for r in WATCH_REASONS if r in said]
+    if status.get("status") == "green" and not said:
+        return dict(status="green", reasons=[], checked_age_min=mins)
+    if status.get("status") == "unknown":
+        return dict(status="unknown", reasons=["server watch not set up"], checked_age_min=mins)
+    return dict(status="red", reasons=reasons or ["a change to review"], checked_age_min=mins)
+
+
+def build(now, st, service_active, ledger_rows, risk_day, projection, server, low_usd=50.0, security=None):
     """The published object, from inputs already read. Pure: the tests drive it."""
     doc = dict(schema=SCHEMA, published_at=now.astimezone(UTC).isoformat(timespec="seconds"),
                engine=engine_part(st, service_active, now), **ledger_part(ledger_rows, now),
-               feeds=feeds_part(st, now), **risk_part(st, risk_day, projection, low_usd, now), server=server)
+               feeds=feeds_part(st, now), **risk_part(st, risk_day, projection, low_usd, now), server=server,
+               security=security or security_part(None, False, now))
     return doc
 
 
@@ -253,7 +282,14 @@ def read_live(now):
     return build(now, st, active, _ledger(os.path.join(home, "ledger.jsonl")) if home else [],
                  _json(os.path.join(home, "risk_day.json")) if home else None,
                  pj, server_part(os.environ.get("BACKUP_DIR", os.path.expanduser("~/backups")), now),
-                 low_usd=float(os.environ.get("BOT_HEALTH_LOW_USD", "50")))
+                 low_usd=float(os.environ.get("BOT_HEALTH_LOW_USD", "50")), security=read_security(now))
+
+
+def read_security(now, folder=None):
+    """The watch's status file on the server (SERVER_WATCH_DIR, default ~/server-watch). Only status.json is read: the
+    detail beside it holds addresses and is never opened here."""
+    folder = folder or os.environ.get("SERVER_WATCH_DIR") or os.path.expanduser("~/server-watch")
+    return security_part(_json(os.path.join(folder, "status.json")), os.path.isdir(folder), now)
 
 
 def main(argv=None):
