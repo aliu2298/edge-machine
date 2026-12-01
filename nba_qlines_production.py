@@ -136,14 +136,26 @@ def load():
         return {}
 
 
+def skip_beat(age_min, state, previous):
+    """A --heartbeat run leaves a feed restamped lately alone, EXCEPT when the collector has read since that stamp (2026-12-01).
+    The read is one a game, 15-40 minutes before its tip, and the lead has to be out 12 minutes before it: waiting out the usual
+    20 minutes after the last stamp could put the lead past that cutoff."""
+    import production as P
+    if (age_min if age_min is not None else 1e9) >= P.HEARTBEAT_SKIP_MIN:
+        return False
+    read = D.instant(state.get("last_live_read") or state.get("last_run"))
+    stamped = D.instant((previous or {}).get("updated_at"))
+    return not (read and stamped and read > stamped)
+
+
 def main(argv=None):
     import sys
     import production as P
     beat = "--heartbeat" in (sys.argv[1:] if argv is None else argv)
-    if beat and (P.feed_age_min(PATH) or 1e9) < P.HEARTBEAT_SKIP_MIN:
+    state, previous = load(), P.load_feed(PATH)
+    if beat and skip_beat(P.feed_age_min(PATH), state, previous):
         return 0
-    previous = P.load_feed(PATH)
-    P.save_feed(feed(load(), previous=previous, heartbeat=beat), PATH)
+    P.save_feed(feed(state, previous=previous, heartbeat=beat), PATH)
     return 0
 
 

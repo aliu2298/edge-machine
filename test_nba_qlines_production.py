@@ -110,5 +110,15 @@ check("the page note is exactly his wording", NQ.NOTE, "Every game with a spread
 check("and the name differs from the Sandbox 90% rule's", NQ.NAME != "2H over 100.5/101.5 · Nov 23 rules", True)
 check("the committed ledger builds a feed", NQ.feed(NQ.load(), now=NOW)["pairs"] is not None, True)
 
+# The heartbeat skip: a feed stamped lately is left alone unless the collector has read since (so a read at tip-30 is out before the cutoff).
+stamped = {"updated_at": "2026-12-01T23:00:00+00:00"}
+check("a stale-enough feed is restamped", NQ.skip_beat(25, {}, stamped), False)
+check("a fresh feed with no newer read is left alone", NQ.skip_beat(5, {"last_live_read": "2026-12-01T22:50:00+00:00"}, stamped), True)
+check("a fresh feed with a newer read is restamped", NQ.skip_beat(5, {"last_live_read": "2026-12-01T23:03:00+00:00"}, stamped), False)
+check("a missing feed is never skipped", NQ.skip_beat(None, {}, {}), False)
+import os
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".github", "workflows", "feeds-heartbeat.yml")) as fh:
+    check("the heartbeat reruns after every NBA quarter lines run", '"NBA quarter lines (Sandbox paper)"' in fh.read(), True)
+
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)
