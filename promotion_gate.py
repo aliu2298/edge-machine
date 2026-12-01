@@ -152,6 +152,11 @@ def grader(key):
         return (lambda tp: G.hold_lane(G.pick_bets(((G.load("daily_ledger")["nc"].get(src) or {}).get("picks")) or []), tp)), "hold"
     if key == DP.FIN_PAIR:
         return (lambda tp: G.hold_lane(G.pick_bets(G.load("finance_nc_ledger").get("picks") or []), tp)), "hold"
+    import nba_qlines_production as NQP
+    if key == NQP.PAIR:                                   # the NBA 2H over control (2026-11-30): graded on the lane's own paper entries, held to settlement
+        return (lambda tp: G.hold_lane(G.pick_bets([dict(p, logged=p.get("entered")) for p in
+                                                    ((G.load("nba_qlines_ledger")["rules"].get(NQP.LANE) or {}).get("picks")) or []
+                                                    if p.get("entered")]), tp)), "hold"
     if scope:
         return (lambda tp: G.hold_lane(G.tracker_bets(src, scope), tp)), "hold"
     return None
