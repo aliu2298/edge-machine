@@ -33,6 +33,8 @@ PAGES = (
     ("combo", "Combo", "./combo.html"),
     ("method", "Method", "./sandbox.html#method"),
 )
+# A nav label -> its page key ("Daily Markets" -> "daily_markets"), for pages that index by label.
+PAGES_LABEL_KEY = {label: key for key, label, _href in PAGES}
 SPORT_KEYS = ("nba", "nfl", "nhl", "soccer", "tennis", "cricket", "crypto", "commodities")
 # The file each page key is published as, for the canonical and og:url tags.
 PAGE_FILES = {
