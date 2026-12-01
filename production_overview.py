@@ -443,14 +443,15 @@ def approved_html(rows):
         return ""
     def row(r):
         bits = [r.get("venue"), r.get("stake")]
-        head = " · ".join(esc(b) for b in bits if b)
-        body = [f'<p class="sm">Waiting on: {esc(r.get("waiting_on") or "—")}</p>']
+        # venue and stake sit in the body: the summary row is a fixed grid (name, W-L, return, paper) and long text there overflows a phone
+        body = [f'<p class="sm">{" · ".join(esc(b) for b in bits if b)}</p>'] if any(bits) else []
+        body.append(f'<p class="sm">Waiting on: {esc(r.get("waiting_on") or "—")}</p>')
         if r.get("record"):
             body.append(f'<p class="sm mut">Paper / control record so far: {esc(r["record"])}</p>')
         if r.get("note"):
             body.append(f'<p class="sm mut">{esc(r["note"])}</p>')
         return (f'<details class="lane approved-lane" data-key="{esc(r["key"])}"><summary><span class="ln">{esc(r["name"])}</span>'
-                f'<span class="lw mut">{head}</span></summary><div class="lane-body">{"".join(body)}</div></details>')
+                f'<span class="lw mut">0–0</span><span class="lr mut">—</span><span class="lp mut">—</span></summary><div class="lane-body">{"".join(body)}</div></details>')
     return (f'<details class="fold lanes approved" id="approved" open><summary><h3>Approved, going live</h3>'
             f'<span class="mut sm">· {len(rows)} lane{"s" if len(rows) != 1 else ""} approved, not betting yet (not counted as running or waiting for a first bet)</span></summary>'
             f'{"".join(row(r) for r in rows)}</details>')
