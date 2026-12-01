@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T15:07Z",
+ "generated": "2026-12-01T16:07Z",
  "lane_note": "own-state lanes: each entry as a trade after fees (the lane's own fill, the sells it logged, the unsold remainder at the market's settled result); a bet is flat when exited at cost (within +-2% before or after fees), won above +2% after fees, else lost. Entries with a tip before 2026-11-06 18:07Z are reconstructed from the exchange order list; later ones use the sell fills the follower logged",
  "lanes": {
   "arg_dip": [
@@ -7021,7 +7021,6 @@
    "refused": {
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01ALBILK-ILK": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01BRUSAV-SAV": "price above the cap",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01EHAMAR-EHA": "other",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01GUTFAU-GUT": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01HUSMAR-MAR": "other",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01MAKSCI-SCI": "price above the cap",
@@ -7032,13 +7031,10 @@
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01WISREC-REC": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24ANDSHI-SHI": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24BOLAMB-BOL": "outside the price band",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24COPMAR-MAR": "price above the cap",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24DJUIAN-IAN": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24FUEVAL-FUE": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24HUESTO-HUE": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24LADLF-DLF": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24NEFRUB-NEF": "outside the price band",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24OVCTSI-OVC": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24SARCIG-CIG": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24SCAABD-SCA": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24SMIBAR-SMI": "outside the price band",
