@@ -138,10 +138,10 @@ def definition(d, row):
         return row["detail_html"]
     own = row.get("own")
     if not own:
-        return LC.line_html(row) + SP.default_definition(d, row)
+        return row.get("earlier_html", "") + LC.line_html(row) + SP.default_definition(d, row)
     note = (row.get("meta") or {}).get("note")
     code = (f'<p class="sm mut">Code: {SP.esc(own["label"])}</p>' if plain_name(row) else "")
-    return LC.line_html(row) + code + SI.cap(own["details"]) + (SP.definition_html(note) if note else "")
+    return row.get("earlier_html", "") + LC.line_html(row) + code + SI.cap(own["details"]) + (SP.definition_html(note) if note else "")
 
 
 def recent(d, row, now=None):

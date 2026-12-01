@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-11-30T10:01:32.956556+00:00",
+ "last_run": "2026-12-01T04:00:35.038228+00:00",
  "matches": [
   {
    "day": "2026-11-19",
@@ -6933,6 +6933,280 @@
    "logged": "2026-11-29T23:00:36.061792+00:00",
    "timed": 2,
    "title": "FC Porto v Sporting CP",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-11-30",
+   "entries": [
+    {
+     "ask": 0.47,
+     "bid": 0.46,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.465,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Atalanta",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.49,
+      "depth": 2470.88,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": "away",
+     "ticker": "KXSERIEAGAME-26NOV30LECATA-ATA",
+     "ts": 1796056200,
+     "v2": true,
+     "won": false
+    }
+   ],
+   "espn_id": "401875095",
+   "event": "KXSERIEAGAME-26NOV30LECATA",
+   "goals": 3,
+   "ht": 1796063427,
+   "ko": 1796059800,
+   "labels": {
+    "away": "O+D+",
+    "home": "O-D+"
+   },
+   "league": "SERIEA",
+   "logged": "2026-11-30T20:00:41.507557+00:00",
+   "timed": 3,
+   "title": "Lecce v Atalanta",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-11-30",
+   "entries": [
+    {
+     "ask": 0.44,
+     "bid": 0.43,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.435,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Milan",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.46,
+      "depth": 6420.78,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": "away",
+     "ticker": "KXSERIEAGAME-26NOV30CAGACM-ACM",
+     "ts": 1796064300,
+     "v2": true,
+     "won": false
+    }
+   ],
+   "espn_id": "401875019",
+   "event": "KXSERIEAGAME-26NOV30CAGACM",
+   "goals": 1,
+   "ht": 1796071173,
+   "ko": 1796067900,
+   "labels": {
+    "away": "O+D+",
+    "home": "O-D+"
+   },
+   "league": "SERIEA",
+   "logged": "2026-11-30T22:00:35.779000+00:00",
+   "timed": 1,
+   "title": "Cagliari v AC Milan",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-11-30",
+   "entries": [
+    {
+     "ask": 0.55,
+     "bid": 0.54,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.55,
+      "filled": true,
+      "roi": 0.8182
+     },
+     "mom": "pre",
+     "name": "Espanyol",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.57,
+      "depth": 2491.48,
+      "filled": true,
+      "roi": 0.7544
+     },
+     "team": "home",
+     "ticker": "KXLALIGAGAME-26NOV30ESPGET-ESP",
+     "ts": 1796065200,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401882792",
+   "event": "KXLALIGAGAME-26NOV30ESPGET",
+   "goals": 0,
+   "ht": 1796071766,
+   "ko": 1796068800,
+   "labels": {
+    "away": "O-D+",
+    "home": "O-D-"
+   },
+   "league": "LALIGA",
+   "logged": "2026-11-30T22:00:35.779000+00:00",
+   "timed": 0,
+   "title": "Espanyol v Getafe",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-11-30",
+   "entries": [
+    {
+     "ask": 0.51,
+     "bid": 0.5,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.505,
+      "filled": true,
+      "roi": 0.9802
+     },
+     "mom": "m75",
+     "name": "Over 3.5 goals scored",
+     "score": "1-0",
+     "side": "yes",
+     "strike": 3.5,
+     "taker": {
+      "cost": 0.53,
+      "depth": 3801.63,
+      "filled": true,
+      "roi": 0.8868
+     },
+     "team": null,
+     "ticker": "KXLIGAPORTUGALTOTAL-26NOV30BENFAM-4",
+     "ts": 1796075392,
+     "v2": false,
+     "won": true
+    },
+    {
+     "ask": 0.86,
+     "bid": 0.85,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.86,
+      "filled": true,
+      "roi": 0.1628
+     },
+     "mom": "m75",
+     "name": "Over 4.5 goals scored",
+     "score": "1-0",
+     "side": "no",
+     "strike": 4.5,
+     "taker": {
+      "cost": 0.87,
+      "depth": 15178.66,
+      "filled": true,
+      "roi": 0.1494
+     },
+     "team": null,
+     "ticker": "KXLIGAPORTUGALTOTAL-26NOV30BENFAM-5",
+     "ts": 1796075392,
+     "v2": false,
+     "won": true
+    }
+   ],
+   "espn_id": "401885386",
+   "event": "KXLIGAPORTUGALGAME-26NOV30BENFAM",
+   "goals": 4,
+   "ht": 1796072692,
+   "ko": 1796069700,
+   "labels": {
+    "away": "O-D-",
+    "home": "O+D+"
+   },
+   "league": "LIGAPORTUGAL",
+   "logged": "2026-11-30T23:00:43.818296+00:00",
+   "timed": 4,
+   "title": "Benfica v FC Famalicao",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-11-30",
+   "entries": [
+    {
+     "ask": 0.49,
+     "bid": 0.48,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.485,
+      "filled": true,
+      "roi": 1.0619
+     },
+     "mom": "m75",
+     "name": "Over 1.5 goals scored",
+     "score": "1-0",
+     "side": "yes",
+     "strike": 1.5,
+     "taker": {
+      "cost": 0.51,
+      "depth": 31289.2,
+      "filled": true,
+      "roi": 0.9608
+     },
+     "team": null,
+     "ticker": "KXLIGAPORTUGALTOTAL-26NOV30CASBRA-2",
+     "ts": 1796075704,
+     "v2": true,
+     "won": true
+    },
+    {
+     "ask": 0.87,
+     "bid": 0.86,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.87,
+      "filled": true,
+      "roi": 0.1494
+     },
+     "mom": "m75",
+     "name": "Over 2.5 goals scored",
+     "score": "1-0",
+     "side": "no",
+     "strike": 2.5,
+     "taker": {
+      "cost": 0.88,
+      "depth": 2560.37,
+      "filled": true,
+      "roi": 0.1364
+     },
+     "team": null,
+     "ticker": "KXLIGAPORTUGALTOTAL-26NOV30CASBRA-3",
+     "ts": 1796075704,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401885391",
+   "event": "KXLIGAPORTUGALGAME-26NOV30CASBRA",
+   "goals": 2,
+   "ht": 1796073004,
+   "ko": 1796069700,
+   "labels": {
+    "away": "O-D-",
+    "home": "O-D-"
+   },
+   "league": "LIGAPORTUGAL",
+   "logged": "2026-11-30T23:00:43.818296+00:00",
+   "timed": 2,
+   "title": "Casa Pia v Braga",
    "version": "soccerp4-v1"
   }
  ],

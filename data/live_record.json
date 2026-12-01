@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T10:07Z",
+ "generated": "2026-12-01T04:07Z",
  "lane_note": "own-state lanes: each entry as a trade after fees (the lane's own fill, the sells it logged, the unsold remainder at the market's settled result); a bet is flat when exited at cost (within +-2% before or after fees), won above +2% after fees, else lost. Entries with a tip before 2026-11-06 18:07Z are reconstructed from the exchange order list; later ones use the sell fills the follower logged",
  "lanes": {
   "arg_dip": [
@@ -7019,20 +7019,9 @@
    ],
    "refused": {
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23BITTAK-TAK": "outside the price band",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23GHEKOU-GHE": "outside the price band",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23HONDEV-DEV": "price above the cap",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23KUMJOR-KUM": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23MATUCH-MAT": "price above the cap",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23NEFPER-PER": "outside the price band",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23OVCMAL-OVC": "price above the cap",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23PHADON-DON": "outside the price band",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23POLWEI-WEI": "outside the price band",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23SHIFRA-FRA": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23SHIICH-ICH": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23STEJON-STE": "outside the price band",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23STRBOL-STR": "outside the price band",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23VIVSAH-VIV": "price above the cap",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23VUJSCH-VUJ": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24ANDSHI-SHI": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24BOLAMB-BOL": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24COPMAR-MAR": "price above the cap",
@@ -7055,7 +7044,14 @@
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24URSCHE-CHE": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV25ZANSTO-ZAN": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV29JONTAR-JON": "price above the cap",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV29RAQWHI-RAQ": "price above the cap"
+    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV29RAQWHI-RAQ": "price above the cap",
+    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30AMBPER-PER": "other",
+    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30CLABER-BER": "outside the price band",
+    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30FARVOE-VOE": "outside the price band",
+    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30FLOALV-ALV": "other",
+    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30HAMAGA-AGA": "outside the price band",
+    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30PALMOL-PAL": "price above the cap",
+    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30PIECHA-PIE": "outside the price band"
    }
   },
   "crypto_fav_band_below|crypto_fav": {
@@ -7402,14 +7398,31 @@
      "side": "no",
      "st": "won",
      "w": 1.01
+    },
+    {
+     "at": "2026-11-30",
+     "id": "crypto_fav_band_below:KXBTCD-26NOV3017-T58749.99",
+     "ko": "2026-11-30T22:05",
+     "r": -1.0,
+     "side": "no",
+     "st": "lost",
+     "w": 1.02
+    },
+    {
+     "at": "2026-11-30",
+     "id": "crypto_fav_band_below:KXSOLD-26NOV3017-T70.9999",
+     "ko": "2026-11-30T22:05",
+     "r": -1.0,
+     "side": "no",
+     "st": "lost",
+     "w": 1.01
     }
    ],
    "refused": {
-    "crypto_fav_band_below:KXBTCD-26NOV2317-T61999.99": "outside the price band",
     "crypto_fav_band_below:KXBTCD-26NOV2417-T60499.99": "outside the price band",
     "crypto_fav_band_below:KXBTCD-26NOV2617-T60749.99": "outside the price band",
     "crypto_fav_band_below:KXETHD-26NOV2517-T1689.99": "outside the price band",
-    "crypto_fav_band_below:KXHYPED-26NOV2317-T65.9999": "wide spread",
+    "crypto_fav_band_below:KXETHD-26NOV3017-T1639.99": "outside the price band",
     "crypto_fav_band_below:KXHYPED-26NOV2817-T62.9999": "outside the price band",
     "crypto_fav_band_below:KXHYPED-26NOV2917-T66.9999": "price above the cap",
     "crypto_fav_band_below:KXSOLD-26NOV2417-T69.9999": "outside the price band",
@@ -7562,19 +7575,37 @@
      "at": "2026-11-30",
      "id": "econ_nc_yes:KXAAAGASD-26NOV30-3.5050",
      "ko": "2026-11-30T04:59",
-     "r": null,
+     "r": 0.0387,
      "side": "yes",
-     "st": "open",
+     "st": "won",
      "w": 1.0
     },
     {
      "at": "2026-11-30",
      "id": "econ_nc_yes:KXDIESELD-26NOV30-T5.630",
      "ko": "2026-11-30T04:59",
+     "r": 0.0387,
+     "side": "yes",
+     "st": "won",
+     "w": 1.0
+    },
+    {
+     "at": "2026-12-01",
+     "id": "econ_nc_yes:KXAAAGASD-26DEC01-3.4850",
+     "ko": "2026-12-01T04:59",
      "r": null,
      "side": "yes",
      "st": "open",
-     "w": 1.0
+     "w": 1.02
+    },
+    {
+     "at": "2026-12-01",
+     "id": "econ_nc_yes:KXDIESELD-26DEC01-T5.610",
+     "ko": "2026-12-01T04:59",
+     "r": null,
+     "side": "yes",
+     "st": "open",
+     "w": 1.02
     }
    ],
    "refused": {
@@ -7664,8 +7695,8 @@
     }
    ],
    "refused": {
-    "finance_spx_nc_no:KXINXU-26NOV23H1600-T7299.9999": "price outside the band at the follower's read",
-    "finance_spx_nc_no:KXINXU-26NOV25H1600-T7184.9999": "price outside the band at the follower's read"
+    "finance_spx_nc_no:KXINXU-26NOV25H1600-T7184.9999": "price outside the band at the follower's read",
+    "finance_spx_nc_no:KXINXU-26NOV30H1600-T7374.9999": "price outside the band at the follower's read"
    }
   },
   "gas_week_cheap_no|gas_week": {
@@ -7675,9 +7706,9 @@
      "at": "2026-11-23",
      "id": "gas_week_cheap_no:KXAAAGASW-26NOV30-3.4800",
      "ko": "2026-11-23T21:01",
-     "r": null,
+     "r": -1.0,
      "side": "no",
-     "st": "open",
+     "st": "lost",
      "w": 1.0
     }
    ],
@@ -7775,6 +7806,15 @@
      "id": "sr_a3:KXLALIGATOTAL-26NOV29VCFOSA-4",
      "ko": "2026-11-29T13:00",
      "r": 0.2473,
+     "side": "no",
+     "st": "won",
+     "w": 0.98
+    },
+    {
+     "at": "2026-11-30",
+     "id": "sr_a3:KXLALIGATOTAL-26NOV30ESPGET-4",
+     "ko": "2026-11-30T20:00",
+     "r": 0.2183,
      "side": "no",
      "st": "won",
      "w": 1.0
@@ -8126,7 +8166,7 @@
      "r": 0.2625,
      "side": "no",
      "st": "won",
-     "w": 1.0
+     "w": 1.16
     },
     {
      "at": "2026-11-29",
@@ -8135,7 +8175,16 @@
      "r": null,
      "side": "no",
      "st": "open",
-     "w": 0.79
+     "w": 0.91
+    },
+    {
+     "at": "2026-11-30",
+     "id": "u35_low_scoring:KXKNVBCUPTOTAL-26DEC01WILEXC-4",
+     "ko": "2026-12-01T19:00",
+     "r": null,
+     "side": "no",
+     "st": "open",
+     "w": 1.0
     }
    ],
    "refused": {}

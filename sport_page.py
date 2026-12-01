@@ -518,7 +518,7 @@ def rule_details(sp, d, row, now, ev_list=()):
             f'{" · " + " · ".join(facts) if facts else ""}</p>')
     if sp.get("compact"):
         a = row.get("_paper") or row["a"]
-        full = (f'Full paper record {record_compact(a)} · ROI {roi_html(row)} · won {esc(won_v_priced(a))} priced · '
+        full = (f'Full paper record {record_compact(a)} · ROI {roi_html(dict(row, a=a))} · won {esc(won_v_priced(a))} priced · '
                 f'evidence {esc(evidence(a, row.get("floor") or EVIDENCE_FLOOR))}')
         head += f'<p class="sm mut sp-details-figures">{full}</p>'
         if sp.get("live") and row.get("prod"):
