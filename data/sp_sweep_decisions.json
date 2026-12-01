@@ -14,6 +14,20 @@
    "ticker": "KXINX15M-26DEC011000-00",
    "why": null
   },
+  "KXINX15M-26DEC011015-15": {
+   "bot_version": "spsweep-live-v1",
+   "day": "2026-12-01",
+   "decided_at": "2026-12-01T15:00:00+00:00",
+   "lane": "sp_sweep_10c",
+   "limit": 0.1,
+   "open": "2026-12-01T15:00:00+00:00",
+   "outcome": "entered",
+   "rest_s": 0.7,
+   "rule_ok": true,
+   "target": 0.3,
+   "ticker": "KXINX15M-26DEC011015-15",
+   "why": null
+  },
   "KXINX15M-26NOV181000-00": {
    "bot_version": "spsweep-live-v1",
    "day": "2026-11-18",
@@ -2998,6 +3012,6 @@
    "why": null
   }
  },
- "updated_at": "2026-12-01T14:45:00+00:00",
+ "updated_at": "2026-12-01T15:00:00+00:00",
  "version": 1
 }
