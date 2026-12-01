@@ -85,11 +85,6 @@
    "lead_min": 9.8,
    "price": 0.65
   },
-  "corners_total_under:KXLALIGACORNERS-26NOV21RMARCC-8": {
-   "at": "2026-11-21T19:49:41+00:00",
-   "lead_min": 10.3,
-   "price": 0.28
-  },
   "corners_total_under:KXLALIGACORNERS-26NOV22BARVIL-11": {
    "at": "2026-11-22T12:52:29+00:00",
    "lead_min": 7.5,
@@ -106,9 +101,9 @@
    "price": 0.85
   },
   "crypto_fav_band_below:KXBTCD-26DEC0117-T60749.99": {
-   "at": "2026-12-01T19:35:28+00:00",
-   "lead_min": 29.5,
-   "price": 0.55
+   "at": "2026-12-01T19:50:28+00:00",
+   "lead_min": 14.5,
+   "price": 0.59
   },
   "crypto_fav_band_below:KXBTCD-26NOV2117-T60499.99": {
    "at": "2026-11-21T20:04:43+00:00",
@@ -176,8 +171,8 @@
    "price": 0.9
   },
   "crypto_fav_band_below:KXHYPED-26DEC0117-T69.9999": {
-   "at": "2026-12-01T19:35:28+00:00",
-   "lead_min": 29.5,
+   "at": "2026-12-01T19:50:28+00:00",
+   "lead_min": 14.5,
    "price": 0.86
   },
   "crypto_fav_band_below:KXHYPED-26NOV2217-T62.9999": {
@@ -204,6 +199,11 @@
    "at": "2026-11-29T19:54:20+00:00",
    "lead_min": 10.7,
    "price": 0.98
+  },
+  "crypto_fav_band_below:KXSOLD-26DEC0117-T73.9999": {
+   "at": "2026-12-01T19:50:28+00:00",
+   "lead_min": 14.5,
+   "price": 0.76
   },
   "crypto_fav_band_below:KXSOLD-26NOV2117-T70.9999": {
    "at": "2026-11-21T20:04:43+00:00",
@@ -280,11 +280,6 @@
    "lead_min": 0.3,
    "price": 0.75
   },
-  "ere_draw_home:KXEREDIVISIEGAME-26NOV21TELZWO": {
-   "at": "2026-11-21T19:49:41+00:00",
-   "lead_min": 10.3,
-   "price": 0.26
-  },
   "ere_draw_home:KXEREDIVISIEGAME-26NOV22GAEFOR": {
    "at": "2026-11-22T15:37:52+00:00",
    "lead_min": 7.1,
@@ -299,11 +294,6 @@
    "at": "2026-11-29T13:23:06+00:00",
    "lead_min": 6.9,
    "price": 0.23
-  },
-  "ere_o15:KXEREDIVISIETOTAL-26NOV21TELZWO-2": {
-   "at": "2026-11-21T19:49:41+00:00",
-   "lead_min": 10.3,
-   "price": 0.83
   },
   "ere_o15:KXEREDIVISIETOTAL-26NOV28EXCTEL-2": {
    "at": "2026-11-28T15:17:01+00:00",
@@ -450,11 +440,6 @@
    "lead_min": 14.6,
    "price": 0.47
   },
-  "liga_u15_dog_24h:KXLALIGATOTAL-26NOV21RMARCC-2": {
-   "at": "2026-11-21T19:49:41+00:00",
-   "lead_min": 10.3,
-   "price": 0.11
-  },
   "liga_u15_dog_24h:KXLALIGATOTAL-26NOV22BARVIL-2": {
    "at": "2026-11-22T12:52:29+00:00",
    "lead_min": 7.5,
@@ -566,5 +551,5 @@
    "price": 0.76
   }
  },
- "updated": "2026-12-01T19:35:28+00:00"
+ "updated": "2026-12-01T19:50:28+00:00"
 }
