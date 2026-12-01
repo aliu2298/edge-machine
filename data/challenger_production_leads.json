@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-12-01T08:40:44+00:00",
+ "board_built_at": "2026-12-01T09:01:41+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -1324,11 +1324,11 @@
    "kickoff": "2026-12-01T11:30Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T08:40:44+00:00",
+   "last_seen_at": "2026-12-01T09:01:41+00:00",
    "league": "Tennis",
    "match": "Cem Ilkel v Radu Albot",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.44,
+   "price_at_log": 0.38,
    "published_at": "2026-12-01T08:40:44+00:00",
    "published_late": false,
    "published_min_before_kickoff": 169,
@@ -1338,10 +1338,84 @@
     "market": "KXATPCHALLENGERMATCH-26DEC01ALBILK-ILK",
     "outcome": "Cem Ilkel",
     "outcome_side": "yes",
-    "price_at_log": 0.44,
+    "price_at_log": 0.38,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01ALBILK-ILK",
+   "source": "challenger_won_here",
+   "sport": "tennis",
+   "status": "pending"
+  },
+  "2026-12-01|Matteo Sciahbasi|Peter Makk|Matteo Sciahbasi to win \u00b7 Challenger underdog who has won here": {
+   "away": "Peter Makk",
+   "bet": {
+    "kind": "match_result",
+    "side": "home"
+   },
+   "date": "2026-12-01",
+   "edge_at_log": null,
+   "first_seen": "2026-12-01",
+   "headline": "Matteo Sciahbasi to win",
+   "home": "Matteo Sciahbasi",
+   "id": "2026-12-01|Matteo Sciahbasi|Peter Makk|Matteo Sciahbasi to win \u00b7 Challenger underdog who has won here",
+   "kickoff": "2026-12-01T12:00Z",
+   "lane": "production",
+   "last_seen": "2026-12-01",
+   "last_seen_at": "2026-12-01T09:01:41+00:00",
+   "league": "Tennis",
+   "match": "Matteo Sciahbasi v Peter Makk",
+   "pair": "challenger_won_here|tennis",
+   "price_at_log": 0.29,
+   "published_at": "2026-12-01T09:01:41+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 178,
+   "route": {
+    "claim": "Matteo Sciahbasi to win",
+    "event": "KXATPCHALLENGERMATCH-26DEC01MAKSCI",
+    "market": "KXATPCHALLENGERMATCH-26DEC01MAKSCI-SCI",
+    "outcome": "Matteo Sciahbasi",
+    "outcome_side": "yes",
+    "price_at_log": 0.29,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01MAKSCI-SCI",
+   "source": "challenger_won_here",
+   "sport": "tennis",
+   "status": "pending"
+  },
+  "2026-12-01|Maxim Zhukov|Alexander Binda|Maxim Zhukov to win \u00b7 Challenger underdog who has won here": {
+   "away": "Alexander Binda",
+   "bet": {
+    "kind": "match_result",
+    "side": "home"
+   },
+   "date": "2026-12-01",
+   "edge_at_log": null,
+   "first_seen": "2026-12-01",
+   "headline": "Maxim Zhukov to win",
+   "home": "Maxim Zhukov",
+   "id": "2026-12-01|Maxim Zhukov|Alexander Binda|Maxim Zhukov to win \u00b7 Challenger underdog who has won here",
+   "kickoff": "2026-12-01T12:00Z",
+   "lane": "production",
+   "last_seen": "2026-12-01",
+   "last_seen_at": "2026-12-01T09:01:41+00:00",
+   "league": "Tennis",
+   "match": "Maxim Zhukov v Alexander Binda",
+   "pair": "challenger_won_here|tennis",
+   "price_at_log": 0.41,
+   "published_at": "2026-12-01T09:01:41+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 178,
+   "route": {
+    "claim": "Maxim Zhukov to win",
+    "event": "KXATPCHALLENGERMATCH-26DEC01BINZHU",
+    "market": "KXATPCHALLENGERMATCH-26DEC01BINZHU-ZHU",
+    "outcome": "Maxim Zhukov",
+    "outcome_side": "yes",
+    "price_at_log": 0.41,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01BINZHU-ZHU",
    "source": "challenger_won_here",
    "sport": "tennis",
    "status": "pending"
@@ -1361,11 +1435,11 @@
    "kickoff": "2026-12-01T11:30Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T08:40:44+00:00",
+   "last_seen_at": "2026-12-01T09:01:41+00:00",
    "league": "Tennis",
    "match": "Rares Teodor Pieleanu v Aidan McHugh",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.28,
+   "price_at_log": 0.33,
    "published_at": "2026-12-01T08:40:44+00:00",
    "published_late": false,
    "published_min_before_kickoff": 169,
@@ -1375,7 +1449,7 @@
     "market": "KXATPCHALLENGERMATCH-26DEC01MCHPIE-PIE",
     "outcome": "Rares Teodor Pieleanu",
     "outcome_side": "yes",
-    "price_at_log": 0.28,
+    "price_at_log": 0.33,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01MCHPIE-PIE",
@@ -1392,9 +1466,9 @@
    "ready_at": "2026-11-21T00:00:00+00:00",
    "route": "moved by hand on 2026-11-20",
    "routing": {
-    "leads": 39,
+    "leads": 41,
     "problem": null,
-    "routed": 39,
+    "routed": 41,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -1406,7 +1480,7 @@
    "sandbox_roi_fee": -0.3694,
    "timing": {
     "late": [],
-    "timed": 23,
+    "timed": 25,
     "under_target": 0
    }
   }
@@ -1415,5 +1489,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-01T08:40:44+00:00"
+ "updated_at": "2026-12-01T09:01:41+00:00"
 }
