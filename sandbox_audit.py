@@ -844,6 +844,17 @@ def check_copy(rep):
                 continue
             rep.error("copy", f"{f}:{i} uses a phrase the public pages are kept free of")
             hits += 1
+    import owner_scrub
+    for f in files:
+        if f.startswith("public_site/") and f.endswith(".html") or f == "data/approved_lanes.json":
+            try:
+                text = open(os.path.join(ROOT, f), errors="replace").read()
+            except OSError:
+                continue
+            m = owner_scrub.GUARD_RE.search(text)
+            if m:
+                rep.error("copy", f"{f}:{text.count(chr(10), 0, m.start()) + 1} names the owner; public pages never do")
+                hits += 1
     if not hits:
         rep.ok("copy", "no public file uses a phrase the public pages are kept free of")
 

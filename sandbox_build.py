@@ -2818,6 +2818,9 @@ def not_found_page(now=None):
 
 
 def _write(path, text):
+    import owner_scrub
+    if path.endswith(".html"):
+        text = owner_scrub.scrub(text)                 # the public pages never name the owner (2026-12-01)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w") as f:
         f.write(text)
@@ -3002,6 +3005,10 @@ def main():
         if name.endswith(".html") and name not in keep:
             os.remove(os.path.join(archive_dir, name))
     print(f"wrote {len(keep)} archive pages in {archive_dir}")
+    import owner_scrub
+    fixed = owner_scrub.scrub_site(os.path.dirname(OUT))            # any page a builder wrote by its own path
+    if fixed:
+        print(f"owner name removed from {fixed} page(s) written outside _write")
     return 0
 
 

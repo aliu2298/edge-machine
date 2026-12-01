@@ -1,5 +1,5 @@
 {
- "_about": "Lanes Olu has approved that are not betting yet. Production page: 'Approved, going live'. Add a row when a lane is approved, remove it (or leave it: it hides itself) once the lane is in the live list. Keys are pair keys where the lane has one. Percentages only; no dollar amounts.",
+ "_about": "Lanes the owner has approved that are not betting yet. Production page: 'Approved, going live'. Add a row when a lane is approved, remove it (or leave it: it hides itself) once the lane is in the live list. Keys are pair keys where the lane has one. Percentages only; no dollar amounts.",
  "lanes": [
   {
    "key": "qlines_2H_over_blind|nba_2h",
@@ -14,7 +14,7 @@
    "name": "Momentum 30-day · Kalshi 5 · Nov 30 rules",
    "venue": "Kalshi Invest stock perps",
    "stake": "5 positions, fixed size",
-   "waiting_on": "the Production row to merge, Olu's review of the follower lane, a deploy with the switch off, the first table after the Fri Dec 4 close and Olu's typed yes. Earliest live: the Mon Dec 7 open.",
+   "waiting_on": "the first table after the Fri Dec 4 close, and a final go-ahead. Earliest live: the Mon Dec 7 open.",
    "record": "none yet; the first check is Fri Dec 4."
   },
   {
@@ -22,7 +22,7 @@
    "name": "Safe Stakes · multis · from Nov 2",
    "venue": "Polymarket US",
    "stake": "small fixed stake",
-   "waiting_on": "Olu's review, a first real quote request and Olu's typed yes.",
+   "waiting_on": "a first real quote request, and a final go-ahead.",
    "record": "forward 7–4, about +28% at quoted odds."
   }
  ]
