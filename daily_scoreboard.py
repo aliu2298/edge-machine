@@ -143,6 +143,15 @@ def live_of(row, blob):
     import lane_names
     if not row["prod"]:
         return None
+    own = lane_names.OWN_LIVE.get(row["source"])
+    if own == "sp_sweep":                                       # the S&P 500 opening sweep: its executor's own live rows (production_live)
+        import production_live as PL
+        import production_overview as PO
+        rows = PL.sp_sweep_rows()
+        t = PO.tally(rows, True)
+        days = sorted(str(o.get("ko") or "")[:10] for o in rows if o.get("st") != "open" and o.get("ko"))
+        return dict(won=t["won"], lost=t["lost"], n=t["n"], roi=t["roi"], num=t["num"], den=t["den"], flat=t["flat"],
+                    first=days[0] if days else None, last=days[-1] if days else None, since=PL.SP_SWEEP_FROM)
     return live_pair(lane_names.PAIRS.get(row["source"]) or f'{row["source"]}|{row["sport"]}', blob)
 
 
