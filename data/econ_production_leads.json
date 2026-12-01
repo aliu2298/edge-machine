@@ -1,7 +1,7 @@
 {
- "board_built_at": "2026-12-01T01:01:28+00:00",
+ "board_built_at": "2026-12-01T01:31:00+00:00",
  "collector_error": null,
- "collector_healthy": false,
+ "collector_healthy": true,
  "corners_selections": {},
  "first_publish_min": 45,
  "late_publication_skipped": 0,
@@ -390,6 +390,41 @@
    "source": "econ_nc_yes",
    "sport": "econ_daily",
    "status": "hit"
+  },
+  "2026-11-30|KXINXU-26NOV30H1600-T7374.9999|Below 7,375 at the close \u00b7 finance_spx_nc_no": {
+   "away": null,
+   "bet": {
+    "kind": "ladder",
+    "side": "no"
+   },
+   "date": "2026-11-30",
+   "edge_at_log": null,
+   "first_seen": "2026-11-30",
+   "headline": "Below 7,375 at the close",
+   "home": null,
+   "id": "2026-11-30|KXINXU-26NOV30H1600-T7374.9999|Below 7,375 at the close \u00b7 finance_spx_nc_no",
+   "kickoff": "2026-11-30T21:00Z",
+   "lane": "production",
+   "league": null,
+   "match": "S&P 500 above/below",
+   "pair": "finance_spx_nc_no|finance_daily",
+   "price_at_log": 0.9,
+   "published_at": "2026-12-01T01:31:00+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": null,
+   "route": {
+    "claim": "Below 7,375 at the close",
+    "event": "KXINXU-26NOV30H1600",
+    "market": "KXINXU-26NOV30H1600-T7374.9999",
+    "outcome": "7,375 or above",
+    "outcome_side": "no",
+    "price_at_log": 0.9,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "finance_spx_nc_no:KXINXU-26NOV30H1600-T7374.9999",
+   "source": "finance_spx_nc_no",
+   "sport": "finance_daily",
+   "status": "hit"
   }
  },
  "pairs": {
@@ -425,18 +460,18 @@
    "ready_at": "2026-11-08T06:00:00+00:00",
    "route": "moved by hand on 2026-11-08",
    "routing": {
-    "leads": 2,
+    "leads": 3,
     "problem": null,
-    "routed": 2,
+    "routed": 3,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
     "why": []
    },
    "sandbox_clv": null,
-   "sandbox_n": 11,
-   "sandbox_roi": 0.0761,
-   "sandbox_roi_fee": 0.0708,
+   "sandbox_n": 12,
+   "sandbox_roi": 0.079,
+   "sandbox_roi_fee": 0.0735,
    "timing": {
     "late": [],
     "timed": 0,
@@ -448,5 +483,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-01T01:01:28+00:00"
+ "updated_at": "2026-12-01T01:31:00+00:00"
 }
