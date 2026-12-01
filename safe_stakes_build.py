@@ -1,10 +1,11 @@
 """The Safe Stakes lane's row on the Soccer page (safe_stakes.py): one own-ledger lane, its record and posts read from data/safe_stakes_ledger.json. Percentages only: a multi's
 result is a return on a flat stake at the quoted odds, no fees (the track is pre-registered that way)."""
+import rule_names as RN
 import soccer_lanes as L
 import safe_stakes as S
 
 NAME = "safe_stakes_multis"
-LABEL = "Safe Stakes · multis · from Nov 2"
+LABEL = RN.fixed_name(NAME)                     # the shared name map: the same words on Production and Soccer (2026-12-01)
 
 
 def _ret(p):

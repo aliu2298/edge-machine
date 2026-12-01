@@ -52,6 +52,22 @@ if crypto_pair in combo:
     check("the Combo crypto line is the same lane under the same name", combo[crypto_pair]["name"], prod_name)
 check("no Combo line keeps the third name 'Crypto No single' while that lane is in Production", any(e["name"] == "Crypto No single" for e in es.get("Combo", [])), False)
 
+print("\nSafe Stakes: one name on Production and Soccer")
+import safe_stakes_build as SSB
+ss = RN.fixed_name("safe_stakes_multis")
+check("the map names it", ss, "Safe Stakes · multis · from Nov 2")
+check("the Soccer row prints the map's name", SSB.LABEL, ss)
+appr = PO.approved_html([dict(key="safe_stakes_multis", name="Safe Stakes multis · Nov 2 rules", venue="v")])
+check("Production's 'Approved, going live' row prints the map's name, not the registry's free text",
+      (H.unescape(re.search(r'class="ln">(.*?)</span>', appr).group(1)), "Nov 2 rules" in appr), (ss, False))
+check("a running or retired Safe Stakes lane is named the same way", (PO.dated_name(dict(name="x", key="safe_stakes_multis")), PO.retired_name(dict(name="x", key="safe_stakes_multis"))), (ss, ss))
+for f in ("production.html", "soccer.html"):
+    pth = os.path.join(ROOT, "public_site", f)
+    if os.path.exists(pth):
+        pg = H.unescape(open(pth, encoding="utf-8").read())
+        names = re.findall(r'class="(?:ln|sp-name)"[^>]*>(Safe Stakes[^<]*)<', pg)
+        check(f"{f}: every Safe Stakes lane name is the map's name", [m.strip() for m in names if m.strip() != ss], [])
+
 print("\nNBA: the Club 90 rules, never the retired win margin lanes")
 nba = es.get("NBA", [])
 check("no win margin lane in the NBA row", [e["name"] for e in nba if "win margin" in e["name"].lower() or e["key"].startswith("nba_winmargin")], [])

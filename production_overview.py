@@ -323,6 +323,8 @@ def dated_name(l):
     import rule_names as RN
     nm = str(l["name"])
     src, _, sport = str(l.get("key") or "").partition("|")
+    if RN.fixed_name(src):
+        return RN.fixed_name(src)
     if RN.plain_for(src):                                   # one name map for Production and Soccer (rule_names.py)
         nm = RN.plain_for(src)
     if " · from " not in nm and RN.start_day(src, sport or None):   # dated by the day the lane's paper record began, the day Soccer prints
@@ -337,6 +339,8 @@ def retired_name(l):
     """A retired lane's name: the shared plain name and its dated form where rule_names knows the lane, else the name it was retired under."""
     import rule_names as RN
     src, _, sport = str(l.get("key") or "").partition("|")
+    if RN.fixed_name(src):
+        return RN.fixed_name(src)
     if RN.plain_for(src):
         return RN.dated(RN.plain_for(src), src, sport or None)
     return str(l["name"])
@@ -460,6 +464,8 @@ def approved_html(rows):
     """'Approved, going live': one row per approved lane that is not betting yet. Counted apart from running and waiting-for-a-first-bet lanes."""
     if not rows:
         return ""
+    import rule_names as RN
+    rows = [dict(r, name=RN.fixed_name(r["key"]) or r["name"]) for r in rows]     # the shared name map wins over the registry's free text (2026-12-01)
     def row(r):
         bits = [r.get("venue"), r.get("stake")]
         # venue and stake sit in the body: the summary row is a fixed grid (name, W-L, return, paper) and long text there overflows a phone
