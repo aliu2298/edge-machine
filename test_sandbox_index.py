@@ -37,8 +37,8 @@ check("NBA, Combo and Trading have rows read from their own engines", all(x in c
 dm = cells["Daily Markets"]
 check("Daily Markets counts its Sandbox rows and its own-feed Production lane", (dm[1], dm[2]), ("3", "2"))
 cb = next(e for e in B._index_entries(rows, prod)["Daily Markets"] if e["key"] == "crypto_below|crypto_fav")
-check("a Production lane is read LIVE, not on paper (+3.6% on 25, not +11.3% on 40), dated", (cb["n"], cb["roi"], cb["live"], cb["name"].endswith("· from Oct 22")),
-      (25, 0.036, True, True))
+check("a Production lane is read LIVE, not on paper (+3.6% on 25, not +11.3% on 40), under the Production page's name", (cb["n"], cb["roi"], cb["live"], cb["name"]),
+      (25, 0.036, True, "Crypto below"))
 B.index_figure = _real_fig
 check("the best is the live S&P sweep", "S&P 500 opening sweep" in dm[3] and "live" in dm[3], True)
 check("a retired lane is not counted", cells["Soccer"][1], "1")
