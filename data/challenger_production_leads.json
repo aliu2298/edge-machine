@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-12-01T03:46:52+00:00",
+ "board_built_at": "2026-12-01T04:01:20+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -854,41 +854,6 @@
    "sport": "tennis",
    "status": "miss"
   },
-  "2026-11-24|S D Prajwal Dev|Naoya Honda|S D Prajwal Dev to win \u00b7 Challenger underdog who has won here": {
-   "away": "Naoya Honda",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "S D Prajwal Dev to win",
-   "home": "S D Prajwal Dev",
-   "id": "2026-11-24|S D Prajwal Dev|Naoya Honda|S D Prajwal Dev to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T04:00Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "S D Prajwal Dev v Naoya Honda",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.08,
-   "published_at": "2026-11-24T01:00:38+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 179,
-   "route": {
-    "claim": "S D Prajwal Dev to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV23HONDEV",
-    "market": "KXATPCHALLENGERMATCH-26NOV23HONDEV-DEV",
-    "outcome": "S D Prajwal Dev",
-    "outcome_side": "yes",
-    "price_at_log": 0.08,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23HONDEV-DEV",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "miss"
-  },
   "2026-11-24|Santiago De la Fuente|Juan Manuel La Serna|Santiago De la Fuente to win \u00b7 Challenger underdog who has won here": {
    "away": "Juan Manuel La Serna",
    "bet": {
@@ -955,41 +920,6 @@
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23SHIICH-ICH",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "miss"
-  },
-  "2026-11-24|Takuya Kumasaka|David Jorda Sanchis|Takuya Kumasaka to win \u00b7 Challenger underdog who has won here": {
-   "away": "David Jorda Sanchis",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "Takuya Kumasaka to win",
-   "home": "Takuya Kumasaka",
-   "id": "2026-11-24|Takuya Kumasaka|David Jorda Sanchis|Takuya Kumasaka to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T04:00Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Takuya Kumasaka v David Jorda Sanchis",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.1,
-   "published_at": "2026-11-24T01:00:38+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 179,
-   "route": {
-    "claim": "Takuya Kumasaka to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV23KUMJOR",
-    "market": "KXATPCHALLENGERMATCH-26NOV23KUMJOR-KUM",
-    "outcome": "Takuya Kumasaka",
-    "outcome_side": "yes",
-    "price_at_log": 0.1,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23KUMJOR-KUM",
    "source": "challenger_won_here",
    "sport": "tennis",
    "status": "miss"
@@ -1563,9 +1493,9 @@
    "ready_at": "2026-11-21T00:00:00+00:00",
    "route": "moved by hand on 2026-11-20",
    "routing": {
-    "leads": 44,
+    "leads": 42,
     "problem": null,
-    "routed": 44,
+    "routed": 42,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -1577,7 +1507,7 @@
    "sandbox_roi_fee": -0.3694,
    "timing": {
     "late": [],
-    "timed": 26,
+    "timed": 24,
     "under_target": 0
    }
   }
@@ -1586,5 +1516,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-01T03:46:52+00:00"
+ "updated_at": "2026-12-01T04:01:20+00:00"
 }
