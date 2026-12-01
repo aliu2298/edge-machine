@@ -43,11 +43,11 @@ check("the dated reason shows on both", ret.count("Retired 2026-11-29: the in-ga
 check("the lanes that read other replays keep running", all(f'id="{a}"' in rules for a in ("wm-yes-610-row", "wm-no85-1h-row")), True)
 tiles = h[h.find('class="tiles sp-tiles"'):h.find('class="tiles sp-tiles"') + 1500]
 check("with no NBA lane live, the live and since-Production tiles are labelled as the retired win margin history",
-      ("earlier live record · win margin Nov 2–28 (retired) · W–F–L" in tiles, "since Production · win margin Nov 2–28 (retired)" in tiles), (True, True))
+      ("win margin, retired · W–F–L" in tiles, "since Production" in tiles), (True, False))      # 2026-11-30: three short tiles
 import nba_qlines_build as QB
-check("the 2H over control takes the live tile only once the stages file holds it at production",
-      (QB.prod_pair("2H", "over", "v1", {"pairs": {}}), QB.prod_pair("2H", "over", "v1", {"pairs": {"qlines_2H_over_blind|nba_qlines": {"stage": "production"}}}),
-       QB.prod_note("2H", "over", "v1", {"pairs": {}})), (None, "qlines_2H_over_blind|nba_qlines", "chosen for Production, not live yet"))
+check("the 2H over control takes the live tile only once nba_qlines_production lists its pair (never data/stages.json)",
+      (QB.prod_pair("2H", "over", "v1", listing={}), QB.prod_pair("2H", "over", "v1", listing={"qlines_2H_over_blind|nba_2h": {"stage": "production"}}),
+       QB.prod_note("2H", "over", "v1", listing={})), (None, "qlines_2H_over_blind|nba_2h", "chosen for Production, not live yet"))
 check("no name in the copy", bool(re.search(r"\bOlu\b", re.sub(r"<!--.*?-->", "", h))), False)
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
