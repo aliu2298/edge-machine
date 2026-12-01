@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-12-01T14:32:10+00:00",
+ "board_built_at": "2026-12-01T15:10:42+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -83,41 +83,6 @@
    "source": "challenger_won_here",
    "sport": "tennis",
    "status": "price"
-  },
-  "2026-11-24|Federico Iannaccone|Branko Djuric|Federico Iannaccone to win \u00b7 Challenger underdog who has won here": {
-   "away": "Branko Djuric",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "Federico Iannaccone to win",
-   "home": "Federico Iannaccone",
-   "id": "2026-11-24|Federico Iannaccone|Branko Djuric|Federico Iannaccone to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T15:00Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Federico Iannaccone v Branko Djuric",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.19,
-   "published_at": "2026-11-24T12:01:55+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 178,
-   "route": {
-    "claim": "Federico Iannaccone to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV24DJUIAN",
-    "market": "KXATPCHALLENGERMATCH-26NOV24DJUIAN-IAN",
-    "outcome": "Federico Iannaccone",
-    "outcome_side": "yes",
-    "price_at_log": 0.19,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24DJUIAN-IAN",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "miss"
   },
   "2026-11-24|Juan Carlos Fuentes Vasquez|Amit Vales|Juan Carlos Fuentes Vasquez to win \u00b7 Challenger underdog who has won here": {
    "away": "Amit Vales",
@@ -294,41 +259,6 @@
    "sport": "tennis",
    "status": "miss"
   },
-  "2026-11-24|Oleksandr Ovcharenko|Pavlos Tsitsipas|Oleksandr Ovcharenko to win \u00b7 Challenger underdog who has won here": {
-   "away": "Pavlos Tsitsipas",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "Oleksandr Ovcharenko to win",
-   "home": "Oleksandr Ovcharenko",
-   "id": "2026-11-24|Oleksandr Ovcharenko|Pavlos Tsitsipas|Oleksandr Ovcharenko to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T15:00Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Oleksandr Ovcharenko v Pavlos Tsitsipas",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.79,
-   "published_at": "2026-11-24T15:08:13+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "Oleksandr Ovcharenko to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV24OVCTSI",
-    "market": "KXATPCHALLENGERMATCH-26NOV24OVCTSI-OVC",
-    "outcome": "Oleksandr Ovcharenko",
-    "outcome_side": "yes",
-    "price_at_log": 0.79,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24OVCTSI-OVC",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "hit"
-  },
   "2026-11-24|Oscar Jose Gutierrez|Igor Marcondes|Oscar Jose Gutierrez to win \u00b7 Challenger underdog who has won here": {
    "away": "Igor Marcondes",
    "bet": {
@@ -503,41 +433,6 @@
    "source": "challenger_won_here",
    "sport": "tennis",
    "status": "hit"
-  },
-  "2026-11-24|Wojciech Marek|Kimmer Coppejans|Wojciech Marek to win \u00b7 Challenger underdog who has won here": {
-   "away": "Kimmer Coppejans",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "Wojciech Marek to win",
-   "home": "Wojciech Marek",
-   "id": "2026-11-24|Wojciech Marek|Kimmer Coppejans|Wojciech Marek to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T15:00Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Wojciech Marek v Kimmer Coppejans",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.02,
-   "published_at": "2026-11-24T12:01:55+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 178,
-   "route": {
-    "claim": "Wojciech Marek to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV24COPMAR",
-    "market": "KXATPCHALLENGERMATCH-26NOV24COPMAR-MAR",
-    "outcome": "Wojciech Marek",
-    "outcome_side": "yes",
-    "price_at_log": 0.02,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24COPMAR-MAR",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "miss"
   },
   "2026-11-24|Yassine Smiej|Petr Bar Biryukov|Yassine Smiej to win \u00b7 Challenger underdog who has won here": {
    "away": "Petr Bar Biryukov",
@@ -994,6 +889,43 @@
    "sport": "tennis",
    "status": "miss"
   },
+  "2026-12-01|Diego Fernandez Flores|Victor Braga|Diego Fernandez Flores to win \u00b7 Challenger underdog who has won here": {
+   "away": "Victor Braga",
+   "bet": {
+    "kind": "match_result",
+    "side": "home"
+   },
+   "date": "2026-12-01",
+   "edge_at_log": null,
+   "first_seen": "2026-12-01",
+   "headline": "Diego Fernandez Flores to win",
+   "home": "Diego Fernandez Flores",
+   "id": "2026-12-01|Diego Fernandez Flores|Victor Braga|Diego Fernandez Flores to win \u00b7 Challenger underdog who has won here",
+   "kickoff": "2026-12-01T18:00Z",
+   "lane": "production",
+   "last_seen": "2026-12-01",
+   "last_seen_at": "2026-12-01T15:10:42+00:00",
+   "league": "Tennis",
+   "match": "Diego Fernandez Flores v Victor Braga",
+   "pair": "challenger_won_here|tennis",
+   "price_at_log": 0.93,
+   "published_at": "2026-12-01T15:10:42+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 169,
+   "route": {
+    "claim": "Diego Fernandez Flores to win",
+    "event": "KXATPCHALLENGERMATCH-26DEC01FERBRA",
+    "market": "KXATPCHALLENGERMATCH-26DEC01FERBRA-FER",
+    "outcome": "Diego Fernandez Flores",
+    "outcome_side": "yes",
+    "price_at_log": 0.93,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01FERBRA-FER",
+   "source": "challenger_won_here",
+   "sport": "tennis",
+   "status": "pending"
+  },
   "2026-12-01|Dominik Recek|Max Wiskandt|Dominik Recek to win \u00b7 Challenger underdog who has won here": {
    "away": "Max Wiskandt",
    "bet": {
@@ -1028,6 +960,43 @@
    "source": "challenger_won_here",
    "sport": "tennis",
    "status": "miss"
+  },
+  "2026-12-01|Fermin Tenti|Murkel Dellien|Fermin Tenti to win \u00b7 Challenger underdog who has won here": {
+   "away": "Murkel Dellien",
+   "bet": {
+    "kind": "match_result",
+    "side": "home"
+   },
+   "date": "2026-12-01",
+   "edge_at_log": null,
+   "first_seen": "2026-12-01",
+   "headline": "Fermin Tenti to win",
+   "home": "Fermin Tenti",
+   "id": "2026-12-01|Fermin Tenti|Murkel Dellien|Fermin Tenti to win \u00b7 Challenger underdog who has won here",
+   "kickoff": "2026-12-01T18:00Z",
+   "lane": "production",
+   "last_seen": "2026-12-01",
+   "last_seen_at": "2026-12-01T15:10:42+00:00",
+   "league": "Tennis",
+   "match": "Fermin Tenti v Murkel Dellien",
+   "pair": "challenger_won_here|tennis",
+   "price_at_log": 0.09,
+   "published_at": "2026-12-01T15:10:42+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 169,
+   "route": {
+    "claim": "Fermin Tenti to win",
+    "event": "KXATPCHALLENGERMATCH-26DEC01TENDEV",
+    "market": "KXATPCHALLENGERMATCH-26DEC01TENDEV-TEN",
+    "outcome": "Fermin Tenti",
+    "outcome_side": "yes",
+    "price_at_log": 0.09,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01TENDEV-TEN",
+   "source": "challenger_won_here",
+   "sport": "tennis",
+   "status": "pending"
   },
   "2026-12-01|Luka Talan Lopatic|Patrick Schoen|Luka Talan Lopatic to win \u00b7 Challenger underdog who has won here": {
    "away": "Patrick Schoen",
@@ -1079,11 +1048,11 @@
    "kickoff": "2026-12-01T15:30Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T14:32:10+00:00",
+   "last_seen_at": "2026-12-01T15:10:42+00:00",
    "league": "Tennis",
    "match": "Marwan Ehab v Ivan Marrero Curbelo",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.17,
+   "price_at_log": 0.53,
    "published_at": "2026-12-01T14:32:10+00:00",
    "published_late": false,
    "published_min_before_kickoff": 57,
@@ -1093,7 +1062,7 @@
     "market": "KXATPCHALLENGERMATCH-26DEC01EHAMAR-EHA",
     "outcome": "Marwan Ehab",
     "outcome_side": "yes",
-    "price_at_log": 0.17,
+    "price_at_log": 0.53,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01EHAMAR-EHA",
@@ -1325,8 +1294,6 @@
    "id": "2026-12-01|Stepan Baum|Vadym Ursu|Stepan Baum to win \u00b7 Challenger underdog who has won here",
    "kickoff": "2026-12-01T15:20Z",
    "lane": "production",
-   "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T14:32:10+00:00",
    "league": "Tennis",
    "match": "Stepan Baum v Vadym Ursu",
    "pair": "challenger_won_here|tennis",
@@ -1346,7 +1313,7 @@
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01URSBAU-BAU",
    "source": "challenger_won_here",
    "sport": "tennis",
-   "status": "pending"
+   "status": "miss"
   },
   "2026-12-01|Wojciech Marek|Giles Hussey|Wojciech Marek to win \u00b7 Challenger underdog who has won here": {
    "away": "Giles Hussey",
@@ -1392,18 +1359,18 @@
    "ready_at": "2026-11-21T00:00:00+00:00",
    "route": "moved by hand on 2026-11-20",
    "routing": {
-    "leads": 39,
+    "leads": 38,
     "problem": null,
-    "routed": 39,
+    "routed": 38,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
     "why": []
    },
    "sandbox_clv": null,
-   "sandbox_n": 66,
-   "sandbox_roi": -0.3892,
-   "sandbox_roi_fee": -0.4068,
+   "sandbox_n": 67,
+   "sandbox_roi": -0.3982,
+   "sandbox_roi_fee": -0.4155,
    "timing": {
     "late": [],
     "timed": 27,
@@ -1425,5 +1392,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-01T14:32:10+00:00"
+ "updated_at": "2026-12-01T15:10:42+00:00"
 }
