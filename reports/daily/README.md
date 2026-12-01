@@ -33,6 +33,21 @@ than 2 hours without a build in the last 24. The health check reports it as `- g
 builds · ...`: amber when its `status` is `amber`, with the gap in hours; a `checked` time over 6 hours old is
 amber too (the heartbeat itself stopped).
 
+## Server watch
+
+`data/bot_health.json` carries a `security` block from a watch that runs on the server every 10 minutes. It compares the
+login key, the scheduled jobs, the service files, the login users and the source of each login with an accepted baseline.
+The health check reports it as one line, `- green|amber|red · Server watch · ...`:
+
+- `status` `green`: green, "no change since the accepted baseline".
+- `status` `red`: **red**, with the block's `reasons` as the detail (for example `login key changed; new login source`).
+  It stays red until the change is reviewed and accepted on the server, so a red here is never "in progress elsewhere"
+  and is never fixed by the health check: it goes under "needs" in the Fixes section.
+- `status` `unknown` (`server watch not set up`): amber.
+
+The block holds a status and a fixed set of reasons only. A report never adds an address, a file name or an account name
+to this line; the detail stays on the server.
+
 ## What a report must never carry
 
 edge-machine is a public repository. A report carries **status only**:
@@ -58,5 +73,6 @@ edge-vps publishes `data/bot_health.json` every hour at :23 (`edge-health.timer`
   server only (`BOT_HEALTH_LOW_USD`, $50 by default) and is never published.
 - the sign of today's and yesterday's P&L
 - disk use, free memory, the newest backup's age, each scheduled job's last result, and `published_at`
+- `security`: the server watch's status (`green`, `red` or `unknown`), its fixed reasons and the age of its last check
 
 A `published_at` more than about 2 hours old means the publisher itself has stopped: report that as red.

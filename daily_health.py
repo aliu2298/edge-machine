@@ -119,8 +119,29 @@ def heartbeat_banner(path=GAP_PATH):
             f'so a lane may not have published a bet it qualified for.</span></div>')
 
 
+HEALTH_PATH = os.path.join(ROOT, "data", "bot_health.json")
+
+
+def security_banner(path=HEALTH_PATH):
+    """A banner when the server watch is red (data/bot_health.json `security`, 2026-12-01): a change on the server that has
+    not been reviewed, or the watch itself has stopped. Only the fixed reasons are shown; "" when it is green, not set up,
+    missing or unreadable."""
+    try:
+        with open(path) as f:
+            sec = (json.load(f) or {}).get("security")
+    except (OSError, ValueError, AttributeError):
+        return ""
+    if not isinstance(sec, dict) or sec.get("status") != "red":
+        return ""
+    known = set(bot_health.WATCH_REASONS) | {"server watch has stopped", "a change to review"}
+    reasons = [r for r in (sec.get("reasons") or []) if isinstance(r, str) and r in known] or ["a change to review"]
+    return (f'<div class="health-card" id="server-watch"><b>Server</b> · <b class="neg">server change to review</b>'
+            f' · <span class="mut">{_h.escape("; ".join(reasons))}. It stays red until the change is reviewed and accepted '
+            f'on the server.</span></div>')
+
+
 def safe_card(d=DIR):
     try:
-        return card(d) + heartbeat_banner()
+        return card(d) + heartbeat_banner() + security_banner()
     except Exception:                                           # noqa: BLE001
         return ""
