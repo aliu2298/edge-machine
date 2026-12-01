@@ -383,6 +383,7 @@ eq([t[1] for t in tiles], ["pairs in Production", "open bets", "landed · last 1
    "five tiles, in order")
 tile_of = {label: value for value, label in tiles}
 eq(tile_of["pairs in Production"], "1", "the pairs tile")
+ok("What counts as in Production" in html, "a closed fold says what counts as in Production (pairs v own-feed lanes)")
 eq(tile_of["open bets"], "2", "the open tile")
 eq(tile_of["needs attention"], "6", "the attention tile")
 ok(re.fullmatch(r"\d+/\d+", tile_of["landed · last 14 days"]), "the landed tile is won/settled")

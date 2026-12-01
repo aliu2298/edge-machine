@@ -63,7 +63,7 @@ check("its paper record adds the versions' Sandbox records", (n["paper"]["n"], n
 check("live since the first trade, last bet the latest", (n["since"][:10], n["last"][:10]), ("2026-11-03", "2026-11-09"))
 
 print("\ngroups and tiles")
-check("a lane with no settled bet waits (open only, and no rows at all); the NO fade (back in the Sandbox 2026-11-28, no pair here) is no longer a waiting lane", sorted(l["key"] for l in m["waiting"]), ["arg_dip", "waiting_pair|soccer_o25"])
+check("a lane with no settled bet waits (open only, and no rows at all); the NO fade (back in the Sandbox 2026-11-28, no pair here) is no longer a waiting lane", sorted(l["key"] for l in m["waiting"]), ["arg_dip", "sp_sweep", "waiting_pair|soccer_o25"])
 check("running lanes are the ones with a settled live bet", sorted(l["key"] for l in m["running"]),
       ["crypto_a|crypto_fav", "mls_x|soccer_p05", "nba_wm_yes", "sr_a1|soccer_u35"])
 check("retired = the pulled lane + the retired own-state lane, with their final records",

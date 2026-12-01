@@ -1,10 +1,10 @@
 {
  "error": null,
- "last_run": "2026-11-30T04:32:53.330380+00:00",
+ "last_run": "2026-11-30T16:16:22.862571+00:00",
  "observations": {
-  "at": "2026-11-30T04:32:53.330380+00:00",
-  "new": 12,
-  "skipped": 155
+  "at": "2026-11-30T16:16:22.862571+00:00",
+  "new": 3,
+  "skipped": 157
  },
  "rows": {
   "KXNBAWINMARGIN-26NOV08BKNDAL-DAL1TO5": {
@@ -5782,6 +5782,48 @@
    "version": "wm-yes-v3-paper",
    "won": false
   },
+  "KXNBAWINMARGIN-26NOV29LACGSW-GSW1TO5": {
+   "ask": 0.16,
+   "bucket": "1-5",
+   "cost": 0.16941,
+   "event": "KXNBAWINMARGIN-26NOV29LACGSW",
+   "filled_2x": true,
+   "filled_3x": true,
+   "hold_roi": 4.9029,
+   "key": "KXNBAWINMARGIN-26NOV29LACGSW-GSW1TO5",
+   "lane": "nba_wm_yes_v3",
+   "logged": "2026-11-30T16:16:22.862571+00:00",
+   "night": "2026-11-29",
+   "profit": 0.2265,
+   "reason": "split",
+   "roi": 1.337,
+   "team": "GSW",
+   "team_share": 0.5904,
+   "tip": 1796002200,
+   "version": "wm-yes-v3-paper",
+   "won": true
+  },
+  "KXNBAWINMARGIN-26NOV29LACGSW-GSW6TO10": {
+   "ask": 0.15,
+   "bucket": "6-10",
+   "cost": 0.15892,
+   "event": "KXNBAWINMARGIN-26NOV29LACGSW",
+   "filled_2x": false,
+   "filled_3x": false,
+   "hold_roi": -1.0,
+   "key": "KXNBAWINMARGIN-26NOV29LACGSW-GSW6TO10",
+   "lane": "nba_wm_yes_v3",
+   "logged": "2026-11-30T16:16:22.862571+00:00",
+   "night": "2026-11-29",
+   "profit": -0.15892,
+   "reason": "split",
+   "roi": -1.0,
+   "team": "GSW",
+   "team_share": 0.5904,
+   "tip": 1796002200,
+   "version": "wm-yes-v3-paper",
+   "won": false
+  },
   "KXNBAWINMARGIN-26NOV29LALMEM-LAL1TO5": {
    "ask": 0.18,
    "bucket": "1-5",
@@ -5907,6 +5949,27 @@
    "tip": 1795984200,
    "version": "wm-yes-v3-paper",
    "won": true
+  },
+  "KXNBAWINMARGIN-26NOV29MINSAC-MIN6TO10": {
+   "ask": 0.19,
+   "bucket": "6-10",
+   "cost": 0.20077,
+   "event": "KXNBAWINMARGIN-26NOV29MINSAC",
+   "filled_2x": false,
+   "filled_3x": false,
+   "hold_roi": -1.0,
+   "key": "KXNBAWINMARGIN-26NOV29MINSAC-MIN6TO10",
+   "lane": "nba_wm_yes_v3",
+   "logged": "2026-11-30T16:16:22.862571+00:00",
+   "night": "2026-11-29",
+   "profit": -0.20077,
+   "reason": "split",
+   "roi": -1.0,
+   "team": "MIN",
+   "team_share": 0.7978,
+   "tip": 1796004000,
+   "version": "wm-yes-v3-paper",
+   "won": false
   },
   "KXNBAWINMARGIN-26NOV29PHXUTA-PHX1TO5": {
    "ask": 0.17,
@@ -6081,7 +6144,9 @@
   "KXNBAWINMARGIN-26NOV29DENTOR-DEN1TO5": "unverified ask",
   "KXNBAWINMARGIN-26NOV29DENTOR-TOR1TO5": "unverified ask",
   "KXNBAWINMARGIN-26NOV29DENTOR-TOR6TO10": "unverified ask",
+  "KXNBAWINMARGIN-26NOV29LACGSW-LAC1TO5": "unverified ask",
   "KXNBAWINMARGIN-26NOV29MIACLE-CLE6TO10": "unverified ask",
+  "KXNBAWINMARGIN-26NOV29MINSAC-MIN1TO5": "unverified ask",
   "KXNBAWINMARGIN-26NOV29ORLDET-DET1TO5": "unverified ask",
   "KXNBAWINMARGIN-26NOV29ORLDET-DET6TO10": "unverified ask",
   "KXNBAWINMARGIN-26NOV29ORLDET-ORL1TO5": "unverified ask",

@@ -799,6 +799,28 @@ def _tile(value, label):
     return f'<div class="tile"><b>{value}</b><span>{esc(label)}</span></div>'
 
 
+def _count_note():
+    """One closed fold under the tiles: what counts as in Production (pairs v own-feed lanes)."""
+    import production
+    return (f'<details class="fold cc-count-note"><summary class="sm">What counts as in Production</summary>'
+            f'<p class="sm mut">{esc(production.COUNT_NOTE)}</p></details>')
+
+
+def _tile_agrees(n, count=None):
+    """' (the tile above)' when the shared Production count is n; else say what the tile counts, so two numbers never disagree silently."""
+    import production
+    value, sub = production.count_tile(n, count)
+    return " (the tile above)" if value == n or sub is None else f"; the tile above counts every Production lane, {value} ({sub})"
+
+
+def _prod_tile(fallback, count=None):
+    """The 'in Production' tile: the Production page's own count (production.count_tile), the same number on every page."""
+    import production
+    value, sub = production.count_tile(fallback, count)
+    # Built alone (no count passed): its own pair count, labelled as before. In the tracker build: the shared count and its split.
+    return _tile(value, f"in Production · {sub}" if sub else "pairs in Production")
+
+
 def _area_card(area, now):
     status = area["status"]
     chip = f'<span class="sig {STATUS_CHIP[status]}">{STATUS_LABEL[status]}</span>'
@@ -858,7 +880,7 @@ def _scorecard_row(e):
             f'<td class="cc-verdict">{SP.verdict_badge(r)}</td></tr>')
 
 
-def _scorecard_html(entries, outside=(), left=()):
+def _scorecard_html(entries, outside=(), left=(), prod_count=None):
     if not entries:
         return '<p class="shell-empty">No rule has a record yet.</p>'
     counts = scorecard_counts(entries)
@@ -867,9 +889,12 @@ def _scorecard_html(entries, outside=(), left=()):
     outside_note = (f'<p class="sm mut cc-prod-note">Production {counts["production"]} lists the sports pairs; '
                     f'{" and ".join(esc(x) for x in outside)} {"is" if len(outside) == 1 else "are"} also in Production through '
                     f'{"its" if len(outside) == 1 else "their"} own feed, '
-                    f'which makes the {counts["production"] + len(outside)} in the tile above.</p>' if outside else "")
+                    f'which makes {counts["production"] + len(outside)}{_tile_agrees(counts["production"] + len(outside), prod_count)}.</p>' if outside else "")
     # Own-feed lanes taken out of Production by hand (Trump mentions, 2026-10-26): not in any count.
-    outside_note += "".join(f'<p class="sm mut cc-prod-left">{esc(x)}</p>' for x in left)
+    # A lane retired with a closed tab (Trump mentions, Culture 2026-11-28) links to its tab's Archives entry.
+    outside_note += "".join(f'<p class="sm mut cc-prod-left">{esc(x)}'
+                            + (' <a href="./sandbox.html#archived-culture">Culture on the Archives page</a>' if "Culture" in x else "")
+                            + '</p>' for x in left)
     chips = "".join(
         f'<button type="button" data-value="{key}" aria-pressed="{"true" if key == "all" else "false"}">'
         f'{esc(label)} <span class="count">{counts[key]}</span></button>'
@@ -906,8 +931,9 @@ def _attention_html(items):
 
 
 def page(now, d=None, st=None, blob=None, nba=None, market=None, closes=None, runs=None, extra=None,
-         status=None, daily=None, culture=None, soccer_rules=None, nba_value=None, soccer_team_rules=None, o35=None, nba_wm=None, top5_dip=None, arg_dip=None, challenger=None, gasweek=None, qlines=None):
-    """public_site/index.html. `extra` is the dict `inputs()` returns, for the tracker build."""
+         status=None, daily=None, culture=None, soccer_rules=None, nba_value=None, soccer_team_rules=None, o35=None, nba_wm=None, top5_dip=None, arg_dip=None, challenger=None, gasweek=None, qlines=None, prod_count=None):
+    """public_site/index.html. `extra` is the dict `inputs()` returns, for the tracker build. `prod_count` is the Production page's own count
+    (production.count_of), passed by the build that just rendered it, so every page shows one Production number (2026-11-29)."""
     when = shell_build._now(now)
     d, st, blob = shell_build._load(d, st, blob)
     if extra:
@@ -941,12 +967,13 @@ def page(now, d=None, st=None, blob=None, nba=None, market=None, closes=None, ru
     body = f"""<h1 class="sr-only">Edge Machine · Control Center</h1>
 <section id="overview" class="cc-overview" aria-label="Overview">
 <div class="tiles">
-{_tile(tiles['pairs'], 'pairs in Production')}
+{_prod_tile(tiles['pairs'], prod_count)}
 {_tile(tiles['open'], 'open bets')}
 {_tile(f'{n_won}/{n_settled}', f'landed · last {window_days()} days')}
 {_tile(f'{healthy} of {total}', 'areas healthy')}
 {_tile(tiles['attention'], 'needs attention')}
 </div>
+{_count_note()}
 </section>
 
 <section id="areas" aria-labelledby="areas-title">
@@ -1006,7 +1033,7 @@ def page(now, d=None, st=None, blob=None, nba=None, market=None, closes=None, ru
 
 <section id="scorecard" aria-labelledby="scorecard-title" class="cc-scorecard-section">
 <div class="pane-head"><h2 id="scorecard-title">Rule scorecard</h2> <span class="mut sm">· {len(m['scorecard'])} rules</span></div>
-{_scorecard_html(m['scorecard'], list(m.get('prod_outside') or ()), m.get('prod_left') or ())}
+{_scorecard_html(m['scorecard'], list(m.get('prod_outside') or ()), m.get('prod_left') or (), prod_count)}
 </section>
 <footer>Read-only static export · rebuilt by GitHub Actions · research, not betting advice.</footer>
 """
