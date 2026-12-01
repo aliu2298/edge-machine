@@ -37,9 +37,9 @@ check("approved lanes are read", len(rows) >= 3)
 for r in rows:
     check(f"approved row {r['key']} does not name the owner", not O.GUARD_RE.search(json.dumps(r)))
 check("the Momentum row's waiting-on is the agreed text", any(r["key"] == "momentum_k5" and r["waiting_on"] ==
-      "owner review of the follower lane, a deploy with the switch off, the first table after the Fri Dec 4 close, and a final go-ahead." for r in rows))
+      "the first table after the Fri Dec 4 close, and a final go-ahead. Earliest live: the Mon Dec 7 open." for r in rows))
 check("the Safe Stakes row's waiting-on is the agreed text", any(r["key"] == "safe_stakes_multis" and r["waiting_on"] ==
-      "owner review, a first real quote request, and a final go-ahead." for r in rows))
+      "a first real quote request, and a final go-ahead." for r in rows))
 
 html = PO.approved_html(rows)
 check("the Approved section renders and does not name the owner", "Approved" in html and not O.GUARD_RE.search(html))
