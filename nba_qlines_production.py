@@ -1,0 +1,151 @@
+"""Publish the NBA 2nd-half over-100.5 control (nba_qlines, rule qlines_2H_over_blind) as a Production pair, from its own ledger.
+
+Olu asked for this lane to go to Production (Coordinator relay, 2026-11-30); it is NOT live until a typed yes in the Production Moves session
+sets GO_LIVE below. Until then pairs() is empty and the feed names no pair and no open lead, so merging this module changes nothing public and
+nothing the follower reads.
+
+The lane (docs/nba_qlines_2026-11-23.md): every game that night, buy YES on the Kalshi 2nd-half total at the 100.5 line, or the nearest rung 1 to 3
+points higher, from the ask read 15 to 40 minutes before the tip, a spread of 5 cents or less, held to settlement. It is a CONTROL: it has no team
+filter. That breaks the no-blind-selection rule on purpose, on Olu's choice, and the page says so once.
+
+Shape: the Econ Daily / NBA value adapter. A read-only adapter turns the lane's frozen ledger rows into Sandbox-style quotes, builds a feed with
+production.build_feed and writes data/nba_qlines_production_leads.json. It never writes the qlines ledger, and the Sandbox record on the NBA page
+is untouched. Each lead names the exact Kalshi contract (KXNBA2HTOTAL-...), the YES, and the rung line: bet {kind nba_2h, n: rung}.
+
+The Production record starts fresh at GO_LIVE: rows entered before it are history on the lane (settled rows only, never an actionable lead).
+
+To go live: set GO_LIVE to the go-live minute (ISO, UTC), after the follower reads the nba_2h kind and its switch.
+"""
+import datetime as dt
+import os
+
+import daily_track as D
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+PATH = os.path.join(ROOT, "data", "nba_qlines_production_leads.json")
+LEDGER = os.path.join(ROOT, "data", "nba_qlines_ledger.json")
+LANE = "qlines_2H_over_blind"
+SPORT = "nba_2h"
+PAIR = f"{LANE}|{SPORT}"
+# One place to rename the lane or change what it is called: LANE (the ledger rule id), NAME (the display name) and NOTE (what the page says it is).
+# Olu's final decision (2026-11-30): the control, every game. NAME stays distinct from the Sandbox 90% rule "2H over 100.5/101.5 · Nov 23 rules".
+NAME = "NBA 2H over 100.5 · every game · Nov 23 rules"
+REGISTERED = "2026-11-23"
+GO_LIVE = None                         # the one constant: the go-live minute, e.g. "2026-11-30T20:00:00+00:00"
+HEALTHY_HOURS = 3
+PAIRS = {LANE: NAME}
+NOTE = "Every game with a spread of 5c or less; no team filter"
+
+
+def live(now=None):
+    """True once GO_LIVE is set and has passed."""
+    t = D.instant(GO_LIVE) if GO_LIVE else None
+    return t is not None and (now or dt.datetime.now(dt.timezone.utc)) >= t
+
+
+def pairs(now=None):
+    """The Production listing: the pair from GO_LIVE, nothing before it."""
+    if not GO_LIVE:
+        return {}
+    return {PAIR: dict(stage="production", ready_at=GO_LIVE, promoted_at=GO_LIVE, by_hand=str(GO_LIVE)[:10])}
+
+
+def names(now=None):
+    return [NAME] if pairs(now) else []
+
+
+def _pnl(r, price):
+    """Profit on a stake of 100 after fees: the ledger's own return on cost, else profit over the price paid."""
+    ret = D.number(r.get("ret"))
+    if ret is None:
+        ret = float(r.get("profit") or 0) / price
+    return round(ret * 100, 2)
+
+
+def _quote(r):
+    start, logged, price = D.instant(r.get("start")), D.instant(r.get("entered")), D.number(r.get("price"))
+    rung = D.number(r.get("rung"))
+    if (not start or not logged or price is None or not 0 < price < 1 or rung is None
+            or not str(r.get("ticker") or "").startswith("KXNBA2HTOTAL-") or r.get("side") != "yes"):
+        return None
+    status = {"open": "open", "won": "won", "lost": "lost", "no_result": "settled"}.get(r.get("status"))
+    if status is None:
+        return None
+    return dict(
+        id=r.get("id") or f"{LANE}:{r['ticker']}", source=LANE, sport=SPORT, venue="kalshi_binary",
+        market_id=r["ticker"], event=r.get("game_id"), label=str(r.get("game") or r["ticker"]),
+        side_a=f"2nd half over {rung:g} points", side_b="No", kalshi_title=f"2nd half over {rung:g} points",
+        line=float(rung), date=start.date().isoformat(), start=start.isoformat(), logged=logged.isoformat(),
+        price=price, price_a=price, price_b=None, price_draw=None, pick="a", bet=True, stake=100.0, status=status,
+        pnl=_pnl(r, price) if status != "open" else 0.0,
+        result=("price" if status == "settled" else "a" if status == "won" else "b") if status != "open" else None,
+        settle_px=r.get("payout"), settled=r.get("settled"), prob_a=None, edge=None,
+        untraded=False, start_source="espn", url="")
+
+
+def quotes(state, now=None):
+    """The lane's rows as Sandbox-style quotes, from GO_LIVE on only (the Production record starts fresh). Read-only."""
+    cut = D.instant(GO_LIVE) if GO_LIVE else None
+    if cut is None:
+        return []
+    out = []
+    for r in ((state.get("rules") or {}).get(LANE) or {}).get("picks") or []:
+        q = _quote(r)
+        if q and D.instant(q["logged"]) >= cut:
+            out.append(q)
+    return out
+
+
+def _healthy(state, now):
+    stamp = D.instant(state.get("last_live_read") or state.get("last_run"))
+    return stamp is not None and not state.get("error") and dt.timedelta(0) <= now - stamp <= dt.timedelta(hours=HEALTHY_HOURS)
+
+
+def feed(state, now=None, previous=None, heartbeat=False):
+    """The feed; `heartbeat` stamps it with the clock (see soccer_rules_production.feed for why that is safe)."""
+    import production as P
+    now = now or dt.datetime.now(dt.timezone.utc)
+    rows = quotes(state, now)
+    healthy = _healthy(state, now)
+    if not healthy:                       # a stale or failed read keeps settled history but publishes no actionable entry
+        rows = [r for r in rows if r["status"] != "open"]
+    built = now if heartbeat else (D.instant(state.get("last_run")) or now)
+    blob = P.build_feed({"quotes": rows}, {"pairs": pairs(now)}, now=built, previous=previous)
+    blob["collector_healthy"] = healthy
+    blob["collector_error"] = state.get("error")
+    return blob
+
+
+def page_inputs(d, st, blob, state, now=None):
+    """Augment page inputs in memory; the original ledger, stage and feed objects are untouched. Nothing to add before GO_LIVE."""
+    if not pairs(now):
+        return d, st, blob
+    current = feed(state, now=now)
+    return (dict(d, quotes=list(d.get("quotes") or []) + quotes(state, now)),
+            dict(st, pairs={**(st.get("pairs") or {}), **pairs(now)}),
+            dict(blob, leads={**(blob.get("leads") or {}), **current["leads"]},
+                 pairs={**(blob.get("pairs") or {}), **current["pairs"]}))
+
+
+def load():
+    import json
+    try:
+        with open(LEDGER) as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {}
+
+
+def main(argv=None):
+    import sys
+    import production as P
+    beat = "--heartbeat" in (sys.argv[1:] if argv is None else argv)
+    if beat and (P.feed_age_min(PATH) or 1e9) < P.HEARTBEAT_SKIP_MIN:
+        return 0
+    previous = P.load_feed(PATH)
+    P.save_feed(feed(load(), previous=previous, heartbeat=beat), PATH)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

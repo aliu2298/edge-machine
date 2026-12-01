@@ -41,7 +41,8 @@ check("the jump pills: Rules, Club 90, Observation, Retired, Method",
       re.findall(r'href="#([^"]+)"', re.findall(r'<nav class="toc".*?</nav>', page, re.S)[0]), ["rules", "qlines", "observation", "retired", "method"])
 check("five tiles: open bets, active lanes, since-Production record and ROI, live record",
       [re.sub(r"<[^>]+>", "", t) for t in re.findall(r'<div class="tile"><b[^>]*>.*?</b><span>(.*?)</span>', main)][:5],
-      ["open bets · live", "active lanes", "since Production · entries", "ROI after fees · since Production",
+      # since 2026-11-29 no win margin lane is live: the Production tiles say they are the retired lanes' history
+      ["open bets · live", "active lanes", "since Production · win margin Nov 2–28 (retired) · entries", "ROI after fees · since Production · win margin Nov 2–28 (retired)",
        [x for x in re.findall(r'<div class="tile"><b[^>]*>.*?</b><span>(.*?)</span>', main)][4]])
 check("a stage filter (no scope chips)", ('data-filter="stage"' in main, 'data-filter="scope"' in main), (True, False))
 
@@ -65,9 +66,9 @@ check("the four paper comparison rows (version 3 YES, 75% NO bid, version 5 YES 
       ([("nba_wm_nofade_75", "sandbox"), ("nba_wm_nofade_v5", "sandbox"), ("nba_wm_yes_v3", "sandbox"), ("nba_wm_yes_v5", "sandbox")], True, False))
 check("columns (2026-11-28): lane, market, stage, record, ROI after fees, v control, settled n / read point, verdict (the first reads 'Rule' with no Production row)",
       [re.sub(r"<[^>]+>", "", c) for c in re.findall(r'<span class="sp-cell[^"]*">(.*?)</span>', r[r.find("sp-head-line"):r.find("</div>", r.find("sp-head-line"))])],
-      ["Rule", "Market", "Stage", "Record", "ROI after fees", "v control", "Settled · read", "Verdict"])
-check("the Rules section groups every lane: the Sandbox rules being read (10+), too early (under 10); Club 90's 48 lanes are rows of the same table as the two win margin lanes",
-      ("Sandbox rules being read" in r_prod, "Too early to read" in r_prod, len(re.findall(r'data-sport="nba_qlines"', r_prod)), "No NBA rule is in Production." in r_prod), (True, True, 48, True))
+      ["Rule", "Market", "Stage", "Record", "ROI after fees", "Control", "Settled · read", "Verdict"])
+check("the Rules section groups every lane: the Sandbox rules being read (10+), too early (under 10); Club 90's 36 rules (2026-11-29: each with its control inside it, no control row) are rows of the same table as the two win margin lanes",
+      ("Sandbox rules being read" in r_prod, "Too early to read" in r_prod, len(re.findall(r'data-sport="nba_qlines"', r_prod)), "No NBA rule is in Production." in r_prod), (True, True, 36, True))
 v3 = V3.load()
 _v4p = V4P.load()
 cur = _v4p if _v4p.get("since") else v3     # the record the page headlines: version 4 once it has a first night, else version 3

@@ -405,6 +405,11 @@
    "entries": "entered",
    "pool": "entered"
   },
+  "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26NOV30-3.4800\", \"no\"]]": {
+   "at": "2026-11-30T17:14:44.423151+00:00",
+   "entries": "entered",
+   "pool": "entered"
+  },
   "[\"contract\", \"o35_cheap_no\", [\"KXBUNDESLIGATOTAL-26NOV06HSVBMG-4\", \"no\"]]": {
    "at": "2026-11-07T01:17:11.141120+00:00",
    "pool": "entered"
@@ -572,6 +577,11 @@
    "at": "2026-11-06T01:42:42.028853+00:00",
    "pool": "entered"
   },
+  "[\"daily\", \"econ_nc_yes\", [\"KXAAAGASD-26DEC01-3.4850\", \"yes\"]]": {
+   "at": "2026-12-01T04:06:10.670783+00:00",
+   "entries": "entered",
+   "pool": "entered"
+  },
   "[\"daily\", \"econ_nc_yes\", [\"KXAAAGASD-26NOV16-3.8100\", \"yes\"]]": {
    "at": "2026-11-16T04:05:07.079764+00:00",
    "entries": "entered",
@@ -595,6 +605,10 @@
   "[\"daily\", \"econ_nc_yes\", [\"KXAAAGASD-26NOV30-3.5050\", \"yes\"]]": {
    "at": "2026-11-30T04:04:45.383697+00:00",
    "entries": "entered",
+   "pool": "entered"
+  },
+  "[\"daily\", \"econ_nc_yes\", [\"KXDIESELD-26DEC01-T5.610\", \"yes\"]]": {
+   "at": "2026-12-01T04:06:10.670783+00:00",
    "pool": "entered"
   },
   "[\"daily\", \"econ_nc_yes\", [\"KXDIESELD-26NOV07-T6.205\", \"yes\"]]": {
@@ -691,6 +705,10 @@
   },
   "[\"finance_nc\", \"finance_nc\", [\"KXINXU-26NOV25H1600-T7184.9999\", \"no\"]]": {
    "at": "2026-11-25T17:37:54.368468+00:00",
+   "pool": "entered"
+  },
+  "[\"finance_nc\", \"finance_nc\", [\"KXINXU-26NOV30H1600-T7374.9999\", \"no\"]]": {
+   "at": "2026-11-30T17:37:17.988858+00:00",
    "pool": "entered"
   },
   "[\"nfl_tt_ledger.json\", \"nfl_tt_over_3545\", [\"nfl_tt_over_3545:KXNFLTEAMTOTAL-26NOV05JACBAL:BAL\", \"yes\"]]": {
@@ -1419,6 +1437,11 @@
    "entries": "entered",
    "pool": "entered"
   },
+  "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXBTCD-26NOV3017-T58749.99\", \"b\"]]": {
+   "at": "2026-11-30T18:34:30.174227+00:00",
+   "entries": "entered",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-26NOV0517-T2259.99\", \"b\"]]": {
    "at": "2026-11-05T19:09:22.391845+00:00",
    "pool": "entered"
@@ -1458,6 +1481,11 @@
   },
   "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-26NOV2517-T1689.99\", \"b\"]]": {
    "at": "2026-11-25T18:35:14.898508+00:00",
+   "entries": "entered",
+   "pool": "entered"
+  },
+  "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-26NOV3017-T1639.99\", \"b\"]]": {
+   "at": "2026-11-30T18:34:30.174227+00:00",
    "entries": "entered",
    "pool": "entered"
   },
@@ -1534,6 +1562,10 @@
   },
   "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXSOLD-26NOV2917-T72.9999\", \"b\"]]": {
    "at": "2026-11-29T18:49:22.207114+00:00",
+   "pool": "entered"
+  },
+  "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXSOLD-26NOV3017-T70.9999\", \"b\"]]": {
+   "at": "2026-11-30T18:49:19.315102+00:00",
    "pool": "entered"
   },
   "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXXRPD-26NOV0517-T1.2399\", \"b\"]]": {
@@ -1769,6 +1801,10 @@
    "at": "2026-11-29T15:05:30.977040+00:00",
    "pool": "entered"
   },
+  "[\"sandbox\", \"ftts_no_70_80\", [\"ftts_no_70_80:KXSERIEAFTTS-26NOV30CAGACM-CAG\", \"b\"]]": {
+   "at": "2026-11-30T17:22:07.263203+00:00",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"ftts_no_70_80\", [\"ftts_no_70_80:KXUCLFTTS-26NOV24ARSBVB-BVB\", \"b\"]]": {
    "at": "2026-11-24T15:05:08.681513+00:00",
    "pool": "entered"
@@ -1820,6 +1856,10 @@
   },
   "[\"sandbox\", \"ftts_no_70_80\", [\"ftts_no_70_80:KXUELFTTS-26NOV26VIKBEN-VIK\", \"b\"]]": {
    "at": "2026-11-26T15:04:03.419626+00:00",
+   "pool": "entered"
+  },
+  "[\"sandbox\", \"liga_btts_even\", [\"liga_btts_even:KXLALIGABTTS-26DEC04ALAESP-BTTS\", \"a\"]]": {
+   "at": "2026-11-30T20:05:37.730171+00:00",
    "pool": "entered"
   },
   "[\"sandbox\", \"liga_btts_even\", [\"liga_btts_even:KXLALIGABTTS-26NOV07OSAATH-BTTS\", \"a\"]]": {
@@ -2026,6 +2066,10 @@
    "at": "2026-11-29T04:27:32.494538+00:00",
    "pool": "entered"
   },
+  "[\"sandbox\", \"team2_ranked\", [\"team2_ranked:KXLALIGATEAMTOTAL-26NOV30ESPGET-ESP2\", \"a\"]]": {
+   "at": "2026-11-30T10:06:07.595156+00:00",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"team2_ranked\", [\"team2_ranked:KXLIGUE1TEAMTOTAL-26NOV08HACFCL-FCL2\", \"a\"]]": {
    "at": "2026-11-08T15:36:09.421486+00:00",
    "pool": "entered"
@@ -2049,6 +2093,11 @@
   },
   "[\"sandbox\", \"team2_ranked\", [\"team2_ranked:KXSERIEATEAMTOTAL-26NOV22BFCUDI-BFC2\", \"a\"]]": {
    "at": "2026-11-22T13:34:14.779944+00:00",
+   "pool": "entered"
+  },
+  "[\"sandbox\", \"team2_ranked\", [\"team2_ranked:KXSERIEATEAMTOTAL-26NOV30CAGACM-ACM2\", \"a\"]]": {
+   "at": "2026-11-30T05:34:43.506742+00:00",
+   "entries": "entered",
    "pool": "entered"
   },
   "[\"sandbox\", \"team2_ranked\", [\"team2_ranked:KXUECLTEAMTOTAL-26NOV05LINHAJ-HAJ2\", \"a\"]]": {
@@ -2131,6 +2180,10 @@
    "at": "2026-11-15T06:05:43.084299+00:00",
    "pool": "entered"
   },
+  "[\"sandbox\", \"u35_low_scoring\", [\"u35_low_scoring:KXKNVBCUPTOTAL-26DEC01WILEXC-4\", \"b\"]]": {
+   "at": "2026-11-30T19:12:13.556479+00:00",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"u35_low_scoring\", [\"u35_low_scoring:KXTACAPORTTOTAL-26NOV21VITBRA-4\", \"b\"]]": {
    "at": "2026-11-20T21:12:43.673353+00:00",
    "pool": "entered"
@@ -2205,6 +2258,10 @@
   },
   "[\"soccer_rules_ledger.json\", \"A3\", [\"A3:KXLALIGATOTAL-26NOV29VCFOSA\", \"no\"]]": {
    "at": "2026-11-29T11:44:04.897961+00:00",
+   "pool": "entered"
+  },
+  "[\"soccer_rules_ledger.json\", \"A3\", [\"A3:KXLALIGATOTAL-26NOV30ESPGET\", \"no\"]]": {
+   "at": "2026-11-30T18:49:19.315102+00:00",
    "pool": "entered"
   },
   "[\"soccer_rules_ledger.json\", \"A5\", [\"A5:KXUEFANLTOTAL-26NOV12ALBFIN\", \"no\"]]": {
@@ -8025,9 +8082,9 @@
    ],
    "pid": "[\"daily\", \"econ_nc_yes\", [\"KXAAAGASD-26NOV30-3.5050\", \"yes\"]]",
    "price": 0.96,
-   "profit": null,
+   "profit": 0.0388,
    "scope": null,
-   "settled": null,
+   "settled": "2026-11-30T17:01:07.782701+00:00",
    "side": "yes",
    "snapshot": {
     "as_of": "2026-11-30T03:45:56.346908+00:00",
@@ -8096,12 +8153,447 @@
    },
    "sport": "Commodities",
    "src": "daily",
+   "status": "won"
+  },
+  {
+   "contract": "KXSERIEATEAMTOTAL-26NOV30CAGACM-ACM2",
+   "entered_at": "2026-11-30T05:34:43.506742+00:00",
+   "entities": [
+    "AC Milan"
+   ],
+   "id": "superpack:[\"sandbox\", \"team2_ranked\", [\"team2_ranked:KXSERIEATEAMTOTAL-26NOV30CAGACM-ACM2\", \"a\"]]",
+   "lane": "team2_ranked",
+   "logged": "2026-11-30T05:34:18+00:00",
+   "matched": [
+    "AC Milan"
+   ],
+   "pid": "[\"sandbox\", \"team2_ranked\", [\"team2_ranked:KXSERIEATEAMTOTAL-26NOV30CAGACM-ACM2\", \"a\"]]",
+   "price": 0.51,
+   "profit": -1.0,
+   "scope": "soccer_team2",
+   "settled": "2026-11-30T22:04:41+00:00",
+   "side": "a",
+   "snapshot": {
+    "as_of": "2026-11-30T05:34:18+00:00",
+    "names": [
+     {
+      "bets": 56,
+      "name": "AAA gas",
+      "profit": 7.3596,
+      "sport": "Commodities"
+     },
+     {
+      "bets": 5,
+      "name": "AS Roma",
+      "profit": 5.8257,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "AC Milan",
+      "profit": 5.4689,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Hull City",
+      "profit": 4.8685,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 5,
+      "name": "AEK Athens",
+      "profit": 4.4399,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 5,
+      "name": "Columbus Crew",
+      "profit": 4.221,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 12,
+      "name": "Ethereum",
+      "profit": 4.0317,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 8,
+      "name": "Como",
+      "profit": 3.8027,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 39,
+      "name": "Bitcoin",
+      "profit": 3.6599,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 6,
+      "name": "Charlotte FC",
+      "profit": 3.5293,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "lost"
+  },
+  {
+   "contract": "KXAAAGASW-26NOV30-3.4800",
+   "entered_at": "2026-11-30T17:14:44.423151+00:00",
+   "entities": [
+    "AAA gas"
+   ],
+   "id": "superpack:[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26NOV30-3.4800\", \"no\"]]",
+   "lane": "gas_week_cheap_no_ledger.json",
+   "logged": "2026-11-23T14:48:00+00:00",
+   "matched": [
+    "AAA gas"
+   ],
+   "pid": "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26NOV30-3.4800\", \"no\"]]",
+   "price": null,
+   "profit": 1.3475,
+   "scope": null,
+   "settled": "2026-11-30T17:14:44.423151+00:00",
+   "side": "no",
+   "snapshot": {
+    "as_of": "2026-11-23T14:48:00+00:00",
+    "names": [
+     {
+      "bets": 49,
+      "name": "AAA gas",
+      "profit": 6.2103,
+      "sport": "Commodities"
+     },
+     {
+      "bets": 6,
+      "name": "AC Milan",
+      "profit": 5.4689,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Hull City",
+      "profit": 4.8685,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 33,
+      "name": "Bitcoin",
+      "profit": 4.5475,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 5,
+      "name": "Charlotte FC",
+      "profit": 4.5293,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 5,
+      "name": "Columbus Crew",
+      "profit": 4.221,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Napoli",
+      "profit": 3.7771,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 10,
+      "name": "Ethereum",
+      "profit": 3.3289,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 5,
+      "name": "AFC Bournemouth",
+      "profit": 3.1006,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Arsenal",
+      "profit": 2.6928,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Commodities",
+   "src": "contract",
+   "status": "won"
+  },
+  {
+   "contract": "KXBTCD-26NOV3017-T58749.99",
+   "entered_at": "2026-11-30T18:34:30.174227+00:00",
+   "entities": [
+    "Bitcoin"
+   ],
+   "id": "superpack:[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXBTCD-26NOV3017-T58749.99\", \"b\"]]",
+   "lane": "crypto_fav_band_below",
+   "logged": "2026-11-30T18:33:27+00:00",
+   "matched": [
+    "Bitcoin"
+   ],
+   "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXBTCD-26NOV3017-T58749.99\", \"b\"]]",
+   "price": 0.75,
+   "profit": -1.0,
+   "scope": "crypto_fav",
+   "settled": "2026-12-01T00:14:16+00:00",
+   "side": "b",
+   "snapshot": {
+    "as_of": "2026-11-30T18:33:27+00:00",
+    "names": [
+     {
+      "bets": 58,
+      "name": "AAA gas",
+      "profit": 8.7459,
+      "sport": "Commodities"
+     },
+     {
+      "bets": 5,
+      "name": "AS Roma",
+      "profit": 5.8257,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "AC Milan",
+      "profit": 5.4689,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Hull City",
+      "profit": 4.8685,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 5,
+      "name": "AEK Athens",
+      "profit": 4.4399,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 5,
+      "name": "Columbus Crew",
+      "profit": 4.221,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 12,
+      "name": "Ethereum",
+      "profit": 4.0317,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 8,
+      "name": "Como",
+      "profit": 3.8027,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 39,
+      "name": "Bitcoin",
+      "profit": 3.6599,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 6,
+      "name": "Charlotte FC",
+      "profit": 3.5293,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Crypto",
+   "src": "sandbox",
+   "status": "lost"
+  },
+  {
+   "contract": "KXETHD-26NOV3017-T1639.99",
+   "entered_at": "2026-11-30T18:34:30.174227+00:00",
+   "entities": [
+    "Ethereum"
+   ],
+   "id": "superpack:[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-26NOV3017-T1639.99\", \"b\"]]",
+   "lane": "crypto_fav_band_below",
+   "logged": "2026-11-30T18:33:27+00:00",
+   "matched": [
+    "Ethereum"
+   ],
+   "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-26NOV3017-T1639.99\", \"b\"]]",
+   "price": 0.72,
+   "profit": -1.0,
+   "scope": "crypto_fav",
+   "settled": "2026-12-01T00:14:16+00:00",
+   "side": "b",
+   "snapshot": {
+    "as_of": "2026-11-30T18:33:27+00:00",
+    "names": [
+     {
+      "bets": 58,
+      "name": "AAA gas",
+      "profit": 8.7459,
+      "sport": "Commodities"
+     },
+     {
+      "bets": 5,
+      "name": "AS Roma",
+      "profit": 5.8257,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "AC Milan",
+      "profit": 5.4689,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Hull City",
+      "profit": 4.8685,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 5,
+      "name": "AEK Athens",
+      "profit": 4.4399,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 5,
+      "name": "Columbus Crew",
+      "profit": 4.221,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 12,
+      "name": "Ethereum",
+      "profit": 4.0317,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 8,
+      "name": "Como",
+      "profit": 3.8027,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 39,
+      "name": "Bitcoin",
+      "profit": 3.6599,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 6,
+      "name": "Charlotte FC",
+      "profit": 3.5293,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Crypto",
+   "src": "sandbox",
+   "status": "lost"
+  },
+  {
+   "contract": "KXAAAGASD-26DEC01-3.4850",
+   "entered_at": "2026-12-01T04:06:10.670783+00:00",
+   "entities": [
+    "AAA gas"
+   ],
+   "id": "superpack:[\"daily\", \"econ_nc_yes\", [\"KXAAAGASD-26DEC01-3.4850\", \"yes\"]]",
+   "lane": "econ_nc_yes",
+   "logged": "2026-12-01T03:46:03.431317+00:00",
+   "matched": [
+    "AAA gas"
+   ],
+   "pid": "[\"daily\", \"econ_nc_yes\", [\"KXAAAGASD-26DEC01-3.4850\", \"yes\"]]",
+   "price": 0.98,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": {
+    "as_of": "2026-12-01T03:46:03.431317+00:00",
+    "names": [
+     {
+      "bets": 58,
+      "name": "AAA gas",
+      "profit": 8.7459,
+      "sport": "Commodities"
+     },
+     {
+      "bets": 5,
+      "name": "AS Roma",
+      "profit": 5.8257,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Hull City",
+      "profit": 4.8685,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "AC Milan",
+      "profit": 4.4689,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 5,
+      "name": "AEK Athens",
+      "profit": 4.4399,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 5,
+      "name": "Columbus Crew",
+      "profit": 4.221,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Como",
+      "profit": 3.8027,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Charlotte FC",
+      "profit": 3.5293,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Lazio",
+      "profit": 3.4616,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 13,
+      "name": "Ethereum",
+      "profit": 3.0317,
+      "sport": "Crypto"
+     }
+    ]
+   },
+   "sport": "Commodities",
+   "src": "daily",
    "status": "open"
   }
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-11-30T04:12:36.270312+00:00",
+ "last_run": "2026-12-01T04:14:13.986141+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -19378,14 +19870,14 @@
    ],
    "pid": "[\"culture\", \"rt_model\", [\"KXRT-FUR-82\", \"yes\"]]",
    "price": 0.37,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-11-30T17:25:34.909370+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Culture",
    "src": "culture",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXLALIGAFTTS-26NOV20ATHESP-ESP",
@@ -21239,14 +21731,14 @@
    ],
    "pid": "[\"culture\", \"rt_model\", [\"KXRT-FOC-30\", \"no\"]]",
    "price": 0.4,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-11-30T17:25:34.909370+00:00",
    "side": "no",
    "snapshot": null,
    "sport": "Culture",
    "src": "culture",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXRTTV-BLA-65",
@@ -21857,14 +22349,14 @@
    ],
    "pid": "[\"culture\", \"rt_model\", [\"KXRT-HEX-70\", \"yes\"]]",
    "price": 0.18,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-11-30T17:25:34.909370+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Culture",
    "src": "culture",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXMLSGAME-26NOV28PORDAL-POR",
@@ -22684,14 +23176,14 @@
    ],
    "pid": "[\"sandbox\", \"liga_btts_even\", [\"liga_btts_even:KXLALIGABTTS-26NOV30ESPGET-BTTS\", \"a\"]]",
    "price": 0.47,
-   "profit": null,
+   "profit": -1.0,
    "scope": "soccer_btts",
-   "settled": null,
+   "settled": "2026-11-30T22:04:28+00:00",
    "side": "a",
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXAAAGASD-26NOV27-3.5450",
@@ -24139,14 +24631,14 @@
    ],
    "pid": "[\"daily\", \"econ_nc_yes\", [\"KXAAAGASD-26NOV30-3.5050\", \"yes\"]]",
    "price": 0.96,
-   "profit": null,
+   "profit": 0.0388,
    "scope": null,
-   "settled": null,
+   "settled": "2026-11-30T17:01:07.782701+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Commodities",
    "src": "daily",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXDIESELD-26NOV30-T5.630",
@@ -24162,6 +24654,311 @@
    ],
    "pid": "[\"daily\", \"econ_nc_yes\", [\"KXDIESELD-26NOV30-T5.630\", \"yes\"]]",
    "price": 0.96,
+   "profit": 0.0388,
+   "scope": null,
+   "settled": "2026-11-30T17:01:07.782701+00:00",
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Commodities",
+   "src": "daily",
+   "status": "won"
+  },
+  {
+   "contract": "KXSERIEATEAMTOTAL-26NOV30CAGACM-ACM2",
+   "entered_at": "2026-11-30T05:34:43.506742+00:00",
+   "entities": [
+    "AC Milan"
+   ],
+   "id": "superpack:[\"sandbox\", \"team2_ranked\", [\"team2_ranked:KXSERIEATEAMTOTAL-26NOV30CAGACM-ACM2\", \"a\"]]",
+   "lane": "team2_ranked",
+   "logged": "2026-11-30T05:34:18+00:00",
+   "matched": [
+    "AC Milan"
+   ],
+   "pid": "[\"sandbox\", \"team2_ranked\", [\"team2_ranked:KXSERIEATEAMTOTAL-26NOV30CAGACM-ACM2\", \"a\"]]",
+   "price": 0.51,
+   "profit": -1.0,
+   "scope": "soccer_team2",
+   "settled": "2026-11-30T22:04:41+00:00",
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "lost"
+  },
+  {
+   "contract": "KXLALIGATEAMTOTAL-26NOV30ESPGET-ESP2",
+   "entered_at": "2026-11-30T10:06:07.595156+00:00",
+   "entities": [
+    "Espanyol"
+   ],
+   "id": "superpack:[\"sandbox\", \"team2_ranked\", [\"team2_ranked:KXLALIGATEAMTOTAL-26NOV30ESPGET-ESP2\", \"a\"]]",
+   "lane": "team2_ranked",
+   "logged": "2026-11-30T10:04:56+00:00",
+   "matched": [
+    "Espanyol"
+   ],
+   "pid": "[\"sandbox\", \"team2_ranked\", [\"team2_ranked:KXLALIGATEAMTOTAL-26NOV30ESPGET-ESP2\", \"a\"]]",
+   "price": 0.39,
+   "profit": -1.0,
+   "scope": "soccer_team2",
+   "settled": "2026-11-30T22:04:44+00:00",
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "lost"
+  },
+  {
+   "contract": "KXAAAGASW-26NOV30-3.4800",
+   "entered_at": "2026-11-30T17:14:44.423151+00:00",
+   "entities": [
+    "AAA gas"
+   ],
+   "id": "superpack:[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26NOV30-3.4800\", \"no\"]]",
+   "lane": "gas_week_cheap_no_ledger.json",
+   "logged": "2026-11-23T14:48:00+00:00",
+   "matched": [
+    "AAA gas"
+   ],
+   "pid": "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26NOV30-3.4800\", \"no\"]]",
+   "price": null,
+   "profit": 1.3475,
+   "scope": null,
+   "settled": "2026-11-30T17:14:44.423151+00:00",
+   "side": "no",
+   "snapshot": null,
+   "sport": "Commodities",
+   "src": "contract",
+   "status": "won"
+  },
+  {
+   "contract": "KXSERIEAFTTS-26NOV30CAGACM-CAG",
+   "entered_at": "2026-11-30T17:22:07.263203+00:00",
+   "entities": [
+    "Cagliari"
+   ],
+   "id": "superpack:[\"sandbox\", \"ftts_no_70_80\", [\"ftts_no_70_80:KXSERIEAFTTS-26NOV30CAGACM-CAG\", \"b\"]]",
+   "lane": "ftts_no_70_80",
+   "logged": "2026-11-30T17:21:17+00:00",
+   "matched": [
+    "Cagliari"
+   ],
+   "pid": "[\"sandbox\", \"ftts_no_70_80\", [\"ftts_no_70_80:KXSERIEAFTTS-26NOV30CAGACM-CAG\", \"b\"]]",
+   "price": 0.7,
+   "profit": 0.4286,
+   "scope": "soccer_ftts",
+   "settled": "2026-11-30T22:05:16+00:00",
+   "side": "b",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "won"
+  },
+  {
+   "contract": "KXINXU-26NOV30H1600-T7374.9999",
+   "entered_at": "2026-11-30T17:37:17.988858+00:00",
+   "entities": [
+    "S&P 500"
+   ],
+   "id": "superpack:[\"finance_nc\", \"finance_nc\", [\"KXINXU-26NOV30H1600-T7374.9999\", \"no\"]]",
+   "lane": "finance_nc",
+   "logged": "2026-11-30T17:31:22.478780+00:00",
+   "matched": [
+    "S&P 500"
+   ],
+   "pid": "[\"finance_nc\", \"finance_nc\", [\"KXINXU-26NOV30H1600-T7374.9999\", \"no\"]]",
+   "price": 0.9,
+   "profit": 0.1034,
+   "scope": null,
+   "settled": "2026-12-01T01:31:16.501375+00:00",
+   "side": "no",
+   "snapshot": null,
+   "sport": "Finance",
+   "src": "finance_nc",
+   "status": "won"
+  },
+  {
+   "contract": "KXBTCD-26NOV3017-T58749.99",
+   "entered_at": "2026-11-30T18:34:30.174227+00:00",
+   "entities": [
+    "Bitcoin"
+   ],
+   "id": "superpack:[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXBTCD-26NOV3017-T58749.99\", \"b\"]]",
+   "lane": "crypto_fav_band_below",
+   "logged": "2026-11-30T18:33:27+00:00",
+   "matched": [
+    "Bitcoin"
+   ],
+   "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXBTCD-26NOV3017-T58749.99\", \"b\"]]",
+   "price": 0.75,
+   "profit": -1.0,
+   "scope": "crypto_fav",
+   "settled": "2026-12-01T00:14:16+00:00",
+   "side": "b",
+   "snapshot": null,
+   "sport": "Crypto",
+   "src": "sandbox",
+   "status": "lost"
+  },
+  {
+   "contract": "KXETHD-26NOV3017-T1639.99",
+   "entered_at": "2026-11-30T18:34:30.174227+00:00",
+   "entities": [
+    "Ethereum"
+   ],
+   "id": "superpack:[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-26NOV3017-T1639.99\", \"b\"]]",
+   "lane": "crypto_fav_band_below",
+   "logged": "2026-11-30T18:33:27+00:00",
+   "matched": [
+    "Ethereum"
+   ],
+   "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-26NOV3017-T1639.99\", \"b\"]]",
+   "price": 0.72,
+   "profit": -1.0,
+   "scope": "crypto_fav",
+   "settled": "2026-12-01T00:14:16+00:00",
+   "side": "b",
+   "snapshot": null,
+   "sport": "Crypto",
+   "src": "sandbox",
+   "status": "lost"
+  },
+  {
+   "contract": "KXLALIGATOTAL-26NOV30ESPGET-4",
+   "entered_at": "2026-11-30T18:49:19.315102+00:00",
+   "entities": [
+    "Espanyol",
+    "Getafe"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"A3\", [\"A3:KXLALIGATOTAL-26NOV30ESPGET\", \"no\"]]",
+   "lane": "A3",
+   "logged": "2026-11-30T18:32:13.624489+00:00",
+   "matched": [
+    "Espanyol",
+    "Getafe"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"A3\", [\"A3:KXLALIGATOTAL-26NOV30ESPGET\", \"no\"]]",
+   "price": 0.81,
+   "profit": 0.2184,
+   "scope": null,
+   "settled": "2026-11-30T22:02:07.028137+00:00",
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "won"
+  },
+  {
+   "contract": "KXSOLD-26NOV3017-T70.9999",
+   "entered_at": "2026-11-30T18:49:19.315102+00:00",
+   "entities": [
+    "Solana"
+   ],
+   "id": "superpack:[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXSOLD-26NOV3017-T70.9999\", \"b\"]]",
+   "lane": "crypto_fav_band_below",
+   "logged": "2026-11-30T18:48:20+00:00",
+   "matched": [
+    "Solana"
+   ],
+   "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXSOLD-26NOV3017-T70.9999\", \"b\"]]",
+   "price": 0.77,
+   "profit": -1.0,
+   "scope": "crypto_fav",
+   "settled": "2026-12-01T00:14:23+00:00",
+   "side": "b",
+   "snapshot": null,
+   "sport": "Crypto",
+   "src": "sandbox",
+   "status": "lost"
+  },
+  {
+   "contract": "KXKNVBCUPTOTAL-26DEC01WILEXC-4",
+   "entered_at": "2026-11-30T19:12:13.556479+00:00",
+   "entities": [
+    "Willem II",
+    "Excelsior"
+   ],
+   "id": "superpack:[\"sandbox\", \"u35_low_scoring\", [\"u35_low_scoring:KXKNVBCUPTOTAL-26DEC01WILEXC-4\", \"b\"]]",
+   "lane": "u35_low_scoring",
+   "logged": "2026-11-30T19:11:05+00:00",
+   "matched": [
+    "Excelsior",
+    "Willem II"
+   ],
+   "pid": "[\"sandbox\", \"u35_low_scoring\", [\"u35_low_scoring:KXKNVBCUPTOTAL-26DEC01WILEXC-4\", \"b\"]]",
+   "price": 0.67,
+   "profit": null,
+   "scope": "soccer_u35_cup",
+   "settled": null,
+   "side": "b",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXLALIGABTTS-26DEC04ALAESP-BTTS",
+   "entered_at": "2026-11-30T20:05:37.730171+00:00",
+   "entities": [
+    "Alav\u00e9s",
+    "Espanyol"
+   ],
+   "id": "superpack:[\"sandbox\", \"liga_btts_even\", [\"liga_btts_even:KXLALIGABTTS-26DEC04ALAESP-BTTS\", \"a\"]]",
+   "lane": "liga_btts_even",
+   "logged": "2026-11-30T20:04:21+00:00",
+   "matched": [
+    "Alav\u00e9s",
+    "Espanyol"
+   ],
+   "pid": "[\"sandbox\", \"liga_btts_even\", [\"liga_btts_even:KXLALIGABTTS-26DEC04ALAESP-BTTS\", \"a\"]]",
+   "price": 0.52,
+   "profit": null,
+   "scope": "soccer_btts",
+   "settled": null,
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXAAAGASD-26DEC01-3.4850",
+   "entered_at": "2026-12-01T04:06:10.670783+00:00",
+   "entities": [
+    "AAA gas"
+   ],
+   "id": "superpack:[\"daily\", \"econ_nc_yes\", [\"KXAAAGASD-26DEC01-3.4850\", \"yes\"]]",
+   "lane": "econ_nc_yes",
+   "logged": "2026-12-01T03:46:03.431317+00:00",
+   "matched": [
+    "AAA gas"
+   ],
+   "pid": "[\"daily\", \"econ_nc_yes\", [\"KXAAAGASD-26DEC01-3.4850\", \"yes\"]]",
+   "price": 0.98,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Commodities",
+   "src": "daily",
+   "status": "open"
+  },
+  {
+   "contract": "KXDIESELD-26DEC01-T5.610",
+   "entered_at": "2026-12-01T04:06:10.670783+00:00",
+   "entities": [
+    "Diesel"
+   ],
+   "id": "superpack:[\"daily\", \"econ_nc_yes\", [\"KXDIESELD-26DEC01-T5.610\", \"yes\"]]",
+   "lane": "econ_nc_yes",
+   "logged": "2026-12-01T03:46:03.431317+00:00",
+   "matched": [
+    "Diesel"
+   ],
+   "pid": "[\"daily\", \"econ_nc_yes\", [\"KXDIESELD-26DEC01-T5.610\", \"yes\"]]",
+   "price": 0.98,
    "profit": null,
    "scope": null,
    "settled": null,
@@ -24508,6 +25305,7 @@
   "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26NOV23-3.6250\", \"no\"]]": "2026-11-23T17:11:25.638901+00:00",
   "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26NOV23-3.6400\", \"no\"]]": "2026-11-23T17:11:25.638901+00:00",
   "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26NOV23-3.6600\", \"no\"]]": "2026-11-23T17:11:25.638901+00:00",
+  "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26NOV30-3.4800\", \"no\"]]": "2026-11-30T17:14:44.423151+00:00",
   "[\"contract\", \"nba_ml_dog_tp50\", [\"KXNBAGAME-26OCT25INDBKN-BKN\", \"yes\"]]": "2026-11-05T03:09:04.962721+00:00",
   "[\"contract\", \"nba_ml_dog_tp50\", [\"KXNBAGAME-26OCT25LACOKC-LAC\", \"yes\"]]": "2026-11-05T03:09:04.962721+00:00",
   "[\"contract\", \"nba_ml_dog_tp50\", [\"KXNBAGAME-26OCT25LALUTA-UTA\", \"yes\"]]": "2026-11-05T03:09:04.962721+00:00",

@@ -40,7 +40,7 @@ _NAV_HREFS = (
     'href="./daily_markets.html"',      # 2026-11-08: Crypto, Commodities, Econ and Finance Daily are one tab
     'href="./sandbox.html#method"',
 )
-_NAV_LABELS = ["Archives", "Production", "Trading", "NBA", "NFL", "NHL", "Soccer", "Tennis", "Cricket",
+_NAV_LABELS = ["Sandbox", "Production", "Trading", "NBA", "NFL", "NHL", "Soccer", "Tennis", "Cricket",
                "Daily Markets", "Culture", "Fights", "Combo", "Method"]
 _CURRENT = {
     "sandbox": 'href="./sandbox.html" aria-current="page"',

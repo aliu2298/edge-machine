@@ -290,7 +290,7 @@ def leaderboard(scores, d):
             kind = a["criteria"][2][3].split(" back the ")[-1]
             vb_cell = (f'<span class="{"mut" if thin else fmt.tone(gap, ".1f", 100)}">'
                        f'{pct(gap, digits=1, sign=True).replace("%", "pp")}</span>'
-                       f'<div class="sm mut">v back the {esc(kind)}</div>')
+                       f'<div class="sm mut">v back the {esc(kind)} (control): {pct(a["base_roi"], sign=True)}</div>')
         vp = vs_price(d, name)
         vp_cell = "—"
         if vp:
@@ -1755,6 +1755,21 @@ FAMILY_PAGE = {"nba": "nba.html", "nfl": "nfl.html", "nhl": "nhl.html", "soccer"
                "econ": "daily_markets.html", "finance": "daily_markets.html", "weather": "daily_markets.html"}
 
 
+def index_figure(r, blob):
+    """(display name, ROI after fees, settled n, "live" or "paper") for one lane's line in the index. A Production lane with live bets reads its LIVE record and carries the
+    date that record starts in its name; anything else reads its paper record (Sandbox: from the rule's start)."""
+    name = r["meta"]["label"].split(" (")[0]
+    a = r["a"]
+    if r.get("prod") and blob is not None:
+        import production_overview as PO
+        pair = r.get("pair") or f'{r["name"]}|{r["sport"]}'
+        lv = PO.lane_live(pair, blob)
+        if lv["n"]:
+            first = PO._span(PO.lane_rows(pair, blob))[0]
+            return f"{name} · from {PO._day(first)}", lv["roi"], lv["n"], "live"
+    return name, a.get("roi_fee"), a["n"], "paper"
+
+
 def sport_index(rows):
     """The Sandbox is an index (2026-11-28, Olu): one line a sport, its lanes, how many are in Production, the best and the worst readable record (10+ settled, after fees),
     and the link to the sport's own page. The full tables are below, folded."""
@@ -1764,13 +1779,19 @@ def sport_index(rows):
             fams.setdefault(family(r["sport"]), []).append(r)
     order = sorted(fams, key=lambda f: (-sum(r["prod"] for r in fams[f]), -len(fams[f]), f))
     pr = lambda x: f"{x * 100:+.1f}%".replace("-", "−")      # noqa: E731
+    try:
+        import production_live as PL
+        blob = PL.load()
+    except Exception:                                           # noqa: BLE001
+        blob = None
     body = ""
     for f in order:
         rs = fams[f]
-        read = [r for r in rs if r["a"]["n"] >= EARLY_N and r["a"].get("roi_fee") is not None]
-        best = max(read, key=lambda r: r["a"]["roi_fee"], default=None)
-        worst = min(read, key=lambda r: r["a"]["roi_fee"], default=None)
-        lab = lambda r: f'{esc(r["meta"]["label"].split(" (")[0])} {pr(r["a"]["roi_fee"])} on {r["a"]["n"]}'      # noqa: E731
+        fig = {id(r): index_figure(r, blob) for r in rs}
+        read = [r for r in rs if fig[id(r)][2] >= EARLY_N and fig[id(r)][1] is not None]
+        best = max(read, key=lambda r: fig[id(r)][1], default=None)
+        worst = min(read, key=lambda r: fig[id(r)][1], default=None)
+        lab = lambda r: (f'{esc(fig[id(r)][0])} {pr(fig[id(r)][1])} ' + (f'· live {fig[id(r)][2]}' if fig[id(r)][3] == "live" else f'on {fig[id(r)][2]}'))      # noqa: E731
         page = FAMILY_PAGE.get(f.lower())
         link = f'<a href="./{page}">{esc(f)} page</a>' if page else "—"
         body += (f'<tr><td><b>{esc(f)}</b></td><td class="num">{len(rs)}</td><td class="num">{sum(1 for r in rs if r["prod"])}</td>'
@@ -2283,12 +2304,13 @@ def _sandbox_html(d, st, now_dt, full=None):
 <p class="lede">Which rules and tipsters are making money, and which are failing. Every one is backed at real prices and settled on real results. Paper only.</p>
 {daily_health_card()}
 <div class="tiles">
-<div class="tile"><b>{in_prod}</b><span>in Production</span></div>
+{_prod_tile(in_prod)}
 <div class="tile"><b class="{'pos' if vc['proven'] + vc['working'] else ''}">{vc['proven'] + vc['working']}</b><span>working (30+ bets)</span></div>
 <div class="tile"><b>{vc['promising']}</b><span>promising (10+ bets)</span></div>
 <div class="tile"><b class="{'neg' if vc['noedge'] else ''}">{vc['noedge']}</b><span>no edge</span></div>
 <div class="tile"><b>{n_live:,}</b><span>bets running</span></div>
 </div>
+{_count_note()}
 {feed_health(d)}
 
 {sport_index(shown)}
@@ -2342,7 +2364,6 @@ def _sandbox_html(d, st, now_dt, full=None):
 wins beating the price by z ≥ {T.APPROVAL['z_min']:g}, ROI beating every blind rule on the same contests,
 still profitable without its biggest win, and profitable in both halves. Fixed 2026-09-12.</div>
 {approval_table(d, scores, full=full, extra=own_ledger_judged())}</details>
-<details class="ref"><summary>Blind baselines — what choosing nothing made</summary>{baseline_table(d)}</details>
 {"" if "pinnacle" in S.REMOVED_SOURCES else f'<details class="ref"><summary>Pinnacle v venue</summary>{pinnacle_table(d)}</details>'}
 <details class="ref"><summary>Feed coverage on the last run</summary>{coverage_table(cov)}
 <div class="note">A cell of the form k of n is quotes matched out of the board rows that lane examined: the right series, before its own band. 0 of 0 means nothing was offered. 0 of n means rows were offered and none qualified. A bare number is a count from a run that stored no denominator.</div></details>
@@ -2609,6 +2630,24 @@ with its lean, <i>Promising</i> or <i>Behind</i>; under {MT.EARLY_N} a rule is o
     )
 
 
+def _count_note():
+    """What counts as in Production, one closed fold under the tiles (the same words as Home)."""
+    import production
+    return (f'<details class="fold"><summary class="sm">What counts as in Production</summary>'
+            f'<p class="sm mut">{esc(production.COUNT_NOTE)}</p></details>')
+
+
+# Set by main() around the Sandbox render only (it builds Production first); a Sandbox built any other way shows its own count.
+PROD_COUNT = {}
+
+
+def _prod_tile(fallback):
+    """The 'in Production' tile: the Production page's own count (production.count_tile), the same number on Home and Production."""
+    import production
+    value, sub = production.count_tile(fallback, PROD_COUNT)
+    return (f'<div class="tile"><b>{value}</b><span>in Production{(" · " + esc(sub)) if sub else ""}</span></div>')
+
+
 def not_found_page(now=None):
     """public_site/404.html — GitHub Pages serves it for any missing path.
 
@@ -2617,10 +2656,15 @@ def not_found_page(now=None):
     """
     now_dt = _as_now(now)
     root = site_chrome.SITE_URL
-    links = "".join(
-        f'<li><a href="{esc(root + file)}">{esc(label)}</a></li>'
-        for key, label, _href in site_chrome.PAGES
-        for file in (site_chrome.PAGE_FILES.get(key),) if file)
+    # The live nav, in its order (2026-11-29): what the header shows, Method included, then the archived tabs, whose pages are still
+    # built, each marked archived. Generated, so a tab closed or added changes this list on the next build.
+    live = site_chrome.shown_pages("index")
+    links = "".join(f'<li><a href="{esc(root + href[2:])}">{esc(label)}</a></li>' for _key, label, href in live)
+    shown = {k for k, _l, _h in live}
+    gone = [(k, l) for k, l, _h in site_chrome.PAGES if k not in shown and site_chrome.PAGE_FILES.get(k)]
+    if gone:
+        links += ('<li>Archived: ' + ", ".join(f'<a href="{esc(root + site_chrome.PAGE_FILES[k])}">{esc(l)}</a>' for k, l in gone)
+                  + '</li>')
     body = f"""<h1>Page not found</h1>
 <p class="lede">Nothing is published at this address. The pages are rebuilt by GitHub Actions, so a link that worked once may have moved.</p>
 <div class="note"><b>Go to:</b>
@@ -2656,30 +2700,36 @@ def production_and_index(now, d, st, blob, extra=None):
     prod = label_cells(production.page(d, st, blob, "", now=now,
                                        daily=extra.get("daily"), culture=extra.get("culture"),
                                        soccer_rules=extra.get("soccer_rules"),
-                                       nba_value=extra.get("nba_value"),
+                                       nba_value=extra.get("nba_value"), qlines=extra.get("qlines"),
                                        soccer_team_rules=extra.get("soccer_team_rules"),
                                        o35=extra.get("o35"), nba_wm=extra.get("nba_wm"),
                                        top5_dip=extra.get("top5_dip"), arg_dip=extra.get("arg_dip"),
                                        challenger=extra.get("challenger"),
                                        gasweek=extra.get("gasweek")))
-    index = control_center.page(now, d=d, st=st, blob=blob, extra=extra)
+    # The Production page's own count (2026-11-29), passed on so Home and the Sandbox show the same Production number.
+    index = control_center.page(now, d=d, st=st, blob=blob, extra=extra, prod_count=dict(production.LAST_COUNT))
     return prod, index
 
 
 def main():
     now = datetime.now(timezone.utc)
-    sandbox, index, weeks = render_pages(now)
-    _write(OUT, label_cells(sandbox))
-    print(f"wrote {OUT}")
     import production
     prod_out = os.path.join(os.path.dirname(OUT), "production.html")
     index_out = os.path.join(os.path.dirname(OUT), "index.html")
     # The tracker build is the one that reads the last workflow runs for the Control
     # Center's attention list; a fixture build passes its own inputs and reads nothing.
+    # Production is built first (2026-11-29): its count (production.LAST_COUNT) is the one the Sandbox tile shows.
     import control_center
     prod_html, index_html = production_and_index(
         now, T.load(), T.load_stages(), production.load_feed(),
         extra=control_center.inputs(runs=os.environ.get("EDGE_SKIP_RUNS") != "1"))
+    PROD_COUNT.update(production.LAST_COUNT)          # the Sandbox tile shows the Production page's own count, for this render only
+    try:
+        sandbox, index, weeks = render_pages(now)
+    finally:
+        PROD_COUNT.clear()
+    _write(OUT, label_cells(sandbox))
+    print(f"wrote {OUT}")
     _write(prod_out, prod_html)
     print(f"wrote {prod_out}")
     _write(index_out, index_html)

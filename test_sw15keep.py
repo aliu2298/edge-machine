@@ -79,12 +79,13 @@ live = html.split('id="sw15-archive"')[0]
 check("the live area: C v2's 10c row only; A, B and C version 1 are retired (2026-11-13), the Loss Reader 2026-11-12, the 15c and 25c rows 2026-11-17",
       re.findall(r'data-source="([a-z0-9_]+)"', live), ["sw15c2_10"])
 check("one list: the 10c row", re.findall(r'id="sw15-([a-z0-9_]+)"', live)[:3], ["c2_10"])
-check("short name; the 15c and 25c rows are not in the live area", ("S&amp;P 500 opening sweep, 10c sell 3x · from Nov 14" in live, "15c sell 2x" in live, "25c sell 2x" in live), (True, False, False))
+check("short name; the 15c and 25c rows are not in the live area", ("S&amp;P 500 opening sweep, 10c sell 3x · from Nov 18" in live, "15c sell 2x" in live, "25c sell 2x" in live), (True, False, False))
 check("A, B and C version 1 are not in the live area, and the intro says one rule",
       ("S&amp;P 500 favourite, 5 min left" in live, "Lead Swap favourite v2" in live, "S&amp;P 500 underdog at 15c" in live, "one rule" in live), (False, False, False, True))
 check("one section heading, no per-lane h3 blocks; one closed method fold", (live.count("<h3"), live.count("sw15-how")),
       (0, 1))
-check("the Loss Reader is no longer in the live area, and C v2 reads Too early until its bets", ("Loss Reader" in live, "Too early (" in live), (False, True))
+# 2026-11-29: the 10c row is the live Production lane (live on Kalshi since Nov 18), its Nov 14 paper record beside it.
+check("the Loss Reader is no longer in the live area, and the 10c row reads Production · live", ("Loss Reader" in live, "Production · live" in live), (False, True))
 check("ONE retired block, closed", (html.count('id="sw15-archive"'), "<b>Retired · final records</b>" in html), (1, True))
 arc = html.split('id="sw15-archive"')[1]
 check("the archive: the seven lanes retired today with their records, and the v1 baselines",
@@ -124,9 +125,10 @@ rb = V2.routing(rows4, p4)
 check("B enters the window before the cut and nothing from it; its control (top 3) enters nothing from it either",
       ({m: v[0] for m, v in rb["leadswap_v2"]["series"].items()}, rb["leadswap_v2_ctrl"]), ({"KXBTC15M": 1}, None))
 arc4 = html.split('id="sw15-archive"')[1]
-check("the Retired Nov 13 block holds A and B (with B's control), dated and credited",
+check("the Retired Nov 13 block holds A and B (B's control inside B's row, 2026-11-29), dated and credited",
       ("<h4>Retired Nov 13</h4>" in arc4, "Retired 2026-11-13 by Olu" in arc4, "S&amp;P 500 favourite, 5 min left" in arc4.split("<h4>Retired Nov 13</h4>")[1][:2500],
-       "Control · the same markets when swappy" in arc4.split("<h4>Retired Nov 13</h4>")[1][:2500]), (True, True, True, True))
+       "the same three markets when swappy (control):" in arc4.split("<h4>Retired Nov 13</h4>")[1][:2500]
+       and "<td>Control · the same markets when swappy" not in arc4), (True, True, True, True))
 check("the workflow was not edited: the same hourly run keeps grading (rows stay, records final)",
       "python3 leadswap_v2.py" in open(".github/workflows/swing15.yml").read(), True)
 check("plain copy: no dollar amount, no guarded phrase, no inline style", (re.search(r"\$\d", html),
