@@ -1,9 +1,9 @@
 {
  "coverage": {
   "boxing": {
-   "kalshi_venue": 10,
-   "polymarket_us": 5,
-   "polymarket_us_listed": 5,
+   "kalshi_venue": 11,
+   "polymarket_us": 4,
+   "polymarket_us_listed": 4,
    "polymarket_us_priced": 0
   },
   "commodities": {
@@ -20,7 +20,7 @@
    "kalshi_venue": 6,
    "polymarket_us": 16,
    "polymarket_us_listed": 16,
-   "polymarket_us_priced": 3
+   "polymarket_us_priced": 4
   },
   "crypto": {
    "kalshi_venue": 80
@@ -33,10 +33,10 @@
    "kalshi_venue": 525
   },
   "economics": {
-   "kalshi_venue": 34
+   "kalshi_venue": 19
   },
   "finance": {
-   "kalshi_venue": 52
+   "kalshi_venue": 50
   },
   "mma": {
    "kalshi_venue": 13,
@@ -61,7 +61,7 @@
     "offered": 5,
     "picked": 0
    },
-   "kalshi_venue": 220,
+   "kalshi_venue": 184,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -108,18 +108,18 @@
   },
   "soccer_ftts": {
    "ftts_lineup_lag": {
-    "offered": 22,
+    "offered": 28,
     "picked": 0
    },
    "ftts_market": {
-    "offered": 22,
-    "picked": 22
+    "offered": 28,
+    "picked": 28
    },
    "ftts_no_70_80": {
-    "offered": 22,
+    "offered": 28,
     "picked": 0
    },
-   "kalshi_venue": 22
+   "kalshi_venue": 28
   },
   "soccer_o05": {
    "kalshi_venue": 0,
@@ -320,10 +320,10 @@
    }
   },
   "tennis": {
-   "kalshi_venue": 49,
+   "kalshi_venue": 47,
    "polymarket_us": 40,
-   "polymarket_us_listed": 349,
-   "polymarket_us_priced": 231
+   "polymarket_us_listed": 359,
+   "polymarket_us_priced": 244
   },
   "tennis_combo": {
    "combo": 0,
@@ -338,43 +338,43 @@
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-01T09:13:29+00:00",
-   "commodities": "2026-12-01T09:13:29+00:00",
-   "commodities_fav": "2026-12-01T09:13:29+00:00",
-   "cricket": "2026-12-01T09:13:29+00:00",
-   "crypto": "2026-12-01T09:13:29+00:00",
-   "crypto_fav": "2026-12-01T09:13:29+00:00",
-   "economics": "2026-12-01T09:13:29+00:00",
-   "finance": "2026-12-01T09:13:29+00:00",
-   "mma": "2026-12-01T09:13:29+00:00",
-   "nfl": "2026-12-01T09:13:29+00:00",
-   "nhl_pl": "2026-12-01T09:13:29+00:00",
-   "nhl_rest": "2026-12-01T09:13:29+00:00",
-   "soccer": "2026-12-01T09:13:29+00:00",
-   "soccer_btts": "2026-12-01T09:13:29+00:00",
-   "soccer_btts_cup": "2026-12-01T09:13:29+00:00",
+   "boxing": "2026-12-01T09:22:15+00:00",
+   "commodities": "2026-12-01T09:22:15+00:00",
+   "commodities_fav": "2026-12-01T09:22:15+00:00",
+   "cricket": "2026-12-01T09:22:15+00:00",
+   "crypto": "2026-12-01T09:22:15+00:00",
+   "crypto_fav": "2026-12-01T09:22:15+00:00",
+   "economics": "2026-12-01T09:22:15+00:00",
+   "finance": "2026-12-01T09:22:15+00:00",
+   "mma": "2026-12-01T09:22:15+00:00",
+   "nfl": "2026-12-01T09:22:15+00:00",
+   "nhl_pl": "2026-12-01T09:22:15+00:00",
+   "nhl_rest": "2026-12-01T09:22:15+00:00",
+   "soccer": "2026-12-01T09:22:15+00:00",
+   "soccer_btts": "2026-12-01T09:22:15+00:00",
+   "soccer_btts_cup": "2026-12-01T09:22:15+00:00",
    "soccer_btts_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_corners": "2026-12-01T09:13:29+00:00",
-   "soccer_ftts": "2026-12-01T09:13:29+00:00",
-   "soccer_o15": "2026-12-01T09:13:29+00:00",
-   "soccer_o15_cup": "2026-12-01T09:13:29+00:00",
+   "soccer_corners": "2026-12-01T09:22:15+00:00",
+   "soccer_ftts": "2026-12-01T09:22:15+00:00",
+   "soccer_o15": "2026-12-01T09:22:15+00:00",
+   "soccer_o15_cup": "2026-12-01T09:22:15+00:00",
    "soccer_o15_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_o25": "2026-12-01T09:13:29+00:00",
-   "soccer_o25_cup": "2026-12-01T09:13:29+00:00",
+   "soccer_o25": "2026-12-01T09:22:15+00:00",
+   "soccer_o25_cup": "2026-12-01T09:22:15+00:00",
    "soccer_o25_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_p05": "2026-12-01T09:13:29+00:00",
-   "soccer_p05_cup": "2026-12-01T09:13:29+00:00",
+   "soccer_p05": "2026-12-01T09:22:15+00:00",
+   "soccer_p05_cup": "2026-12-01T09:22:15+00:00",
    "soccer_p05_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_team1": "2026-12-01T09:13:29+00:00",
-   "soccer_team1_cup": "2026-12-01T09:13:29+00:00",
+   "soccer_team1": "2026-12-01T09:22:15+00:00",
+   "soccer_team1_cup": "2026-12-01T09:22:15+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-01T09:13:29+00:00",
-   "soccer_team2_cup": "2026-12-01T09:13:29+00:00",
+   "soccer_team2": "2026-12-01T09:22:15+00:00",
+   "soccer_team2_cup": "2026-12-01T09:22:15+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-01T09:13:29+00:00",
-   "soccer_u35_cup": "2026-12-01T09:13:29+00:00",
+   "soccer_u35": "2026-12-01T09:22:15+00:00",
+   "soccer_u35_cup": "2026-12-01T09:22:15+00:00",
    "soccer_u35_intl": "2026-11-17T23:27:07+00:00",
-   "tennis": "2026-12-01T09:13:29+00:00",
+   "tennis": "2026-12-01T09:22:15+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -795,7 +795,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-01T09:13:29+00:00",
+   "at": "2026-12-01T09:22:15+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -816,7 +816,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 3498,
+  "runs": 3499,
   "tennis_shortlist": {
    "audit": [
     {
@@ -828,7 +828,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-01T09:15:10+00:00"
+  "updated": "2026-12-01T09:23:48+00:00"
  },
  "quotes": [
   {
@@ -359081,7 +359081,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-01T09:13:29+00:00",
+   "close_at": "2026-12-01T09:22:15+00:00",
    "close_price": 0.65,
    "date": "2026-12-01",
    "edge": null,
@@ -429156,7 +429156,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-01T09:13:29+00:00",
+   "close_at": "2026-12-01T09:22:15+00:00",
    "close_price": 0.72,
    "date": "2026-12-01",
    "edge": null,
@@ -430421,7 +430421,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-01T09:13:29+00:00",
+   "close_at": "2026-12-01T09:22:15+00:00",
    "close_price": 0.52,
    "date": "2026-12-04",
    "edge": null,
@@ -443968,6 +443968,118 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/itfwo-ilayor-linsev-2026-12-01",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-02",
+   "edge": -0.035,
+   "espn_away": "Kashima Antlers",
+   "espn_home": "Port FC",
+   "event": "KXAFCCLTEAMTOTAL-26DEC02PORKAS",
+   "id": "goals_market:KXAFCCLTEAMTOTAL-26DEC02PORKAS-POR1",
+   "kalshi_title": "Port FC over 0.5 goals",
+   "label": "Port FC v Kashima Antlers: Port FC to score 1+",
+   "league": "AFC Champions League",
+   "liquidity": null,
+   "logged": "2026-12-01T09:22:15+00:00",
+   "market_id": "KXAFCCLTEAMTOTAL-26DEC02PORKAS-POR1",
+   "opponent": "Kashima Antlers",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.67,
+   "price_b": 0.4,
+   "price_draw": null,
+   "prob_a": 0.635,
+   "result": null,
+   "settled": null,
+   "side_a": "Yes",
+   "side_b": "No",
+   "source": "goals_market",
+   "sport": "soccer_team1_cup",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2026-12-02T12:15:00+00:00",
+   "start_source": "espn",
+   "status": "open",
+   "team": "Port FC",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxafcclteamtotal",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-02",
+   "edge": -0.05,
+   "espn_away": "Atl\u00e9tico Madrid",
+   "espn_home": "Barcelona",
+   "event": "KXLALIGACORNERS-26DEC02BARATM",
+   "id": "corners_market:KXLALIGACORNERS-26DEC02BARATM-7",
+   "kalshi_title": "7+ corners",
+   "label": "Barcelona v Atl\u00e9tico Madrid: 7+ corners",
+   "league": "La Liga",
+   "liquidity": null,
+   "logged": "2026-12-01T09:22:15+00:00",
+   "market_id": "KXLALIGACORNERS-26DEC02BARATM-7",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.9,
+   "price_b": 0.2,
+   "price_draw": null,
+   "prob_a": 0.85,
+   "result": null,
+   "settled": null,
+   "side_a": "Yes",
+   "side_b": "No",
+   "source": "corners_market",
+   "sport": "soccer_corners",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2026-12-02T20:30:00+00:00",
+   "start_source": "espn",
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxlaligacorners",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-01",
+   "edge": -0.005,
+   "id": "polymarket_us:aec-itfme-valvan-lamsil-2026-12-01",
+   "label": "Valentin Vanta vs Lamin Lourenzo Da Silva",
+   "liquidity": null,
+   "logged": "2026-12-01T09:22:15+00:00",
+   "market_id": "aec-itfme-valvan-lamsil-2026-12-01",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.82,
+   "price_b": 0.19,
+   "price_draw": null,
+   "prob_a": 0.815,
+   "result": null,
+   "settled": null,
+   "side_a": "Valentin Vanta",
+   "side_b": "Lamin Lourenzo Da Silva",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.01,
+   "stake": 0.0,
+   "start": "2026-12-01T09:24:04+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "itfme",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/itfme-valvan-lamsil-2026-12-01",
    "venue": "polymarket_us",
    "venue_start": null
   }
