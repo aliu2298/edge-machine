@@ -150,9 +150,9 @@
    },
    {
     "median": 0.5,
-    "n": 12,
+    "n": 13,
     "name": "Ipswich Town",
-    "rate": 0.5833,
+    "rate": 0.5385,
     "safe": null
    },
    {
@@ -391,6 +391,13 @@
     "n": 13,
     "name": "Cagliari",
     "rate": 0.1538,
+    "safe": null
+   },
+   {
+    "median": -0.5,
+    "n": 13,
+    "name": "Coventry City",
+    "rate": 0.3077,
     "safe": null
    },
    {
@@ -692,13 +699,6 @@
     "n": 14,
     "name": "Celta Vigo",
     "rate": 0.1429,
-    "safe": null
-   },
-   {
-    "median": -1.0,
-    "n": 12,
-    "name": "Coventry City",
-    "rate": 0.25,
     "safe": null
    },
    {
@@ -1132,6 +1132,13 @@
    },
    {
     "median": 0.5,
+    "n": 13,
+    "name": "Coventry City",
+    "rate": 0.5385,
+    "safe": 5.5
+   },
+   {
+    "median": 0.5,
     "n": 11,
     "name": "FC Cologne",
     "rate": 0.7273,
@@ -1160,9 +1167,9 @@
    },
    {
     "median": 0.5,
-    "n": 12,
+    "n": 13,
     "name": "Ipswich Town",
-    "rate": 0.5833,
+    "rate": 0.6154,
     "safe": 5.5
    },
    {
@@ -1309,13 +1316,6 @@
     "median": 0.0,
     "n": 12,
     "name": "Chelsea",
-    "rate": 0.5,
-    "safe": 5.5
-   },
-   {
-    "median": 0.0,
-    "n": 12,
-    "name": "Coventry City",
     "rate": 0.5,
     "safe": 5.5
    },
@@ -1560,8 +1560,8 @@
   ]
  },
  "error": null,
- "games_through": "2026-11-30",
- "last_run": "2026-12-01T21:00:34.528956+00:00",
+ "games_through": "2026-12-01",
+ "last_run": "2026-12-01T22:00:34.704958+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -5698,16 +5698,19 @@
      "logged": "2026-12-01T19:15:35.487213+00:00",
      "match": "Coventry City v Ipswich Town",
      "opponent": "Ipswich Town",
+     "payout": 1.0,
      "price": 0.46,
+     "profit": 109.47,
      "qualifying": false,
      "rates": {
       "away": "7/12",
       "home": "3/12"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-01T22:00:34.704958+00:00",
      "side": "yes",
      "start": "2026-12-01T20:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Coventry City",
      "team_side": "home",
      "ticker": "KXEPLTEAMTOTAL-26DEC01COVIPS-COV2"
@@ -5724,16 +5727,19 @@
      "logged": "2026-12-01T19:15:35.487213+00:00",
      "match": "Coventry City v Ipswich Town",
      "opponent": "Coventry City",
+     "payout": 0.0,
      "price": 0.4,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "7/12",
       "home": "3/12"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-01T22:00:34.704958+00:00",
      "side": "yes",
      "start": "2026-12-01T20:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Ipswich Town",
      "team_side": "away",
      "ticker": "KXEPLTEAMTOTAL-26DEC01COVIPS-IPS2"
@@ -7969,16 +7975,19 @@
      "line": 3.5,
      "logged": "2026-12-01T19:15:35.487213+00:00",
      "match": "Coventry City v Ipswich Town",
+     "payout": 1.0,
      "price": 0.66,
+     "profit": 47.99,
      "qualifying": false,
      "rates": {
       "away": "7/12",
       "home": "6/12"
      },
      "rule": "club82_u35_blind",
+     "settled": "2026-12-01T22:00:34.704958+00:00",
      "side": "no",
      "start": "2026-12-01T20:00Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXEPLTOTAL-26DEC01COVIPS-4"
     }
    ]
@@ -9244,11 +9253,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-28T19:00:32.530202+00:00",
-   "due": 6,
-   "new": 29
-  },
-  {
    "at": "2026-11-28T19:15:30.047987+00:00",
    "due": 1,
    "new": 0
@@ -9497,6 +9501,11 @@
    "at": "2026-12-01T21:00:34.528956+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-01T22:00:34.704958+00:00",
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
@@ -9629,11 +9638,11 @@
     "since": null
    },
    {
-    "hits": 3,
-    "n": 12,
+    "hits": 4,
+    "n": 13,
     "name": "Coventry City",
     "qualifies": false,
-    "rate": 0.25,
+    "rate": 0.3076923076923077,
     "since": null
    },
    {
@@ -9686,10 +9695,10 @@
    },
    {
     "hits": 7,
-    "n": 12,
+    "n": 13,
     "name": "Ipswich Town",
     "qualifies": false,
-    "rate": 0.5833333333333334,
+    "rate": 0.5384615384615384,
     "since": null
    },
    {
@@ -10519,11 +10528,11 @@
     "since": "2026-10-13"
    },
    {
-    "hits": 6,
-    "n": 12,
+    "hits": 7,
+    "n": 13,
     "name": "Coventry City",
     "qualifies": false,
-    "rate": 0.5,
+    "rate": 0.5384615384615384,
     "since": null
    },
    {
@@ -10575,11 +10584,11 @@
     "since": null
    },
    {
-    "hits": 7,
-    "n": 12,
+    "hits": 8,
+    "n": 13,
     "name": "Ipswich Town",
     "qualifies": false,
-    "rate": 0.5833333333333334,
+    "rate": 0.6153846153846154,
     "since": null
    },
    {
