@@ -1,9 +1,9 @@
 {
  "coverage": {
   "boxing": {
-   "kalshi_venue": 11,
-   "polymarket_us": 4,
-   "polymarket_us_listed": 4,
+   "kalshi_venue": 10,
+   "polymarket_us": 5,
+   "polymarket_us_listed": 5,
    "polymarket_us_priced": 0
   },
   "commodities": {
@@ -33,7 +33,7 @@
    "kalshi_venue": 525
   },
   "economics": {
-   "kalshi_venue": 34
+   "kalshi_venue": 30
   },
   "finance": {
    "kalshi_venue": 30
@@ -61,7 +61,7 @@
     "offered": 5,
     "picked": 0
    },
-   "kalshi_venue": 195,
+   "kalshi_venue": 217,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -108,18 +108,18 @@
   },
   "soccer_ftts": {
    "ftts_lineup_lag": {
-    "offered": 22,
+    "offered": 28,
     "picked": 0
    },
    "ftts_market": {
-    "offered": 22,
-    "picked": 22
+    "offered": 28,
+    "picked": 28
    },
    "ftts_no_70_80": {
-    "offered": 22,
+    "offered": 28,
     "picked": 0
    },
-   "kalshi_venue": 22
+   "kalshi_venue": 28
   },
   "soccer_o05": {
    "kalshi_venue": 0,
@@ -320,10 +320,10 @@
    }
   },
   "tennis": {
-   "kalshi_venue": 39,
+   "kalshi_venue": 45,
    "polymarket_us": 40,
    "polymarket_us_listed": 398,
-   "polymarket_us_priced": 279
+   "polymarket_us_priced": 278
   },
   "tennis_combo": {
    "combo": 0,
@@ -338,43 +338,43 @@
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-01T04:12:41+00:00",
-   "commodities": "2026-12-01T04:12:41+00:00",
-   "commodities_fav": "2026-12-01T04:12:41+00:00",
-   "cricket": "2026-12-01T04:12:41+00:00",
-   "crypto": "2026-12-01T04:12:41+00:00",
-   "crypto_fav": "2026-12-01T04:12:41+00:00",
-   "economics": "2026-12-01T04:12:41+00:00",
-   "finance": "2026-12-01T04:12:41+00:00",
-   "mma": "2026-12-01T04:12:41+00:00",
-   "nfl": "2026-12-01T04:12:41+00:00",
-   "nhl_pl": "2026-12-01T04:12:41+00:00",
-   "nhl_rest": "2026-12-01T04:12:41+00:00",
-   "soccer": "2026-12-01T04:12:41+00:00",
-   "soccer_btts": "2026-12-01T04:12:41+00:00",
-   "soccer_btts_cup": "2026-12-01T04:12:41+00:00",
+   "boxing": "2026-12-01T04:24:27+00:00",
+   "commodities": "2026-12-01T04:24:27+00:00",
+   "commodities_fav": "2026-12-01T04:24:27+00:00",
+   "cricket": "2026-12-01T04:24:27+00:00",
+   "crypto": "2026-12-01T04:24:27+00:00",
+   "crypto_fav": "2026-12-01T04:24:27+00:00",
+   "economics": "2026-12-01T04:24:27+00:00",
+   "finance": "2026-12-01T04:24:27+00:00",
+   "mma": "2026-12-01T04:24:27+00:00",
+   "nfl": "2026-12-01T04:24:27+00:00",
+   "nhl_pl": "2026-12-01T04:24:27+00:00",
+   "nhl_rest": "2026-12-01T04:24:27+00:00",
+   "soccer": "2026-12-01T04:24:27+00:00",
+   "soccer_btts": "2026-12-01T04:24:27+00:00",
+   "soccer_btts_cup": "2026-12-01T04:24:27+00:00",
    "soccer_btts_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_corners": "2026-12-01T04:12:41+00:00",
-   "soccer_ftts": "2026-12-01T04:12:41+00:00",
-   "soccer_o15": "2026-12-01T04:12:41+00:00",
-   "soccer_o15_cup": "2026-12-01T04:12:41+00:00",
+   "soccer_corners": "2026-12-01T04:24:27+00:00",
+   "soccer_ftts": "2026-12-01T04:24:27+00:00",
+   "soccer_o15": "2026-12-01T04:24:27+00:00",
+   "soccer_o15_cup": "2026-12-01T04:24:27+00:00",
    "soccer_o15_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_o25": "2026-12-01T04:12:41+00:00",
-   "soccer_o25_cup": "2026-12-01T04:12:41+00:00",
+   "soccer_o25": "2026-12-01T04:24:27+00:00",
+   "soccer_o25_cup": "2026-12-01T04:24:27+00:00",
    "soccer_o25_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_p05": "2026-12-01T04:12:41+00:00",
-   "soccer_p05_cup": "2026-12-01T04:12:41+00:00",
+   "soccer_p05": "2026-12-01T04:24:27+00:00",
+   "soccer_p05_cup": "2026-12-01T04:24:27+00:00",
    "soccer_p05_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_team1": "2026-12-01T04:12:41+00:00",
-   "soccer_team1_cup": "2026-12-01T04:12:41+00:00",
+   "soccer_team1": "2026-12-01T04:24:27+00:00",
+   "soccer_team1_cup": "2026-12-01T04:24:27+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-01T04:12:41+00:00",
-   "soccer_team2_cup": "2026-12-01T04:12:41+00:00",
+   "soccer_team2": "2026-12-01T04:24:27+00:00",
+   "soccer_team2_cup": "2026-12-01T04:24:27+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-01T04:12:41+00:00",
-   "soccer_u35_cup": "2026-12-01T04:12:41+00:00",
+   "soccer_u35": "2026-12-01T04:24:27+00:00",
+   "soccer_u35_cup": "2026-12-01T04:24:27+00:00",
    "soccer_u35_intl": "2026-11-17T23:27:07+00:00",
-   "tennis": "2026-12-01T04:12:41+00:00",
+   "tennis": "2026-12-01T04:24:27+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -795,7 +795,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-01T04:12:41+00:00",
+   "at": "2026-12-01T04:24:27+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -816,7 +816,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 3475,
+  "runs": 3476,
   "tennis_shortlist": {
    "audit": [
     {
@@ -828,7 +828,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-01T04:14:12+00:00"
+  "updated": "2026-12-01T04:25:57+00:00"
  },
  "quotes": [
   {
@@ -344600,8 +344600,8 @@
    "price_b": 0.5975,
    "price_draw": null,
    "prob_a": 0.405,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-01T04:24:28+00:00",
    "side_a": "Panthers",
    "side_b": "Buccaneers",
    "source": "polymarket_us",
@@ -344610,7 +344610,7 @@
    "stake": 0.0,
    "start": "2026-12-01T01:15:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/nfl-car-tb-2026-11-30",
@@ -360498,7 +360498,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-01T04:12:41+00:00",
+   "close_at": "2026-12-01T04:24:27+00:00",
    "close_price": 0.62,
    "date": "2026-12-01",
    "edge": null,
@@ -430573,8 +430573,8 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-01T04:12:41+00:00",
-   "close_price": 0.68,
+   "close_at": "2026-12-01T04:24:27+00:00",
+   "close_price": 0.67,
    "date": "2026-12-01",
    "edge": null,
    "espn_away": "Excelsior",
@@ -431838,7 +431838,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-01T04:12:41+00:00",
+   "close_at": "2026-12-01T04:24:27+00:00",
    "close_price": 0.52,
    "date": "2026-12-04",
    "edge": null,
@@ -440566,6 +440566,152 @@
    "untraded": false,
    "url": "https://polymarket.us/event/itfme-vagval-aribez-2026-11-30",
    "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-01",
+   "edge": -0.025,
+   "espn_away": "FC Cologne",
+   "espn_home": "Holstein Kiel",
+   "event": "KXDFBPOKALTEAMTOTAL-26DEC01HOKKOE",
+   "id": "goals_market:KXDFBPOKALTEAMTOTAL-26DEC01HOKKOE-KOE1",
+   "kalshi_title": "Reg Time: FC K\u00f6ln over 0.5 goals",
+   "label": "Holstein Kiel v FC Cologne: FC Cologne to score 1+",
+   "league": "DFB Pokal",
+   "liquidity": null,
+   "logged": "2026-12-01T04:24:26+00:00",
+   "market_id": "KXDFBPOKALTEAMTOTAL-26DEC01HOKKOE-KOE1",
+   "opponent": "Holstein Kiel",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.88,
+   "price_b": 0.17,
+   "price_draw": null,
+   "prob_a": 0.855,
+   "result": null,
+   "settled": null,
+   "side_a": "Yes",
+   "side_b": "No",
+   "source": "goals_market",
+   "sport": "soccer_team1_cup",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2026-12-01T17:00:00+00:00",
+   "start_source": "espn",
+   "status": "open",
+   "team": "FC Cologne",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxdfbpokalteamtotal",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-01",
+   "edge": -0.04,
+   "espn_away": "Cong An Ha Noi",
+   "espn_home": "Kashiwa Reysol",
+   "event": "KXAFCCLTEAMTOTAL-26DEC01REYCON",
+   "id": "goals_market:KXAFCCLTEAMTOTAL-26DEC01REYCON-CON2",
+   "kalshi_title": "CONG AN over 1.5 goals",
+   "label": "Kashiwa Reysol v Cong An Ha Noi: Cong An Ha Noi to score 2+",
+   "league": "AFC Champions League",
+   "liquidity": null,
+   "logged": "2026-12-01T04:24:26+00:00",
+   "market_id": "KXAFCCLTEAMTOTAL-26DEC01REYCON-CON2",
+   "opponent": "Kashiwa Reysol",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.25,
+   "price_b": 0.83,
+   "price_draw": null,
+   "prob_a": 0.21,
+   "result": null,
+   "settled": null,
+   "side_a": "Yes",
+   "side_b": "No",
+   "source": "goals_market",
+   "sport": "soccer_team2_cup",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2026-12-01T10:00:00+00:00",
+   "start_source": "espn",
+   "status": "open",
+   "team": "Cong An Ha Noi",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxafcclteamtotal",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-01",
+   "edge": 0.0,
+   "id": "cmd_market:KXAAAGASCDOK-26DEC01-LI",
+   "label": "Will gas prices show a large increase?",
+   "liquidity": null,
+   "logged": "2026-12-01T04:24:26+00:00",
+   "market_id": "KXAAAGASCDOK-26DEC01-LI",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.83,
+   "price_b": 0.26,
+   "price_draw": null,
+   "prob_a": 0.83,
+   "result": null,
+   "settled": null,
+   "side_a": "Large increase",
+   "side_b": "No",
+   "source": "cmd_market",
+   "sport": "commodities",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2026-12-01T15:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxaaagascdok",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-01",
+   "edge": 0.0,
+   "id": "cmd_market:KXAAAGASCDNM-26DEC01-SD",
+   "label": "Will gas prices show a small decrease?",
+   "liquidity": null,
+   "logged": "2026-12-01T04:24:26+00:00",
+   "market_id": "KXAAAGASCDNM-26DEC01-SD",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.59,
+   "price_b": 0.5,
+   "price_draw": null,
+   "prob_a": 0.59,
+   "result": null,
+   "settled": null,
+   "side_a": "Small decrease",
+   "side_b": "No",
+   "source": "cmd_market",
+   "sport": "commodities",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2026-12-01T15:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxaaagascdnm",
+   "venue": "kalshi_binary",
    "venue_start": null
   }
  ],
