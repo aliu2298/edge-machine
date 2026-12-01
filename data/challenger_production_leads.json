@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-12-01T03:32:03+00:00",
+ "board_built_at": "2026-12-01T03:46:52+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -924,41 +924,6 @@
    "sport": "tennis",
    "status": "miss"
   },
-  "2026-11-24|Stefan Vujic|Tristan Schoolkate|Stefan Vujic to win \u00b7 Challenger underdog who has won here": {
-   "away": "Tristan Schoolkate",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "Stefan Vujic to win",
-   "home": "Stefan Vujic",
-   "id": "2026-11-24|Stefan Vujic|Tristan Schoolkate|Stefan Vujic to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T03:40Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Stefan Vujic v Tristan Schoolkate",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.03,
-   "published_at": "2026-11-24T00:47:05+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 172,
-   "route": {
-    "claim": "Stefan Vujic to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV23VUJSCH",
-    "market": "KXATPCHALLENGERMATCH-26NOV23VUJSCH-VUJ",
-    "outcome": "Stefan Vujic",
-    "outcome_side": "yes",
-    "price_at_log": 0.03,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23VUJSCH-VUJ",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "miss"
-  },
   "2026-11-24|Taisei Ichikawa|Yuta Shimizu|Taisei Ichikawa to win \u00b7 Challenger underdog who has won here": {
    "away": "Yuta Shimizu",
    "bet": {
@@ -1598,9 +1563,9 @@
    "ready_at": "2026-11-21T00:00:00+00:00",
    "route": "moved by hand on 2026-11-20",
    "routing": {
-    "leads": 45,
+    "leads": 44,
     "problem": null,
-    "routed": 45,
+    "routed": 44,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -1612,7 +1577,7 @@
    "sandbox_roi_fee": -0.3694,
    "timing": {
     "late": [],
-    "timed": 27,
+    "timed": 26,
     "under_target": 0
    }
   }
@@ -1621,5 +1586,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-01T03:32:03+00:00"
+ "updated_at": "2026-12-01T03:46:52+00:00"
 }
