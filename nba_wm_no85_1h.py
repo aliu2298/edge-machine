@@ -153,14 +153,13 @@ def _pct(x):
 
 
 def index_html(state=None):
-    """The Sandbox page's index of this lane: the lane and its blind set, linking to the row on the NBA page."""
+    """The Sandbox page's index of this lane: ONE row, its blind set inside it (2026-11-29: a blind set is never its own row)."""
     a, b, nights = summary(state)
     body = (f'<tr data-lane="{LANE}"><td><b>{NAME}</b></td><td><a href="./nba.html#{ANCHOR}">NBA</a></td>'
             f'<td class="num">{a["won_games"]}/{a["games"]}</td><td class="num">{_pct(a["roi"])}</td><td>{span(nights)}</td>'
-            f'<td>{stage(a, b)} · read at {READ_N}, decide at {DECIDE_N}</td></tr>'
-            f'<tr data-lane="{LANE}_blind"><td><b>{BLIND_NAME}</b></td><td><a href="./nba.html#{ANCHOR}">NBA</a></td>'
-            f'<td class="num">{b["won_games"]}/{b["games"]}</td><td class="num">{_pct(b["roi"])}</td><td>{span(nights)}</td><td>blind set</td></tr>')
+            f'<td class="num">{b["won_games"]}/{b["games"]} · {_pct(b["roi"])}</td>'
+            f'<td>{stage(a, b)} · read at {READ_N}, decide at {DECIDE_N}</td></tr>')
     return ('<section id="wm-no85-1h-index"><h2>NBA margin NO · first hour 85%</h2><p class="shell-kicker">A resting NO bid at 85% of the pregame price, '
             f'live for the first hour after the tip, held · fresh from {SINCE} · beside it the same bid at any time (the blind set) · paper · not in Production</p>'
             '<div class="tbl"><table class="shadow-index"><tr><th>Lane</th><th>Page</th><th class="num">Won/games</th><th class="num">Return after fees</th>'
-            '<th>Span</th><th>Status</th></tr>' + body + '</table></div></section>')
+            '<th>Span</th><th class="num">Blind set: the same bid at any time</th><th>Status</th></tr>' + body + '</table></div></section>')

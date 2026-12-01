@@ -41,7 +41,7 @@ new = row("ATL NY", "2026-11-30T01:00:00+00:00", 100.5, 0.66)
 st = state([old, new])
 
 # Not listed: merging the module changes nothing.
-check("GO_LIVE is the go-live minute (Olu, 2026-11-30)", ORIG, "2026-11-30T12:00:00+00:00")
+check("GO_LIVE is the go-live minute (Olu, 2026-11-30; set to the switch-on day 2026-12-01)", ORIG, "2026-12-01T12:00:00+00:00")
 NQ.GO_LIVE = None            # the unlisted state below is the behaviour before the constant is set
 check("so nothing is listed", NQ.pairs(), {})
 check("no quote is read", NQ.quotes(st), [])

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T04:07Z",
+ "generated": "2026-12-01T04:07Z",
  "lane_note": "own-state lanes: each entry as a trade after fees (the lane's own fill, the sells it logged, the unsold remainder at the market's settled result); a bet is flat when exited at cost (within +-2% before or after fees), won above +2% after fees, else lost. Entries with a tip before 2026-11-06 18:07Z are reconstructed from the exchange order list; later ones use the sell fills the follower logged",
  "lanes": {
   "arg_dip": [
@@ -6654,6 +6654,7 @@
    "entered": "2026-11-16T18:00:00+00:00",
    "orders": [
     {
+     "at": "2026-11-17",
      "id": "afq_btts:KXAFCONBTTS-26NOV17BDIZAM-BTTS",
      "ko": "2026-11-17T13:00",
      "r": 1.2361,
@@ -6662,6 +6663,7 @@
      "w": 0.98
     },
     {
+     "at": "2026-11-17",
      "id": "afq_btts:KXAFCONBTTS-26NOV17ETHMOZ-BTTS",
      "ko": "2026-11-17T13:00",
      "r": -1.0,
@@ -6670,6 +6672,7 @@
      "w": 1.07
     },
     {
+     "at": "2026-11-17",
      "id": "afq_btts:KXAFCONBTTS-26NOV17LESGAB-BTTS",
      "ko": "2026-11-17T13:00",
      "r": 1.5221,
@@ -6678,6 +6681,7 @@
      "w": 0.87
     },
     {
+     "at": "2026-11-17",
      "id": "afq_btts:KXAFCONBTTS-26NOV17MAWEGY-BTTS",
      "ko": "2026-11-17T13:00",
      "r": -1.0,
@@ -6686,6 +6690,7 @@
      "w": 0.76
     },
     {
+     "at": "2026-11-17",
      "id": "afq_btts:KXAFCONBTTS-26NOV17SSDANG-BTTS",
      "ko": "2026-11-17T13:00",
      "r": -1.0,
@@ -6694,6 +6699,7 @@
      "w": 0.73
     },
     {
+     "at": "2026-11-17",
      "id": "afq_btts:KXAFCONBTTS-26NOV17TANNGR-BTTS",
      "ko": "2026-11-17T13:00",
      "r": -1.0,
@@ -6702,6 +6708,7 @@
      "w": 0.89
     },
     {
+     "at": "2026-11-17",
      "id": "afq_btts:KXAFCONBTTS-26NOV17GAMCIV-BTTS",
      "ko": "2026-11-17T16:00",
      "r": 1.1397,
@@ -6710,6 +6717,7 @@
      "w": 1.02
     },
     {
+     "at": "2026-11-17",
      "id": "afq_btts:KXAFCONBTTS-26NOV17GBSMAD-BTTS",
      "ko": "2026-11-17T16:00",
      "r": -1.0,
@@ -6718,6 +6726,7 @@
      "w": 0.91
     },
     {
+     "at": "2026-11-17",
      "id": "afq_btts:KXAFCONBTTS-26NOV17KENRSA-BTTS",
      "ko": "2026-11-17T16:00",
      "r": 1.2361,
@@ -6726,6 +6735,7 @@
      "w": 0.98
     },
     {
+     "at": "2026-11-17",
      "id": "afq_btts:KXAFCONBTTS-26NOV17LBATUN-BTTS",
      "ko": "2026-11-17T16:00",
      "r": 1.0947,
@@ -6734,6 +6744,7 @@
      "w": 1.04
     },
     {
+     "at": "2026-11-17",
      "id": "afq_btts:KXAFCONBTTS-26NOV17SLECOD-BTTS",
      "ko": "2026-11-17T16:00",
      "r": 1.5883,
@@ -6742,6 +6753,7 @@
      "w": 0.84
     },
     {
+     "at": "2026-11-17",
      "id": "afq_btts:KXAFCONBTTS-26NOV17TOGDZA-BTTS",
      "ko": "2026-11-17T16:00",
      "r": -1.0,
@@ -6750,6 +6762,7 @@
      "w": 0.91
     },
     {
+     "at": "2026-11-17",
      "id": "afq_btts:KXAFCONBTTS-26NOV17BOTUGA-BTTS",
      "ko": "2026-11-17T19:00",
      "r": 1.1397,
@@ -6758,6 +6771,7 @@
      "w": 1.02
     },
     {
+     "at": "2026-11-17",
      "id": "afq_btts:KXAFCONBTTS-26NOV17COGCOM-BTTS",
      "ko": "2026-11-17T19:00",
      "r": -1.0,
@@ -6766,6 +6780,7 @@
      "w": 1.04
     },
     {
+     "at": "2026-11-17",
      "id": "afq_btts:KXAFCONBTTS-26NOV17LBRCPV-BTTS",
      "ko": "2026-11-17T19:00",
      "r": -1.0,
@@ -6774,6 +6789,7 @@
      "w": 1.07
     },
     {
+     "at": "2026-11-17",
      "id": "afq_btts:KXAFCONBTTS-26NOV17MRTBUR-BTTS",
      "ko": "2026-11-17T19:00",
      "r": 1.187,
@@ -6782,6 +6798,7 @@
      "w": 1.0
     },
     {
+     "at": "2026-11-17",
      "id": "afq_btts:KXAFCONBTTS-26NOV17RWAMLI-BTTS",
      "ko": "2026-11-17T19:00",
      "r": -1.0,
@@ -6790,6 +6807,7 @@
      "w": 1.0
     },
     {
+     "at": "2026-11-17",
      "id": "afq_btts:KXAFCONBTTS-26NOV17NIGMAR-BTTS",
      "ko": "2026-11-17T20:00",
      "r": -1.0,
@@ -6804,6 +6822,7 @@
    "entered": "2026-11-16T18:00:00+00:00",
    "orders": [
     {
+     "at": "2026-11-17",
      "id": "afq_dog_score:KXAFCONTEAMTOTAL-26NOV17LESGAB-LES1",
      "ko": "2026-11-17T13:00",
      "r": 1.0947,
@@ -6812,6 +6831,7 @@
      "w": 1.34
     },
     {
+     "at": "2026-11-17",
      "id": "afq_dog_score:KXAFCONTEAMTOTAL-26NOV17MAWEGY-MAW1",
      "ko": "2026-11-17T13:00",
      "r": -1.0,
@@ -6820,6 +6840,7 @@
      "w": 1.03
     },
     {
+     "at": "2026-11-17",
      "id": "afq_dog_score:KXAFCONTEAMTOTAL-26NOV17SSDANG-SSD1",
      "ko": "2026-11-17T13:00",
      "r": -1.0,
@@ -6828,6 +6849,7 @@
      "w": 1.03
     },
     {
+     "at": "2026-11-17",
      "id": "afq_dog_score:KXAFCONTEAMTOTAL-26NOV17TANNGR-TAN1",
      "ko": "2026-11-17T13:00",
      "r": -1.0,
@@ -6836,6 +6858,7 @@
      "w": 1.31
     },
     {
+     "at": "2026-11-17",
      "id": "afq_dog_score:KXAFCONTEAMTOTAL-26NOV17GAMCIV-GAM1",
      "ko": "2026-11-17T16:00",
      "r": 0.8605,
@@ -6844,6 +6867,7 @@
      "w": 0.76
     },
     {
+     "at": "2026-11-17",
      "id": "afq_dog_score:KXAFCONTEAMTOTAL-26NOV17GBSMAD-MAD1",
      "ko": "2026-11-17T16:00",
      "r": -1.0,
@@ -6852,6 +6876,7 @@
      "w": 1.4
     },
     {
+     "at": "2026-11-17",
      "id": "afq_dog_score:KXAFCONTEAMTOTAL-26NOV17KENRSA-KEN1",
      "ko": "2026-11-17T16:00",
      "r": 0.794,
@@ -6860,6 +6885,7 @@
      "w": 0.78
     },
     {
+     "at": "2026-11-17",
      "id": "afq_dog_score:KXAFCONTEAMTOTAL-26NOV17SLECOD-SLE1",
      "ko": "2026-11-17T16:00",
      "r": 1.2878,
@@ -6868,6 +6894,7 @@
      "w": 1.23
     },
     {
+     "at": "2026-11-17",
      "id": "afq_dog_score:KXAFCONTEAMTOTAL-26NOV17TOGDZA-TOG1",
      "ko": "2026-11-17T16:00",
      "r": 0.8957,
@@ -6876,6 +6903,7 @@
      "w": 0.74
     },
     {
+     "at": "2026-11-17",
      "id": "afq_dog_score:KXAFCONTEAMTOTAL-26NOV17COGCOM-COM1",
      "ko": "2026-11-17T19:00",
      "r": 0.6213,
@@ -6884,6 +6912,7 @@
      "w": 0.87
     },
     {
+     "at": "2026-11-17",
      "id": "afq_dog_score:KXAFCONTEAMTOTAL-26NOV17LBRCPV-LBR1",
      "ko": "2026-11-17T19:00",
      "r": 0.703,
@@ -6892,6 +6921,7 @@
      "w": 0.83
     },
     {
+     "at": "2026-11-17",
      "id": "afq_dog_score:KXAFCONTEAMTOTAL-26NOV17RWAMLI-RWA1",
      "ko": "2026-11-17T19:00",
      "r": -1.0,
@@ -6900,6 +6930,7 @@
      "w": 0.8
     },
     {
+     "at": "2026-11-17",
      "id": "afq_dog_score:KXAFCONTEAMTOTAL-26NOV17NIGMAR-NIG1",
      "ko": "2026-11-17T20:00",
      "r": -1.0,
@@ -6914,6 +6945,7 @@
    "entered": "2026-11-21T00:00:00+00:00",
    "orders": [
     {
+     "at": "2026-11-24",
      "id": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23JASZHU-ZHU",
      "ko": "2026-11-24T06:00",
      "r": -1.0,
@@ -6922,6 +6954,7 @@
      "w": 1.0
     },
     {
+     "at": "2026-11-24",
      "id": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24KACJON-JON",
      "ko": "2026-11-24T13:20",
      "r": 2.6563,
@@ -6930,6 +6963,7 @@
      "w": 0.9
     },
     {
+     "at": "2026-11-24",
      "id": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24PIECAR-PIE",
      "ko": "2026-11-24T13:20",
      "r": null,
@@ -6938,6 +6972,7 @@
      "w": null
     },
     {
+     "at": "2026-11-24",
      "id": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24RAQDEM-RAQ",
      "ko": "2026-11-24T14:30",
      "r": -1.0,
@@ -6946,6 +6981,7 @@
      "w": 0.83
     },
     {
+     "at": "2026-11-24",
      "id": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24SCAABD-SCA",
      "ko": "2026-11-24T17:20",
      "r": null,
@@ -6954,6 +6990,7 @@
      "w": null
     },
     {
+     "at": "2026-11-24",
      "id": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24SCHROM-SCH",
      "ko": "2026-11-24T18:30",
      "r": -1.0,
@@ -6962,6 +6999,7 @@
      "w": 1.04
     },
     {
+     "at": "2026-11-24",
      "id": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24MARGUT-GUT",
      "ko": "2026-11-24T18:40",
      "r": -1.0,
@@ -6970,6 +7008,7 @@
      "w": 0.86
     },
     {
+     "at": "2026-11-24",
      "id": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24TABMEL-TAB",
      "ko": "2026-11-24T19:50",
      "r": -1.0,
@@ -6980,20 +7019,9 @@
    ],
    "refused": {
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23BITTAK-TAK": "outside the price band",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23GHEKOU-GHE": "outside the price band",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23HONDEV-DEV": "price above the cap",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23KUMJOR-KUM": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23MATUCH-MAT": "price above the cap",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23NEFPER-PER": "outside the price band",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23OVCMAL-OVC": "price above the cap",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23PHADON-DON": "outside the price band",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23POLWEI-WEI": "outside the price band",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23SHIFRA-FRA": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23SHIICH-ICH": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23STEJON-STE": "outside the price band",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23STRBOL-STR": "outside the price band",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23VIVSAH-VIV": "price above the cap",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV23VUJSCH-VUJ": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24ANDSHI-SHI": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24BOLAMB-BOL": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24COPMAR-MAR": "price above the cap",
@@ -7016,13 +7044,21 @@
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24URSCHE-CHE": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV25ZANSTO-ZAN": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV29JONTAR-JON": "price above the cap",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV29RAQWHI-RAQ": "price above the cap"
+    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV29RAQWHI-RAQ": "price above the cap",
+    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30AMBPER-PER": "other",
+    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30CLABER-BER": "outside the price band",
+    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30FARVOE-VOE": "outside the price band",
+    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30FLOALV-ALV": "other",
+    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30HAMAGA-AGA": "outside the price band",
+    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30PALMOL-PAL": "price above the cap",
+    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30PIECHA-PIE": "outside the price band"
    }
   },
   "crypto_fav_band_below|crypto_fav": {
    "entered": "2026-10-21T00:47:16+00:00",
    "orders": [
     {
+     "at": "2026-10-22",
      "id": "crypto_fav_band_below:KXBTCD-26OCT2217-T81499.99",
      "ko": "2026-10-22T21:05",
      "r": 0.362,
@@ -7031,6 +7067,7 @@
      "w": 0.08
     },
     {
+     "at": "2026-10-25",
      "id": "crypto_fav_band_below:KXBTCD-26OCT2517-T80749.99",
      "ko": "2026-10-25T21:05",
      "r": 0.3271,
@@ -7039,6 +7076,7 @@
      "w": 0.08
     },
     {
+     "at": "2026-10-26",
      "id": "crypto_fav_band_below:KXBTCD-26OCT2617-T80499.99",
      "ko": "2026-10-26T21:05",
      "r": 0.3803,
@@ -7047,6 +7085,7 @@
      "w": 0.08
     },
     {
+     "at": "2026-10-27",
      "id": "crypto_fav_band_below:KXBTCD-26OCT2717-T80749.99",
      "ko": "2026-10-27T21:05",
      "r": 0.3444,
@@ -7055,6 +7094,7 @@
      "w": 0.08
     },
     {
+     "at": "2026-10-29",
      "id": "crypto_fav_band_below:KXBTCD-26OCT2917-T80999.99",
      "ko": "2026-10-29T21:05",
      "r": 0.3103,
@@ -7063,6 +7103,7 @@
      "w": 0.08
     },
     {
+     "at": "2026-10-30",
      "id": "crypto_fav_band_below:KXBTCD-26OCT3017-T77499.99",
      "ko": "2026-10-30T21:05",
      "r": 0.294,
@@ -7071,6 +7112,7 @@
      "w": 0.08
     },
     {
+     "at": "2026-10-31",
      "id": "crypto_fav_band_below:KXBTCD-26OCT3117-T77749.99",
      "ko": "2026-10-31T21:05",
      "r": 0.2473,
@@ -7079,6 +7121,7 @@
      "w": 0.08
     },
     {
+     "at": "2026-11-01",
      "id": "crypto_fav_band_below:KXBTCD-26NOV0117-T77999.99",
      "ko": "2026-11-01T22:05",
      "r": 0.3803,
@@ -7087,6 +7130,7 @@
      "w": 0.08
     },
     {
+     "at": "2026-11-02",
      "id": "crypto_fav_band_below:KXBTCD-26NOV0217-T77249.99",
      "ko": "2026-11-02T22:05",
      "r": 0.2625,
@@ -7095,6 +7139,7 @@
      "w": 0.08
     },
     {
+     "at": "2026-11-03",
      "id": "crypto_fav_band_below:KXBTCD-26NOV0317-T77999.99",
      "ko": "2026-11-03T22:05",
      "r": null,
@@ -7103,6 +7148,7 @@
      "w": null
     },
     {
+     "at": "2026-11-03",
      "id": "crypto_fav_band_below:KXSOLD-26NOV0317-T93.9999",
      "ko": "2026-11-03T22:05",
      "r": 0.2942,
@@ -7111,6 +7157,7 @@
      "w": 0.98
     },
     {
+     "at": "2026-11-05",
      "id": "crypto_fav_band_below:KXBTCD-26NOV0517-T76499.99",
      "ko": "2026-11-05T22:05",
      "r": 0.3273,
@@ -7119,6 +7166,7 @@
      "w": 1.03
     },
     {
+     "at": "2026-11-06",
      "id": "crypto_fav_band_below:KXETHD-26NOV0617-T2239.99",
      "ko": "2026-11-06T22:05",
      "r": 0.3444,
@@ -7127,6 +7175,7 @@
      "w": 1.02
     },
     {
+     "at": "2026-11-08",
      "id": "crypto_fav_band_below:KXBTCD-26NOV0817-T75999.99",
      "ko": "2026-11-08T22:05",
      "r": 0.3273,
@@ -7135,6 +7184,7 @@
      "w": 1.03
     },
     {
+     "at": "2026-11-09",
      "id": "crypto_fav_band_below:KXBTCD-26NOV0917-T74749.99",
      "ko": "2026-11-09T22:05",
      "r": -1.0,
@@ -7143,6 +7193,7 @@
      "w": 1.0
     },
     {
+     "at": "2026-11-10",
      "id": "crypto_fav_band_below:KXETHD-26NOV1017-T2059.99",
      "ko": "2026-11-10T22:05",
      "r": 0.2475,
@@ -7151,6 +7202,7 @@
      "w": 1.01
     },
     {
+     "at": "2026-11-11",
      "id": "crypto_fav_band_below:KXBTCD-26NOV1117-T74749.99",
      "ko": "2026-11-11T22:05",
      "r": 0.3992,
@@ -7159,6 +7211,7 @@
      "w": 0.98
     },
     {
+     "at": "2026-11-12",
      "id": "crypto_fav_band_below:KXBTCD-26NOV1217-T72249.99",
      "ko": "2026-11-12T22:05",
      "r": null,
@@ -7167,6 +7220,7 @@
      "w": null
     },
     {
+     "at": "2026-11-13",
      "id": "crypto_fav_band_below:KXETHD-26NOV1317-T1959.99",
      "ko": "2026-11-13T22:05",
      "r": 0.2475,
@@ -7175,6 +7229,7 @@
      "w": 1.01
     },
     {
+     "at": "2026-11-14",
      "id": "crypto_fav_band_below:KXBTCD-26NOV1417-T66249.99",
      "ko": "2026-11-14T22:05",
      "r": 0.3444,
@@ -7183,6 +7238,7 @@
      "w": 1.02
     },
     {
+     "at": "2026-11-16",
      "id": "crypto_fav_band_below:KXBTCD-26NOV1617-T65249.99",
      "ko": "2026-11-16T22:05",
      "r": -1.0,
@@ -7191,6 +7247,7 @@
      "w": 0.99
     },
     {
+     "at": "2026-11-17",
      "id": "crypto_fav_band_below:KXBTCD-26NOV1717-T64249.99",
      "ko": "2026-11-17T22:05",
      "r": -1.0,
@@ -7199,6 +7256,7 @@
      "w": 1.01
     },
     {
+     "at": "2026-11-18",
      "id": "crypto_fav_band_below:KXBTCD-26NOV1817-T63499.99",
      "ko": "2026-11-18T22:05",
      "r": 0.3273,
@@ -7207,6 +7265,7 @@
      "w": 1.03
     },
     {
+     "at": "2026-11-18",
      "id": "crypto_fav_band_below:KXXRPD-26NOV1817-T0.9799",
      "ko": "2026-11-18T22:05",
      "r": 0.2475,
@@ -7215,6 +7274,7 @@
      "w": 1.01
     },
     {
+     "at": "2026-11-19",
      "id": "crypto_fav_band_below:KXSOLD-26NOV1917-T73.9999",
      "ko": "2026-11-19T22:05",
      "r": null,
@@ -7223,6 +7283,7 @@
      "w": null
     },
     {
+     "at": "2026-11-20",
      "id": "crypto_fav_band_below:KXBTCD-26NOV2017-T59499.99",
      "ko": "2026-11-20T22:05",
      "r": 0.3622,
@@ -7231,6 +7292,7 @@
      "w": 1.0
     },
     {
+     "at": "2026-11-21",
      "id": "crypto_fav_band_below:KXBTCD-26NOV2117-T60499.99",
      "ko": "2026-11-21T22:05",
      "r": 0.2942,
@@ -7239,6 +7301,7 @@
      "w": 0.98
     },
     {
+     "at": "2026-11-21",
      "id": "crypto_fav_band_below:KXXRPD-26NOV2117-T0.9399",
      "ko": "2026-11-21T22:05",
      "r": 0.2626,
@@ -7247,6 +7310,7 @@
      "w": 1.0
     },
     {
+     "at": "2026-11-22",
      "id": "crypto_fav_band_below:KXBTCD-26NOV2217-T60999.99",
      "ko": "2026-11-22T22:05",
      "r": 0.3104,
@@ -7255,6 +7319,7 @@
      "w": 1.04
     },
     {
+     "at": "2026-11-22",
      "id": "crypto_fav_band_below:KXHYPED-26NOV2217-T62.9999",
      "ko": "2026-11-22T22:05",
      "r": 0.3444,
@@ -7263,6 +7328,7 @@
      "w": 1.02
     },
     {
+     "at": "2026-11-23",
      "id": "crypto_fav_band_below:KXSOLD-26NOV2317-T73.9999",
      "ko": "2026-11-23T22:05",
      "r": 0.2942,
@@ -7271,6 +7337,7 @@
      "w": 0.98
     },
     {
+     "at": "2026-11-24",
      "id": "crypto_fav_band_below:KXETHD-26NOV2417-T1699.99",
      "ko": "2026-11-24T22:05",
      "r": 0.2626,
@@ -7279,6 +7346,7 @@
      "w": 1.0
     },
     {
+     "at": "2026-11-25",
      "id": "crypto_fav_band_below:KXBTCD-26NOV2517-T59999.99",
      "ko": "2026-11-25T22:05",
      "r": -1.0,
@@ -7287,6 +7355,7 @@
      "w": 0.99
     },
     {
+     "at": "2026-11-25",
      "id": "crypto_fav_band_below:KXHYPED-26NOV2517-T60.9999",
      "ko": "2026-11-25T22:05",
      "r": -1.0,
@@ -7295,6 +7364,7 @@
      "w": 0.98
     },
     {
+     "at": "2026-11-26",
      "id": "crypto_fav_band_below:KXBTCD-26NOV2617-T60749.99",
      "ko": "2026-11-26T22:05",
      "r": null,
@@ -7303,6 +7373,7 @@
      "w": null
     },
     {
+     "at": "2026-11-28",
      "id": "crypto_fav_band_below:KXBTCD-26NOV2817-T59499.99",
      "ko": "2026-11-28T22:05",
      "r": 0.3104,
@@ -7311,6 +7382,7 @@
      "w": 1.04
     },
     {
+     "at": "2026-11-28",
      "id": "crypto_fav_band_below:KXHYPED-26NOV2817-T62.9999",
      "ko": "2026-11-28T22:05",
      "r": null,
@@ -7319,20 +7391,38 @@
      "w": null
     },
     {
+     "at": "2026-11-29",
      "id": "crypto_fav_band_below:KXBTCD-26NOV2917-T60999.99",
      "ko": "2026-11-29T22:05",
      "r": 0.2475,
      "side": "no",
      "st": "won",
      "w": 1.01
+    },
+    {
+     "at": "2026-11-30",
+     "id": "crypto_fav_band_below:KXBTCD-26NOV3017-T58749.99",
+     "ko": "2026-11-30T22:05",
+     "r": -1.0,
+     "side": "no",
+     "st": "lost",
+     "w": 1.02
+    },
+    {
+     "at": "2026-11-30",
+     "id": "crypto_fav_band_below:KXSOLD-26NOV3017-T70.9999",
+     "ko": "2026-11-30T22:05",
+     "r": -1.0,
+     "side": "no",
+     "st": "lost",
+     "w": 1.01
     }
    ],
    "refused": {
-    "crypto_fav_band_below:KXBTCD-26NOV2317-T61999.99": "outside the price band",
     "crypto_fav_band_below:KXBTCD-26NOV2417-T60499.99": "outside the price band",
     "crypto_fav_band_below:KXBTCD-26NOV2617-T60749.99": "outside the price band",
     "crypto_fav_band_below:KXETHD-26NOV2517-T1689.99": "outside the price band",
-    "crypto_fav_band_below:KXHYPED-26NOV2317-T65.9999": "wide spread",
+    "crypto_fav_band_below:KXETHD-26NOV3017-T1639.99": "outside the price band",
     "crypto_fav_band_below:KXHYPED-26NOV2817-T62.9999": "outside the price band",
     "crypto_fav_band_below:KXHYPED-26NOV2917-T66.9999": "price above the cap",
     "crypto_fav_band_below:KXSOLD-26NOV2417-T69.9999": "outside the price band",
@@ -7347,6 +7437,7 @@
    "entered": "2026-10-20T05:00:00+00:00",
    "orders": [
     {
+     "at": "2026-10-21",
      "id": "econ_nc_yes:KXDIESELD-26OCT21-T6.310",
      "ko": "2026-10-21T03:59",
      "r": 0.0387,
@@ -7355,6 +7446,7 @@
      "w": 1.0
     },
     {
+     "at": "2026-10-24",
      "id": "econ_nc_yes:KXDIESELD-26OCT24-T6.330",
      "ko": "2026-10-24T03:59",
      "r": 0.0387,
@@ -7363,6 +7455,7 @@
      "w": 1.0
     },
     {
+     "at": "2026-10-30",
      "id": "econ_nc_yes:KXDIESELD-26OCT30-T6.315",
      "ko": "2026-10-30T03:59",
      "r": 0.019,
@@ -7371,6 +7464,7 @@
      "w": 1.02
     },
     {
+     "at": "2026-11-02",
      "id": "econ_nc_yes:KXAAAGASD-26NOV02-4.1650",
      "ko": "2026-11-02T04:59",
      "r": 0.0287,
@@ -7379,6 +7473,7 @@
      "w": 1.01
     },
     {
+     "at": "2026-11-10",
      "id": "econ_nc_yes:KXDIESELD-26NOV10-T6.155",
      "ko": "2026-11-10T04:59",
      "r": 0.0489,
@@ -7387,6 +7482,7 @@
      "w": 0.99
     },
     {
+     "at": "2026-11-16",
      "id": "econ_nc_yes:KXAAAGASD-26NOV16-3.8100",
      "ko": "2026-11-16T04:59",
      "r": 0.0287,
@@ -7395,6 +7491,7 @@
      "w": 1.01
     },
     {
+     "at": "2026-11-19",
      "id": "econ_nc_yes:KXAAAGASD-26NOV19-3.7200",
      "ko": "2026-11-19T04:59",
      "r": 0.0287,
@@ -7403,6 +7500,7 @@
      "w": 1.01
     },
     {
+     "at": "2026-11-20",
      "id": "econ_nc_yes:KXDIESELD-26NOV20-T5.895",
      "ko": "2026-11-20T04:59",
      "r": 0.0808,
@@ -7411,6 +7509,7 @@
      "w": 0.96
     },
     {
+     "at": "2026-11-22",
      "id": "econ_nc_yes:KXDIESELD-26NOV22-T5.840",
      "ko": "2026-11-22T04:59",
      "r": 0.019,
@@ -7419,6 +7518,7 @@
      "w": 1.02
     },
     {
+     "at": "2026-11-25",
      "id": "econ_nc_yes:KXDIESELD-26NOV25-T5.760",
      "ko": "2026-11-25T04:59",
      "r": 0.0287,
@@ -7427,6 +7527,7 @@
      "w": 1.01
     },
     {
+     "at": "2026-11-26",
      "id": "econ_nc_yes:KXDIESELD-26NOV26-T5.720",
      "ko": "2026-11-26T04:59",
      "r": 0.019,
@@ -7435,6 +7536,7 @@
      "w": 1.02
     },
     {
+     "at": "2026-11-27",
      "id": "econ_nc_yes:KXAAAGASD-26NOV27-3.5450",
      "ko": "2026-11-27T04:59",
      "r": 0.0489,
@@ -7443,6 +7545,7 @@
      "w": 0.99
     },
     {
+     "at": "2026-11-28",
      "id": "econ_nc_yes:KXAAAGASD-26NOV28-3.5300",
      "ko": "2026-11-28T04:59",
      "r": 0.1034,
@@ -7451,6 +7554,7 @@
      "w": 0.94
     },
     {
+     "at": "2026-11-28",
      "id": "econ_nc_yes:KXDIESELD-26NOV28-T5.665",
      "ko": "2026-11-28T04:59",
      "r": 0.1034,
@@ -7459,6 +7563,7 @@
      "w": 0.94
     },
     {
+     "at": "2026-11-29",
      "id": "econ_nc_yes:KXDIESELD-26NOV29-T5.655",
      "ko": "2026-11-29T04:59",
      "r": 0.0387,
@@ -7467,20 +7572,40 @@
      "w": 1.0
     },
     {
+     "at": "2026-11-30",
      "id": "econ_nc_yes:KXAAAGASD-26NOV30-3.5050",
      "ko": "2026-11-30T04:59",
-     "r": null,
+     "r": 0.0387,
      "side": "yes",
-     "st": "open",
+     "st": "won",
      "w": 1.0
     },
     {
+     "at": "2026-11-30",
      "id": "econ_nc_yes:KXDIESELD-26NOV30-T5.630",
      "ko": "2026-11-30T04:59",
+     "r": 0.0387,
+     "side": "yes",
+     "st": "won",
+     "w": 1.0
+    },
+    {
+     "at": "2026-12-01",
+     "id": "econ_nc_yes:KXAAAGASD-26DEC01-3.4850",
+     "ko": "2026-12-01T04:59",
      "r": null,
      "side": "yes",
      "st": "open",
-     "w": 1.0
+     "w": 1.02
+    },
+    {
+     "at": "2026-12-01",
+     "id": "econ_nc_yes:KXDIESELD-26DEC01-T5.610",
+     "ko": "2026-12-01T04:59",
+     "r": null,
+     "side": "yes",
+     "st": "open",
+     "w": 1.02
     }
    ],
    "refused": {
@@ -7491,6 +7616,7 @@
    "entered": "2026-11-22T19:19:22+00:00",
    "orders": [
     {
+     "at": "2026-11-26",
      "id": "ere_o15:KXEREDIVISIETOTAL-26NOV28EXCTEL-2",
      "ko": "2026-11-28T15:30",
      "r": -1.0,
@@ -7505,6 +7631,7 @@
    "entered": "2026-11-08T06:00:00+00:00",
    "orders": [
     {
+     "at": "2026-11-09",
      "id": "finance_spx_nc_no:KXINXU-26NOV09H1600-T7574.9999",
      "ko": "2026-11-09T21:00",
      "r": 0.1269,
@@ -7513,6 +7640,7 @@
      "w": 0.95
     },
     {
+     "at": "2026-11-11",
      "id": "finance_spx_nc_no:KXINXU-26NOV11H1600-T7654.9999",
      "ko": "2026-11-11T21:00",
      "r": 0.1034,
@@ -7521,6 +7649,7 @@
      "w": 0.97
     },
     {
+     "at": "2026-11-12",
      "id": "finance_spx_nc_no:KXINXU-26NOV12H1600-T7664.9999",
      "ko": "2026-11-12T21:00",
      "r": 0.07,
@@ -7529,6 +7658,7 @@
      "w": 1.0
     },
     {
+     "at": "2026-11-16",
      "id": "finance_spx_nc_no:KXINXU-26NOV16H1600-T7494.9999",
      "ko": "2026-11-16T21:00",
      "r": 0.0808,
@@ -7537,6 +7667,7 @@
      "w": 0.99
     },
     {
+     "at": "2026-11-19",
      "id": "finance_spx_nc_no:KXINXU-26NOV19H1600-T7399.9999",
      "ko": "2026-11-19T21:00",
      "r": 0.019,
@@ -7545,6 +7676,7 @@
      "w": 1.05
     },
     {
+     "at": "2026-11-20",
      "id": "finance_spx_nc_no:KXINXU-26NOV20H1600-T7159.9999",
      "ko": "2026-11-20T21:00",
      "r": 0.019,
@@ -7553,6 +7685,7 @@
      "w": 1.05
     },
     {
+     "at": "2026-11-24",
      "id": "finance_spx_nc_no:KXINXU-26NOV24H1600-T7274.9999",
      "ko": "2026-11-24T21:00",
      "r": 0.0605,
@@ -7562,19 +7695,20 @@
     }
    ],
    "refused": {
-    "finance_spx_nc_no:KXINXU-26NOV23H1600-T7299.9999": "price outside the band at the follower's read",
-    "finance_spx_nc_no:KXINXU-26NOV25H1600-T7184.9999": "price outside the band at the follower's read"
+    "finance_spx_nc_no:KXINXU-26NOV25H1600-T7184.9999": "price outside the band at the follower's read",
+    "finance_spx_nc_no:KXINXU-26NOV30H1600-T7374.9999": "price outside the band at the follower's read"
    }
   },
   "gas_week_cheap_no|gas_week": {
    "entered": "2026-11-22T21:00:00+00:00",
    "orders": [
     {
+     "at": "2026-11-23",
      "id": "gas_week_cheap_no:KXAAAGASW-26NOV30-3.4800",
      "ko": "2026-11-23T21:01",
-     "r": null,
+     "r": -1.0,
      "side": "no",
-     "st": "open",
+     "st": "lost",
      "w": 1.0
     }
    ],
@@ -7584,6 +7718,7 @@
    "entered": "2026-11-22T19:19:22+00:00",
    "orders": [
     {
+     "at": "2026-10-01",
      "id": "",
      "ko": "2026-10-02T18:45",
      "r": 0.25,
@@ -7592,6 +7727,7 @@
      "w": 1.05
     },
     {
+     "at": "2026-10-03",
      "id": "",
      "ko": "2026-10-03T16:00",
      "r": 0.3158,
@@ -7600,6 +7736,7 @@
      "w": 1.0
     },
     {
+     "at": "2026-10-02",
      "id": "",
      "ko": "2026-10-03T18:00",
      "r": 0.3442,
@@ -7608,6 +7745,7 @@
      "w": 0.42
     },
     {
+     "at": "2026-10-04",
      "id": "",
      "ko": "2026-10-04T16:00",
      "r": -1.0,
@@ -7616,6 +7754,7 @@
      "w": 0.82
     },
     {
+     "at": "2026-10-03",
      "id": "",
      "ko": "2026-10-05T18:45",
      "r": -1.0,
@@ -7624,6 +7763,7 @@
      "w": 1.07
     },
     {
+     "at": "2026-10-04",
      "id": "",
      "ko": "2026-10-06T18:45",
      "r": 0.2987,
@@ -7632,6 +7772,7 @@
      "w": 1.01
     },
     {
+     "at": "2026-10-05",
      "id": "",
      "ko": "2026-10-06T23:45",
      "r": 0.362,
@@ -7646,6 +7787,7 @@
    "entered": "2026-11-06T15:00:00+00:00",
    "orders": [
     {
+     "at": "2026-11-07",
      "id": "sr_a2:KXBUNDESLIGATOTAL-26NOV07RBLFCA-4",
      "ko": "2026-11-07T14:30",
      "r": 0.6474,
@@ -7660,9 +7802,19 @@
    "entered": "2026-11-06T15:00:00+00:00",
    "orders": [
     {
+     "at": "2026-11-29",
      "id": "sr_a3:KXLALIGATOTAL-26NOV29VCFOSA-4",
      "ko": "2026-11-29T13:00",
      "r": 0.2473,
+     "side": "no",
+     "st": "won",
+     "w": 0.98
+    },
+    {
+     "at": "2026-11-30",
+     "id": "sr_a3:KXLALIGATOTAL-26NOV30ESPGET-4",
+     "ko": "2026-11-30T20:00",
+     "r": 0.2183,
      "side": "no",
      "st": "won",
      "w": 1.0
@@ -7674,6 +7826,7 @@
    "entered": "2026-10-21T23:00:00+00:00",
    "orders": [
     {
+     "at": "2026-10-24",
      "id": "sr_a6:KXEPLTOTAL-26OCT24ARSEVE-3",
      "ko": "2026-10-24T14:00",
      "r": 1.0947,
@@ -7682,6 +7835,7 @@
      "w": 1.0
     },
     {
+     "at": "2026-10-24",
      "id": "sr_a6:KXEPLTOTAL-26OCT24CFCTOT-3",
      "ko": "2026-10-24T16:30",
      "r": 1.4588,
@@ -7690,6 +7844,7 @@
      "w": 0.85
     },
     {
+     "at": "2026-10-25",
      "id": "sr_a6:KXEPLTOTAL-26OCT25HULBRE-3",
      "ko": "2026-10-25T14:00",
      "r": 1.2361,
@@ -7698,6 +7853,7 @@
      "w": 0.94
     },
     {
+     "at": "2026-10-31",
      "id": "sr_a6:KXEPLTOTAL-26OCT31BRENFO-3",
      "ko": "2026-10-31T15:00",
      "r": 1.2361,
@@ -7706,6 +7862,7 @@
      "w": 0.94
     },
     {
+     "at": "2026-10-31",
      "id": "sr_a6:KXEPLTOTAL-26OCT31HULIPS-3",
      "ko": "2026-10-31T15:00",
      "r": -1.0,
@@ -7714,6 +7871,7 @@
      "w": 0.54
     },
     {
+     "at": "2026-10-31",
      "id": "sr_a6:KXEPLTOTAL-26OCT31AVLFUL-3",
      "ko": "2026-10-31T20:00",
      "r": 1.0517,
@@ -7722,6 +7880,7 @@
      "w": 1.02
     },
     {
+     "at": "2026-11-06",
      "id": "sr_a6:KXEPLTOTAL-26NOV06EVECOV-3",
      "ko": "2026-11-06T20:00",
      "r": -1.0,
@@ -7730,6 +7889,7 @@
      "w": 0.98
     },
     {
+     "at": "2026-11-07",
      "id": "sr_a6:KXEPLTOTAL-26NOV07ARSHUL-3",
      "ko": "2026-11-07T15:00",
      "r": 1.6589,
@@ -7738,6 +7898,7 @@
      "w": 0.79
     },
     {
+     "at": "2026-11-21",
      "id": "sr_a6:KXEPLTOTAL-26NOV21TOTIPS-3",
      "ko": "2026-11-21T15:00",
      "r": 1.5227,
@@ -7746,6 +7907,7 @@
      "w": 10.38
     },
     {
+     "at": "2026-11-22",
      "id": "sr_a6:KXEPLTOTAL-26NOV22HULBRI-3",
      "ko": "2026-11-22T14:00",
      "r": 1.0517,
@@ -7754,6 +7916,7 @@
      "w": 10.21
     },
     {
+     "at": "2026-11-23",
      "id": "sr_a6:KXEPLTOTAL-26NOV23BREEVE-3",
      "ko": "2026-11-23T20:00",
      "r": -1.0,
@@ -7762,6 +7925,7 @@
      "w": 10.1
     },
     {
+     "at": "2026-11-29",
      "id": "sr_a6:KXEPLTOTAL-26NOV29EVELFC-3",
      "ko": "2026-11-29T12:00",
      "r": 1.2883,
@@ -7770,6 +7934,7 @@
      "w": 10.07
     },
     {
+     "at": "2026-11-29",
      "id": "sr_a6:KXEPLTOTAL-26NOV29FULBOU-3",
      "ko": "2026-11-29T14:05",
      "r": -1.0,
@@ -7784,6 +7949,7 @@
    "entered": "2026-10-29T00:59:00+00:00",
    "orders": [
     {
+     "at": "2026-11-01",
      "id": "sr_c3:KXSERIEATOTAL-26NOV01JUVNAP-3",
      "ko": "2026-11-01T19:45",
      "r": -1.0,
@@ -7792,6 +7958,7 @@
      "w": 1.0
     },
     {
+     "at": "2026-11-08",
      "id": "sr_c3:KXSERIEATOTAL-26NOV08FIOJUV-3",
      "ko": "2026-11-08T19:45",
      "r": 0.8957,
@@ -7806,6 +7973,7 @@
    "entered": "2026-10-29T00:59:00+00:00",
    "orders": [
     {
+     "at": "2026-11-01",
      "id": "sr_c4:KXSERIEATOTAL-26NOV01LAZCAG-3",
      "ko": "2026-11-01T14:00",
      "r": 0.8265,
@@ -7814,6 +7982,7 @@
      "w": 1.0
     },
     {
+     "at": "2026-11-08",
      "id": "sr_c4:KXSERIEATOTAL-26NOV08GENACM-3",
      "ko": "2026-11-08T14:00",
      "r": 1.187,
@@ -7822,6 +7991,7 @@
      "w": 1.67
     },
     {
+     "at": "2026-11-28",
      "id": "sr_c4:KXSERIEATOTAL-26NOV28TORLAZ-3",
      "ko": "2026-11-28T17:00",
      "r": 0.8957,
@@ -7836,6 +8006,7 @@
    "entered": "2026-11-08T12:00:00+00:00",
    "orders": [
     {
+     "at": "2026-11-08",
      "id": "st_t1h:KXEPLTEAMTOTAL-26NOV08BRIBRE-BRI2",
      "ko": "2026-11-08T14:00",
      "r": 0.703,
@@ -7844,6 +8015,7 @@
      "w": 0.06
     },
     {
+     "at": "2026-11-08",
      "id": "st_t1h:KXSERIEATEAMTOTAL-26NOV08INTCOM-INT2",
      "ko": "2026-11-08T17:00",
      "r": 0.7322,
@@ -7852,6 +8024,7 @@
      "w": 0.06
     },
     {
+     "at": "2026-11-21",
      "id": "st_t1h:KXLIGUE1TEAMTOTAL-26NOV21NICPSG-NIC2",
      "ko": "2026-11-21T16:15",
      "r": 1.8945,
@@ -7860,6 +8033,7 @@
      "w": 1.0
     },
     {
+     "at": "2026-11-22",
      "id": "st_t1h:KXSERIEATEAMTOTAL-26NOV22ACMFRO-ACM2",
      "ko": "2026-11-22T17:00",
      "r": 0.4588,
@@ -7868,6 +8042,7 @@
      "w": 0.99
     },
     {
+     "at": "2026-11-24",
      "id": "st_t1h:KXUCLTEAMTOTAL-26NOV24FEYFCP-FEY2",
      "ko": "2026-11-24T20:00",
      "r": -1.0,
@@ -7876,6 +8051,7 @@
      "w": 1.01
     },
     {
+     "at": "2026-11-25",
      "id": "st_t1h:KXUCLTEAMTOTAL-26NOV25BRULFC-BRU2",
      "ko": "2026-11-25T20:00",
      "r": -1.0,
@@ -7884,6 +8060,7 @@
      "w": 1.02
     },
     {
+     "at": "2026-11-25",
      "id": "st_t1h:KXUCLTEAMTOTAL-26NOV25PSGROM-PSG2",
      "ko": "2026-11-25T20:00",
      "r": 0.3444,
@@ -7892,6 +8069,7 @@
      "w": 1.0
     },
     {
+     "at": "2026-11-27",
      "id": "st_t1h:KXLIGUE1TEAMTOTAL-26NOV27STBPAR-STB2",
      "ko": "2026-11-27T19:45",
      "r": -1.0,
@@ -7900,6 +8078,7 @@
      "w": 1.03
     },
     {
+     "at": "2026-11-29",
      "id": "st_t1h:KXSERIEATEAMTOTAL-26NOV29COMJUV-COM2",
      "ko": "2026-11-29T19:45",
      "r": 0.8958,
@@ -7916,6 +8095,7 @@
    "entered": "2026-10-01T16:20:16+00:00",
    "orders": [
     {
+     "at": "2026-10-01",
      "id": "",
      "ko": "2026-10-02T14:00",
      "r": 0.2183,
@@ -7924,6 +8104,7 @@
      "w": 0.09
     },
     {
+     "at": "2026-10-04",
      "id": "",
      "ko": "2026-10-06T14:00",
      "r": 0.4588,
@@ -7932,6 +8113,7 @@
      "w": 0.07
     },
     {
+     "at": "2026-11-11",
      "id": "team1_form_l5:KXUEFANLTEAMTOTAL-26NOV13MDAKAZ-KAZ1",
      "ko": "2026-11-13T17:00",
      "r": 0.3805,
@@ -7940,6 +8122,7 @@
      "w": 1.09
     },
     {
+     "at": "2026-11-14",
      "id": "team1_form_l5:KXUEFANLTEAMTOTAL-26NOV16FROMDA-FRO1",
      "ko": "2026-11-16T15:00",
      "r": 0.1773,
@@ -7948,6 +8131,7 @@
      "w": 1.0
     },
     {
+     "at": "2026-11-14",
      "id": "team1_form_l5:KXUEFANLTEAMTOTAL-26NOV16KAZSVK-SVK1",
      "ko": "2026-11-16T15:00",
      "r": 0.1642,
@@ -7956,6 +8140,7 @@
      "w": 1.01
     },
     {
+     "at": "2026-11-15",
      "id": "team1_form_l5:KXUEFANLTEAMTOTAL-26NOV17DENNOR-DEN1",
      "ko": "2026-11-17T19:45",
      "r": 0.1773,
@@ -7975,20 +8160,31 @@
    "entered": "2026-11-06T21:10:55+00:00",
    "orders": [
     {
+     "at": "2026-11-20",
      "id": "u35_low_scoring:KXTACAPORTTOTAL-26NOV21VITBRA-4",
      "ko": "2026-11-21T20:30",
      "r": 0.2625,
      "side": "no",
      "st": "won",
-     "w": 1.0
+     "w": 1.16
     },
     {
+     "at": "2026-11-29",
      "id": "u35_low_scoring:KXDFBPOKALTOTAL-26DEC01HOKKOE-4",
      "ko": "2026-12-01T17:00",
      "r": null,
      "side": "no",
      "st": "open",
-     "w": 0.79
+     "w": 0.91
+    },
+    {
+     "at": "2026-11-30",
+     "id": "u35_low_scoring:KXKNVBCUPTOTAL-26DEC01WILEXC-4",
+     "ko": "2026-12-01T19:00",
+     "r": null,
+     "side": "no",
+     "st": "open",
+     "w": 1.0
     }
    ],
    "refused": {}
@@ -7997,6 +8193,7 @@
    "entered": "2026-10-04T07:03:02+00:00",
    "orders": [
     {
+     "at": "2026-11-11",
      "id": "u35_low_scoring:KXINTLFRIENDLYTOTAL-26NOV13QATAUS-4",
      "ko": "2026-11-13T14:45",
      "r": 0.2626,
@@ -8005,6 +8202,7 @@
      "w": 1.0
     },
     {
+     "at": "2026-11-11",
      "id": "u35_low_scoring:KXUEFANLTOTAL-26NOV13MDAKAZ-4",
      "ko": "2026-11-13T17:00",
      "r": 0.1908,
@@ -8013,6 +8211,7 @@
      "w": 0.97
     },
     {
+     "at": "2026-11-11",
      "id": "u35_low_scoring:KXUEFANLTOTAL-26NOV13ANDGIB-4",
      "ko": "2026-11-13T19:45",
      "r": 0.1151,
@@ -8021,6 +8220,7 @@
      "w": 1.03
     },
     {
+     "at": "2026-11-11",
      "id": "u35_low_scoring:KXUEFANLTOTAL-26NOV13LIEAZE-4",
      "ko": "2026-11-13T19:45",
      "r": 0.2626,
@@ -8029,6 +8229,7 @@
      "w": 1.0
     },
     {
+     "at": "2026-11-11",
      "id": "u35_low_scoring:KXUEFANLTOTAL-26NOV13LUXEST-4",
      "ko": "2026-11-13T19:45",
      "r": 0.1908,
@@ -8037,6 +8238,7 @@
      "w": 0.97
     },
     {
+     "at": "2026-11-11",
      "id": "u35_low_scoring:KXUEFANLTOTAL-26NOV13SCOMKD-4",
      "ko": "2026-11-13T19:45",
      "r": 0.459,
@@ -8045,6 +8247,7 @@
      "w": 1.01
     },
     {
+     "at": "2026-11-12",
      "id": "u35_low_scoring:KXINTLFRIENDLYTOTAL-26NOV13PERBOL-4",
      "ko": "2026-11-14T01:00",
      "r": 0.2781,
@@ -8053,6 +8256,7 @@
      "w": 0.98
     },
     {
+     "at": "2026-11-12",
      "id": "u35_low_scoring:KXUEFANLTOTAL-26NOV14KOSISR-4",
      "ko": "2026-11-14T14:00",
      "r": 0.3622,
@@ -8061,6 +8265,7 @@
      "w": 1.0
     },
     {
+     "at": "2026-11-12",
      "id": "u35_low_scoring:KXUEFANLTOTAL-26NOV14NIRUKR-4",
      "ko": "2026-11-14T19:45",
      "r": 0.1773,
@@ -8069,6 +8274,7 @@
      "w": 0.98
     },
     {
+     "at": "2026-11-14",
      "id": "u35_low_scoring:KXUEFANLTOTAL-26NOV16LTULIE-4",
      "ko": "2026-11-16T17:00",
      "r": 0.3992,
@@ -8077,6 +8283,7 @@
      "w": 0.97
     },
     {
+     "at": "2026-11-15",
      "id": "u35_low_scoring:KXINTLFRIENDLYTOTAL-26NOV16ANDAZE-4",
      "ko": "2026-11-16T18:00",
      "r": -1.0,
@@ -8085,6 +8292,7 @@
      "w": 1.0
     },
     {
+     "at": "2026-11-14",
      "id": "u35_low_scoring:KXUEFANLTOTAL-26NOV16GRESRB-4",
      "ko": "2026-11-16T19:45",
      "r": 0.459,
@@ -8093,6 +8301,7 @@
      "w": 1.01
     },
     {
+     "at": "2026-11-14",
      "id": "u35_low_scoring:KXUEFANLTOTAL-26NOV16MKDSLO-4",
      "ko": "2026-11-16T19:45",
      "r": 0.2185,
@@ -8101,6 +8310,7 @@
      "w": 1.03
     },
     {
+     "at": "2026-11-15",
      "id": "u35_low_scoring:KXUEFANLTOTAL-26NOV17BIHROU-4",
      "ko": "2026-11-17T19:45",
      "r": 0.3104,
@@ -8109,6 +8319,7 @@
      "w": 1.04
     },
     {
+     "at": "2026-11-15",
      "id": "u35_low_scoring:KXUEFANLTOTAL-26NOV17UKRGEO-4",
      "ko": "2026-11-17T19:45",
      "r": 0.2475,
@@ -8123,6 +8334,7 @@
  "pulled": {
   "btts_form_l10_fade|soccer_btts": [
    {
+    "at": "2026-10-16",
     "id": "btts_form_l10_fade:KXBUNDESLIGABTTS-26OCT16SGEKOE-BTTS",
     "ko": "2026-10-16T18:30",
     "r": 2.4002,
@@ -8130,6 +8342,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-16",
     "id": "btts_form_l10_fade:KXLIGUE1BTTS-26OCT16MANTFC-BTTS",
     "ko": "2026-10-16T18:45",
     "r": 1.5221,
@@ -8137,6 +8350,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-16",
     "id": "btts_form_l10_fade:KXBUNDESLIGABTTS-26OCT17SVEFCA-BTTS",
     "ko": "2026-10-17T13:30",
     "r": -1.0,
@@ -8144,6 +8358,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-16",
     "id": "btts_form_l10_fade:KXSCOTTISHPREMBTTS-26OCT17HIBFAL-BTTS",
     "ko": "2026-10-17T14:00",
     "r": -1.0,
@@ -8151,6 +8366,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-16",
     "id": "btts_form_l10_fade:KXLALIGABTTS-26OCT17VILELC-BTTS",
     "ko": "2026-10-17T14:15",
     "r": 1.3425,
@@ -8158,6 +8374,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-16",
     "id": "btts_form_l10_fade:KXEREDIVISIEBTTS-26OCT17ADOPSV-BTTS",
     "ko": "2026-10-17T14:30",
     "r": -1.0,
@@ -8165,6 +8382,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-16",
     "id": "btts_form_l10_fade:KXLIGUE1BTTS-26OCT17RCSPSG-BTTS",
     "ko": "2026-10-17T15:15",
     "r": -1.0,
@@ -8172,6 +8390,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-16",
     "id": "btts_form_l10_fade:KXMLSBTTS-26OCT17PHICLT-BTTS",
     "ko": "2026-10-17T18:30",
     "r": -1.0,
@@ -8179,6 +8398,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-16",
     "id": "btts_form_l10_fade:KXEREDIVISIEBTTS-26OCT17SPAWIL-BTTS",
     "ko": "2026-10-17T19:00",
     "r": -1.0,
@@ -8186,6 +8406,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-16",
     "id": "btts_form_l10_fade:KXMLSBTTS-26OCT17MINSTL-BTTS",
     "ko": "2026-10-17T20:30",
     "r": -1.0,
@@ -8193,6 +8414,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-16",
     "id": "btts_form_l10_fade:KXMLSBTTS-26OCT17ATLMIA-BTTS",
     "ko": "2026-10-17T23:30",
     "r": -1.0,
@@ -8200,6 +8422,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-16",
     "id": "btts_form_l10_fade:KXMLSBTTS-26OCT17NECHI-BTTS",
     "ko": "2026-10-17T23:30",
     "r": 1.8114,
@@ -8207,6 +8430,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-16",
     "id": "btts_form_l10_fade:KXMLSBTTS-26OCT17LAGSD-BTTS",
     "ko": "2026-10-18T02:30",
     "r": -1.0,
@@ -8214,6 +8438,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-16",
     "id": "btts_form_l10_fade:KXMLSBTTS-26OCT17SEAMTL-BTTS",
     "ko": "2026-10-18T02:30",
     "r": -1.0,
@@ -8221,6 +8446,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-16",
     "id": "btts_form_l10_fade:KXEREDIVISIEBTTS-26OCT18GROAJA-BTTS",
     "ko": "2026-10-18T14:45",
     "r": -1.0,
@@ -8228,6 +8454,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-16",
     "id": "btts_form_l10_fade:KXEREDIVISIEBTTS-26OCT18NIJFOR-BTTS",
     "ko": "2026-10-18T18:00",
     "r": -1.0,
@@ -8237,6 +8464,7 @@
   ],
   "bund_o35|soccer_u35": [
    {
+    "at": "2026-10-08",
     "id": "",
     "ko": "2026-10-09T18:30",
     "r": 1.0202,
@@ -8244,6 +8472,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-08",
     "id": "",
     "ko": "2026-10-10T13:30",
     "r": -1.0,
@@ -8251,6 +8480,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-08",
     "id": "",
     "ko": "2026-10-10T13:30",
     "r": 0.4286,
@@ -8258,6 +8488,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-08",
     "id": "",
     "ko": "2026-10-10T13:30",
     "r": 1.1505,
@@ -8265,6 +8496,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-08",
     "id": "",
     "ko": "2026-10-10T13:30",
     "r": -1.0,
@@ -8272,6 +8504,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-08",
     "id": "",
     "ko": "2026-10-10T13:30",
     "r": 1.0202,
@@ -8279,6 +8512,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-08",
     "id": "",
     "ko": "2026-10-10T16:30",
     "r": 0.7624,
@@ -8286,6 +8520,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-09",
     "id": "bund_o35:KXBUNDESLIGATOTAL-26OCT11SCFSCH-4",
     "ko": "2026-10-11T15:30",
     "r": -1.0,
@@ -8293,6 +8528,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-14",
     "id": "bund_o35:KXBUNDESLIGATOTAL-26OCT16SGEKOE-4",
     "ko": "2026-10-16T18:30",
     "r": -1.0,
@@ -8300,6 +8536,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-15",
     "id": "bund_o35:KXBUNDESLIGATOTAL-26OCT17HSVVFB-4",
     "ko": "2026-10-17T13:30",
     "r": -1.0,
@@ -8307,6 +8544,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-15",
     "id": "bund_o35:KXBUNDESLIGATOTAL-26OCT17SCHM05-4",
     "ko": "2026-10-17T13:30",
     "r": -1.0,
@@ -8314,6 +8552,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-15",
     "id": "bund_o35:KXBUNDESLIGATOTAL-26OCT17SVEFCA-4",
     "ko": "2026-10-17T13:30",
     "r": 1.0947,
@@ -8321,6 +8560,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-15",
     "id": "bund_o35:KXBUNDESLIGATOTAL-26OCT17SVWPAD-4",
     "ko": "2026-10-17T13:30",
     "r": 1.2878,
@@ -8328,6 +8568,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-15",
     "id": "bund_o35:KXBUNDESLIGATOTAL-26OCT17UNIBVB-4",
     "ko": "2026-10-17T13:30",
     "r": -1.0,
@@ -8335,6 +8576,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-15",
     "id": "bund_o35:KXBUNDESLIGATOTAL-26OCT17BMURBL-4",
     "ko": "2026-10-17T16:30",
     "r": 0.3803,
@@ -8342,6 +8584,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-16",
     "id": "bund_o35:KXBUNDESLIGATOTAL-26OCT18LEVSCF-4",
     "ko": "2026-10-18T13:30",
     "r": -1.0,
@@ -8349,6 +8592,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-16",
     "id": "bund_o35:KXBUNDESLIGATOTAL-26OCT18BMGTSG-4",
     "ko": "2026-10-18T15:30",
     "r": -1.0,
@@ -8358,6 +8602,7 @@
   ],
   "commod_fav_band|commodities_fav": [
    {
+    "at": "2026-10-09",
     "id": "commod_fav_band:KXWTI-26OCT0914-T90.99",
     "ko": "2026-10-09T18:30",
     "r": 0.2473,
@@ -8365,6 +8610,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-13",
     "id": "commod_fav_band:KXWTI-26OCT1314-T93.49",
     "ko": "2026-10-13T18:30",
     "r": 0.3992,
@@ -8372,6 +8618,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-13",
     "id": "commod_fav_band:KXGOLDD-26OCT1317-T4154",
     "ko": "2026-10-13T21:00",
     "r": 0.362,
@@ -8379,6 +8626,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-14",
     "id": "commod_fav_band:KXWTI-26OCT1414-T94.99",
     "ko": "2026-10-14T18:30",
     "r": 0.7624,
@@ -8386,6 +8634,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-15",
     "id": "commod_fav_band:KXWTI-26OCT1514-T94.49",
     "ko": "2026-10-15T18:30",
     "r": 0.2625,
@@ -8393,6 +8642,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-19",
     "id": "commod_fav_band:KXNATGASD-26OCT1917-T3.320",
     "ko": "2026-10-19T21:00",
     "r": 0.2625,
@@ -8400,6 +8650,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-20",
     "id": "commod_fav_band:KXWTI-26OCT2014-T95.49",
     "ko": "2026-10-20T18:30",
     "r": 0.294,
@@ -8407,6 +8658,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-20",
     "id": "commod_fav_band:KXSILVERD-26OCT2017-T57.75",
     "ko": "2026-10-20T21:00",
     "r": 0.2327,
@@ -8414,6 +8666,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-21",
     "id": "commod_fav_band:KXBRENTD-26OCT2117-T104.50",
     "ko": "2026-10-21T21:00",
     "r": 0.3444,
@@ -8421,6 +8674,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-22",
     "id": "commod_fav_band:KXWTI-26OCT2214-T97.99",
     "ko": "2026-10-22T18:30",
     "r": 0.2473,
@@ -8428,6 +8682,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-22",
     "id": "commod_fav_band:KXSILVERD-26OCT2217-T54.75",
     "ko": "2026-10-22T21:00",
     "r": -1.0,
@@ -8435,6 +8690,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-26",
     "id": "commod_fav_band:KXGOLDD-26OCT2617-T4014",
     "ko": "2026-10-26T21:00",
     "r": 0.2781,
@@ -8442,6 +8698,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-27",
     "id": "commod_fav_band:KXWTI-26OCT2714-T99.49",
     "ko": "2026-10-27T18:30",
     "r": 0.362,
@@ -8449,6 +8706,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-27",
     "id": "commod_fav_band:KXSILVERD-26OCT2717-T54.25",
     "ko": "2026-10-27T21:00",
     "r": 0.2781,
@@ -8456,6 +8714,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-28",
     "id": "commod_fav_band:KXWTI-26OCT2814-T102.99",
     "ko": "2026-10-28T18:30",
     "r": -1.0,
@@ -8463,6 +8722,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-28",
     "id": "commod_fav_band:KXSILVERD-26OCT2817-T53.25",
     "ko": "2026-10-28T21:00",
     "r": 0.3803,
@@ -8470,6 +8730,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-29",
     "id": "commod_fav_band:KXWTI-26OCT2914-T99.49",
     "ko": "2026-10-29T18:30",
     "r": 0.2625,
@@ -8477,6 +8738,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-29",
     "id": "commod_fav_band:KXSILVERD-26OCT2917-T52",
     "ko": "2026-10-29T21:00",
     "r": 0.294,
@@ -8484,6 +8746,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-30",
     "id": "commod_fav_band:KXWTI-26OCT3014-T103.49",
     "ko": "2026-10-30T18:30",
     "r": 0.3803,
@@ -8491,6 +8754,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-02",
     "id": "commod_fav_band:KXWTI-26NOV0214-T96.49",
     "ko": "2026-11-02T19:30",
     "r": -1.0,
@@ -8498,6 +8762,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-02",
     "id": "commod_fav_band:KXGOLDD-26NOV0217-T3944",
     "ko": "2026-11-02T22:00",
     "r": null,
@@ -8506,6 +8771,7 @@
     "w": null
    },
    {
+    "at": "2026-11-03",
     "id": "commod_fav_band:KXWTI-26NOV0314-T94.99",
     "ko": "2026-11-03T19:30",
     "r": 0.294,
@@ -8513,6 +8779,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-03",
     "id": "commod_fav_band:KXSILVERD-26NOV0317-T49.50",
     "ko": "2026-11-03T22:00",
     "r": 0.3272,
@@ -8520,6 +8787,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-04",
     "id": "commod_fav_band:KXBRENTD-26NOV0417-T94.00",
     "ko": "2026-11-04T22:00",
     "r": 0.2475,
@@ -8527,6 +8795,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-05",
     "id": "commod_fav_band:KXBRENTD-26NOV0517-T97.50",
     "ko": "2026-11-05T22:00",
     "r": 0.3444,
@@ -8534,6 +8803,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-05",
     "id": "commod_fav_band:KXSILVERD-26NOV0517-T52.25",
     "ko": "2026-11-05T22:00",
     "r": -1.0,
@@ -8541,6 +8811,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-13",
     "id": "commod_fav_band:KXWTI-26NOV1314-T88.49",
     "ko": "2026-11-13T19:30",
     "r": null,
@@ -8549,6 +8820,7 @@
     "w": null
    },
    {
+    "at": "2026-11-16",
     "id": "commod_fav_band:KXWTI-26NOV1614-T85.99",
     "ko": "2026-11-16T19:30",
     "r": -1.0,
@@ -8556,6 +8828,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-16",
     "id": "commod_fav_band:KXGOLDD-26NOV1617-T3847",
     "ko": "2026-11-16T22:00",
     "r": 0.3103,
@@ -8563,6 +8836,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-17",
     "id": "commod_fav_band:KXGOLDD-26NOV1717-T3854",
     "ko": "2026-11-17T22:00",
     "r": -1.0,
@@ -8570,6 +8844,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-18",
     "id": "commod_fav_band:KXWTI-26NOV1814-T82.49",
     "ko": "2026-11-18T19:30",
     "r": -1.0,
@@ -8577,6 +8852,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-19",
     "id": "commod_fav_band:KXGOLDD-26NOV1917-T3672",
     "ko": "2026-11-19T22:00",
     "r": -1.0,
@@ -8584,6 +8860,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-20",
     "id": "commod_fav_band:KXWTI-26NOV2014-T81.49",
     "ko": "2026-11-20T19:30",
     "r": 0.3992,
@@ -8593,6 +8870,7 @@
   ],
   "corners_team_fade|soccer_corners": [
    {
+    "at": "2026-10-16",
     "id": "corners_team_fade:KXLALIGATCORNERS-26OCT16DEPLEV-DEP6",
     "ko": "2026-10-16T19:00",
     "r": -1.0,
@@ -8600,6 +8878,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-17",
     "id": "corners_team_fade:KXEPLTCORNERS-26OCT17FULHUL-FUL7",
     "ko": "2026-10-17T14:00",
     "r": 0.9324,
@@ -8607,6 +8886,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-17",
     "id": "corners_team_fade:KXLALIGATCORNERS-26OCT17VILELC-VIL7",
     "ko": "2026-10-17T14:15",
     "r": 1.3992,
@@ -8614,6 +8894,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-17",
     "id": "corners_team_fade:KXLALIGATCORNERS-26OCT17RBBBAR-RBB4",
     "ko": "2026-10-17T16:00",
     "r": -1.0,
@@ -8621,6 +8902,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-18",
     "id": "corners_team_fade:KXEPLTCORNERS-26OCT18BOUSUN-BOU6",
     "ko": "2026-10-18T13:00",
     "r": -1.0,
@@ -8628,6 +8910,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-19",
     "id": "corners_team_fade:KXEPLTCORNERS-26OCT19TOTCOV-TOT7",
     "ko": "2026-10-19T19:00",
     "r": -1.0,
@@ -8635,6 +8918,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-20",
     "id": "corners_team_fade:KXUCLTCORNERS-26OCT20FCPPSV-FCP6",
     "ko": "2026-10-20T19:00",
     "r": -1.0,
@@ -8642,6 +8926,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-20",
     "id": "corners_team_fade:KXUCLTCORNERS-26OCT20LFCVIL-LFC7",
     "ko": "2026-10-20T19:00",
     "r": 1.1397,
@@ -8651,6 +8936,7 @@
   ],
   "corners_total_under|soccer_corners": [
    {
+    "at": "2026-10-17",
     "id": "corners_total_under:KXLALIGACORNERS-26OCT17ESPATM-9",
     "ko": "2026-10-17T12:00",
     "r": -1.0,
@@ -8658,6 +8944,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-17",
     "id": "corners_total_under:KXEPLCORNERS-26OCT17MCIIPS-10",
     "ko": "2026-10-17T14:00",
     "r": 1.3992,
@@ -8665,6 +8952,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-18",
     "id": "corners_total_under:KXEPLCORNERS-26OCT18BRICRY-10",
     "ko": "2026-10-18T13:00",
     "r": -1.0,
@@ -8672,6 +8960,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-18",
     "id": "corners_total_under:KXEPLCORNERS-26OCT18LEEMUN-9",
     "ko": "2026-10-18T13:00",
     "r": 1.5221,
@@ -8679,6 +8968,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-18",
     "id": "corners_total_under:KXEPLCORNERS-26OCT18NFOARS-9",
     "ko": "2026-10-18T15:30",
     "r": -1.0,
@@ -8686,6 +8976,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-18",
     "id": "corners_total_under:KXLALIGACORNERS-26OCT18RMASEV-10",
     "ko": "2026-10-18T19:00",
     "r": 1.14,
@@ -8693,6 +8984,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-23",
     "id": "corners_total_under:KXEPLCORNERS-26OCT23IPSNFO-10",
     "ko": "2026-10-23T19:00",
     "r": 0.8957,
@@ -8700,6 +8992,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-24",
     "id": "corners_total_under:KXEPLCORNERS-26OCT24ARSEVE-9",
     "ko": "2026-10-24T14:00",
     "r": -1.0,
@@ -8707,6 +9000,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-25",
     "id": "corners_total_under:KXEPLCORNERS-26OCT25MUNBOU-10",
     "ko": "2026-10-25T14:00",
     "r": 1.0101,
@@ -8714,6 +9008,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-25",
     "id": "corners_total_under:KXLALIGACORNERS-26OCT25BARRMA-10",
     "ko": "2026-10-25T20:00",
     "r": -1.0,
@@ -8721,6 +9016,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-26",
     "id": "corners_total_under:KXLALIGACORNERS-26OCT26SEVOSA-8",
     "ko": "2026-10-26T20:00",
     "r": -1.0,
@@ -8730,6 +9026,7 @@
   ],
   "corners_ucl_fade|soccer_corners": [
    {
+    "at": "2026-10-20",
     "id": "corners_ucl_fade:KXUCLCORNERS-26OCT20MCIAEK-10",
     "ko": "2026-10-20T19:00",
     "r": 0.794,
@@ -8737,6 +9034,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-20",
     "id": "corners_ucl_fade:KXUCLCORNERS-26OCT20PSGBAR-9",
     "ko": "2026-10-20T19:00",
     "r": -1.0,
@@ -8744,6 +9042,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-24",
     "id": "corners_ucl_fade:KXUCLCORNERS-26NOV24RMAPSV-10",
     "ko": "2026-11-24T20:00",
     "r": -1.0,
@@ -8753,6 +9052,7 @@
   ],
   "crypto_eth_fav_both|crypto_fav": [
    {
+    "at": "2026-10-23",
     "id": "crypto_eth_fav_both:KXETHD-26OCT2317-T2409.99",
     "ko": "2026-10-23T21:05",
     "r": 0.547,
@@ -8760,6 +9060,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-24",
     "id": "crypto_eth_fav_both:KXETHD-26OCT2417-T2319.99",
     "ko": "2026-10-24T21:05",
     "r": -1.0,
@@ -8767,6 +9068,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-27",
     "id": "crypto_eth_fav_both:KXETHD-26OCT2717-T2339.99",
     "ko": "2026-10-27T21:05",
     "r": 0.3803,
@@ -8776,6 +9078,7 @@
   ],
   "crypto_fav_band|crypto_fav": [
    {
+    "at": "2026-10-09",
     "id": "crypto_fav_band:KXETHD-26OCT0917-T2469.99",
     "ko": "2026-10-09T21:05",
     "r": 0.3103,
@@ -8783,6 +9086,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-14",
     "id": "crypto_fav_band:KXETHD-26OCT1417-T2419.99",
     "ko": "2026-10-14T21:05",
     "r": -1.0,
@@ -8790,6 +9094,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-15",
     "id": "crypto_fav_band:KXBTCD-26OCT1517-T81999.99",
     "ko": "2026-10-15T21:05",
     "r": -1.0,
@@ -8797,6 +9102,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-19",
     "id": "crypto_fav_band:KXBTCD-26OCT1917-T81749.99",
     "ko": "2026-10-19T21:05",
     "r": 0.3103,
@@ -8806,6 +9112,7 @@
   ],
   "crypto_sol_fav_both|crypto_fav": [
    {
+    "at": "2026-10-27",
     "id": "crypto_sol_fav_both:KXSOLD-26OCT2717-T100.9999",
     "ko": "2026-10-27T21:05",
     "r": 0.3803,
@@ -8815,6 +9122,7 @@
   ],
   "econ_daily_fav_band|econ_daily": [
    {
+    "at": "2026-10-19",
     "id": "econ_daily_fav_band:KXAAAGASDMO-26OCT19-3.9300",
     "ko": "2026-10-19T03:59",
     "r": 0.3992,
@@ -8822,6 +9130,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-21",
     "id": "econ_daily_fav_band:KXAAAGASDMT-26OCT21-4.4500",
     "ko": "2026-10-21T03:59",
     "r": -1.0,
@@ -8831,6 +9140,7 @@
   ],
   "econ_nc_no|econ_daily": [
    {
+    "at": "2026-10-21",
     "id": "econ_nc_no:KXAAAGASD-26OCT21-4.2650",
     "ko": "2026-10-21T03:59",
     "r": 0.1269,
@@ -8838,6 +9148,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-22",
     "id": "econ_nc_no:KXDIESELD-26OCT22-T6.320",
     "ko": "2026-10-22T03:59",
     "r": 0.0489,
@@ -8845,6 +9156,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-24",
     "id": "econ_nc_no:KXAAAGASD-26OCT24-4.3000",
     "ko": "2026-10-24T03:59",
     "r": 0.0593,
@@ -8852,6 +9164,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-24",
     "id": "econ_nc_no:KXDIESELD-26OCT24-T6.335",
     "ko": "2026-10-24T03:59",
     "r": -1.0,
@@ -8859,6 +9172,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-25",
     "id": "econ_nc_no:KXAAAGASD-26OCT25-4.2950",
     "ko": "2026-10-25T03:59",
     "r": 0.0489,
@@ -8866,6 +9180,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-27",
     "id": "econ_nc_no:KXAAAGASD-26OCT27-4.2700",
     "ko": "2026-10-27T03:59",
     "r": 0.0593,
@@ -8873,6 +9188,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-27",
     "id": "econ_nc_no:KXDIESELD-26OCT27-T6.360",
     "ko": "2026-10-27T03:59",
     "r": 0.07,
@@ -8880,6 +9196,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-28",
     "id": "econ_nc_no:KXAAAGASD-26OCT28-4.2500",
     "ko": "2026-10-28T03:59",
     "r": 0.0808,
@@ -8889,6 +9206,7 @@
   ],
   "ere_draw|soccer": [
    {
+    "at": "2026-10-14",
     "id": "ere_draw:KXEREDIVISIEGAME-26OCT16HEEEXC",
     "ko": "2026-10-16T18:00",
     "r": -1.0,
@@ -8896,6 +9214,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-15",
     "id": "ere_draw:KXEREDIVISIEGAME-26OCT17SPAWIL",
     "ko": "2026-10-17T19:00",
     "r": -1.0,
@@ -8903,6 +9222,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-17",
     "id": "ere_draw:KXEREDIVISIEGAME-26OCT18ZWOGAE",
     "ko": "2026-10-18T10:15",
     "r": -1.0,
@@ -8910,6 +9230,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-16",
     "id": "ere_draw:KXEREDIVISIEGAME-26OCT18GROAJA",
     "ko": "2026-10-18T14:45",
     "r": -1.0,
@@ -8917,6 +9238,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-16",
     "id": "ere_draw:KXEREDIVISIEGAME-26OCT18NIJFOR",
     "ko": "2026-10-18T18:00",
     "r": 3.2154,
@@ -8924,6 +9246,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-21",
     "id": "ere_draw:KXEREDIVISIEGAME-26OCT23GAETEL",
     "ko": "2026-10-23T18:00",
     "r": -1.0,
@@ -8931,6 +9254,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-22",
     "id": "ere_draw:KXEREDIVISIEGAME-26OCT24FCUZWO",
     "ko": "2026-10-24T14:30",
     "r": 3.1254,
@@ -8938,6 +9262,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-22",
     "id": "ere_draw:KXEREDIVISIEGAME-26OCT24WILCAM",
     "ko": "2026-10-24T16:45",
     "r": -1.0,
@@ -8945,6 +9270,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-22",
     "id": "ere_draw:KXEREDIVISIEGAME-26OCT24ADOHEE",
     "ko": "2026-10-24T19:00",
     "r": -1.0,
@@ -8952,6 +9278,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-23",
     "id": "ere_draw:KXEREDIVISIEGAME-26OCT25NIJGRO",
     "ko": "2026-10-25T13:30",
     "r": 2.8004,
@@ -8959,6 +9286,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-23",
     "id": "ere_draw:KXEREDIVISIEGAME-26OCT25PSVFEY",
     "ko": "2026-10-25T13:30",
     "r": 3.1254,
@@ -8966,6 +9294,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-23",
     "id": "ere_draw:KXEREDIVISIEGAME-26OCT25AZATWE",
     "ko": "2026-10-25T19:00",
     "r": -1.0,
@@ -8973,6 +9302,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-29",
     "id": "ere_draw:KXEREDIVISIEGAME-26OCT31HEENIJ",
     "ko": "2026-10-31T17:45",
     "r": -1.0,
@@ -8980,6 +9310,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-29",
     "id": "ere_draw:KXEREDIVISIEGAME-26OCT31AJAAZA",
     "ko": "2026-10-31T20:00",
     "r": -1.0,
@@ -8987,6 +9318,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-29",
     "id": "ere_draw:KXEREDIVISIEGAME-26OCT31CAMGAE",
     "ko": "2026-10-31T20:00",
     "r": -1.0,
@@ -8994,6 +9326,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-30",
     "id": "ere_draw:KXEREDIVISIEGAME-26NOV01EXCTWE",
     "ko": "2026-11-01T13:30",
     "r": -1.0,
@@ -9001,6 +9334,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-30",
     "id": "ere_draw:KXEREDIVISIEGAME-26NOV01GROSPA",
     "ko": "2026-11-01T15:45",
     "r": -1.0,
@@ -9010,6 +9344,7 @@
   ],
   "espn_fpi|mlb": [
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T23:40",
     "r": null,
@@ -9018,6 +9353,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-19T00:05",
     "r": null,
@@ -9026,6 +9362,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-19T01:40",
     "r": null,
@@ -9034,6 +9371,7 @@
     "w": null
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T20:10",
     "r": 0.8349,
@@ -9041,6 +9379,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-19T22:40",
     "r": null,
@@ -9049,6 +9388,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-19T22:40",
     "r": null,
@@ -9057,6 +9397,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-19T23:05",
     "r": null,
@@ -9065,6 +9406,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-19T23:10",
     "r": null,
@@ -9073,6 +9415,7 @@
     "w": null
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T23:15",
     "r": null,
@@ -9081,6 +9424,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-20T17:40",
     "r": null,
@@ -9089,6 +9433,7 @@
     "w": null
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-20T18:15",
     "r": 0.7391,
@@ -9096,6 +9441,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-20T19:10",
     "r": null,
@@ -9104,6 +9450,7 @@
     "w": null
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-21T22:35",
     "r": 0.9048,
@@ -9111,6 +9458,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-22T01:45",
     "r": -1.0,
@@ -9118,6 +9466,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-22T22:35",
     "r": 0.9048,
@@ -9125,6 +9474,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-22T22:45",
     "r": -1.0,
@@ -9132,6 +9482,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-22T23:05",
     "r": -1.0,
@@ -9139,6 +9490,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-22T23:15",
     "r": -1.0,
@@ -9146,6 +9498,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-22T23:40",
     "r": -1.0,
@@ -9153,6 +9506,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-22T23:40",
     "r": -1.0,
@@ -9160,6 +9514,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-23T02:10",
     "r": 0.6529,
@@ -9167,6 +9522,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-23T17:10",
     "r": 1.5641,
@@ -9174,6 +9530,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-23T19:45",
     "r": -1.0,
@@ -9181,6 +9538,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-23T22:35",
     "r": -1.0,
@@ -9188,6 +9546,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-23T22:40",
     "r": 0.8519,
@@ -9195,6 +9554,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-23T22:40",
     "r": -1.0,
@@ -9202,6 +9562,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-23T23:10",
     "r": 0.8349,
@@ -9209,6 +9570,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-23T23:15",
     "r": 0.5038,
@@ -9218,6 +9580,7 @@
   ],
   "espn_fpi|nfl": [
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-20T17:00",
     "r": null,
@@ -9226,6 +9589,7 @@
     "w": null
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-20T20:05",
     "r": null,
@@ -9234,6 +9598,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-20T20:25",
     "r": null,
@@ -9242,6 +9607,7 @@
     "w": null
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-22T00:15",
     "r": null,
@@ -9250,6 +9616,7 @@
     "w": null
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-25T00:15",
     "r": 2.6585,
@@ -9257,6 +9624,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-16",
     "id": "espn_fpi:aec-nfl-chi-atl-2026-10-18",
     "ko": "2026-10-18T17:00",
     "r": 0.8779,
@@ -9264,6 +9632,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-18",
     "id": "espn_fpi:aec-nfl-pit-tb-2026-10-18",
     "ko": "2026-10-18T17:00",
     "r": 0.7316,
@@ -9271,6 +9640,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-16",
     "id": "espn_fpi:aec-nfl-buf-lv-2026-10-18",
     "ko": "2026-10-18T20:25",
     "r": 0.4388,
@@ -9278,6 +9648,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-16",
     "id": "espn_fpi:aec-nfl-lac-kc-2026-10-18",
     "ko": "2026-10-18T20:25",
     "r": -1.0,
@@ -9285,6 +9656,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-16",
     "id": "espn_fpi:aec-nfl-dal-gb-2026-10-18",
     "ko": "2026-10-19T00:20",
     "r": -1.0,
@@ -9292,6 +9664,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-16",
     "id": "espn_fpi:aec-nfl-was-sf-2026-10-19",
     "ko": "2026-10-20T00:15",
     "r": 0.2698,
@@ -9299,6 +9672,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-24",
     "id": "espn_fpi:aec-nfl-cle-ten-2026-10-25",
     "ko": "2026-10-25T17:00",
     "r": -1.0,
@@ -9306,6 +9680,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-22",
     "id": "espn_fpi:aec-nfl-ind-min-2026-10-25",
     "ko": "2026-10-25T17:00",
     "r": -1.0,
@@ -9313,6 +9688,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-22",
     "id": "espn_fpi:aec-nfl-nyg-hou-2026-10-25",
     "ko": "2026-10-25T17:00",
     "r": -1.0,
@@ -9320,6 +9696,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-22",
     "id": "espn_fpi:aec-nfl-sf-atl-2026-10-25",
     "ko": "2026-10-25T17:00",
     "r": -1.0,
@@ -9327,6 +9704,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-22",
     "id": "espn_fpi:aec-nfl-tb-car-2026-10-25",
     "ko": "2026-10-25T17:00",
     "r": -1.0,
@@ -9334,6 +9712,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-24",
     "id": "espn_fpi:aec-nfl-gb-det-2026-10-25",
     "ko": "2026-10-25T20:25",
     "r": -1.0,
@@ -9341,6 +9720,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-22",
     "id": "espn_fpi:aec-nfl-kc-sea-2026-10-25",
     "ko": "2026-10-26T00:20",
     "r": -1.0,
@@ -9348,6 +9728,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-23",
     "id": "espn_fpi:aec-nfl-dal-phi-2026-10-26",
     "ko": "2026-10-27T00:15",
     "r": 0.4925,
@@ -9355,6 +9736,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-26",
     "id": "espn_fpi:aec-nfl-car-gb-2026-10-29",
     "ko": "2026-10-30T00:15",
     "r": -1.0,
@@ -9364,6 +9746,7 @@
   ],
   "ftts_no_70_80|soccer_ftts": [
    {
+    "at": "2026-10-18",
     "id": "ftts_no_70_80:KXEPLFTTS-26OCT18NFOARS-NFO",
     "ko": "2026-10-18T15:30",
     "r": 0.3103,
@@ -9371,6 +9754,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-19",
     "id": "ftts_no_70_80:KXEPLFTTS-26OCT19TOTCOV-COV",
     "ko": "2026-10-19T19:00",
     "r": 0.362,
@@ -9378,6 +9762,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-20",
     "id": "ftts_no_70_80:KXLALIGAFTTS-26NOV20ATHESP-ESP",
     "ko": "2026-11-20T20:00",
     "r": -1.0,
@@ -9385,6 +9770,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-21",
     "id": "ftts_no_70_80:KXLIGUE1FTTS-26NOV21NICPSG-NIC",
     "ko": "2026-11-21T16:15",
     "r": -1.0,
@@ -9392,6 +9778,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-21",
     "id": "ftts_no_70_80:KXEPLFTTS-26NOV21NEWARS-NEW",
     "ko": "2026-11-21T17:30",
     "r": 0.3271,
@@ -9399,6 +9786,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-21",
     "id": "ftts_no_70_80:KXLIGUE1FTTS-26NOV21ASMAUX-AUX",
     "ko": "2026-11-21T19:45",
     "r": -1.0,
@@ -9406,6 +9794,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-21",
     "id": "ftts_no_70_80:KXSERIEAFTTS-26NOV21NAPTOR-TOR",
     "ko": "2026-11-21T19:45",
     "r": 0.3271,
@@ -9413,6 +9802,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-22",
     "id": "ftts_no_70_80:KXBUNDESLIGAFTTS-26NOV22SVWHSV-HSV",
     "ko": "2026-11-22T16:30",
     "r": 0.3803,
@@ -9420,6 +9810,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-22",
     "id": "ftts_no_70_80:KXLIGUE1FTTS-26NOV22OLMMAN-MAN",
     "ko": "2026-11-22T19:45",
     "r": 0.3271,
@@ -9427,6 +9818,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-22",
     "id": "ftts_no_70_80:KXSERIEAFTTS-26NOV22ATAINT-ATA",
     "ko": "2026-11-22T19:45",
     "r": 0.3992,
@@ -9434,6 +9826,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-22",
     "id": "ftts_no_70_80:KXLALIGAFTTS-26NOV22GETATM-GET",
     "ko": "2026-11-22T20:00",
     "r": 0.2781,
@@ -9441,6 +9834,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-22",
     "id": "ftts_no_70_80:KXMLSFTTS-26NOV22NSHCIN-CIN",
     "ko": "2026-11-22T21:00",
     "r": -1.0,
@@ -9448,6 +9842,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-24",
     "id": "ftts_no_70_80:KXUCLFTTS-26NOV24ARSBVB-BVB",
     "ko": "2026-11-24T20:00",
     "r": 0.294,
@@ -9455,6 +9850,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-24",
     "id": "ftts_no_70_80:KXUCLFTTS-26NOV24MCINAP-NAP",
     "ko": "2026-11-24T20:00",
     "r": -1.0,
@@ -9462,6 +9858,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-24",
     "id": "ftts_no_70_80:KXUCLFTTS-26NOV24RBLRCL-RCL",
     "ko": "2026-11-24T20:00",
     "r": 0.294,
@@ -9469,6 +9866,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-24",
     "id": "ftts_no_70_80:KXUCLFTTS-26NOV24SLORBB-SLO",
     "ko": "2026-11-24T20:00",
     "r": 0.2473,
@@ -9476,6 +9874,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-25",
     "id": "ftts_no_70_80:KXUCLFTTS-26NOV25INTVFB-VFB",
     "ko": "2026-11-25T20:00",
     "r": 0.3444,
@@ -9483,6 +9882,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-25",
     "id": "ftts_no_70_80:KXUCLFTTS-26NOV25LILBMU-LIL",
     "ko": "2026-11-25T20:00",
     "r": 0.362,
@@ -9490,6 +9890,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-25",
     "id": "ftts_no_70_80:KXUCLFTTS-26NOV25PSGROM-ROM",
     "ko": "2026-11-25T20:00",
     "r": -1.0,
@@ -9499,6 +9900,7 @@
   ],
   "liga_btts_even|soccer_btts": [
    {
+    "at": "2026-10-08",
     "id": "",
     "ko": "2026-10-10T14:15",
     "r": 0.794,
@@ -9506,6 +9908,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-21",
     "id": "liga_btts_even:KXLALIGABTTS-26OCT23ALAMCF-BTTS",
     "ko": "2026-10-23T19:00",
     "r": 0.9324,
@@ -9513,6 +9916,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-23",
     "id": "liga_btts_even:KXLALIGABTTS-26OCT24RVCELC-BTTS",
     "ko": "2026-10-24T12:00",
     "r": -1.0,
@@ -9520,6 +9924,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-24",
     "id": "liga_btts_even:KXLALIGABTTS-26OCT26SEVOSA-BTTS",
     "ko": "2026-10-26T20:00",
     "r": -1.0,
@@ -9529,6 +9934,7 @@
   ],
   "mentions_rate|culture_mentions": [
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-ANTI",
     "ko": "2026-10-26T14:00",
     "r": 0.3532,
@@ -9536,6 +9942,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-AUTO",
     "ko": "2026-10-26T14:00",
     "r": 1.4588,
@@ -9543,6 +9950,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-22",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-AUTO",
     "ko": "2026-10-26T14:00",
     "r": 1.3425,
@@ -9550,6 +9958,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-BIBI",
     "ko": "2026-10-26T14:00",
     "r": -1.0,
@@ -9557,6 +9966,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-22",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-BIBI",
     "ko": "2026-10-26T14:00",
     "r": -1.0,
@@ -9564,6 +9974,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-BLOC",
     "ko": "2026-10-26T14:00",
     "r": 0.294,
@@ -9571,6 +9982,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-CEAS",
     "ko": "2026-10-26T14:00",
     "r": -1.0,
@@ -9578,6 +9990,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-CRYP",
     "ko": "2026-10-26T14:00",
     "r": 0.8265,
@@ -9585,6 +9998,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-CUBA",
     "ko": "2026-10-26T14:00",
     "r": -1.0,
@@ -9592,6 +10006,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-22",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-CUBA",
     "ko": "2026-10-26T14:00",
     "r": -1.0,
@@ -9599,6 +10014,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-CYBE",
     "ko": "2026-10-26T14:00",
     "r": -1.0,
@@ -9606,6 +10022,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-ETHA",
     "ko": "2026-10-26T14:00",
     "r": -1.0,
@@ -9613,6 +10030,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-NOBE",
     "ko": "2026-10-26T14:00",
     "r": -1.0,
@@ -9620,6 +10038,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-RANK",
     "ko": "2026-10-26T14:00",
     "r": -1.0,
@@ -9627,6 +10046,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-RIGG",
     "ko": "2026-10-26T14:00",
     "r": -1.0,
@@ -9634,6 +10054,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-24",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-RIGG",
     "ko": "2026-10-26T14:00",
     "r": -1.0,
@@ -9641,6 +10062,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-22",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-STUP",
     "ko": "2026-10-26T14:00",
     "r": 0.3444,
@@ -9648,6 +10070,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-TDS",
     "ko": "2026-10-26T14:00",
     "r": 0.9324,
@@ -9655,6 +10078,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-22",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-TDS",
     "ko": "2026-10-26T14:00",
     "r": 0.7624,
@@ -9662,6 +10086,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-TOMA",
     "ko": "2026-10-26T14:00",
     "r": 0.4797,
@@ -9669,6 +10094,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-22",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-TOMA",
     "ko": "2026-10-26T14:00",
     "r": 0.547,
@@ -9676,6 +10102,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-VIVE",
     "ko": "2026-10-26T14:00",
     "r": -1.0,
@@ -9683,6 +10110,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-ZACH",
     "ko": "2026-10-26T14:00",
     "r": 0.3103,
@@ -9690,6 +10118,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-ZOHR",
     "ko": "2026-10-26T14:00",
     "r": 0.2327,
@@ -9697,6 +10126,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-22",
     "id": "mentions_rate:KXTRUMPSAY-26OCT26-ZOHR",
     "ko": "2026-10-26T14:00",
     "r": 0.2473,
@@ -9704,6 +10134,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-26",
     "id": "mentions_rate:KXTRUMPSAYCOMPANY-26NOV01-ANTH",
     "ko": "2026-11-01T15:00",
     "r": 0.4184,
@@ -9711,6 +10142,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAYCOMPANY-26NOV01-CHAT",
     "ko": "2026-11-01T15:00",
     "r": 1.733,
@@ -9718,6 +10150,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-22",
     "id": "mentions_rate:KXTRUMPSAYCOMPANY-26NOV01-CHAT",
     "ko": "2026-11-01T15:00",
     "r": 1.5887,
@@ -9725,6 +10158,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAYCOMPANY-26NOV01-DE",
     "ko": "2026-11-01T15:00",
     "r": -1.0,
@@ -9732,6 +10166,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-22",
     "id": "mentions_rate:KXTRUMPSAYCOMPANY-26NOV01-DE",
     "ko": "2026-11-01T15:00",
     "r": -1.0,
@@ -9739,6 +10174,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAYCOMPANY-26NOV01-JPM",
     "ko": "2026-11-01T15:00",
     "r": 0.2327,
@@ -9746,6 +10182,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-24",
     "id": "mentions_rate:KXTRUMPSAYCOMPANY-26NOV01-JPM",
     "ko": "2026-11-01T15:00",
     "r": 0.2473,
@@ -9753,6 +10190,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAYCOMPANY-26NOV01-MA",
     "ko": "2026-11-01T15:00",
     "r": -1.0,
@@ -9760,6 +10198,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAYCOMPANY-26NOV01-ORCL",
     "ko": "2026-11-01T15:00",
     "r": 0.703,
@@ -9767,6 +10206,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-22",
     "id": "mentions_rate:KXTRUMPSAYCOMPANY-26NOV01-ORCL",
     "ko": "2026-11-01T15:00",
     "r": 0.5715,
@@ -9774,6 +10214,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAYCOMPANY-26NOV01-TPUSA",
     "ko": "2026-11-01T15:00",
     "r": 0.3271,
@@ -9781,6 +10222,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-22",
     "id": "mentions_rate:KXTRUMPSAYCOMPANY-26NOV01-TPUSA",
     "ko": "2026-11-01T15:00",
     "r": 0.3271,
@@ -9788,6 +10230,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAYCOUNTRY-26NOV01-AUS",
     "ko": "2026-11-01T15:00",
     "r": -1.0,
@@ -9795,6 +10238,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-22",
     "id": "mentions_rate:KXTRUMPSAYCOUNTRY-26NOV01-AUS",
     "ko": "2026-11-01T15:00",
     "r": -1.0,
@@ -9802,6 +10246,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAYCOUNTRY-26NOV01-BEL",
     "ko": "2026-11-01T15:00",
     "r": 0.1906,
@@ -9809,6 +10254,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-22",
     "id": "mentions_rate:KXTRUMPSAYCOUNTRY-26NOV01-BEL",
     "ko": "2026-11-01T15:00",
     "r": 0.2042,
@@ -9816,6 +10262,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAYCOUNTRY-26NOV01-BHR",
     "ko": "2026-11-01T15:00",
     "r": 1.0947,
@@ -9823,6 +10270,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-25",
     "id": "mentions_rate:KXTRUMPSAYCOUNTRY-26NOV01-KUW",
     "ko": "2026-11-01T15:00",
     "r": 0.3992,
@@ -9830,6 +10278,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-24",
     "id": "mentions_rate:KXTRUMPSAYCOUNTRY-26NOV01-PAN",
     "ko": "2026-11-01T15:00",
     "r": -1.0,
@@ -9837,6 +10286,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAYCOUNTRY-26NOV01-UAE",
     "ko": "2026-11-01T15:00",
     "r": 2.4002,
@@ -9844,6 +10294,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-22",
     "id": "mentions_rate:KXTRUMPSAYCOUNTRY-26NOV01-UAE",
     "ko": "2026-11-01T15:00",
     "r": 2.4002,
@@ -9851,6 +10302,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAYMONTH-26NOV01-ANTI",
     "ko": "2026-11-01T15:00",
     "r": 0.5239,
@@ -9858,6 +10310,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-22",
     "id": "mentions_rate:KXTRUMPSAYMONTH-26NOV01-ANTI",
     "ko": "2026-11-01T15:00",
     "r": 0.6474,
@@ -9865,6 +10318,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAYMONTH-26NOV01-EPST",
     "ko": "2026-11-01T15:00",
     "r": -1.0,
@@ -9872,6 +10326,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-24",
     "id": "mentions_rate:KXTRUMPSAYMONTH-26NOV01-FAT",
     "ko": "2026-11-01T15:00",
     "r": 0.362,
@@ -9879,6 +10334,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAYMONTH-26NOV01-GOLD",
     "ko": "2026-11-01T15:00",
     "r": 0.2327,
@@ -9886,6 +10342,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-22",
     "id": "mentions_rate:KXTRUMPSAYMONTH-26NOV01-GOLD",
     "ko": "2026-11-01T15:00",
     "r": 0.547,
@@ -9893,6 +10350,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-21",
     "id": "mentions_rate:KXTRUMPSAYMONTH-26NOV01-PEAC",
     "ko": "2026-11-01T15:00",
     "r": 0.1772,
@@ -9900,6 +10358,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-24",
     "id": "mentions_rate:KXTRUMPSAYMONTH-26NOV01-UFO",
     "ko": "2026-11-01T15:00",
     "r": 0.2781,
@@ -9907,6 +10366,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-26",
     "id": "mentions_rate:KXTRUMPSAY-26NOV02-EPST",
     "ko": "2026-11-02T15:00",
     "r": -1.0,
@@ -9914,6 +10374,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-26",
     "id": "mentions_rate:KXTRUMPSAY-26NOV02-ILHA",
     "ko": "2026-11-02T15:00",
     "r": -1.0,
@@ -9921,6 +10382,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-26",
     "id": "mentions_rate:KXTRUMPSAY-26NOV02-VIVE",
     "ko": "2026-11-02T15:00",
     "r": -1.0,
@@ -9930,6 +10392,7 @@
   ],
   "mls_fade_home|soccer_p05": [
    {
+    "at": "2026-10-16",
     "id": "mls_fade_home:KXMLSGAME-26OCT17MINSTL-MIN",
     "ko": "2026-10-17T20:30",
     "r": -1.0,
@@ -9937,6 +10400,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-16",
     "id": "mls_fade_home:KXMLSGAME-26OCT17NECHI-NE",
     "ko": "2026-10-17T23:30",
     "r": -1.0,
@@ -9944,6 +10408,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-16",
     "id": "mls_fade_home:KXMLSGAME-26OCT17HOUDAL-HOU",
     "ko": "2026-10-18T00:30",
     "r": 0.6748,
@@ -9951,6 +10416,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-16",
     "id": "mls_fade_home:KXMLSGAME-26OCT17LAGSD-LAG",
     "ko": "2026-10-18T02:30",
     "r": 0.7624,
@@ -9958,6 +10424,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-16",
     "id": "mls_fade_home:KXMLSGAME-26OCT17PORCOL-POR",
     "ko": "2026-10-18T02:30",
     "r": 0.7624,
@@ -9965,6 +10432,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-16",
     "id": "mls_fade_home:KXMLSGAME-26OCT18CINCLB-CIN",
     "ko": "2026-10-18T21:00",
     "r": 0.6213,
@@ -9972,6 +10440,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-22",
     "id": "mls_fade_home:KXMLSGAME-26OCT24ORLNYC-ORL",
     "ko": "2026-10-24T23:30",
     "r": 0.6748,
@@ -9979,6 +10448,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-24",
     "id": "mls_fade_home:KXMLSGAME-26OCT24HOUMIN-HOU",
     "ko": "2026-10-25T00:30",
     "r": 0.7322,
@@ -9986,6 +10456,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-23",
     "id": "mls_fade_home:KXMLSGAME-26OCT24SKCATX-SKC",
     "ko": "2026-10-25T00:30",
     "r": 0.7322,
@@ -9993,6 +10464,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-23",
     "id": "mls_fade_home:KXMLSGAME-26OCT24RSLSTL-RSL",
     "ko": "2026-10-25T01:30",
     "r": -1.0,
@@ -10000,6 +10472,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-23",
     "id": "mls_fade_home:KXMLSGAME-26OCT24SDSEA-SD",
     "ko": "2026-10-25T02:30",
     "r": 0.703,
@@ -10007,6 +10480,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-27",
     "id": "mls_fade_home:KXMLSGAME-26OCT28DALCLB-DAL",
     "ko": "2026-10-29T00:30",
     "r": 0.8605,
@@ -10014,6 +10488,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-27",
     "id": "mls_fade_home:KXMLSGAME-26OCT28SJCOL-SJ",
     "ko": "2026-10-29T02:30",
     "r": 0.7322,
@@ -10021,6 +10496,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-30",
     "id": "mls_fade_home:KXMLSGAME-26OCT31CINPHI-CIN",
     "ko": "2026-10-31T18:00",
     "r": -1.0,
@@ -10028,6 +10504,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-29",
     "id": "mls_fade_home:KXMLSGAME-26OCT31SJRSL-SJ",
     "ko": "2026-10-31T21:00",
     "r": -1.0,
@@ -10035,6 +10512,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-30",
     "id": "mls_fade_home:KXMLSGAME-26OCT31COLCHI-COL",
     "ko": "2026-11-01T01:30",
     "r": 0.6474,
@@ -10042,6 +10520,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-30",
     "id": "mls_fade_home:KXMLSGAME-26NOV01ATLTOR-ATL",
     "ko": "2026-11-01T21:30",
     "r": -1.0,
@@ -10049,6 +10528,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-07",
     "id": "mls_fade_home:KXMLSGAME-26NOV07HOUSTL-HOU",
     "ko": "2026-11-08T00:00",
     "r": 0.6213,
@@ -10056,6 +10536,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-19",
     "id": "mls_fade_home:KXMLSGAME-26NOV19ORLCIN-ORL",
     "ko": "2026-11-20T00:30",
     "r": 0.5959,
@@ -10063,6 +10544,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-22",
     "id": "mls_fade_home:KXMLSGAME-26NOV23STLLAFC-STL",
     "ko": "2026-11-24T01:00",
     "r": -1.0,
@@ -10070,6 +10552,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-23",
     "id": "mls_fade_home:KXMLSGAME-26NOV24SJHOU-SJ",
     "ko": "2026-11-25T03:00",
     "r": -1.0,
@@ -10077,6 +10560,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-27",
     "id": "mls_fade_home:KXMLSGAME-26NOV27CLBMIA-CLB",
     "ko": "2026-11-28T01:00",
     "r": -1.0,
@@ -10084,6 +10568,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-28",
     "id": "mls_fade_home:KXMLSGAME-26NOV28HOUSJ-HOU",
     "ko": "2026-11-28T19:30",
     "r": -1.0,
@@ -10091,6 +10576,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-27",
     "id": "mls_fade_home:KXMLSGAME-26NOV28PORDAL-POR",
     "ko": "2026-11-29T03:30",
     "r": 0.7325,
@@ -10100,6 +10586,7 @@
   ],
   "mma_fav_band|mma": [
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T21:30",
     "r": 0.2346,
@@ -10107,6 +10594,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-24",
     "id": "",
     "ko": "2026-09-26T21:30",
     "r": -1.0,
@@ -10114,6 +10602,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-28",
     "id": "",
     "ko": "2026-09-29T23:30",
     "r": 0.2195,
@@ -10121,6 +10610,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-28",
     "id": "",
     "ko": "2026-09-30T00:25",
     "r": 0.3158,
@@ -10128,6 +10618,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-28",
     "id": "",
     "ko": "2026-09-30T00:30",
     "r": -1.0,
@@ -10135,6 +10626,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-01",
     "id": "",
     "ko": "2026-10-03T20:30",
     "r": 0.2195,
@@ -10142,6 +10634,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-01",
     "id": "",
     "ko": "2026-10-03T22:15",
     "r": 0.2195,
@@ -10149,6 +10642,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-01",
     "id": "",
     "ko": "2026-10-03T23:30",
     "r": 0.2195,
@@ -10156,6 +10650,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-02",
     "id": "",
     "ko": "2026-10-04T01:15",
     "r": 0.1765,
@@ -10165,6 +10660,7 @@
   ],
   "nba_tt_value_1h|nba_tt": [
    {
+    "at": "2026-10-24",
     "id": "nba_tt_value_1h:401909854:BKN",
     "ko": "2026-10-24T23:30",
     "r": -1.0,
@@ -10172,6 +10668,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-24",
     "id": "nba_tt_value_1h:401909854:CLE",
     "ko": "2026-10-24T23:30",
     "r": -1.0,
@@ -10179,6 +10676,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-24",
     "id": "nba_tt_value_1h:401909855:PHI",
     "ko": "2026-10-24T23:30",
     "r": -1.0,
@@ -10186,6 +10684,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-24",
     "id": "nba_tt_value_1h:401909857:WSH",
     "ko": "2026-10-25T00:00",
     "r": 0.6474,
@@ -10193,6 +10692,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-24",
     "id": "nba_tt_value_1h:401909858:DAL",
     "ko": "2026-10-25T00:00",
     "r": -1.0,
@@ -10200,6 +10700,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-24",
     "id": "nba_tt_value_1h:401909858:SA",
     "ko": "2026-10-25T00:00",
     "r": -1.0,
@@ -10207,6 +10708,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-24",
     "id": "nba_tt_value_1h:401909859:DEN",
     "ko": "2026-10-25T01:00",
     "r": -1.0,
@@ -10214,6 +10716,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-25",
     "id": "nba_tt_value_1h:401909860:GS",
     "ko": "2026-10-25T02:00",
     "r": 1.3992,
@@ -10221,6 +10724,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-25",
     "id": "nba_tt_value_1h:401909860:PHX",
     "ko": "2026-10-25T02:00",
     "r": -1.0,
@@ -10228,6 +10732,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-25",
     "id": "nba_tt_value_1h:401909861:LAL",
     "ko": "2026-10-25T21:00",
     "r": 1.3422,
@@ -10235,6 +10740,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-25",
     "id": "nba_tt_value_1h:401909862:IND",
     "ko": "2026-10-25T22:00",
     "r": -1.0,
@@ -10242,6 +10748,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-25",
     "id": "nba_tt_value_1h:401909864:MIN",
     "ko": "2026-10-25T23:00",
     "r": 0.5251,
@@ -10249,6 +10756,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-25",
     "id": "nba_tt_value_1h:401909864:TOR",
     "ko": "2026-10-25T23:00",
     "r": 1.9833,
@@ -10256,6 +10764,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-25",
     "id": "nba_tt_value_1h:401909865:OKC",
     "ko": "2026-10-25T23:00",
     "r": 1.0947,
@@ -10263,6 +10772,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-25",
     "id": "nba_tt_value_1h:401909866:DET",
     "ko": "2026-10-25T23:30",
     "r": -1.0,
@@ -10270,6 +10780,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-25",
     "id": "nba_tt_value_1h:401909867:SAC",
     "ko": "2026-10-26T01:00",
     "r": 1.2878,
@@ -10277,6 +10788,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-26",
     "id": "nba_tt_value_1h:401909868:CHA",
     "ko": "2026-10-26T23:00",
     "r": -1.0,
@@ -10284,6 +10796,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-26",
     "id": "nba_tt_value_1h:401909868:WSH",
     "ko": "2026-10-26T23:00",
     "r": 1.14,
@@ -10291,6 +10804,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-26",
     "id": "nba_tt_value_1h:401909869:CLE",
     "ko": "2026-10-26T23:00",
     "r": -1.0,
@@ -10298,6 +10812,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-26",
     "id": "nba_tt_value_1h:401909869:MIN",
     "ko": "2026-10-26T23:00",
     "r": 0.8605,
@@ -10305,6 +10820,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-26",
     "id": "nba_tt_value_1h:401909870:BOS",
     "ko": "2026-10-26T23:30",
     "r": -1.0,
@@ -10312,6 +10828,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-26",
     "id": "nba_tt_value_1h:401909871:MIA",
     "ko": "2026-10-26T23:30",
     "r": 1.1872,
@@ -10319,6 +10836,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-26",
     "id": "nba_tt_value_1h:401909872:IND",
     "ko": "2026-10-27T00:00",
     "r": 0.9324,
@@ -10326,6 +10844,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-26",
     "id": "nba_tt_value_1h:401909873:PHX",
     "ko": "2026-10-27T00:00",
     "r": -1.0,
@@ -10333,6 +10852,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-26",
     "id": "nba_tt_value_1h:401909875:MEM",
     "ko": "2026-10-27T01:00",
     "r": -1.0,
@@ -10340,6 +10860,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-27",
     "id": "nba_tt_value_1h:401909877:BKN",
     "ko": "2026-10-27T23:30",
     "r": -1.0,
@@ -10347,6 +10868,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-27",
     "id": "nba_tt_value_1h:401909878:DET",
     "ko": "2026-10-28T00:00",
     "r": -1.0,
@@ -10354,6 +10876,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-27",
     "id": "nba_tt_value_1h:401909878:NY",
     "ko": "2026-10-28T00:00",
     "r": -1.0,
@@ -10361,6 +10884,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-27",
     "id": "nba_tt_value_1h:401909879:SA",
     "ko": "2026-10-28T00:00",
     "r": -1.0,
@@ -10368,6 +10892,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-28",
     "id": "nba_tt_value_1h:401909881:MIA",
     "ko": "2026-10-28T23:00",
     "r": -1.0,
@@ -10375,6 +10900,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-28",
     "id": "nba_tt_value_1h:401909883:CHA",
     "ko": "2026-10-28T23:00",
     "r": -1.0,
@@ -10382,6 +10908,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-28",
     "id": "nba_tt_value_1h:401909883:DET",
     "ko": "2026-10-28T23:00",
     "r": -1.0,
@@ -10389,6 +10916,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-28",
     "id": "nba_tt_value_1h:401909884:PHI",
     "ko": "2026-10-28T23:00",
     "r": 1.0517,
@@ -10396,6 +10924,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-28",
     "id": "nba_tt_value_1h:401909886:CHI",
     "ko": "2026-10-29T00:00",
     "r": -1.0,
@@ -10403,6 +10932,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-28",
     "id": "nba_tt_value_1h:401909888:MIN",
     "ko": "2026-10-29T00:00",
     "r": -1.0,
@@ -10410,6 +10940,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-28",
     "id": "nba_tt_value_1h:401909889:NO",
     "ko": "2026-10-29T00:00",
     "r": -1.0,
@@ -10417,6 +10948,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-28",
     "id": "nba_tt_value_1h:401909890:UTAH",
     "ko": "2026-10-29T01:00",
     "r": 0.5239,
@@ -10424,6 +10956,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-29",
     "id": "nba_tt_value_1h:401909891:DAL",
     "ko": "2026-10-29T01:30",
     "r": -1.0,
@@ -10433,6 +10966,7 @@
   ],
   "nba_tt_value_24h|nba_tt": [
    {
+    "at": "2026-10-24",
     "id": "nba_tt_value_24h:401909857:WSH",
     "ko": "2026-10-25T00:00",
     "r": -1.0,
@@ -10440,6 +10974,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-26",
     "id": "nba_tt_value_24h:401909870:BOS",
     "ko": "2026-10-26T23:30",
     "r": -1.0,
@@ -10447,6 +10982,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-27",
     "id": "nba_tt_value_24h:401909877:BKN",
     "ko": "2026-10-27T23:30",
     "r": -1.0,
@@ -10454,6 +10990,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-27",
     "id": "nba_tt_value_24h:401909878:DET",
     "ko": "2026-10-28T00:00",
     "r": -1.0,
@@ -10461,6 +10998,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-27",
     "id": "nba_tt_value_24h:401909878:NY",
     "ko": "2026-10-28T00:00",
     "r": -1.0,
@@ -10468,6 +11006,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-27",
     "id": "nba_tt_value_24h:401909880:LAL",
     "ko": "2026-10-28T03:00",
     "r": -1.0,
@@ -10475,6 +11014,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-27",
     "id": "nba_tt_value_24h:401909884:PHI",
     "ko": "2026-10-28T23:00",
     "r": 1.5221,
@@ -10484,6 +11024,7 @@
   ],
   "o15_form_l10|soccer_o15": [
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-19T16:00",
     "r": null,
@@ -10492,6 +11033,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-19T18:45",
     "r": null,
@@ -10500,6 +11042,7 @@
     "w": null
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T19:00",
     "r": -1.0,
@@ -10507,6 +11050,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-20T00:30",
     "r": -1.0,
@@ -10514,6 +11058,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T13:00",
     "r": -1.0,
@@ -10521,6 +11066,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-15",
     "id": "o15_form_l10:KXLALIGATOTAL-26OCT17ESPATM-2",
     "ko": "2026-10-17T12:00",
     "r": -1.0,
@@ -10530,6 +11076,7 @@
   ],
   "o15_ranked|soccer_o15": [
    {
+    "at": "2026-10-09",
     "id": "",
     "ko": "2026-10-09T19:15",
     "r": 0.2625,
@@ -10537,6 +11084,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-08",
     "id": "",
     "ko": "2026-10-10T18:45",
     "r": 0.25,
@@ -10544,6 +11092,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-09",
     "id": "o15_ranked:KXSERIEATOTAL-26OCT11LECBFC-2",
     "ko": "2026-10-11T13:00",
     "r": 0.3699,
@@ -10551,6 +11100,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-09",
     "id": "o15_ranked:KXSERIEATOTAL-26OCT11SASACM-2",
     "ko": "2026-10-11T16:00",
     "r": 0.25,
@@ -10558,6 +11108,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-09",
     "id": "o15_ranked:KXLALIGATOTAL-26OCT11RBBOSA-2",
     "ko": "2026-10-11T16:30",
     "r": 0.2625,
@@ -10565,6 +11116,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-10",
     "id": "o15_ranked:KXLIGAPORTUGALTOTAL-26OCT12FAMALV-2",
     "ko": "2026-10-12T19:15",
     "r": 0.294,
@@ -10572,6 +11124,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-13",
     "id": "o15_ranked:KXUELTOTAL-26OCT15NIJLEV-2",
     "ko": "2026-10-15T19:00",
     "r": 0.2473,
@@ -10579,6 +11132,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-14",
     "id": "o15_ranked:KXLALIGATOTAL-26OCT16DEPLEV-2",
     "ko": "2026-10-16T19:00",
     "r": 0.3103,
@@ -10586,6 +11140,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-16",
     "id": "o15_ranked:KXSUPERLIGTOTAL-26OCT17ERZEYU-2",
     "ko": "2026-10-17T10:30",
     "r": 0.3444,
@@ -10593,6 +11148,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-15",
     "id": "o15_ranked:KXSERIEATOTAL-26OCT17VENNAP-2",
     "ko": "2026-10-17T13:00",
     "r": -1.0,
@@ -10600,6 +11156,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-15",
     "id": "o15_ranked:KXSERIEATOTAL-26OCT17ROMGEN-2",
     "ko": "2026-10-17T18:45",
     "r": 0.2327,
@@ -10607,6 +11164,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-16",
     "id": "o15_ranked:KXEPLTOTAL-26OCT18NFOARS-2",
     "ko": "2026-10-18T15:30",
     "r": -1.0,
@@ -10614,6 +11172,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-16",
     "id": "o15_ranked:KXSERIEATOTAL-26OCT18JUVLAZ-2",
     "ko": "2026-10-18T18:45",
     "r": 0.317,
@@ -10621,6 +11180,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-19",
     "id": "o15_ranked:KXSAUDIPLTOTAL-26OCT20DIRRIY-2",
     "ko": "2026-10-20T15:00",
     "r": -1.0,
@@ -10628,6 +11188,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-20",
     "id": "o15_ranked:KXUELTOTAL-26OCT22JUVREN-2",
     "ko": "2026-10-22T16:45",
     "r": 0.2327,
@@ -10635,6 +11196,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-20",
     "id": "o15_ranked:KXUELTOTAL-26OCT22OLYSPA-2",
     "ko": "2026-10-22T19:00",
     "r": -1.0,
@@ -10644,6 +11206,7 @@
   ],
   "o25_congestion|soccer_o25": [
    {
+    "at": "2026-10-18",
     "id": "o25_congestion:KXLALIGATOTAL-26OCT18MCFRSO-3",
     "ko": "2026-10-18T16:30",
     "r": -1.0,
@@ -10651,6 +11214,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-18",
     "id": "o25_congestion:KXEREDIVISIETOTAL-26OCT18NIJFOR-3",
     "ko": "2026-10-18T18:00",
     "r": -1.0,
@@ -10658,6 +11222,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-18",
     "id": "o25_congestion:KXEREDIVISIETOTAL-26OCT18TWEFCU-3",
     "ko": "2026-10-18T18:00",
     "r": -1.0,
@@ -10665,6 +11230,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-18",
     "id": "o25_congestion:KXLIGUE1TOTAL-26OCT18OLNIC-3",
     "ko": "2026-10-18T18:45",
     "r": -1.0,
@@ -10672,6 +11238,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-18",
     "id": "o25_congestion:KXSERIEATOTAL-26OCT18JUVLAZ-3",
     "ko": "2026-10-18T18:45",
     "r": -1.0,
@@ -10679,6 +11246,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-18",
     "id": "o25_congestion:KXSAUDIPLTOTAL-26OCT20DIRRIY-3",
     "ko": "2026-10-20T15:00",
     "r": 1.14,
@@ -10686,6 +11254,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-18",
     "id": "o25_congestion:KXUCLTOTAL-26OCT20FENSLA-3",
     "ko": "2026-10-20T16:45",
     "r": -1.0,
@@ -10693,6 +11262,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-18",
     "id": "o25_congestion:KXUCLTOTAL-26OCT20FCPPSV-3",
     "ko": "2026-10-20T19:00",
     "r": 1.5221,
@@ -10700,6 +11270,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-18",
     "id": "o25_congestion:KXUCLTOTAL-26OCT20MCIAEK-3",
     "ko": "2026-10-20T19:00",
     "r": -1.0,
@@ -10707,6 +11278,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-18",
     "id": "o25_congestion:KXUCLTOTAL-26OCT20PSGBAR-3",
     "ko": "2026-10-20T19:00",
     "r": -1.0,
@@ -10714,6 +11286,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-18",
     "id": "o25_congestion:KXUCLTOTAL-26OCT20ROMSLO-3",
     "ko": "2026-10-20T19:00",
     "r": -1.0,
@@ -10721,6 +11294,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-18",
     "id": "o25_congestion:KXUCLTOTAL-26OCT20VFBATM-3",
     "ko": "2026-10-20T19:00",
     "r": 1.4588,
@@ -10730,6 +11304,7 @@
   ],
   "oddspedia|cricket": [
    {
+    "at": "2026-10-02",
     "id": "",
     "ko": "2026-10-02T16:00",
     "r": 1.5883,
@@ -10737,6 +11312,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-02",
     "id": "",
     "ko": "2026-10-02T16:00",
     "r": 0.3803,
@@ -10744,6 +11320,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-02",
     "id": "",
     "ko": "2026-10-03T00:00",
     "r": 2.0928,
@@ -10751,6 +11328,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-02",
     "id": "",
     "ko": "2026-10-03T04:30",
     "r": -1.0,
@@ -10758,6 +11336,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-04",
     "id": "",
     "ko": "2026-10-04T16:00",
     "r": 1.2361,
@@ -10765,6 +11344,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-04",
     "id": "",
     "ko": "2026-10-04T16:00",
     "r": -1.0,
@@ -10772,6 +11352,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-05",
     "id": "",
     "ko": "2026-10-05T11:00",
     "r": -1.0,
@@ -10779,6 +11360,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-05",
     "id": "",
     "ko": "2026-10-05T11:30",
     "r": 1.2361,
@@ -10786,6 +11368,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-06",
     "id": "",
     "ko": "2026-10-07T11:00",
     "r": -1.0,
@@ -10793,6 +11376,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-08",
     "id": "",
     "ko": "2026-10-09T15:30",
     "r": 0.362,
@@ -10800,6 +11384,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-13",
     "id": "oddspedia:KXT20MATCH-26OCT131200DOLNWD",
     "ko": "2026-10-13T16:00",
     "r": 0.7624,
@@ -10807,6 +11392,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-13",
     "id": "oddspedia:KXT20MATCH-26OCT131200ECILIO",
     "ko": "2026-10-13T16:00",
     "r": 0.2625,
@@ -10814,6 +11400,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-13",
     "id": "oddspedia:aec-t20icr-india-wie-2026-10-14",
     "ko": "2026-10-14T13:30",
     "r": -1.0,
@@ -10821,6 +11408,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-13",
     "id": "oddspedia:KXT20MATCH-26OCT141130SACHPBANCHP",
     "ko": "2026-10-14T15:30",
     "r": 0.2183,
@@ -10828,6 +11416,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-21",
     "id": "oddspedia:KXT20MATCH-26OCT211200LIMPNWD",
     "ko": "2026-10-21T16:00",
     "r": 0.2625,
@@ -10837,6 +11426,7 @@
   ],
   "olbg|boxing": [
    {
+    "at": "2026-09-24",
     "id": "",
     "ko": "2026-09-26T03:00",
     "r": 0.6949,
@@ -10844,6 +11434,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-26",
     "id": "",
     "ko": "2026-09-26T15:30",
     "r": 0.2821,
@@ -10853,6 +11444,7 @@
   ],
   "sa_o15_arg|soccer_o15": [
    {
+    "at": "2026-10-23",
     "id": "sa_o15_arg:KXARGPREMDIVTOTAL-26OCT23GLPCAS-2",
     "ko": "2026-10-23T21:00",
     "r": 0.294,
@@ -10860,6 +11452,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-23",
     "id": "sa_o15_arg:KXARGPREMDIVTOTAL-26OCT23GEMPLA-2",
     "ko": "2026-10-23T21:30",
     "r": 0.4382,
@@ -10867,6 +11460,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-23",
     "id": "sa_o15_arg:KXARGPREMDIVTOTAL-26OCT23TIGTUC-2",
     "ko": "2026-10-24T00:15",
     "r": -1.0,
@@ -10874,6 +11468,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-24",
     "id": "sa_o15_arg:KXARGPREMDIVTOTAL-26OCT24BANLAN-2",
     "ko": "2026-10-24T17:45",
     "r": 0.4382,
@@ -10881,6 +11476,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-24",
     "id": "sa_o15_arg:KXARGPREMDIVTOTAL-26OCT24CATDYJ-2",
     "ko": "2026-10-24T20:00",
     "r": 0.3803,
@@ -10888,6 +11484,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-24",
     "id": "sa_o15_arg:KXARGPREMDIVTOTAL-26OCT24SLANOB-2",
     "ko": "2026-10-24T22:15",
     "r": -1.0,
@@ -10895,6 +11492,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-24",
     "id": "sa_o15_arg:KXARGPREMDIVTOTAL-26OCT24CARCHUR-2",
     "ko": "2026-10-25T00:30",
     "r": 0.4797,
@@ -10902,6 +11500,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-25",
     "id": "sa_o15_arg:KXARGPREMDIVTOTAL-26OCT25CAACAB-2",
     "ko": "2026-10-25T17:45",
     "r": -1.0,
@@ -10909,6 +11508,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-25",
     "id": "sa_o15_arg:KXARGPREMDIVTOTAL-26OCT25CAIBOC-2",
     "ko": "2026-10-25T20:00",
     "r": -1.0,
@@ -10916,6 +11516,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-25",
     "id": "sa_o15_arg:KXARGPREMDIVTOTAL-26OCT25RIVRAC-2",
     "ko": "2026-10-25T22:15",
     "r": -1.0,
@@ -10923,6 +11524,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-25",
     "id": "sa_o15_arg:KXARGPREMDIVTOTAL-26OCT25BARRCU-2",
     "ko": "2026-10-26T00:30",
     "r": 0.6213,
@@ -10930,6 +11532,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-25",
     "id": "sa_o15_arg:KXARGPREMDIVTOTAL-26OCT25CCVEL-2",
     "ko": "2026-10-26T00:30",
     "r": 0.362,
@@ -10937,6 +11540,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-26",
     "id": "sa_o15_arg:KXARGPREMDIVTOTAL-26OCT26UNIELP-2",
     "ko": "2026-10-26T22:00",
     "r": 0.3992,
@@ -10944,6 +11548,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-26",
     "id": "sa_o15_arg:KXARGPREMDIVTOTAL-26OCT26IACCRIE-2",
     "ko": "2026-10-27T00:15",
     "r": -1.0,
@@ -10951,6 +11556,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-27",
     "id": "sa_o15_arg:KXARGPREMDIVTOTAL-26OCT27ARGIRM-2",
     "ko": "2026-10-27T22:00",
     "r": -1.0,
@@ -10960,6 +11566,7 @@
   ],
   "soccerpredictions|soccer": [
    {
+    "at": "2026-09-17",
     "id": "",
     "ko": "2026-09-17T16:45",
     "r": 1.2361,
@@ -10967,6 +11574,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T18:45",
     "r": null,
@@ -10975,6 +11583,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T19:00",
     "r": null,
@@ -10985,6 +11594,7 @@
   ],
   "sr_a7|soccer_u35": [
    {
+    "at": "2026-11-03",
     "id": "sr_a7:KXUCLTOTAL-26NOV03ATMBMU-4",
     "ko": "2026-11-03T20:00",
     "r": -1.0,
@@ -10992,6 +11602,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-03",
     "id": "sr_a7:KXUCLTOTAL-26NOV03FEYINT-4",
     "ko": "2026-11-03T20:00",
     "r": -1.0,
@@ -10999,6 +11610,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-03",
     "id": "sr_a7:KXUCLTOTAL-26NOV03MUNROM-4",
     "ko": "2026-11-03T20:00",
     "r": 1.2361,
@@ -11006,6 +11618,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-03",
     "id": "sr_a7:KXUCLTOTAL-26NOV03VILPSG-4",
     "ko": "2026-11-03T20:00",
     "r": 0.8605,
@@ -11013,6 +11626,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-04",
     "id": "sr_a7:KXUCLTOTAL-26NOV04AEKRMA-4",
     "ko": "2026-11-04T17:45",
     "r": 0.7624,
@@ -11020,6 +11634,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-04",
     "id": "sr_a7:KXUCLTOTAL-26NOV04FENLFC-4",
     "ko": "2026-11-04T17:45",
     "r": 0.8265,
@@ -11027,6 +11642,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-04",
     "id": "sr_a7:KXUCLTOTAL-26NOV04BVBRBB-4",
     "ko": "2026-11-04T20:00",
     "r": -1.0,
@@ -11034,6 +11650,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-04",
     "id": "sr_a7:KXUCLTOTAL-26NOV04FCPNAP-4",
     "ko": "2026-11-04T20:00",
     "r": 2.1776,
@@ -11041,6 +11658,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-04",
     "id": "sr_a7:KXUCLTOTAL-26NOV04PSVBRU-4",
     "ko": "2026-11-04T20:00",
     "r": -1.0,
@@ -11048,6 +11666,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-04",
     "id": "sr_a7:KXUCLTOTAL-26NOV04RCLCOM-4",
     "ko": "2026-11-04T20:00",
     "r": 1.4588,
@@ -11055,6 +11674,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-24",
     "id": "sr_a7:KXUCLTOTAL-26NOV24GALAVL-4",
     "ko": "2026-11-24T17:45",
     "r": -1.0,
@@ -11062,6 +11682,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-24",
     "id": "sr_a7:KXUCLTOTAL-26NOV24COMAEK-4",
     "ko": "2026-11-24T20:00",
     "r": -1.0,
@@ -11069,6 +11690,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-24",
     "id": "sr_a7:KXUCLTOTAL-26NOV24FEYFCP-4",
     "ko": "2026-11-24T20:00",
     "r": -1.0,
@@ -11076,6 +11698,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-24",
     "id": "sr_a7:KXUCLTOTAL-26NOV24MCINAP-4",
     "ko": "2026-11-24T20:00",
     "r": 0.8606,
@@ -11083,6 +11706,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-25",
     "id": "sr_a7:KXUCLTOTAL-26NOV25BRULFC-4",
     "ko": "2026-11-25T20:00",
     "r": -1.0,
@@ -11090,6 +11714,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-25",
     "id": "sr_a7:KXUCLTOTAL-26NOV25INTVFB-4",
     "ko": "2026-11-25T20:00",
     "r": -1.0,
@@ -11097,6 +11722,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-25",
     "id": "sr_a7:KXUCLTOTAL-26NOV25LILBMU-4",
     "ko": "2026-11-25T20:00",
     "r": -1.0,
@@ -11104,6 +11730,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-25",
     "id": "sr_a7:KXUCLTOTAL-26NOV25PSGROM-4",
     "ko": "2026-11-25T20:00",
     "r": 0.8958,
@@ -11113,6 +11740,7 @@
   ],
   "sr_c1|soccer_u35": [
    {
+    "at": "2026-10-31",
     "id": "sr_c1:KXMLSTOTAL-26OCT31CINPHI-4",
     "ko": "2026-10-31T18:00",
     "r": -1.0,
@@ -11120,6 +11748,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-31",
     "id": "sr_c1:KXMLSTOTAL-26OCT31SKCDAL-4",
     "ko": "2026-10-31T19:00",
     "r": -1.0,
@@ -11129,6 +11758,7 @@
   ],
   "sr_d3|soccer_btts": [
    {
+    "at": "2026-10-23",
     "id": "sr_d3:KXSAUDIPLBTTS-26OCT23ITJDIR-BTTS",
     "ko": "2026-10-23T15:30",
     "r": -1.0,
@@ -11136,6 +11766,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-23",
     "id": "sr_d3:KXSAUDIPLBTTS-26OCT22AASKHA-BTTS",
     "ko": "2026-10-23T18:00",
     "r": 0.7624,
@@ -11143,6 +11774,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-24",
     "id": "sr_d3:KXBUNDESLIGABTTS-26OCT24M05SVW-BTTS",
     "ko": "2026-10-24T13:30",
     "r": 0.547,
@@ -11150,6 +11782,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-24",
     "id": "sr_d3:KXEPLBTTS-26OCT24ARSEVE-BTTS",
     "ko": "2026-10-24T14:00",
     "r": -1.0,
@@ -11157,6 +11790,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-24",
     "id": "sr_d3:KXSCOTTISHPREMBTTS-26OCT24RFCJOH-BTTS",
     "ko": "2026-10-24T14:00",
     "r": -1.0,
@@ -11164,6 +11798,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-24",
     "id": "sr_d3:KXLALIGABTTS-26OCT24ATMDEP-BTTS",
     "ko": "2026-10-24T19:00",
     "r": -1.0,
@@ -11171,6 +11806,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-24",
     "id": "sr_d3:KXLIGAPORTUGALBTTS-26OCT24GILFCP-BTTS",
     "ko": "2026-10-24T19:30",
     "r": -1.0,
@@ -11178,6 +11814,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-25",
     "id": "sr_d3:KXEPLBTTS-26OCT25HULBRE-BTTS",
     "ko": "2026-10-25T14:00",
     "r": 0.6748,
@@ -11185,6 +11822,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-25",
     "id": "sr_d3:KXLIGAPORTUGALBTTS-26OCT25SPOACV-BTTS",
     "ko": "2026-10-25T20:30",
     "r": 0.8265,
@@ -11192,6 +11830,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-27",
     "id": "sr_d3:KXSERIEABTTS-26OCT27ROMCAG-BTTS",
     "ko": "2026-10-27T19:45",
     "r": 1.3422,
@@ -11199,6 +11838,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-27",
     "id": "sr_d3:KXSERIEABTTS-26OCT27TORCOM-BTTS",
     "ko": "2026-10-27T19:45",
     "r": 0.6213,
@@ -11206,6 +11846,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-28",
     "id": "sr_d3:KXSERIEABTTS-26OCT28ACMBFC-BTTS",
     "ko": "2026-10-28T17:30",
     "r": 0.9324,
@@ -11213,6 +11854,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-28",
     "id": "sr_d3:KXSCOTTISHPREMBTTS-26OCT28CELDUU-BTTS",
     "ko": "2026-10-28T19:45",
     "r": 0.6474,
@@ -11220,6 +11862,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-28",
     "id": "sr_d3:KXSERIEABTTS-26OCT28GENJUV-BTTS",
     "ko": "2026-10-28T19:45",
     "r": -1.0,
@@ -11227,6 +11870,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-28",
     "id": "sr_d3:KXMLSBTTS-26OCT28NENYRB-BTTS",
     "ko": "2026-10-28T23:30",
     "r": 0.4184,
@@ -11236,6 +11880,7 @@
   ],
   "st_t1m|soccer_u35": [
    {
+    "at": "2026-11-08",
     "id": "st_t1m:KXEPLTOTAL-26NOV08BRIBRE-4",
     "ko": "2026-11-08T14:00",
     "r": -1.0,
@@ -11243,6 +11888,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-08",
     "id": "st_t1m:KXSERIEATOTAL-26NOV08INTCOM-4",
     "ko": "2026-11-08T17:00",
     "r": -1.0,
@@ -11252,6 +11898,7 @@
   ],
   "st_t1|soccer_team2": [
    {
+    "at": "2026-10-25",
     "id": "st_t1:KXEPLTEAMTOTAL-26OCT25LFCBRI-BRI2",
     "ko": "2026-10-25T14:00",
     "r": -1.0,
@@ -11259,6 +11906,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-25",
     "id": "st_t1:KXEPLTEAMTOTAL-26OCT25LFCBRI-LFC2",
     "ko": "2026-10-25T14:00",
     "r": 0.703,
@@ -11266,6 +11914,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-25",
     "id": "st_t1:KXBUNDESLIGATEAMTOTAL-26OCT25SCFBMU-BMU2",
     "ko": "2026-10-25T16:30",
     "r": 0.3271,
@@ -11273,6 +11922,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-25",
     "id": "st_t1:KXBUNDESLIGATEAMTOTAL-26OCT25SCFBMU-SCF2",
     "ko": "2026-10-25T16:30",
     "r": -1.0,
@@ -11280,6 +11930,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-26",
     "id": "st_t1:KXLIGUE1TEAMTOTAL-26OCT26PSGOL-OL2",
     "ko": "2026-10-26T19:30",
     "r": -1.0,
@@ -11287,6 +11938,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-26",
     "id": "st_t1:KXLIGUE1TEAMTOTAL-26OCT26PSGOL-PSG2",
     "ko": "2026-10-26T19:30",
     "r": 0.2625,
@@ -11296,6 +11948,7 @@
   ],
   "st_t5|soccer_team2": [
    {
+    "at": "2026-11-01",
     "id": "st_t5:KXLIGUE1TEAMTOTAL-26NOV01OLMTFC-TFC2",
     "ko": "2026-11-01T19:45",
     "r": -1.0,
@@ -11303,6 +11956,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-01",
     "id": "st_t5:KXSERIEATEAMTOTAL-26NOV01JUVNAP-JUV2",
     "ko": "2026-11-01T19:45",
     "r": 1.2361,
@@ -11310,6 +11964,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-01",
     "id": "st_t5:KXMLSTEAMTOTAL-26NOV01NEMIA-MIA2",
     "ko": "2026-11-02T00:00",
     "r": 0.6213,
@@ -11319,6 +11974,7 @@
   ],
   "st_t7|soccer_team3": [
    {
+    "at": "2026-10-31",
     "id": "st_t7:KXBUNDESLIGATEAMTOTAL-26OCT31SVWTSG-SVW3",
     "ko": "2026-10-31T14:30",
     "r": 0.3271,
@@ -11326,6 +11982,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-31",
     "id": "st_t7:KXBUNDESLIGATEAMTOTAL-26OCT31SVWTSG-TSG3",
     "ko": "2026-10-31T14:30",
     "r": 0.3103,
@@ -11333,6 +11990,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-31",
     "id": "st_t7:KXEPLTEAMTOTAL-26OCT31TOTCRY-TOT3",
     "ko": "2026-10-31T17:30",
     "r": 0.3803,
@@ -11340,6 +11998,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-08",
     "id": "st_t7:KXLALIGATEAMTOTAL-26NOV08RSORVC-RSO3",
     "ko": "2026-11-08T15:15",
     "r": 0.3803,
@@ -11347,6 +12006,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-22",
     "id": "st_t7:KXBUNDESLIGATEAMTOTAL-26NOV22FCAM05-FCA3",
     "ko": "2026-11-22T14:30",
     "r": -1.0,
@@ -11354,6 +12014,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-22",
     "id": "st_t7:KXMLSTEAMTOTAL-26NOV22CHICLT-CHI3",
     "ko": "2026-11-22T23:30",
     "r": 0.5713,
@@ -11361,6 +12022,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-28",
     "id": "st_t7:KXEPLTEAMTOTAL-26NOV28LEECOV-LEE3",
     "ko": "2026-11-28T15:00",
     "r": -1.0,
@@ -11370,6 +12032,7 @@
   ],
   "team1_form_l5|soccer_team1": [
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T18:45",
     "r": 0.1514,
@@ -11377,6 +12040,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-16",
     "id": "",
     "ko": "2026-09-18T19:00",
     "r": 0.1906,
@@ -11384,6 +12048,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T19:00",
     "r": 0.1514,
@@ -11391,6 +12056,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-19T16:30",
     "r": 0.1514,
@@ -11398,6 +12064,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-19T23:30",
     "r": 0.2327,
@@ -11405,6 +12072,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-20T13:00",
     "r": 0.294,
@@ -11412,6 +12080,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-20T16:30",
     "r": 0.2042,
@@ -11419,6 +12088,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-08",
     "id": "",
     "ko": "2026-10-10T19:00",
     "r": -1.0,
@@ -11426,6 +12096,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-09",
     "id": "team1_form_l5:KXMLSTEAMTOTAL-26OCT10NESEA-SEA1",
     "ko": "2026-10-10T23:30",
     "r": 0.2781,
@@ -11433,6 +12104,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-09",
     "id": "team1_form_l5:KXSERIEATEAMTOTAL-26OCT11COMROM-ROM1",
     "ko": "2026-10-11T10:30",
     "r": -1.0,
@@ -11440,6 +12112,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-11",
     "id": "team1_form_l5:KXUCLTEAMTOTAL-26OCT13RCLSPO-SPO1",
     "ko": "2026-10-13T16:45",
     "r": 0.2325,
@@ -11447,6 +12120,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-12",
     "id": "team1_form_l5:KXUCLTEAMTOTAL-26OCT14RBBFCP-RBB1",
     "ko": "2026-10-14T19:00",
     "r": 0.1772,
@@ -11454,6 +12128,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-13",
     "id": "team1_form_l5:KXMLSTEAMTOTAL-26OCT14TORORL-ORL1",
     "ko": "2026-10-14T23:30",
     "r": 0.2042,
@@ -11461,6 +12136,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-13",
     "id": "team1_form_l5:KXUELTEAMTOTAL-26OCT15USGRSO-USG1",
     "ko": "2026-10-15T16:45",
     "r": 0.2042,
@@ -11468,6 +12144,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-13",
     "id": "team1_form_l5:KXUELTEAMTOTAL-26OCT15TSGBES-BES1",
     "ko": "2026-10-15T19:00",
     "r": 0.2742,
@@ -11477,6 +12154,7 @@
   ],
   "team2_form_l10|soccer_team2": [
    {
+    "at": "2026-10-16",
     "id": "team2_form_l10:KXBUNDESLIGATEAMTOTAL-26OCT17UNIBVB-BVB2",
     "ko": "2026-10-17T13:30",
     "r": -1.0,
@@ -11484,6 +12162,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-16",
     "id": "team2_form_l10:KXMLSTEAMTOTAL-26OCT17MINSTL-STL2",
     "ko": "2026-10-17T20:30",
     "r": 0.8957,
@@ -11491,6 +12170,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-22",
     "id": "team2_form_l10:KXBUNDESLIGATEAMTOTAL-26OCT24BVBSGE-BVB2",
     "ko": "2026-10-24T16:30",
     "r": -1.0,
@@ -11498,6 +12178,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-23",
     "id": "team2_form_l10:KXMLSTEAMTOTAL-26OCT24MTLNSH-NSH2",
     "ko": "2026-10-24T17:30",
     "r": 0.5711,
@@ -11505,6 +12186,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-23",
     "id": "team2_form_l10:KXMLSTEAMTOTAL-26OCT24PORCLT-CLT2",
     "ko": "2026-10-25T02:30",
     "r": 0.8605,
@@ -11512,6 +12194,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-27",
     "id": "team2_form_l10:KXSERIEATEAMTOTAL-26OCT28VENINT-INT2",
     "ko": "2026-10-28T17:30",
     "r": 0.294,
@@ -11519,6 +12202,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-27",
     "id": "team2_form_l10:KXMLSTEAMTOTAL-26OCT28CLTMTL-CLT2",
     "ko": "2026-10-28T23:30",
     "r": 0.3992,
@@ -11526,6 +12210,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-27",
     "id": "team2_form_l10:KXMLSTEAMTOTAL-26OCT28MIACIN-MIA2",
     "ko": "2026-10-28T23:30",
     "r": 0.2473,
@@ -11533,6 +12218,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-27",
     "id": "team2_form_l10:KXMLSTEAMTOTAL-26OCT28MINSKC-MIN2",
     "ko": "2026-10-29T00:30",
     "r": 0.294,
@@ -11540,6 +12226,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-27",
     "id": "team2_form_l10:KXMLSTEAMTOTAL-26OCT28STLPOR-STL2",
     "ko": "2026-10-29T00:30",
     "r": 0.4588,
@@ -11547,6 +12234,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-29",
     "id": "team2_form_l10:KXBUNDESLIGATEAMTOTAL-26OCT31SVWTSG-TSG2",
     "ko": "2026-10-31T14:30",
     "r": -1.0,
@@ -11554,6 +12242,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-30",
     "id": "team2_form_l10:KXMLSTEAMTOTAL-26OCT31CLTORL-CLT2",
     "ko": "2026-10-31T17:00",
     "r": 0.4184,
@@ -11561,6 +12250,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-29",
     "id": "team2_form_l10:KXMLSTEAMTOTAL-26OCT31CINPHI-PHI2",
     "ko": "2026-10-31T18:00",
     "r": -1.0,
@@ -11568,6 +12258,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-30",
     "id": "team2_form_l10:KXMLSTEAMTOTAL-26OCT31CLBDCU-CLB2",
     "ko": "2026-10-31T18:00",
     "r": 0.3103,
@@ -11575,6 +12266,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-30",
     "id": "team2_form_l10:KXMLSTEAMTOTAL-26OCT31STLSD-STL2",
     "ko": "2026-10-31T19:00",
     "r": -1.0,
@@ -11582,6 +12274,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-30",
     "id": "team2_form_l10:KXSERIEATEAMTOTAL-26NOV01COMVEN-COM2",
     "ko": "2026-11-01T11:30",
     "r": -1.0,
@@ -11589,6 +12282,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-31",
     "id": "team2_form_l10:KXMLSTEAMTOTAL-26NOV01ATLTOR-TOR2",
     "ko": "2026-11-01T21:30",
     "r": -1.0,
@@ -11598,6 +12292,7 @@
   ],
   "team2_ranked|soccer_team2": [
    {
+    "at": "2026-10-12",
     "id": "team2_ranked:KXLALIGATEAMTOTAL-26OCT12LEVSEV-SEV2",
     "ko": "2026-10-12T19:00",
     "r": 1.8944,
@@ -11605,6 +12300,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-15",
     "id": "team2_ranked:KXUELTEAMTOTAL-26OCT15TORSUN-SUN2",
     "ko": "2026-10-15T16:45",
     "r": 0.3992,
@@ -11612,6 +12308,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-17",
     "id": "team2_ranked:KXLALIGATEAMTOTAL-26OCT17VCFATH-ATH2",
     "ko": "2026-10-17T19:00",
     "r": -1.0,
@@ -11619,6 +12316,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-17",
     "id": "team2_ranked:KXSERIEATEAMTOTAL-26OCT18UDILEC-UDI2",
     "ko": "2026-10-18T10:30",
     "r": -1.0,
@@ -11626,6 +12324,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-18",
     "id": "team2_ranked:KXLALIGATEAMTOTAL-26OCT18RCCALA-RCC2",
     "ko": "2026-10-18T14:15",
     "r": 1.4588,
@@ -11633,6 +12332,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-17",
     "id": "team2_ranked:KXSERIEATEAMTOTAL-26OCT19PARTOR-TOR2",
     "ko": "2026-10-19T18:45",
     "r": 1.5221,
@@ -11640,6 +12340,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-22",
     "id": "team2_ranked:KXUELTEAMTOTAL-26OCT22FTCTOR-FTC2",
     "ko": "2026-10-22T16:45",
     "r": 0.3803,
@@ -11647,6 +12348,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-20",
     "id": "team2_ranked:KXUELTEAMTOTAL-26OCT22OLYSPA-OLY2",
     "ko": "2026-10-22T19:00",
     "r": -1.0,
@@ -11654,6 +12356,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-22",
     "id": "team2_ranked:KXLALIGATEAMTOTAL-26OCT23ALAMCF-ALA2",
     "ko": "2026-10-23T19:00",
     "r": -1.0,
@@ -11661,6 +12364,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-22",
     "id": "team2_ranked:KXSERIEATEAMTOTAL-26OCT24LAZPAR-LAZ2",
     "ko": "2026-10-24T18:45",
     "r": 0.5239,
@@ -11668,6 +12372,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-25",
     "id": "team2_ranked:KXEPLTEAMTOTAL-26OCT25SUNLEE-LEE2",
     "ko": "2026-10-25T16:30",
     "r": -1.0,
@@ -11675,6 +12380,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-23",
     "id": "team2_ranked:KXSERIEATEAMTOTAL-26OCT25LECJUV-JUV2",
     "ko": "2026-10-25T17:00",
     "r": 0.5711,
@@ -11682,6 +12388,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-24",
     "id": "team2_ranked:KXLALIGATEAMTOTAL-26OCT26SEVOSA-SEV2",
     "ko": "2026-10-26T20:00",
     "r": 1.0947,
@@ -11689,6 +12396,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-28",
     "id": "team2_ranked:KXSERIEATEAMTOTAL-26OCT28PARUDI-PAR2",
     "ko": "2026-10-28T17:30",
     "r": -1.0,
@@ -11696,6 +12404,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-27",
     "id": "team2_ranked:KXSERIEATEAMTOTAL-26OCT28PARUDI-UDI2",
     "ko": "2026-10-28T17:30",
     "r": -1.0,
@@ -11703,6 +12412,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-26",
     "id": "team2_ranked:KXSERIEATEAMTOTAL-26OCT28GENJUV-JUV2",
     "ko": "2026-10-28T19:45",
     "r": -1.0,
@@ -11710,6 +12420,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-30",
     "id": "team2_ranked:KXLALIGATEAMTOTAL-26NOV01GETSEV-SEV2",
     "ko": "2026-11-01T13:00",
     "r": -1.0,
@@ -11717,6 +12428,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-30",
     "id": "team2_ranked:KXSERIEATEAMTOTAL-26NOV01LAZCAG-LAZ2",
     "ko": "2026-11-01T14:00",
     "r": 0.5711,
@@ -11724,6 +12436,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-30",
     "id": "team2_ranked:KXSERIEATEAMTOTAL-26NOV01LECGEN-GEN2",
     "ko": "2026-11-01T17:00",
     "r": 1.6585,
@@ -11731,6 +12444,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-04",
     "id": "team2_ranked:KXUCLTEAMTOTAL-26NOV04SLAARS-ARS2",
     "ko": "2026-11-04T20:00",
     "r": 0.3992,
@@ -11738,6 +12452,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-05",
     "id": "team2_ranked:KXLALIGATEAMTOTAL-26NOV06SEVALA-SEV2",
     "ko": "2026-11-06T20:00",
     "r": -1.0,
@@ -11745,6 +12460,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-05",
     "id": "team2_ranked:KXSERIEATEAMTOTAL-26NOV07PARBFC-BFC2",
     "ko": "2026-11-07T17:00",
     "r": 1.0515,
@@ -11752,6 +12468,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-07",
     "id": "team2_ranked:KXLALIGATEAMTOTAL-26NOV08VILGET-VIL2",
     "ko": "2026-11-08T17:30",
     "r": 0.5711,
@@ -11759,6 +12476,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-18",
     "id": "team2_ranked:KXLALIGATEAMTOTAL-26NOV20ATHESP-ATH2",
     "ko": "2026-11-20T20:00",
     "r": -1.0,
@@ -11766,6 +12484,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-21",
     "id": "team2_ranked:KXEPLTEAMTOTAL-26NOV21BOUNFO-BOU2",
     "ko": "2026-11-21T15:00",
     "r": 1.0515,
@@ -11773,6 +12492,7 @@
     "st": "won"
    },
    {
+    "at": "2026-11-20",
     "id": "team2_ranked:KXLALIGATEAMTOTAL-26NOV21RVCVCF-RVC2",
     "ko": "2026-11-21T15:15",
     "r": -1.0,
@@ -11780,6 +12500,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-21",
     "id": "team2_ranked:KXLIGUE1TEAMTOTAL-26NOV21LILOL-LIL2",
     "ko": "2026-11-21T19:45",
     "r": -1.0,
@@ -11787,6 +12508,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-20",
     "id": "team2_ranked:KXSERIEATEAMTOTAL-26NOV21NAPTOR-NAP2",
     "ko": "2026-11-21T19:45",
     "r": -1.0,
@@ -11794,6 +12516,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-22",
     "id": "team2_ranked:KXEPLTEAMTOTAL-26NOV22HULBRI-BRI2",
     "ko": "2026-11-22T14:00",
     "r": -1.0,
@@ -11801,6 +12524,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-22",
     "id": "team2_ranked:KXLIGUE1TEAMTOTAL-26NOV22FCLREN-REN2",
     "ko": "2026-11-22T16:15",
     "r": -1.0,
@@ -11808,6 +12532,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-11-21",
     "id": "team2_ranked:KXLALIGATEAMTOTAL-26NOV22GETATM-ATM2",
     "ko": "2026-11-22T20:00",
     "r": 0.7626,
@@ -11817,6 +12542,7 @@
   ],
   "tennis_fav_band|tennis": [
    {
+    "at": "2026-09-17",
     "id": "",
     "ko": "2026-09-18T05:30",
     "r": null,
@@ -11825,6 +12551,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T06:00",
     "r": null,
@@ -11833,6 +12560,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T06:00",
     "r": null,
@@ -11841,6 +12569,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T06:00",
     "r": null,
@@ -11849,6 +12578,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T06:00",
     "r": null,
@@ -11857,6 +12587,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T06:00",
     "r": null,
@@ -11865,6 +12596,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T06:00",
     "r": null,
@@ -11873,6 +12605,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T07:00",
     "r": null,
@@ -11881,6 +12614,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T07:00",
     "r": null,
@@ -11889,6 +12623,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T08:00",
     "r": null,
@@ -11897,6 +12632,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T08:00",
     "r": null,
@@ -11905,6 +12641,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T08:30",
     "r": null,
@@ -11913,6 +12650,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T08:30",
     "r": null,
@@ -11921,6 +12659,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T08:30",
     "r": null,
@@ -11929,6 +12668,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T09:30",
     "r": null,
@@ -11937,6 +12677,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T09:30",
     "r": null,
@@ -11945,6 +12686,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T11:00",
     "r": 0.1772,
@@ -11952,6 +12694,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T13:51",
     "r": null,
@@ -11960,6 +12703,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T14:30",
     "r": 0.2327,
@@ -11967,6 +12711,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T14:30",
     "r": null,
@@ -11975,6 +12720,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T14:51",
     "r": null,
@@ -11983,6 +12729,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T19:00",
     "r": null,
@@ -11991,6 +12738,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T20:00",
     "r": null,
@@ -11999,6 +12747,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T20:30",
     "r": 0.115,
@@ -12006,6 +12755,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-18T22:00",
     "r": null,
@@ -12014,6 +12764,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-19T02:00",
     "r": null,
@@ -12022,6 +12773,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-19T03:00",
     "r": null,
@@ -12030,6 +12782,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-19T03:00",
     "r": null,
@@ -12038,6 +12791,7 @@
     "w": null
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T03:30",
     "r": null,
@@ -12046,6 +12800,7 @@
     "w": null
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T04:10",
     "r": null,
@@ -12054,6 +12809,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-19T06:00",
     "r": null,
@@ -12062,6 +12818,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-19T06:00",
     "r": null,
@@ -12070,6 +12827,7 @@
     "w": null
    },
    {
+    "at": "2026-09-18",
     "id": "",
     "ko": "2026-09-19T07:00",
     "r": null,
@@ -12078,6 +12836,7 @@
     "w": null
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T07:30",
     "r": 0.3158,
@@ -12085,6 +12844,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T07:30",
     "r": 0.1628,
@@ -12092,6 +12852,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T08:00",
     "r": 0.1494,
@@ -12099,6 +12860,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T08:00",
     "r": 0.2048,
@@ -12106,6 +12868,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T08:30",
     "r": -1.0,
@@ -12113,6 +12876,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T08:30",
     "r": 0.25,
@@ -12120,6 +12884,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T11:10",
     "r": 0.1364,
@@ -12127,6 +12892,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T11:30",
     "r": -1.0,
@@ -12134,6 +12900,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T12:00",
     "r": 0.2195,
@@ -12141,6 +12908,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T12:00",
     "r": -1.0,
@@ -12148,6 +12916,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T13:00",
     "r": 0.2195,
@@ -12155,6 +12924,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T13:10",
     "r": -1.0,
@@ -12162,6 +12932,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T13:40",
     "r": -1.0,
@@ -12169,6 +12940,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T15:00",
     "r": 0.3158,
@@ -12176,6 +12948,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T15:00",
     "r": 0.1765,
@@ -12183,6 +12956,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T15:50",
     "r": -1.0,
@@ -12190,6 +12964,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T16:00",
     "r": -1.0,
@@ -12197,6 +12972,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T16:00",
     "r": -1.0,
@@ -12204,6 +12980,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T16:10",
     "r": 0.1765,
@@ -12211,6 +12988,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T16:30",
     "r": 0.1111,
@@ -12218,6 +12996,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T17:00",
     "r": 0.2987,
@@ -12225,6 +13004,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T17:10",
     "r": 0.2821,
@@ -12232,6 +13012,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T18:10",
     "r": -1.0,
@@ -12239,6 +13020,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T19:00",
     "r": -1.0,
@@ -12246,6 +13028,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T19:10",
     "r": 0.3158,
@@ -12253,6 +13036,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-19T20:30",
     "r": 0.2195,
@@ -12260,6 +13044,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-20T00:00",
     "r": 0.1765,
@@ -12267,6 +13052,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-20T00:00",
     "r": 0.2346,
@@ -12274,6 +13060,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-20T00:00",
     "r": 0.2658,
@@ -12281,6 +13068,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-20T00:00",
     "r": 0.1628,
@@ -12288,6 +13076,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-20T01:00",
     "r": -1.0,
@@ -12295,6 +13084,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-20T01:00",
     "r": 0.2346,
@@ -12302,6 +13092,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-20T01:10",
     "r": 0.3158,
@@ -12309,6 +13100,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-20T02:00",
     "r": -1.0,
@@ -12316,6 +13108,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T02:08",
     "r": 0.1236,
@@ -12323,6 +13116,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T02:08",
     "r": -1.0,
@@ -12330,6 +13124,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-20T02:20",
     "r": -1.0,
@@ -12337,6 +13132,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-20T03:00",
     "r": -1.0,
@@ -12344,6 +13140,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T03:08",
     "r": 0.1236,
@@ -12351,6 +13148,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T03:08",
     "r": 0.2346,
@@ -12358,6 +13156,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T04:08",
     "r": -1.0,
@@ -12365,6 +13164,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T04:08",
     "r": -1.0,
@@ -12372,6 +13172,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-20T04:10",
     "r": 0.2346,
@@ -12379,6 +13180,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T04:17",
     "r": 0.1236,
@@ -12386,6 +13188,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T04:17",
     "r": 0.1111,
@@ -12393,6 +13196,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-20T05:30",
     "r": 0.25,
@@ -12400,6 +13204,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T06:00",
     "r": 0.1765,
@@ -12407,6 +13212,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-19",
     "id": "",
     "ko": "2026-09-20T06:30",
     "r": 0.1111,
@@ -12414,6 +13220,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T06:30",
     "r": 0.1364,
@@ -12421,6 +13228,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T06:30",
     "r": 0.1494,
@@ -12428,6 +13236,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T06:30",
     "r": 0.1111,
@@ -12435,6 +13244,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T07:00",
     "r": 0.1641,
@@ -12442,6 +13252,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T07:00",
     "r": 0.2781,
@@ -12449,6 +13260,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T07:30",
     "r": 0.2658,
@@ -12456,6 +13268,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T07:30",
     "r": 0.25,
@@ -12463,6 +13276,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T07:30",
     "r": -1.0,
@@ -12470,6 +13284,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T07:30",
     "r": -1.0,
@@ -12477,6 +13292,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T07:30",
     "r": 0.1765,
@@ -12484,6 +13300,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T07:30",
     "r": 0.1236,
@@ -12491,6 +13308,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T08:00",
     "r": -1.0,
@@ -12498,6 +13316,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T11:30",
     "r": 0.294,
@@ -12505,6 +13324,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T13:00",
     "r": 0.2781,
@@ -12512,6 +13332,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T13:00",
     "r": -1.0,
@@ -12519,6 +13340,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T14:30",
     "r": 0.115,
@@ -12526,6 +13348,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T14:30",
     "r": 0.1641,
@@ -12533,6 +13356,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T16:00",
     "r": 0.1269,
@@ -12540,6 +13364,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T17:30",
     "r": -1.0,
@@ -12547,6 +13372,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T17:52",
     "r": 0.1364,
@@ -12554,6 +13380,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T17:52",
     "r": 0.2987,
@@ -12561,6 +13388,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T17:52",
     "r": 0.2346,
@@ -12568,6 +13396,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T19:30",
     "r": -1.0,
@@ -12575,6 +13404,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-20T21:00",
     "r": 0.1034,
@@ -12582,6 +13412,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-21T01:00",
     "r": 0.1905,
@@ -12589,6 +13420,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-21T01:00",
     "r": 0.1364,
@@ -12596,6 +13428,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-21T01:30",
     "r": -1.0,
@@ -12603,6 +13436,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-21T02:00",
     "r": 0.1905,
@@ -12610,6 +13444,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-21T02:00",
     "r": 0.1111,
@@ -12617,6 +13452,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-21T02:00",
     "r": 0.2195,
@@ -12624,6 +13460,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-21T02:00",
     "r": 0.1905,
@@ -12631,6 +13468,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-21T02:30",
     "r": -1.0,
@@ -12638,6 +13476,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-21T02:30",
     "r": -1.0,
@@ -12645,6 +13484,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-21T02:30",
     "r": 0.1111,
@@ -12652,6 +13492,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-21T03:00",
     "r": -1.0,
@@ -12659,6 +13500,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-21T03:00",
     "r": 0.2821,
@@ -12666,6 +13508,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T03:00",
     "r": 0.2821,
@@ -12673,6 +13516,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T03:00",
     "r": 0.2987,
@@ -12680,6 +13524,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T03:00",
     "r": 0.3158,
@@ -12687,6 +13532,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T03:17",
     "r": -1.0,
@@ -12694,6 +13540,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T04:08",
     "r": 0.1494,
@@ -12701,6 +13548,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T04:17",
     "r": 0.1905,
@@ -12708,6 +13556,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T05:24",
     "r": 0.2658,
@@ -12715,6 +13564,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T05:46",
     "r": 0.25,
@@ -12722,6 +13572,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T06:00",
     "r": 0.1494,
@@ -12729,6 +13580,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T06:00",
     "r": 0.3158,
@@ -12736,6 +13588,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T06:30",
     "r": -1.0,
@@ -12743,6 +13596,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T06:30",
     "r": 0.1111,
@@ -12750,6 +13604,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T06:30",
     "r": 0.1111,
@@ -12757,6 +13612,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T06:30",
     "r": 0.2346,
@@ -12764,6 +13620,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T06:30",
     "r": 0.1236,
@@ -12771,6 +13628,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T06:30",
     "r": 0.3158,
@@ -12778,6 +13636,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-21T09:30",
     "r": 0.2625,
@@ -12785,6 +13644,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-21T09:30",
     "r": 0.3103,
@@ -12792,6 +13652,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-21T09:30",
     "r": 0.2781,
@@ -12799,6 +13660,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-20",
     "id": "",
     "ko": "2026-09-21T09:30",
     "r": 0.115,
@@ -12806,6 +13668,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T14:00",
     "r": 0.139,
@@ -12813,6 +13676,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T15:33",
     "r": 0.2346,
@@ -12820,6 +13684,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T15:33",
     "r": 0.1628,
@@ -12827,6 +13692,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T15:33",
     "r": 0.1364,
@@ -12834,6 +13700,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T15:45",
     "r": 0.1514,
@@ -12841,6 +13708,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T16:00",
     "r": 0.2625,
@@ -12848,6 +13716,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T18:00",
     "r": 0.1906,
@@ -12855,6 +13724,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T19:31",
     "r": 0.2658,
@@ -12862,6 +13732,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T20:34",
     "r": 0.2987,
@@ -12869,6 +13740,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T20:36",
     "r": 0.1364,
@@ -12876,6 +13748,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T21:13",
     "r": -1.0,
@@ -12883,6 +13756,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-21T21:13",
     "r": 0.1236,
@@ -12890,6 +13764,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-22T01:00",
     "r": 0.2821,
@@ -12897,6 +13772,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-22T01:00",
     "r": 0.1765,
@@ -12904,6 +13780,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-22T01:00",
     "r": 0.2821,
@@ -12911,6 +13788,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-22T01:00",
     "r": 0.2658,
@@ -12918,6 +13796,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-22T01:30",
     "r": 0.3158,
@@ -12925,6 +13804,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-21",
     "id": "",
     "ko": "2026-09-22T02:00",
     "r": -1.0,
@@ -12932,6 +13812,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T02:00",
     "r": 0.1111,
@@ -12939,6 +13820,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T02:00",
     "r": 0.25,
@@ -12946,6 +13828,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T02:50",
     "r": 0.2987,
@@ -12953,6 +13836,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T03:00",
     "r": 0.2987,
@@ -12960,6 +13844,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T03:00",
     "r": 0.1765,
@@ -12967,6 +13852,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T03:00",
     "r": 0.2346,
@@ -12974,6 +13860,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T03:00",
     "r": 0.2987,
@@ -12981,6 +13868,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T03:38",
     "r": 0.25,
@@ -12988,6 +13876,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T04:08",
     "r": 0.2987,
@@ -12995,6 +13884,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T06:21",
     "r": -1.0,
@@ -13002,6 +13892,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T06:22",
     "r": 0.2821,
@@ -13009,6 +13900,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T08:30",
     "r": 0.294,
@@ -13016,6 +13908,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T09:30",
     "r": 0.2473,
@@ -13023,6 +13916,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T09:30",
     "r": 0.2781,
@@ -13030,6 +13924,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T10:00",
     "r": 0.294,
@@ -13037,6 +13932,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T10:00",
     "r": 0.2327,
@@ -13044,6 +13940,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T11:00",
     "r": 0.2625,
@@ -13051,6 +13948,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T11:30",
     "r": 0.2473,
@@ -13058,6 +13956,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T12:10",
     "r": 0.3103,
@@ -13065,6 +13964,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T12:30",
     "r": -1.0,
@@ -13072,6 +13972,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T13:00",
     "r": 0.1906,
@@ -13079,6 +13980,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T13:00",
     "r": 0.2327,
@@ -13086,6 +13988,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T14:17",
     "r": 0.1905,
@@ -13093,6 +13996,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T14:30",
     "r": 0.1772,
@@ -13100,6 +14004,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T15:30",
     "r": -1.0,
@@ -13107,6 +14012,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T16:00",
     "r": 0.294,
@@ -13114,6 +14020,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T16:00",
     "r": -1.0,
@@ -13121,6 +14028,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T16:17",
     "r": 0.1905,
@@ -13128,6 +14036,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T17:00",
     "r": 0.1906,
@@ -13135,6 +14044,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T17:00",
     "r": 0.2658,
@@ -13142,6 +14052,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T18:00",
     "r": 0.3103,
@@ -13149,6 +14060,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T18:00",
     "r": 0.1364,
@@ -13156,6 +14068,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T18:00",
     "r": -1.0,
@@ -13163,6 +14076,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T19:00",
     "r": 0.2346,
@@ -13170,6 +14084,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T19:00",
     "r": 0.1765,
@@ -13177,6 +14092,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T19:00",
     "r": -1.0,
@@ -13184,6 +14100,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T19:30",
     "r": 0.2987,
@@ -13191,6 +14108,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T19:30",
     "r": 0.3158,
@@ -13198,6 +14116,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T20:00",
     "r": 0.2987,
@@ -13205,6 +14124,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T20:00",
     "r": 0.3158,
@@ -13212,6 +14132,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-22T23:35",
     "r": 0.1905,
@@ -13219,6 +14140,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-23T00:00",
     "r": 0.2821,
@@ -13226,6 +14148,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-23T01:00",
     "r": 0.1236,
@@ -13233,6 +14156,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-23T01:00",
     "r": 0.2346,
@@ -13240,6 +14164,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-23T01:30",
     "r": 0.1364,
@@ -13247,6 +14172,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-23T02:30",
     "r": -1.0,
@@ -13254,6 +14180,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-22",
     "id": "",
     "ko": "2026-09-23T02:30",
     "r": -1.0,
@@ -13261,6 +14188,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-23",
     "id": "",
     "ko": "2026-09-23T03:30",
     "r": 0.1905,
@@ -13268,6 +14196,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-23",
     "id": "",
     "ko": "2026-09-23T04:00",
     "r": 0.3158,
@@ -13275,6 +14204,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-23",
     "id": "",
     "ko": "2026-09-23T06:00",
     "r": -1.0,
@@ -13282,6 +14212,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-23",
     "id": "",
     "ko": "2026-09-23T06:00",
     "r": 0.1236,
@@ -13289,6 +14220,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-23",
     "id": "",
     "ko": "2026-09-23T06:00",
     "r": 0.2821,
@@ -13296,6 +14228,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-23",
     "id": "",
     "ko": "2026-09-23T06:02",
     "r": 0.1236,
@@ -13303,6 +14236,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-23",
     "id": "",
     "ko": "2026-09-23T06:15",
     "r": 0.2195,
@@ -13310,6 +14244,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-23",
     "id": "",
     "ko": "2026-09-23T06:30",
     "r": -1.0,
@@ -13317,6 +14252,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-23",
     "id": "",
     "ko": "2026-09-23T06:30",
     "r": 0.1494,
@@ -13324,6 +14260,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-23",
     "id": "",
     "ko": "2026-09-23T06:30",
     "r": 0.1628,
@@ -13331,6 +14268,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-23",
     "id": "",
     "ko": "2026-09-23T08:30",
     "r": -1.0,
@@ -13338,6 +14276,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-09-23",
     "id": "",
     "ko": "2026-09-23T08:30",
     "r": 0.2821,
@@ -13345,6 +14284,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-23",
     "id": "",
     "ko": "2026-09-23T08:30",
     "r": 0.1236,
@@ -13352,6 +14292,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-23",
     "id": "",
     "ko": "2026-09-23T08:30",
     "r": 0.3158,
@@ -13359,6 +14300,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-23",
     "id": "",
     "ko": "2026-09-23T08:30",
     "r": 0.2346,
@@ -13366,6 +14308,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-23",
     "id": "",
     "ko": "2026-09-23T11:30",
     "r": 0.1772,
@@ -13373,6 +14316,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-23",
     "id": "",
     "ko": "2026-09-23T15:00",
     "r": 0.1906,
@@ -13380,6 +14324,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-23",
     "id": "",
     "ko": "2026-09-23T18:00",
     "r": 0.2781,
@@ -13387,6 +14332,7 @@
     "st": "won"
    },
    {
+    "at": "2026-09-23",
     "id": "",
     "ko": "2026-09-23T18:00",
     "r": -1.0,
@@ -13396,6 +14342,7 @@
   ],
   "tennis_utr_shortlist_v1|tennis": [
    {
+    "at": "2026-10-16",
     "id": "tennis_utr_shortlist_v1:aec-utr-hirtai-shtale-2026-10-17",
     "ko": "2026-10-17T01:10",
     "r": 0.3699,
@@ -13403,6 +14350,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-17",
     "id": "tennis_utr_shortlist_v1:aec-utr-saikaz-suzeit-2026-10-16",
     "ko": "2026-10-17T02:30",
     "r": 0.4085,
@@ -13410,6 +14358,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-17",
     "id": "tennis_utr_shortlist_v1:aec-utr-djaant-ungnil-2026-10-17",
     "ko": "2026-10-17T21:30",
     "r": 0.3889,
@@ -13417,6 +14366,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-17",
     "id": "tennis_utr_shortlist_v1:aec-utr-gooele-magmat-2026-10-17",
     "ko": "2026-10-17T21:30",
     "r": 0.3175,
@@ -13424,6 +14374,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-20",
     "id": "tennis_utr_shortlist_v1:aec-utr-rosabr-almalf-2026-10-19",
     "ko": "2026-10-20T16:00",
     "r": -1.0,
@@ -13431,6 +14382,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-20",
     "id": "tennis_utr_shortlist_v1:aec-utr-vaclud-traleo-2026-10-19",
     "ko": "2026-10-20T19:00",
     "r": 0.32,
@@ -13438,6 +14390,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-20",
     "id": "tennis_utr_shortlist_v1:aec-utr-bocfel-macang-2026-10-19",
     "ko": "2026-10-20T20:10",
     "r": 0.3699,
@@ -13445,6 +14398,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-22",
     "id": "tennis_utr_shortlist_v1:aec-utr-furmic-namjun-2026-10-23",
     "ko": "2026-10-23T00:00",
     "r": 0.3699,
@@ -13452,6 +14406,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-23",
     "id": "tennis_utr_shortlist_v1:aec-utr-namjun-yosnat-2026-10-24",
     "ko": "2026-10-24T00:00",
     "r": -1.0,
@@ -13459,6 +14414,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-23",
     "id": "tennis_utr_shortlist_v1:aec-utr-paptif-surcla-2026-10-23",
     "ko": "2026-10-24T01:30",
     "r": 0.3333,
@@ -13466,6 +14422,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-24",
     "id": "tennis_utr_shortlist_v1:aec-utr-frafra-garcar-2026-10-24",
     "ko": "2026-10-24T08:00",
     "r": 0.3333,
@@ -13473,6 +14430,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-24",
     "id": "tennis_utr_shortlist_v1:aec-utr-mcehar-batdan-2026-10-24",
     "ko": "2026-10-24T08:00",
     "r": -1.0,
@@ -13480,6 +14438,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-26",
     "id": "tennis_utr_shortlist_v1:aec-utr-jairag-sinsva-2026-10-25",
     "ko": "2026-10-26T03:30",
     "r": 0.4085,
@@ -13487,6 +14446,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-27",
     "id": "tennis_utr_shortlist_v1:aec-utr-lotmon-gauvis-2026-10-25",
     "ko": "2026-10-27T03:30",
     "r": -1.0,
@@ -13494,6 +14454,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-27",
     "id": "tennis_utr_shortlist_v1:aec-utr-mahvas-chopri-2026-10-25",
     "ko": "2026-10-27T03:30",
     "r": -1.0,
@@ -13503,6 +14464,7 @@
   ],
   "turkey_btts_dog|soccer_btts": [
    {
+    "at": "2026-10-17",
     "id": "turkey_btts_dog:KXSUPERLIGBTTS-26OCT17ERZEYU-BTTS",
     "ko": "2026-10-17T10:30",
     "r": -1.0,
@@ -13510,6 +14472,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-16",
     "id": "turkey_btts_dog:KXSUPERLIGBTTS-26OCT17GENGAL-BTTS",
     "ko": "2026-10-17T13:00",
     "r": -1.0,
@@ -13517,6 +14480,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-16",
     "id": "turkey_btts_dog:KXSUPERLIGBTTS-26OCT17FENALA-BTTS",
     "ko": "2026-10-17T16:00",
     "r": -1.0,
@@ -13526,6 +14490,7 @@
   ],
   "turkey_o25_dog|soccer_o25": [
    {
+    "at": "2026-10-17",
     "id": "turkey_o25_dog:KXSUPERLIGTOTAL-26OCT17ERZEYU-3",
     "ko": "2026-10-17T10:30",
     "r": -1.0,
@@ -13533,6 +14498,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-16",
     "id": "turkey_o25_dog:KXSUPERLIGTOTAL-26OCT17GENGAL-3",
     "ko": "2026-10-17T13:00",
     "r": -1.0,
@@ -13540,6 +14506,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-16",
     "id": "turkey_o25_dog:KXSUPERLIGTOTAL-26OCT17FENALA-3",
     "ko": "2026-10-17T16:00",
     "r": 0.547,
@@ -13549,6 +14516,7 @@
   ],
   "u35_low_scoring|soccer_u35": [
    {
+    "at": "2026-10-12",
     "id": "u35_low_scoring:KXLIGAPORTUGALTOTAL-26OCT12FAMALV-4",
     "ko": "2026-10-12T19:15",
     "r": -1.0,
@@ -13556,6 +14524,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-13",
     "id": "u35_low_scoring:KXMLSTOTAL-26OCT14DCUNYRB-4",
     "ko": "2026-10-14T23:30",
     "r": 0.6722,
@@ -13563,6 +14532,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-14",
     "id": "u35_low_scoring:KXMLSTOTAL-26OCT14RSLSJ-4",
     "ko": "2026-10-15T01:30",
     "r": 0.7007,
@@ -13570,6 +14540,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-14",
     "id": "u35_low_scoring:KXSAUDIPLTOTAL-26OCT15KHAFAY-4",
     "ko": "2026-10-15T14:50",
     "r": 0.3441,
@@ -13577,6 +14548,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-15",
     "id": "u35_low_scoring:KXSCOTTISHPREMTOTAL-26OCT17ABEMIR-4",
     "ko": "2026-10-17T14:00",
     "r": -1.0,
@@ -13584,6 +14556,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-15",
     "id": "u35_low_scoring:KXSCOTTISHPREMTOTAL-26OCT17HIBFAL-4",
     "ko": "2026-10-17T14:00",
     "r": 0.4382,
@@ -13591,6 +14564,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-15",
     "id": "u35_low_scoring:KXMLSTOTAL-26OCT17NYCLAFC-4",
     "ko": "2026-10-17T23:30",
     "r": 0.4184,
@@ -13598,6 +14572,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-16",
     "id": "u35_low_scoring:KXEPLTOTAL-26OCT18BOUSUN-4",
     "ko": "2026-10-18T13:00",
     "r": 0.362,
@@ -13605,6 +14580,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-16",
     "id": "u35_low_scoring:KXLALIGATOTAL-26OCT18RCCALA-4",
     "ko": "2026-10-18T14:15",
     "r": 0.2327,
@@ -13612,6 +14588,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-16",
     "id": "u35_low_scoring:KXSAUDIPLTOTAL-26OCT18FATKHA-4",
     "ko": "2026-10-18T18:00",
     "r": -1.0,
@@ -13619,6 +14596,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-20",
     "id": "u35_low_scoring:KXSAUDIPLTOTAL-26OCT22FATSHA-4",
     "ko": "2026-10-22T14:45",
     "r": -1.0,
@@ -13626,6 +14604,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-22",
     "id": "u35_low_scoring:KXSCOTTISHPREMTOTAL-26OCT24FALKIL-4",
     "ko": "2026-10-24T14:00",
     "r": 0.4797,
@@ -13633,6 +14612,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-22",
     "id": "u35_low_scoring:KXSAUDIPLTOTAL-26OCT24RIYALT-4",
     "ko": "2026-10-24T18:00",
     "r": 0.362,
@@ -13640,6 +14620,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-23",
     "id": "u35_low_scoring:KXLALIGATOTAL-26OCT25ATHGET-4",
     "ko": "2026-10-25T13:00",
     "r": -1.0,
@@ -13647,6 +14628,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-23",
     "id": "u35_low_scoring:KXLIGAPORTUGALTOTAL-26OCT25ESTMOR-4",
     "ko": "2026-10-25T15:30",
     "r": -1.0,
@@ -13654,6 +14636,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-23",
     "id": "u35_low_scoring:KXLIGUE1TOTAL-26OCT25ANGFCL-4",
     "ko": "2026-10-25T16:15",
     "r": 0.294,
@@ -13661,6 +14644,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-23",
     "id": "u35_low_scoring:KXEPLTOTAL-26OCT25SUNLEE-4",
     "ko": "2026-10-25T16:30",
     "r": 0.2625,
@@ -13668,6 +14652,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-23",
     "id": "u35_low_scoring:KXLIGAPORTUGALTOTAL-26OCT25RAVFAM-4",
     "ko": "2026-10-25T18:00",
     "r": -1.0,
@@ -13675,6 +14660,7 @@
     "st": "lost"
    },
    {
+    "at": "2026-10-26",
     "id": "u35_low_scoring:KXSERIEATOTAL-26OCT28PARUDI-4",
     "ko": "2026-10-28T17:30",
     "r": 0.2327,
@@ -13682,6 +14668,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-26",
     "id": "u35_low_scoring:KXSCOTTISHPREMTOTAL-26OCT28MIRHIB-4",
     "ko": "2026-10-28T19:45",
     "r": 0.4588,
@@ -13689,6 +14676,7 @@
     "st": "won"
    },
    {
+    "at": "2026-10-27",
     "id": "u35_low_scoring:KXMLSTOTAL-26OCT28SJCOL-4",
     "ko": "2026-10-29T02:30",
     "r": -1.0,
