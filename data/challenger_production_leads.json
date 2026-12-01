@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-12-01T20:03:08+00:00",
+ "board_built_at": "2026-12-01T20:45:36+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -49,41 +49,6 @@
    "sport": "tennis",
    "status": "hit"
   },
-  "2026-11-24|Connor Huertas Del Pino|Leonardo Storck Franca|Connor Huertas Del Pino to win \u00b7 Challenger underdog who has won here": {
-   "away": "Leonardo Storck Franca",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "Connor Huertas Del Pino to win",
-   "home": "Connor Huertas Del Pino",
-   "id": "2026-11-24|Connor Huertas Del Pino|Leonardo Storck Franca|Connor Huertas Del Pino to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T20:40Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Connor Huertas Del Pino v Leonardo Storck Franca",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.48,
-   "published_at": "2026-11-26T09:39:22+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "Connor Huertas Del Pino to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV24HUESTO",
-    "market": "KXATPCHALLENGERMATCH-26NOV24HUESTO-HUE",
-    "outcome": "Connor Huertas Del Pino",
-    "outcome_side": "yes",
-    "price_at_log": 0.48,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24HUESTO-HUE",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "price"
-  },
   "2026-11-24|Juan Carlos Fuentes Vasquez|Amit Vales|Juan Carlos Fuentes Vasquez to win \u00b7 Challenger underdog who has won here": {
    "away": "Amit Vales",
    "bet": {
@@ -115,41 +80,6 @@
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24FUEVAL-FUE",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "miss"
-  },
-  "2026-11-24|Juan Miguel Bolivar Idarraga|Luciano Emanuel Ambrogi|Juan Miguel Bolivar Idarraga to win \u00b7 Challenger underdog who has won here": {
-   "away": "Luciano Emanuel Ambrogi",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "Juan Miguel Bolivar Idarraga to win",
-   "home": "Juan Miguel Bolivar Idarraga",
-   "id": "2026-11-24|Juan Miguel Bolivar Idarraga|Luciano Emanuel Ambrogi|Juan Miguel Bolivar Idarraga to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T20:10Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Juan Miguel Bolivar Idarraga v Luciano Emanuel Ambrogi",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.04,
-   "published_at": "2026-11-24T20:52:14+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "Juan Miguel Bolivar Idarraga to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV24BOLAMB",
-    "market": "KXATPCHALLENGERMATCH-26NOV24BOLAMB-BOL",
-    "outcome": "Juan Miguel Bolivar Idarraga",
-    "outcome_side": "yes",
-    "price_at_log": 0.04,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24BOLAMB-BOL",
    "source": "challenger_won_here",
    "sport": "tennis",
    "status": "miss"
@@ -589,11 +519,11 @@
    "kickoff": "2026-12-01T22:10Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T20:03:08+00:00",
+   "last_seen_at": "2026-12-01T20:45:36+00:00",
    "league": "Tennis",
    "match": "Adhithya Ganesan v Franco Agamenone",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.28,
+   "price_at_log": 0.29,
    "published_at": "2026-12-01T19:10:34+00:00",
    "published_late": false,
    "published_min_before_kickoff": 179,
@@ -603,7 +533,7 @@
     "market": "KXATPCHALLENGERMATCH-26DEC01GANAGA-GAN",
     "outcome": "Adhithya Ganesan",
     "outcome_side": "yes",
-    "price_at_log": 0.28,
+    "price_at_log": 0.29,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01GANAGA-GAN",
@@ -626,11 +556,11 @@
    "kickoff": "2026-12-01T21:30Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T20:03:08+00:00",
+   "last_seen_at": "2026-12-01T20:45:36+00:00",
    "league": "Tennis",
    "match": "Axel Nefve v Victor Pagotto",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.63,
+   "price_at_log": 0.92,
    "published_at": "2026-12-01T18:30:47+00:00",
    "published_late": false,
    "published_min_before_kickoff": 179,
@@ -640,7 +570,7 @@
     "market": "KXATPCHALLENGERMATCH-26DEC01NEFPAG-NEF",
     "outcome": "Axel Nefve",
     "outcome_side": "yes",
-    "price_at_log": 0.63,
+    "price_at_log": 0.92,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01NEFPAG-NEF",
@@ -1322,9 +1252,9 @@
    "ready_at": "2026-11-21T00:00:00+00:00",
    "route": "moved by hand on 2026-11-20",
    "routing": {
-    "leads": 37,
+    "leads": 35,
     "problem": null,
-    "routed": 37,
+    "routed": 35,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -1355,5 +1285,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-01T20:03:08+00:00"
+ "updated_at": "2026-12-01T20:45:36+00:00"
 }
