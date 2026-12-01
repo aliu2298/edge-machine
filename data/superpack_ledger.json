@@ -8617,7 +8617,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-01T22:08:17.517687+00:00",
+ "last_run": "2026-12-01T22:16:53.884942+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -25052,14 +25052,14 @@
    ],
    "pid": "[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXEPLTEAMTOTAL-26DEC01COVIPS:away\", \"no\"]]",
    "price": 0.86,
-   "profit": null,
+   "profit": 0.1515,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-01T22:02:30.282637+00:00",
    "side": "no",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_team_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXEPLTEAMTOTAL-26DEC01COVIPS-COV3",
@@ -25075,14 +25075,14 @@
    ],
    "pid": "[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXEPLTEAMTOTAL-26DEC01COVIPS:home\", \"no\"]]",
    "price": 0.82,
-   "profit": null,
+   "profit": 0.2043,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-01T22:02:30.282637+00:00",
    "side": "no",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_team_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXHYPED-26DEC0117-T69.9999",
