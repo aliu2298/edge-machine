@@ -201,7 +201,7 @@ def display(row, name, spans):
         r["stage_text"] = "Production · no live bet yet" if row.get("prod") else "Sandbox · paper"
         r["read"] = NI.read_text(int(a.get("n") or 0)) + (" · paper record" if row.get("prod") else "")
         r["_basis"] = "paper"
-    days = spans.get((row["name"], row["sport"])) or days_from_entries((row.get("own") or {}).get("entries"))
+    days = spans.get((row["name"], row["sport"])) or row.get("span_days") or days_from_entries((row.get("own") or {}).get("entries"))
     if row.get("prod") and pair in PO.FRESH:
         r["span"] = f"from {PO._day(PO.FRESH[pair])}"
     else:
