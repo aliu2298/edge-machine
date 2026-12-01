@@ -5,85 +5,15 @@
    0.3
   ]
  },
- "board_built_at": "2026-12-01T10:19:31+00:00",
+ "board_built_at": "2026-12-01T14:32:10+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
  },
  "corners_selections": {},
  "first_publish_min": 45,
- "late_publication_skipped": 0,
+ "late_publication_skipped": 1,
  "leads": {
-  "2026-11-24|Anas Mazdrashki|Nikita Mashtakov|Anas Mazdrashki to win \u00b7 Challenger underdog who has won here": {
-   "away": "Nikita Mashtakov",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "Anas Mazdrashki to win",
-   "home": "Anas Mazdrashki",
-   "id": "2026-11-24|Anas Mazdrashki|Nikita Mashtakov|Anas Mazdrashki to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T12:10Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Anas Mazdrashki v Nikita Mashtakov",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.66,
-   "published_at": "2026-11-24T14:02:01+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "Anas Mazdrashki to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV24MASMAZ",
-    "market": "KXATPCHALLENGERMATCH-26NOV24MASMAZ-MAZ",
-    "outcome": "Anas Mazdrashki",
-    "outcome_side": "yes",
-    "price_at_log": 0.66,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24MASMAZ-MAZ",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "hit"
-  },
-  "2026-11-24|Anton Chekhov|Vadym Ursu|Anton Chekhov to win \u00b7 Challenger underdog who has won here": {
-   "away": "Vadym Ursu",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "Anton Chekhov to win",
-   "home": "Anton Chekhov",
-   "id": "2026-11-24|Anton Chekhov|Vadym Ursu|Anton Chekhov to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T11:00Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Anton Chekhov v Vadym Ursu",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.2,
-   "published_at": "2026-11-24T08:01:25+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 178,
-   "route": {
-    "claim": "Anton Chekhov to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV24URSCHE",
-    "market": "KXATPCHALLENGERMATCH-26NOV24URSCHE-CHE",
-    "outcome": "Anton Chekhov",
-    "outcome_side": "yes",
-    "price_at_log": 0.2,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24URSCHE-CHE",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "miss"
-  },
   "2026-11-24|Axel Nefve|Alan Fernando Rubio Fierros|Axel Nefve to win \u00b7 Challenger underdog who has won here": {
    "away": "Alan Fernando Rubio Fierros",
    "bet": {
@@ -115,41 +45,6 @@
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24NEFRUB-NEF",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "hit"
-  },
-  "2026-11-24|Benjamin Pietri|Roberto Carballes Baena|Benjamin Pietri to win \u00b7 Challenger underdog who has won here": {
-   "away": "Roberto Carballes Baena",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "Benjamin Pietri to win",
-   "home": "Benjamin Pietri",
-   "id": "2026-11-24|Benjamin Pietri|Roberto Carballes Baena|Benjamin Pietri to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T13:20Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Benjamin Pietri v Roberto Carballes Baena",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.43,
-   "published_at": "2026-11-24T10:23:33+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 176,
-   "route": {
-    "claim": "Benjamin Pietri to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV24PIECAR",
-    "market": "KXATPCHALLENGERMATCH-26NOV24PIECAR-PIE",
-    "outcome": "Benjamin Pietri",
-    "outcome_side": "yes",
-    "price_at_log": 0.43,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24PIECAR-PIE",
    "source": "challenger_won_here",
    "sport": "tennis",
    "status": "hit"
@@ -224,111 +119,6 @@
    "sport": "tennis",
    "status": "miss"
   },
-  "2026-11-24|Gilles Arnaud Bailly|Mees Rottgering|Gilles Arnaud Bailly to win \u00b7 Challenger underdog who has won here": {
-   "away": "Mees Rottgering",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "Gilles Arnaud Bailly to win",
-   "home": "Gilles Arnaud Bailly",
-   "id": "2026-11-24|Gilles Arnaud Bailly|Mees Rottgering|Gilles Arnaud Bailly to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T13:20Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Gilles Arnaud Bailly v Mees Rottgering",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.98,
-   "published_at": "2026-11-24T10:23:33+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 176,
-   "route": {
-    "claim": "Gilles Arnaud Bailly to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV24ROTARN",
-    "market": "KXATPCHALLENGERMATCH-26NOV24ROTARN-ARN",
-    "outcome": "Gilles Arnaud Bailly",
-    "outcome_side": "yes",
-    "price_at_log": 0.98,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24ROTARN-ARN",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "hit"
-  },
-  "2026-11-24|Jannik Maute|Kenta Miyoshi (b. 2004)|Jannik Maute to win \u00b7 Challenger underdog who has won here": {
-   "away": "Kenta Miyoshi (b. 2004)",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "Jannik Maute to win",
-   "home": "Jannik Maute",
-   "id": "2026-11-24|Jannik Maute|Kenta Miyoshi (b. 2004)|Jannik Maute to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T13:20Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Jannik Maute v Kenta Miyoshi (b. 2004)",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.33,
-   "published_at": "2026-11-24T15:02:00+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "Jannik Maute to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV24MIYMAU",
-    "market": "KXATPCHALLENGERMATCH-26NOV24MIYMAU-MAU",
-    "outcome": "Jannik Maute",
-    "outcome_side": "yes",
-    "price_at_log": 0.33,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24MIYMAU-MAU",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "hit"
-  },
-  "2026-11-24|Joshua Sheehy|Diego Dedura|Joshua Sheehy to win \u00b7 Challenger underdog who has won here": {
-   "away": "Diego Dedura",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "Joshua Sheehy to win",
-   "home": "Joshua Sheehy",
-   "id": "2026-11-24|Joshua Sheehy|Diego Dedura|Joshua Sheehy to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T12:10Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Joshua Sheehy v Diego Dedura",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.2,
-   "published_at": "2026-11-24T10:01:58+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 128,
-   "route": {
-    "claim": "Joshua Sheehy to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV24DEDSHE",
-    "market": "KXATPCHALLENGERMATCH-26NOV24DEDSHE-SHE",
-    "outcome": "Joshua Sheehy",
-    "outcome_side": "yes",
-    "price_at_log": 0.2,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24DEDSHE-SHE",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "miss"
-  },
   "2026-11-24|Juan Carlos Fuentes Vasquez|Amit Vales|Juan Carlos Fuentes Vasquez to win \u00b7 Challenger underdog who has won here": {
    "away": "Amit Vales",
    "bet": {
@@ -399,41 +189,6 @@
    "sport": "tennis",
    "status": "miss"
   },
-  "2026-11-24|Leo Raquillet|Yaroslav Demin|Leo Raquillet to win \u00b7 Challenger underdog who has won here": {
-   "away": "Yaroslav Demin",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "Leo Raquillet to win",
-   "home": "Leo Raquillet",
-   "id": "2026-11-24|Leo Raquillet|Yaroslav Demin|Leo Raquillet to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T14:30Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Leo Raquillet v Yaroslav Demin",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.24,
-   "published_at": "2026-11-24T16:17:23+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "Leo Raquillet to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV24RAQDEM",
-    "market": "KXATPCHALLENGERMATCH-26NOV24RAQDEM-RAQ",
-    "outcome": "Leo Raquillet",
-    "outcome_side": "yes",
-    "price_at_log": 0.24,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24RAQDEM-RAQ",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "miss"
-  },
   "2026-11-24|Mathieu Scaglia|Wissam Abderrahman|Mathieu Scaglia to win \u00b7 Challenger underdog who has won here": {
    "away": "Wissam Abderrahman",
    "bet": {
@@ -465,41 +220,6 @@
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24SCAABD-SCA",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "hit"
-  },
-  "2026-11-24|Miles Jones|Alibek Kachmazov|Miles Jones to win \u00b7 Challenger underdog who has won here": {
-   "away": "Alibek Kachmazov",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "Miles Jones to win",
-   "home": "Miles Jones",
-   "id": "2026-11-24|Miles Jones|Alibek Kachmazov|Miles Jones to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T13:20Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Miles Jones v Alibek Kachmazov",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.26,
-   "published_at": "2026-11-24T10:23:33+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 176,
-   "route": {
-    "claim": "Miles Jones to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV24KACJON",
-    "market": "KXATPCHALLENGERMATCH-26NOV24KACJON-JON",
-    "outcome": "Miles Jones",
-    "outcome_side": "yes",
-    "price_at_log": 0.26,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24KACJON-JON",
    "source": "challenger_won_here",
    "sport": "tennis",
    "status": "hit"
@@ -644,41 +364,6 @@
    "sport": "tennis",
    "status": "miss"
   },
-  "2026-11-24|Philip Henning|Johannus Monday|Philip Henning to win \u00b7 Challenger underdog who has won here": {
-   "away": "Johannus Monday",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "Philip Henning to win",
-   "home": "Philip Henning",
-   "id": "2026-11-24|Philip Henning|Johannus Monday|Philip Henning to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T12:10Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Philip Henning v Johannus Monday",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.98,
-   "published_at": "2026-11-24T10:01:58+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 128,
-   "route": {
-    "claim": "Philip Henning to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV24MONHEN",
-    "market": "KXATPCHALLENGERMATCH-26NOV24MONHEN-HEN",
-    "outcome": "Philip Henning",
-    "outcome_side": "yes",
-    "price_at_log": 0.98,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24MONHEN-HEN",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "hit"
-  },
   "2026-11-24|Rafael Botran Neutze|Theodore Dean|Rafael Botran Neutze to win \u00b7 Challenger underdog who has won here": {
    "away": "Theodore Dean",
    "bet": {
@@ -713,41 +398,6 @@
    "source": "challenger_won_here",
    "sport": "tennis",
    "status": "miss"
-  },
-  "2026-11-24|Robert Guna|Dusan Obradovic|Robert Guna to win \u00b7 Challenger underdog who has won here": {
-   "away": "Dusan Obradovic",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "Robert Guna to win",
-   "home": "Robert Guna",
-   "id": "2026-11-24|Robert Guna|Dusan Obradovic|Robert Guna to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T14:30Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Robert Guna v Dusan Obradovic",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.38,
-   "published_at": "2026-11-24T16:02:03+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "Robert Guna to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV24GUNOBR",
-    "market": "KXATPCHALLENGERMATCH-26NOV24GUNOBR-GUN",
-    "outcome": "Robert Guna",
-    "outcome_side": "yes",
-    "price_at_log": 0.38,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24GUNOBR-GUN",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "hit"
   },
   "2026-11-24|Ryo Tabata|Felipe Meligeni Alves|Ryo Tabata to win \u00b7 Challenger underdog who has won here": {
    "away": "Felipe Meligeni Alves",
@@ -1323,8 +973,6 @@
    "id": "2026-12-01|Cem Ilkel|Radu Albot|Cem Ilkel to win \u00b7 Challenger underdog who has won here",
    "kickoff": "2026-12-01T11:30Z",
    "lane": "production",
-   "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T10:19:31+00:00",
    "league": "Tennis",
    "match": "Cem Ilkel v Radu Albot",
    "pair": "challenger_won_here|tennis",
@@ -1344,7 +992,7 @@
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01ALBILK-ILK",
    "source": "challenger_won_here",
    "sport": "tennis",
-   "status": "pending"
+   "status": "miss"
   },
   "2026-12-01|Dominik Recek|Max Wiskandt|Dominik Recek to win \u00b7 Challenger underdog who has won here": {
    "away": "Max Wiskandt",
@@ -1360,8 +1008,6 @@
    "id": "2026-12-01|Dominik Recek|Max Wiskandt|Dominik Recek to win \u00b7 Challenger underdog who has won here",
    "kickoff": "2026-12-01T13:00Z",
    "lane": "production",
-   "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T10:19:31+00:00",
    "league": "Tennis",
    "match": "Dominik Recek v Max Wiskandt",
    "pair": "challenger_won_here|tennis",
@@ -1381,7 +1027,7 @@
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01WISREC-REC",
    "source": "challenger_won_here",
    "sport": "tennis",
-   "status": "pending"
+   "status": "miss"
   },
   "2026-12-01|Luka Talan Lopatic|Patrick Schoen|Luka Talan Lopatic to win \u00b7 Challenger underdog who has won here": {
    "away": "Patrick Schoen",
@@ -1397,8 +1043,6 @@
    "id": "2026-12-01|Luka Talan Lopatic|Patrick Schoen|Luka Talan Lopatic to win \u00b7 Challenger underdog who has won here",
    "kickoff": "2026-12-01T12:40Z",
    "lane": "production",
-   "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T10:19:31+00:00",
    "league": "Tennis",
    "match": "Luka Talan Lopatic v Patrick Schoen",
    "pair": "challenger_won_here|tennis",
@@ -1418,6 +1062,43 @@
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01SCHTAL-TAL",
    "source": "challenger_won_here",
    "sport": "tennis",
+   "status": "hit"
+  },
+  "2026-12-01|Marwan Ehab|Ivan Marrero Curbelo|Marwan Ehab to win \u00b7 Challenger underdog who has won here": {
+   "away": "Ivan Marrero Curbelo",
+   "bet": {
+    "kind": "match_result",
+    "side": "home"
+   },
+   "date": "2026-12-01",
+   "edge_at_log": null,
+   "first_seen": "2026-12-01",
+   "headline": "Marwan Ehab to win",
+   "home": "Marwan Ehab",
+   "id": "2026-12-01|Marwan Ehab|Ivan Marrero Curbelo|Marwan Ehab to win \u00b7 Challenger underdog who has won here",
+   "kickoff": "2026-12-01T15:30Z",
+   "lane": "production",
+   "last_seen": "2026-12-01",
+   "last_seen_at": "2026-12-01T14:32:10+00:00",
+   "league": "Tennis",
+   "match": "Marwan Ehab v Ivan Marrero Curbelo",
+   "pair": "challenger_won_here|tennis",
+   "price_at_log": 0.17,
+   "published_at": "2026-12-01T14:32:10+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 57,
+   "route": {
+    "claim": "Marwan Ehab to win",
+    "event": "KXATPCHALLENGERMATCH-26DEC01EHAMAR",
+    "market": "KXATPCHALLENGERMATCH-26DEC01EHAMAR-EHA",
+    "outcome": "Marwan Ehab",
+    "outcome_side": "yes",
+    "price_at_log": 0.17,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01EHAMAR-EHA",
+   "source": "challenger_won_here",
+   "sport": "tennis",
    "status": "pending"
   },
   "2026-12-01|Matteo Sciahbasi|Peter Makk|Matteo Sciahbasi to win \u00b7 Challenger underdog who has won here": {
@@ -1434,8 +1115,6 @@
    "id": "2026-12-01|Matteo Sciahbasi|Peter Makk|Matteo Sciahbasi to win \u00b7 Challenger underdog who has won here",
    "kickoff": "2026-12-01T12:00Z",
    "lane": "production",
-   "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T10:19:31+00:00",
    "league": "Tennis",
    "match": "Matteo Sciahbasi v Peter Makk",
    "pair": "challenger_won_here|tennis",
@@ -1455,7 +1134,7 @@
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01MAKSCI-SCI",
    "source": "challenger_won_here",
    "sport": "tennis",
-   "status": "pending"
+   "status": "miss"
   },
   "2026-12-01|Maxim Zhukov|Alexander Binda|Maxim Zhukov to win \u00b7 Challenger underdog who has won here": {
    "away": "Alexander Binda",
@@ -1506,8 +1185,6 @@
    "id": "2026-12-01|Michael Savano|Petr Brunclik|Michael Savano to win \u00b7 Challenger underdog who has won here",
    "kickoff": "2026-12-01T13:00Z",
    "lane": "production",
-   "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T10:19:31+00:00",
    "league": "Tennis",
    "match": "Michael Savano v Petr Brunclik",
    "pair": "challenger_won_here|tennis",
@@ -1527,7 +1204,7 @@
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01BRUSAV-SAV",
    "source": "challenger_won_here",
    "sport": "tennis",
-   "status": "pending"
+   "status": "miss"
   },
   "2026-12-01|Niklas Guttau|Thomas Faurel|Niklas Guttau to win \u00b7 Challenger underdog who has won here": {
    "away": "Thomas Faurel",
@@ -1543,8 +1220,6 @@
    "id": "2026-12-01|Niklas Guttau|Thomas Faurel|Niklas Guttau to win \u00b7 Challenger underdog who has won here",
    "kickoff": "2026-12-01T12:40Z",
    "lane": "production",
-   "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T10:19:31+00:00",
    "league": "Tennis",
    "match": "Niklas Guttau v Thomas Faurel",
    "pair": "challenger_won_here|tennis",
@@ -1564,7 +1239,7 @@
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01GUTFAU-GUT",
    "source": "challenger_won_here",
    "sport": "tennis",
-   "status": "pending"
+   "status": "miss"
   },
   "2026-12-01|Rares Teodor Pieleanu|Aidan McHugh|Rares Teodor Pieleanu to win \u00b7 Challenger underdog who has won here": {
    "away": "Aidan McHugh",
@@ -1580,8 +1255,6 @@
    "id": "2026-12-01|Rares Teodor Pieleanu|Aidan McHugh|Rares Teodor Pieleanu to win \u00b7 Challenger underdog who has won here",
    "kickoff": "2026-12-01T11:30Z",
    "lane": "production",
-   "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T10:19:31+00:00",
    "league": "Tennis",
    "match": "Rares Teodor Pieleanu v Aidan McHugh",
    "pair": "challenger_won_here|tennis",
@@ -1601,7 +1274,7 @@
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01MCHPIE-PIE",
    "source": "challenger_won_here",
    "sport": "tennis",
-   "status": "pending"
+   "status": "miss"
   },
   "2026-12-01|Samir Hamza Reguig|Jelle Sels|Samir Hamza Reguig to win \u00b7 Challenger underdog who has won here": {
    "away": "Jelle Sels",
@@ -1617,8 +1290,6 @@
    "id": "2026-12-01|Samir Hamza Reguig|Jelle Sels|Samir Hamza Reguig to win \u00b7 Challenger underdog who has won here",
    "kickoff": "2026-12-01T13:10Z",
    "lane": "production",
-   "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T10:19:31+00:00",
    "league": "Tennis",
    "match": "Samir Hamza Reguig v Jelle Sels",
    "pair": "challenger_won_here|tennis",
@@ -1638,6 +1309,43 @@
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01SELHAM-HAM",
    "source": "challenger_won_here",
    "sport": "tennis",
+   "status": "miss"
+  },
+  "2026-12-01|Stepan Baum|Vadym Ursu|Stepan Baum to win \u00b7 Challenger underdog who has won here": {
+   "away": "Vadym Ursu",
+   "bet": {
+    "kind": "match_result",
+    "side": "home"
+   },
+   "date": "2026-12-01",
+   "edge_at_log": null,
+   "first_seen": "2026-12-01",
+   "headline": "Stepan Baum to win",
+   "home": "Stepan Baum",
+   "id": "2026-12-01|Stepan Baum|Vadym Ursu|Stepan Baum to win \u00b7 Challenger underdog who has won here",
+   "kickoff": "2026-12-01T15:20Z",
+   "lane": "production",
+   "last_seen": "2026-12-01",
+   "last_seen_at": "2026-12-01T14:32:10+00:00",
+   "league": "Tennis",
+   "match": "Stepan Baum v Vadym Ursu",
+   "pair": "challenger_won_here|tennis",
+   "price_at_log": 0.08,
+   "published_at": "2026-12-01T14:32:10+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 47,
+   "route": {
+    "claim": "Stepan Baum to win",
+    "event": "KXATPCHALLENGERMATCH-26DEC01URSBAU",
+    "market": "KXATPCHALLENGERMATCH-26DEC01URSBAU-BAU",
+    "outcome": "Stepan Baum",
+    "outcome_side": "yes",
+    "price_at_log": 0.08,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01URSBAU-BAU",
+   "source": "challenger_won_here",
+   "sport": "tennis",
    "status": "pending"
   },
   "2026-12-01|Wojciech Marek|Giles Hussey|Wojciech Marek to win \u00b7 Challenger underdog who has won here": {
@@ -1654,8 +1362,6 @@
    "id": "2026-12-01|Wojciech Marek|Giles Hussey|Wojciech Marek to win \u00b7 Challenger underdog who has won here",
    "kickoff": "2026-12-01T13:10Z",
    "lane": "production",
-   "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T10:19:31+00:00",
    "league": "Tennis",
    "match": "Wojciech Marek v Giles Hussey",
    "pair": "challenger_won_here|tennis",
@@ -1675,7 +1381,7 @@
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01HUSMAR-MAR",
    "source": "challenger_won_here",
    "sport": "tennis",
-   "status": "pending"
+   "status": "miss"
   }
  },
  "pairs": {
@@ -1686,28 +1392,38 @@
    "ready_at": "2026-11-21T00:00:00+00:00",
    "route": "moved by hand on 2026-11-20",
    "routing": {
-    "leads": 47,
+    "leads": 39,
     "problem": null,
-    "routed": 47,
+    "routed": 39,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
     "why": []
    },
    "sandbox_clv": null,
-   "sandbox_n": 57,
-   "sandbox_roi": -0.3634,
-   "sandbox_roi_fee": -0.3803,
+   "sandbox_n": 66,
+   "sandbox_roi": -0.3892,
+   "sandbox_roi_fee": -0.4068,
    "timing": {
     "late": [],
-    "timed": 31,
-    "under_target": 0
+    "timed": 27,
+    "under_target": 2
    }
   }
  },
- "publication_withheld": {},
+ "publication_withheld": {
+  "2026-12-01|Joshua Sheehy|Daniel Rincon|Joshua Sheehy to win \u00b7 Challenger underdog who has won here": {
+   "headline": "Joshua Sheehy to win",
+   "id": "2026-12-01|Joshua Sheehy|Daniel Rincon|Joshua Sheehy to win \u00b7 Challenger underdog who has won here",
+   "kickoff": "2026-12-01T15:00Z",
+   "match": "Joshua Sheehy v Daniel Rincon",
+   "pair": "challenger_won_here|tennis",
+   "reason": "less than 45 minutes left at first publication",
+   "withheld_at": "2026-12-01T14:32:10+00:00"
+  }
+ },
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-01T10:19:31+00:00"
+ "updated_at": "2026-12-01T14:32:10+00:00"
 }
