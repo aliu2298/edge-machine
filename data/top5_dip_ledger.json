@@ -6094,6 +6094,96 @@
    "result": "yes",
    "title": "Will over 1.5 goals be scored?",
    "version": "top5dip-v1"
+  },
+  {
+   "buys": {
+    "55": {
+     "counted": true,
+     "fill_at": 1796071641,
+     "fill_print": 0.36,
+     "fill_volume": 120225.51,
+     "held": true,
+     "limit": 0.36,
+     "payout": 0.0,
+     "sold": false,
+     "sold_at": null
+    },
+    "65": {
+     "counted": true,
+     "fill_at": 1796071131,
+     "fill_print": 0.43,
+     "fill_volume": 84394.5,
+     "held": true,
+     "limit": 0.43,
+     "payout": 0.0,
+     "sold": false,
+     "sold_at": null
+    }
+   },
+   "event": "KXLALIGATOTAL-26NOV30ESPGET",
+   "id": "KXLALIGATOTAL-26NOV30ESPGET-2",
+   "kickoff": 1796068800,
+   "league": "La Liga",
+   "logged": "2026-12-01T07:21:38.623055+00:00",
+   "matchday": "2026-11-30",
+   "p": 0.66,
+   "p_at": 1796065260,
+   "p_bid": 0.65,
+   "p_check": {
+    "how": "print",
+    "last_trade": 0.66,
+    "printed": 1234.0,
+    "status": "verified"
+   },
+   "prints": 1749,
+   "result": "no",
+   "title": "Will over 1.5 goals be scored?",
+   "version": "top5dip-v1"
+  },
+  {
+   "buys": {
+    "55": {
+     "counted": true,
+     "fill_at": 1796073811,
+     "fill_print": 0.42,
+     "fill_volume": 111097.39,
+     "held": true,
+     "limit": 0.42,
+     "payout": 0.0,
+     "sold": false,
+     "sold_at": null
+    },
+    "65": {
+     "counted": true,
+     "fill_at": 1796073327,
+     "fill_print": 0.5,
+     "fill_volume": 162228.19,
+     "held": true,
+     "limit": 0.5,
+     "payout": 0.0,
+     "sold": false,
+     "sold_at": null
+    }
+   },
+   "event": "KXSERIEATOTAL-26NOV30CAGACM",
+   "id": "KXSERIEATOTAL-26NOV30CAGACM-2",
+   "kickoff": 1796067900,
+   "league": "Serie A",
+   "logged": "2026-12-01T07:21:38.623055+00:00",
+   "matchday": "2026-11-30",
+   "p": 0.77,
+   "p_at": 1796064360,
+   "p_bid": 0.76,
+   "p_check": {
+    "how": "print",
+    "last_trade": 0.77,
+    "printed": 1708.42,
+    "status": "verified"
+   },
+   "prints": 2161,
+   "result": "no",
+   "title": "Will over 1.5 goals be scored?",
+   "version": "top5dip-v1"
   }
  ],
  "error": null,
@@ -20148,12 +20238,12 @@
   ]
  },
  "lane": "top5_goalless_dip",
- "last_run": "2026-11-30T16:17:52.946888+00:00",
+ "last_run": "2026-12-01T07:21:38.623055+00:00",
  "observations": {
-  "at": "2026-11-30T16:17:52.946888+00:00",
+  "at": "2026-12-01T07:21:38.623055+00:00",
   "errors": [],
-  "new": 0,
-  "skipped": 0,
+  "new": 2,
+  "skipped": 1,
   "waiting": 0
  },
  "seen": {},
@@ -20188,26 +20278,12 @@
   "KXLIGUE1TOTAL-26OCT31NICREN": "market closed before its listed kickoff (match moved)",
   "KXLIGUE1TOTAL-26OCT31OLANG": "no pregame quote an hour before kickoff",
   "KXSERIEATOTAL-26NOV08FIOJUV": "pregame ask unverified: 7.83 contracts traded at or through the ask within 60 minutes (under 10)",
+  "KXSERIEATOTAL-26NOV30LECATA": "pregame ask unverified: 0 contracts traded at or through the ask within 60 minutes (under 10)",
   "KXUCLTOTAL-26NOV24RBLRCL": "pregame ask unverified: 0 contracts traded at or through the ask within 60 minutes (under 10)",
   "KXUCLTOTAL-26NOV24SLORBB": "pregame ask unverified: 3.92 contracts traded at or through the ask within 60 minutes (under 10)",
   "KXUCLTOTAL-26NOV25SBHBAR": "pregame ask 0.96 outside 10-95c"
  },
  "upcoming": [
-  {
-   "event": "KXSERIEATOTAL-26NOV30LECATA",
-   "kickoff": 1796059800,
-   "title": "Lecce vs Atalanta: Total Goals"
-  },
-  {
-   "event": "KXSERIEATOTAL-26NOV30CAGACM",
-   "kickoff": 1796067900,
-   "title": "Cagliari vs Milan: Total Goals"
-  },
-  {
-   "event": "KXLALIGATOTAL-26NOV30ESPGET",
-   "kickoff": 1796068800,
-   "title": "Espanyol vs Getafe: Total Goals"
-  },
   {
    "event": "KXEPLTOTAL-26DEC01COVIPS",
    "kickoff": 1796155200,
@@ -20242,6 +20318,21 @@
    "event": "KXEPLTOTAL-26DEC02AVLEVE",
    "kickoff": 1796242500,
    "title": "Aston Villa vs Everton: Total Goals"
+  },
+  {
+   "event": "KXEPLTOTAL-26DEC02BOUBRI",
+   "kickoff": 1796242500,
+   "title": "Bournemouth vs Brighton: Total Goals"
+  },
+  {
+   "event": "KXEPLTOTAL-26DEC02BREARS",
+   "kickoff": 1796242500,
+   "title": "Brentford vs Arsenal: Total Goals"
+  },
+  {
+   "event": "KXEPLTOTAL-26DEC02NEWMUN",
+   "kickoff": 1796242500,
+   "title": "Newcastle vs Manchester United: Total Goals"
   }
  ],
  "version": "top5dip-v1"
