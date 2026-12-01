@@ -2859,6 +2859,11 @@ def main():
     index_out = os.path.join(os.path.dirname(OUT), "index.html")
     # The tracker build is the one that reads the last workflow runs for the Control
     # Center's attention list; a fixture build passes its own inputs and reads nothing.
+    try:                                               # the Soccer page first of all (2026-12-01): Home's Soccer card reads its rule count, and the index lists exactly its lanes
+        import soccer_build
+        PAGE_HTML["soccer"] = soccer_build.build(now=now)
+    except Exception as exc:                                    # noqa: BLE001
+        print(f"::warning::soccer page not rebuilt ({type(exc).__name__}: {exc})")
     # Production is built first (2026-11-29): its count (production.LAST_COUNT) is the one the Sandbox tile shows.
     import control_center
     prod_html, index_html = production_and_index(
@@ -2866,11 +2871,6 @@ def main():
         extra=control_center.inputs(runs=os.environ.get("EDGE_SKIP_RUNS") != "1"))
     PROD_COUNT.update(production.LAST_COUNT)          # the Sandbox tile shows the Production page's own count, for this render only
     PROD_LANES.update(production.LAST_LANES)          # and its index reads the Production lanes' live records
-    try:                                               # the Soccer and Daily Markets pages first: the index lists exactly their lanes (2026-12-01)
-        import soccer_build
-        PAGE_HTML["soccer"] = soccer_build.build(now=now)
-    except Exception as exc:                                    # noqa: BLE001
-        print(f"::warning::soccer page not rebuilt ({type(exc).__name__}: {exc})")
     try:
         import daily_markets_build
         PAGE_HTML["daily_markets"] = daily_markets_build.build(now)

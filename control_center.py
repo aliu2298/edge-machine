@@ -356,7 +356,12 @@ def _lane_area(key, label, rows, pair_rows, d, now, status=None):
     else:
         lanes = [r for r in pair_rows if B.family(r["sport"]) == label]
         n_prod = sum(1 for r in lanes if r.get("prod"))
-        coverage = f"{len(lanes)} rule{'s' if len(lanes) != 1 else ''} · {n_prod} in Production"
+        coverage = f"{len(lanes)} main-feed rule{'s' if len(lanes) != 1 else ''} · {n_prod} in Production"
+        if key == "soccer":                         # the Soccer page's own count (soccer_build.LAST_COUNT): the same set its tile and Rules list show
+            import soccer_build
+            c = soccer_build.LAST_COUNT
+            if c:
+                coverage = f"{c['total']} rules · {c['production']} in Production"
     reads = [r for r in (_lane_last_read(sports, d, mine, now), _status_last_read(sports, status))
              if r is not None]
     return dict(key=key, label=label, href=AREA_HREF[key], open=open_n, settled=settled,
