@@ -192,8 +192,8 @@ soccer = _area(counts, "soccer")
 eq((soccer["open"], soccer["settled"], soccer["next24"]), (2, 1, 1),
    "soccer: two open, one settled in the window, one starting in the next 24h")
 n_soccer = sum(1 for r in SB.pair_list(_ledger(quotes), st) if not SB.eliminated(r) and SB.family(r["sport"]) == "Soccer")
-eq(soccer["coverage"], f"{n_soccer} rules · 1 in Production",
-   f"soccer's coverage line counts every configured soccer rule and how many are in Production ({soccer['coverage']})")
+eq(soccer["coverage"], f"{n_soccer} main-feed rules · 1 in Production",
+   f"soccer's coverage line, with no Soccer page built, counts the main-feed rules and says so ({soccer['coverage']})")
 eq((_area(counts, "tennis")["open"], _area(counts, "cricket")["settled"]), (1, 1), "tennis and cricket count their own rows")
 eq(_area(counts, "crypto")["coverage"], f"{len(S.COINS)} coins checked", "crypto's coverage line is its coins")
 eq(_area(counts, "commodities")["coverage"], f"{len(S.COMMOD_FAV_SERIES)} series checked", "commodities' is its series")

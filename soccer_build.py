@@ -166,6 +166,9 @@ def _own_ledger_note():
 STAGE_COLS = (("market", "Stage", SI.stage_cell), ("roi", "v control", SI.control_cell), ("roi", "Settled · read", SI.read_cell))
 
 
+LAST_COUNT = {}          # the running counts the last full build printed: Home's Soccer card reads these (2026-12-01), the one source the tile and list use
+
+
 def _club_state(own_lanes):
     if not own_lanes:
         return None
@@ -205,6 +208,10 @@ def build(d=None, st=None, now=None, own_lanes=True):
         recent=recent, method=method(idle), retired=retired,
         **dict(LAYOUT, **({} if not LAYOUT else dict(
             extra_cols=STAGE_COLS, rules_count=lambda rows_: SI.running_counts(rows_, _club_state(own_lanes)), rules_fn=lambda sp_, d_, rows_, now_, ev_: SI.rules_section(sp_, d_, rows_, now_, ev_, club_state=_club_state(own_lanes))))))
+    if own_lanes:
+        n_prod, n_sand, n_club = SI.running_counts(rows, _club_state(own_lanes))
+        LAST_COUNT.clear()
+        LAST_COUNT.update(total=n_prod + n_sand + n_club, production=n_prod, sandbox=n_sand, club82=n_club)
     page = SP.page(sp, d, st, now, rows=rows, idle=idle)
     return SP.public_copy(page)
 

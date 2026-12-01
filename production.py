@@ -1867,6 +1867,7 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
 <div class="tile"><b>{hits}/{len(landed)}</b><span>recent leads landed</span></div>
 <div class="tile"><b class="when">{esc(nxt)}</b><span>{'next lead (CT)' if upcoming else 'next lead · none logged yet'}</span></div>
 </div>
+<p class="sm mut" data-count-note="pairs">These {len(pairs)} are the pairs from the main feed. The lanes count above is {LAST_COUNT.get("total", len(pairs))} ({esc(count_label(LAST_COUNT) if LAST_COUNT else "")}): the pairs plus the lanes that run on their own feed, so the two numbers differ on purpose.</p>
 <p class="sm mut">Records in this table count from each pair's Production date (or its stake raise); the lane groups above count every live bet from a lane's first, so the two totals differ on purpose.</p>
 <p class="sm mut">By sport, each sport's combined record since Production on its line. Each pair's Sandbox record on the US exchanges — the same numbers the Sandbox page shows —
 and its record since it entered Production. Under {EARLY_N} settled bets an ROI is grey: one win at 0.46 reads
