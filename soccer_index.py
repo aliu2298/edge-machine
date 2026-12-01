@@ -36,6 +36,7 @@ CONTROLS = {
 PICK_CAP = 10
 PICK_ROW = re.compile(r"<tr\b.*?</tr>", re.S)
 LI_ROW = re.compile(r'<li class="rule-pick".*?</li>', re.S)
+RULES_FROM = {"v1": "Nov 23", "cushion": "Nov 25", "value": "Nov 25", "control": "Nov 23"}   # the day each version's rules started (club82.py REGISTERED / v2 note)
 VKIND = (("v1", "v1"), ("cushion", "v2 cushion"), ("value", "v2 value"), ("control", "control"))
 KIND_TITLE = {"u35": "Under 3.5", "tt15": "Team 2+"}
 KIND_MARKET = {"u35": "Under 3.5 · NO", "tt15": "Team over 1.5 · YES"}
@@ -140,7 +141,7 @@ def club82_rows(state):
                 continue
             picks = _picks(state, ids[kind])
             s = P.stats(picks, C.cost)
-            title = f"Club 82 · {KIND_TITLE[k]} · {label}"
+            title = f"Club 82 · {KIND_TITLE[k]} · {label} · {RULES_FROM[kind]} rules"
             control_line = f'<p class="sm lane-controls"><b>with filter:</b> {esc(LC.record_text(dict(n=s["n"], won=s["won"], roi_fee=s["ret"])))} · <b>every match (control):</b> {esc(LC.record_text(dict(n=ctl["n"], won=ctl["won"], roi_fee=ctl["ret"])))}</p>'
             what = {"v1": f"Bets {KIND_TITLE[k].lower()} when a team clears {C.THRESHOLD * 100:.0f}% over {C.MIN_GAMES}+ games before the kickoff.",
                     "cushion": "Same gate as v1; bets the hardest listed rung the team still clears at the club rate over 10+ games.",

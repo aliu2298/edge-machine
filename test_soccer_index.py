@@ -103,7 +103,7 @@ check("a Production row says which record it reads", all(c["Stage"] in ("Product
 print("\nClub 82 is a ranked table in the index")
 club, _s = table_rows(page, "club82")
 names = [n for n, _ in club if n != "--divider--"]
-check("v1, v2 cushion and v2 value for each of Under 3.5 and Team 2+ (the every-match control is inside each)", sorted(names), sorted(f"Club 82 · {m} · {v}" for m in ("Under 3.5", "Team 2+") for v in ("v1", "v2 cushion", "v2 value")))
+check("v1, v2 cushion and v2 value for each of Under 3.5 and Team 2+ (the every-match control is inside each)", sorted(names), sorted(f"Club 82 · {m} · {v} · {d} rules" for m in ("Under 3.5", "Team 2+") for v, d in (("v1", "Nov 23"), ("v2 cushion", "Nov 25"), ("v2 value", "Nov 25"))))
 check("each Club 82 row shows its control beside it", all("·" in c["v control"] for n, c in club if n != "--divider--"), True)
 check("no Club 82 block ahead of the tiles any more", '<section id="club82"' in page, False)
 
