@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-12-01T21:09:47+00:00",
+ "board_built_at": "2026-12-01T21:23:31+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -14,76 +14,6 @@
  "first_publish_min": 45,
  "late_publication_skipped": 1,
  "leads": {
-  "2026-11-24|Axel Nefve|Alan Fernando Rubio Fierros|Axel Nefve to win \u00b7 Challenger underdog who has won here": {
-   "away": "Alan Fernando Rubio Fierros",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "Axel Nefve to win",
-   "home": "Axel Nefve",
-   "id": "2026-11-24|Axel Nefve|Alan Fernando Rubio Fierros|Axel Nefve to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T21:20Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Axel Nefve v Alan Fernando Rubio Fierros",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.4,
-   "published_at": "2026-11-24T22:46:26+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "Axel Nefve to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV24NEFRUB",
-    "market": "KXATPCHALLENGERMATCH-26NOV24NEFRUB-NEF",
-    "outcome": "Axel Nefve",
-    "outcome_side": "yes",
-    "price_at_log": 0.4,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24NEFRUB-NEF",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "hit"
-  },
-  "2026-11-24|Juan Carlos Fuentes Vasquez|Amit Vales|Juan Carlos Fuentes Vasquez to win \u00b7 Challenger underdog who has won here": {
-   "away": "Amit Vales",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-24",
-   "edge_at_log": null,
-   "first_seen": "2026-11-24",
-   "headline": "Juan Carlos Fuentes Vasquez to win",
-   "home": "Juan Carlos Fuentes Vasquez",
-   "id": "2026-11-24|Juan Carlos Fuentes Vasquez|Amit Vales|Juan Carlos Fuentes Vasquez to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-24T21:20Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Juan Carlos Fuentes Vasquez v Amit Vales",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.24,
-   "published_at": "2026-11-24T22:31:26+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "Juan Carlos Fuentes Vasquez to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV24FUEVAL",
-    "market": "KXATPCHALLENGERMATCH-26NOV24FUEVAL-FUE",
-    "outcome": "Juan Carlos Fuentes Vasquez",
-    "outcome_side": "yes",
-    "price_at_log": 0.24,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24FUEVAL-FUE",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "miss"
-  },
   "2026-11-25|Nicolas Zanellato|Leonardo Storck Franca|Nicolas Zanellato to win \u00b7 Challenger underdog who has won here": {
    "away": "Leonardo Storck Franca",
    "bet": {
@@ -519,7 +449,7 @@
    "kickoff": "2026-12-01T22:10Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T21:09:47+00:00",
+   "last_seen_at": "2026-12-01T21:23:31+00:00",
    "league": "Tennis",
    "match": "Adhithya Ganesan v Franco Agamenone",
    "pair": "challenger_won_here|tennis",
@@ -555,8 +485,6 @@
    "id": "2026-12-01|Axel Nefve|Victor Pagotto|Axel Nefve to win \u00b7 Challenger underdog who has won here",
    "kickoff": "2026-12-01T21:30Z",
    "lane": "production",
-   "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T21:09:47+00:00",
    "league": "Tennis",
    "match": "Axel Nefve v Victor Pagotto",
    "pair": "challenger_won_here|tennis",
@@ -576,7 +504,7 @@
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01NEFPAG-NEF",
    "source": "challenger_won_here",
    "sport": "tennis",
-   "status": "pending"
+   "status": "hit"
   },
   "2026-12-01|Cem Ilkel|Radu Albot|Cem Ilkel to win \u00b7 Challenger underdog who has won here": {
    "away": "Radu Albot",
@@ -1258,11 +1186,11 @@
    "kickoff": "2026-12-02T00:00Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T21:09:47+00:00",
+   "last_seen_at": "2026-12-01T21:23:31+00:00",
    "league": "Tennis",
    "match": "Alessio Vasquez v Thomas Menzel",
    "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.82,
+   "price_at_log": 0.92,
    "published_at": "2026-12-01T21:00:54+00:00",
    "published_late": false,
    "published_min_before_kickoff": 179,
@@ -1272,7 +1200,7 @@
     "market": "KXATPCHALLENGERMATCH-26DEC01VAAMEN-VAA",
     "outcome": "Alessio Vasquez",
     "outcome_side": "yes",
-    "price_at_log": 0.82,
+    "price_at_log": 0.92,
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01VAAMEN-VAA",
@@ -1295,7 +1223,7 @@
    "kickoff": "2026-12-02T00:00Z",
    "lane": "production",
    "last_seen": "2026-12-01",
-   "last_seen_at": "2026-12-01T21:09:47+00:00",
+   "last_seen_at": "2026-12-01T21:23:31+00:00",
    "league": "Tennis",
    "match": "Sergio Luis Hernandez Ramirez v Pedro Sakamoto",
    "pair": "challenger_won_here|tennis",
@@ -1326,18 +1254,18 @@
    "ready_at": "2026-11-21T00:00:00+00:00",
    "route": "moved by hand on 2026-11-20",
    "routing": {
-    "leads": 37,
+    "leads": 35,
     "problem": null,
-    "routed": 37,
+    "routed": 35,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
     "why": []
    },
    "sandbox_clv": null,
-   "sandbox_n": 77,
-   "sandbox_roi": -0.412,
-   "sandbox_roi_fee": -0.428,
+   "sandbox_n": 78,
+   "sandbox_roi": -0.4068,
+   "sandbox_roi_fee": -0.4225,
    "timing": {
     "late": [],
     "timed": 32,
@@ -1359,5 +1287,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-01T21:09:47+00:00"
+ "updated_at": "2026-12-01T21:23:31+00:00"
 }
