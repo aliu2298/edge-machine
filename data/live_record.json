@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T20:07Z",
+ "generated": "2026-12-01T21:07Z",
  "lane_note": "own-state lanes: each entry as a trade after fees (the lane's own fill, the sells it logged, the unsold remainder at the market's settled result); a bet is flat when exited at cost (within +-2% before or after fees), won above +2% after fees, else lost. Entries with a tip before 2026-11-06 18:07Z are reconstructed from the exchange order list; later ones use the sell fills the follower logged",
  "lanes": {
   "arg_dip": [
@@ -7025,19 +7025,19 @@
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01BRUSAV-SAV": "price above the cap",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01DREDE-DRE": "price above the cap",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01EHAMAR-EHA": "other",
+    "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01GANAGA-GAN": "other",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01GUTFAU-GUT": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01HUSMAR-MAR": "other",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01MAKSCI-SCI": "price above the cap",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01MCHPIE-PIE": "other",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01MONFAR-FAR": "outside the price band",
+    "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01NEFPAG-NEF": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01SCHTAL-TAL": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01SELHAM-HAM": "price above the cap",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01URSBAU-BAU": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01VILAGU-AGU": "price above the cap",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01WISREC-REC": "outside the price band",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24BOLAMB-BOL": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24FUEVAL-FUE": "outside the price band",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24HUESTO-HUE": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV24NEFRUB-NEF": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV25ZANSTO-ZAN": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV29JONTAR-JON": "price above the cap",
@@ -8189,9 +8189,9 @@
      "at": "2026-11-30",
      "id": "u35_low_scoring:KXKNVBCUPTOTAL-26DEC01WILEXC-4",
      "ko": "2026-12-01T19:00",
-     "r": null,
+     "r": 0.4588,
      "side": "no",
-     "st": "open",
+     "st": "won",
      "w": 1.0
     }
    ],
