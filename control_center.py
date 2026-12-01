@@ -750,10 +750,10 @@ def model(d, st, blob, now, nba=None, market=None, closes=None, runs=None, statu
         # Production outside the scorecard's pair rows: Econ Daily's two near-certain lanes
         # (2026-10-20) and Trump mentions publish through their own feeds (daily_production,
         # culture), so they are in the tile's count and not rows.
-        prod_outside=(["Econ Daily " + D.NC_LANES[k]["label"] for k in D.NC_ORDER if k in daily_production.NC_PUBLISHED]
+        prod_outside=_shared_outside(pairs, block_old=lambda: (["Econ Daily " + D.NC_LANES[k]["label"] for k in D.NC_ORDER if k in daily_production.NC_PUBLISHED]
                       + [FN.LABEL] if daily is not None else [])
                      + (["Trump mentions"] if culture_listed else [])
-                     + sr_names,
+                     + sr_names),
         prod_left=culture_left,
         runs_read=runs is not None, status_read=status is not None,
     )
@@ -883,6 +883,16 @@ def _scorecard_row(e):
             f'<td class="num">{SP.roi_html(r)}</td>'
             f'<td class="num" data-v="{e["n"]}">{esc(SP.evidence(a))}</td>'
             f'<td class="cc-verdict">{SP.verdict_badge(r)}</td></tr>')
+
+
+def _shared_outside(pairs, block_old):
+    """The own-feed Production lanes the scorecard note lists, under the names production.html prints (production.LAST_LANES: PO.dated_name, the shared
+    name map). Built alone, with no Production page before it, the lanes' own labels."""
+    import production
+    lanes = production.LAST_LANES
+    if not lanes:
+        return list(block_old())
+    return [l["name"] for k, l in lanes.items() if k not in pairs]
 
 
 def _scorecard_html(entries, outside=(), left=(), prod_count=None):
