@@ -473,10 +473,11 @@ def redirect_page(group, label, old_file):
 """
 
 
-def write(now=None, out_dir=None):
+def write(now=None, out_dir=None, page=None):
+    """Writes the page (`page`: one this build already rendered, else built here) and the four old tabs' redirects."""
     out_dir = out_dir or os.path.dirname(OUT)
     paths = []
-    page = build(now)
+    page = page or build(now)
     path = os.path.join(out_dir, "daily_markets.html")
     with open(path + ".tmp", "w") as f:
         f.write(page)

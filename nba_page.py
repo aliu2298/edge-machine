@@ -616,6 +616,15 @@ def tiles(rows_, d, st, live, v3=None, v4p=None):
             f'<div class="tile"><b>{esc(live_big)}</b><span>{esc(live_label)}</span></div></div>')
 
 
+def running_rows(now=None):
+    """The rows the page's "rules running" tile counts (2026-12-01): the Production row and every Rules row not retired, read through the same
+    rules_section the page renders, so the Sandbox index counts exactly what this page counts."""
+    _head, _rules, rows_ = rules_section(now=now, moved_out=[])
+    live = load_all()[3]
+    seen = {r["name"] for r in rows_}
+    return [r for r in prod_rows(live, now) if r["name"] not in seen] + [r for r in rows_ if r.get("v") != "retired"]
+
+
 # ------------------------------------------------------------------ the section
 def apply_stages(rows_, st):
     """A win margin lane is in Production only while its stage says so: a lane pulled back to the Sandbox lands in the Sandbox groups by itself."""

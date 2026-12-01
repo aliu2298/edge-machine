@@ -11,6 +11,8 @@ import datetime as dt
 _O = {"O+": "attacking", "O-": "low-scoring"}
 _D = {"D+": "leaky", "D-": "tight"}
 _FIRST = {}
+# Own-ledger lanes with no rule test to put into words: source id -> (plain name, the day the lane's record began). One name on every page (2026-12-01).
+FIXED = {"safe_stakes_multis": ("Safe Stakes · multis", "2026-11-02")}
 
 
 def label_words(part):
@@ -103,6 +105,12 @@ def start_day(source, sport=None):
 def day_words(iso):
     d = dt.date.fromisoformat(str(iso)[:10])
     return f"{d:%b} {d.day}"
+
+
+def fixed_name(source):
+    """'Safe Stakes · multis · from Nov 2' for a FIXED lane, or None."""
+    x = FIXED.get(str(source or "").partition("|")[0])
+    return f"{x[0]} · from {day_words(x[1])}" if x else None
 
 
 def dated(name, source, sport=None):

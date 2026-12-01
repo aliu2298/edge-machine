@@ -1779,6 +1779,8 @@ INDEX_SECTION = {"Crypto": "Daily Markets", "Commodities": "Daily Markets", "Eco
 INDEX_PAGE = {"Daily Markets": "daily_markets.html", "NBA": "nba.html", "Combo": "combo.html", "Trading": "trading.html"}
 PROD_GROUP_SECTION = {"NBA": "NBA", "Soccer": "Soccer", "Crypto · Econ · S&P": "Daily Markets"}
 PROD_LANES = {}                 # set by main() around the Sandbox render: production.LAST_LANES
+PAGE_HTML = {}                  # set by main() before the Sandbox render: this build's soccer.html and daily_markets.html, which the index reads its rows from
+PAGE_SECTION = {"soccer": "Soccer", "daily_markets": "Daily Markets"}
 
 
 def _prod_section(key, lane):
@@ -1788,8 +1790,22 @@ def _prod_section(key, lane):
     return "Daily Markets" if any(k in key for k in ("gas", "econ", "finance", "crypto", "commod")) else None
 
 
+# A Combo line that IS a Production lane's live record, read under that lane's pair (combo_build.CRYPTO_PAIR / SP_PAIR): one name for one lane.
+COMBO_PAIR = {"crypto": "crypto_fav_band_below|crypto_fav", "sp": "finance_spx_nc_no|finance_daily"}
+
+
+def index_name(r):
+    """A Sandbox row's name in the index, from the shared name map (2026-12-01): lane_names for a daily-market lane, rule_names (via
+    production_overview.dated_name) for a soccer rule, else the registered label, dated the same way the Production page dates it."""
+    import lane_names as LN
+    import production_overview as PO
+    src = r["name"]
+    return LN.display(src) or PO.dated_name(dict(name=r["meta"]["label"].split(" (")[0], key=f'{src}|{r["sport"]}'))
+
+
 def _index_entries(rows, prod_lanes=None):
-    """{section: [dict(key, name, n, roi, prod, live)]}: the Sandbox rows, every page's own lanes, and the Production lanes on their live record."""
+    """{section: [dict(key, name, n, roi, prod, live)]}: the Sandbox rows, every page's ACTIVE lanes, and the Production lanes on their live record under the
+    name the Production page prints. A retired lane is never listed (2026-12-01)."""
     prod_lanes = PROD_LANES if prod_lanes is None else prod_lanes
     out = {}
     seen = set()
@@ -1803,49 +1819,99 @@ def _index_entries(rows, prod_lanes=None):
             continue
         f = family(r["sport"])
         key = r.get("pair") or f'{r["name"]}|{r["sport"]}'
-        name, roi, n, kind = index_figure(r, blob)              # a Production lane on its live record, dated (2026-11-29, #581)
+        _name, roi, n, kind = index_figure(r, blob)             # a Production lane on its live record (2026-11-29, #581)
+        name = index_name(r)
+        if key in prod_lanes:                                   # the Production page's own name and live record for this pair
+            lv = prod_lanes[key].get("live") or {}
+            name, roi, n, kind = prod_lanes[key]["name"], lv.get("roi"), lv.get("n") or 0, "live"
         seen.add(key)
-        out.setdefault(INDEX_SECTION.get(f, f), []).append(dict(key=key, name=name, n=n, roi=roi, prod=bool(r["prod"]), live=kind == "live"))
-    for key, lane in sorted(prod_lanes.items()):                # own-feed Production lanes (dips, soccer rules, Econ, gas, the S&P sweep)
+        out.setdefault(INDEX_SECTION.get(f, f), []).append(dict(key=key, name=name, n=n, roi=roi, prod=bool(r["prod"]) or key in prod_lanes, live=kind == "live"))
+    try:                                                         # NBA: exactly the rows the NBA page's "rules running" tile counts (2026-12-01)
+        import nba_page as NP
+        for r in NP.running_rows():
+            key = f'{r["name"]}|{r.get("sport") or ""}'
+            e = dict(key=key, name=r.get("label") or r["meta"]["label"], n=r["a"]["n"], roi=r["a"]["roi_fee"], prod=bool(r.get("prod")), live=bool(r.get("prod")))
+            if key in prod_lanes:
+                lv = prod_lanes[key].get("live") or {}
+                e.update(name=prod_lanes[key]["name"], n=lv.get("n") or 0, roi=lv.get("roi"), prod=True, live=True)
+            seen.add(key)
+            out.setdefault("NBA", []).append(e)
+    except Exception:                                           # noqa: BLE001
+        pass
+    import page_lanes
+    from_page = set()
+    for page, sec in PAGE_SECTION.items():                      # a page this build rendered: its index row is exactly the lanes it lists (2026-12-01)
+        if PAGE_HTML.get(page):
+            out[sec] = page_lanes.running(PAGE_HTML[page])
+            from_page.add(sec)
+    for key, lane in sorted(prod_lanes.items()):                # own-feed Production lanes (dips, soccer rules, Econ, gas, the S&P sweep, NBA 2H over)
         sec = _prod_section(key, lane)
-        if key in seen or not sec:
+        if key in seen or not sec or sec in from_page:
             continue
         lv = lane.get("live") or {}
         out.setdefault(sec, []).append(dict(key=key, name=lane["name"], n=lv.get("n") or 0, roi=lv.get("roi"), prod=True, live=True))
-    try:                                                         # NBA: the page's chaos lanes (not retired, not a baseline, not in-sample)
-        import chaos_build as CB
-        import chaos_replay as CR
-        lanes = CB.with_config(CR.load() if os.path.exists(CR.PATH) else CR.empty()).get("lanes") or {}
-        for lid in CB.HOMES.get("nba", ()):
-            L = lanes.get(lid)
-            if not L or L.get("retired") or L.get("baseline") or L.get("insample"):
-                continue
-            h = CB.split_hold(L)
-            roi = h["split"] if h["n_split"] and CB.head_key(L) != "hold" else h["hold"]
-            out.setdefault("NBA", []).append(dict(key=lid, name=(L.get("label") or lid).split(" (")[0], n=h["events"], roi=roi, prod=False, live=False))
-    except Exception:                                           # noqa: BLE001
-        pass
-    try:                                                         # Combo: its lines, a line in Production on its live record
+    try:                                                         # Combo: its lines; a line that is a Production lane carries that lane's name and live record
         import combo_build as CMB
         import combo_lane as CL
         import hand_picks as HP
         for x in CMB.all_lines(CL.load(), HP.load()):
+            pair = COMBO_PAIR.get(x["key"])
+            if pair in prod_lanes:
+                lv = prod_lanes[pair].get("live") or {}
+                out.setdefault("Combo", []).append(dict(key=pair, name=prod_lanes[pair]["name"], n=lv.get("n") or 0, roi=lv.get("roi"), prod=True, live=True))
+                continue
             out.setdefault("Combo", []).append(dict(key=x["key"], name=html.unescape(str(x.get("name") or x["key"])), n=CMB.read_n(x),
                                                     roi=CMB.read_ret(x), prod=x.get("live") is not None, live=x.get("live") is not None))
     except Exception:                                           # noqa: BLE001
         pass
-    try:                                                         # Trading: its running rules, per entry day
-        import market_track as MT
-        md = MT.load()
-        for r in MT.report(md):
-            if r["verdict"] == "retired":
-                continue
-            out.setdefault("Trading", []).append(dict(key=r["rule"], name=MT.RULES[r["rule"]].get("label") or r["rule"], n=r["days"], roi=r.get("mean"),
-                                                      prod=False, live=False))
+    try:                                                         # Trading: what trading.html lists as running + scheduled (2026-12-01)
+        out["Trading"] = trading_index_entries()
+    except Exception:                                           # noqa: BLE001
         out.setdefault("Trading", [])
+    return out
+
+
+def trading_index_entries(now=None):
+    """The Trading page's lanes as it counts them (its "rules running" + "scheduled" tiles): the running earnings & news families, the momentum
+    rules (running once momentum starts, scheduled before), and any running Invest or breakout rule. Names are the page's own."""
+    import earnings_news as E
+    import earnings_news_build as EB
+    out = []
+    summ = E.summary(E.load())
+    for k in E.FAMILIES:
+        if summ[k].get("role") == "running":
+            out.append(dict(key=k, name=EB.NAMES.get(k, k), n=summ[k]["settled"], roi=summ[k]["avg_net"], prod=False, live=False))
+    try:
+        import momentum_rot_build as MB
+        res = MB.M.load().get("results") or {}
+        for v in MB.M.VARIANTS:
+            r = res.get(v) or {}
+            out.append(dict(key=v, name=MB.NAMES.get(v, v), n=r.get("closed", 0), roi=None, prod=False, live=False))
+        try:
+            import momentum_k5 as K
+            out.append(dict(key=K.LANE, name=K.NAME, n=(K.load().get("result") or {}).get("closed", 0), roi=None, prod=False, live=False))
+        except Exception:                                       # noqa: BLE001
+            pass
     except Exception:                                           # noqa: BLE001
         pass
+    extra = trading_totals(now)["rules"] - sum(1 for e in out if e["key"] in E.FAMILIES)   # Invest / breakout rules the tiles count, unnamed here
+    try:
+        import momentum_rot_build as MB
+        extra -= MB.counts()[0] if MB.started(now) else 0
+    except Exception:                                           # noqa: BLE001
+        pass
+    for i in range(max(0, extra)):
+        out.append(dict(key=f"other_{i}", name="", n=0, roi=None, prod=False, live=False))
     return out
+
+
+def best_worst(es):
+    """(best, worst) of the readable lanes (10+ settled, a figure): the best is the top POSITIVE record, never a loser (2026-12-01); the worst is the
+    lowest of the rest. Either is None when there is nothing to show."""
+    read = [e for e in es if e["n"] >= EARLY_N and e["roi"] is not None]
+    best = max((e for e in read if e["roi"] > 0), key=lambda e: e["roi"], default=None)
+    worst = min((e for e in read if e is not best), key=lambda e: e["roi"], default=None)
+    return best, worst
 
 
 def sport_index(rows, prod_lanes=None):
@@ -1862,14 +1928,12 @@ def sport_index(rows, prod_lanes=None):
     body = ""
     for f in order:
         es = secs[f]
-        read = [e for e in es if e["n"] >= EARLY_N and e["roi"] is not None]
-        best = max(read, key=lambda e: e["roi"], default=None)
-        worst = min(read, key=lambda e: e["roi"], default=None)
+        best, worst = best_worst(es)
         lab = lambda e: f'{esc(e["name"])} {pr(e["roi"])} ' + (f'· live {e["n"]}' if e["live"] else f'on {e["n"]}')      # noqa: E731
         page = INDEX_PAGE.get(f) or FAMILY_PAGE.get(f.lower())
         link = f'<a href="./{page}">{esc(f)} page</a>' if page else "—"
         body += (f'<tr><td><b>{esc(f)}</b></td><td class="num">{len(es)}</td><td class="num">{sum(1 for e in es if e["prod"])}</td>'
-                 f'<td>{lab(best) if best else "—"}</td><td>{lab(worst) if worst and worst is not best else "—"}</td><td>{link}</td></tr>')
+                 f'<td>{lab(best) if best else "—"}</td><td>{lab(worst) if worst else "—"}</td><td>{link}</td></tr>')
     return ('<section id="index"><h2>Index by sport</h2><p class="shell-kicker">Every lane is on its own sport page, near the top; this page only indexes them · best and worst are records of 10+ settled, after fees · a lane in Production is read on its live record</p>'
             '<div class="tbl"><table class="sport-index"><tr><th>Sport</th><th class="num">Lanes</th><th class="num">In Production</th><th>Best</th><th>Worst</th><th>Page</th></tr>'
             f'{body}</table></div></section>')
@@ -2799,6 +2863,16 @@ def main():
         extra=control_center.inputs(runs=os.environ.get("EDGE_SKIP_RUNS") != "1"))
     PROD_COUNT.update(production.LAST_COUNT)          # the Sandbox tile shows the Production page's own count, for this render only
     PROD_LANES.update(production.LAST_LANES)          # and its index reads the Production lanes' live records
+    try:                                               # the Soccer and Daily Markets pages first: the index lists exactly their lanes (2026-12-01)
+        import soccer_build
+        PAGE_HTML["soccer"] = soccer_build.build(now=now)
+    except Exception as exc:                                    # noqa: BLE001
+        print(f"::warning::soccer page not rebuilt ({type(exc).__name__}: {exc})")
+    try:
+        import daily_markets_build
+        PAGE_HTML["daily_markets"] = daily_markets_build.build(now)
+    except Exception as exc:                                    # noqa: BLE001
+        print(f"::warning::daily markets page not built ({type(exc).__name__}: {exc})")
     try:
         sandbox, index, weeks = render_pages(now)
     finally:
@@ -2822,9 +2896,10 @@ def main():
     # pre-flight must not read as a dead tracker. The Soccer page therefore renders the
     # pre-flight file only when one exists, and says how old it is.
     try:
-        import soccer_build
         soccer_out = os.path.join(os.path.dirname(OUT), "soccer.html")
-        _write(soccer_out, label_cells(soccer_build.build(now=now)))
+        if not PAGE_HTML.get("soccer"):
+            raise RuntimeError("not built")
+        _write(soccer_out, label_cells(PAGE_HTML["soccer"]))
         print(f"wrote {soccer_out}")
     except Exception as exc:                                    # noqa: BLE001
         print(f"::warning::soccer page not rebuilt ({type(exc).__name__}: {exc})")
@@ -2864,10 +2939,11 @@ def main():
     # own builder as before; crypto.html, commodities.html, econ_daily.html and finance_daily.html become redirects.
     try:
         import daily_markets_build
-        for path in daily_markets_build.write(now=now, out_dir=os.path.dirname(OUT)):
+        for path in daily_markets_build.write(now=now, out_dir=os.path.dirname(OUT), page=PAGE_HTML.get("daily_markets")):
             print(f"wrote {path}")
     except Exception as exc:                                    # noqa: BLE001
         print(f"::warning::daily markets page not rebuilt ({type(exc).__name__}: {exc})")
+    PAGE_HTML.clear()                                  # read by this build's index only
     # The Culture tab (2026-10-16): four observation lanes, own ledger (culture_track.py).
     try:
         import culture_build

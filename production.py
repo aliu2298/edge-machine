@@ -1848,7 +1848,7 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
     LAST_COUNT.clear()
     LAST_COUNT.update(count_of(overview))
     LAST_LANES.clear()
-    LAST_LANES.update({l["key"]: dict(name=l["name"], group=l["group"], live=l["live"]) for l in overview["running"] + overview["waiting"]})
+    LAST_LANES.update({l["key"]: dict(name=PO.dated_name(l), group=l["group"], live=l["live"]) for l in overview["running"] + overview["waiting"]})   # the name the Production page prints (2026-12-01)
     body = f"""<h1>Production</h1>
 <p class="lede">Every lane that places live bets, with its record counted from its first live bet. Live is what was actually bet; Paper is the same rule graded without betting. Percentages are the return per unit staked, after fees.</p>
 
