@@ -40,10 +40,13 @@ PERP_MAX_DAYS = 9
 
 def start_of(row):
     """The row's start as an aware datetime, or None. A bare `day` counts as the end of that UTC day.
-    A row with an `exit_due` (earnings_news sentiment: logged on `day`, held 24h) cannot settle before it: count from the later."""
+    A row with an `exit_due` (earnings_news sentiment: logged on `day`, held 24h) cannot settle before it: count from the later.
+    So with an `exp` (fut_ln season futures: logged on `day`, settle at the market's expected expiration months later)."""
     s = _start_of(row)
-    x = _when(row["exit_due"]) if row.get("exit_due") else None
-    return max(s, x) if s and x else s or x
+    for k in ("exit_due", "exp"):
+        x = _when(row[k]) if row.get(k) else None
+        s = max(s, x) if s and x else s or x
+    return s
 
 
 def _start_of(row):

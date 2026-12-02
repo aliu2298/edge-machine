@@ -128,6 +128,11 @@ sent = {"predictions": [dict(status="open", id="sentiment:SPY:2026-11-30", day="
 check("a pick held to its exit_due is not stuck before it; 12h after it is",
       ([t for t, h in SP.scan(sent, at(2026, 12, 1, 14, 30), 12.0)[0]], [t for t, h in SP.scan(sent, at(2026, 12, 2, 8, 30), 12.0)[0]]),
       ([], ["sentiment:SPY:2026-11-30"]))
+# 2026-12-02: 31 fut_ln season futures (logged Dec 1, expected expiration May 2027) were reported stuck 15h after their day.
+fut = {"entries": {"KXBELGIANPL-27-KAA": dict(status="open", ticker="KXBELGIANPL-27-KAA", day="2026-12-01", exp="2027-05-31T22:00:00Z")}}
+check("a future held to its exp is not stuck before it; 12h after it is",
+      ([t for t, h in SP.scan(fut, at(2026, 12, 2, 14, 30), 12.0)[0]], [t for t, h in SP.scan(fut, at(2027, 6, 1, 12, 0), 12.0)[0]]),
+      ([], ["KXBELGIANPL-27-KAA"]))
 d2 = tempfile.mkdtemp()
 os.makedirs(os.path.join(d2, "data"))
 json.dump(data, open(os.path.join(d2, "data", "x_ledger.json"), "w"))
