@@ -8910,7 +8910,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-02T22:17:12.384741+00:00",
+ "last_run": "2026-12-02T22:36:00.862862+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -26207,14 +26207,14 @@
    ],
    "pid": "[\"sandbox\", \"ftts_no_70_80\", [\"ftts_no_70_80:KXLALIGAFTTS-26DEC02BARATM-ATM\", \"b\"]]",
    "price": 0.7,
-   "profit": null,
+   "profit": 0.4286,
    "scope": "soccer_ftts",
-   "settled": null,
+   "settled": "2026-12-02T22:35:14+00:00",
    "side": "b",
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXLALIGAFTTS-26DEC02RSORMA-RSO",
@@ -26305,14 +26305,14 @@
    ],
    "pid": "[\"sandbox\", \"corners_fav_no\", [\"corners_fav_no:KXLALIGACORNERS-26DEC02BARATM-11\", \"b\"]]",
    "price": 0.61,
-   "profit": null,
+   "profit": -1.0,
    "scope": "soccer_corners",
-   "settled": null,
+   "settled": "2026-12-02T22:35:17+00:00",
    "side": "b",
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXINXU-26DEC02H1600-T7439.9999",
