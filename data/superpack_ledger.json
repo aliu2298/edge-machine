@@ -1585,6 +1585,10 @@
    "at": "2026-12-01T19:33:27.306917+00:00",
    "pool": "entered"
   },
+  "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXSOLD-26DEC0217-T72.9999\", \"b\"]]": {
+   "at": "2026-12-02T19:19:29.348657+00:00",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXSOLD-26NOV0517-T89.9999\", \"b\"]]": {
    "at": "2026-11-05T18:35:00.864249+00:00",
    "pool": "entered"
@@ -2582,6 +2586,15 @@
    "at": "2026-11-28T16:20:31.052527+00:00",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"B5\", [\"B5:KXEPLTOTAL-26DEC02BOUBRI\", \"yes\"]]": {
+   "at": "2026-12-02T19:19:29.348657+00:00",
+   "mirror": "entered",
+   "pool": "entered"
+  },
+  "[\"soccer_rules_ledger.json\", \"B5\", [\"B5:KXEPLTOTAL-26DEC02BREARS\", \"yes\"]]": {
+   "at": "2026-12-02T19:19:29.348657+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_rules_ledger.json\", \"B5\", [\"B5:KXEPLTOTAL-26NOV08BRIBRE\", \"yes\"]]": {
    "at": "2026-11-08T13:04:49.084515+00:00",
    "mirror": "entered",
@@ -2672,6 +2685,23 @@
    "at": "2026-11-07T14:03:40.378413+00:00",
    "pool": "entered"
   },
+  "[\"soccer_team_rules_ledger.json\", \"T1\", [\"T1:KXEPLTEAMTOTAL-26DEC02BOUBRI:away\", \"yes\"]]": {
+   "at": "2026-12-02T19:19:29.348657+00:00",
+   "mirror": "entered",
+   "pool": "entered"
+  },
+  "[\"soccer_team_rules_ledger.json\", \"T1\", [\"T1:KXEPLTEAMTOTAL-26DEC02BOUBRI:home\", \"yes\"]]": {
+   "at": "2026-12-02T19:19:29.348657+00:00",
+   "pool": "entered"
+  },
+  "[\"soccer_team_rules_ledger.json\", \"T1\", [\"T1:KXEPLTEAMTOTAL-26DEC02BREARS:away\", \"yes\"]]": {
+   "at": "2026-12-02T19:19:29.348657+00:00",
+   "pool": "entered"
+  },
+  "[\"soccer_team_rules_ledger.json\", \"T1\", [\"T1:KXEPLTEAMTOTAL-26DEC02BREARS:home\", \"yes\"]]": {
+   "at": "2026-12-02T19:19:29.348657+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_team_rules_ledger.json\", \"T1\", [\"T1:KXEPLTEAMTOTAL-26NOV08BRIBRE:away\", \"yes\"]]": {
    "at": "2026-11-08T13:04:49.084515+00:00",
    "pool": "entered"
@@ -2759,6 +2789,14 @@
   },
   "[\"soccer_team_rules_ledger.json\", \"T1H\", [\"T1H:KXBUNDESLIGATEAMTOTAL-26NOV07RBLFCA:home\", \"yes\"]]": {
    "at": "2026-11-07T14:03:40.378413+00:00",
+   "pool": "duplicate"
+  },
+  "[\"soccer_team_rules_ledger.json\", \"T1H\", [\"T1H:KXEPLTEAMTOTAL-26DEC02BOUBRI:home\", \"yes\"]]": {
+   "at": "2026-12-02T19:19:29.348657+00:00",
+   "pool": "duplicate"
+  },
+  "[\"soccer_team_rules_ledger.json\", \"T1H\", [\"T1H:KXEPLTEAMTOTAL-26DEC02BREARS:home\", \"yes\"]]": {
+   "at": "2026-12-02T19:19:29.348657+00:00",
    "pool": "duplicate"
   },
   "[\"soccer_team_rules_ledger.json\", \"T1H\", [\"T1H:KXEPLTEAMTOTAL-26NOV08BRIBRE:home\", \"yes\"]]": {
@@ -8864,7 +8902,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-02T19:10:16.807345+00:00",
+ "last_run": "2026-12-02T19:19:29.348657+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -12540,6 +12578,181 @@
    },
    "sport": "Soccer",
    "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLTEAMTOTAL-26DEC02BOUBRI-BRI2",
+   "entered_at": "2026-12-02T19:19:29.348657+00:00",
+   "entities": [
+    "Brighton & Hove Albion"
+   ],
+   "id": "superpack:[\"soccer_team_rules_ledger.json\", \"T1\", [\"T1:KXEPLTEAMTOTAL-26DEC02BOUBRI:away\", \"yes\"]]",
+   "lane": "T1",
+   "logged": "2026-12-02T19:06:44.452779+00:00",
+   "matched": [
+    "Brighton & Hove Albion"
+   ],
+   "pid": "[\"soccer_team_rules_ledger.json\", \"T1\", [\"T1:KXEPLTEAMTOTAL-26DEC02BOUBRI:away\", \"yes\"]]",
+   "price": 0.36,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": {
+    "as_of": "2026-12-02T19:06:44.452779+00:00",
+    "names": [
+     {
+      "bets": 9,
+      "name": "Feyenoord Rotterdam",
+      "profit": -7.0676,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "PSV Eindhoven",
+      "profit": -6.6111,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Real Betis",
+      "profit": -6.0335,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Espanyol",
+      "profit": -4.7816,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Rayo Vallecano",
+      "profit": -4.6491,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Club Brugge",
+      "profit": -4.6406,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 12,
+      "name": "Brighton & Hove Albion",
+      "profit": -3.5346,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Leeds United",
+      "profit": -3.4166,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 12,
+      "name": "Liverpool",
+      "profit": -3.3961,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 12,
+      "name": "Real Madrid",
+      "profit": -3.2589,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Soccer",
+   "src": "soccer_team_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLTOTAL-26DEC02BOUBRI-3",
+   "entered_at": "2026-12-02T19:19:29.348657+00:00",
+   "entities": [
+    "AFC Bournemouth",
+    "Brighton & Hove Albion"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"B5\", [\"B5:KXEPLTOTAL-26DEC02BOUBRI\", \"yes\"]]",
+   "lane": "B5",
+   "logged": "2026-12-02T19:06:49.973988+00:00",
+   "matched": [
+    "Brighton & Hove Albion"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"B5\", [\"B5:KXEPLTOTAL-26DEC02BOUBRI\", \"yes\"]]",
+   "price": 0.56,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": {
+    "as_of": "2026-12-02T19:06:49.973988+00:00",
+    "names": [
+     {
+      "bets": 9,
+      "name": "Feyenoord Rotterdam",
+      "profit": -7.0676,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "PSV Eindhoven",
+      "profit": -6.6111,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Real Betis",
+      "profit": -6.0335,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Espanyol",
+      "profit": -4.7816,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Rayo Vallecano",
+      "profit": -4.6491,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Club Brugge",
+      "profit": -4.6406,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 12,
+      "name": "Brighton & Hove Albion",
+      "profit": -3.5346,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Leeds United",
+      "profit": -3.4166,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 12,
+      "name": "Liverpool",
+      "profit": -3.3961,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 12,
+      "name": "Real Madrid",
+      "profit": -3.2589,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
    "status": "open"
   }
  ],
@@ -26255,6 +26468,171 @@
    "side": "a",
    "snapshot": null,
    "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLTEAMTOTAL-26DEC02BOUBRI-BRI2",
+   "entered_at": "2026-12-02T19:19:29.348657+00:00",
+   "entities": [
+    "Brighton & Hove Albion"
+   ],
+   "id": "superpack:[\"soccer_team_rules_ledger.json\", \"T1\", [\"T1:KXEPLTEAMTOTAL-26DEC02BOUBRI:away\", \"yes\"]]",
+   "lane": "T1",
+   "logged": "2026-12-02T19:06:44.452779+00:00",
+   "matched": [
+    "Brighton & Hove Albion"
+   ],
+   "pid": "[\"soccer_team_rules_ledger.json\", \"T1\", [\"T1:KXEPLTEAMTOTAL-26DEC02BOUBRI:away\", \"yes\"]]",
+   "price": 0.36,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_team_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLTEAMTOTAL-26DEC02BOUBRI-BOU2",
+   "entered_at": "2026-12-02T19:19:29.348657+00:00",
+   "entities": [
+    "AFC Bournemouth"
+   ],
+   "id": "superpack:[\"soccer_team_rules_ledger.json\", \"T1\", [\"T1:KXEPLTEAMTOTAL-26DEC02BOUBRI:home\", \"yes\"]]",
+   "lane": "T1",
+   "logged": "2026-12-02T19:06:44.452779+00:00",
+   "matched": [
+    "AFC Bournemouth"
+   ],
+   "pid": "[\"soccer_team_rules_ledger.json\", \"T1\", [\"T1:KXEPLTEAMTOTAL-26DEC02BOUBRI:home\", \"yes\"]]",
+   "price": 0.5,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_team_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLTEAMTOTAL-26DEC02BREARS-ARS2",
+   "entered_at": "2026-12-02T19:19:29.348657+00:00",
+   "entities": [
+    "Arsenal"
+   ],
+   "id": "superpack:[\"soccer_team_rules_ledger.json\", \"T1\", [\"T1:KXEPLTEAMTOTAL-26DEC02BREARS:away\", \"yes\"]]",
+   "lane": "T1",
+   "logged": "2026-12-02T19:06:44.452779+00:00",
+   "matched": [
+    "Arsenal"
+   ],
+   "pid": "[\"soccer_team_rules_ledger.json\", \"T1\", [\"T1:KXEPLTEAMTOTAL-26DEC02BREARS:away\", \"yes\"]]",
+   "price": 0.5,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_team_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLTEAMTOTAL-26DEC02BREARS-BRE2",
+   "entered_at": "2026-12-02T19:19:29.348657+00:00",
+   "entities": [
+    "Brentford"
+   ],
+   "id": "superpack:[\"soccer_team_rules_ledger.json\", \"T1\", [\"T1:KXEPLTEAMTOTAL-26DEC02BREARS:home\", \"yes\"]]",
+   "lane": "T1",
+   "logged": "2026-12-02T19:06:44.452779+00:00",
+   "matched": [
+    "Brentford"
+   ],
+   "pid": "[\"soccer_team_rules_ledger.json\", \"T1\", [\"T1:KXEPLTEAMTOTAL-26DEC02BREARS:home\", \"yes\"]]",
+   "price": 0.35,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_team_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLTOTAL-26DEC02BOUBRI-3",
+   "entered_at": "2026-12-02T19:19:29.348657+00:00",
+   "entities": [
+    "AFC Bournemouth",
+    "Brighton & Hove Albion"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"B5\", [\"B5:KXEPLTOTAL-26DEC02BOUBRI\", \"yes\"]]",
+   "lane": "B5",
+   "logged": "2026-12-02T19:06:49.973988+00:00",
+   "matched": [
+    "AFC Bournemouth",
+    "Brighton & Hove Albion"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"B5\", [\"B5:KXEPLTOTAL-26DEC02BOUBRI\", \"yes\"]]",
+   "price": 0.56,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLTOTAL-26DEC02BREARS-3",
+   "entered_at": "2026-12-02T19:19:29.348657+00:00",
+   "entities": [
+    "Brentford",
+    "Arsenal"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"B5\", [\"B5:KXEPLTOTAL-26DEC02BREARS\", \"yes\"]]",
+   "lane": "B5",
+   "logged": "2026-12-02T19:06:49.973988+00:00",
+   "matched": [
+    "Arsenal",
+    "Brentford"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"B5\", [\"B5:KXEPLTOTAL-26DEC02BREARS\", \"yes\"]]",
+   "price": 0.54,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXSOLD-26DEC0217-T72.9999",
+   "entered_at": "2026-12-02T19:19:29.348657+00:00",
+   "entities": [
+    "Solana"
+   ],
+   "id": "superpack:[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXSOLD-26DEC0217-T72.9999\", \"b\"]]",
+   "lane": "crypto_fav_band_below",
+   "logged": "2026-12-02T19:17:49+00:00",
+   "matched": [
+    "Solana"
+   ],
+   "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXSOLD-26DEC0217-T72.9999\", \"b\"]]",
+   "price": 0.78,
+   "profit": null,
+   "scope": "crypto_fav",
+   "settled": null,
+   "side": "b",
+   "snapshot": null,
+   "sport": "Crypto",
    "src": "sandbox",
    "status": "open"
   }
