@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T22:07Z",
+ "generated": "2026-12-02T23:07Z",
  "lane_note": "own-state lanes: each entry as a trade after fees (the lane's own fill, the sells it logged, the unsold remainder at the market's settled result); a bet is flat when exited at cost (within +-2% before or after fees), won above +2% after fees, else lost. Entries with a tip before 2026-11-06 18:07Z are reconstructed from the exchange order list; later ones use the sell fills the follower logged",
  "lanes": {
   "arg_dip": [
@@ -7426,17 +7426,12 @@
    "refused": {
     "crypto_fav_band_below:KXBTCD-26DEC0117-T60749.99": "outside the price band",
     "crypto_fav_band_below:KXBTCD-26NOV2617-T60749.99": "outside the price band",
-    "crypto_fav_band_below:KXETHD-26NOV2517-T1689.99": "outside the price band",
     "crypto_fav_band_below:KXETHD-26NOV3017-T1639.99": "outside the price band",
     "crypto_fav_band_below:KXHYPED-26DEC0117-T69.9999": "price above the cap",
-    "crypto_fav_band_below:KXHYPED-26DEC0217-T66.9999": "outside the price band",
     "crypto_fav_band_below:KXHYPED-26NOV2817-T62.9999": "outside the price band",
     "crypto_fav_band_below:KXHYPED-26NOV2917-T66.9999": "price above the cap",
     "crypto_fav_band_below:KXSOLD-26DEC0117-T73.9999": "wide spread",
-    "crypto_fav_band_below:KXSOLD-26DEC0217-T72.9999": "outside the price band",
-    "crypto_fav_band_below:KXSOLD-26NOV2517-T69.9999": "outside the price band",
     "crypto_fav_band_below:KXSOLD-26NOV2917-T72.9999": "price above the cap",
-    "crypto_fav_band_below:KXXRPD-26NOV2517-T0.9399": "thin book",
     "crypto_fav_band_below:KXXRPD-26NOV2717-T0.9599": "outside the price band",
     "crypto_fav_band_below:KXXRPD-26NOV2817-T0.9399": "outside the price band"
    }
@@ -8139,18 +8134,18 @@
      "at": "2026-12-02",
      "id": "st_t1h:KXEPLTEAMTOTAL-26DEC02BOUBRI-BOU2",
      "ko": "2026-12-02T20:15",
-     "r": null,
+     "r": -1.0,
      "side": "yes",
-     "st": "open",
+     "st": "lost",
      "w": 1.03
     },
     {
      "at": "2026-12-02",
      "id": "st_t1h:KXEPLTEAMTOTAL-26DEC02BREARS-BRE2",
      "ko": "2026-12-02T20:15",
-     "r": null,
+     "r": -1.0,
      "side": "yes",
-     "st": "open",
+     "st": "lost",
      "w": 1.01
     }
    ],
