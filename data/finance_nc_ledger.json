@@ -1961,19 +1961,64 @@
       "status": "won",
       "title": "NO \u00b7 7,425 or above",
       "yes_bid": 0.06
+    },
+    {
+      "bid": 0.95,
+      "close": "2026-12-02T21:00:00Z",
+      "event": "KXINXU-26DEC02H1600",
+      "id": "KXINXU-26DEC02H1600-T7449.9999",
+      "logged": "2026-12-02T17:31:23.020169+00:00",
+      "name": "S&P 500 above/below",
+      "price": 0.97,
+      "series": "KXINXU",
+      "side": "no",
+      "size": 451.0,
+      "status": "open",
+      "title": "NO \u00b7 7,450 or above",
+      "yes_bid": 0.03
+    },
+    {
+      "bid": 0.94,
+      "close": "2026-12-02T21:00:00Z",
+      "event": "KXINXU-26DEC02H1600",
+      "id": "KXINXU-26DEC02H1600-T7444.9999",
+      "logged": "2026-12-02T17:31:23.020169+00:00",
+      "name": "S&P 500 above/below",
+      "price": 0.95,
+      "series": "KXINXU",
+      "side": "no",
+      "size": 400.0,
+      "status": "open",
+      "title": "NO \u00b7 7,445 or above",
+      "yes_bid": 0.05
+    },
+    {
+      "bid": 0.91,
+      "close": "2026-12-02T21:00:00Z",
+      "event": "KXINXU-26DEC02H1600",
+      "id": "KXINXU-26DEC02H1600-T7439.9999",
+      "logged": "2026-12-02T17:31:23.020169+00:00",
+      "name": "S&P 500 above/below",
+      "price": 0.92,
+      "series": "KXINXU",
+      "side": "no",
+      "size": 431.0,
+      "status": "open",
+      "title": "NO \u00b7 7,440 or above",
+      "yes_bid": 0.08
     }
   ],
   "error": null,
   "key": "finance_spx_nc_no",
-  "last_run": "2026-12-02T17:01:26.569597+00:00",
-  "last_success": "2026-12-02T17:01:26.569597+00:00",
+  "last_run": "2026-12-02T17:31:23.020169+00:00",
+  "last_success": "2026-12-02T17:31:23.020169+00:00",
   "observation": {
-    "at": "2026-12-02T17:01:26.569597+00:00",
-    "eligible": 0,
+    "at": "2026-12-02T17:31:23.020169+00:00",
+    "eligible": 3,
     "listed": 280,
     "reasons": {
       "Not the 16:00 ET event": 210,
-      "Outside entry window": 70
+      "Price or spread gate": 67
     }
   },
   "picks": [
@@ -2426,6 +2471,21 @@
       "status": "won",
       "title": "NO \u00b7 7,440 or above",
       "yes_bid": 0.04
+    },
+    {
+      "bid": 0.91,
+      "close": "2026-12-02T21:00:00Z",
+      "event": "KXINXU-26DEC02H1600",
+      "id": "KXINXU-26DEC02H1600-T7439.9999",
+      "logged": "2026-12-02T17:31:23.020169+00:00",
+      "name": "S&P 500 above/below",
+      "price": 0.92,
+      "series": "KXINXU",
+      "side": "no",
+      "size": 431.0,
+      "status": "open",
+      "title": "NO \u00b7 7,440 or above",
+      "yes_bid": 0.08
     }
   ],
   "registered": "2026-10-20",
