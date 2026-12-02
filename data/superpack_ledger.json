@@ -1938,6 +1938,11 @@
    "at": "2026-11-26T20:04:25.184626+00:00",
    "pool": "entered"
   },
+  "[\"sandbox\", \"liga_u15_dog_24h\", [\"liga_u15_dog_24h:KXLALIGATOTAL-26DEC02RSORMA-2\", \"b\"]]": {
+   "at": "2026-12-02T17:53:21.895079+00:00",
+   "mirror": "entered",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"liga_u15_dog_24h\", [\"liga_u15_dog_24h:KXLALIGATOTAL-26NOV21RMARCC-2\", \"b\"]]": {
    "at": "2026-11-20T20:04:49.025284+00:00",
    "entries": "entered",
@@ -8749,7 +8754,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-02T17:44:31.712514+00:00",
+ "last_run": "2026-12-02T17:53:21.895079+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -12097,6 +12102,94 @@
    "side": "b",
    "snapshot": {
     "as_of": "2026-12-02T15:34:15+00:00",
+    "names": [
+     {
+      "bets": 9,
+      "name": "Feyenoord Rotterdam",
+      "profit": -7.0676,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "PSV Eindhoven",
+      "profit": -6.6111,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Real Betis",
+      "profit": -6.0335,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Espanyol",
+      "profit": -4.7816,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Rayo Vallecano",
+      "profit": -4.6491,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Club Brugge",
+      "profit": -4.6406,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 12,
+      "name": "Brighton & Hove Albion",
+      "profit": -3.5346,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Leeds United",
+      "profit": -3.4166,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 12,
+      "name": "Liverpool",
+      "profit": -3.3961,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 12,
+      "name": "Real Madrid",
+      "profit": -3.2589,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXLALIGATOTAL-26DEC02RSORMA-2",
+   "entered_at": "2026-12-02T17:53:21.895079+00:00",
+   "entities": [
+    "Real Sociedad",
+    "Real Madrid"
+   ],
+   "id": "superpack:[\"sandbox\", \"liga_u15_dog_24h\", [\"liga_u15_dog_24h:KXLALIGATOTAL-26DEC02RSORMA-2\", \"b\"]]",
+   "lane": "liga_u15_dog_24h",
+   "logged": "2026-12-02T17:51:34+00:00",
+   "matched": [
+    "Real Madrid"
+   ],
+   "pid": "[\"sandbox\", \"liga_u15_dog_24h\", [\"liga_u15_dog_24h:KXLALIGATOTAL-26DEC02RSORMA-2\", \"b\"]]",
+   "price": 0.1,
+   "profit": null,
+   "scope": "soccer_o15",
+   "settled": null,
+   "side": "b",
+   "snapshot": {
+    "as_of": "2026-12-02T17:51:34+00:00",
     "names": [
      {
       "bets": 9,
@@ -25736,6 +25829,31 @@
    "snapshot": null,
    "sport": "Finance",
    "src": "finance_nc",
+   "status": "open"
+  },
+  {
+   "contract": "KXLALIGATOTAL-26DEC02RSORMA-2",
+   "entered_at": "2026-12-02T17:53:21.895079+00:00",
+   "entities": [
+    "Real Sociedad",
+    "Real Madrid"
+   ],
+   "id": "superpack:[\"sandbox\", \"liga_u15_dog_24h\", [\"liga_u15_dog_24h:KXLALIGATOTAL-26DEC02RSORMA-2\", \"b\"]]",
+   "lane": "liga_u15_dog_24h",
+   "logged": "2026-12-02T17:51:34+00:00",
+   "matched": [
+    "Real Madrid",
+    "Real Sociedad"
+   ],
+   "pid": "[\"sandbox\", \"liga_u15_dog_24h\", [\"liga_u15_dog_24h:KXLALIGATOTAL-26DEC02RSORMA-2\", \"b\"]]",
+   "price": 0.1,
+   "profit": null,
+   "scope": "soccer_o15",
+   "settled": null,
+   "side": "b",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
    "status": "open"
   }
  ],
