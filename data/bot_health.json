@@ -2,12 +2,12 @@
  "balances": {
   "kalshi": "OK",
   "polymarket": "unknown",
-  "read_at": "2026-12-01T00:05",
+  "read_at": "2026-12-02T00:08",
   "rule": "LOW under the threshold set on the server"
  },
  "engine": {
-  "beat_age_s": 320,
-  "cycle": 54,
+  "beat_age_s": 280,
+  "cycle": 60,
   "last_error": null,
   "mode": "LIVE",
   "service_active": true,
@@ -22,15 +22,15 @@
  "feeds": {
   "production": {
    "actionable": 0,
-   "age_min": 17,
-   "leads": 19,
+   "age_min": 9,
+   "leads": 22,
    "problems": 0,
    "status": "HTTP 200"
   },
   "production_challenger": {
-   "actionable": 1,
-   "age_min": 7,
-   "leads": 35,
+   "actionable": 0,
+   "age_min": 6,
+   "leads": 34,
    "problems": 0,
    "status": "HTTP 200"
   },
@@ -43,7 +43,7 @@
   },
   "production_gas_week": {
    "actionable": 0,
-   "age_min": 7,
+   "age_min": 6,
    "leads": 0,
    "problems": 0,
    "status": "HTTP 200"
@@ -85,10 +85,10 @@
   "kalshi": 3
  },
  "pnl_sign": {
-  "today": "down",
-  "yesterday": "down"
+  "today": "flat",
+  "yesterday": "up"
  },
- "published_at": "2026-12-01T23:23:02+00:00",
+ "published_at": "2026-12-02T00:23:02+00:00",
  "schema": 1,
  "security": {
   "checked_age_min": null,
@@ -98,7 +98,7 @@
   "status": "unknown"
  },
  "server": {
-  "backup_age_h": 16.9,
+  "backup_age_h": 17.9,
   "disk_pct": 37,
   "jobs": {
    "bot-backup": {
@@ -114,6 +114,6 @@
     "timer": "active"
    }
   },
-  "mem_free_mb": 533
+  "mem_free_mb": 531
  }
 }
