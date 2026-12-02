@@ -166,7 +166,7 @@
    "time": "after-hours"
   }
  ],
- "calendar_at": "2026-12-02T20:00:47Z",
+ "calendar_at": "2026-12-02T21:00:40Z",
  "kpi_reads": [
   {
    "at": "2026-11-07T03:49:31Z",
@@ -8329,9 +8329,19 @@
     "width": 737179.487179488
    },
    "sym": "COST"
+  },
+  {
+   "at": "2026-12-02T21:01:31Z",
+   "event": "KXCOST-26DECCARDS",
+   "read": {
+    "median": 151400000.0,
+    "rungs": 10,
+    "width": 737179.487179488
+   },
+   "sym": "COST"
   }
  ],
- "last_run": "2026-12-02T20:02:38Z",
+ "last_run": "2026-12-02T21:01:36Z",
  "predictions": [
   {
    "call": {
@@ -9008,6 +9018,9 @@
    "sym": "HD"
   },
   {
+   "call": {
+    "status": "pending"
+   },
    "entry_due": "2026-12-02T21:00:00Z",
    "exit_due": "2026-12-09T21:00:00Z",
    "family": "runup",
@@ -9019,9 +9032,13 @@
    "report": "2026-12-09",
    "report_time": "after-hours",
    "side": 1,
+   "status": "pending",
    "sym": "ADBE"
   },
   {
+   "call": {
+    "status": "pending"
+   },
    "entry_due": "2026-12-02T21:00:00Z",
    "exit_due": "2026-12-09T21:00:00Z",
    "family": "runup",
@@ -9033,6 +9050,7 @@
    "report": "2026-12-09",
    "report_time": "after-hours",
    "side": 1,
+   "status": "pending",
    "sym": "AVGO"
   },
   {
