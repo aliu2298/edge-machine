@@ -166,7 +166,7 @@
    "time": "after-hours"
   }
  ],
- "calendar_at": "2026-12-02T19:12:57Z",
+ "calendar_at": "2026-12-02T20:00:47Z",
  "kpi_reads": [
   {
    "at": "2026-11-07T03:49:31Z",
@@ -8319,9 +8319,19 @@
     "width": 737179.487179488
    },
    "sym": "COST"
+  },
+  {
+   "at": "2026-12-02T20:01:45Z",
+   "event": "KXCOST-26DECCARDS",
+   "read": {
+    "median": 151400000.0,
+    "rungs": 10,
+    "width": 737179.487179488
+   },
+   "sym": "COST"
   }
  ],
- "last_run": "2026-12-02T19:13:52Z",
+ "last_run": "2026-12-02T20:02:38Z",
  "predictions": [
   {
    "call": {
@@ -9705,6 +9715,34 @@
    "side": 1,
    "status": "no_fill",
    "sym": "UNH"
+  },
+  {
+   "family": "post_drift",
+   "id": "post_drift:CRWD:2026-12-01",
+   "logged_at": "2026-12-02T20:01:45Z",
+   "perp": "KXCRWDPERP",
+   "random_side": -1,
+   "reaction": 0.01723,
+   "reason": "Reaction since the last close before the report: +1.7%.",
+   "report": "2026-12-01",
+   "report_time": "after-hours",
+   "side": 0,
+   "status": "no_call",
+   "sym": "CRWD"
+  },
+  {
+   "family": "post_drift",
+   "id": "post_drift:MRVL:2026-12-01",
+   "logged_at": "2026-12-02T20:01:45Z",
+   "perp": "KXMRVLPERP",
+   "random_side": -1,
+   "reaction": 0.00161,
+   "reason": "Reaction since the last close before the report: +0.2%.",
+   "report": "2026-12-01",
+   "report_time": "after-hours",
+   "side": 0,
+   "status": "no_call",
+   "sym": "MRVL"
   }
  ],
  "registered": "2026-11-07",
@@ -9725,6 +9763,7 @@
   "2026-11-25",
   "2026-11-27",
   "2026-11-30",
-  "2026-12-01"
+  "2026-12-01",
+  "2026-12-02"
  ]
 }
