@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-02",
  "error": null,
- "last_run": "2026-12-02T23:00:36.909624+00:00",
+ "last_run": "2026-12-02T23:15:38.855500+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -1917,6 +1917,25 @@
    },
    "spread": 8.5,
    "usable": 110
+  },
+  "401910078": {
+   "at": "2026-12-02T23:15:38.855500+00:00",
+   "batch": 1,
+   "entered": {
+    "spotter_fade": 4,
+    "spotter_hold": 0,
+    "spotter_spike": 0
+   },
+   "game": "CHA @ BOS",
+   "night": "2026-12-02",
+   "out": 61,
+   "skipped": {
+    "no quote": 2,
+    "outside 5-60c": 88,
+    "wide": 1
+   },
+   "spread": -12.5,
+   "usable": 159
   }
  },
  "nights": {
@@ -3334,7 +3353,7 @@
   },
   "2026-12-02": {
    "spotter_fade": {
-    "n": 2,
+    "n": 6,
     "players": [
      [
       "3064290",
@@ -3343,6 +3362,22 @@
      [
       "3112335",
       "pra"
+     ],
+     [
+      "4066354",
+      "pra"
+     ],
+     [
+      "5175647",
+      "pts"
+     ],
+     [
+      "4066354",
+      "ast"
+     ],
+     [
+      "5175647",
+      "m3"
      ]
     ]
    },
@@ -6438,6 +6473,106 @@
      "unit": "points+rebounds+assists",
      "why": "minutes up on last season",
      "yes_ask": 0.54
+    },
+    {
+     "bid": 0.53,
+     "edge": 0.0877,
+     "entered": "2026-12-02T23:15:38.855500+00:00",
+     "game": "CHA @ BOS",
+     "game_id": "401910078",
+     "id": "spotter_fade:KXNBAPRA-26DEC02CHABOS-BOSPPRITCHARD11-20",
+     "lead_min": 74.4,
+     "night": "2026-12-02",
+     "p": 0.5477,
+     "pid": "4066354",
+     "player": "Payton Pritchard",
+     "price": 0.47,
+     "rule": "spotter_fade",
+     "rung": 20,
+     "side": "no",
+     "start": "2026-12-03T00:30:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "BOS",
+     "ticker": "KXNBAPRA-26DEC02CHABOS-BOSPPRITCHARD11-20",
+     "unit": "points+rebounds+assists",
+     "why": "came off the bench last game",
+     "yes_ask": 0.54
+    },
+    {
+     "bid": 0.49,
+     "edge": 0.0832,
+     "entered": "2026-12-02T23:15:38.855500+00:00",
+     "game": "CHA @ BOS",
+     "game_id": "401910078",
+     "id": "spotter_fade:KXNBAPTS-26DEC02CHABOS-BOSHGONZALEZ28-5",
+     "lead_min": 74.4,
+     "night": "2026-12-02",
+     "p": 0.5832,
+     "pid": "5175647",
+     "player": "Hugo Gonz\u00e1lez",
+     "price": 0.51,
+     "rule": "spotter_fade",
+     "rung": 5,
+     "side": "no",
+     "start": "2026-12-03T00:30:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "BOS",
+     "ticker": "KXNBAPTS-26DEC02CHABOS-BOSHGONZALEZ28-5",
+     "unit": "points",
+     "why": "came off the bench last game",
+     "yes_ask": 0.5
+    },
+    {
+     "bid": 0.55,
+     "edge": 0.0818,
+     "entered": "2026-12-02T23:15:38.855500+00:00",
+     "game": "CHA @ BOS",
+     "game_id": "401910078",
+     "id": "spotter_fade:KXNBAAST-26DEC02CHABOS-BOSPPRITCHARD11-4",
+     "lead_min": 74.4,
+     "night": "2026-12-02",
+     "p": 0.5218,
+     "pid": "4066354",
+     "player": "Payton Pritchard",
+     "price": 0.45,
+     "rule": "spotter_fade",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-03T00:30:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "BOS",
+     "ticker": "KXNBAAST-26DEC02CHABOS-BOSPPRITCHARD11-4",
+     "unit": "assists",
+     "why": "came off the bench last game",
+     "yes_ask": 0.56
+    },
+    {
+     "bid": 0.51,
+     "edge": 0.0816,
+     "entered": "2026-12-02T23:15:38.855500+00:00",
+     "game": "CHA @ BOS",
+     "game_id": "401910078",
+     "id": "spotter_fade:KXNBA3PT-26DEC02CHABOS-BOSHGONZALEZ28-1",
+     "lead_min": 74.4,
+     "night": "2026-12-02",
+     "p": 0.5516,
+     "pid": "5175647",
+     "player": "Hugo Gonz\u00e1lez",
+     "price": 0.49,
+     "rule": "spotter_fade",
+     "rung": 1,
+     "side": "no",
+     "start": "2026-12-03T00:30:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "BOS",
+     "ticker": "KXNBA3PT-26DEC02CHABOS-BOSHGONZALEZ28-1",
+     "unit": "threes",
+     "why": "came off the bench last game",
+     "yes_ask": 0.53
     }
    ]
   },
@@ -9511,6 +9646,106 @@
      "unit": "points+rebounds+assists",
      "why": "drawn at random from this game's rungs at about the pick's price, NO side",
      "yes_ask": 0.5
+    },
+    {
+     "bid": 0.55,
+     "entered": "2026-12-02T23:15:38.855500+00:00",
+     "game": "CHA @ BOS",
+     "game_id": "401910078",
+     "id": "spotter_fade_blind:KXNBAREB-26DEC02CHABOS-CHACANDERSON5-2",
+     "lead_min": 74.4,
+     "matches": "spotter_fade:KXNBAPRA-26DEC02CHABOS-BOSPPRITCHARD11-20",
+     "night": "2026-12-02",
+     "p": null,
+     "pid": "5060701",
+     "player": "Christian Anderson Jr.",
+     "price": 0.45,
+     "rule": "spotter_fade_blind",
+     "rung": 2,
+     "side": "no",
+     "start": "2026-12-03T00:30:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "CHA",
+     "ticker": "KXNBAREB-26DEC02CHABOS-CHACANDERSON5-2",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.56
+    },
+    {
+     "bid": 0.5,
+     "entered": "2026-12-02T23:15:38.855500+00:00",
+     "game": "CHA @ BOS",
+     "game_id": "401910078",
+     "id": "spotter_fade_blind:KXNBA3PT-26DEC02CHABOS-CHABMILLER24-3",
+     "lead_min": 74.4,
+     "matches": "spotter_fade:KXNBAPTS-26DEC02CHABOS-BOSHGONZALEZ28-5",
+     "night": "2026-12-02",
+     "p": null,
+     "pid": "4433287",
+     "player": "Brandon Miller",
+     "price": 0.5,
+     "rule": "spotter_fade_blind",
+     "rung": 3,
+     "side": "no",
+     "start": "2026-12-03T00:30:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "CHA",
+     "ticker": "KXNBA3PT-26DEC02CHABOS-CHABMILLER24-3",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.51
+    },
+    {
+     "bid": 0.58,
+     "entered": "2026-12-02T23:15:38.855500+00:00",
+     "game": "CHA @ BOS",
+     "game_id": "401910078",
+     "id": "spotter_fade_blind:KXNBAPRA-26DEC02CHABOS-CHAGALLEN8-15",
+     "lead_min": 74.4,
+     "matches": "spotter_fade:KXNBAAST-26DEC02CHABOS-BOSPPRITCHARD11-4",
+     "night": "2026-12-02",
+     "p": null,
+     "pid": "3135045",
+     "player": "Grayson Allen",
+     "price": 0.42,
+     "rule": "spotter_fade_blind",
+     "rung": 15,
+     "side": "no",
+     "start": "2026-12-03T00:30:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "CHA",
+     "ticker": "KXNBAPRA-26DEC02CHABOS-CHAGALLEN8-15",
+     "unit": "points+rebounds+assists",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.59
+    },
+    {
+     "bid": 0.53,
+     "entered": "2026-12-02T23:15:38.855500+00:00",
+     "game": "CHA @ BOS",
+     "game_id": "401910078",
+     "id": "spotter_fade_blind:KXNBAPRA-26DEC02CHABOS-BOSPGEORGE13-25",
+     "lead_min": 74.4,
+     "matches": "spotter_fade:KXNBA3PT-26DEC02CHABOS-BOSHGONZALEZ28-1",
+     "night": "2026-12-02",
+     "p": null,
+     "pid": "4251",
+     "player": "Paul George",
+     "price": 0.47,
+     "rule": "spotter_fade_blind",
+     "rung": 25,
+     "side": "no",
+     "start": "2026-12-03T00:30:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "BOS",
+     "ticker": "KXNBAPRA-26DEC02CHABOS-BOSPGEORGE13-25",
+     "unit": "points+rebounds+assists",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.55
     }
    ]
   },
@@ -23262,12 +23497,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-01T01:00:38.090598+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-01T01:30:35.493120+00:00",
    "box": 0,
    "due": 0,
@@ -23566,6 +23795,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-02T23:15:38.855500+00:00",
+   "box": 0,
+   "due": 1,
+   "new": 8
   }
  ],
  "schedule": [
