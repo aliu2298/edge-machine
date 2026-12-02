@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-02T17:02:01.043771+00:00",
+ "last_run": "2026-12-02T18:01:57.356695+00:00",
  "registered": "2026-11-21",
  "rules": {
   "PB": {
@@ -205,17 +205,45 @@
      "ticker": "KXEPLSCORE-26NOV29FULBOU-FUL0BOU1",
      "title": "Final score AFC Bournemouth wins 1-0?",
      "why": "A6 pick it \u00b7 BOU 0.39 v FUL 0.34 \u00b7 fav 1-0 YES 0.09"
+    },
+    {
+     "ask": 0.13,
+     "ask_0_0": 0.05,
+     "ask_dog_1_0": 0.03,
+     "bid": 0.11,
+     "dog": "SUN",
+     "dog_price": 0.085,
+     "event": "KXEPLTOTAL-26DEC02LFCSUN",
+     "fav": "LFC",
+     "fav_price": 0.755,
+     "id": "fav_one_nil:KXEPLTOTAL-26DEC02LFCSUN",
+     "labels": {
+      "away": "O-D-",
+      "home": "O+D-"
+     },
+     "league": "Premier League",
+     "logged": "2026-12-02T18:01:57.356695+00:00",
+     "match": "Liverpool v Sunderland",
+     "price": 0.13,
+     "rule": "PB",
+     "shadow": {
+      "sold": false,
+      "target": 0.26
+     },
+     "side": "yes",
+     "sources": [
+      "A6"
+     ],
+     "start": "2026-12-02T19:30Z",
+     "status": "open",
+     "ticker": "KXEPLSCORE-26DEC02LFCSUN-LFC1SUN0",
+     "title": "Final score Liverpool FC wins 1-0?",
+     "why": "A6 pick it \u00b7 LFC 0.76 v SUN 0.09 \u00b7 fav 1-0 YES 0.13"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-11-29T13:02:02.011262+00:00",
-   "due": 4,
-   "new": 0,
-   "selected": 1
-  },
   {
    "at": "2026-11-29T13:16:40.559121+00:00",
    "due": 4,
@@ -515,6 +543,12 @@
    "due": 0,
    "new": 0,
    "selected": 0
+  },
+  {
+   "at": "2026-12-02T18:01:57.356695+00:00",
+   "due": 4,
+   "new": 1,
+   "selected": 1
   }
  ],
  "version": "fav_one_nil-v1"
