@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-02T18:32:33.230976+00:00",
+ "last_run": "2026-12-02T19:06:44.452779+00:00",
  "rules": {
   "T1": {
    "picks": [
@@ -2085,6 +2085,114 @@
      "ticker": "KXSERIEATEAMTOTAL-26NOV29COMJUV-JUV2",
      "title": "Will Juventus score over 1.5 goals?",
      "why": "Juventus O+D- v Como O+D- \u00b7 2+ YES 0.30"
+    },
+    {
+     "ask": 0.5,
+     "bid": 0.49,
+     "event": "KXEPLTEAMTOTAL-26DEC02BOUBRI",
+     "group": "A",
+     "id": "T1:KXEPLTEAMTOTAL-26DEC02BOUBRI:home",
+     "labels": {
+      "opp": "O+D-",
+      "own": "O+D-"
+     },
+     "league": "Premier League",
+     "line": 1.5,
+     "logged": "2026-12-02T19:06:44.452779+00:00",
+     "match": "AFC Bournemouth v Brighton & Hove Albion",
+     "opponent": "Brighton & Hove Albion",
+     "price": 0.5,
+     "rule": "T1",
+     "side": "yes",
+     "start": "2026-12-02T20:15Z",
+     "status": "open",
+     "sub": "Bournemouth over 1.5 goals",
+     "team": "AFC Bournemouth",
+     "team_side": "home",
+     "ticker": "KXEPLTEAMTOTAL-26DEC02BOUBRI-BOU2",
+     "title": "Will Bournemouth score over 1.5 goals?",
+     "why": "AFC Bournemouth O+D- v Brighton & Hove Albion O+D- \u00b7 2+ YES 0.50"
+    },
+    {
+     "ask": 0.36,
+     "bid": 0.35,
+     "event": "KXEPLTEAMTOTAL-26DEC02BOUBRI",
+     "group": "A",
+     "id": "T1:KXEPLTEAMTOTAL-26DEC02BOUBRI:away",
+     "labels": {
+      "opp": "O+D-",
+      "own": "O+D-"
+     },
+     "league": "Premier League",
+     "line": 1.5,
+     "logged": "2026-12-02T19:06:44.452779+00:00",
+     "match": "AFC Bournemouth v Brighton & Hove Albion",
+     "opponent": "AFC Bournemouth",
+     "price": 0.36,
+     "rule": "T1",
+     "side": "yes",
+     "start": "2026-12-02T20:15Z",
+     "status": "open",
+     "sub": "Brighton over 1.5 goals",
+     "team": "Brighton & Hove Albion",
+     "team_side": "away",
+     "ticker": "KXEPLTEAMTOTAL-26DEC02BOUBRI-BRI2",
+     "title": "Will Brighton score over 1.5 goals?",
+     "why": "Brighton & Hove Albion O+D- v AFC Bournemouth O+D- \u00b7 2+ YES 0.36"
+    },
+    {
+     "ask": 0.35,
+     "bid": 0.33,
+     "event": "KXEPLTEAMTOTAL-26DEC02BREARS",
+     "group": "A",
+     "id": "T1:KXEPLTEAMTOTAL-26DEC02BREARS:home",
+     "labels": {
+      "opp": "O+D-",
+      "own": "O+D-"
+     },
+     "league": "Premier League",
+     "line": 1.5,
+     "logged": "2026-12-02T19:06:44.452779+00:00",
+     "match": "Brentford v Arsenal",
+     "opponent": "Arsenal",
+     "price": 0.35,
+     "rule": "T1",
+     "side": "yes",
+     "start": "2026-12-02T20:15Z",
+     "status": "open",
+     "sub": "Brentford over 1.5 goals",
+     "team": "Brentford",
+     "team_side": "home",
+     "ticker": "KXEPLTEAMTOTAL-26DEC02BREARS-BRE2",
+     "title": "Will Brentford score over 1.5 goals?",
+     "why": "Brentford O+D- v Arsenal O+D- \u00b7 2+ YES 0.35"
+    },
+    {
+     "ask": 0.5,
+     "bid": 0.48,
+     "event": "KXEPLTEAMTOTAL-26DEC02BREARS",
+     "group": "A",
+     "id": "T1:KXEPLTEAMTOTAL-26DEC02BREARS:away",
+     "labels": {
+      "opp": "O+D-",
+      "own": "O+D-"
+     },
+     "league": "Premier League",
+     "line": 1.5,
+     "logged": "2026-12-02T19:06:44.452779+00:00",
+     "match": "Brentford v Arsenal",
+     "opponent": "Brentford",
+     "price": 0.5,
+     "rule": "T1",
+     "side": "yes",
+     "start": "2026-12-02T20:15Z",
+     "status": "open",
+     "sub": "Arsenal over 1.5 goals",
+     "team": "Arsenal",
+     "team_side": "away",
+     "ticker": "KXEPLTEAMTOTAL-26DEC02BREARS-ARS2",
+     "title": "Will Arsenal score over 1.5 goals?",
+     "why": "Arsenal O+D- v Brentford O+D- \u00b7 2+ YES 0.50"
     }
    ]
   },
@@ -2419,6 +2527,60 @@
      "ticker": "KXSERIEATEAMTOTAL-26NOV29COMJUV-COM2",
      "title": "Will Como score over 1.5 goals?",
      "why": "Como O+D- v Juventus O+D- \u00b7 2+ YES 0.50"
+    },
+    {
+     "ask": 0.5,
+     "bid": 0.49,
+     "event": "KXEPLTEAMTOTAL-26DEC02BOUBRI",
+     "group": "A",
+     "id": "T1H:KXEPLTEAMTOTAL-26DEC02BOUBRI:home",
+     "labels": {
+      "opp": "O+D-",
+      "own": "O+D-"
+     },
+     "league": "Premier League",
+     "line": 1.5,
+     "logged": "2026-12-02T19:06:44.452779+00:00",
+     "match": "AFC Bournemouth v Brighton & Hove Albion",
+     "opponent": "Brighton & Hove Albion",
+     "price": 0.5,
+     "rule": "T1H",
+     "side": "yes",
+     "start": "2026-12-02T20:15Z",
+     "status": "open",
+     "sub": "Bournemouth over 1.5 goals",
+     "team": "AFC Bournemouth",
+     "team_side": "home",
+     "ticker": "KXEPLTEAMTOTAL-26DEC02BOUBRI-BOU2",
+     "title": "Will Bournemouth score over 1.5 goals?",
+     "why": "AFC Bournemouth O+D- v Brighton & Hove Albion O+D- \u00b7 2+ YES 0.50"
+    },
+    {
+     "ask": 0.35,
+     "bid": 0.33,
+     "event": "KXEPLTEAMTOTAL-26DEC02BREARS",
+     "group": "A",
+     "id": "T1H:KXEPLTEAMTOTAL-26DEC02BREARS:home",
+     "labels": {
+      "opp": "O+D-",
+      "own": "O+D-"
+     },
+     "league": "Premier League",
+     "line": 1.5,
+     "logged": "2026-12-02T19:06:44.452779+00:00",
+     "match": "Brentford v Arsenal",
+     "opponent": "Arsenal",
+     "price": 0.35,
+     "rule": "T1H",
+     "side": "yes",
+     "start": "2026-12-02T20:15Z",
+     "status": "open",
+     "sub": "Brentford over 1.5 goals",
+     "team": "Brentford",
+     "team_side": "home",
+     "ticker": "KXEPLTEAMTOTAL-26DEC02BREARS-BRE2",
+     "title": "Will Brentford score over 1.5 goals?",
+     "why": "Brentford O+D- v Arsenal O+D- \u00b7 2+ YES 0.35"
     }
    ]
   },
@@ -2709,6 +2871,52 @@
      "ticker": "KXSERIEATOTAL-26NOV29COMJUV-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Como O+D- v Juventus O+D- \u00b7 over 3.5 YES 0.32"
+    },
+    {
+     "ask": 0.34,
+     "bid": 0.33,
+     "event": "KXEPLTOTAL-26DEC02BOUBRI",
+     "group": "A",
+     "id": "T1M:KXEPLTOTAL-26DEC02BOUBRI",
+     "labels": {
+      "away": "O+D-",
+      "home": "O+D-"
+     },
+     "league": "Premier League",
+     "line": 3.5,
+     "logged": "2026-12-02T19:06:44.452779+00:00",
+     "match": "AFC Bournemouth v Brighton & Hove Albion",
+     "price": 0.34,
+     "rule": "T1M",
+     "side": "yes",
+     "start": "2026-12-02T20:15Z",
+     "status": "open",
+     "ticker": "KXEPLTOTAL-26DEC02BOUBRI-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "AFC Bournemouth O+D- v Brighton & Hove Albion O+D- \u00b7 over 3.5 YES 0.34"
+    },
+    {
+     "ask": 0.32,
+     "bid": 0.31,
+     "event": "KXEPLTOTAL-26DEC02BREARS",
+     "group": "A",
+     "id": "T1M:KXEPLTOTAL-26DEC02BREARS",
+     "labels": {
+      "away": "O+D-",
+      "home": "O+D-"
+     },
+     "league": "Premier League",
+     "line": 3.5,
+     "logged": "2026-12-02T19:06:44.452779+00:00",
+     "match": "Brentford v Arsenal",
+     "price": 0.32,
+     "rule": "T1M",
+     "side": "yes",
+     "start": "2026-12-02T20:15Z",
+     "status": "open",
+     "ticker": "KXEPLTOTAL-26DEC02BREARS-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Brentford O+D- v Arsenal O+D- \u00b7 over 3.5 YES 0.32"
     }
    ]
   },
@@ -6632,14 +6840,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-29T01:31:57.466396+00:00",
-   "candidates": 0,
-   "due": 0,
-   "labelled": 0,
-   "matched": 0,
-   "new": 0
-  },
-  {
    "at": "2026-11-29T02:02:19.308486+00:00",
    "candidates": 1,
    "due": 1,
@@ -7038,6 +7238,14 @@
    "labelled": 4,
    "matched": 1,
    "new": 0
+  },
+  {
+   "at": "2026-12-02T19:06:44.452779+00:00",
+   "candidates": 3,
+   "due": 9,
+   "labelled": 9,
+   "matched": 3,
+   "new": 8
   }
  ],
  "version": "soccer-team-rules-v1"

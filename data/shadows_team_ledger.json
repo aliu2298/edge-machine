@@ -1,5 +1,28 @@
 {
  "btts": {
+  "T1:KXEPLTEAMTOTAL-26DEC02BOUBRI": {
+   "event": "KXEPLTEAMTOTAL-26DEC02BOUBRI",
+   "kind": "2h",
+   "lane": "T1",
+   "match": "AFC Bournemouth v Brighton & Hove Albion",
+   "quote": false,
+   "recorded": "2026-12-02T19:06:45.832488+00:00",
+   "start": "2026-12-02T20:15Z",
+   "status": "open"
+  },
+  "T1:KXEPLTEAMTOTAL-26DEC02BREARS": {
+   "bid": 0.28,
+   "event": "KXEPLTEAMTOTAL-26DEC02BREARS",
+   "kind": "2h",
+   "lane": "T1",
+   "match": "Brentford v Arsenal",
+   "price": 0.3,
+   "quote": true,
+   "recorded": "2026-12-02T19:06:45.832488+00:00",
+   "start": "2026-12-02T20:15Z",
+   "status": "open",
+   "ticker": "KXEPL2HBTTS-26DEC02BREARS-BTTS"
+  },
   "T1:KXLIGUE1TEAMTOTAL-26NOV21NICPSG": {
    "event": "KXLIGUE1TEAMTOTAL-26NOV21NICPSG",
    "kind": "2h",
@@ -102,6 +125,38 @@
  "error": null,
  "group": "team",
  "ht": {
+  "T1:KXEPLTEAMTOTAL-26DEC02BOUBRI:away": {
+   "lane": "T1",
+   "match": "AFC Bournemouth v Brighton & Hove Albion",
+   "pick": "T1:KXEPLTEAMTOTAL-26DEC02BOUBRI:away",
+   "price": 0.36,
+   "start": "2026-12-02T20:15Z",
+   "status": "pending"
+  },
+  "T1:KXEPLTEAMTOTAL-26DEC02BOUBRI:home": {
+   "lane": "T1",
+   "match": "AFC Bournemouth v Brighton & Hove Albion",
+   "pick": "T1:KXEPLTEAMTOTAL-26DEC02BOUBRI:home",
+   "price": 0.5,
+   "start": "2026-12-02T20:15Z",
+   "status": "pending"
+  },
+  "T1:KXEPLTEAMTOTAL-26DEC02BREARS:away": {
+   "lane": "T1",
+   "match": "Brentford v Arsenal",
+   "pick": "T1:KXEPLTEAMTOTAL-26DEC02BREARS:away",
+   "price": 0.5,
+   "start": "2026-12-02T20:15Z",
+   "status": "pending"
+  },
+  "T1:KXEPLTEAMTOTAL-26DEC02BREARS:home": {
+   "lane": "T1",
+   "match": "Brentford v Arsenal",
+   "pick": "T1:KXEPLTEAMTOTAL-26DEC02BREARS:home",
+   "price": 0.35,
+   "start": "2026-12-02T20:15Z",
+   "status": "pending"
+  },
   "T1:KXLIGUE1TEAMTOTAL-26NOV21NICPSG:away": {
    "action": "hold",
    "ht_ts": 1795280920,
@@ -327,14 +382,9 @@
    "status": "done"
   }
  },
- "last_run": "2026-12-02T18:32:33.578749+00:00",
+ "last_run": "2026-12-02T19:06:45.832488+00:00",
  "registered": "2026-11-21",
  "runs": [
-  {
-   "at": "2026-11-29T01:31:57.721959+00:00",
-   "btts": 7,
-   "ht": 14
-  },
   {
    "at": "2026-11-29T02:02:19.759111+00:00",
    "btts": 7,
@@ -584,6 +634,11 @@
    "at": "2026-12-02T18:32:33.578749+00:00",
    "btts": 8,
    "ht": 16
+  },
+  {
+   "at": "2026-12-02T19:06:45.832488+00:00",
+   "btts": 10,
+   "ht": 20
   }
  ],
  "version": "shadows-v1"
