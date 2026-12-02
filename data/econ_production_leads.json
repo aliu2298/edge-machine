@@ -1,5 +1,5 @@
 {
- "board_built_at": "2026-12-02T03:46:02+00:00",
+ "board_built_at": "2026-12-02T04:01:03+00:00",
  "collector_error": null,
  "collector_healthy": true,
  "corners_selections": {},
@@ -495,6 +495,43 @@
    "source": "finance_spx_nc_no",
    "sport": "finance_daily",
    "status": "hit"
+  },
+  "2026-12-02|KXAAAGASD-26DEC02-3.4950|Above 3.4950 at the close \u00b7 Near-certain \u00b7 last hour \u00b7 YES": {
+   "away": null,
+   "bet": {
+    "kind": "ladder",
+    "side": "yes"
+   },
+   "date": "2026-12-02",
+   "edge_at_log": null,
+   "first_seen": "2026-12-02",
+   "headline": "Above 3.4950 at the close",
+   "home": null,
+   "id": "2026-12-02|KXAAAGASD-26DEC02-3.4950|Above 3.4950 at the close \u00b7 Near-certain \u00b7 last hour \u00b7 YES",
+   "kickoff": "2026-12-02T04:59Z",
+   "lane": "production",
+   "last_seen": "2026-12-02",
+   "last_seen_at": "2026-12-02T04:01:03+00:00",
+   "league": "Econ Daily",
+   "match": "US gas price (AAA national average)",
+   "pair": "econ_nc_yes|econ_daily",
+   "price_at_log": 0.97,
+   "published_at": "2026-12-02T04:01:03+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 57,
+   "route": {
+    "claim": "Above 3.4950 at the close",
+    "event": "KXAAAGASD-26DEC02",
+    "market": "KXAAAGASD-26DEC02-3.4950",
+    "outcome": "Above 3.4950",
+    "outcome_side": "yes",
+    "price_at_log": 0.97,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "econ_nc_yes:KXAAAGASD-26DEC02-3.4950",
+   "source": "econ_nc_yes",
+   "sport": "econ_daily",
+   "status": "pending"
   }
  },
  "pairs": {
@@ -505,9 +542,9 @@
    "ready_at": "2026-10-20T05:00:00+00:00",
    "route": "moved by hand on 2026-10-20",
    "routing": {
-    "leads": 11,
+    "leads": 12,
     "problem": null,
-    "routed": 11,
+    "routed": 12,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -519,8 +556,8 @@
    "sandbox_roi_fee": 0.0441,
    "timing": {
     "late": [],
-    "timed": 0,
-    "under_target": 0
+    "timed": 1,
+    "under_target": 1
    }
   },
   "finance_spx_nc_no|finance_daily": {
@@ -553,5 +590,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-02T03:46:02+00:00"
+ "updated_at": "2026-12-02T04:01:03+00:00"
 }
