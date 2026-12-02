@@ -6184,6 +6184,51 @@
    "result": "no",
    "title": "Will over 1.5 goals be scored?",
    "version": "top5dip-v1"
+  },
+  {
+   "buys": {
+    "55": {
+     "counted": true,
+     "fill_at": 1796161070,
+     "fill_print": 0.44,
+     "fill_volume": 103509.47,
+     "held": true,
+     "limit": 0.44,
+     "payout": 1.0,
+     "sold": true,
+     "sold_at": 1796161272
+    },
+    "65": {
+     "counted": true,
+     "fill_at": 1796160795,
+     "fill_print": 0.52,
+     "fill_volume": 188422.45,
+     "held": true,
+     "limit": 0.52,
+     "payout": 1.0,
+     "sold": true,
+     "sold_at": 1796161272
+    }
+   },
+   "event": "KXEPLTOTAL-26DEC01COVIPS",
+   "id": "KXEPLTOTAL-26DEC01COVIPS-2",
+   "kickoff": 1796155200,
+   "league": "EPL",
+   "logged": "2026-12-02T05:03:20.482213+00:00",
+   "matchday": "2026-12-01",
+   "p": 0.8,
+   "p_at": 1796151660,
+   "p_bid": 0.79,
+   "p_check": {
+    "how": "print",
+    "last_trade": 0.8,
+    "printed": 5498.61,
+    "status": "verified"
+   },
+   "prints": 3464,
+   "result": "yes",
+   "title": "Will over 1.5 goals be scored?",
+   "version": "top5dip-v1"
   }
  ],
  "error": null,
@@ -20238,12 +20283,12 @@
   ]
  },
  "lane": "top5_goalless_dip",
- "last_run": "2026-12-01T07:21:38.623055+00:00",
+ "last_run": "2026-12-02T05:03:20.482213+00:00",
  "observations": {
-  "at": "2026-12-01T07:21:38.623055+00:00",
+  "at": "2026-12-02T05:03:20.482213+00:00",
   "errors": [],
-  "new": 2,
-  "skipped": 1,
+  "new": 1,
+  "skipped": 0,
   "waiting": 0
  },
  "seen": {},
@@ -20284,11 +20329,6 @@
   "KXUCLTOTAL-26NOV25SBHBAR": "pregame ask 0.96 outside 10-95c"
  },
  "upcoming": [
-  {
-   "event": "KXEPLTOTAL-26DEC01COVIPS",
-   "kickoff": 1796155200,
-   "title": "Coventry vs Ipswich Town: Total Goals"
-  },
   {
    "event": "KXLALIGATOTAL-26DEC02RSORMA",
    "kickoff": 1796234400,
@@ -20333,6 +20373,11 @@
    "event": "KXEPLTOTAL-26DEC02NEWMUN",
    "kickoff": 1796242500,
    "title": "Newcastle vs Manchester United: Total Goals"
+  },
+  {
+   "event": "KXLALIGATOTAL-26DEC02BARATM",
+   "kickoff": 1796243400,
+   "title": "Barcelona vs Atletico: Total Goals"
   }
  ],
  "version": "top5dip-v1"
