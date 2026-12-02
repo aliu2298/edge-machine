@@ -1,5 +1,21 @@
 {
  "bids": {
+  "corners_fav_no:KXEPLCORNERS-26DEC02LFCSUN-12": {
+   "bid": 0.65,
+   "checked": "2026-12-02T19:38:15.951894+00:00",
+   "fill_at": "2026-12-02T16:32:20+00:00",
+   "fill_px": 0.64,
+   "filled": true,
+   "prints": 7
+  },
+  "corners_fav_no:KXEPLCORNERS-26DEC02MCILEE-11": {
+   "bid": 0.58,
+   "checked": "2026-12-02T19:38:15.951894+00:00",
+   "fill_at": null,
+   "fill_px": null,
+   "filled": false,
+   "prints": 9
+  },
   "corners_fav_no:KXEPLCORNERS-26NOV21NEWARS-12": {
    "bid": 0.69,
    "checked": "2026-11-21T17:32:13.247577+00:00",
@@ -162,6 +178,6 @@
   }
  },
  "error": null,
- "last_run": "2026-12-02T19:28:14.554375+00:00",
+ "last_run": "2026-12-02T19:38:15.951894+00:00",
  "version": "corners-fav-no-v2"
 }
