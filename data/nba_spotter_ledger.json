@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-02",
  "error": null,
- "last_run": "2026-12-02T23:30:36.212231+00:00",
+ "last_run": "2026-12-02T23:45:31.414148+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -1936,6 +1936,119 @@
    },
    "spread": -12.5,
    "usable": 159
+  },
+  "401910079": {
+   "at": "2026-12-02T23:45:31.414148+00:00",
+   "batch": 6,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_hold": 0,
+    "spotter_spike": 0
+   },
+   "game": "ORL @ DAL",
+   "night": "2026-12-02",
+   "out": 61,
+   "skipped": {
+    "no quote": 25,
+    "outside 5-60c": 83,
+    "wide": 19
+   },
+   "spread": -1.5,
+   "usable": 173
+  },
+  "401910080": {
+   "at": "2026-12-02T23:45:31.414148+00:00",
+   "batch": 6,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_hold": 0,
+    "spotter_spike": 0
+   },
+   "game": "NY @ MIL",
+   "night": "2026-12-02",
+   "out": 61,
+   "skipped": {
+    "no quote": 3,
+    "outside 5-60c": 64
+   },
+   "spread": 7.5,
+   "usable": 126
+  },
+  "401910081": {
+   "at": "2026-12-02T23:45:31.414148+00:00",
+   "batch": 6,
+   "entered": {
+    "spotter_fade": 1,
+    "spotter_hold": 0,
+    "spotter_spike": 0
+   },
+   "game": "LAL @ NO",
+   "night": "2026-12-02",
+   "out": 61,
+   "skipped": {
+    "no quote": 13,
+    "outside 5-60c": 81,
+    "wide": 10
+   },
+   "spread": 8.5,
+   "usable": 156
+  },
+  "401910082": {
+   "at": "2026-12-02T23:45:31.414148+00:00",
+   "batch": 6,
+   "entered": {
+    "spotter_fade": 1,
+    "spotter_hold": 0,
+    "spotter_spike": 0
+   },
+   "game": "BKN @ OKC",
+   "night": "2026-12-02",
+   "out": 61,
+   "skipped": {
+    "no quote": 5,
+    "outside 5-60c": 91,
+    "wide": 2
+   },
+   "spread": -12.5,
+   "usable": 179
+  },
+  "401910085": {
+   "at": "2026-12-02T23:45:31.414148+00:00",
+   "batch": 6,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_hold": 0,
+    "spotter_spike": 0
+   },
+   "game": "IND @ ATL",
+   "night": "2026-12-02",
+   "out": 61,
+   "skipped": {
+    "no quote": 4,
+    "outside 5-60c": 87,
+    "wide": 4
+   },
+   "spread": -6.5,
+   "usable": 167
+  },
+  "401910088": {
+   "at": "2026-12-02T23:45:31.414148+00:00",
+   "batch": 6,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_hold": 0,
+    "spotter_spike": 0
+   },
+   "game": "TOR @ SA",
+   "night": "2026-12-02",
+   "out": 61,
+   "skipped": {
+    "no quote": 4,
+    "outside 5-60c": 56,
+    "wide": 10
+   },
+   "spread": -15.5,
+   "usable": 105
   }
  },
  "nights": {
@@ -3353,7 +3466,7 @@
   },
   "2026-12-02": {
    "spotter_fade": {
-    "n": 6,
+    "n": 8,
     "players": [
      [
       "3064290",
@@ -3378,6 +3491,14 @@
      [
       "5175647",
       "m3"
+     ],
+     [
+      "3907498",
+      "pra"
+     ],
+     [
+      "3133626",
+      "pra"
      ]
     ]
    },
@@ -6573,6 +6694,56 @@
      "unit": "threes",
      "why": "came off the bench last game",
      "yes_ask": 0.53
+    },
+    {
+     "bid": 0.47,
+     "edge": 0.1137,
+     "entered": "2026-12-02T23:45:31.414148+00:00",
+     "game": "LAL @ NO",
+     "game_id": "401910081",
+     "id": "spotter_fade:KXNBAPRA-26DEC02LALNOP-LALMTHYBULLE26-10",
+     "lead_min": 74.5,
+     "night": "2026-12-02",
+     "p": 0.5937,
+     "pid": "3907498",
+     "player": "Matisse Thybulle",
+     "price": 0.53,
+     "rule": "spotter_fade",
+     "rung": 10,
+     "side": "no",
+     "start": "2026-12-03T01:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "LAL",
+     "ticker": "KXNBAPRA-26DEC02LALNOP-LALMTHYBULLE26-10",
+     "unit": "points+rebounds+assists",
+     "why": "minutes up on last season",
+     "yes_ask": 0.52
+    },
+    {
+     "bid": 0.45,
+     "edge": 0.1135,
+     "entered": "2026-12-02T23:45:31.414148+00:00",
+     "game": "BKN @ OKC",
+     "game_id": "401910082",
+     "id": "spotter_fade:KXNBAPRA-26DEC02BKNOKC-OKCKWILLIAMSSF-15",
+     "lead_min": 74.5,
+     "night": "2026-12-02",
+     "p": 0.6535,
+     "pid": "3133626",
+     "player": "Kenrich Williams",
+     "price": 0.55,
+     "rule": "spotter_fade",
+     "rung": 15,
+     "side": "no",
+     "start": "2026-12-03T01:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "OKC",
+     "ticker": "KXNBAPRA-26DEC02BKNOKC-OKCKWILLIAMSSF-15",
+     "unit": "points+rebounds+assists",
+     "why": "minutes up on last season",
+     "yes_ask": 0.46
     }
    ]
   },
@@ -9746,6 +9917,56 @@
      "unit": "points+rebounds+assists",
      "why": "drawn at random from this game's rungs at about the pick's price, NO side",
      "yes_ask": 0.55
+    },
+    {
+     "bid": 0.47,
+     "entered": "2026-12-02T23:45:31.414148+00:00",
+     "game": "LAL @ NO",
+     "game_id": "401910081",
+     "id": "spotter_fade_blind:KXNBAPTS-26DEC02LALNOP-LALQGRIMES5-10",
+     "lead_min": 74.5,
+     "matches": "spotter_fade:KXNBAPRA-26DEC02LALNOP-LALMTHYBULLE26-10",
+     "night": "2026-12-02",
+     "p": null,
+     "pid": "4397014",
+     "player": "Quentin Grimes",
+     "price": 0.53,
+     "rule": "spotter_fade_blind",
+     "rung": 10,
+     "side": "no",
+     "start": "2026-12-03T01:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "LAL",
+     "ticker": "KXNBAPTS-26DEC02LALNOP-LALQGRIMES5-10",
+     "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.48
+    },
+    {
+     "bid": 0.47,
+     "entered": "2026-12-02T23:45:31.414148+00:00",
+     "game": "BKN @ OKC",
+     "game_id": "401910082",
+     "id": "spotter_fade_blind:KXNBAPTS-26DEC02BKNOKC-BKNMPORTER17-20",
+     "lead_min": 74.5,
+     "matches": "spotter_fade:KXNBAPRA-26DEC02BKNOKC-OKCKWILLIAMSSF-15",
+     "night": "2026-12-02",
+     "p": null,
+     "pid": "4278104",
+     "player": "Michael Porter Jr.",
+     "price": 0.53,
+     "rule": "spotter_fade_blind",
+     "rung": 20,
+     "side": "no",
+     "start": "2026-12-03T01:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "BKN",
+     "ticker": "KXNBAPTS-26DEC02BKNOKC-BKNMPORTER17-20",
+     "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.48
     }
    ]
   },
@@ -23497,12 +23718,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-01T01:45:31.128318+00:00",
-   "box": 0,
-   "due": 1,
-   "new": 0
-  },
-  {
    "at": "2026-12-01T02:00:33.627419+00:00",
    "box": 0,
    "due": 0,
@@ -23801,6 +24016,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-02T23:45:31.414148+00:00",
+   "box": 0,
+   "due": 6,
+   "new": 4
   }
  ],
  "schedule": [
