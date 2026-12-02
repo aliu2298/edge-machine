@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-02T00:32:03+00:00",
+ "last_run": "2026-12-02T00:45:41+00:00",
  "quotes": {
   "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01ALBILK-ILK": {
    "bet": true,
@@ -690,16 +690,16 @@
    "market_id": "KXATPCHALLENGERMATCH-26DEC01SAKHER",
    "opponent": "Pedro Sakamoto",
    "pick": "a",
-   "pnl": 0.0,
+   "pnl": 88.68,
    "price": 0.53,
    "price_a": 0.53,
    "price_b": null,
    "price_draw": null,
    "prob_a": null,
-   "result": null,
+   "result": "a",
    "rule": "won_here",
-   "settle_px": null,
-   "settled": null,
+   "settle_px": 1.0,
+   "settled": "2026-12-02T00:42:06.059327Z",
    "side_a": "Sergio Luis Hernandez Ramirez",
    "side_b": "Pedro Sakamoto",
    "source": "challenger_won_here",
@@ -707,7 +707,7 @@
    "stake": 100.0,
    "start": "2026-12-02T00:00:00+00:00",
    "start_source": "kalshi_challenger",
-   "status": "open",
+   "status": "won",
    "team": "Sergio Luis Hernandez Ramirez",
    "tickers": {
     "a": "KXATPCHALLENGERMATCH-26DEC01SAKHER-HER",
