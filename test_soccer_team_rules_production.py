@@ -89,7 +89,7 @@ state = {"last_run": (NOW - dt.timedelta(minutes=10)).isoformat(), "error": None
                           "Newcastle", "Premier League", 0.45)]}}}
 
 print("T5 and T7 since 2026-10-28; T1 (out 2026-10-28) replayed for the checks below")
-check("T7 is the one pair, listed 2026-10-28; T5 went back to the Sandbox 2026-11-02", (_NOW_PAIRS, _NOW_MOVED[0], TP.T5_PULLED[1]), (["T1H", "T1M", "T4", "T7"], "2026-10-28", "2026-11-02"))
+check("T7 is the one pair, listed 2026-10-28; T5 went back to the Sandbox 2026-11-02", (_NOW_PAIRS, _NOW_MOVED[0], TP.T5_PULLED[1]), (["T1M", "T4", "T7"], "2026-10-28", "2026-11-02"))
 print("only T1, on the existing team 2+ claim")
 qs = TP.quotes(state)
 check("T1, T5 and T7, their own leagues only", sorted(q["market_id"] for q in qs),

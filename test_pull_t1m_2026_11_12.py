@@ -15,9 +15,9 @@ def check(name, ok):
         fails.append(name)
 
 
-check("T1-M is not a Production pair; T1-H still is (T7 went back 2026-11-28)", sorted(TRP.PAIRS) == ["T1H"])
+check("T1-M is not a Production pair, and T1-H went back 2026-12-03 (T7 2026-11-28): none left", sorted(TRP.PAIRS) == [])
 check("no pair for st_t1m is published", not any(k.startswith("st_t1m|") for k in TRP.pairs()))
-check("the other T-family pairs are unchanged", {"st_t1h|soccer_team2"} <= set(TRP.pairs()) and "st_t7|soccer_team3" not in TRP.pairs())
+check("the other T-family pairs are out too", "st_t1h|soccer_team2" not in TRP.pairs() and "st_t7|soccer_team3" not in TRP.pairs())
 check("the pull is dated", TRP.T1M_PULLED == ("2026-11-08", "2026-11-12"))
 check("T1-M is still a logged paper rule", "T1M" in TR.SIBLINGS and "T1M" in TR.LANES)
 live, _gone, _q = L.team_rows({"rules": {"T1M": {"picks": []}, "T1H": {"picks": []}}})
@@ -25,7 +25,7 @@ rows = {r["name"]: r for r in live}
 d = rows["st_t1m"]["own"]["details"]
 check("the Soccer page row is Sandbox paper, not Production", rows["st_t1m"]["prod"] is False)
 check("its history says it was in Production 2026-11-08 to 2026-11-12", "Production 2026-11-08 to 2026-11-12, back in the Sandbox" in d)
-check("T1-H is still a Production row", rows["st_t1h"]["prod"] is True)
+check("T1-H is a Sandbox row since 2026-12-03", rows["st_t1h"]["prod"] is False)
 check("no guarded public phrase", sandbox_audit.COPY_RE.search(d) is None)
 print(f"\n{'ALL PASS' if not fails else str(len(fails)) + ' FAILED'}")
 raise SystemExit(1 if fails else 0)
