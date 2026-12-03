@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T18:07Z",
+ "generated": "2026-12-03T19:07Z",
  "lane_note": "own-state lanes: each entry as a trade after fees (the lane's own fill, the sells it logged, the unsold remainder at the market's settled result); a bet is flat when exited at cost (within +-2% before or after fees), won above +2% after fees, else lost. Entries with a tip before 2026-11-06 18:07Z are reconstructed from the exchange order list; later ones use the sell fills the follower logged",
  "lanes": {
   "arg_dip": [
@@ -7431,6 +7431,7 @@
    ],
    "refused": {
     "crypto_fav_band_below:KXBTCD-26DEC0117-T60749.99": "outside the price band",
+    "crypto_fav_band_below:KXBTCD-26DEC0317-T52499.99": "outside the price band",
     "crypto_fav_band_below:KXBTCD-26NOV2617-T60749.99": "outside the price band",
     "crypto_fav_band_below:KXETHD-26NOV3017-T1639.99": "outside the price band",
     "crypto_fav_band_below:KXHYPED-26DEC0117-T69.9999": "price above the cap",
@@ -8012,6 +8013,15 @@
      "side": "no",
      "st": "lost",
      "w": 9.85
+    },
+    {
+     "at": "2026-12-03",
+     "id": "sr_a6:KXEPLTOTAL-26DEC03TOTFUL-3",
+     "ko": "2026-12-03T20:00",
+     "r": null,
+     "side": "no",
+     "st": "open",
+     "w": 9.74
     }
    ],
    "refused": {}
