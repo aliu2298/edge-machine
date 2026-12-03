@@ -393,7 +393,7 @@ PAIR_OVERRIDES = {
     # ETH 28/30 at 69c, +31.9%, z +3.76; SOL 32/38 at 72c, +15.5%, z +1.92, on the window they
     # were found on. The feed learned the No of a ladder rung for them ({"kind": "ladder",
     # "side": "no"}). The below lane takes a shared No rung first; the coin lanes yield it.
-    "crypto_fav_band_below|crypto_fav": dict(moved_on="2026-10-20", production_at=None),
+    # (crypto_fav_band_below|crypto_fav: listed 2026-10-20, OUT 2026-12-03, as asked (Olu: live 29-7, -2.4% stake-weighted); see PAIR_REMOVALS. Open live positions settle on their own.)
     #   crypto_eth_fav_both|crypto_fav — OUT 2026-10-27, back to the Sandbox, as asked (Olu): crypto_eth_fav_both (2-3, -38.0%). Whole record kept
     #   (PAIR_REMOVALS); it keeps collecting in the Sandbox.
     #   crypto_sol_fav_both|crypto_fav — OUT 2026-10-27, back to the Sandbox, as asked (Olu): crypto_sol_fav_both (1-1, -32.8%). Whole record kept
@@ -591,6 +591,9 @@ PAIR_REMOVALS = {
     # 2026-11-28, as asked (Olu, typed in the Production Moves session): MLS fade the home side priced 0.40-0.45 back to the Sandbox on its whole record, paper and still collecting.
     # Its live fills stay on the Production page as history; the follower refuses the pair by name and its two open positions settle on their own.
     "mls_fade_home|soccer_p05": dict(removed_on="2026-11-28", keep_record=True),
+    # 2026-12-03, as asked (Olu, Daily Markets review: "move crypto back to sandbox"): the crypto favourite band, No 70-80, back to the Sandbox on its whole record (live 29-7, -2.4% stake-weighted), paper and still collecting.
+    # Its live fills stay on the Production page as history; the follower refuses the pair by name and its open positions settle on their own.
+    "crypto_fav_band_below|crypto_fav": dict(removed_on="2026-12-03", keep_record=True),
 }
 
 
