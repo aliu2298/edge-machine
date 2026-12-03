@@ -6,8 +6,8 @@
   "rule": "LOW under the threshold set on the server"
  },
  "engine": {
-  "beat_age_s": 26,
-  "cycle": 13,
+  "beat_age_s": 590,
+  "cycle": 18,
   "last_error": null,
   "mode": "LIVE",
   "service_active": true,
@@ -21,8 +21,8 @@
  },
  "feeds": {
   "production": {
-   "actionable": 4,
-   "age_min": 11,
+   "actionable": 1,
+   "age_min": 19,
    "leads": 24,
    "problems": 0,
    "status": "HTTP 200"
@@ -32,12 +32,12 @@
    "age_min": 20,
    "leads": 35,
    "problems": 0,
-   "status": "HTTP 304 (cached)"
+   "status": "HTTP 200"
   },
   "production_econ": {
    "actionable": 0,
-   "age_min": 37,
-   "leads": 14,
+   "age_min": 33,
+   "leads": 13,
    "problems": 0,
    "status": "HTTP 304 (cached)"
   },
@@ -50,14 +50,14 @@
   },
   "production_nba_qlines": {
    "actionable": 0,
-   "age_min": 37,
+   "age_min": 33,
    "leads": 2,
    "problems": 0,
    "status": "HTTP 304 (cached)"
   },
   "production_nba_value": {
    "actionable": 0,
-   "age_min": 37,
+   "age_min": 33,
    "leads": 0,
    "problems": 0,
    "status": "HTTP 304 (cached)"
@@ -65,13 +65,13 @@
   "production_soccer_rules": {
    "actionable": 0,
    "age_min": 21,
-   "leads": 6,
+   "leads": 7,
    "problems": 0,
    "status": "HTTP 304 (cached)"
   },
   "production_soccer_team_rules": {
    "actionable": 0,
-   "age_min": 37,
+   "age_min": 33,
    "leads": 0,
    "problems": 0,
    "status": "HTTP 304 (cached)"
@@ -85,10 +85,10 @@
   "kalshi": 3
  },
  "pnl_sign": {
-  "today": "down",
+  "today": "up",
   "yesterday": "down"
  },
- "published_at": "2026-12-03T21:23:02+00:00",
+ "published_at": "2026-12-03T22:23:02+00:00",
  "schema": 1,
  "security": {
   "checked_age_min": 3,
@@ -96,7 +96,7 @@
   "status": "green"
  },
  "server": {
-  "backup_age_h": 14.9,
+  "backup_age_h": 15.9,
   "disk_pct": 37,
   "jobs": {
    "bot-backup": {
@@ -104,7 +104,7 @@
     "timer": "active"
    },
    "edge-closes": {
-    "last": "not run yet",
+    "last": "ok",
     "timer": "active"
    },
    "edge-kick": {
@@ -112,6 +112,6 @@
     "timer": "active"
    }
   },
-  "mem_free_mb": 466
+  "mem_free_mb": 499
  }
 }
