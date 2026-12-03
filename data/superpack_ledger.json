@@ -2563,6 +2563,10 @@
    "mirror": "entered",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"A6\", [\"A6:KXEPLTOTAL-26DEC03TOTFUL\", \"no\"]]": {
+   "at": "2026-12-03T18:46:23.177881+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_rules_ledger.json\", \"A6\", [\"A6:KXEPLTOTAL-26NOV06EVECOV\", \"no\"]]": {
    "at": "2026-11-06T18:39:06.373180+00:00",
    "pool": "entered"
@@ -9094,7 +9098,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-03T18:37:37.983381+00:00",
+ "last_run": "2026-12-03T18:46:23.177881+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -26966,6 +26970,31 @@
    "snapshot": null,
    "sport": "Crypto",
    "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLTOTAL-26DEC03TOTFUL-3",
+   "entered_at": "2026-12-03T18:46:23.177881+00:00",
+   "entities": [
+    "Tottenham Hotspur",
+    "Fulham"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"A6\", [\"A6:KXEPLTOTAL-26DEC03TOTFUL\", \"no\"]]",
+   "lane": "A6",
+   "logged": "2026-12-03T18:32:05.065319+00:00",
+   "matched": [
+    "Fulham",
+    "Tottenham Hotspur"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"A6\", [\"A6:KXEPLTOTAL-26DEC03TOTFUL\", \"no\"]]",
+   "price": 0.51,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
    "status": "open"
   }
  ],
