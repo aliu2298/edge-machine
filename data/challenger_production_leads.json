@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-12-03T16:32:58+00:00",
+ "board_built_at": "2026-12-03T16:40:59+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -1169,6 +1169,41 @@
    "sport": "tennis",
    "status": "hit"
   },
+  "2026-12-02|Leo Raquillet|Yshai Oliel|Leo Raquillet to win \u00b7 Challenger underdog who has won here": {
+   "away": "Yshai Oliel",
+   "bet": {
+    "kind": "match_result",
+    "side": "home"
+   },
+   "date": "2026-12-02",
+   "edge_at_log": null,
+   "first_seen": "2026-12-02",
+   "headline": "Leo Raquillet to win",
+   "home": "Leo Raquillet",
+   "id": "2026-12-02|Leo Raquillet|Yshai Oliel|Leo Raquillet to win \u00b7 Challenger underdog who has won here",
+   "kickoff": "2026-12-02T11:00Z",
+   "lane": "production",
+   "league": "Tennis",
+   "match": "Leo Raquillet v Yshai Oliel",
+   "pair": "challenger_won_here|tennis",
+   "price_at_log": 0.67,
+   "published_at": "2026-12-03T16:40:59+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": null,
+   "route": {
+    "claim": "Leo Raquillet to win",
+    "event": "KXATPCHALLENGERMATCH-26DEC02RAQOLI",
+    "market": "KXATPCHALLENGERMATCH-26DEC02RAQOLI-RAQ",
+    "outcome": "Leo Raquillet",
+    "outcome_side": "yes",
+    "price_at_log": 0.67,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC02RAQOLI-RAQ",
+   "source": "challenger_won_here",
+   "sport": "tennis",
+   "status": "price"
+  },
   "2026-12-02|Sergio Luis Hernandez Ramirez|Pedro Sakamoto|Sergio Luis Hernandez Ramirez to win \u00b7 Challenger underdog who has won here": {
    "away": "Pedro Sakamoto",
    "bet": {
@@ -1213,9 +1248,9 @@
    "ready_at": "2026-11-21T00:00:00+00:00",
    "route": "moved by hand on 2026-11-20",
    "routing": {
-    "leads": 34,
+    "leads": 35,
     "problem": null,
-    "routed": 34,
+    "routed": 35,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -1223,8 +1258,8 @@
    },
    "sandbox_clv": null,
    "sandbox_n": 81,
-   "sandbox_roi": -0.3933,
-   "sandbox_roi_fee": -0.4092,
+   "sandbox_roi": -0.3886,
+   "sandbox_roi_fee": -0.4045,
    "timing": {
     "late": [],
     "timed": 29,
@@ -1246,5 +1281,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-03T16:32:58+00:00"
+ "updated_at": "2026-12-03T16:40:59+00:00"
 }
