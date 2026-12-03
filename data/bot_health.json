@@ -6,8 +6,8 @@
   "rule": "LOW under the threshold set on the server"
  },
  "engine": {
-  "beat_age_s": 220,
-  "cycle": 143,
+  "beat_age_s": 121,
+  "cycle": 1,
   "last_error": null,
   "mode": "LIVE",
   "service_active": true,
@@ -22,7 +22,7 @@
  "feeds": {
   "production": {
    "actionable": 0,
-   "age_min": 8,
+   "age_min": 9,
    "leads": 21,
    "problems": 0,
    "status": "HTTP 200"
@@ -32,49 +32,49 @@
    "age_min": 21,
    "leads": 34,
    "problems": 0,
-   "status": "HTTP 304 (cached)"
+   "status": "HTTP 200"
   },
   "production_econ": {
    "actionable": 0,
    "age_min": 22,
    "leads": 13,
    "problems": 0,
-   "status": "HTTP 304 (cached)"
+   "status": "HTTP 200"
   },
   "production_gas_week": {
    "actionable": 0,
    "age_min": 21,
    "leads": 0,
    "problems": 0,
-   "status": "HTTP 304 (cached)"
+   "status": "HTTP 200"
   },
   "production_nba_qlines": {
    "actionable": 0,
    "age_min": 22,
    "leads": 2,
    "problems": 0,
-   "status": "HTTP 304 (cached)"
+   "status": "HTTP 200"
   },
   "production_nba_value": {
    "actionable": 0,
    "age_min": 22,
    "leads": 0,
    "problems": 0,
-   "status": "HTTP 304 (cached)"
+   "status": "HTTP 200"
   },
   "production_soccer_rules": {
    "actionable": 0,
    "age_min": 22,
    "leads": 6,
    "problems": 0,
-   "status": "HTTP 304 (cached)"
+   "status": "HTTP 200"
   },
   "production_soccer_team_rules": {
    "actionable": 0,
    "age_min": 22,
    "leads": 4,
    "problems": 0,
-   "status": "HTTP 304 (cached)"
+   "status": "HTTP 200"
   }
  },
  "loss_cap": {
@@ -88,15 +88,15 @@
   "today": "down",
   "yesterday": "down"
  },
- "published_at": "2026-12-03T06:23:02+00:00",
+ "published_at": "2026-12-03T07:23:02+00:00",
  "schema": 1,
  "security": {
-  "checked_age_min": 3,
+  "checked_age_min": 1,
   "reasons": [],
   "status": "green"
  },
  "server": {
-  "backup_age_h": 23.9,
+  "backup_age_h": 0.9,
   "disk_pct": 37,
   "jobs": {
    "bot-backup": {
@@ -108,10 +108,10 @@
     "timer": "active"
    },
    "edge-kick": {
-    "last": "ok",
+    "last": "failed",
     "timer": "active"
    }
   },
-  "mem_free_mb": 504
+  "mem_free_mb": 492
  }
 }
