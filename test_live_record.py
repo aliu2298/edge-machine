@@ -183,7 +183,7 @@ import raised_stakes as RS
 # 2026-11-26: sr_a7 and team2_ranked went back to the Sandbox (Nov 25, #540), so the follower no longer raises them; sr_a6 is a pair still raised.
 check("a raised stake shows its date under the pair, with no amount", ("stake raised " in P.stake_note("sr_a6|soccer_o25"), "$" in P.stake_note("sr_a6|soccer_o25"), P.stake_note("sr_c1|soccer_u35"), P.stake_note("sr_a7|soccer_u35")), (True, False, "", ""))
 # 2026-11-28 23:07Z: the follower's own live caps no longer raise mls_fade_home|soccer_p05 (the VPS live record dropped it), so it left the set.
-# 2026-12-03: the follower's live config no longer raises crypto_fav_band_below|crypto_fav either (the VPS live record dropped it), so it left the set.
+# Crypto below dropped Dec 3 (back to Sandbox): crypto_fav_band_below|crypto_fav left the set.
 _seven = {"sr_a6|soccer_o25",
           "team1_form_l5|soccer_team1_intl", "u35_low_scoring|soccer_u35_intl"}      # sr_a7 and team2_ranked left on 2026-11-25 (back to the Sandbox)
 # The follower's raised list grows as Olu raises lanes (st_t7|soccer_team3 and st_t1h|soccer_team2 on 2026-11-20, nine in all), so the test does
