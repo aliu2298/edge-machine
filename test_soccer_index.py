@@ -123,9 +123,9 @@ for ident in ("production", "sandbox", "club82"):
           [(n, c["Stage"]) for n, c in rows_ if n != "--divider--" and LC.looks_like_control(n, c["Stage"])], [])
 check("the words that mark a control", [LC.looks_like_control(t) for t in ("BTTS NO control · every match", "Baseline · Mid NO", "Blind baselines", "Sandbox · control", "Premier League · Under 2.5")], [True, True, True, True, False])
 rows_, _s = table_rows(page, "sandbox")
-btts = next(c for n, c in rows_ if n.startswith("Brazil and Argentina · BTTS YES · every match"))
+btts = next(c for n, c in rows_ if n.startswith("Argentina · BTTS YES · every match"))
 check("a control shows inside the lane it judges, beside the filtered record", "·" in btts["v control"] and btts["v control"] != "—", True)
-check("and in the lane's details", "(control):" in page[page.find('data-source="btts_sa_all"'):page.find('data-source="btts_sa_all"') + 6000], True)
+check("and in the lane's details", "(control):" in page[page.find('data-source="btts_sa_arg"'):page.find('data-source="btts_sa_arg"') + 6000], True)
 fold_in, folded = LC.fold([dict(name="a", a=dict(n=4, won=2, roi_fee=0.1)), dict(name="c", a=dict(n=30, won=15, roi_fee=0.0))], {"c": dict(label="every match", parents=["a", "b"])})
 check("fold removes the control row and hangs it on its parent", ([r["name"] for r in fold_in], fold_in[0]["controls"][0]["label"], len(folded)), (["a"], "every match", 1))
 

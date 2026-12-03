@@ -160,6 +160,10 @@ RETIRED_TAIL_2026_11_02 = (" No new entries from 2026-11-02; its rows stay on fi
 # The UTR daily shortlist (Olu, 2026-11-02): out of Production since 2026-10-27, retired here. Its only scope.
 UTR_SHORTLIST_RETIRED_WHY = ("Retired 2026-11-02 by Olu: at the price — 20 won v 19.4 priced, +10 no result, −7.8% after fees "
                              "on 37; the shortlist did no better than the whole eligible pool (−7.5%)." + RETIRED_TAIL_2026_11_02)
+RETIRED_TAIL_2026_12_03 = (" No new entries from 2026-12-03; its rows stay on file and its open bets "
+                           "still settle.")
+TEAM2_RANKED_CLUBS_RETIRED_WHY = ("Retired 2026-12-03: negative after more than 30 settled: 22\u201322, \u22127.8% after fees on 44." + RETIRED_TAIL_2026_12_03)
+FTTS_NO_70_80_RETIRED_WHY = ("Retired 2026-12-03: negative after more than 30 settled: 31\u201311, \u22122.0% after fees on 42." + RETIRED_TAIL_2026_12_03)
 ESPN_FPI_NFL_RETIRED_WHY = ("Retired 2026-11-02 by Olu: no edge at 35 settled — 14 won v 17.8 priced, −26.4% after fees."
                             + RETIRED_TAIL_2026_11_02)
 
@@ -722,8 +726,9 @@ SOURCES = {
              "The same rule selects the Leads board's over-1.5 cards since 2026-09-14."),
     "team2_ranked": dict(
         label="Favourite to score 2+, ranked by margin (top 2, 5pp+)", kind="Rule", connected=True,
-        site="edge-machine", sports=["soccer_team2"],
+        site="edge-machine", sports=[],
         retired_sports={
+            "soccer_team2": TEAM2_RANKED_CLUBS_RETIRED_WHY,
             "soccer_team2_cup": TEAM2_RANKED_CUP_RETIRED_WHY,
             "soccer_team2_intl": "Retired 2026-10-11 by Olu and FADED: 8 won, 17 lost on 25 "
                                  "settled, -42.6% after fees, while the other side of the same "
@@ -1313,7 +1318,8 @@ SOURCES = {
              "noise, which is why this is a paper test. Read at 30 settled."),
     "ftts_no_70_80": dict(
         label="First to score, NO at 0.70-0.80, best 5 a day by model edge", kind="Rule",
-        connected=True, site="edge-machine", sports=["soccer_ftts"], baseline="population",
+        connected=True, site="edge-machine", sports=[], baseline="population",
+        retired_sports={"soccer_ftts": FTTS_NO_70_80_RETIRED_WHY},
         one_per_event=True, day_cap=5,
         note="REGISTERED 2026-10-14 by Olu, before it logged anything. Buy the NO on a team's "
              "Kalshi first-team-to-score leg -- the team does NOT score first: the other side "

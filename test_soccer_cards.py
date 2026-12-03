@@ -123,9 +123,9 @@ def _fixture():
     quotes.append(_quote(
         500, "team1_form_l5", "soccer_team1_intl", "open", 36,
         "Window Side v Keeper", bet=False))
-    quotes += _settled("team2_ranked", "soccer_team2", n=4, won=2, price=0.58)
+    quotes += _settled("team2_form_l10", "soccer_team2_cup", n=4, won=2, price=0.58)
     quotes.append(_quote(
-        501, "team2_ranked", "soccer_team2", "open", 12,
+        501, "team2_form_l10", "soccer_team2_cup", "open", 12,
         "Soon Side v Tonight", bet=False))
     # Same shape, kickoff past 48 hours: not shown, there is nothing to watch yet.
     quotes += _settled("team1_form_l5", "soccer_team1_cup", n=3, won=1, price=0.61)

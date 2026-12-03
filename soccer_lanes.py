@@ -19,6 +19,7 @@ the ledger in memory, so the template's Events tabs and recent picks list them w
 Production lane's quotes are its Production adapter's (soccer_rules_production, soccer_team_rules_production,
 o35_production, top5_dip_production), so the "since Production" tile pools exactly what the Production page pools.
 """
+import datetime as dt
 import html as _h
 import soccer_index as SI
 import json
@@ -165,6 +166,20 @@ def row(name, sport, label, market, a, details, *, prod=False, pair=None, open_n
     return dict(name=name, sport=sport, meta=dict(label=label, note=note, kind=kind), a=a, prod=prod, pair=pair,
                 open=open_n, since=None, v=verdict(a, retired=bool(gone)), gone=gone, anchor=anchor, legs_html=legs_html,
                 own=dict(label=label, market=market, details=details, entries=entries))
+
+
+def span_of(days):
+    """The dates of a lane's own ledger rows (ISO day strings, 'YYYY-MM-DD...' or epoch seconds) as a list of dates, for the ranked table's dates column."""
+    out = []
+    for x in days:
+        try:
+            if isinstance(x, (int, float)):
+                out.append(dt.datetime.fromtimestamp(x, dt.timezone.utc).date())
+            elif x:
+                out.append(dt.date.fromisoformat(str(x)[:10]))
+        except (ValueError, OverflowError, OSError):
+            continue
+    return out
 
 
 def params_html(params):
@@ -455,12 +470,13 @@ def btts_sa_rows(state=None):
     state = state if state is not None else (BS.load() if os.path.exists(BS.PATH) else {"rules": {}})
     allp = [p for lane in (state.get("rules") or {}).values() for p in lane.get("picks") or []]
     pct = ("Result", lambda p: _res_pct(p))
-    live = []
+    live, gone_rows = [], []
     for key, label, keep in BS.ROWS:
         picks = [p for p in allp if keep(p)]
         control = key == "no"
+        gone = BS.RETIRED.get(key)
         details = params_html([
-            ("Leagues", "Brazil Serie A and Argentina Primera" if key in ("all", "no") else label),
+            ("Leagues", "Brazil Serie A and Argentina Primera" if key == "all" else "Argentina Primera" if control else label),
             ("Rule", ("BTTS NO at the ask" if control else "BTTS YES at the ask") + ", every match, no selection, 20 to 90 minutes "
                      "before kickoff, spread 5c or less, after fees"),
             ("Pre-registered", BS.PREREG),
@@ -468,12 +484,14 @@ def btts_sa_rows(state=None):
              f"A lead, not a tested rule: {BS.EVIDENCE}"),
             ("Record", "Paper at the Kalshi price, 7% fee. A fresh record from the first entry"),
         ])
-        live.append(row(f"btts_sa_{key}", "soccer_btts", f"{label} · BTTS {'NO' if control else 'YES'} · every match",
-                        "BTTS", pick_record(picks), details, open_n=sum(p.get("status") == "open" for p in picks),
-                        entries=entries_table(picks, [KICK, MATCH, PRICE, pct])))
-        if key != "all":
-            live[-1]["after"] = "btts_sa_all"          # the league rows and the control sit right under the combined row
-    return live, []
+        r = row(f"btts_sa_{key}", "soccer_btts", f"{label} · BTTS {'NO' if control else 'YES'} · every match",
+                "BTTS", pick_record(picks), details, open_n=sum(p.get("status") == "open" for p in picks),
+                gone=(f"Retired {gone['on']}: {gone['reason']}" if gone else None),
+                entries=entries_table(picks, [KICK, MATCH, PRICE, pct]))
+        if gone:
+            r["own"]["details"] += params_html([("Retired", f"{gone['on']}: {gone['reason']} No new entries; its entries stay on file and settle.")])
+        (gone_rows if gone else live).append(r)
+    return live, gone_rows
 
 
 def _cells(heads, cells):
@@ -924,6 +942,7 @@ def ere_draw_maker_row(state=None):
     r = row(M.LANE, "soccer", M.LABEL, "Match winner", M.record(state), MB.panel(state), prod=False, pair=None,
             anchor="ere-draw-maker", kind="Rule", note="Record: the settled fills, maker fee, held to settlement; beside ere_draw's taker result.")
     r["after"] = M.PARENT
+    r["span_days"] = span_of(e.get("start") for e in state.get("entries") or [] if e.get("status") in ("won", "lost"))
     return r
 
 
@@ -934,9 +953,11 @@ def mls_tie_row(state=None):
     import mls_tie_split_build as MB
     state = state if state is not None else M.load()
     s = M.summary(state.get("entries") or [])
-    return row(M.LANE, "soccer", M.LABEL, "Match winner · Tie", inplay_record(s["n"], s["won"], s["roi"], s["z"]), MB.panel(state),
-               prod=False, pair=None, anchor="mls-tie", kind="In-play",
-               note="Record: the split sell (half at 2x, half at 3x) on the settled entries, taker in, maker out.")
+    r = row(M.LANE, "soccer", M.LABEL, "Match winner · Tie", inplay_record(s["n"], s["won"], s["roi"], s["z"]), MB.panel(state),
+            prod=False, pair=None, anchor="mls-tie", kind="In-play",
+            note="Record: the split sell (half at 2x, half at 3x) on the settled entries, taker in, maker out.")
+    r["span_days"] = span_of(e.get("matchday") or e.get("kickoff") for e in state.get("entries") or [])
+    return r
 
 
 def dip_row(page):
@@ -948,10 +969,14 @@ def dip_row(page):
     s = A.summary(entries, cfg["headline"])
     won = sum(1 for r in A.rows_of(entries, cfg["headline"]) if r["roi"] > 0)
     strike = "0.5" if page is AB.ARG_PAGE else "1.5"
-    return row(cfg["lane"], "soccer_o15" if strike == "1.5" else "soccer", cfg["label"],
+    gone = cfg.get("retired")
+    r = row(cfg["lane"], "soccer_o15" if strike == "1.5" else "soccer", cfg["label"],
                f"Over {strike} · in-play", inplay_record(s["fills"], won, s["roi"], s["z"]),
                AB.panel(state, page), anchor=page["id"], kind="In-play",
+               gone=(f"Retired {gone['on']}: {gone['reason']}" if gone else None),
                note=f"Record: the headline buy's counted fills (buy at {A.vkey(cfg['headline'])}% of the pregame ask P, sell at P).")
+    r["span_days"] = span_of(e.get("matchday") or e.get("kickoff") for e in entries)
+    return r
 
 
 def top5_live_row(live_ledger, now):
@@ -979,11 +1004,16 @@ def top5_live_row(live_ledger, now):
         details = params_html([
             ("Run", f"Traded live on Kalshi from {TP.FIRST_RUN[0]} to {TP.ENDED_ON} in a small fixed size; the feed names no match since {TP.ENDED_ON}, "
                     "so no new bid is opened. A position already held settles on its own."),
-            ("Record", "The paper record that followed the follower's own decisions during the run, per counted fill; the research record is the Sandbox row Top-5 goalless dip, which keeps running."),
+            ("Record", "The paper record that followed the follower's own decisions during the run, per counted fill; the research record is the Sandbox row Top-5 goalless dip, retired 2026-12-03."),
             ("History", "Out of Production Nov 16 (Olu): Sandbox research row z 0.05, newer half +0.3%; the 100-fill read continues on paper."),
         ])
-        return row("top5_dip_live_run", TP.SPORT, "Top-5 goalless dip · live run (ended)", "Over 1.5 · in-play", a, details,
-                   prod=False, pair=None, kind="In-play", note="The follower's own decisions, closed.")
+        r = row("top5_dip_live_run", TP.SPORT, "Top-5 goalless dip · live run (ended)", "Over 1.5 · in-play", a, details,
+                prod=False, pair=None, kind="In-play", note="The follower's own decisions, closed.")
+        try:                                  # the run's own dates: its first day to the day it ended
+            r["span_days"] = [dt.date.fromisoformat(str(TP.FIRST_RUN[0])[:10]), dt.date.fromisoformat(str(TP.ENDED_ON)[:10])]
+        except Exception:                     # noqa: BLE001
+            pass
+        return r
     return row(TP.LANE, TP.SPORT, TP.NAME, "Over 1.5 · in-play", a, details, prod=True,
                pair=f"{TP.LANE}|{TP.SPORT}", kind="In-play")
 
@@ -1009,8 +1039,13 @@ def arg_live_row(live_ledger, now):
                     "so no new bid is opened. A position already held settles on its own."),
             ("Record", "The paper record that followed the follower's own decisions during the run, per counted fill; the research record is the Sandbox row Argentina goalless dip, which keeps running."),
         ])
-        return row("arg_dip_live_run", TP.SPORT, "Argentina goalless dip · live run (ended)", "Over 0.5 · in-play", a, details,
-                   prod=False, pair=None, kind="In-play", note="The follower's own decisions, closed.")
+        r = row("arg_dip_live_run", TP.SPORT, "Argentina goalless dip · live run (ended)", "Over 0.5 · in-play", a, details,
+                prod=False, pair=None, kind="In-play", note="The follower's own decisions, closed.")
+        try:                                  # the run's own dates: moved in to the day it ended
+            r["span_days"] = [dt.date.fromisoformat(str(TP.MOVED_ON)[:10]), dt.date.fromisoformat(str(TP.ENDED_ON)[:10])]
+        except Exception:                     # noqa: BLE001
+            pass
+        return r
     return row(TP.LANE, TP.SPORT, TP.NAME, "Over 0.5 · in-play", a, details, prod=True,
                pair=f"{TP.LANE}|{TP.SPORT}", kind="In-play")
 

@@ -704,7 +704,8 @@ for key, name in SIX2.items():
     ok(ov.get("production_at") is None, f"{key} is ready from the run that moves it")
     source, sport = key.split("|", 1)
     eq(str(S.SOURCES[source]["label"]).split(" (")[0], name, f"{source} is the rule named {name!r}")
-    ok(sport in S.SOURCES[source]["sports"], f"{sport} is a scope {source} is registered on")
+    # A scope retired since (team2_ranked Clubs and ftts_no_70_80 on 2026-12-03) is still registered.
+    ok(sport in S.SOURCES[source]["sports"] or sport in (S.SOURCES[source].get("retired_sports") or {}), f"{sport} is a scope {source} is registered on")
     ok(not S.lane_paused(source, sport) and not S.lane_removed(source, sport), f"{key} is not paused or removed")
 eq(S.scoped_rule("u35_low_scoring", "soccer_u35"), "Under 3.5 low-scoring rule · Clubs", "the under-3.5 pair is the Clubs scope")
 eq(S.scoped_rule("team2_ranked", "soccer_team2"), "Favourite to score 2+, ranked by margin · Clubs",
@@ -715,6 +716,9 @@ ok("u35_low_scoring|soccer_u35_cup" in T.PAIR_OVERRIDES, "u35_low_scoring|soccer
 _st2 = {"pairs": {}, "events": []}
 T.evaluate_stages({"quotes": []}, _st2, now=NOW, verbose=False)
 for key in SIX2:
+    if key not in _st2["pairs"]:                  # a pair retired since (team2_ranked Clubs, ftts_no_70_80, 2026-12-03) is no longer staged
+        ok(key.split("|")[1] in (S.SOURCES[key.split("|")[0]].get("retired_sports") or {}), f"{key} is retired, so the stage run no longer carries it")
+        continue
     eq((_st2["pairs"][key]["stage"], _st2["pairs"][key]["by_hand"]), ("production", MOVE2), f"{key} moves on the next run")
 T.PAIR_OVERRIDES.clear()
 T.PAIR_OVERRIDES.update(_LIVE_OV)

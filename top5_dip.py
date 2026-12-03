@@ -55,7 +55,10 @@ INSAMPLE_NOTE = ("The research found +12.1% per fill at 55% (136 fills, z +2.5) 
 TOP5 = dict(lane="top5_goalless_dip", label="Top-5 soccer · buy the goalless dip (over 1.5)",
             series=tuple(LEAGUES), leagues=LEAGUES, strike=1.5, since="2026-10-31",
             insample=("2026-08-01", "2026-10-30"), fractions=(0.55, 0.65), headline=0.55, path=PATH,
-            version="top5dip-v1", held=True, p_range=(0.10, 0.95))
+            version="top5dip-v1", held=True, p_range=(0.10, 0.95),
+            ends="2026-12-03",
+            retired=dict(on="2026-12-03", reason="negative after more than 30 settled: 37\u201332, \u22123.9% after fees on 69."))
+# 2026-12-03 (Olu: over 30 settled and negative): retired. No match with a matchday after `ends` is counted; the entries so far stay and settle.
 
 
 def load(path=None):
