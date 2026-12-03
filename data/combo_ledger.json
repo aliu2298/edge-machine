@@ -229,11 +229,39 @@
       "value": 1.0,
       "value_crypto": 1.0,
       "value_sp": 1.0
+    },
+    {
+      "cost": 0.705525,
+      "crypto": {
+        "ask": 0.71,
+        "gap_min": 1.9,
+        "label": "Bitcoin price on Dec 3, 2026?",
+        "logged": "2026-12-03T18:35:42+00:00",
+        "ticker": "KXBTCD-26DEC0317-T52499.99"
+      },
+      "day": "2026-12-03",
+      "fee": 0.014958,
+      "payout": 1.0,
+      "price": 0.690567,
+      "read_at": "2026-12-03T18:37:38+00:00",
+      "singles": {
+        "crypto": 0.724413,
+        "sp": 0.953325
+      },
+      "sp": {
+        "ask": 0.95,
+        "bid": 0.92,
+        "close": "2026-12-03T21:00:00Z",
+        "size": 100035.0,
+        "ticker": "KXINXU-26DEC03H1600-T7424.9999",
+        "title": "7,425 or above"
+      },
+      "status": "open"
     }
   ],
   "error": null,
   "key": "combo_crypto_sp_no",
-  "last_run": "2026-12-03T18:16:57+00:00",
+  "last_run": "2026-12-03T18:37:38+00:00",
   "registered": "2026-11-21",
   "version": "combo-v1"
 }
