@@ -9,8 +9,8 @@
  "error": null,
  "games_through": "2026-12-02",
  "last_live_read": "2026-12-03T03:00:36.163023+00:00",
- "last_run": "2026-12-03T03:00:36.163023+00:00",
- "last_settle": "2026-12-03T03:00:36.163023+00:00",
+ "last_run": "2026-12-03T03:15:29.913182+00:00",
+ "last_settle": "2026-12-03T03:15:29.913182+00:00",
  "looks": {
   "401909314": {
    "at": "2026-11-24T23:30:33.063986+00:00",
@@ -24229,6 +24229,7 @@
      "bid": 0.48,
      "direction": "over",
      "entered": "2026-12-03T00:30:31.553312+00:00",
+     "fee_in": 0.0175,
      "game": "ORL @ DAL",
      "game_id": "401910079",
      "id": "qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC02ORLDAL-54",
@@ -24236,13 +24237,17 @@
      "line": 53.5,
      "night": "2026-12-02",
      "offset": 0,
+     "payout": 0.0,
      "price": 0.53,
+     "profit": -0.5475,
+     "ret": -1.0,
      "rule": "qlines_3Q_over_blind",
      "rung": 53.5,
      "section": "3Q",
+     "settled": "2026-12-03T03:15:29.913182+00:00",
      "side": "yes",
      "start": "2026-12-03T01:00:00+00:00",
-     "status": "open",
+     "status": "lost",
      "teams": {
       "DAL": "12/20",
       "ORL": "11/19"
@@ -24254,6 +24259,7 @@
      "bid": 0.51,
      "direction": "over",
      "entered": "2026-12-03T00:30:31.553312+00:00",
+     "fee_in": 0.0174,
      "game": "NY @ MIL",
      "game_id": "401910080",
      "id": "qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC02NYKMIL-54",
@@ -24261,13 +24267,17 @@
      "line": 53.5,
      "night": "2026-12-02",
      "offset": 0,
+     "payout": 1.0,
      "price": 0.55,
+     "profit": 0.4326,
+     "ret": 0.7624,
      "rule": "qlines_3Q_over_blind",
      "rung": 53.5,
      "section": "3Q",
+     "settled": "2026-12-03T03:15:29.913182+00:00",
      "side": "yes",
      "start": "2026-12-03T01:00:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "MIL": "19/22",
       "NY": "10/21"
@@ -26249,6 +26259,7 @@
      "bid": 0.24,
      "direction": "under",
      "entered": "2026-12-03T00:30:31.553312+00:00",
+     "fee_in": 0.0128,
      "game": "IND @ ATL",
      "game_id": "401910085",
      "id": "qlines_3Q_under_blind:KXNBA3QTOTAL-26DEC02INDATL-65",
@@ -26256,13 +26267,17 @@
      "line": 64.5,
      "night": "2026-12-02",
      "offset": 0,
+     "payout": 0.0,
      "price": 0.76,
+     "profit": -0.7728,
+     "ret": -1.0,
      "rule": "qlines_3Q_under_blind",
      "rung": 64.5,
      "section": "3Q",
+     "settled": "2026-12-03T03:15:29.913182+00:00",
      "side": "no",
      "start": "2026-12-03T01:00:00+00:00",
-     "status": "open",
+     "status": "lost",
      "teams": {
       "ATL": "16/20",
       "IND": "17/21"
@@ -30770,12 +30785,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-29T22:01:03.299334+00:00",
-   "due": 0,
-   "games": 0,
-   "new": 0
-  },
-  {
    "at": "2026-11-29T22:30:29.350999+00:00",
    "due": 4,
    "games": 0,
@@ -31074,6 +31083,12 @@
    "due": 1,
    "games": 3,
    "new": 13
+  },
+  {
+   "at": "2026-12-03T03:15:29.913182+00:00",
+   "due": 0,
+   "games": 0,
+   "new": 0
   }
  ],
  "schedule": [
