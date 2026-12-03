@@ -5074,6 +5074,7 @@ OWN_LEDGER_LABELS = {
 }
 import nba_qlines_production as _NQP  # the lane id and name live there, once
 OWN_LEDGER_LABELS[_NQP.LANE] = _NQP.NAME
+ID_LABELS = {_NQP.LANE: _NQP.ID_LABEL}     # the label inside a lead's id where it differs from the display name (the follower keys orders on the id)
 
 
 # The sport word a Production pair on its own ledger shows where S.SPORTS has no domain for it.
