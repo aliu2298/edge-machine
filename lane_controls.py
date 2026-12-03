@@ -21,9 +21,13 @@ def esc(x):
     return _h.escape("" if x is None else str(x))
 
 
+REGISTERED_ROLE_LANES = ("S&P No 3h · 80c · control", "S&P No 3h · 60c · control")      # 2026-12-03: pre-registered paper lanes named by role (finance_no_bands.NAMES)
+
+
 def looks_like_control(*texts):
-    """True when a row's name or stage marks it as a control, baseline or blind set."""
-    return any(CONTROL_WORDS.search(str(t or "")) for t in texts)
+    """True when a row's name or stage marks it as a control, baseline or blind set. The two S&P No 3h "control" lanes are registered lanes of their own (the
+    unfiltered rule, its own pre-registered record and read point), a named exception: the filtered lanes still show them inside the row."""
+    return any(CONTROL_WORDS.search(str(t or "")) and str(t or "").replace("&amp;", "&").strip() not in REGISTERED_ROLE_LANES for t in texts)
 
 
 def fold(rows, spec):
