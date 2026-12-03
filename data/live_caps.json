@@ -16,6 +16,14 @@
    "cap": 0.85,
    "max_ask": 0.84
   },
+  "afq_u35_80|soccer_u35_intl": {
+   "band": [
+    0.8,
+    0.98
+   ],
+   "cap": 0.99,
+   "max_ask": 0.98
+  },
   "challenger_won_here|tennis": {
    "band": null,
    "cap": 0.85,
@@ -27,8 +35,7 @@
     0.8
    ],
    "cap": 0.85,
-   "max_ask": 0.84,
-   "raised_at": "2026-11-02T00:00:00+00:00"
+   "max_ask": 0.84
   },
   "econ_nc_yes|econ_daily": {
    "band": [
@@ -108,15 +115,6 @@
    "cap": 0.85,
    "max_ask": 0.84
   },
-  "st_t1h|soccer_team2": {
-   "band": [
-    0.03,
-    0.97
-   ],
-   "cap": 0.85,
-   "max_ask": 0.84,
-   "raised_at": "2026-11-21T00:07:09+00:00"
-  },
   "team1_form_l5|soccer_team1_intl": {
    "band": null,
    "cap": 0.88,
@@ -135,5 +133,5 @@
    "raised_at": "2026-11-08T08:07:13+00:00"
   }
  },
- "generated": "2026-12-03T07:07Z"
+ "generated": "2026-12-03T08:07Z"
 }
