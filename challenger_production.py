@@ -100,6 +100,14 @@ def _venue_result(m):
     return S.classify_kalshi_market(m)
 
 
+STALE_H = 12            # after ENDED_ON, a listing still unsettled this long after its start was never held (the follower refuses the pair by name): closed void
+
+
+def ended(now):
+    """True from ENDED_ON on: no new pick is listed (2026-12-03: the lane is retired, the follower buys nothing, so a new bet:true lead would only sit open)."""
+    return bool(ENDED_ON) and now.date().isoformat() >= ENDED_ON
+
+
 def scan(now, state, fetch=D.get):
     """List new picks into the ledger from the open events, then grade the open ones from the settled window."""
     errors = []
@@ -112,7 +120,7 @@ def scan(now, state, fetch=D.get):
         return state
     state["error"] = None
     horizon = now.timestamp() + LOOKAHEAD_H * 3600
-    for ev in opened:
+    for ev in ([] if ended(now) else opened):
         ms = ev.get("markets") or []
         if len(ms) != 2 or any(m.get("status") not in ("active", "open") or m.get("result") for m in ms):
             continue
@@ -147,6 +155,13 @@ def scan(now, state, fetch=D.get):
         won = res == "a"
         q.update(status="won" if won else "lost", result="a" if won else "b", settled=m.get("settlement_ts"),
                  settle_px=1.0 if won else 0.0, pnl=round(STAKE * (1 / p - 1), 2) if won and p else -STAKE)
+    if ended(now):                                  # listed after the pull, never held, still unsettled at the venue: closed void, not left open (the daily health "stuck picks")
+        for q in state["quotes"].values():
+            started = D.instant(q.get("start"))
+            if (q["status"] == "open" and str(q.get("logged", ""))[:10] >= ENDED_ON and started
+                    and now - started >= dt.timedelta(hours=STALE_H)):
+                q.update(status="void", result="void", settled=now.replace(microsecond=0).isoformat(), settle_px=None, pnl=0.0,
+                         note="listed after the lane was retired; never held (refused by name) and unsettled at the venue")
     state["last_run"] = now.replace(microsecond=0).isoformat()
     return state
 

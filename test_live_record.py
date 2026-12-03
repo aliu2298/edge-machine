@@ -48,6 +48,10 @@ check("categories", [X.category(t) for t in ("effective 0.9 above max_price 0.85
 check("a Finance/Econ gate refusal is a public category, not 'other'",
       X.category("Econ Daily price, spread or depth gate failed (No ask 0.89, bid 0.88, 855.0 at the ask; band 0.90-0.98)"),
       "price outside the band at the follower's read")
+check("a pair refused by name reads 'back in the Sandbox (refused by name)', not 'other'",
+      [X.category(t) for t in ("crypto_fav_band_below|crypto_fav is back in the Sandbox (paper only; pulled 2026-12-03)", "st_t1h|soccer_team2 is back in the Sandbox (paper only; pulled 2026-12-03)")],
+      ["back in the Sandbox (refused by name)"] * 2)
+check("the public category passes the whitelist", "back in the Sandbox (refused by name)" in {n for _r, n in X.REASONS}, True)
 
 print("\nthe whitelist refuses anything that is not public")
 good = dict(generated="x", pairs={"p|s": dict(entered="2026-11-01", orders=[dict(id="p:KX-1", ko="2026-11-03T20:00", side="yes", st="won", w=1.0, r=0.5)], refused={})}, lanes={})

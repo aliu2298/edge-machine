@@ -50,7 +50,7 @@ def plain(name):
 
 # A lane relaunched on a FRESH live record (Olu): pair key -> date its new record starts. The orders before it are the lane's earlier run: they
 # leave the running lane's record and stay on the page as a Retired line (history), so the all-lanes totals keep counting them.
-FRESH = {"commod_fav_band|commodities_fav": "2026-11-12", "o15_ranked|soccer_o15_intl": "2026-11-22"}
+FRESH = {"commod_fav_band|commodities_fav": "2026-11-12", "o15_ranked|soccer_o15_intl": "2026-11-22", "afq_dog_score|soccer_team1_intl": "2026-12-03"}
 
 
 def esc(x):
@@ -219,7 +219,8 @@ def build(live_blob, pairs, now=None):
             rows = [o for o in rows if str(o.get("ko") or "") >= FRESH[key]]
             if early:
                 sp = _span(early)
-                history.append(dict(key=key + "#first-run", name=plain(meta["name"]) + f" · earlier run ({_day(sp[0])} – {_day(sp[1])})",
+                history.append(dict(key=key + "#first-run", name=(PL.HISTORY_NAMES[key] + f" ({_day(sp[0])} – {_day(sp[1])})") if key in PL.HISTORY_NAMES
+                                    else plain(meta["name"]) + f" · earlier run ({_day(sp[0])} – {_day(sp[1])})",
                                     group=group_of(key), own=False, rows=early, live=tally(early, False), paper=None,
                                     notes=[], rule="", clv=None, market=meta.get("market"), since=sp[0], last=sp[1]))
             notes.append(f"Fresh live record from {_day(FRESH[key])}. The earlier live run is under Retired lanes, as history.")
@@ -266,7 +267,7 @@ def build(live_blob, pairs, now=None):
         rows = list((lp.get(key) or {}).get("orders") or [])
         if key in pairs or key in pulled or not rows:
             continue
-        retired.append(dict(key=key, name=plain(_pulled_name(key)), group=group_of(key), own=False, rows=rows, live=tally(rows, False), paper=None,
+        retired.append(dict(key=key, name=plain(PL.HISTORY_NAMES.get(key) or _pulled_name(key)), group=group_of(key), own=False, rows=rows, live=tally(rows, False), paper=None,
                             notes=[], rule="", clv=None, market=_pulled_market(key), since=_span(rows)[0], last=_span(rows)[1]))
     retired += history
     retired = [r for r in retired if r["live"]["n"] or r["rows"]]

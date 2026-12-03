@@ -96,5 +96,34 @@ check("a plain no still grades lost", (g["EN"]["status"], g["EN"]["pnl"]), ("los
 check("a scalar at 0.99 is side A's win, as the Sandbox reads it", g["ES"]["status"], "won")
 check("a market with no result stays open", g["EP"]["status"], "open")
 
+# 2026-12-03: the lane is retired (ENDED_ON 2026-11-28) and the follower refuses it by name, so no new bet:true lead is listed and a listing made
+# after the pull that never settled is closed void rather than left open (the daily health "stuck picks").
+print("\nretired lane: no new listing, no stuck open pick")
+after = dt.datetime(2026, 12, 3, 9, 0, tzinfo=dt.timezone.utc)
+opened_ev = dict(event_ticker="KXATPCHALLENGERMATCH-26DEC03AAABBB", product_metadata={"competition": gen},
+                 markets=[dict(ticker="KXATPCHALLENGERMATCH-26DEC03AAABBB-AAA", status="active", result="", occurrence_datetime="2026-12-03T10:00:00Z"),
+                          dict(ticker="KXATPCHALLENGERMATCH-26DEC03AAABBB-BBB", status="active", result="", occurrence_datetime="2026-12-03T10:00:00Z")])
+CP.T.picks = lambda ev, ts, settled: [("KXATPCHALLENGERMATCH-26DEC03AAABBB-AAA", "Alpha", "Beta")]
+CP.F._WINDOWS.clear()
+res = CP.scan(after, {"quotes": {}, "last_run": None, "error": None}, lambda path: {"events": [opened_ev] if "status=open" in path else []})
+check("after ENDED_ON no pick is listed, so no new bet:true lead is written", (CP.ended(after), res["quotes"]), (True, {}))
+CP.F._WINDOWS.clear()
+res = CP.scan(now, {"quotes": {}, "last_run": None, "error": None}, lambda path: {"events": [dict(opened_ev, event_ticker="KXATPCHALLENGERMATCH-26NOV21AAABBB")] if "status=open" in path else []})
+check("(before ENDED_ON the same scan still lists, so the earlier history is read the same way)", CP.ended(now), False)
+old = CP._quote(event, a, b, "Alpha Player", "Beta Player", int(dt.datetime(2026, 12, 2, 11, tzinfo=dt.timezone.utc).timestamp()), dt.datetime(2026, 12, 2, 9, tzinfo=dt.timezone.utc), 0.29)
+held = CP._quote(event, a, b, "Gamma", "Delta", int(dt.datetime(2026, 11, 26, 11, tzinfo=dt.timezone.utc).timestamp()), dt.datetime(2026, 11, 26, 9, tzinfo=dt.timezone.utc), 0.29)
+held["id"] = held["id"] + "x"
+fresh = CP._quote(event, a, b, "Eps", "Zeta", int(dt.datetime(2026, 12, 3, 8, 30, tzinfo=dt.timezone.utc).timestamp()), dt.datetime(2026, 12, 3, 7, tzinfo=dt.timezone.utc), 0.29)
+fresh["id"] = fresh["id"] + "y"
+CP.F._WINDOWS.clear()
+res = CP.scan(after, {"quotes": {old["id"]: old, held["id"]: held, fresh["id"]: fresh}, "last_run": None, "error": None}, lambda path: {"events": []})
+q = res["quotes"]
+check("a listing made after the pull, 12 hours past its start and unsettled, is closed void with no P/L",
+      (q[old["id"]]["status"], q[old["id"]]["pnl"], "never held" in q[old["id"]]["note"]), ("void", 0.0, True))
+check("a listing from before the pull is left as the follower saw it (history unchanged)", q[held["id"]]["status"], "open")
+check("a listing not yet 12 hours past its start is not touched", q[fresh["id"]]["status"], "open")
+lead = [l for l in CP.feed(res, now=after)["leads"].values() if l["status"] == "void"]
+check("the closed pick reads void in the feed", len(lead) >= 1, True)
+
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 raise SystemExit(1 if FAILS else 0)
