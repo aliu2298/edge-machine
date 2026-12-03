@@ -607,7 +607,8 @@ def tiles(rows_, d, st, live, v3=None, v4p=None):
             o2 = ((live or {}).get("pairs") or {}).get(key, {}).get("orders") or []
             r2 = PL.record(o2)
             live_big = f'{r2["won"]}–{r2["lost"]}' if r2["n"] else "—"
-            live_label = "2H over every game · live"
+            import nba_qlines_production as _QP
+            live_label = f"{_QP.NAME} · live"          # one name everywhere (2026-12-03)
             lrec = r2
     # 2026-11-30 (Olu: simple reads): three tiles, short labels. Open bets counts every running rule's open entries and live orders.
     open_n = (lrec["open"] if lrec else 0) + sum(int(r.get("open") or 0) for r in rows_ if r.get("v") != "retired")
