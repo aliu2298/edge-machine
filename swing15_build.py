@@ -774,12 +774,8 @@ def live_trial_html(C2, led, path=None):
     Percentages, cents and seconds only; the return is before the exit fee."""
     import json as _json
     import statistics as _st
-    path = path or os.path.join(C2.W.ROOT, "data", "sp_sweep_decisions.json")
-    try:
-        with open(path) as f:
-            dec = (_json.load(f) or {}).get("decisions") or {}
-    except (OSError, ValueError):
-        dec = {}
+    import production_live as PL
+    dec = PL.sp_sweep_decisions(path)                      # the archive plus the executor's rolling file (2026-12-03): a settled bet never drops out
     rows = [d for d in dec.values() if d.get("outcome") in ("entered", "no_fill")]
     intro = ('<p class="sp-def"><b>Live trial</b> (Production, a small fixed stake, 10 contracts a side): the same rule with real orders, bids resting within about 5 seconds of '
              'the open, one clock-aligned loop in the live executor. Review at 10 live fills, decide at 30. The live figures are before the exit fee.</p>')
@@ -1327,7 +1323,7 @@ def section(state=None):
         # 2026-11-29: the 10c row is live in Production from Nov 18; its paper record (from Nov 14) is its comparison.
         intro = (f'<p class="scope sw15-intro">' + ('Production · live from Nov 18 · ' if _live_sweep() else 'Paper · ')
                  + f'one rule · C v2, the S&amp;P 500 opening sweep (10c row), paper from '
-                 f'{esc(_start(C2.FROM))} · read once, at 40 bets · A, B and C v1 retired Nov 13; the 15c and 25c rows retired Nov 18</p>')
+                 f'{esc(_start(C2.FROM))} · paper read once at 40 settled bets (the registered rule) · live trial: review at 10, decide at 30 live fills · A, B and C v1 retired Nov 13; the 15c and 25c rows retired Nov 18</p>')
         how = ('<details class="fold sw15-how"><summary>How the record is kept</summary>'
                + "".join(n if n.startswith("<") else f'<p class="sm">{esc(n)}</p>' for n in notes)
                + f'<p class="sm mut">{SORT_LINE}</p></details>')

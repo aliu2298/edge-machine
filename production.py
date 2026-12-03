@@ -361,7 +361,7 @@ def lead_from_quote(q, pair_key, built, kalshi=None):
     ko = _kickoff(q)
     if ko is None:
         raise ValueError("kickoff is missing or out of range")
-    label = (S.SOURCES.get(q["source"], {}).get("label")
+    label = (S.ID_LABELS.get(q["source"]) or S.SOURCES.get(q["source"], {}).get("label")
              or S.OWN_LEDGER_LABELS.get(q["source"]) or q["source"]).split(" (")[0]
     date = ko.date().isoformat()
     if q.get("venue") == "combo":

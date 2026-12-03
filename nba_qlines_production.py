@@ -29,7 +29,11 @@ SPORT = "nba_2h"
 PAIR = f"{LANE}|{SPORT}"
 # One place to rename the lane or change what it is called: LANE (the ledger rule id), NAME (the display name) and NOTE (what the page says it is).
 # Olu's final decision (2026-11-30): the control, every game. NAME stays distinct from the Sandbox 90% rule "2H over 100.5/101.5 · Nov 23 rules".
-NAME = "NBA 2H over 100.5 · every game · Nov 23 rules"
+# Olu, Dec 3: the live rule is called "NBA 2H over · control" everywhere a person reads it; the line number and "from Nov 23" are in its details.
+NAME = "NBA 2H over · control"
+# The lead id is date|market|headline · label and the follower keys orders_placed on it, so the label inside the id is FROZEN at the name the lane went live under
+# (2026-12-01). Renaming NAME must never change an id, or an order already placed would be issued again.
+ID_LABEL = "NBA 2H over 100.5 · every game · Nov 23 rules"
 REGISTERED = "2026-11-23"
 GO_LIVE = "2026-12-01T12:00:00+00:00"        # the go-live minute (Olu: typed yes 2026-11-30); the follower switch is on before it; rows entered before it are history, not Production record
 HEALTHY_HOURS = 3

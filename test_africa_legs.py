@@ -51,13 +51,13 @@ check("no entry is added or changed: the pooled rules' counts stand", {k: len(v[
 
 print("\nthe Production feed: two pairs, the follower's bands, no third leg")
 check("no Production pair since 2026-11-17 (Olu: back in the Sandbox); the feed still names the two legs, which the live book grades its held positions off",
-      (AFP.ENDED_ON, AFP.pairs(), sorted(AFP._feed_pairs())), ("2026-11-17", {}, ["afq_btts|soccer_btts_intl", "afq_dog_score|soccer_team1_intl"]))
+      (AFP.ENDED_ON, AFP.pairs(), sorted(AFP._feed_pairs())), ("2026-11-17", {}, ["afq_btts|soccer_btts_intl", "afq_dog_score|soccer_team1_intl", "afq_u35_80|soccer_u35_intl"]))
 check("the Production page inputs add the quotes to the Sandbox side and nothing to the stage or the feed read",
       (len(AFP.page_inputs({"quotes": []}, {"pairs": {}}, {"leads": {}, "pairs": {}}, state, now=NOW)[0]["quotes"]) > 0,
        AFP.page_inputs({"quotes": []}, {"pairs": {}}, {"leads": {}, "pairs": {}}, state, now=NOW)[1:]), (True, ({"pairs": {}}, {"leads": {}, "pairs": {}})))
 f = AFP.feed(state, now=NOW)
 leads = {l["route"]["market"] if l.get("route") else l["id"]: l for l in f["leads"].values()}
-check("the bands: underdog 2c to 60c, BTTS the lane's own 2c to 98c", f["bands"], {"afq_dog_score|soccer_team1_intl": [0.02, 0.6], "afq_btts|soccer_btts_intl": [0.02, 0.98]})
+check("the bands: underdog 2c to 60c, BTTS the lane's own 2c to 98c, the NO on over 3.5 at 80c to 98c", f["bands"], {"afq_dog_score|soccer_team1_intl": [0.02, 0.6], "afq_btts|soccer_btts_intl": [0.02, 0.98], "afq_u35_80|soccer_u35_intl": [0.8, 0.98]})
 dog = [l for l in f["leads"].values() if l["pair"].startswith("afq_dog")]
 check("an open underdog lead names the team, the side and the exact contract", sorted((l["bet"]["kind"], l["bet"]["team"], l["route"]["outcome_side"]) for l in dog),
       [("team_gte", "Alpha", "yes")] if False else sorted((l["bet"]["kind"], l["bet"]["team"], "yes") for l in dog))
@@ -67,7 +67,7 @@ check("one BTTS lead, the Yes of the BTTS contract (kind btts)", [(l["bet"]["kin
 stale = AFP.feed(dict(state, last_run=(NOW - dt.timedelta(hours=6)).isoformat()), now=NOW)
 check("an unhealthy collector publishes no open lead", [l for l in stale["leads"].values() if l.get("status") == "pending"], [])
 empty = AFP.feed({"last_run": NOW.isoformat(), "error": None, "rules": {}}, now=NOW)
-check("idle between windows: a valid feed that names no match", (empty["leads"], sorted(empty["pairs"])), ({}, ["afq_btts|soccer_btts_intl", "afq_dog_score|soccer_team1_intl"]))
+check("idle between windows: a valid feed that names no match", (empty["leads"], sorted(empty["pairs"])), ({}, ["afq_btts|soccer_btts_intl", "afq_dog_score|soccer_team1_intl", "afq_u35_80|soccer_u35_intl"]))
 
 print("\nthe Soccer page: all of it under Internationals, the old rows retired, percentages only")
 rows = L.africa_rows(state)

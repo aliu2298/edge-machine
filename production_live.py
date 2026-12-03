@@ -133,19 +133,30 @@ LIVE_FEEDS = {
 # The S&P 500 opening sweep (lane sp_sweep_10c), LIVE on Kalshi since 2026-11-18 from its own executor: its whitelisted public decision
 # rows (sp_sweep_publish.py -> data/sp_sweep_decisions.json) are its live record. One entered window = one trade.
 SP_SWEEP_PATH = os.path.join(ROOT, "data", "sp_sweep_decisions.json")
+SP_SWEEP_ARCHIVE = os.path.join(ROOT, "data", "sp_sweep_archive.json")      # append-only (sp_sweep_archive.py): the executor's file is a rolling window
+
+
+def sp_sweep_decisions(path=None, archive=None):
+    """Every sweep decision ever shown: the append-only archive plus the executor's rolling file (its copy of a window wins). A settled live bet
+    never leaves the count when the rolling file drops its oldest rows (2026-12-03: a Nov 18 loss fell off and 13-20 read 13-19)."""
+    def load(p):
+        try:
+            with open(p) as f:
+                return (json.load(f) or {}).get("decisions") or {}
+        except (OSError, ValueError):
+            return {}
+    out = load(archive) if archive else ({} if path else load(SP_SWEEP_ARCHIVE))      # a test's own file stands alone
+    out.update(load(path or SP_SWEEP_PATH))
+    return out
 SP_SWEEP_FROM = "2026-11-18"
 SP_SWEEP_LANE = "sp_sweep"
 
 
-def sp_sweep_rows(path=None):
+def sp_sweep_rows(path=None, archive=None):
     """The sweep's entered windows as own-state trade rows (id, ko, side, st, r, g, w): r = (sold x sold price + the rest paid at settlement)
     / cost - 1, the executor's own figures. The entry is a resting bid (no fee); the exit fee is not in its rows, so r is before it.
     A window not yet settled and not fully sold is open."""
-    try:
-        with open(path or SP_SWEEP_PATH) as f:
-            dec = (json.load(f) or {}).get("decisions") or {}
-    except (OSError, ValueError):
-        return []
+    dec = sp_sweep_decisions(path, archive)
     out = []
     for key, d in sorted(dec.items(), key=lambda kv: str(kv[1].get("open") or "")):
         if d.get("outcome") != "entered" or not d.get("fill_side"):
