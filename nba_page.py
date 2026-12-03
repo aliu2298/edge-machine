@@ -297,8 +297,9 @@ def prod_rows(live, now=None, listing=None):
     r = PL.record(((live or {}).get("pairs") or {}).get(key, {}).get("orders") or [])
     a = dict(n=r["n"], won=r["won"], n_price=0, roi_fee=r["roi"], expected=None, unit="bet")
     since = str(QP.GO_LIVE or "")[:10]
-    return [dict(name=key.split("|")[0], sport=key.split("|")[1], meta=dict(label=QP.NAME, kind="Rule"), a=a, prod=True, open=r["open"], since=since,
-                 v="early" if r["n"] < 10 else "promising" if (r["roi"] or 0) > 0 else "behind", anchor="qlines-2h-prod", label=QP.NAME,
+    name = QP.NAME                              # one name on every page and in the feed (2026-12-03); the lead id uses QP.ID_LABEL
+    return [dict(name=key.split("|")[0], sport=key.split("|")[1], meta=dict(label=name, kind="Rule"), a=a, prod=True, open=r["open"], since=since,
+                 v="early" if r["n"] < 10 else "promising" if (r["roi"] or 0) > 0 else "behind", anchor="qlines-2h-prod", label=name,
                  market="2nd half total over 100.5 · every game", stage_text="Production · live", control=None,
                  read=f'{r["n"]} settled live since {since}' if since else f'{r["n"]} settled live',
                  detail_html=(f'<p class="sm">{esc(QP.NOTE)}. Traded live from {esc(since or "its first slate")}; the record is the follower\'s own fills '
@@ -699,6 +700,7 @@ def rules_section(chaos=None, nofade=None, v3=None, live=None, now=None, v4=None
             details[lane] = f'<p class="sm mut">This lane\'s details could not be built ({esc(type(exc).__name__)}).</p>'
     for lane in (YES_ID, NO_ID):
         details[lane] = f'<p class="sm retired-reason"><b>{esc(RETIRE_REASON)}</b></p>' + details.get(lane, "")
+    details[YES610_ID] = f'<p class="sm retired-reason"><b>{esc(Y610.retired_reason(Y610.rows(Y610.load())))}</b></p>' + details.get(YES610_ID, "")
     sp = spec(rows_, details)
     import nba_wm_production as P
     d, st, _blob = P.page_inputs({"quotes": []}, {"pairs": {}}, {"leads": {}, "pairs": {}}, chaos, nofade, now=now, v3=v3, v4=v4p)
@@ -711,16 +713,20 @@ def rules_section(chaos=None, nofade=None, v3=None, live=None, now=None, v4=None
                 r["v"], r["gone"] = "retired", "Paper comparison lane: no edge; its record stays"
             elif r["name"] in (YES_ID, NO_ID):
                 r["v"], r["gone"] = "retired", RETIRE_REASON
+            elif r["name"] == YES610_ID:                     # 2026-12-03 (Olu: retire the losing lanes)
+                r["v"], r["gone"] = "retired", Y610.retired_reason(Y610.rows(Y610.load()))
         try:
             import nba_qlines as _Q
-            rows_ = rows_ + NI.rows(_Q.load())
+            _st = _Q.load()
+            rows_ = rows_ + NI.rows(_st) + NI.fade_rows(_st)          # 2026-12-03: the fades of the retired over rules and their every-game controls
         except Exception:                                       # noqa: BLE001
             pass
     if moved_out is not None:
         # 2026-11-28 (Olu): the version 3, 75% and version 5 paper rows are comparisons with no edge: they go to the page's Retired block, records and details intact.
         cmp_ids = {YES3P_ID, NO75_ID, YES5_ID, NO5_ID, YES_ID, NO_ID}       # + the two Nov 8 rules, retired 2026-11-29
-        moved = [r for r in rows_ if r["name"] in cmp_ids]
-        keep = prod_rows(live, now) + [r for r in rows_ if r["name"] not in cmp_ids]
+        # + every retired row (the losing over rules and YES 6-10, 2026-12-03): the Retired block, final records kept.
+        moved = [r for r in rows_ if r["name"] in cmp_ids or r.get("gone")]
+        keep = prod_rows(live, now) + [r for r in rows_ if r["name"] not in cmp_ids and not r.get("gone")]
         head = tiles([r for r in keep if r.get("v") != "retired"], d, st, live, v3, v4p)
         moved_out.append(f'<div class="sp-rules-list" data-list="retired">{SP.list_head(False, sp=sp)}' + "".join(SP.rule_row(sp, d, r, now, False, []) for r in moved) + "</div>" if moved else "")
         return head, SP.rules_html(sp, d, keep, now, []), rows_

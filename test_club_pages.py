@@ -83,7 +83,7 @@ head, rules, all_rows = NP.rules_section(now=dt.datetime.now(dt.timezone.utc), m
 check("every lane is a row of ONE open table (2026-11-30, Olu: simple reads): rule, live W–L and ROI, control W–L and ROI, settled; no group folds",
       ([re.sub(r"<[^>]+>", "", c) for c in re.findall(r'<span class="sp-cell[^"]*">(.*?)</span>', rules[rules.find("sp-head-line"):rules.find("</div>", rules.find("sp-head-line"))])],
        "Sandbox rules being read" in rules, "too early" in rules),
-      (["Rule", "Live W–L", "Live ROI", "Control W–L", "Control ROI", "Settled"], False, True))
+      (["Rule", "W–L", "ROI", "Control W–L", "Control ROI", "Settled"], False, True))
 check("the Club 90 rows' details carry the bets list (actual, cleared by)", ("Cleared by" in rules or "No live entries yet" in rules), True)
 rows_ = [dict(name=NP.YES_ID, prod=True), dict(name=NP.NO_ID, prod=True), dict(name="other", prod=False)]
 NP.apply_stages(rows_, {"pairs": {f"{NP.YES_ID}|nba_wm": {"stage": "sandbox"}, f"{NP.NO_ID}|nba_wm": {"stage": "production"}}})

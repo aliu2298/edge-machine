@@ -1,0 +1,89 @@
+#!/usr/bin/env python3
+"""Club 90 over fades (2026-12-03, Olu: "setup the fade for the control and filtered version -- ensure the naming carries it --- retire the losing
+negative lanes"). The 13 losing over rules log nothing from FADE_FROM; their selection feeds a fade lane (NO on the same contract at the NO ask);
+the five every-game over controls keep logging and each feeds its own fade; 2H over (live in Production) and every under are untouched; the
+4Q over Nov 25 lanes keep running. Names carry the fade and its start date; the in-sample figure is in the details only. Offline."""
+import re
+import sys
+
+import nba_index as NI
+import nba_qlines as Q
+import nba_qlines_build as B
+import nba_simple as S
+import nba_wm_yes610 as Y
+
+FAILS = []
+
+
+def check(label, got, want):
+    ok = got == want
+    print(f"  {'ok  ' if ok else 'FAIL'} {label}" + ("" if ok else f" (got {got!r}, want {want!r})"))
+    if not ok:
+        FAILS.append(label)
+
+
+print("which rules retire and which are faded")
+check("13 over rules retire: v1 1H/1Q/2Q/3Q/4Q and both Nov 25 kinds of 1H/1Q/2Q/3Q", sorted(Q.RETIRED), sorted(
+    [Q.lane(s, "over") for s in ("1H", "1Q", "2Q", "3Q", "4Q")] + [Q.lane_v2(s, "over", k) for s in ("1H", "1Q", "2Q", "3Q") for k in ("cushion", "value")]))
+check("kept: the two 4Q over Nov 25 lanes, every under, every 2H lane",
+      [x in Q.RETIRED for x in (Q.lane_v2("4Q", "over", "cushion"), Q.lane_v2("4Q", "over", "value"), Q.lane("1Q", "under"), Q.lane("2H", "over"),
+                                Q.lane_v2("2H", "over", "value"))], [False] * 5)
+check("18 fades: the five every-game over controls (not 2H over, live in Production) and the 13 retired rules",
+      (len(Q.FADE_LANES), Q.fade_lane(Q.lane("2H", "over", True)) in Q.FADE_LANES, Q.FADE_FROM), (18, False, "2026-12-03"))
+
+print("\nthe engine")
+st = Q.empty()
+row = dict(id="qlines_1H_over:T1", rule=Q.lane("1H", "over"), ticker="T1", bid=0.60, ask=0.62, no_ask=0.41, price=0.62, side="yes", status="open",
+           section="1H", direction="over", rung=104.5, night="2026-12-03")
+new = []
+Q._place(st, dict(row), "2026-12-03", new)
+check("a retired rule logs nothing from FADE_FROM; its fade takes NO at the quoted NO ask",
+      (st["rules"][Q.lane("1H", "over")]["picks"], [(p["side"], p["price"], p["faded_from"]) for p in st["rules"][Q.fade_lane(Q.lane("1H", "over"))]["picks"]]),
+      ([], [("no", 0.41, Q.lane("1H", "over"))]))
+st2 = Q.empty()
+Q._place(st2, dict(row, no_ask=None), "2026-12-02", [])
+check("before FADE_FROM the rule logs as before and nothing is faded",
+      (len(st2["rules"][Q.lane("1H", "over")]["picks"]), st2["rules"][Q.fade_lane(Q.lane("1H", "over"))]["picks"]), (1, []))
+check("no NO ask quoted: 1 minus the YES bid", Q.fade_price(dict(bid=0.6, no_ask=None)), 0.4)
+blind = dict(row, id="qlines_2Q_over_blind:T2", rule=Q.lane("2Q", "over", True), ticker="T2")
+st3 = Q.empty()
+Q._place(st3, blind, "2026-12-03", [])
+check("an every-game control keeps its own row and feeds its fade", (len(st3["rules"][Q.lane("2Q", "over", True)]["picks"]),
+      len(st3["rules"][Q.fade_lane(Q.lane("2Q", "over", True))]["picks"])), (1, 1))
+st4 = Q.empty()
+Q._place(st4, dict(blind, rule=Q.lane("2H", "over", True), id="qlines_2H_over_blind:T3"), "2026-12-03", [])
+check("the 2H over every-game control (live in Production) is logged as before and never faded",
+      (len(st4["rules"][Q.lane("2H", "over", True)]["picks"]), sum(len(v["picks"]) for k, v in st4["rules"].items() if k.startswith("qlines_fade_"))), (1, 0))
+f = Q.settle_row(dict(st["rules"][Q.fade_lane(Q.lane("1H", "over"))]["picks"][0]), 0.0)
+check("the fade wins when the over misses, after the taker fee", (f["status"], round(f["profit"], 4)), ("won", round(1 - Q.cost(0.41), 4)))
+
+print("\nnames and rows")
+names = [B.fade_name(Q.empty(), s) for s in Q.FADE_SOURCES]
+check("unique, each says Fade and its role (Olu 2026-12-03: by role, no date)", (len(set(names)), all(n.startswith("Fade · ") and (n.endswith(" · control") or " · filtered" in n) for n in names)), (18, True))
+check("the control's fade and a rule's fade name what they fade",
+      (B.fade_name(Q.empty(), Q.lane("1H", "over", True)), B.fade_name(Q.empty(), Q.lane("1H", "over")), B.fade_name(Q.empty(), Q.lane_v2("3Q", "over", "value"))),
+      ("Fade · 1H over · control", "Fade · 1H over · filtered", "Fade · 3Q over · filtered · value"))
+past = [dict(status="lost", bid=0.6, night="2026-11-30"), dict(status="won", bid=0.6, night="2026-11-30"), dict(status="lost", bid=0.6, night="2026-12-03"),
+        dict(status="lost", bid=0.6, night="2026-11-23", backfilled=True)]
+ins = B.in_sample_fade(past)
+check("in-sample: the rule's settled live picks before FADE_FROM, NO at 1 minus the bid", (ins["n"], ins["won"], round(ins["roi"], 4)),
+      (2, 1, round((1 - 2 * Q.cost(0.4)) / (2 * Q.cost(0.4)), 4)))
+fr = {r["name"]: r for r in NI.fade_rows(Q.load())}
+check("each filtered fade carries the every-game fade of the same line as its control; the every-game fades have none",
+      (fr[Q.fade_lane(Q.lane("1H", "over"))]["control"]["label"], fr[Q.fade_lane(Q.lane("1H", "over", True))]["control"]), ("every game fade", None))
+check("the market says plainly what is bought", fr[Q.fade_lane(Q.lane("2Q", "over"))]["market"], "NO on 2nd quarter over 50.5")
+check("the in-sample figure is in the details, labelled, not the headline", all("In-sample (not the record)" in r["detail_html"] and r["since"] == "2026-12-03"
+                                                                              for r in fr.values()), True)
+rows = {r["name"]: r for r in NI.rows(Q.load())}
+check("the retired rows are retired with their reason; the kept 4Q over Nov 25 lanes are not",
+      (rows[Q.lane("1H", "over")]["v"], bool(rows[Q.lane("1H", "over")]["gone"]), rows[Q.lane_v2("4Q", "over", "cushion")]["v"] == "retired"), ("retired", True, False))
+
+print("\nYES 6-10 and the page words")
+_y = Y.run(Y.load("/nonexistent"), {"rows": [dict(id="late", night="2026-12-03", bucket="6-10")]})
+check("NBA margin YES 6-10 takes nothing from 2026-12-03; its rows before stay", (Y.RETIRED_ON, "late" in (_y.get("rows") or {}),
+      all(r["night"] < Y.RETIRED_ON for r in Y.rows(Y.load()))), ("2026-12-03", False, True))
+check("the paper columns say W–L and ROI; only the Production row says Live", (S.HEAD[1:3], "Live · Production" in S.cells(dict(name="x", a=dict(n=1, won=1, roi_fee=0.1), prod=True))),
+      (("W–L", "ROI"), True))
+
+print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
+sys.exit(1 if FAILS else 0)

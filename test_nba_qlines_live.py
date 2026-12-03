@@ -67,7 +67,7 @@ check("the Nov 23 rule's control counts every live night; with the backfill, the
 pv = B.pair(st, "1H", "over", "value")
 check("a Nov 25 rule's control starts on Nov 25 (the same nights as the rule)", (pv["control"]["won"], pv["control"]["n"]), (1, 1))
 check("the 2H over Nov 23 rule names its every-game record as chosen for Production (in Production only once the stages file says so)", [(it.get("prod"), it.get("prod_note") in ("in Production", "chosen for Production, not live yet")) for it in items if it["rule"] == L("2H", "over")],
-      [("NBA 2H over · control", True)])
+      [(B.PROD_CONTROL[("2H", "over", "v1")], True)])
 
 print("\nranking and the divider")
 read, early = B.ranked(items)
@@ -81,13 +81,14 @@ check("both records head the table: with 90% filter and every game (control)", (
 check("a rule with no settled entry ranks last", B.ranked([dict(rule="a", name="a", s=dict(roi=None, n=0)), dict(rule="b", name="b", s=dict(roi=-1.0, n=1))])[1][-1]["rule"], "a")
 
 print("\nnames")
-check("the name shows every rung it covers and its dated rules", B.line_name(st, "1Q", "under", "v1"), "1Q under 58.5/59.5 · Nov 23 rules")
-check("a rule with no entry is named by its configured line", B.line_name(st, "3Q", "over", "value"), "3Q over 53.5 · Nov 25 value rules")
+check("the name says the line and its role, no date (2026-12-03); the rungs are in the details", (B.line_name(st, "1Q", "under", "v1"), B.rungs(st, "1Q", "under", "v1")),
+      ("1Q under · filtered", "58.5/59.5"))
+check("a rule with no entry is named the same way", B.line_name(st, "3Q", "over", "value"), "3Q over · filtered · value")
 every = [B.line_name(st, sec, d, k) for sec in Q.SECTIONS for d in Q.DIRS for k in ("v1", "cushion", "value")]
 check("names are unique across all 36 rules", len(set(every)), 36)
 rows = NI.rows(st)
 check("the NBA page's Rules rows: 36, no control row, the same plain names", (len(rows), any(r["name"].endswith("_blind") for r in rows),
-      {r["name"]: r["label"] for r in rows}[L("1Q", "under")]), (36, False, "1Q under 58.5/59.5 · Nov 23 rules"))
+      {r["name"]: r["label"] for r in rows}[L("1Q", "under")]), (36, False, "1Q under · filtered"))
 lab = {r["name"]: r for r in rows}
 check("the row's record is the rule's live record; the read cell keeps live and incl. backfill",
       ((lab[L("1Q", "under")]["a"]["won"], lab[L("1Q", "under")]["a"]["n"]), lab[L("1Q", "under")]["read"]),
@@ -101,7 +102,7 @@ sec = B.section(st, {"games": []})
 check("the live table opens the Club 90 section, before the combined version lines",
       0 < sec.find('id="qlines-live"') < sec.find('class="sm club-version"'), True)
 check("one table, no separate controls table", ("Club 90 rules, each beside its control" in sec, "Controls (every game" in sec), (True, False))
-check("the combined lines are labelled incl. Nov 23 backfill", ("Nov 23 rules · incl. Nov 23 backfill" in sec, "All sections (incl. Nov 23 backfill):" in sec), (True, True))
+check("the combined lines are labelled incl. Nov 23 backfill", ("filtered · incl. Nov 23 backfill" in sec, "All sections (incl. Nov 23 backfill):" in sec), (True, True))
 live_html = B.live_tables(st)
 check("no dollar amounts, no profit column, no guarded phrase", ("$" in live_html, "Profit" in live_html, sandbox_audit.COPY_RE.search(live_html)), (False, False, None))
 clean = Q.empty()

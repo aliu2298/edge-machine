@@ -40,7 +40,7 @@ for anchor, name in (("wm-yes", "NBA margin YES · Nov 8 rules"), ("wm-no", "NBA
           bool(m) and bool(re.search(r'data-l="Record">\d+–\d+', m.group(0)))), (False, True, True))
 check("the YES live record is labelled won–flat–lost (22 flat exits within 2%)", "YES 147–22–192 (won–flat–lost) +3.4%" in P.RETIRE_REASON, True)
 check("the dated reason shows on both", ret.count("Retired 2026-11-29: the in-game price spike") >= 2 and P.RETIRE_REASON.startswith("Retired 2026-11-29: "), True)
-check("the lanes that read other replays keep running", all(f'id="{a}"' in rules for a in ("wm-yes-610-row", "wm-no85-1h-row")), True)
+check("the lanes that read other replays keep running (YES 6-10 was retired 2026-12-03, a losing lane)", ('id="wm-no85-1h-row"' in rules, 'id="wm-yes-610-row"' in ret), (True, True))
 tiles = h[h.find('class="tiles sp-tiles"'):h.find('class="tiles sp-tiles"') + 1500]
 import nba_qlines_production as _QP
 _live = _QP.PAIR in (_QP.pairs() or {})                   # 2026-12-01: the 2H over line in every game takes the live tile once listed

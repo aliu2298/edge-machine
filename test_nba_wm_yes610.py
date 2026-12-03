@@ -72,7 +72,7 @@ li = index_line.one_line(h)
 check("one line, ONE row: the pooled control sits inside the lane's row (2026-11-29), the NBA link", ('id="wm-yes-610-index"' in li, h.count("<tr data-lane="), "./nba.html#wm-yes-610-row" in li), (True, 1, True))
 check("the pooled row is labelled pooled", "1-5 + 6-10 pooled" in h, True)
 check("no guarded phrase", sandbox_audit.COPY_RE.search(h), None)
-check("the Sandbox lists it", '("nba_wm_yes610", "index_html")' in open("sandbox_build.py").read(), True)
+check("retired 2026-12-03: the Sandbox index no longer lists it (its row is in the NBA page's Retired block)", '("nba_wm_yes610", "index_html")' in open("sandbox_build.py").read(), False)
 check("the hourly workflow runs it and saves its ledger", all(x in open(".github/workflows/nba-wm-nofade.yml").read()
                                                               for x in ("python3 nba_wm_yes610.py", "--add data/nba_wm_yes610.json", "test_nba_wm_yes610.py")), True)
 
