@@ -9,7 +9,7 @@ data/club82_production_leads.json with production.build_feed. It never writes th
 
 Two separate switches, on purpose:
   * the FEED publishes leads and its pair from now on, so the follower's engine side can read a real file; the follower's own switch
-    (risk.club82_execution) is off, so nothing trades until the follower switch is turned on;
+    (risk.club82_execution) is off, so no order is placed until the follower switch is turned on;
   * the PAGE lists the pair in Production only from GO_LIVE (empty = not listed; the lane shows under "Approved, going live" until then).
 The Production record starts fresh at GO_LIVE.
 """
