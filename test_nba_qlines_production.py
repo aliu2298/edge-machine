@@ -56,7 +56,7 @@ NQ.GO_LIVE = LIVE
 try:
     check("listed once GO_LIVE is set", list(NQ.pairs()), [NQ.PAIR])
     check("the pair key is lane|nba_2h", NQ.PAIR, f"{NQ.LANE}|nba_2h")
-    check("the name is Olu's, set in one place", (NQ.NAME, S.OWN_LEDGER_LABELS[NQ.LANE]), ("NBA 2H over 100.5 · every game · Nov 23 rules",) * 2)
+    check("the name is Olu's, set in one place", (NQ.NAME, S.OWN_LEDGER_LABELS[NQ.LANE]), ("NBA 2H over · control",) * 2)
     check("the tile names it", NQ.names(NOW), [NQ.NAME])
     qs = NQ.quotes(st)
     check("the Production record starts fresh: the earlier row is history, not a quote", [q["label"] for q in qs], ["ATL NY"])
@@ -71,6 +71,13 @@ try:
     check("pair, source, league and claim", (lead["pair"], lead["source"], lead["league"], lead["headline"]),
           (NQ.PAIR, NQ.LANE, "NBA", "2nd half over 100.5 points"))
     check("the follower's price is the ask read", lead["price_at_log"], 0.66)
+    # The id is date|market|headline · label and the follower keys placed orders on it: the 2026-12-03 rename must not change it.
+    check("the lead id still carries the frozen name it went live under", lead["id"].endswith("2nd half over 100.5 points · NBA 2H over 100.5 · every game · Nov 23 rules"), True)
+    check("the display name is the new one and is not in the id", ("NBA 2H over · control" in lead["id"], NQ.NAME), (False, "NBA 2H over · control"))
+    check("the frozen id label is the Dec 1 name", NQ.ID_LABEL, "NBA 2H over 100.5 · every game · Nov 23 rules")
+    # An id already placed under the old name (data/nba_qlines_production_leads.json, Dec 2) is exactly what the feed rebuilds for the same game.
+    old_id = "2026-11-30|" + lead["route"]["market"] + "|2nd half over 100.5 points · " + NQ.ID_LABEL
+    check("a lead placed under the old name rebuilds to the same id, so it is never re-issued", lead["id"], old_id)
     # The rung, not the configured line, is what the follower confirms (a 101.5 rung is 101.5).
     r2 = row("MIN OKC", "2026-11-30T01:30:00+00:00", 101.5, 0.55)
     l2 = [l for l in NQ.feed(state([r2]), now=NOW)["leads"].values() if l["status"] == "pending"][0]
