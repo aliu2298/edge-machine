@@ -1,5 +1,5 @@
 {
- "board_built_at": "2026-12-03T03:30:45+00:00",
+ "board_built_at": "2026-12-03T04:01:05+00:00",
  "collector_error": null,
  "collector_healthy": true,
  "corners_selections": {},
@@ -40,6 +40,41 @@
    "source": "qlines_2H_over_blind",
    "sport": "nba_2h",
    "status": "hit"
+  },
+  "2026-12-03|KXNBA2HTOTAL-26DEC02ORLDAL-102|2nd half over 101.5 points \u00b7 NBA 2H over 100.5 \u00b7 every game \u00b7 Nov 23 rules": {
+   "away": null,
+   "bet": {
+    "kind": "nba_2h",
+    "n": 101.5
+   },
+   "date": "2026-12-03",
+   "edge_at_log": null,
+   "first_seen": "2026-12-03",
+   "headline": "2nd half over 101.5 points",
+   "home": null,
+   "id": "2026-12-03|KXNBA2HTOTAL-26DEC02ORLDAL-102|2nd half over 101.5 points \u00b7 NBA 2H over 100.5 \u00b7 every game \u00b7 Nov 23 rules",
+   "kickoff": "2026-12-03T01:00Z",
+   "lane": "production",
+   "league": "NBA",
+   "match": "ORL @ DAL",
+   "pair": "qlines_2H_over_blind|nba_2h",
+   "price_at_log": 0.69,
+   "published_at": "2026-12-03T04:01:05+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": null,
+   "route": {
+    "claim": "2nd half over 101.5 points",
+    "event": "401910079",
+    "market": "KXNBA2HTOTAL-26DEC02ORLDAL-102",
+    "outcome": "2nd half over 101.5 points",
+    "outcome_side": "yes",
+    "price_at_log": 0.69,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC02ORLDAL-102",
+   "source": "qlines_2H_over_blind",
+   "sport": "nba_2h",
+   "status": "miss"
   }
  },
  "pairs": {
@@ -50,18 +85,18 @@
    "ready_at": "2026-12-01T12:00:00+00:00",
    "route": "moved by hand on 2026-12-01",
    "routing": {
-    "leads": 1,
+    "leads": 2,
     "problem": null,
-    "routed": 1,
+    "routed": 2,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
     "why": []
    },
    "sandbox_clv": null,
-   "sandbox_n": 1,
-   "sandbox_roi": 0.2042,
-   "sandbox_roi_fee": 0.2043,
+   "sandbox_n": 2,
+   "sandbox_roi": -0.3979,
+   "sandbox_roi_fee": -0.3978,
    "timing": {
     "late": [],
     "timed": 0,
@@ -73,5 +108,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-03T03:30:45+00:00"
+ "updated_at": "2026-12-03T04:01:05+00:00"
 }
