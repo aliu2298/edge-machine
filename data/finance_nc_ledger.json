@@ -2096,20 +2096,49 @@
       "status": "open",
       "title": "NO \u00b7 7,435 or above",
       "yes_bid": 0.09
+    },
+    {
+      "bid": 0.91,
+      "close": "2026-12-03T21:00:00Z",
+      "event": "KXINXU-26DEC03H1600",
+      "id": "KXINXU-26DEC03H1600-T7429.9999",
+      "logged": "2026-12-03T18:31:28.071260+00:00",
+      "name": "S&P 500 above/below",
+      "price": 0.94,
+      "series": "KXINXU",
+      "side": "no",
+      "size": 166.0,
+      "status": "open",
+      "title": "NO \u00b7 7,430 or above",
+      "yes_bid": 0.06
+    },
+    {
+      "bid": 0.88,
+      "close": "2026-12-03T21:00:00Z",
+      "event": "KXINXU-26DEC03H1600",
+      "id": "KXINXU-26DEC03H1600-T7424.9999",
+      "logged": "2026-12-03T18:31:28.071260+00:00",
+      "name": "S&P 500 above/below",
+      "price": 0.9,
+      "series": "KXINXU",
+      "side": "no",
+      "size": 99.0,
+      "status": "open",
+      "title": "NO \u00b7 7,425 or above",
+      "yes_bid": 0.1
     }
   ],
   "error": null,
   "key": "finance_spx_nc_no",
-  "last_run": "2026-12-03T18:01:16.223386+00:00",
-  "last_success": "2026-12-03T18:01:16.223386+00:00",
+  "last_run": "2026-12-03T18:31:28.071260+00:00",
+  "last_success": "2026-12-03T18:31:28.071260+00:00",
   "observation": {
-    "at": "2026-12-03T18:01:16.223386+00:00",
+    "at": "2026-12-03T18:31:28.071260+00:00",
     "eligible": 3,
     "listed": 190,
     "reasons": {
       "Not the 16:00 ET event": 120,
-      "Order-book price, spread, depth or two-sided gate": 1,
-      "Price or spread gate": 66
+      "Price or spread gate": 67
     }
   },
   "picks": [
