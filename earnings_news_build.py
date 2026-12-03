@@ -172,6 +172,9 @@ def _family_row(key, s, preds, comp=None):
                                                               f'{DEFS["runup"]}'))
     if s.get("void"):
         params.append(("Void", f'{s["void"]} (report date moved)'))
+    # 2026-12-03 (Olu): an entered trade always closes; a call that never filled at entry stays out of the record.
+    params.append(("Exit", "the entry's rule with no try cap: a quote every 5 minutes until a print confirms it, so every entered trade closes "
+                           "(from Dec 3; ADI, HD, LLY and AMGN were closed this way). A call that never filled at entry stays a no fill, uncounted."))
     dl = '<dl class="sp-params">' + "".join(f"<dt>{esc(k)}</dt><dd>{esc(v)}</dd>" for k, v in params) + "</dl>"
     body = f'<p class="sp-def">{esc(DEFS[key])}</p>{dl}{_pred_table(preds)}'
     role = s.get("role", "running")
@@ -183,7 +186,11 @@ def _family_row(key, s, preds, comp=None):
         label = NAMES[key]
         body = f'<p class="sp-def">{esc(E.RETIRED_FAMILIES[key][1])}</p>' + body
     else:
-        status = _sig(f'judged after {E.JUDGE_AFTER[5:].replace("-", "/")} · {s["settled"]} settled · {span(preds)}', "n")
+        # 2026-12-03: the Nov 12 - Dec 1 run is over; a running family is read at REVIEW_AT settled (no verdict before it).
+        n = s["settled"]
+        stage = (f"read at {E.REVIEW_AT} settled · {n} of {E.REVIEW_AT}" if n < E.REVIEW_AT else
+                 f"read · decide at {E.DECIDE_AT} settled · {n} settled" if n < E.DECIDE_AT else f"decide · {n} settled")
+        status = _sig(f'{stage} · {span(preds)}', "n")
         label = NAMES[key]
     cmp_cell = (f'{comp.get("settled", 0)} settled, avg net {_pct(comp.get("avg_net"))}'
                 if comp and s.get("role") == "running" and key in JUDGED else "—")
@@ -257,7 +264,9 @@ def section_and_counts(state=None, now=None):
     rows = [row(k) for k in read] + ([divider(f"Too early (under {EARLY} settled)")] + [row(k) for k in early] if early else [])
     caveat = (f'<details class="fold"><summary>Read this first: a headline is not an edge</summary>'
               f'<p class="sm">{esc(CAVEAT)}</p></details>')
-    judged = (f'<p class="sm en-judged">Judged after the Nov 12 – Dec 1 earnings run. Each earnings family is read beside '
+    judged = (f'<p class="sm en-judged">The Nov 12 – Dec 1 earnings run is over. KPI ladder drift (no call in the whole run) and Trader sentiment '
+              f'extremes (losing, most calls unfilled) were retired on Dec 3; Post-earnings drift keeps running and is read at {E.REVIEW_AT} settled.</p>'
+              f'<p class="sm en-judged">Each earnings family is read beside '
               f'every reporting stock (comparison): every stock with a report coming up, bought with no selection, the baseline it '
               f'must beat. (Changes of 2026-11-11: '
               f'{esc(E.ADDENDUM)}.)</p>')

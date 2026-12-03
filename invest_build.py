@@ -135,15 +135,17 @@ def _venue_fold(s):
                     + f'<td>{"regular hours" if f.get("rth") else "off hours"}</td></tr>')
     done = [f for f in fl if f.get("gap_60m") is not None]
     closed = sum(abs(f["gap_60m"]) < abs(f["gap"]) / 2 for f in done)
-    line = (f'{len(fl)} flagged · {len(done)} read at 60 minutes · {closed} of them had closed half the gap'
-            if fl else "no Kalshi-only gap of 1% or more yet")
+    rth_n = sum(1 for f in fl if f.get("rth"))
+    line = (f'{len(fl)} flagged ({rth_n} in regular stock hours, {len(fl) - rth_n} off hours) · {len(done)} read at 60 minutes · '
+            f'{closed} of them had closed half the gap' if fl else "no Kalshi-only gap of 1% or more yet")
     table = ('<div class="tbl"><table><thead><tr><th>When</th><th>Stock</th><th class="num">Gap</th>'
              + "".join(f'<th class="num">+{m}m</th>' for m in I.GAP_LOOK)
              + f'<th>Session</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>') if rows else ""
     return L.fold(f"Kalshi-only gaps · {esc(line)}",
                   '<p class="sm mut">A snapshot where the perp\'s mid sits 1% or more from the stock\'s reference '
-                  'price while the market is open; one per stock an hour. The gap is re-read 5, 15 and 60 minutes '
-                  'later: the snap-back. Forward only, observation.</p>' + table, cls="fold trade-method")
+                  'price while the Kalshi perp is trading; one per stock an hour. The perp trades outside stock market hours too, '
+                  'when the reference is the stock\'s last price: the Session column says which ("regular hours" or "off hours"). '
+                  'The gap is re-read 5, 15 and 60 minutes later: the snap-back. Forward only, observation.</p>' + table, cls="fold trade-method")
 
 
 def _method_fold(s):
