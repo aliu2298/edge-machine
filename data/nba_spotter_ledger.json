@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-03",
  "error": null,
- "last_run": "2026-12-03T03:30:35.465122+00:00",
+ "last_run": "2026-12-03T04:00:44.245576+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -6774,21 +6774,27 @@
      "bid": 0.47,
      "edge": 0.1137,
      "entered": "2026-12-02T23:45:31.414148+00:00",
+     "fee_in": 0.0175,
      "game": "LAL @ NO",
      "game_id": "401910081",
      "id": "spotter_fade:KXNBAPRA-26DEC02LALNOP-LALMTHYBULLE26-10",
      "lead_min": 74.5,
      "night": "2026-12-02",
      "p": 0.5937,
+     "payout": 1.0,
      "pid": "3907498",
      "player": "Matisse Thybulle",
      "price": 0.53,
+     "profit": 0.4525,
+     "ret": 0.8265,
      "rule": "spotter_fade",
      "rung": 10,
+     "settled": "2026-12-03T04:00:44.245576+00:00",
      "side": "no",
+     "sold": false,
      "start": "2026-12-03T01:00:00+00:00",
      "stat": "pra",
-     "status": "open",
+     "status": "won",
      "team": "LAL",
      "ticker": "KXNBAPRA-26DEC02LALNOP-LALMTHYBULLE26-10",
      "unit": "points+rebounds+assists",
@@ -24053,12 +24059,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-01T07:00:32.982116+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-01T07:30:32.760877+00:00",
    "box": 0,
    "due": 0,
@@ -24357,10 +24357,15 @@
    "box": 2,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-03T04:00:44.245576+00:00",
+   "box": 4,
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
-  "2026-12-03T03:30:00+00:00",
   "2026-12-04T00:30:00+00:00",
   "2026-12-04T01:00:00+00:00",
   "2026-12-04T03:00:00+00:00"
