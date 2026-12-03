@@ -714,7 +714,8 @@ def model(d, st, blob, now, nba=None, market=None, closes=None, runs=None, statu
             sr_names.append(top5_dip_production.NAME)
     if arg_dip is not None:
         import arg_dip_production
-        sr_names.append(arg_dip_production.NAME)
+        if not arg_dip_production.ENDED_ON:         # back in the Sandbox 2026-12-03
+            sr_names.append(arg_dip_production.NAME)
     if challenger is not None:
         import challenger_production
         if not challenger_production.ENDED_ON:         # back in the Sandbox 2026-11-28

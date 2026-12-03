@@ -6,6 +6,8 @@ import sys
 import arg_dip_production as X
 import arg_dip_publish as PUB
 
+_ENDED = X.ENDED_ON
+X.ENDED_ON = ""          # these checks are the running lane's machinery; the ended lane is checked at the bottom
 FAILS = []
 UTC = dt.timezone.utc
 
@@ -119,6 +121,13 @@ check("a price outside 0-1 is refused", refused(lambda r: r.update(P=44.0)), Tru
 check("another lane is refused", refused(lambda r: r.update(lane="nba_winmargin_live")), True)
 
 
+
+print("the end switch (back in the Sandbox 2026-12-03, Olu)")
+X.ENDED_ON = _ENDED
+check("ended: the feed is valid, fresh and names no match, so the follower opens no new bid", (X.feed(NOW, fetch)["leads"], X.feed(NOW, fetch)["ended_on"]), ([], "2026-12-03"))
+check("ended: no Production pair, no page inputs", (X.pairs(), X.page_inputs({"quotes": []}, {"pairs": {}}, {"leads": {}, "pairs": {}}, {}, now=NOW)),
+      ({}, ({"quotes": []}, {"pairs": {}}, {"leads": {}, "pairs": {}})))
+check("ended: the stake setting stays", X.STAKE_USD, 1.0)
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)
