@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-03T21:00:42.160325+00:00",
+ "last_run": "2026-12-03T22:00:38.047312+00:00",
  "matches": [
   {
    "day": "2026-11-19",
@@ -7665,6 +7665,50 @@
    "logged": "2026-12-02T23:00:40.267552+00:00",
    "timed": 2,
    "title": "Barcelona v Atl\u00e9tico Madrid",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-03",
+   "entries": [
+    {
+     "ask": 0.48,
+     "bid": 0.47,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.475,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Tottenham",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.5,
+      "depth": 20747.78,
+      "filled": true,
+      "roi": 1.0
+     },
+     "team": "home",
+     "ticker": "KXEPLGAME-26DEC03TOTFUL-TOT",
+     "ts": 1796324400,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401878749",
+   "event": "KXEPLGAME-26DEC03TOTFUL",
+   "goals": 2,
+   "ht": 1796331606,
+   "ko": 1796328000,
+   "labels": {
+    "away": "O-D-",
+    "home": "O+D-"
+   },
+   "league": "EPL",
+   "logged": "2026-12-03T22:00:38.047312+00:00",
+   "timed": 1,
+   "title": "Tottenham Hotspur v Fulham",
    "version": "soccerp4-v1"
   }
  ],
