@@ -55,12 +55,12 @@ GRANDFATHERED = frozenset({
 # Every file and module that can put a lane in front of the follower. A new one must be added here AND to production_lanes().
 KNOWN_FEEDS = frozenset({
     "production_leads.json", "soccer_rules_production_leads.json", "soccer_team_rules_production_leads.json", "econ_production_leads.json",
-    "culture_production_leads.json", "nba_value_production_leads.json", "nba_qlines_production_leads.json", "production_nba_wm_leads.json",
+    "culture_production_leads.json", "nba_value_production_leads.json", "nba_qlines_production_leads.json", "club82_production_leads.json", "production_nba_wm_leads.json",
     "production_nba_wm_nofade_leads.json", "production_o35_leads.json", "production_top5_dip_leads.json", "production_arg_dip_leads.json", "africa_goals_production_leads.json", "challenger_production_leads.json", "gas_week_production_leads.json",
 })
 KNOWN_MODULES = frozenset({
     "production.py", "production_live.py", "production_overview.py", "soccer_rules_production.py", "soccer_team_rules_production.py",
-    "daily_production.py", "culture_production.py", "nba_value_production.py", "nba_qlines_production.py", "nba_wm_production.py", "o35_production.py",
+    "daily_production.py", "culture_production.py", "nba_value_production.py", "nba_qlines_production.py", "club82_production.py", "nba_wm_production.py", "o35_production.py",
     "top5_dip_production.py", "arg_dip_production.py", "live_record_publish.py", "africa_goals_production.py", "challenger_production.py", "gas_week_production.py",
 })
 # Own-engine Production lanes -> the fillsim_regrade lane that grades their own entries.
@@ -83,6 +83,7 @@ def production_lanes(today=None):
     import daily_production as DP
     import nba_value_production as NVP
     import nba_qlines_production as NQP
+    import club82_production as C82P
     import nba_wm_production as NWP
     import o35_production as OP
     import sandbox_track as T
@@ -105,6 +106,8 @@ def production_lanes(today=None):
         out[pair] = "NBA value"
     for pair in NQP.pairs():
         out[pair] = NQP.NAME
+    for pair in C82P.pairs():                             # empty until the page lists it (GO_LIVE)
+        out[pair] = C82P.NAME
     if not _ended(CP, today):
         out[CP.PAIR] = CP.LABEL
     if not _ended(OP, today):
