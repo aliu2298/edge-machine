@@ -170,6 +170,11 @@ def club82_rows(state):
 
 
 # ------------------------------------------------------------------ one basis per row
+def _live_blob():
+    import production_live as PL
+    return PL.load()
+
+
 def _live_ok(row):
     lv = row.get("_live")
     return bool(row.get("prod") and lv and lv.get("n"))
@@ -211,6 +216,15 @@ def display(row, name, spans):
         r["stage_text"] = "Production · no live bet yet" if row.get("prod") else "Sandbox · paper"
         r["read"] = NI.read_text(int(a.get("n") or 0)) + (" · paper record" if row.get("prod") else "")
         r["_basis"] = "paper"
+        closed = None if row.get("prod") else PO.lane_closed(pair, _live_blob())
+        if closed and closed[0]["n"]:                     # a Sandbox row that traded live and was pulled: its closed live record sits beside the paper one
+            rec, first, last = closed
+            roi = f", {fmt.pct(rec['roi'], sign=True)}" if rec.get("roi") is not None else ""
+            r["live_closed"] = f"live {PO._day(last)}, ended: {rec['won']}–{rec['lost']}{roi}"
+            r["stage_text"] = f"Sandbox · paper · live {PO._day(last)}, ended"
+            r["read"] = r["read"] + f" · {r['live_closed']}"
+            r["earlier_html"] = (f'<p class="sm lane-controls"><b>live run ({esc(PO._day(first) if PO._day(first) == PO._day(last) else PO._day(first) + " – " + PO._day(last))}, ended):</b> '
+                                 f'{rec["won"]}–{rec["lost"]}{roi} live, stake-weighted after fees, then pulled. The paper record beside it keeps running.</p>')
     own = row.get("own") or {}
     days = (spans.get((row["name"], row["sport"])) or row.get("span_days") or days_from_entries(own.get("entries"))
             or days_from_entries(own.get("details"), only_read_range=True))     # a lane that prints its own range ('12 game days read, Nov 19 ... to Dec 1')
