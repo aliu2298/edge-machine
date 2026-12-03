@@ -45,7 +45,12 @@ EVIDENCE = "384 bets, won 53.6% at 47.2c, +6.4 points, +10.2% after fees, positi
 ROWS = (("all", "Brazil and Argentina", lambda p: p["rule"] == "YES"),
         ("bra", "Brazil", lambda p: p["rule"] == "YES" and p["league_key"] == "BRA"),
         ("arg", "Argentina", lambda p: p["rule"] == "YES" and p["league_key"] == "ARG"),
-        ("no", "BTTS NO control", lambda p: p["rule"] == "NO"))
+        ("no", "BTTS NO control (Argentina)", lambda p: p["rule"] == "NO" and p["league_key"] == "ARG"))     # the control reads Argentina's matches only (2026-12-03)
+# 2026-12-03 (Olu: over 30 settled and negative): the pooled row and Brazil are retired with their final records; no new Brazil entries.
+# Argentina (7-5) keeps running alone, with the NO control on Argentina's matches. The ledger keeps every earlier entry.
+RETIRED = {"all": dict(on="2026-12-03", reason="negative after more than 30 settled: 27\u201324, \u22120.8% after fees on 51. Argentina keeps running on its own."),
+           "bra": dict(on="2026-12-03", reason="negative after more than 30 settled: 20\u201319, \u22128.3% after fees on 39.")}
+RETIRED_LEAGUES = ("BRA",)
 
 
 def fee(p):
@@ -53,8 +58,8 @@ def fee(p):
 
 
 def retired(key, now=None):
-    """Nothing is retired yet: the pre-registered read is at 50 and 100 bets."""
-    return False
+    """True for a row retired 2026-12-03 (the pooled row, Brazil); the rest keep running."""
+    return key in RETIRED
 
 
 def load(path=PATH):
@@ -96,7 +101,7 @@ def due(fixtures, now):
         return []                                # a settle-only pass adds no entries
     out = []
     for f in fixtures:
-        if f.get("played") or f.get("league") not in LEAGUES:
+        if f.get("played") or f.get("league") not in LEAGUES or LEAGUES[f["league"]][0] in RETIRED_LEAGUES:
             continue
         t = D.instant(f.get("kickoff"))
         if t and WINDOW_MIN[0] * 60 <= (t - now).total_seconds() <= WINDOW_MIN[1] * 60:
@@ -108,7 +113,7 @@ def schedule(fixtures, now):
     """Kickoffs of unplayed matches in the two leagues over the next 14 days, ISO UTC, sorted."""
     out = set()
     for f in fixtures:
-        if f.get("played") or f.get("league") not in LEAGUES:
+        if f.get("played") or f.get("league") not in LEAGUES or LEAGUES[f["league"]][0] in RETIRED_LEAGUES:
             continue
         t = D.instant(f.get("kickoff"))
         if t and now - dt.timedelta(hours=2) <= t <= now + dt.timedelta(days=SCHEDULE_DAYS):

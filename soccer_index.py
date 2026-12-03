@@ -27,7 +27,7 @@ import sport_page as SP
 TOO_EARLY = 10
 # Controls and baselines on this page, folded into the lanes they judge (lane_controls.fold).
 CONTROLS = {
-    "btts_sa_no": dict(label="BTTS NO on the same matches", parents=["btts_sa_all", "btts_sa_bra", "btts_sa_arg"]),
+    "btts_sa_no": dict(label="BTTS NO on the same matches", parents=["btts_sa_arg"]),
     "afq_ctrl_fav": dict(label="favourite to score at 85c or more", parents=["afq_dog_score"]),
     "afq_ctrl_u35": dict(label="NO on over 3.5 under 80c", parents=["afq_u35_80"]),
     "futures_longshot_no_top4": dict(label="Top 4 market", parents=["futures_longshot_no"]),
@@ -103,17 +103,26 @@ def spans_by_source(d):
 
 
 MONTHS = {m: i + 1 for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split())}
-KICK_DAY = re.compile(r"<td>([A-Z][a-z]{2}) (\d{1,2}), \d{1,2}:\d\d")
+KICK_DAY = re.compile(r"<td>([A-Z][a-z]{2}) (\d{1,2})(?:,\s|\s)\d{1,2}:\d\d")      # '<td>Nov 23, 2:00 PM CT' and '<td>Nov 29 04:00 UTC'
+READ_RANGE = re.compile(r"game days read, ([A-Z][a-z]{2}) (\d{1,2}), \d{1,2}:\d\d [AP]M CT to ([A-Z][a-z]{2}) (\d{1,2}), ")   # 'read, Nov 19, 6:00 PM CT to Dec 1, 6:00 PM CT' 
 
 
-def days_from_entries(html, today=None):
+def days_from_entries(html, today=None, only_read_range=False):
     """The kickoff days in an own-ledger lane's entries table ('Nov 23, 2:00 PM CT'): a month after this one's is last year's."""
     today = today or dt.date.today()
     out = []
-    for mon, day in KICK_DAY.findall(html or ""):
+    pairs = [] if only_read_range else list(KICK_DAY.findall(html or ""))
+    for m in READ_RANGE.findall(html or ""):
+        pairs += [m[:2], m[2:]]
+    for mon, day in pairs:
         if mon in MONTHS:
             y = today.year - (1 if MONTHS[mon] > today.month + 1 else 0)
-            out.append(dt.date(y, MONTHS[mon], int(day)))
+            try:
+                d = dt.date(y, MONTHS[mon], int(day))
+            except ValueError:
+                continue
+            if d <= today:                           # a kickoff still to come is not part of the record's dates
+                out.append(d)
     return out
 
 
@@ -202,11 +211,13 @@ def display(row, name, spans):
         r["stage_text"] = "Production · no live bet yet" if row.get("prod") else "Sandbox · paper"
         r["read"] = NI.read_text(int(a.get("n") or 0)) + (" · paper record" if row.get("prod") else "")
         r["_basis"] = "paper"
-    days = spans.get((row["name"], row["sport"])) or row.get("span_days") or days_from_entries((row.get("own") or {}).get("entries"))
+    own = row.get("own") or {}
+    days = (spans.get((row["name"], row["sport"])) or row.get("span_days") or days_from_entries(own.get("entries"))
+            or days_from_entries(own.get("details"), only_read_range=True))     # a lane that prints its own range ('12 game days read, Nov 19 ... to Dec 1')
     if row.get("prod") and pair in PO.FRESH:
         r["span"] = f"from {PO._day(PO.FRESH[pair])}"
     else:
-        r["span"] = span_text(days) if days else (f"since {row['since'][:10]}" if row.get("since") else "dates not recorded")
+        r["span"] = span_text(days) if days else (f"since {row['since'][:10]}" if row.get("since") else ("no settled bets yet" if not int(a.get("n") or 0) else "dates not recorded"))
     if row.get("gone") or row.get("v") == "retired":
         r["stage_text"] = "Retired"
     r["pooled"] = is_pooled(row, name)
@@ -312,7 +323,7 @@ def rules_section(sp, d, rows, now, ev_list, club_state=None):
                  else f'<p class="sp-empty" data-empty="sandbox">No {family} rule is in the Sandbox.</p>')
     if club:
         parts.append(_table(sp, d, now, "club82", "Club 82", "versions v controls", club, scoped))
-    n_gone = len(rows) - len(live)
+    n_gone = len(sp.get("retired") or [])                    # the Retired section's own count, so the header and the section agree
     count = (f'{len(prod)} Production · {len(sand)} Sandbox' + (f' · {len(club)} Club 82' if club else "") + (f' · {n_gone} retired' if n_gone else ""))
     return (f'<section id="rules" class="sp-section"><div class="sp-section-head"><h2>Rules</h2><span class="sm mut">{esc(count)}</span></div>'
             + "".join(parts) + "</section>")

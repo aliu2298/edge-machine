@@ -127,6 +127,7 @@ def template_row(state, lane):
     r = L.row(lane, "soccer", cfg["label"], cfg["market"], L.inplay_record(s["n"], won, s["roi"], s["z"]),
               panel(state, lane), anchor=lane.replace("_", "-"), kind="Pre-match" if cfg["mom"] == "pre" else "In-play",
               note="Watch forward test. Record: taker fills with 50+ contracts of depth, held to settlement, after fees.")
+    r["span_days"] = L.span_of(x.get("day") for x in rows)
     r["pin"] = True        # near the top of the Sandbox list (Olu, 2026-11-08), not sunk with the too-early rows
     return r
 
