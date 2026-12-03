@@ -8998,7 +8998,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-03T04:05:45.109067+00:00",
+ "last_run": "2026-12-03T04:14:26.848682+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -26794,14 +26794,14 @@
    ],
    "pid": "[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXMLSTEAMTOTAL-26DEC02STLLAFC:away\", \"no\"]]",
    "price": 0.84,
-   "profit": null,
+   "profit": 0.1773,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-03T04:02:11.303979+00:00",
    "side": "no",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_team_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXMLSTEAMTOTAL-26DEC02STLLAFC-STL3",
@@ -26817,14 +26817,14 @@
    ],
    "pid": "[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXMLSTEAMTOTAL-26DEC02STLLAFC:home\", \"no\"]]",
    "price": 0.87,
-   "profit": null,
+   "profit": 0.1391,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-03T04:02:11.303979+00:00",
    "side": "no",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_team_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   }
  ],
  "registered": "2026-11-05",
