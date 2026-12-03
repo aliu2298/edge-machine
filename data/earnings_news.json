@@ -164,7 +164,7 @@
    "time": "after-hours"
   }
  ],
- "calendar_at": "2026-12-03T19:00:41Z",
+ "calendar_at": "2026-12-03T20:00:42Z",
  "kpi_reads": [
   {
    "at": "2026-11-07T03:49:31Z",
@@ -8569,9 +8569,19 @@
     "width": 737179.487179488
    },
    "sym": "COST"
+  },
+  {
+   "at": "2026-12-03T20:01:29Z",
+   "event": "KXCOST-26DECCARDS",
+   "read": {
+    "median": 151400000.0,
+    "rungs": 10,
+    "width": 737179.487179488
+   },
+   "sym": "COST"
   }
  ],
- "last_run": "2026-12-03T19:01:34Z",
+ "last_run": "2026-12-03T20:01:34Z",
  "predictions": [
   {
    "call": {
@@ -10112,6 +10122,25 @@
    "side": 0,
    "status": "no_call",
    "sym": "MRVL"
+  },
+  {
+   "call": {
+    "status": "pending"
+   },
+   "entry_due": "2026-12-03T20:01:30Z",
+   "exit_due": "2026-12-10T21:00:00Z",
+   "family": "post_drift",
+   "id": "post_drift:CRM:2026-12-02",
+   "logged_at": "2026-12-03T20:01:30Z",
+   "perp": "KXCRMPERP",
+   "random_side": 1,
+   "reaction": -0.06786,
+   "reason": "Reaction since the last close before the report: -6.8%.",
+   "report": "2026-12-02",
+   "report_time": "after-hours",
+   "side": -1,
+   "status": "pending",
+   "sym": "CRM"
   }
  ],
  "registered": "2026-11-07",
