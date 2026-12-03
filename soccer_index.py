@@ -27,7 +27,7 @@ import sport_page as SP
 TOO_EARLY = 10
 # Controls and baselines on this page, folded into the lanes they judge (lane_controls.fold).
 CONTROLS = {
-    "btts_sa_no": dict(label="BTTS NO on the same matches", parents=["btts_sa_arg"]),
+    "btts_sa_no": dict(label="BTTS NO on Argentina's matches", parents=["btts_sa_arg"]),
     "afq_ctrl_fav": dict(label="favourite to score at 85c or more", parents=["afq_dog_score"]),
     "afq_ctrl_u35": dict(label="NO on over 3.5 under 80c", parents=["afq_u35_80"]),
     "futures_longshot_no_top4": dict(label="Top 4 market", parents=["futures_longshot_no"]),

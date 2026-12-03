@@ -63,10 +63,10 @@ for key in TR.RULES:
     where = "retired" if key in TR.RETIRED else "rules"
     check(f"team rule {key}: one row, in {where}", (src in in_retired) if where == "retired" else (src in srcs), True)
 check("the Production label and team rules are Production rows", {RP.PAIRS[k][0] for k in RP.PAIRS} | {TRP.PAIRS[k][0] for k in TRP.PAIRS} <= prod, True)
-check("the in-play lanes: the cheap NO (retired 2026-11-16, all three rows) is in the Retired fold; the top-5 dip's live lane is out of Production again (2026-11-16), its closed run a Sandbox row; both dips' paper lanes are in the Sandbox",
+check("the in-play lanes: the cheap NO (retired 2026-11-16, all three rows) is in the Retired fold; the top-5 dip's live lane is out of Production again (2026-11-16), its closed run a Sandbox row; the Argentina dip is in the Sandbox and the top-5 dip's paper lane is retired (2026-12-03)",
       ("o35_cheap_no_wave" in prod, "top5_goalless_dip_live" in prod,
        {"o35_cheap_no_wave", "o35_cheap_no_v5", "o35_cheap_no_wave_live"} <= set(in_retired),
-       {"arg_goalless_dip", "top5_goalless_dip", "top5_dip_live_run"} <= srcs - prod), (False, False, True, True))
+       {"arg_goalless_dip", "top5_dip_live_run"} <= srcs - prod and "top5_goalless_dip" in in_retired and "top5_goalless_dip" not in srcs), (False, False, True, True))
 check("the Eredivisie draw v1 is retired (2026-11-12): a Retired row, no longer a live one", ("ere_draw" in srcs, "ere_draw" in in_retired), (False, True))
 check("La Liga under 1.5 v1 is retired (2026-11-12): a Retired row, no longer a live one", ("liga_u15_dog" in srcs, "liga_u15_dog" in in_retired), (False, True))
 check("contenders and Argentina & Brasileirao over 1.5 are in the Retired fold",
