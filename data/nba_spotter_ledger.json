@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-02",
  "error": null,
- "last_run": "2026-12-03T02:00:33.934176+00:00",
+ "last_run": "2026-12-03T02:15:38.051947+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -2031,6 +2031,25 @@
    },
    "spread": -9.5,
    "usable": 109
+  },
+  "401910084": {
+   "at": "2026-12-03T02:15:38.051947+00:00",
+   "batch": 1,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_hold": 0,
+    "spotter_spike": 0
+   },
+   "game": "MIN @ LAC",
+   "night": "2026-12-02",
+   "out": 69,
+   "skipped": {
+    "no quote": 8,
+    "outside 5-60c": 55,
+    "wide": 42
+   },
+   "spread": 4.5,
+   "usable": 102
   },
   "401910085": {
    "at": "2026-12-02T23:45:31.414148+00:00",
@@ -9788,6 +9807,7 @@
     {
      "bid": 0.47,
      "entered": "2026-12-02T22:45:42.149377+00:00",
+     "fee_in": 0.0175,
      "game": "DEN @ PHI",
      "game_id": "401910077",
      "id": "spotter_fade_blind:KXNBA3PT-26DEC02DENPHI-DENJMURRAY27-3",
@@ -9795,15 +9815,20 @@
      "matches": "spotter_fade:KXNBAPRA-26DEC02DENPHI-DENAGORDON32-20",
      "night": "2026-12-02",
      "p": null,
+     "payout": 0.0,
      "pid": "3936299",
      "player": "Jamal Murray",
      "price": 0.53,
+     "profit": -0.5475,
+     "ret": -1.0,
      "rule": "spotter_fade_blind",
      "rung": 3,
+     "settled": "2026-12-03T02:15:38.051947+00:00",
      "side": "no",
+     "sold": false,
      "start": "2026-12-03T00:00:00+00:00",
      "stat": "m3",
-     "status": "open",
+     "status": "lost",
      "team": "DEN",
      "ticker": "KXNBA3PT-26DEC02DENPHI-DENJMURRAY27-3",
      "unit": "threes",
@@ -23582,6 +23607,7 @@
     {
      "bid": 0.47,
      "entered": "2026-12-02T22:45:42.149377+00:00",
+     "fee_in": 0.0175,
      "game": "DEN @ PHI",
      "game_id": "401910077",
      "id": "spotter_spike_blind:KXNBA3PT-26DEC02DENPHI-DENJMURRAY27-3",
@@ -23589,14 +23615,21 @@
      "matches": "spotter_spike:KXNBAAST-26DEC02DENPHI-PHIVEDGECOMBE77-6",
      "night": "2026-12-02",
      "p": null,
+     "payout": 1.0,
      "pid": "3936299",
      "player": "Jamal Murray",
      "price": 0.49,
+     "profit": 0.4711,
+     "ret": 0.9283,
      "rule": "spotter_spike_blind",
      "rung": 3,
+     "settled": "2026-12-03T02:15:38.051947+00:00",
+     "sold": true,
+     "sold_at": "2026-12-03T01:25:26+00:00",
+     "sold_price": 0.98,
      "start": "2026-12-03T00:00:00+00:00",
      "stat": "m3",
-     "status": "open",
+     "status": "won",
      "target": 0.98,
      "team": "DEN",
      "ticker": "KXNBA3PT-26DEC02DENPHI-DENJMURRAY27-3",
@@ -23779,12 +23812,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-01T05:00:39.386453+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
   {
    "at": "2026-12-01T05:30:33.069146+00:00",
    "box": 0,
@@ -24084,10 +24111,15 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-03T02:15:38.051947+00:00",
+   "box": 0,
+   "due": 1,
+   "new": 0
   }
  ],
  "schedule": [
-  "2026-12-03T02:00:00+00:00",
   "2026-12-03T03:30:00+00:00",
   "2026-12-04T00:30:00+00:00",
   "2026-12-04T01:00:00+00:00",
