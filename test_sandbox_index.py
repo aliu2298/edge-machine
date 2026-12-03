@@ -33,7 +33,8 @@ import html as _h
 cells = {re.sub(r"<[^>]+>", "", r[0]): [_h.unescape(re.sub(r"<[^>]+>", "", c)) for c in r]
          for r in (re.findall(r"<td[^>]*>(.*?)</td>", tr) for tr in re.findall(r"<tr>(.*?)</tr>", html)) if r}
 check("the four daily-market families are one Daily Markets row", ("Daily Markets" in cells, "Crypto" in cells, "Econ" in cells), (True, False, False))
-check("NBA, Combo and Trading have rows read from their own engines", all(x in cells for x in ("NBA", "Combo", "Trading")), True)
+check("NBA and Trading have rows read from their own engines", all(x in cells for x in ("NBA", "Trading")), True)
+check("Combo has no row: it closed and was archived 2026-12-03, its one paper combo and its hand picks no longer count", "Combo" in cells, False)
 dm = cells["Daily Markets"]
 check("Daily Markets counts its Sandbox rows and its own-feed Production lane", (dm[1], dm[2]), ("3", "2"))
 cb = next(e for e in B._index_entries(rows, prod)["Daily Markets"] if e["key"] == "crypto_below|crypto_fav")
@@ -44,7 +45,7 @@ check("the best is the live S&P sweep", "S&P 500 opening sweep" in dm[3] and "li
 check("a retired lane is not counted", cells["Soccer"][1], "1")
 check("an archived tab (Cricket) has no row", "Cricket" in cells, False)
 check("each row links to its page", ('href="./daily_markets.html"' in html, 'href="./combo.html"' in html, 'href="./trading.html"' in html,
-                                     'href="./nba.html"' in html), (True, True, True, True))
+                                     'href="./nba.html"' in html), (True, False, True, True))
 check("percentages only, no guarded phrase", ("$" in html, __import__("sandbox_audit").COPY_RE.search(html)), (False, None))
 print("\n" + ("ALL PASS" if not FAILS else f"{len(FAILS)} FAILED"))
 sys.exit(1 if FAILS else 0)

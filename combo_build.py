@@ -12,7 +12,6 @@ import html as _h
 import os
 
 import combo_lane as CL
-import daily_scoreboard as SB
 import lane_names
 import hand_picks as HP
 import daily_track as D
@@ -20,9 +19,12 @@ import site_chrome as C
 import sport_page as SP
 
 KEY = "combo"
+CLOSED = "2026-12-03"
+CLOSED_WHY = ("its crypto leg lane went back to the Sandbox on Dec 3 after a negative live record, and the pre-registration retires the combo at once "
+              "if either lane's singles go under zero.")
+CLOSED_HAND = "No hand pick has been logged since Nov 25, so the hand picks lines are closed as finished records on Dec 3."
 TITLE = "Edge Machine · Combo"
-DESCRIPTION = ("What makes money and what does not across the combo lines: the paper crypto No with S&P No combo, its legs as singles, "
-               "and the hand picks, with the site's verdict on each.")
+DESCRIPTION = ("The closed combo lines, final records kept: the paper crypto No with S&P No combo and the hand picks, with the site's verdict on each.")
 SECTIONS = (("board", "Scoreboard"), ("lines", "Lines"), ("rules", "Rules"))
 PREREG_DOC = "docs/prereg_combo_crypto_sp_2026-11-21.md"
 TEXT = ("Crypto NO with S&P NO, one two-leg paper combo a trading day. Both legs are chosen at the minute the crypto NO lane logs its pick: "
@@ -90,61 +92,6 @@ def combo_line(state):
                 ret=rec["mean_roi"], singles=rec["single_both"], a=stat_a(rois))
 
 
-def crypto_quotes():
-    try:
-        import sandbox_track as T
-        return [q for q in (T.load().get("quotes") or []) if q.get("source") == CL.CRYPTO_LANE and q.get("bet") and q.get("status") in ("won", "lost")], T
-    except Exception:                                           # noqa: BLE001
-        return [], None
-
-
-def crypto_line():
-    qs, T = crypto_quotes()
-    try:
-        a = T.assess(T.load(), CL.CRYPTO_LANE)
-        return dict(key="crypto", name="Crypto No single", n=a["n"], floor=READ, won=a["won"], lost=a["n"] - a["won"], ret=a["roi_fee"], singles=None,
-                    a=dict(n=a["n"], z=a["z"], roi_fee=a["roi_fee"] or 0.0), unit="market-days", live=(live_of(CRYPTO_PAIR) if CRYPTO_PAIR in T.PAIR_OVERRIDES else None),   # back in the Sandbox 2026-12-03: paper only here, the live fills stay on the Production page as history
-                    paper_from=lane_names.start("crypto_fav_band_below"))
-    except Exception:                                           # noqa: BLE001
-        return dict(key="crypto", name="Crypto No single", n=0, floor=READ, won=0, lost=0, ret=None, singles=None, a=dict(n=0, z=0.0, roi_fee=0.0))
-
-
-CRYPTO_PAIR = "crypto_fav_band_below|crypto_fav"
-SP_PAIR = "finance_spx_nc_no|finance_daily"
-
-
-def live_of(pair):
-    """The Production page's own live record for a pair (the same source as Daily Markets), or None when no live file is published."""
-    import production_live as PL
-    return SB.live_pair(pair, PL.load())
-
-
-def sp_all_rows():
-    try:
-        import finance_nc as FN
-        return [r for r in (FN.load().get("picks") or []) if r.get("status") in ("won", "lost", "settled")]
-    except Exception:                                           # noqa: BLE001
-        return []
-
-
-def sp_rows():
-    """The S&P lane's settled picks from the day it entered Production (daily_production.FIN_PROMOTED): the same window the Production page and Daily
-    Markets print (11 market-days), so the lane reads one number everywhere. Its earlier picks (logged from Oct 21, 23 in all) are still listed in
-    its day-by-day fold, marked as from before Production."""
-    import daily_production as DP
-    cut = DP.FIN_PROMOTED[:10]
-    return [r for r in sp_all_rows() if str(r.get("logged", ""))[:10] >= cut]
-
-
-def sp_line():
-    rows = sp_rows()
-    rois = [r.get("profit", 0) / 100 for r in rows]
-    n = len(rows)
-    return dict(key="sp", name="S&amp;P No single", n=n, floor=READ, won=sum(r["status"] == "won" for r in rows), lost=sum(r["status"] != "won" for r in rows),
-                ret=(sum(rois) / n) if n else None, singles=None, a=stat_a(rois), unit="market-days", live=live_of(SP_PAIR),
-                paper_from=lane_names.start("finance_spx_nc_no"))
-
-
 def hand_lines(picks_state):
     counted = [p for p in picks_state["picks"] if HP.is_counted(p)]
     out = [dict(HP.line_stats(counted), key="hand", name="Hand picks · all counted", floor=READ)]
@@ -159,7 +106,7 @@ def hand_lines(picks_state):
 
 
 def all_lines(state, picks_state):
-    return [combo_line(state), crypto_line(), sp_line()] + hand_lines(picks_state)
+    return [combo_line(state)] + hand_lines(picks_state)
 
 
 def read_n(x):
@@ -253,8 +200,8 @@ def scoreboard(lines):
     fold_ = (f'<details class="fold" id="board-early"><summary>Too early (under {SP.TOO_EARLY_N} settled) · {len(early)}</summary>'
              f'<div class="tbl"><table>{HEAD}{"".join(_row(x) for x in early)}</table></div></details>') if early else ""
     return ('<section id="board"><h1>Combo</h1>'
-            '<p class="lede">Ranked on every build, best return first. A line in Production ranks on its live record, the rest on paper. '
-            'Lines with under 10 settled are folded below.</p>'
+            f'<p class="lede"><b>Closed {CLOSED}.</b> Every line here is a finished record: {esc(CLOSED_WHY)} {esc(CLOSED_HAND)} '
+            'Every pick and the context picks stay in the record. The two single lanes that used to sit here, crypto No and S&amp;P No, are on Daily Markets.</p>'
             f'{table}{fold_}<p class="sm mut">{esc(LADDER)}</p></section>')
 
 
@@ -275,17 +222,7 @@ def res_word(v):
 
 
 def combo_fold(state, now, x):
-    today = now.astimezone(D.ET).date().isoformat()
-    r0 = next((r for r in state["days"] if r["day"] == today), None)
-    if r0 is None:
-        head = ("<p class=\"sm\">No combo yet today. Both legs are read in one minute, about 13:35 ET on a weekday, right after the crypto No lane logs its pick.</p>"
-                if now.astimezone(D.ET).weekday() < 5 else "<p class=\"sm\">No combo at weekends: the S&amp;P does not trade.</p>")
-    elif r0["status"] == "no_combo":
-        head = f'<p class="sm"><b>Today: no combo.</b> {esc(r0["reason"])}.</p>'
-    else:
-        head = (f'<p class="sm"><b>Today:</b> {esc(r0["crypto"].get("label") or r0["crypto"]["ticker"])} No at {cents(r0["crypto"]["ask"])} with S&amp;P '
-                f'{esc(r0["sp"].get("title") or r0["sp"]["ticker"])} at {cents(r0["sp"]["ask"])}, read at {esc(when(r0["read_at"]))}. Combo price '
-                f'{cents(r0["price"])} plus the fee, {cents(r0["cost"])} in all; status {esc(r0["status"])}.</p>')
+    head = (f'<p class="sm"><b>Closed {esc(CL.RETIRED_ON)}.</b> No combo is read any more: {esc(CLOSED_WHY)} The final record stays below.</p>')
     rows = []
     for r in sorted((r for r in state["days"] if r["status"] != "no_combo"), key=lambda r: r["day"], reverse=True):
         c, s = r["crypto"], r["sp"]
@@ -312,35 +249,6 @@ def no_combo_note(state):
         return ""
     lines = "".join(f'<li>{esc(", ".join(days))}: {esc(why)}</li>' for why, days in by.items())
     return f'<p class="sm mut">Days with no combo ({sum(len(v) for v in by.values())}):</p><ul class="sm">{lines}</ul>'
-
-
-def crypto_fold(x):
-    qs, T = crypto_quotes()
-    days = collections.defaultdict(list)
-    for q in qs:
-        days[q.get("date") or str(q.get("logged", ""))[:10]].append(q)
-    rows = []
-    for day in sorted(days, reverse=True):
-        es = days[day]
-        legs = "<br>".join(f'{esc(q.get("label") or q["market_id"])} · No at {cents(q["price"])} · {q["status"]}' for q in es)
-        rets = [q["pnl"] / T.STAKE for q in es]
-        w = sum(q["status"] == "won" for q in es)
-        rows.append(f'<tr><td>{esc(day)}</td><td>{legs}</td><td class="num">{w}–{len(es) - w}</td><td class="num">{ret_html(sum(rets) / len(rets))}</td></tr>')
-    body = table(["Day", "Legs, price and result", "Won–lost", "Return"], rows) if rows else "<p class=\"sm\">Nothing settled yet.</p>"
-    note = (f'<p class="sm">The lane buys the No on crypto price ladders at 70c to 80c. The scoreboard counts market-days (one result per coin per day, {x["n"]} so far); '
-            f'this table lists the {len(qs)} picks behind them, so its won\u2013lost counts picks.</p>')
-    return fold("crypto_line", esc(x["name"]), x, note + body)
-
-
-def sp_fold(x):
-    rows = []
-    import daily_production as DP
-    for r in sorted(sp_all_rows(), key=lambda r: str(r.get("logged")), reverse=True):
-        before = " · before Production" if str(r.get("logged", ""))[:10] < DP.FIN_PROMOTED[:10] else ""
-        rows.append(f'<tr><td>{esc(str(r.get("logged", ""))[:10])}</td><td>{esc(r.get("title") or r["id"])} · No at {cents(r["price"])} · {esc(r["status"])}{before}</td>'
-                    f'<td class="num">{ret_html(r.get("profit", 0) / 100)}</td></tr>')
-    body = table(["Day", "Leg, price and result", "Return"], rows) if rows else "<p class=\"sm\">Nothing settled yet.</p>"
-    return fold("sp_line", x["name"], x, '<p class="sm">One S&amp;P 500 No rung a day, 90c to 98c. The scoreboard counts from the day the lane entered Production (Nov 8), the same window as the Production and Daily Markets pages; the picks before it are marked.</p>' + body)
 
 
 def _stamp(p):
@@ -395,7 +303,7 @@ def build(state=None, now=None, picks_state=None):
     lines = all_lines(state, picks_state)
     by = {x["key"]: x for x in lines}
     order = sort_lines(lines)
-    folds = {"combo": combo_fold(state, now, by["combo"]), "crypto": crypto_fold(by["crypto"]), "sp": sp_fold(by["sp"])}
+    folds = {"combo": combo_fold(state, now, by["combo"])}
     hand = hand_folds(picks_state, lines)
     for f in hand:
         folds[f.split('id="', 1)[1].split("_line", 1)[0]] = f

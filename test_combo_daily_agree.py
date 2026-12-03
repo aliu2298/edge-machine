@@ -40,23 +40,11 @@ def daily_row(name):
     return text(daily[i:j])
 
 
-print("the same lane, the same live and paper record on both pages")
-for combo_name, daily_name in (("S&amp;P No single", "S&amp;P near-certain, No 90–98¢ 3h · from Nov 8"),):   # the crypto lane left Production 2026-12-03: its Combo row has no live record and no longer matches Daily Markets
-    c, d = combo_row(combo_name), daily_row(daily_name)
-    live_c, live_d = re.search(r"Live (\d+–\d+|0 settled)", c), re.search(r"Live (\d+–\d+|0 settled)", d)
-    paper_c, paper_d = re.search(r"Paper (\d+–\d+)", c), re.search(r"Paper (\d+–\d+)", d)
-    check(f"{combo_name}: live record", live_c and live_c.group(1), live_d and live_d.group(1))   # crypto: both None, back in the Sandbox 2026-12-03
-    check(f"{combo_name}: paper record", paper_c and paper_c.group(1), paper_d and paper_d.group(1))
-    rc, rd = re.findall(r"(?:Live|Paper) [▲▼]? ?([+−-]\d+\.\d)%", c), re.findall(r"(?:Live|Paper) [▲▼]? ?([+−-]\d+\.\d)%", d)
-    check(f"{combo_name}: live and paper return", rc[:2], rd[:2])
-    check(f"{combo_name}: each record has its dates", (" since " in " " + c, re.search(r"\d{1,2}–", c) is not None or "Live 0 settled" in c), (True, True))
-
-print("\\nthe S&P lane is one count everywhere (11 market-days since it entered Production; 23 logged in all, the earlier ones marked)")
-import daily_production as DP
-check("combo counts from the Production date", len(CB.sp_rows()) <= len(CB.sp_all_rows()), True)
-check("every counted pick is on or after the Production date", all(str(r["logged"])[:10] >= DP.FIN_PROMOTED[:10] for r in CB.sp_rows()), True)
-check("the combo line's paper n is the Daily Markets paper n", (re.search(r"Paper (\d+) market-days", combo_row("S&amp;P No single")) or [None, None])[1],
-      str(re.search(r"Paper (\d+)–(\d+)", daily_row("S&amp;P near-certain, No 90–98¢ 3h · from Nov 8")) and sum(int(x) for x in re.search(r"Paper (\d+)–(\d+)", daily_row("S&amp;P near-certain, No 90–98¢ 3h · from Nov 8")).groups())))
+print("the single lanes left the Combo page (2026-12-03): they live on Daily Markets, once")
+check("no Crypto No single or S&P No single row on the Combo page", (combo_row("Crypto No single"), combo_row("S&amp;P No single")), ("", ""))
+check("no single-lane fold either", ("crypto_line" in combo, "sp_line" in combo), (False, False))
+check("Daily Markets still carries both lanes", ("Crypto favourite band" in daily or "Crypto" in daily, "S&amp;P near-certain, No 90–98¢ 3h · from Nov 8" in daily), (True, True))
+check("the Combo page says it is closed", "Closed 2026-12-03" in text(combo), True)
 
 print("\\ncombo is ranked on every build, with a folded Too early divider")
 lines = [dict(key="x", name="a", n=40, floor=30, won=30, lost=10, ret=0.02, singles=None, a=dict(n=40, z=0, roi_fee=0.02)),

@@ -1771,12 +1771,12 @@ def index_figure(r, blob):
 
 
 # 2026-11-29 (Olu): the Sandbox index covers every page with lanes. A section is a nav page: the Sandbox families map onto it (the four
-# daily-market families are one Daily Markets row), and NBA (its chaos lanes), Combo (its lines) and Trading (its running rules) are read
+# daily-market families are one Daily Markets row), and NBA (its chaos lanes) and Trading (its running rules) are read
 # from their own engines. A lane in Production shows its LIVE record (the Production page's own lanes, passed by the tracker build).
 INDEX_SECTION = {"Crypto": "Daily Markets", "Commodities": "Daily Markets", "Econ": "Daily Markets", "Finance": "Daily Markets",
                  "Weather": "Daily Markets", "Markets": "Daily Markets", "Econ Daily": "Daily Markets", "Finance Daily": "Daily Markets",
                  "finance_daily": "Daily Markets", "gas_week": "Daily Markets", "weather": "Daily Markets"}
-INDEX_PAGE = {"Daily Markets": "daily_markets.html", "NBA": "nba.html", "Combo": "combo.html", "Trading": "trading.html"}
+INDEX_PAGE = {"Daily Markets": "daily_markets.html", "NBA": "nba.html", "Trading": "trading.html"}
 PROD_GROUP_SECTION = {"NBA": "NBA", "Soccer": "Soccer", "Crypto · Econ · S&P": "Daily Markets"}
 PROD_LANES = {}                 # set by main() around the Sandbox render: production.LAST_LANES
 PAGE_HTML = {}                  # set by main() before the Sandbox render: this build's soccer.html and daily_markets.html, which the index reads its rows from
@@ -1788,10 +1788,6 @@ def _prod_section(key, lane):
     if sec:
         return sec
     return "Daily Markets" if any(k in key for k in ("gas", "econ", "finance", "crypto", "commod")) else None
-
-
-# A Combo line that IS a Production lane's live record, read under that lane's pair (combo_build.CRYPTO_PAIR / SP_PAIR): one name for one lane.
-COMBO_PAIR = {"crypto": "crypto_fav_band_below|crypto_fav", "sp": "finance_spx_nc_no|finance_daily"}
 
 
 def index_name(r):
@@ -1850,20 +1846,7 @@ def _index_entries(rows, prod_lanes=None):
             continue
         lv = lane.get("live") or {}
         out.setdefault(sec, []).append(dict(key=key, name=lane["name"], n=lv.get("n") or 0, roi=lv.get("roi"), prod=True, live=True))
-    try:                                                         # Combo: its lines; a line that is a Production lane carries that lane's name and live record
-        import combo_build as CMB
-        import combo_lane as CL
-        import hand_picks as HP
-        for x in CMB.all_lines(CL.load(), HP.load()):
-            pair = COMBO_PAIR.get(x["key"])
-            if pair in prod_lanes:
-                lv = prod_lanes[pair].get("live") or {}
-                out.setdefault("Combo", []).append(dict(key=pair, name=prod_lanes[pair]["name"], n=lv.get("n") or 0, roi=lv.get("roi"), prod=True, live=True))
-                continue
-            out.setdefault("Combo", []).append(dict(key=x["key"], name=html.unescape(str(x.get("name") or x["key"])), n=CMB.read_n(x),
-                                                    roi=CMB.read_ret(x), prod=x.get("live") is not None, live=x.get("live") is not None))
-    except Exception:                                           # noqa: BLE001
-        pass
+    # Combo: closed 2026-12-03 (Olu, Combo page review) and archived: no line is running, so it has no row here (its records are in the Archives).
     try:                                                         # Trading: what trading.html lists as running + scheduled (2026-12-01)
         out["Trading"] = trading_index_entries()
     except Exception:                                           # noqa: BLE001

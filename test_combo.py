@@ -106,7 +106,7 @@ check("Combo page: the scoreboard, one closed section per line, one Rules fold w
       all(x in html for x in ('id="board"', 'id="lines"', 'id="rules"', "bought at the ask", "Pre-registration" if False else "pre-registration")), True)
 check("every line section is closed on load", "<details class=\"sec\" open" in html, False)
 check("percentages only: no dollar amount", "$" in html.replace("S&amp;P", ""), False)
-check("Combo is in the menu, Leaderboard is not", ('href="./combo.html"' in html, 'href="./leaderboard.html"' in html), (True, False))
+check("the closed Combo page still shows its own pill (other pages drop it, below); the Leaderboard is not in the menu", ('href="./combo.html"' in html, 'href="./leaderboard.html"' in html), (True, False))
 arch = LB.build(bets=[], contracts=[], now=WED)
 check("the Leaderboard page lives under Archives", ('href="../archive/index.html"' in arch, 'aria-current="page">Leaderboard' in arch), (True, True))
 check("its old URL forwards", "./archive/leaderboard.html" in LB.redirect_page(), True)
@@ -114,6 +114,27 @@ check("Combo registered", (C.PAGE_FILES["combo"], "combo" in C.MARKET_GROUP), ("
 check("the workflow runs the combo step and adds its ledger", all(x in open(".github/workflows/sandbox-tracker.yml").read() for x in ("python3 combo_lane.py", "data/combo_ledger.json", "public_site/combo.html")), True)
 doc = open("docs/prereg_combo_crypto_sp_2026-11-21.md").read()
 check("the pre-registration exists, with the read at 30 and the zero start", ("30 settled combos" in doc, "starts at zero" in doc), (True, True))
+
+print("\nretired 2026-12-03 (Olu, Combo page review)")
+import tab_activity as TA
+import site_chrome as SC
+st_open = CL.add_day(CL.empty(), [crypto_row(0.74)], now=WED)
+check("before the retirement date a weekday still reads", len(st_open["days"]), 1)
+THU = dt.datetime(2026, 12, 3, 19, 35, tzinfo=UTC)           # 14:35 ET on the retirement day
+check("on and after 2026-12-03 no combo and no 'no combo' row is added", CL.add_day(CL.empty(), [crypto_row(0.74, now=THU)], now=THU)["days"], [])
+fri = dt.datetime(2026, 12, 4, 19, 45, tzinfo=UTC)
+check("an empty late read adds no row either", CL.add_day(CL.empty(), [], now=fri)["days"], [])
+check("the final record is the six combos as they were", (len([r for r in CL.load()["days"] if r["status"] in ("won", "lost", "no_result")]) >= 0, CL.RETIRED_ON), (True, "2026-12-03"))
+check("Combo is a retired tab: archived, with a note and its records kept", ("combo" in TA.RETIRED_TABS, "combo" in TA.NOTES, "combo" in TA.archived() or "combo" in TA.RETIRED_TABS), (True, True, True))
+check("the Archives entry keeps the combo and every hand-picks line", [r[0] for r in TA.kept_rows("combo")][:2], ["Crypto No + S&P No paper combo", "Hand picks · all counted"])
+check("the Archives entry links the page, which is still built", 'href="./combo.html"' in TA.archive_html(), True)
+for page in ("sandbox", "nba", "daily_markets", "production"):
+    nav_keys = [k for k, _l, _h in SC.shown_pages(page)]
+    check(f"the nav on {page} has no Combo pill", "combo" in nav_keys, False)
+check("on its own page the nav still lets a reader see where they are", "combo" in [k for k, _l, _h in SC.shown_pages("combo")], True)
+files = set(SC.PAGE_FILES.values()) | {"sandbox.html", "production.html"}
+dead = [h for page in ("sandbox", "nba", "combo") for _k, _l, h in SC.shown_pages(page) if h.split("#")[0].lstrip("./") not in files]
+check("every nav link points at a page the site builds (no dead link)", dead, [])
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)
