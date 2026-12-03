@@ -1,5 +1,5 @@
 {
- "board_built_at": "2026-12-03T19:23:42+00:00",
+ "board_built_at": "2026-12-03T19:34:50+00:00",
  "corners_selections": {
   "kalshi:26NOV24RMAPSV": "2026-11-24|Real Madrid|PSV Eindhoven|10+ corners \u00b7 Corners total fade, Champions League",
   "kalshi:26NOV25SPOMUN": "2026-11-25|Sporting CP|Manchester United|7+ corners \u00b7 Corners total fade, Champions League",
@@ -758,7 +758,7 @@
    "kickoff": "2026-12-03T22:05Z",
    "lane": "production",
    "last_seen": "2026-12-03",
-   "last_seen_at": "2026-12-03T19:23:42+00:00",
+   "last_seen_at": "2026-12-03T19:34:50+00:00",
    "league": "Crypto \u00b7 Favourite band",
    "match": "Bitcoin price on Dec 3, 2026",
    "pair": "crypto_fav_band_below|crypto_fav",
@@ -780,6 +780,80 @@
    "sport": "crypto_fav",
    "status": "pending"
   },
+  "2026-12-03|KXHYPED-26DEC0317-T64.9999|Below $65 at the close \u00b7 Crypto favourite band, below": {
+   "away": null,
+   "bet": {
+    "kind": "ladder",
+    "side": "no"
+   },
+   "date": "2026-12-03",
+   "edge_at_log": null,
+   "first_seen": "2026-12-03",
+   "headline": "Below $65 at the close",
+   "home": null,
+   "id": "2026-12-03|KXHYPED-26DEC0317-T64.9999|Below $65 at the close \u00b7 Crypto favourite band, below",
+   "kickoff": "2026-12-03T22:05Z",
+   "lane": "production",
+   "last_seen": "2026-12-03",
+   "last_seen_at": "2026-12-03T19:34:50+00:00",
+   "league": "Crypto \u00b7 Favourite band",
+   "match": "HYPE price on Dec 3, 2026",
+   "pair": "crypto_fav_band_below|crypto_fav",
+   "price_at_log": 0.79,
+   "published_at": "2026-12-03T19:34:50+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 150,
+   "route": {
+    "claim": "Below $65 at the close",
+    "event": "KXHYPED-26DEC0317",
+    "market": "KXHYPED-26DEC0317-T64.9999",
+    "outcome": "$65 or above",
+    "outcome_side": "no",
+    "price_at_log": 0.79,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "crypto_fav_band_below:KXHYPED-26DEC0317-T64.9999",
+   "source": "crypto_fav_band_below",
+   "sport": "crypto_fav",
+   "status": "pending"
+  },
+  "2026-12-03|KXSOLD-26DEC0317-T66.9999|Below $67 at the close \u00b7 Crypto favourite band, below": {
+   "away": null,
+   "bet": {
+    "kind": "ladder",
+    "side": "no"
+   },
+   "date": "2026-12-03",
+   "edge_at_log": null,
+   "first_seen": "2026-12-03",
+   "headline": "Below $67 at the close",
+   "home": null,
+   "id": "2026-12-03|KXSOLD-26DEC0317-T66.9999|Below $67 at the close \u00b7 Crypto favourite band, below",
+   "kickoff": "2026-12-03T22:05Z",
+   "lane": "production",
+   "last_seen": "2026-12-03",
+   "last_seen_at": "2026-12-03T19:34:50+00:00",
+   "league": "Crypto \u00b7 Favourite band",
+   "match": "SOL price on Dec 3, 2026",
+   "pair": "crypto_fav_band_below|crypto_fav",
+   "price_at_log": 0.71,
+   "published_at": "2026-12-03T19:34:50+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 150,
+   "route": {
+    "claim": "Below $67 at the close",
+    "event": "KXSOLD-26DEC0317",
+    "market": "KXSOLD-26DEC0317-T66.9999",
+    "outcome": "$67 or above",
+    "outcome_side": "no",
+    "price_at_log": 0.71,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "crypto_fav_band_below:KXSOLD-26DEC0317-T66.9999",
+   "source": "crypto_fav_band_below",
+   "sport": "crypto_fav",
+   "status": "pending"
+  },
   "2026-12-05|Fortuna Sittard|PEC Zwolle|Over 1.5 goals \u00b7 Eredivisie over 1.5, underdog priced 3.21-4.00": {
    "away": "PEC Zwolle",
    "bet": {
@@ -795,7 +869,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "lane": "production",
    "last_seen": "2026-12-03",
-   "last_seen_at": "2026-12-03T19:23:42+00:00",
+   "last_seen_at": "2026-12-03T19:34:50+00:00",
    "league": "Eredivisie",
    "match": "Fortuna Sittard v PEC Zwolle",
    "pair": "ere_o15|soccer_o15",
@@ -826,9 +900,9 @@
    "ready_at": "2026-10-21T00:47:16+00:00",
    "route": "moved by hand on 2026-10-20",
    "routing": {
-    "leads": 18,
+    "leads": 20,
     "problem": null,
-    "routed": 18,
+    "routed": 20,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -840,7 +914,7 @@
    "sandbox_roi_fee": 0.0853,
    "timing": {
     "late": [],
-    "timed": 1,
+    "timed": 3,
     "under_target": 0
    }
   },
@@ -974,5 +1048,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-03T19:23:42+00:00"
+ "updated_at": "2026-12-03T19:34:50+00:00"
 }
