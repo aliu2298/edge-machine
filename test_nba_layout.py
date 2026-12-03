@@ -45,7 +45,7 @@ import nba_qlines_production as QP
 PROD_LIVE = QP.PAIR in (QP.pairs() or {})
 check("three tiles: open bets, rules running, the live record (the 2H over line once it is listed, else the retired win margin history)",
       [re.sub(r"<[^>]+>", "", t) for t in re.findall(r'<div class="tile"><b[^>]*>.*?</b><span>(.*?)</span>', main)][:4],
-      ["open bets", "rules running", "2H over every game · live" if PROD_LIVE else "win margin, retired · W–F–L"])
+      ["open bets", "rules running", "NBA 2H over · control · live" if PROD_LIVE else "win margin, retired · W–F–L"])
 check("no filter chips: one table", ('data-filter="stage"' in main, 'data-filter="scope"' in main), (False, False))
 
 sp = main[main.find('<section id="spotter"'):main.find('<section id="tracker"')]

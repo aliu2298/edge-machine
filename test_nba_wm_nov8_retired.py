@@ -45,7 +45,7 @@ tiles = h[h.find('class="tiles sp-tiles"'):h.find('class="tiles sp-tiles"') + 15
 import nba_qlines_production as _QP
 _live = _QP.PAIR in (_QP.pairs() or {})                   # 2026-12-01: the 2H over line in every game takes the live tile once listed
 check("the live tile is the retired win margin history while no NBA lane is live, the 2H over line once it is; no since-Production tile",
-      ("win margin, retired · W–F–L" in tiles, "2H over every game · live" in tiles, "since Production" in tiles), (not _live, _live, False))
+      ("win margin, retired · W–F–L" in tiles, "NBA 2H over · control · live" in tiles, "since Production" in tiles), (not _live, _live, False))
 import nba_qlines_build as QB
 check("the 2H over control takes the live tile only once nba_qlines_production lists its pair (never data/stages.json)",
       (QB.prod_pair("2H", "over", "v1", listing={}), QB.prod_pair("2H", "over", "v1", listing={"qlines_2H_over_blind|nba_2h": {"stage": "production"}}),
