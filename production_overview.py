@@ -148,6 +148,18 @@ def lane_earlier(key, live_blob):
     return tally(rows, False), sp[0], sp[1], FRESH[key]
 
 
+def lane_closed(key, live_blob):
+    """(record, first day, last day) of a pair's live orders when the pair is NOT running live any more (a Sandbox row that traded live and was pulled), else None.
+    A Sandbox row never shows paper only while the follower holds live orders for it."""
+    if PL.OWN_PAIRS.get(key):
+        return None
+    rows = list(((live_blob or {}).get("pairs") or {}).get(key, {}).get("orders") or [])
+    if not rows:
+        return None
+    sp = _span(rows)
+    return tally(rows, False), sp[0], sp[1]
+
+
 def combine(parts):
     """The combined record of several lanes: counts add, the return is stake-weighted across all their settled bets."""
     num = sum(p["num"] for p in parts)
