@@ -297,7 +297,7 @@ def prod_rows(live, now=None, listing=None):
     r = PL.record(((live or {}).get("pairs") or {}).get(key, {}).get("orders") or [])
     a = dict(n=r["n"], won=r["won"], n_price=0, roi_fee=r["roi"], expected=None, unit="bet")
     since = str(QP.GO_LIVE or "")[:10]
-    name = "NBA 2H over · control"              # 2026-12-03 (Olu: one name everywhere); the feed/Production rename (id kept stable) is Production Moves'
+    name = QP.NAME                              # one name on every page and in the feed (2026-12-03); the lead id uses QP.ID_LABEL
     return [dict(name=key.split("|")[0], sport=key.split("|")[1], meta=dict(label=name, kind="Rule"), a=a, prod=True, open=r["open"], since=since,
                  v="early" if r["n"] < 10 else "promising" if (r["roi"] or 0) > 0 else "behind", anchor="qlines-2h-prod", label=name,
                  market="2nd half total over 100.5 · every game", stage_text="Production · live", control=None,
