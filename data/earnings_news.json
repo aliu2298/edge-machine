@@ -164,7 +164,7 @@
    "time": "after-hours"
   }
  ],
- "calendar_at": "2026-12-03T08:00:33Z",
+ "calendar_at": "2026-12-03T09:20:36Z",
  "kpi_reads": [
   {
    "at": "2026-11-07T03:49:31Z",
@@ -8447,9 +8447,21 @@
     "width": 737179.487179488
    },
    "sym": "COST"
+  },
+  {
+   "at": "2026-12-03T09:01:32Z",
+   "event": "KXCOST-26DECCARDS",
+   "read": null,
+   "sym": "COST"
+  },
+  {
+   "at": "2026-12-03T09:21:29Z",
+   "event": "KXCOST-26DECCARDS",
+   "read": null,
+   "sym": "COST"
   }
  ],
- "last_run": "2026-12-03T08:01:28Z",
+ "last_run": "2026-12-03T09:21:51Z",
  "predictions": [
   {
    "call": {
@@ -9105,16 +9117,47 @@
    "sym": "DIS"
   },
   {
+   "baselines": {
+    "random": {
+     "entry": 6.7868,
+     "entry_ts": 1794946020,
+     "exit": 7.0683,
+     "exit_ts": 1795555800,
+     "net": -0.043878,
+     "status": "settled"
+    },
+    "spy": {
+     "entry": 14.5624,
+     "entry_ts": 1794945720,
+     "exit": 14.3804,
+     "exit_ts": 1795554000,
+     "net": -0.014898,
+     "status": "settled"
+    },
+    "up": {
+     "entry": 6.764,
+     "entry_ts": 1794945720,
+     "exit": 7.0672,
+     "exit_ts": 1795554900,
+     "net": 0.042426,
+     "status": "settled"
+    }
+   },
    "call": {
     "entry": 6.7868,
     "entry_ts": 1794946020,
-    "status": "exit_no_fill"
+    "exit": 7.0683,
+    "exit_ts": 1795555800,
+    "net": -0.043878,
+    "status": "settled"
    },
    "entry_due": "2026-11-17T20:01:11Z",
    "exit_due": "2026-11-24T21:00:00Z",
    "family": "post_drift",
+   "graded_at": "2026-12-03T09:21:30Z",
    "id": "post_drift:HD:2026-11-17",
    "logged_at": "2026-11-17T20:01:11Z",
+   "net": -0.043878,
    "perp": "KXHDPERP",
    "random_side": -1,
    "reaction": -0.02562,
@@ -9122,7 +9165,7 @@
    "report": "2026-11-17",
    "report_time": "pre-market",
    "side": -1,
-   "status": "exit_no_fill",
+   "status": "settled",
    "sym": "HD"
   },
   {
@@ -9250,23 +9293,54 @@
    "sym": "NVDA"
   },
   {
+   "baselines": {
+    "random": {
+     "entry": 27.7849,
+     "entry_ts": 1795033020,
+     "exit": 27.0071,
+     "exit_ts": 1795119360,
+     "net": 0.025594,
+     "status": "settled"
+    },
+    "spy": {
+     "entry": 14.6219,
+     "entry_ts": 1795032720,
+     "exit": 14.3339,
+     "exit_ts": 1795118460,
+     "net": -0.022096,
+     "status": "settled"
+    },
+    "up": {
+     "entry": 27.711,
+     "entry_ts": 1795032420,
+     "exit": 27.0773,
+     "exit_ts": 1795121160,
+     "net": -0.025268,
+     "status": "settled"
+    }
+   },
    "call": {
     "entry": 27.711,
     "entry_ts": 1795032420,
-    "status": "exit_no_fill"
+    "exit": 27.0773,
+    "exit_ts": 1795121160,
+    "net": -0.025268,
+    "status": "settled"
    },
    "crowd_up": 0.712,
    "day": "2026-11-18",
    "entry_due": "2026-11-18T20:01:30Z",
    "exit_due": "2026-11-19T20:01:00Z",
    "family": "sentiment",
+   "graded_at": "2026-12-03T09:21:30Z",
    "id": "sentiment:LLY:2026-11-18",
    "logged_at": "2026-11-18T20:01:30Z",
+   "net": -0.025268,
    "perp": "KXLLYPERP",
    "random_side": -1,
    "reason": "Kalshi traders 71% Up on 24h taker volume.",
    "side": 1,
-   "status": "exit_no_fill",
+   "status": "settled",
    "sym": "LLY"
   },
   {
@@ -9516,16 +9590,42 @@
    "sym": "UBER"
   },
   {
+   "baselines": {
+    "random": {
+     "entry": 6.3335,
+     "entry_ts": 1795551720,
+     "exit": 6.9966,
+     "exit_ts": 1796252760,
+     "net": -0.107097,
+     "status": "settled"
+    },
+    "spy": {
+     "entry": 14.3128,
+     "entry_ts": 1795550520,
+     "exit": 14.7746,
+     "exit_ts": 1796245200,
+     "net": 0.029865,
+     "status": "settled"
+    },
+    "up": {
+     "status": "no_fill"
+    }
+   },
    "call": {
     "entry": 6.3335,
     "entry_ts": 1795551720,
-    "status": "exit_no_fill"
+    "exit": 6.9966,
+    "exit_ts": 1796252760,
+    "net": -0.107097,
+    "status": "settled"
    },
    "entry_due": "2026-11-24T20:01:30Z",
    "exit_due": "2026-12-02T21:00:00Z",
    "family": "post_drift",
+   "graded_at": "2026-12-03T09:21:30Z",
    "id": "post_drift:ADI:2026-11-24",
    "logged_at": "2026-11-24T20:01:30Z",
+   "net": -0.107097,
    "perp": "KXADIPERP",
    "random_side": -1,
    "reaction": -0.17046,
@@ -9533,7 +9633,7 @@
    "report": "2026-11-24",
    "report_time": "pre-market",
    "side": -1,
-   "status": "exit_no_fill",
+   "status": "settled",
    "sym": "ADI"
   },
   {
@@ -9720,23 +9820,54 @@
    "sym": "MU"
   },
   {
+   "baselines": {
+    "random": {
+     "entry": 9.415,
+     "entry_ts": 1796070120,
+     "exit": 9.3395,
+     "exit_ts": 1796157660,
+     "net": -0.010419,
+     "status": "settled"
+    },
+    "spy": {
+     "entry": 14.6705,
+     "entry_ts": 1796068920,
+     "exit": 14.7872,
+     "exit_ts": 1796156160,
+     "net": 0.005555,
+     "status": "settled"
+    },
+    "up": {
+     "entry": 9.415,
+     "entry_ts": 1796070120,
+     "exit": 9.3395,
+     "exit_ts": 1796157660,
+     "net": -0.010419,
+     "status": "settled"
+    }
+   },
    "call": {
     "entry": 9.415,
     "entry_ts": 1796070120,
-    "status": "exit_no_fill"
+    "exit": 9.3395,
+    "exit_ts": 1796157660,
+    "net": -0.010419,
+    "status": "settled"
    },
    "crowd_up": 0.688,
    "day": "2026-11-30",
    "entry_due": "2026-11-30T20:01:27Z",
    "exit_due": "2026-12-01T20:01:00Z",
    "family": "sentiment",
+   "graded_at": "2026-12-03T09:21:30Z",
    "id": "sentiment:AMGN:2026-11-30",
    "logged_at": "2026-11-30T20:01:27Z",
+   "net": -0.010419,
    "perp": "KXAMGNPERP",
    "random_side": 1,
    "reason": "Kalshi traders 69% Up on 24h taker volume.",
    "side": 1,
-   "status": "exit_no_fill",
+   "status": "settled",
    "sym": "AMGN"
   },
   {
