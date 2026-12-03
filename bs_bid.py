@@ -57,7 +57,8 @@ GROUPS = {
     # after fees is positive at both reads and above +5% at 60 (the study's pre-registration text); no t or first-fill condition.
     "cricket": dict(label="Cricket", series=("KXT20MATCH", "KXODIMATCH", "KXTESTMATCH", "KXWT20MATCH", "KXWODIMATCH", "KXWTESTMATCH",
                                              "KXCRICKETT20IMATCH", "KXCRICKETODIMATCH", "KXCRICKETTESTMATCH"),
-                    hours=12, maker=False, unit="match", market="Match winner", watch="a lead, not a pass", read_at=(30, 60), keep_roi=0.05),
+                    hours=12, maker=False, unit="match", market="Match winner", watch="a lead, not a pass", read_at=(30, 60), keep_roi=0.05,
+                    retired=dict(on="2026-12-03", reason="negative on every column (57 fills in 24 of 348 matches watched: -12.7% at 25 seconds, -18.2% at 2 seconds, -6.7% on the first fill of each match); read 'not positive' at 30, and three fills short of the 60 read cannot turn it")),
 }
 GROUP_OF = {s: g for g, c in GROUPS.items() for s in ((c["series"],) if isinstance(c["series"], str) else c["series"])}
 RULES = {False: F.HONEST, True: dataclasses.replace(F.HONEST, maker_rate=0.0175)}
@@ -106,6 +107,8 @@ def settled_events(series, get=D.get):
 def todo(events, state, series):
     """[(day, event, market, series)] of the event days from FROM_DAY whose market has a result and is not in the ledger yet."""
     out = []
+    if (GROUPS.get(GROUP_OF.get(series)) or {}).get("retired"):         # a retired watch replays nothing more (cricket, 2026-12-03); its record stays
+        return out
     for ev in events:
         day = N.event_day(ev.get("event_ticker"))
         if not day or day < FROM_DAY:
@@ -201,14 +204,15 @@ def records(state):
     for g in GROUPS:
         rows = bets(state, g, HEADLINE)
         head, cmp, first = N.stat(rows), N.stat(bets(state, g, COMPARE)), N.stat(first_fills(rows))
-        out[g] = dict(headline=head, compare=cmp, first=first, read=read_text(head, first, g, rows),
+        rt = GROUPS[g].get("retired")
+        out[g] = dict(headline=head, compare=cmp, first=first, read=f'retired {rt["on"]}: {rt["reason"]}' if rt else read_text(head, first, g, rows),
                       games=len({v["event"] for v in state["markets"].values() if v["group"] == g}))
     return out
 
 
 def main():
     state = load()
-    events = {s: settled_events(s) for s in GROUP_OF}
+    events = {s: settled_events(s) for s in GROUP_OF if not GROUPS[GROUP_OF[s]].get("retired")}
     n = run(state, events)
     save(state)
     r = records(state)
