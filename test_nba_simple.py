@@ -25,7 +25,7 @@ def row(name, n, won, roi, control=None, prod=False):
 
 
 print("columns and cells")
-check("exactly six columns", S.HEAD, ("Rule", "Live W–L", "Live ROI", "Control W–L", "Control ROI", "Settled"))
+check("exactly six columns; the paper columns are W–L and ROI (2026-12-03: only the Production row says Live)", S.HEAD, ("Rule", "W–L", "ROI", "Control W–L", "Control ROI", "Settled"))
 c = S.cells(row("1Q under 59.5 · Nov 23 rules", 7, 5, 0.12, dict(n=20, won=15, ret=0.04)))
 txt = [re.sub(r"<[^>]+>", "", x) for x in re.findall(r'data-l="[^"]+">(.*?)</span>', c)]
 check("live W–L, live ROI, control W–L, control ROI, settled against the next read", txt, ["5–2", "+12.0%", "15–5", "+4.0%", "7 / 10"])
@@ -46,10 +46,10 @@ listing = {QP.PAIR: dict(stage="production")}
 live = {"pairs": {QP.PAIR: {"orders": [dict(st="won", w=1.0, r=0.25), dict(st="lost", w=1.0, r=-1.0), dict(st="open")]}}}
 pr = NP.prod_rows(live, listing=listing)
 check("the 2H over line in every game, in Production, with the follower's live record and no control",
-      [(r["label"], r["prod"], r["a"]["n"], r["a"]["won"], r["control"]) for r in pr], [(QP.NAME, True, 2, 1, None)])
+      [(r["label"], r["prod"], r["a"]["n"], r["a"]["won"], r["control"]) for r in pr], [("NBA 2H over · control", True, 2, 1, None)])
 check("before it is listed there is no Production row", NP.prod_rows(live, listing={}), [])
 top = S.order(pr + [r for r in rows if not r["prod"]])[0]
-check("it sits at the top with a Live · Production tag", (top["label"], "Live · Production" in S.cells(top)), (QP.NAME, True))
+check("it sits at the top with a Live · Production tag", (top["label"], "Live · Production" in S.cells(top)), ("NBA 2H over · control", True))
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)

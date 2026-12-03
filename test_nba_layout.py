@@ -69,12 +69,13 @@ check("the four paper comparison rows (version 3 YES, 75% NO bid, version 5 YES 
       ([("nba_wm_nofade_75", "sandbox"), ("nba_wm_nofade_v5", "sandbox"), ("nba_wm_yes_v3", "sandbox"), ("nba_wm_yes_v5", "sandbox")], True, False))
 check("columns (2026-11-30, Olu: simple reads): rule, live W–L, live ROI, control W–L, control ROI, settled",
       [re.sub(r"<[^>]+>", "", c) for c in re.findall(r'<span class="sp-cell[^"]*">(.*?)</span>', r_prod[r_prod.find("sp-head-line"):r_prod.find("</div>", r_prod.find("sp-head-line"))])],
-      ["Rule", "Live W–L", "Live ROI", "Control W–L", "Control ROI", "Settled"])
+      ["Rule", "W–L", "ROI", "Control W–L", "Control ROI", "Settled"])
 check("the Rules section is ONE open table, no fold: Club 90's 36 rules, the margin paper lanes, and the 2H over Production row on top once listed",
       ('data-list="rules"' in r_prod, r_prod[:r_prod.find('data-list="rules"')].count('<details'), len(re.findall(r'data-sport="nba_qlines"', r_prod)),
        f"{1 if PROD_LIVE else 0} in Production" in r_prod, len(re.findall(r'class="sp-rule nba-simple', r_prod)),
        re.search(r'class="sp-rule nba-simple[^"]*"(?: id="([^"]+)")?', r_prod).group(1) == "qlines-2h-prod", "Live · Production" in r_prod),
-      (True, 0, 36, True, 39 if PROD_LIVE else 38, PROD_LIVE, PROD_LIVE))
+      # 2026-12-03: 13 losing over rules and YES 6-10 retired, 18 fades added: 23 kept Club 90 rules + 18 fades = 41 nba_qlines rows; + the 85% NO lane
+      (True, 0, 41, True, 43 if PROD_LIVE else 42, PROD_LIVE, PROD_LIVE))
 v3 = V3.load()
 _v4p = V4P.load()
 cur = _v4p if _v4p.get("since") else v3     # the record the page headlines: version 4 once it has a first night, else version 3

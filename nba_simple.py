@@ -14,7 +14,8 @@ import html as _h
 import sport_page as SP
 
 EARLY = 10
-HEAD = ("Rule", "Live W–L", "Live ROI", "Control W–L", "Control ROI", "Settled")
+# 2026-12-03 (Olu): "Live" means traded live on the Soccer page, so the paper columns are W–L and ROI; only the Production row says Live.
+HEAD = ("Rule", "W–L", "ROI", "Control W–L", "Control ROI", "Settled")
 
 
 def esc(x):
@@ -61,8 +62,8 @@ def cells(r):
     name = r.get("label") or r["name"]
     return (f'<span class="sp-cell sp-c-name"><span class="sp-chev" aria-hidden="true">›</span><b class="sp-name" title="{esc(name)}">{esc(name)}</b>'
             f'{f"<span class=\"sp-badges\">{tag}</span>" if tag else ""}<span class="sr-only"> · Rule details</span></span>'
-            f'<span class="sp-cell num" data-l="Live W–L">{wl(won, n)}</span>'
-            f'<span class="sp-cell num{_tone(roi if n else None)}" data-l="Live ROI">{pct(roi) if n else "—"}</span>'
+            f'<span class="sp-cell num" data-l="W–L">{wl(won, n)}</span>'
+            f'<span class="sp-cell num{_tone(roi if n else None)}" data-l="ROI">{pct(roi) if n else "—"}</span>'
             f'<span class="sp-cell num" data-l="Control W–L">{wl(int(c.get("won") or 0), cn) if c else "—"}</span>'
             f'<span class="sp-cell num{_tone(c.get("ret") if c and cn else None)}" data-l="Control ROI">{pct(c.get("ret")) if c and cn else "—"}</span>'
             f'<span class="sp-cell num" data-l="Settled">{settled(n)}</span>')
@@ -100,7 +101,8 @@ def rules_html(sp, d, rows, now, _ev_list=()):
     n_prod = sum(1 for r in active if r.get("prod"))
     count = f'{len(active)} rules · {n_prod} in Production · {n_early} too early (under {EARLY} settled, greyed)'
     return (f'<section id="rules" class="sp-section"><div class="sp-section-head"><h2>Rules</h2><span class="sm mut">{esc(count)}</span></div>'
-            '<p class="sm mut">Live = the rule\'s own paper record from its first live night, no backfill. Control = the same line in every game '
-            '(or the lane\'s blind set) over the same nights. Click a rule for its market, the record with the backfill, the verdict and the bets.</p>'
+            '<p class="sm mut">W–L and ROI are each rule\'s paper record, logged as the games happened (no backfill); only a row tagged Live · Production '
+            'is traded live. Control = the same line in every game (or the lane\'s blind set, or the every-game fade) over the same nights. Click a rule '
+            'for its market, the record with the backfill, the verdict and the bets.</p>'
             f'<div class="sp-rules-list nba-simple-list" data-list="rules"><div class="sp-line sp-head-line is-simple" aria-hidden="true">{head}</div>'
             f'{body or "<p class=\"sp-empty\">No NBA rule is running.</p>"}</div></section>')

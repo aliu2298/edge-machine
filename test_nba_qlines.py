@@ -171,9 +171,9 @@ print("\npage")
 html = B.section(st, doc)
 check("eight collapsed folds (bets, the six sections, rule details), none open", (html.count('class="fold nba-qline"'), bool(re.search(r"<details[^>]*\bopen\b", html))), (8, False))
 check("the sections in order", [s for s in ("1q", "2q", "3q", "4q", "1h", "2h") if f'id="qlines-{s}"' in html], ["1q", "2q", "3q", "4q", "1h", "2h"])
-check("one line a rule (Nov 23, Nov 25 cushion, Nov 25 value, control), each with the read rule", [x for x in ("Nov 23 rules", "Nov 25 cushion rules", "Nov 25 value rules", "every game (control)") if f"<b>{x}" in html] == list(("Nov 23 rules", "Nov 25 cushion rules", "Nov 25 value rules", "every game (control)"))
+check("one line a rule (Nov 23, Nov 25 cushion, Nov 25 value, control), each with the read rule", [x for x in ("filtered", "filtered · cushion", "filtered · value", "control") if f"<b>{x}" in html] == list(("filtered", "filtered · cushion", "filtered · value", "control"))
       and "read at 10, then 30" in html, True)
-check("the category table: a row per category and line, a column per dated rule and the control", (html.count('class="club-cats"'), "<th>Category</th>" in html and all(f'<th class="num">{x}</th>' in html for x in ("Nov 23 rules", "Nov 25 cushion rules", "Nov 25 value rules", "every game (control)")),
+check("the category table: a row per category and line, a column per dated rule and the control", (html.count('class="club-cats"'), "<th>Category</th>" in html and all(f'<th class="num">{x}</th>' in html for x in ("filtered", "filtered · cushion", "filtered · value", "control")),
       html[html.index('class="club-cats"'):].split("</table>")[0].count("<tr>") - 1), (1, True, 12))
 check("the qualifying line stays", "Qualifying now" in html, True)
 check("a collapsed team cushion table per direction: hit rate, median cushion, safe line, last v2 value rung", ("Team cushions · over" in html, "Median cushion" in html, "Safe line" in html), (True, True, True))
@@ -181,7 +181,7 @@ check("the 3Q table lists the qualifying teams with hits/games", "10/10" in html
 check("header: entries and the tracker's last day, not games read", ("0 entries" in html or "1 entry" in html or "entries" in html, "games read" in html, "tracker through" in html), (True, False, True))
 check("the tables carry no thead (sandbox_build.label_cells names their cells for the phone cards)", "<thead" in html, False)
 labelled = sandbox_build.label_cells(html)
-check("after labelling: the record cells carry their column names", all(f'data-l="{c}"' in labelled for c in ("Category",) + ("Nov 23 rules", "Nov 25 cushion rules", "Nov 25 value rules", "every game (control)") + ("Cleared by", "Actual")), True)
+check("after labelling: the record cells carry their column names", all(f'data-l="{c}"' in labelled for c in ("Category",) + ("filtered", "filtered · cushion", "filtered · value", "control") + ("Cleared by", "Actual")), True)
 check("the open team table lists only teams at 85%+ (a 40% team is in All teams only)", ('<td><b>CCC</b></td>' in B.teams_table(doc["games"], "3Q", "over"), '<td><b>CCC</b></td>' in B.teams_table(doc["games"], "3Q", "over", True)), (False, True))
 check("team codes follow Kalshi's (ESPN NY, SA, GS, NO, UTAH, WSH)", [B.code(x) for x in ("NY", "SA", "GS", "NO", "UTAH", "WSH", "MIL")], ["NYK", "SAS", "GSW", "NOP", "UTA", "WAS", "MIL"])
 check("every one of the 30 teams maps to a code the leaderboard uses", sorted(B.code(t) for t in {x for g in live for x in (g["home"], g["away"])}) == sorted(
@@ -193,7 +193,7 @@ check("the Sandbox index links each section", all(f"./nba.html#qlines-{s}" in id
 bad = [m.group(0) for m in sandbox_audit.COPY_RE.finditer(html + idx)]
 check("public copy passes the guard", bad, [])
 check("no inline style or SVG", ("style=" in html or "<svg" in html), False)
-check("display names: each fold and index row is Club 90 · <section>, lane ids unchanged", (all(f"<h3>Club 90 · {x}</h3>" in html for x in Q.SECTIONS), "Club 90 · 3Q over 53.5" in B.index_html(st), "nba_qlines" in B.index_html(st) or "qlines_3Q_over" in B.index_html(st)), (True, True, True))
+check("display names: each fold and index row is Club 90 · <section> · <role>, lane ids unchanged; a retired rule leaves the index", (all(f"<h3>Club 90 · {x}</h3>" in html for x in Q.SECTIONS), "Club 90 · 3Q under · filtered" in B.index_html(st), "qlines_3Q_under" in B.index_html(st), "qlines_3Q_over\"" in B.index_html(st)), (True, True, True, False))   # 3Q over retired 2026-12-03
 check("an empty ledger still renders", "<h2>Club 90 · quarter &amp; half lines</h2>" in B.section(Q.empty(), {"games": []}), True)
 
 # ---- the one-off backfill of the first slate (2026-11-23)
@@ -344,7 +344,7 @@ bs["rules"]["nba_qlines_v2_3Q_over_cushion"]["picks"] = [mkp("d", "2026-11-25T01
 bh = B.bets_html(bs)
 live_part = bh.split("Backfilled entries")[0]
 check("newest first: the Nov 25 open bet, then the Nov 25 01:00 v2 bet, then the Nov 24 one", [x for x in re.findall(r"<tr><td>([^<]*)</td>", live_part)][:3], [fmt_when("2026-11-25T23:00:00+00:00"), fmt_when("2026-11-25T01:00:00+00:00"), fmt_when("2026-11-24T23:00:00+00:00")])
-check("each bet names its version, category and rung; the actual and 'cleared by' show, green for a win and red for a miss", ("Nov 25 cushion rules · 3Q over 54.5" in bh, '<span class="pos">+9.5</span>' in bh, '<span class="neg">−2.5</span>' in bh, "<td class=\"num\">64</td>" in bh), (True, True, True, True))
+check("each bet names its version, category and rung; the actual and 'cleared by' show, green for a win and red for a miss", ("filtered · cushion · 3Q over 54.5" in bh, '<span class="pos">+9.5</span>' in bh, '<span class="neg">−2.5</span>' in bh, "<td class=\"num\">64</td>" in bh), (True, True, True, True))
 check("the backfilled bet is under the toggle, not in the live list", ("−2.5" in bh.split("Backfilled entries")[1], "−2.5" in live_part), (True, False))
 
 print("\nALL PASS" if not FAILS else f"\n{len(FAILS)} FAILED: {FAILS}")
