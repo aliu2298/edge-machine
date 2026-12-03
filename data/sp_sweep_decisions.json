@@ -825,7 +825,7 @@
   "KXINX15M-26DEC031030-30": {
    "bot_version": "spsweep-live-v1",
    "day": "2026-12-03",
-   "decided_at": "2026-12-03T15:19:07+00:00",
+   "decided_at": "2026-12-03T15:30:20+00:00",
    "fill_price": 0.1,
    "fill_s": 246.8,
    "fill_side": "no",
@@ -833,10 +833,12 @@
    "limit": 0.1,
    "open": "2026-12-03T15:15:00+00:00",
    "outcome": "entered",
-   "qty": 9.0,
+   "qty": 10.0,
    "rest_s": 0.56,
+   "result": "yes",
    "rule_ok": true,
-   "sold": 0,
+   "sold": 10.0,
+   "sold_price": 0.3,
    "target": 0.3,
    "ticker": "KXINX15M-26DEC031030-30",
    "why": null
@@ -3386,6 +3388,6 @@
    "why": null
   }
  },
- "updated_at": "2026-12-03T15:30:01+00:00",
+ "updated_at": "2026-12-03T15:30:20+00:00",
  "version": 1
 }
