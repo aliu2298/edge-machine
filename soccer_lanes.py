@@ -395,6 +395,8 @@ def sibling_row(key, state):
         details = (params_html([("History", f"Production since {TRP.MOVED[key]} (moved by hand); paper keeps running in the Sandbox")]) + details)
     if key == "T1M" and not prod:                # back in the Sandbox 2026-11-12 (Olu); the whole paper record stays here
         details = (params_html([("History", f"Production {TRP.T1M_PULLED[0]} to {TRP.T1M_PULLED[1]}, back in the Sandbox (paper, whole record kept)")]) + details)
+    if key == "T1H" and not prod:                # back in the Sandbox 2026-12-03 (Olu); the whole paper record stays here
+        details = (params_html([("History", f"Production {TRP.T1H_PULLED[0]} to {TRP.T1H_PULLED[1]}, back in the Sandbox (paper, whole record kept)")]) + details)
     if key == "T1M":                             # the 1.5x sell readout on the same entries (2026-11-08), observation only
         try:
             import t1m_sell15_build
@@ -1031,6 +1033,14 @@ def arg_live_row(live_ledger, now):
         ("Record", f"Production from {TP.MOVED_ON}, fresh: the paper record that follows the follower's own decisions. "
                    "The research record is the Sandbox row Argentina goalless dip."),
     ])
+    if TP.ENDED_ON:                          # back in the Sandbox 2026-12-03 (Olu): its own closed row, the live run as history
+        details = params_html([
+            ("Run", f"Traded live on Kalshi from {TP.MOVED_ON} to {TP.ENDED_ON} in a small fixed size; the feed names no match since {TP.ENDED_ON}, "
+                    "so no new bid is opened. A position already held settles on its own."),
+            ("Record", "The paper record that followed the follower's own decisions during the run, per counted fill; the research record is the Sandbox row Argentina goalless dip, which keeps running."),
+        ])
+        return row("arg_dip_live_run", TP.SPORT, "Argentina goalless dip · live run (ended)", "Over 0.5 · in-play", a, details,
+                   prod=False, pair=None, kind="In-play", note="The follower's own decisions, closed.")
     return row(TP.LANE, TP.SPORT, TP.NAME, "Over 0.5 · in-play", a, details, prod=True,
                pair=f"{TP.LANE}|{TP.SPORT}", kind="In-play")
 

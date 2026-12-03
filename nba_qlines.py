@@ -72,6 +72,28 @@ def lane_v2(sec, d, kind):
     return f"nba_qlines_v2_{sec}_{d}_{kind}"
 
 
+# ---- retirements and fades (2026-12-03, Olu: "setup the fade for the control and filtered version -- ensure the naming carries it --- retire the
+# losing negative lanes"). Paper only. The retired over rules log no entry of their own from FADE_FROM; each keeps computing its selection so its
+# fade has picks. A fade is NO on the exact contract the over rule (or its every-game control) would have bought, at the NO ask (1 minus the YES
+# bid where no NO ask is quoted), in the same read window and under the same 5c spread gate, held to settlement, taker fee. Fresh record from
+# FADE_FROM (the first live-read night); nothing before it counts. The live 2H over every-game pair (qlines_2H_over_blind) is untouched.
+FADE_FROM = "2026-12-03"
+RETIRED = {lane("1H", "over"), lane("1Q", "over"), lane("2Q", "over"), lane("3Q", "over"), lane("4Q", "over")} | {
+    lane_v2(s, "over", k) for s in ("1H", "1Q", "2Q", "3Q") for k in V2_KINDS}
+RETIRED_WHY = ("Retired 2026-12-03: a losing over rule whose every-game control also loses; its picks are now faded "
+               "(NO on the same contract) on a fresh record.")
+FADE_CONTROL_SECTIONS = ("1H", "1Q", "2Q", "3Q", "4Q")          # the every-game over controls that are faded (2H over is live in Production: not faded)
+
+
+def fade_lane(src):
+    """The fade lane of a source lane: the every-game control (qlines_<sec>_over_blind) or a retired filtered rule."""
+    return f"qlines_fade_{src}"
+
+
+FADE_SOURCES = tuple(lane(s, "over", True) for s in FADE_CONTROL_SECTIONS) + tuple(sorted(RETIRED))
+FADE_LANES = tuple(fade_lane(x) for x in FADE_SOURCES)
+
+
 def fee(p):
     return F.fee(p)
 
@@ -86,7 +108,7 @@ def lane_label(sec, d, blind=False):
 
 # ---------------------------------------------------------------- state
 def empty():
-    return {"version": VERSION, "registered": REGISTERED, "rules": {k: {"picks": []} for k in ALL_LANES + V2_LANES}, "looks": {}, "runs": [], "schedule": [],
+    return {"version": VERSION, "registered": REGISTERED, "rules": {k: {"picks": []} for k in ALL_LANES + V2_LANES + FADE_LANES}, "looks": {}, "runs": [], "schedule": [],
             "last_run": None, "error": None}
 
 
@@ -94,7 +116,7 @@ def load(path=PATH):
     if os.path.exists(path):
         with open(path) as f:
             st = json.load(f)
-        for k in ALL_LANES + V2_LANES:
+        for k in ALL_LANES + V2_LANES + FADE_LANES:
             st.setdefault("rules", {}).setdefault(k, {"picks": []})
         return st
     return empty()
@@ -269,7 +291,8 @@ def pick_rung(markets, g, sec, d):
         price = ask if d == "over" else round(1 - bid, 4)
         if not 0 < price < 1:
             return None, "no quote"
-        return dict(ticker=m["ticker"], rung=float(m["floor_strike"]), offset=off, bid=bid, ask=ask, price=price, side="yes" if d == "over" else "no"), None
+        return dict(ticker=m["ticker"], rung=float(m["floor_strike"]), offset=off, bid=bid, ask=ask, price=price, side="yes" if d == "over" else "no",
+                    no_ask=D.number(m.get("no_ask_dollars"))), None
     return None, "no rung within 3 points"
 
 
@@ -285,8 +308,41 @@ def _row(sec, d, blind, g, night, rung, now, extra):
     ln = lane(sec, d, blind)
     return dict(id=f"{ln}:{rung['ticker']}", rule=ln, section=sec, direction=d, night=night, game=f"{g['away']} @ {g['home']}", game_id=g["id"],
                 start=g["tip"].isoformat(), ticker=rung["ticker"], line=LINES[sec][d], rung=rung["rung"], offset=rung["offset"], side=rung["side"],
-                bid=rung["bid"], ask=rung["ask"], price=rung["price"], entered=now.isoformat(), lead_min=round((g["tip"] - now).total_seconds() / 60, 1),
-                status="open", **extra)
+                bid=rung["bid"], ask=rung["ask"], price=rung["price"], no_ask=rung.get("no_ask"), entered=now.isoformat(),
+                lead_min=round((g["tip"] - now).total_seconds() / 60, 1), status="open", **extra)
+
+
+def fade_price(rung):
+    """The NO ask on the over contract: quoted NO ask, else 1 minus the YES bid. None when it is not a price."""
+    na = rung.get("no_ask")
+    px = na if na is not None and 0 < na < 1 else round(1 - rung["bid"], 4)
+    return px if 0 < px < 1 else None
+
+
+def fade_row(src_row, night):
+    """The fade of one over row (a control's, or a retired rule's selection): NO on the same contract at the NO ask. None before FADE_FROM or
+    without a price."""
+    if night < FADE_FROM:
+        return None
+    px = fade_price(src_row)
+    if px is None:
+        return None
+    fl = fade_lane(src_row["rule"])
+    return dict(src_row, id=f"{fl}:{src_row['ticker']}", rule=fl, side="no", price=px, faded_from=src_row["rule"], status="open")
+
+
+def _place(state, row, night, new):
+    """Log an over row: a retired rule logs nothing from FADE_FROM, its fade takes the row instead; a faded control logs its own row and its fade's."""
+    src = row["rule"]
+    retired = src in RETIRED and night >= FADE_FROM
+    if not retired:
+        state["rules"][src]["picks"].append(row)
+        new.append(row["id"])
+    if retired or (src in FADE_SOURCES and src.endswith("_blind")):
+        f = fade_row(row, night)
+        if f:
+            state["rules"][f["rule"]]["picks"].append(f)
+            new.append(f["id"])
 
 
 def look_many(state, games_doc, due_games, markets, now, tag=None):
@@ -310,13 +366,11 @@ def look_many(state, games_doc, due_games, markets, now, tag=None):
                 qual = [t for t in (g["home"], g["away"]) if (rows.get(t) or {}).get("qualifies")]
                 info = {t: f"{rows[t]['hits']}/{rows[t]['n']}" for t in (g["home"], g["away"]) if t in rows}
                 blind = _row(sec, d, True, g, night, rung, now, dict(teams=info, **tag))
-                state["rules"][lane(sec, d, True)]["picks"].append(blind)
-                new.append(blind["id"])
+                _place(state, blind, night, new)
                 entered[f"{sec} {d} blind"] += 1
                 if qual:
                     pk = _row(sec, d, False, g, night, rung, now, dict(qualifying=qual, teams=info, matches=blind["id"], **tag))
-                    state["rules"][lane(sec, d)]["picks"].append(pk)
-                    new.append(pk["id"])
+                    _place(state, pk, night, new)
                     entered[f"{sec} {d}"] += 1
         new += v2_entries(state, games_doc, g, night, markets, now, tag)
         if seen or now >= g["tip"] - dt.timedelta(minutes=WINDOW_MIN[0] + 1):
@@ -361,7 +415,8 @@ def usable_rungs(markets, g, sec, d):
         price = ask if d == "over" else round(1 - bid, 4)
         if not 0 < price < 1:
             continue
-        out.append(dict(rung=float(m["floor_strike"]), ticker=m["ticker"], bid=bid, ask=ask, price=price, side="yes" if d == "over" else "no"))
+        out.append(dict(rung=float(m["floor_strike"]), ticker=m["ticker"], bid=bid, ask=ask, price=price, side="yes" if d == "over" else "no",
+                        no_ask=D.number(m.get("no_ask_dollars"))))
     return sorted(out, key=lambda r: r["rung"])
 
 
@@ -409,9 +464,8 @@ def v2_entries(state, games_doc, g, night, markets, now, tag=None):
                 ln = lane_v2(sec, d, kind)
                 row = _row(sec, d, False, g, night, rung, now, dict(kind=kind, team=pick["team"], rate=round(pick["rate"], 4), games=pick["games"], value=round(pick["value"], 4),
                                                                   v1_line=LINES[sec][d], **tag))
-                row.update(id=f"{ln}:{r['ticker']}", rule=ln)
-                state["rules"][ln]["picks"].append(row)
-                new.append(row["id"])
+                row.update(id=f"{ln}:{r['ticker']}", rule=ln, no_ask=r.get("no_ask"))
+                _place(state, row, night, new)
     return new
 
 

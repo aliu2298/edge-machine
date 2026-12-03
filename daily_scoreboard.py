@@ -65,6 +65,9 @@ WL = re.compile(r"(\d+)–(\d+)")
 EARLY_N = 10                      # under this many settled a lane is "Too early" (the divider inside each stage)
 # Retired baselines that pool every market: their record is a hit rate over windows, never a W–L that reads like bets (2026-11-29).
 POOLED = ("swing15_s2", "swing15_s3")
+# Two read points on one lane: the registered paper rule reads once at 40 settled bets (sw15c2.LEVELS, docs/prereg_sw15_c2); the live trial's own
+# gate is 30 live fills (review at 10). Said once per side (2026-12-03), never one number for both.
+READ_POINTS = {"sw15c2_10": dict(live=30, paper=40)}
 
 
 def _pct(x):
@@ -268,6 +271,8 @@ def _rec_cells(row, live):
         roi = f'<span class="lp"><b>{row["roi_html"]}</b><small class="mut">pooled</small></span>'
         return rec, roi, f'{row["n"]:,} windows'
     read = f'/{row["read_at"]}{(" " + row["unit"]) if row["unit"] else ""}' if row["read_at"] else ""
+    rp = READ_POINTS.get(row["source"])
+    read_live, read_paper = (f'/{rp["live"]}', f'/{rp["paper"]}') if rp else (read, read)
     if live is not None:
         if live["n"]:
             lrec = f'Live {live["won"]}–{live["lost"]}{unit}'
@@ -279,7 +284,7 @@ def _rec_cells(row, live):
                f'<small>Paper {esc(row["rec_text"])}</small><small class="mut">{esc(paper_span)}</small></span>')
         lroi = _fmt_roi(None if live["roi"] is None else live["roi"] * 100) if live["n"] else "—"
         roi = (f'<span class="lp"><b>Live {lroi}</b><small>Paper {row["roi_html"]}</small></span>')
-        settled = (f'<span class="lp"><b>Live {live["n"]}{read}</b><small class="mut">Paper {row["n"]}{read}</small></span>')
+        settled = (f'<span class="lp"><b>Live {live["n"]}{read_live}</b><small class="mut">Paper {row["n"]}{read_paper}</small></span>')
         return rec, roi, settled
     rec = f'<span class="lp"><b>Paper {esc(row["rec_text"])}</b><small class="mut">{esc(paper_span)}</small></span>'
     c = NUM.search(row["controls_note"] or "")

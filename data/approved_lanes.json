@@ -3,7 +3,7 @@
  "lanes": [
   {
    "key": "qlines_2H_over_blind|nba_2h",
-   "name": "NBA 2H over 100.5 · every game · Nov 23 rules",
+   "name": "NBA 2H over · control",
    "venue": "Kalshi",
    "stake": "default small stake",
    "waiting_on": "switch on; first bets on tonight's games. It moves to the live list as soon as the live list picks it up.",
@@ -24,6 +24,30 @@
    "stake": "small fixed stake",
    "waiting_on": "a first real quote request, and a final go-ahead.",
    "record": "forward 7–4, about +28% at quoted odds."
+  },
+  {
+   "key": "afq_u35_80|soccer_u35_intl",
+   "name": "African qualifiers · NO on over 3.5 at 80c or more · Dec 3 rules",
+   "venue": "Kalshi",
+   "stake": "default small stake",
+   "waiting_on": "a switch for the African qualifier feed, a follower update for this rule, and a final go-ahead. No qualifiers are listed until the next international window.",
+   "record": "paper 16–1, +12.0% after fees; the every-match control is 15–10, −16.5%. The live record starts fresh at the first live bet."
+  },
+  {
+   "key": "afq_dog_score|soccer_team1_intl",
+   "name": "African qualifiers · underdog to score · Dec 3 rules",
+   "venue": "Kalshi",
+   "stake": "default small stake",
+   "waiting_on": "a final confirmation (approved on its paper record; it also traded live for a short run in November), a switch for the African qualifier feed, and a follower update. No qualifiers are listed until the next international window.",
+   "record": "paper 21–13, +37.9% after fees; the every-match control is 19–3, −6.7%. The live record starts fresh at the first live bet."
+  },
+  {
+   "key": "club82_v2_tt15_value|soccer_team_rung",
+   "name": "Club 82 · Team 2+ · v2 value · Nov 25 rules",
+   "venue": "Kalshi",
+   "stake": "small trial stake",
+   "waiting_on": "a feed for this lane, a follower update and switch for it, and a final go-ahead. Approved under the 10-settled evidence floor as a small trial.",
+   "record": "paper 4–1, +15.0% after fees on 5 settled; the every-game control is 68–78, −2.6%. The live record starts fresh at the first live bet."
   }
  ]
 }

@@ -43,8 +43,10 @@ BF_TAG = f" · incl. {day(Q.BACKFILL_DAY)} backfill"        # follows the name o
 
 
 # Each rule is named by the day its rules started (2026-11-29, Olu via the coordinator: dated names, not version numbers).
-KINDS = (("v1", f"{day(Q.REGISTERED)} rules"), ("cushion", f"{day(V2_RULES_DAY)} cushion rules"), ("value", f"{day(V2_RULES_DAY)} value rules"),
-         ("control", "every game (control)"))
+# 2026-12-03 (Olu: "it's neater to call them filtered version and control -- the dating can be confusing"): named by role, no date. The
+# 90% rule is "filtered", its two later variants "filtered · cushion" and "filtered · value", the every-game line "control". The lines and the
+# start dates are in each row's details.
+KINDS = (("v1", "filtered"), ("cushion", "filtered · cushion"), ("value", "filtered · value"), ("control", "control"))
 EARLY = 10                                     # rules with fewer settled live entries sit below the "Too early" divider
 
 
@@ -62,8 +64,45 @@ def line_name(state, sec, d, kind, pooled=False):
     """The one name a Club 90 rule has on the NBA page: section, direction, the rungs it covers, its dated rules. Unique per rule and per record:
     a record that pools in the backfilled first slate (pooled=True) carries it in the name (2026-11-29), the live-only record keeps the plain name.
     Every table on the page names its rows through here, so the two records can never share a name."""
-    base = f"{sec} {d} {rungs(state, sec, d, kind)} · {dict(KINDS)[kind]}"
+    base = f"{sec} {d} · {dict(KINDS)[kind]}"
     return base + (BF_TAG if pooled and has_backfill(_picks(state, rule_id(sec, d, kind))) else "")
+
+
+def src_parts(src):
+    """(section, direction, kind) of a source lane id: qlines_1H_over -> v1, qlines_1H_over_blind -> control, nba_qlines_v2_1H_over_value -> value."""
+    if src.startswith("nba_qlines_v2_"):
+        _a, _b, _c, sec, d, kind = src.split("_")
+        return sec, d, kind
+    parts = src.split("_")
+    return parts[1], parts[2], "control" if src.endswith("_blind") else "v1"
+
+
+def fade_name(state, src):
+    """The one name of a fade lane (2026-12-03): "Fade · <line> · every game · Dec 3 rules" for a control's fade, "Fade · <line> · <rule> picks ·
+    Dec 3 rules" for a retired rule's. The rungs are the source rule's own, so the fade reads against the rule it fades."""
+    sec, d, kind = src_parts(src)
+    return f"Fade · {sec} {d} · {dict(KINDS)[kind]}"
+
+
+def in_sample_fade(picks):
+    """The fade computed on a rule's past live picks, before FADE_FROM (in-sample, never the headline): NO at 1 minus the YES bid, taker fee.
+    dict(n, won, roi) over the settled ones."""
+    out = dict(n=0, won=0, roi=None)
+    prof = cst = 0.0
+    for p in picks:
+        if p.get("backfilled") or p.get("status") not in ("won", "lost") or p.get("night", "") >= Q.FADE_FROM or p.get("bid") is None:
+            continue
+        px = round(1 - p["bid"], 4)
+        if not 0 < px < 1:
+            continue
+        c = Q.cost(px)
+        win = p["status"] == "lost"                   # the over lost: its NO won
+        out["n"] += 1
+        out["won"] += win
+        prof += (1.0 if win else 0.0) - c
+        cst += c
+    out["roi"] = prof / cst if cst else None
+    return out
 
 
 def span(picks):
@@ -98,7 +137,8 @@ def live_stats(picks, backfill=False):
 RULE_START = {"v1": Q.REGISTERED, "cushion": V2_RULES_DAY, "value": V2_RULES_DAY}
 # A control chosen for Production (2026-11-29, Olu): the 2H over line in every game. The 90% filter stays Sandbox paper. The page says "in
 # Production" only once nba_qlines_production.pairs() lists the pair (own-feed lanes are never in data/stages.json; it lists it from GO_LIVE).
-PROD_CONTROL = {("2H", "over", "v1"): "NBA 2H over 100.5 · every game · Nov 23 rules"}
+import nba_qlines_production as _NQP
+PROD_CONTROL = {("2H", "over", "v1"): _NQP.NAME}      # one name (2026-12-03): the line number and the date are in the row's details
 
 
 def prod_pair(sec, d, kind, now=None, listing=None):
@@ -387,7 +427,7 @@ def section(state=None, games_doc=None, now=None):
     entries = sum(len(_picks(state, Q.lane(sec, d))) for sec in Q.SECTIONS for d in Q.DIRS)
     through = max((g["day"] for g in games), default=None) or "not yet"
     n_live = sum(1 for sec in Q.SECTIONS for d in Q.DIRS for p in _picks(state, Q.lane(sec, d)) if not p.get("backfilled"))
-    rules = (f'<p class="sm">Paper only, on Kalshi\'s game-total lines for each quarter and half. A team qualifies on a line when its season hit rate on games before tonight is {Q.THRESHOLD * 100:.0f}% or better over {Q.MIN_GAMES}+ games; a game with a qualifying team is one entry. Over: the YES ask. Under: the NO price. The ask is read 15 to 40 minutes before the tip (spread 5c or less), held to settlement. If the line itself is not listed, the nearest rung 1 to 3 points harder is used. Each lane has a blind control: the same line bet in every game that night. The {day(V2_RULES_DAY)} rules use the same gate and read: the cushion rules bet the hardest rung the team still clears at the club rate over 10+ games; the value rules bet the rung with the biggest hit rate minus cost, 5 points or more. Read at {Q.REVIEW_AT[0]} settled, then {Q.REVIEW_AT[1]}, against the control.</p>'
+    rules = (f'<p class="sm">Paper only, on Kalshi\'s game-total lines for each quarter and half. A team qualifies on a line when its season hit rate on games before tonight is {Q.THRESHOLD * 100:.0f}% or better over {Q.MIN_GAMES}+ games; a game with a qualifying team is one entry. Over: the YES ask. Under: the NO price. The ask is read 15 to 40 minutes before the tip (spread 5c or less), held to settlement. If the line itself is not listed, the nearest rung 1 to 3 points harder is used. Each lane has a blind control: the same line bet in every game that night. The filtered · cushion and filtered · value variants (from {day(V2_RULES_DAY)}) use the same gate and read: cushion bets the hardest rung the team still clears at the club rate over 10+ games; value bets the rung with the biggest hit rate minus cost, 5 points or more. Read at {Q.REVIEW_AT[0]} settled, then {Q.REVIEW_AT[1]}, against the control.</p>'
              f'{overall_line(state)}{backfill_note(state)}')
     return f"""<section id="qlines" class="sp-section">
 <div class="sp-section-head"><h2>Club 90 · quarter &amp; half lines</h2><span class="sm mut">paper · {entries} entr{"y" if entries == 1 else "ies"}{backfilled} · tracker through {esc(through)}</span></div>
@@ -406,6 +446,8 @@ def index_html(state=None):
     body = ""
     for sec in Q.SECTIONS:
         for d in Q.DIRS:
+            if Q.lane(sec, d) in Q.RETIRED:                     # 2026-12-03: retired; its fade is on the NBA page
+                continue
             a, b = Q.stats(_picks(state, Q.lane(sec, d))), Q.stats(_picks(state, Q.lane(sec, d, True)))
             body += (f'<tr data-lane="{esc(Q.lane(sec, d))}"><td><b>Club 90 · {esc(line_name(state, sec, d, "v1", pooled=True))}</b></td>'
                      f'<td><a href="./nba.html#qlines-{esc(sec.lower())}">NBA</a></td><td class="num">{_won_lost(a)}</td>'

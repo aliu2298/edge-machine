@@ -69,7 +69,10 @@ HORIZONS = ("1h", "1d", "5d")
 # Nov 12 - Dec 1 earnings run.
 ADDENDUM = "earnings_news_addendum_2026-11-11.md"
 RETIRED_FAMILIES = {"news": ("2026-11-11", "Never ran: there is no automated news reader, and a public headline read "
-                                           "late is not an edge.")}
+                                           "late is not an edge."),
+                    # 2026-12-03 (Olu, Trading review): no new calls; the records already on file stay.
+                    "kpi_drift": ("2026-12-03", "No call in the whole Nov 12 – Dec 1 earnings run: it cannot reach 10 settled."),
+                    "sentiment": ("2026-12-03", "Losing and mostly unfilled: most of its calls never filled at the honest quote.")}
 COMPARISON = ("runup",)
 JUDGE_AFTER = "2026-12-01"
 FAMILIES = {
@@ -232,17 +235,27 @@ def prints(ticker, t0, t1, get=_get):
 
 # ---------------------------------------------------------------- the honest fill
 
-def honest_fill(ticker, due, buy, get=_get, now=None):
+EXIT_HORIZON_S = 5 * 86400       # an exit keeps reading quotes this long after it is due (it stays open until a print confirms one)
+
+
+def honest_fill(ticker, due, buy, get=_get, now=None, max_tries=FILL_TRIES):
     """Fill at the quote of the first candle ending at or after `due` (or the reopen, when the perp is
     closed at `due`), confirmed by a print at or through it within FILL_WINDOW_S; up to FILL_TRIES quotes
-    FILL_WINDOW_S apart. -> ('filled', ts, price) / ('no_fill', None, None) / ('pending', None, None)."""
+    FILL_WINDOW_S apart. -> ('filled', ts, price) / ('no_fill', None, None) / ('pending', None, None).
+    max_tries=None (an exit, 2026-12-03, Olu): no cap; it keeps reading a quote every FILL_WINDOW_S until a print confirms one, so an entered
+    trade always closes. It is 'pending' until then, never 'no_fill'."""
     now = now or now_utc()
     start = first_quote_after(ticker, due.timestamp(), now.timestamp() + 3600, get=get)
     if start is None:
         return ("pending", None, None)       # closed since `due`: wait for the reopen
-    horizon = start + FILL_TRIES * FILL_WINDOW_S + FILL_WINDOW_S
+    horizon = start + (EXIT_HORIZON_S if max_tries is None else max_tries * FILL_WINDOW_S + FILL_WINDOW_S)
     hi = min(horizon, now.timestamp()) + 60
-    cs = candles(ticker, start - 60, hi, get=get)
+    # The candle API refuses a long range: an exit's read (up to EXIT_HORIZON_S) is fetched a day at a time.
+    cs, lo = [], start - 60
+    while lo < hi:
+        cs += candles(ticker, lo, min(lo + 86400, hi), get=get)
+        lo += 86400
+    cs = sorted(set(cs))
     pr = prints(ticker, start - 60, hi, get=get)
     tried, nxt = 0, start
     for end, bid, ask in cs:
@@ -256,10 +269,10 @@ def honest_fill(ticker, due, buy, get=_get, now=None):
         tried += 1
         if any(end - 60 <= ts <= end + FILL_WINDOW_S and ((p >= q) if buy else (p <= q)) for ts, p in pr):
             return ("filled", end, q)
-        if tried >= FILL_TRIES:
+        if max_tries is not None and tried >= max_tries:
             return ("no_fill", None, None)
         nxt = end + FILL_WINDOW_S
-    return ("pending", None, None) if now.timestamp() < horizon else ("no_fill", None, None)
+    return ("pending", None, None) if (max_tries is None or now.timestamp() < horizon) else ("no_fill", None, None)
 
 
 def leg(ticker, side, entry_due, exit_due, get=_get, now=None):
@@ -268,7 +281,7 @@ def leg(ticker, side, entry_due, exit_due, get=_get, now=None):
     if st != "filled":
         return {"status": st}
     exit_due = max(exit_due, dt.datetime.fromtimestamp(et_, UTC) + dt.timedelta(minutes=1))
-    st2, xt, xp = honest_fill(ticker, exit_due, buy=side < 0, get=get, now=now)
+    st2, xt, xp = honest_fill(ticker, exit_due, buy=side < 0, get=get, now=now, max_tries=None)   # an exit always closes (2026-12-03)
     if st2 == "pending":
         return {"status": "open", "entry_ts": et_, "entry": ep}
     if st2 != "filled":
@@ -492,7 +505,7 @@ def log_rules(state, now=None, get=_get, perps=None):
                 logged.append(p["id"])
         # F1 kpi_drift: the first run 30 to 6 hours before the report.
         lo, hi = t - dt.timedelta(hours=F1_WINDOW_H[0]), t - dt.timedelta(hours=F1_WINDOW_H[1])
-        for k in c.get("kpi") or []:
+        for k in ([] if "kpi_drift" in RETIRED_FAMILIES else c.get("kpi") or []):          # retired 2026-12-03: no new call
             the_id = pid("kpi_drift", sym, k["event"])
             if not (lo <= now <= hi) or any(q["id"] == the_id for q in state["predictions"]):
                 continue
@@ -537,7 +550,7 @@ def log_rules(state, now=None, get=_get, perps=None):
                 add_prediction(state, p)
                 logged.append(the_id)
     # F4 sentiment: once a trading day, the first run at or after 15:00 ET.
-    if is_trading_day(loc.date()) and loc.hour >= LOG_HOUR_ET:
+    if "sentiment" not in RETIRED_FAMILIES and is_trading_day(loc.date()) and loc.hour >= LOG_HOUR_ET:      # retired 2026-12-03
         day = loc.date().isoformat()
         if not any(q["family"] == "sentiment" and q.get("day") == day for q in state["predictions"]) \
                 and not any(s == day for s in state.get("sentiment_days") or []):
@@ -599,7 +612,8 @@ def log_news(state, sym, direction, horizon, conf, reason, url, published, now=N
 def grade(state, now=None, get=_get):
     now = now or now_utc()
     for p in state["predictions"]:
-        if p.get("status") in ("no_call", "settled", "no_fill", "exit_no_fill", "void") or not p.get("side"):
+        # "exit_no_fill" is graded again (2026-12-03): an entered trade's exit now keeps reading until a print confirms it.
+        if p.get("status") in ("no_call", "settled", "no_fill", "void") or not p.get("side"):
             continue
         if not p.get("entry_due") or parse(p["entry_due"]) > now:
             continue

@@ -25,6 +25,7 @@ NAME = "NBA margin YES 6-10 · Nov 29 rules"
 CONTROL_NAME = "NBA margin YES · Nov 3 rules · 1-5 + 6-10 pooled (control)"
 REGISTERED = "2026-11-28"
 SINCE = "2026-11-29"                       # the Nov 29 (ET) slate
+RETIRED_ON = "2026-12-03"                  # 2026-12-03 (Olu: retire the losing lanes): no night from then is taken; the final record stays
 READ_N, JUDGE_N = 10, 30
 HINDSIGHT = ("Hindsight, not counted: the Nov 3 rules' paper nights 2026-11-08 to 2026-11-27 split by bucket, 6-10 +5.3% on 130 entries, "
              "1-5 −12.6% on 136. The bucket was picked after seeing them.")
@@ -36,12 +37,19 @@ def load(path=None):
 
 
 def run(state, tracker, now=None):
-    return V4.run(state, tracker, now, RULE_610)
+    """Retired 2026-12-03: only tracker rows from nights before RETIRED_ON are replayed, so nothing new is taken; the rows already on the ledger stay."""
+    rows = [r for r in (tracker or {}).get("rows") or [] if str(r.get("night", "")) < RETIRED_ON]
+    return V4.run(state, dict(tracker or {}, rows=rows), now, RULE_610)
+
+
+def retired_reason(rs):
+    s = C.stats(rs)
+    return f"Retired {RETIRED_ON}: a losing lane, {s['won']}–{s['n'] - s['won']} on its fresh record ({_pct(s['roi'])} after fees); final record kept."
 
 
 def rows(state):
     """The lane's settled entries (every tracker row is a settled game)."""
-    return [r for r in V4.yes_rows(state or {"rows": {}}) if r["night"] >= SINCE]
+    return [r for r in V4.yes_rows(state or {"rows": {}}) if SINCE <= r["night"] < RETIRED_ON]
 
 
 def control_rows(v3p, nights):

@@ -134,7 +134,7 @@ check("NBA: the Rules table lists no Production lane since 2026-11-28; since 202
       "NBA margin YES 6-10 · Nov 29 rules paper lane (#wm-yes-610-row, 2026-11-28) and the NBA margin NO · first hour 85% · Nov 30 rules paper lane (#wm-no85-1h-row, 2026-11-29); the four paper comparison rows "
       "(version 3, 75%, version 5) are in the Retired block, each its own row (rows are ranked by sample size, so their order moves with the data)",
       (sorted(i for i in _ids if i not in _cmp), sorted(re.findall(r'<details class="sp-rule[^"]*" id="([^"]+)"', _ret)), [i for i in _ids if i in _cmp]), (sorted((["qlines-2h-prod"] if __import__("nba_qlines_production").PAIR in (__import__("nba_qlines_production").pairs() or {}) else [])
-              + ["wm-no85-1h-row", "wm-yes-610-row"]), sorted(_cmp + _old), []))       # 2026-12-01: + the 2H over Production row once listed
+              + ["wm-no85-1h-row"]), sorted(_cmp + _old + ["wm-yes-610-row"]), []))     # 2026-12-03: YES 6-10 retired (a losing lane)       # 2026-12-01: + the 2H over Production row once listed
 
 print("\nblind lanes demoted to baselines (2026-11-01, Olu: a lane needs a team or matchup filter)")
 cfg = next(x for x in chaos_lanes.LANES if x["id"] == "cfb_dog_tp50")

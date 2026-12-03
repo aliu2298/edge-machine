@@ -2576,7 +2576,7 @@ def chaos_html():
     import index_line
     pieces = []
     for mod, fn in (("chaos_build", "section"), ("chaos_build", "in_play_index"), ("swing15_build", "index_html"), ("climate_lanes_build", "index_html"),
-                    ("soccer_lanes", "shadows_index_html"), ("nba_qlines_build", "index_html"), ("nba_wm_yes610", "index_html"), ("nba_wm_no85_1h", "index_html"), ("club82_build", "index_html"), ("watch_index", "index_html")):
+                    ("soccer_lanes", "shadows_index_html"), ("nba_qlines_build", "index_html"), ("nba_wm_no85_1h", "index_html"), ("club82_build", "index_html"), ("watch_index", "index_html")):
         try:
             pieces.append(getattr(__import__(mod), fn)())
         except Exception as exc:                                    # noqa: BLE001
@@ -2722,7 +2722,13 @@ def trading_page(now=None):
     except Exception:                                           # noqa: BLE001
         inv_retired = ""
     still = f"{trade_open:,} still open" if trade_open else "all closed"
-    retired = f"""<section id="retired"><details class="fold sp-retired"><summary><h3>Retired rules</h3><span class="sm mut">· Kalshi Invest big moves · gold and Nasdaq breakouts · {len(trade_rules)} stock rules · {trade_n:,} trades logged · {still} · records kept</span></summary>
+    try:                                                        # 2026-12-03: the retired earnings and news families are counted in the summary
+        import earnings_news as _EN
+        en_n = len(_EN.RETIRED_FAMILIES)
+    except Exception:                                           # noqa: BLE001
+        en_n = 0
+    en_txt = f" · {en_n} earnings and news famil{'y' if en_n == 1 else 'ies'}" if en_n else ""
+    retired = f"""<section id="retired"><details class="fold sp-retired"><summary><h3>Retired rules</h3><span class="sm mut">· Kalshi Invest big moves{en_txt} · gold and Nasdaq breakouts · {len(trade_rules)} stock rules · {trade_n:,} trades logged · {still} · records kept</span></summary>
 {inv_retired}
 {earnings_news_build.retired_html()}
 {gold_orb_html()}
