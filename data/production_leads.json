@@ -1,5 +1,5 @@
 {
- "board_built_at": "2026-12-03T00:05:39+00:00",
+ "board_built_at": "2026-12-03T00:13:28+00:00",
  "corners_selections": {
   "kalshi:26NOV24RMAPSV": "2026-11-24|Real Madrid|PSV Eindhoven|10+ corners \u00b7 Corners total fade, Champions League",
   "kalshi:26NOV25SPOMUN": "2026-11-25|Sporting CP|Manchester United|7+ corners \u00b7 Corners total fade, Champions League",
@@ -638,6 +638,111 @@
    "sport": "soccer_u35_cup",
    "status": "hit"
   },
+  "2026-12-02|KXBTCD-26DEC0217-T59749.99|Below $59,750 at the close \u00b7 Crypto favourite band, below": {
+   "away": null,
+   "bet": {
+    "kind": "ladder",
+    "side": "no"
+   },
+   "date": "2026-12-02",
+   "edge_at_log": null,
+   "first_seen": "2026-12-02",
+   "headline": "Below $59,750 at the close",
+   "home": null,
+   "id": "2026-12-02|KXBTCD-26DEC0217-T59749.99|Below $59,750 at the close \u00b7 Crypto favourite band, below",
+   "kickoff": "2026-12-02T22:05Z",
+   "lane": "production",
+   "league": "Crypto \u00b7 Favourite band",
+   "match": "Bitcoin price on Dec 2, 2026",
+   "pair": "crypto_fav_band_below|crypto_fav",
+   "price_at_log": 0.79,
+   "published_at": "2026-12-03T00:13:28+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": null,
+   "route": {
+    "claim": "Below $59,750 at the close",
+    "event": "KXBTCD-26DEC0217",
+    "market": "KXBTCD-26DEC0217-T59749.99",
+    "outcome": "$59,750 or above",
+    "outcome_side": "no",
+    "price_at_log": 0.79,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "crypto_fav_band_below:KXBTCD-26DEC0217-T59749.99",
+   "source": "crypto_fav_band_below",
+   "sport": "crypto_fav",
+   "status": "hit"
+  },
+  "2026-12-02|KXHYPED-26DEC0217-T66.9999|Below $67 at the close \u00b7 Crypto favourite band, below": {
+   "away": null,
+   "bet": {
+    "kind": "ladder",
+    "side": "no"
+   },
+   "date": "2026-12-02",
+   "edge_at_log": null,
+   "first_seen": "2026-12-02",
+   "headline": "Below $67 at the close",
+   "home": null,
+   "id": "2026-12-02|KXHYPED-26DEC0217-T66.9999|Below $67 at the close \u00b7 Crypto favourite band, below",
+   "kickoff": "2026-12-02T22:05Z",
+   "lane": "production",
+   "league": "Crypto \u00b7 Favourite band",
+   "match": "HYPE price on Dec 2, 2026",
+   "pair": "crypto_fav_band_below|crypto_fav",
+   "price_at_log": 0.75,
+   "published_at": "2026-12-03T00:13:28+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": null,
+   "route": {
+    "claim": "Below $67 at the close",
+    "event": "KXHYPED-26DEC0217",
+    "market": "KXHYPED-26DEC0217-T66.9999",
+    "outcome": "$67 or above",
+    "outcome_side": "no",
+    "price_at_log": 0.75,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "crypto_fav_band_below:KXHYPED-26DEC0217-T66.9999",
+   "source": "crypto_fav_band_below",
+   "sport": "crypto_fav",
+   "status": "hit"
+  },
+  "2026-12-02|KXSOLD-26DEC0217-T72.9999|Below $73 at the close \u00b7 Crypto favourite band, below": {
+   "away": null,
+   "bet": {
+    "kind": "ladder",
+    "side": "no"
+   },
+   "date": "2026-12-02",
+   "edge_at_log": null,
+   "first_seen": "2026-12-02",
+   "headline": "Below $73 at the close",
+   "home": null,
+   "id": "2026-12-02|KXSOLD-26DEC0217-T72.9999|Below $73 at the close \u00b7 Crypto favourite band, below",
+   "kickoff": "2026-12-02T22:05Z",
+   "lane": "production",
+   "league": "Crypto \u00b7 Favourite band",
+   "match": "SOL price on Dec 2, 2026",
+   "pair": "crypto_fav_band_below|crypto_fav",
+   "price_at_log": 0.78,
+   "published_at": "2026-12-03T00:13:28+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": null,
+   "route": {
+    "claim": "Below $73 at the close",
+    "event": "KXSOLD-26DEC0217",
+    "market": "KXSOLD-26DEC0217-T72.9999",
+    "outcome": "$73 or above",
+    "outcome_side": "no",
+    "price_at_log": 0.78,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "crypto_fav_band_below:KXSOLD-26DEC0217-T72.9999",
+   "source": "crypto_fav_band_below",
+   "sport": "crypto_fav",
+   "status": "hit"
+  },
   "2026-12-05|Fortuna Sittard|PEC Zwolle|Over 1.5 goals \u00b7 Eredivisie over 1.5, underdog priced 3.21-4.00": {
    "away": "PEC Zwolle",
    "bet": {
@@ -653,7 +758,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "lane": "production",
    "last_seen": "2026-12-03",
-   "last_seen_at": "2026-12-03T00:05:39+00:00",
+   "last_seen_at": "2026-12-03T00:13:28+00:00",
    "league": "Eredivisie",
    "match": "Fortuna Sittard v PEC Zwolle",
    "pair": "ere_o15|soccer_o15",
@@ -684,18 +789,18 @@
    "ready_at": "2026-10-21T00:47:16+00:00",
    "route": "moved by hand on 2026-10-20",
    "routing": {
-    "leads": 14,
+    "leads": 17,
     "problem": null,
-    "routed": 14,
+    "routed": 17,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
     "why": []
    },
-   "sandbox_clv": 0.0622,
-   "sandbox_n": 41,
-   "sandbox_roi": 0.0998,
-   "sandbox_roi_fee": 0.0807,
+   "sandbox_clv": 0.0543,
+   "sandbox_n": 42,
+   "sandbox_roi": 0.1044,
+   "sandbox_roi_fee": 0.0853,
    "timing": {
     "late": [],
     "timed": 0,
@@ -832,5 +937,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-03T00:05:39+00:00"
+ "updated_at": "2026-12-03T00:13:28+00:00"
 }

@@ -3048,6 +3048,14 @@
    "at": "2026-11-08T13:58:12.689210+00:00",
    "pool": "entered"
   },
+  "[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXMLSTEAMTOTAL-26DEC02STLLAFC:away\", \"no\"]]": {
+   "at": "2026-12-03T00:13:29.289314+00:00",
+   "pool": "entered"
+  },
+  "[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXMLSTEAMTOTAL-26DEC02STLLAFC:home\", \"no\"]]": {
+   "at": "2026-12-03T00:13:29.289314+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXMLSTEAMTOTAL-26NOV22CHICLT:away\", \"no\"]]": {
    "at": "2026-11-22T22:10:57.737093+00:00",
    "pool": "entered"
@@ -8914,9 +8922,9 @@
    ],
    "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXBTCD-26DEC0217-T59749.99\", \"b\"]]",
    "price": 0.79,
-   "profit": null,
+   "profit": 0.2658,
    "scope": "crypto_fav",
-   "settled": null,
+   "settled": "2026-12-03T00:13:00+00:00",
    "side": "b",
    "snapshot": {
     "as_of": "2026-12-02T18:33:40+00:00",
@@ -8985,12 +8993,12 @@
    },
    "sport": "Crypto",
    "src": "sandbox",
-   "status": "open"
+   "status": "won"
   }
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-03T00:05:40.085943+00:00",
+ "last_run": "2026-12-03T00:13:29.289314+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -26504,14 +26512,14 @@
    ],
    "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXBTCD-26DEC0217-T59749.99\", \"b\"]]",
    "price": 0.79,
-   "profit": null,
+   "profit": 0.2658,
    "scope": "crypto_fav",
-   "settled": null,
+   "settled": "2026-12-03T00:13:00+00:00",
    "side": "b",
    "snapshot": null,
    "sport": "Crypto",
    "src": "sandbox",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXHYPED-26DEC0217-T66.9999",
@@ -26527,14 +26535,14 @@
    ],
    "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXHYPED-26DEC0217-T66.9999\", \"b\"]]",
    "price": 0.75,
-   "profit": null,
+   "profit": 0.3333,
    "scope": "crypto_fav",
-   "settled": null,
+   "settled": "2026-12-03T00:13:10+00:00",
    "side": "b",
    "snapshot": null,
    "sport": "Crypto",
    "src": "sandbox",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXEPLTEAMTOTAL-26DEC02HULNFO-NFO2",
@@ -26715,14 +26723,14 @@
    ],
    "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXSOLD-26DEC0217-T72.9999\", \"b\"]]",
    "price": 0.78,
-   "profit": null,
+   "profit": 0.2821,
    "scope": "crypto_fav",
-   "settled": null,
+   "settled": "2026-12-03T00:13:13+00:00",
    "side": "b",
    "snapshot": null,
    "sport": "Crypto",
    "src": "sandbox",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXCOPPAITALIATEAMTOTAL-26DEC03JUVSAS-JUV2",
@@ -26770,6 +26778,52 @@
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXMLSTEAMTOTAL-26DEC02STLLAFC-LAFC3",
+   "entered_at": "2026-12-03T00:13:29.289314+00:00",
+   "entities": [
+    "LAFC"
+   ],
+   "id": "superpack:[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXMLSTEAMTOTAL-26DEC02STLLAFC:away\", \"no\"]]",
+   "lane": "T7",
+   "logged": "2026-12-03T00:02:00.779137+00:00",
+   "matched": [
+    "LAFC"
+   ],
+   "pid": "[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXMLSTEAMTOTAL-26DEC02STLLAFC:away\", \"no\"]]",
+   "price": 0.84,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_team_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXMLSTEAMTOTAL-26DEC02STLLAFC-STL3",
+   "entered_at": "2026-12-03T00:13:29.289314+00:00",
+   "entities": [
+    "St. Louis CITY SC"
+   ],
+   "id": "superpack:[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXMLSTEAMTOTAL-26DEC02STLLAFC:home\", \"no\"]]",
+   "lane": "T7",
+   "logged": "2026-12-03T00:02:00.779137+00:00",
+   "matched": [
+    "St. Louis CITY SC"
+   ],
+   "pid": "[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXMLSTEAMTOTAL-26DEC02STLLAFC:home\", \"no\"]]",
+   "price": 0.87,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_team_rules_ledger.json",
    "status": "open"
   }
  ],
