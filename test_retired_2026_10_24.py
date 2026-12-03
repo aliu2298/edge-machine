@@ -57,7 +57,7 @@ check("no retired pair is a Production pair", sorted(RETIRED & set(T.PAIR_OVERRI
 check("every Production pair is still on its source's live sports",
       [k for k in T.PAIR_OVERRIDES if k.split("|")[0] in S.SOURCES
        and k.split("|")[1] not in S.SOURCES[k.split("|")[0]]["sports"]], [])
-check("the live FTTS 0.70-0.80 lane is untouched", S.SOURCES["ftts_no_70_80"]["sports"], ["soccer_ftts"])
+check("the FTTS 0.70-0.80 lane was retired on 2026-12-03 (no new entries)", (S.SOURCES["ftts_no_70_80"]["sports"], list(S.SOURCES["ftts_no_70_80"]["retired_sports"])), ([], ["soccer_ftts"]))
 
 print("\nthe run: a retired lane is not fetched and logs nothing; a live lane beside it still logs")
 
@@ -96,8 +96,8 @@ finally:
 logged = {f'{q["source"]}|{q["sport"]}' for q in led["quotes"]}
 check("no retired pair was fetched", sorted(f"{n}|{s}" for n, s in called if f"{n}|{s}" in RETIRED), [])
 check("no retired pair logged a quote or a bet", sorted(logged & RETIRED), [])
-check("the live o15_ranked · Internationals and FTTS 0.70-0.80 lanes still log",
-      {"o15_ranked|soccer_o15_intl", "ftts_no_70_80|soccer_ftts"} <= logged, True)
+check("the live o15_ranked · Internationals lane still logs; FTTS 0.70-0.80 (retired 2026-12-03) logs nothing",
+      ("o15_ranked|soccer_o15_intl" in logged, "ftts_no_70_80|soccer_ftts" in logged), (True, False))
 
 print("\nthe ledger: every retired pair keeps its rows, and the Soccer page lists it as Retired")
 d, st = T.load(), T.load_stages()
