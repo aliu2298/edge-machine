@@ -53,9 +53,10 @@ SIBLING_PROMOTED = "2026-11-08T12:00:00+00:00"
 # T1-M went back to the Sandbox 2026-11-12 (Olu: "return Over 3.5 when two attacking, tight sides meet to sandbox"): live 0-2, -17.6% after fees, below the honest-fill gate;
 # still logged by soccer_team_rules.py as paper on its whole record, its live bets stay on the Production page as history.
 T1M_PULLED = ("2026-11-08", "2026-11-12")
-SIBLING_PAIRS = {
-    "T1H": ("st_t1h", "soccer_team2", "T1 matches · home team 2+ goals"),
-}
+# T1-H went back to the Sandbox 2026-12-03 (Olu: live 6-5, -15.7% after fees); still logged by soccer_team_rules.py as paper on its whole record, its live bets
+# stay on the Production page as history, and the follower gets no new T1-H lead.
+T1H_PULLED = ("2026-11-08", "2026-12-03")
+SIBLING_PAIRS = {}
 # T7 (st_t7, O+D+ v O+D+ · team 3+ goals · NO, MLS, La Liga, Bundesliga, EPL) went back to the Sandbox 2026-11-28 (Olu: live 5-1, -14.4% after fees; paper 13-2, +12.2%); still
 # logged by soccer_team_rules.py as paper on its whole record, its live bets stay on the Production page as history.
 T7_PULLED = ("2026-10-28", "2026-11-28")

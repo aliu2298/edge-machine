@@ -33,6 +33,7 @@ def section(state=None):
                                     else f" · Production {TRP.T5_PULLED[0]} to {TRP.T5_PULLED[1]}, back in the Sandbox" if key == "T5"
                                     else f" · Production {TRP.T4_PULLED[0]} to {TRP.T4_PULLED[1]}, back in the Sandbox" if key == "T4"
                                     else f" · Production {TRP.T7_PULLED[0]} to {TRP.T7_PULLED[1]}, back in the Sandbox" if key == "T7"
+                                    else f" · Production {TRP.T1H_PULLED[0]} to {TRP.T1H_PULLED[1]}, back in the Sandbox" if key == "T1H"
                                     else f" · Production since {TRP.MOVED[key]}" if key in TRP.PAIRS else "")
             if key == "T1":                    # kept in the Sandbox, unchanged (Olu, 2026-11-01)
                 label += " · Re-read at 50 settled (Olu, 2026-11-01)"
