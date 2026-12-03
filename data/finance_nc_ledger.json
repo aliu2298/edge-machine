@@ -2130,15 +2130,15 @@
   ],
   "error": null,
   "key": "finance_spx_nc_no",
-  "last_run": "2026-12-03T18:31:28.071260+00:00",
-  "last_success": "2026-12-03T18:31:28.071260+00:00",
+  "last_run": "2026-12-03T19:36:22.523714+00:00",
+  "last_success": "2026-12-03T19:36:22.523714+00:00",
   "observation": {
-    "at": "2026-12-03T18:31:28.071260+00:00",
-    "eligible": 3,
-    "listed": 190,
+    "at": "2026-12-03T19:36:22.523714+00:00",
+    "eligible": 0,
+    "listed": 130,
     "reasons": {
-      "Not the 16:00 ET event": 120,
-      "Price or spread gate": 67
+      "Not the 16:00 ET event": 60,
+      "Outside entry window": 70
     }
   },
   "picks": [
