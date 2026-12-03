@@ -430,7 +430,10 @@ def gap_section(rows, paper_by_pair, in_feed=None, feed_from=None, horizon=None)
 
 # Non-soccer pairs whose live fills stay listed after the pair went back to the Sandbox (2026-11-08: the commodities favourite band).
 HISTORY_SPORTS = ("commodities_fav",)
-HISTORY_PAIRS = ("challenger_won_here|tennis",)       # the tennis Challenger underdog, back in the Sandbox 2026-11-28: its live fills stay as history
+HISTORY_PAIRS = ("challenger_won_here|tennis", "afq_dog_score|soccer_team1_intl")       # the tennis Challenger underdog, back in the Sandbox 2026-11-28: its live fills stay as history
+# The one name a history pair's earlier run carries on the Retired lines, when the scoped rule name would clash with its next run's (2026-12-03: the African
+# underdog's Nov 16 - Nov 17 live run is "Nov 16 rules"; the run Olu approved on Dec 3 is "Dec 3 rules" and starts a fresh record).
+HISTORY_NAMES = {"afq_dog_score|soccer_team1_intl": "African qualifiers · underdog to score · Nov 16 rules"}
 ENDED_LANES = {"o35_cheap_no": "Nov 6", "top5_dip": "Nov 16", "nba_wm_yes": "Nov 28", "nba_wm_nofade": "Nov 28"}      # own-state lanes back in the Sandbox: their live fills stay as history
 
 

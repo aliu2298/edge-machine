@@ -28,6 +28,8 @@ SRC_DIR = os.path.expanduser(os.environ.get("LIVE_RECORD_DIR") or (os.path.dirna
 
 # A refused lead's reason text -> the public category. Order matters (first match wins).
 REASONS = (
+    # 2026-12-03: a pair pulled back to the Sandbox is refused by name at the follower ("<pair> is back in the Sandbox (paper only; pulled <date>)").
+    (r"back in the Sandbox", "back in the Sandbox (refused by name)"),
     (r"above max_price", "price above the cap"),
     (r"price moved", "price moved from the logged price"),
     # Econ Daily and Finance Daily (2026-11-22): the follower re-reads the book and its price, spread and depth gate failed, in practice an ask
