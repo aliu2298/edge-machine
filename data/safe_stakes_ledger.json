@@ -422,6 +422,79 @@
      "team": "Arsenal"
     }
    ]
+  },
+  {
+   "id": "DgcgGXax_DB",
+   "type": "multi",
+   "posted_utc": "2026-12-02T12:00Z",
+   "first_kickoff_utc": "2026-12-02T18:00Z",
+   "quoted_odds": 2.0,
+   "legs": [
+    {
+     "league": "La Liga",
+     "home": "Barcelona",
+     "away": "Atl\u00e9tico Madrid",
+     "kickoff": "2026-12-02T20:30Z",
+     "kind": "total_gte",
+     "n": 3,
+     "text": "Barcelona v Atletico Madrid over 2.5 goals"
+    },
+    {
+     "league": "La Liga",
+     "home": "Real Sociedad",
+     "away": "Real Madrid",
+     "kickoff": "2026-12-02T18:00Z",
+     "kind": "team_gte",
+     "team": "Real Madrid",
+     "n": 2,
+     "text": "Real Madrid over 1.5 team goals at Real Sociedad"
+    },
+    {
+     "league": "Premier League",
+     "home": "Brentford",
+     "away": "Arsenal",
+     "kickoff": "2026-12-02T20:15Z",
+     "kind": "team_gte",
+     "team": "Arsenal",
+     "n": 1,
+     "text": "Arsenal over 0.5 team goals at Brentford"
+    }
+   ],
+   "result": "W"
+  },
+  {
+   "id": "DgfIa8Lx2QH",
+   "type": "multi",
+   "posted_utc": "2026-12-03T12:30Z",
+   "first_kickoff_utc": "2026-12-03T20:00Z",
+   "quoted_odds": 2.05,
+   "legs": [
+    {
+     "league": "Premier League",
+     "home": "Tottenham Hotspur",
+     "away": "Fulham",
+     "kickoff": "2026-12-03T20:00Z",
+     "kind": "other",
+     "text": "Tottenham v Fulham both teams to receive a card"
+    },
+    {
+     "league": "Premier League",
+     "home": "Tottenham Hotspur",
+     "away": "Fulham",
+     "kickoff": "2026-12-03T20:00Z",
+     "kind": "other",
+     "text": "Tottenham goalkeeper 2+ saves"
+    },
+    {
+     "league": "Premier League",
+     "home": "Tottenham Hotspur",
+     "away": "Fulham",
+     "kickoff": "2026-12-03T20:00Z",
+     "kind": "other",
+     "text": "Fulham goalkeeper 2+ saves"
+    }
+   ],
+   "result": "L"
   }
  ]
 }
