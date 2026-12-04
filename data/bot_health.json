@@ -6,8 +6,8 @@
   "rule": "LOW under the threshold set on the server"
  },
  "engine": {
-  "beat_age_s": 348,
-  "cycle": 72,
+  "beat_age_s": 294,
+  "cycle": 78,
   "last_error": null,
   "mode": "LIVE",
   "service_active": true,
@@ -21,49 +21,49 @@
  },
  "feeds": {
   "production": {
-   "actionable": 2,
-   "age_min": 10,
-   "leads": 24,
+   "actionable": 4,
+   "age_min": 22,
+   "leads": 26,
    "problems": 0,
-   "status": "HTTP 200"
+   "status": "HTTP 304 (cached)"
   },
   "production_challenger": {
    "actionable": 0,
-   "age_min": 7,
+   "age_min": 5,
    "leads": 36,
    "problems": 0,
    "status": "HTTP 200"
   },
   "production_econ": {
    "actionable": 1,
-   "age_min": 22,
+   "age_min": 5,
    "leads": 14,
    "problems": 0,
-   "status": "HTTP 304 (cached)"
+   "status": "HTTP 200"
   },
   "production_gas_week": {
    "actionable": 1,
-   "age_min": 7,
+   "age_min": 5,
    "leads": 1,
    "problems": 0,
    "status": "HTTP 200"
   },
   "production_nba_qlines": {
    "actionable": 0,
-   "age_min": 22,
+   "age_min": 7,
    "leads": 2,
    "problems": 0,
-   "status": "HTTP 304 (cached)"
+   "status": "HTTP 200"
   },
   "production_nba_value": {
    "actionable": 0,
-   "age_min": 22,
+   "age_min": 7,
    "leads": 0,
    "problems": 0,
-   "status": "HTTP 304 (cached)"
+   "status": "HTTP 200"
   },
   "production_soccer_rules": {
-   "actionable": 1,
+   "actionable": 0,
    "age_min": 6,
    "leads": 8,
    "problems": 0,
@@ -82,13 +82,13 @@
   "state": "ok"
  },
  "orders_24h": {
-  "kalshi": 7
+  "kalshi": 6
  },
  "pnl_sign": {
   "today": "up",
   "yesterday": "up"
  },
- "published_at": "2026-12-04T18:23:02+00:00",
+ "published_at": "2026-12-04T19:23:02+00:00",
  "schema": 1,
  "security": {
   "checked_age_min": 3,
@@ -96,8 +96,8 @@
   "status": "green"
  },
  "server": {
-  "backup_age_h": 11.9,
-  "disk_pct": 37,
+  "backup_age_h": 12.9,
+  "disk_pct": 38,
   "jobs": {
    "bot-backup": {
     "last": "ok",
@@ -112,6 +112,6 @@
     "timer": "active"
    }
   },
-  "mem_free_mb": 533
+  "mem_free_mb": 535
  }
 }
