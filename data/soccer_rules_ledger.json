@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-04T22:01:47.161630+00:00",
+ "last_run": "2026-12-04T23:01:50.409705+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -3584,11 +3584,14 @@
      "line": 2.5,
      "logged": "2026-12-04T18:31:43.410629+00:00",
      "match": "Alav\u00e9s v Espanyol",
+     "payout": 1.0,
      "price": 0.45,
+     "profit": 113.98,
      "rule": "C2",
+     "settled": "2026-12-04T23:01:50.409705+00:00",
      "side": "yes",
      "start": "2026-12-04T20:00Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLALIGATOTAL-26DEC04ALAESP-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Alav\u00e9s O+D- v Espanyol O-D- \u00b7 Over 2.5 YES 0.45"
@@ -6390,14 +6393,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-30T22:02:07.028137+00:00",
-   "candidates": 0,
-   "due": 0,
-   "labelled": 0,
-   "matched": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-01T18:31:54.811942+00:00",
    "candidates": 0,
    "due": 1,
@@ -6791,6 +6786,14 @@
   },
   {
    "at": "2026-12-04T22:01:47.161630+00:00",
+   "candidates": 0,
+   "due": 0,
+   "labelled": 0,
+   "matched": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-04T23:01:50.409705+00:00",
    "candidates": 0,
    "due": 0,
    "labelled": 0,
