@@ -2198,29 +2198,37 @@
    "legs": [
     {
      "multiple": 2.0,
+     "settled_px": 0.0,
      "share": 0.5,
      "target": 0.18
     },
     {
      "multiple": 3.0,
+     "settled_px": 0.0,
      "share": 0.5,
      "target": 0.27
     }
    ],
    "logged": "2026-12-04T10:00:49.193743+00:00",
    "minutes_to_start": 58.0,
-   "payout": null,
+   "payout": 0.0,
+   "pnl": -0.0957,
    "price": 0.09,
+   "roi": -1.0,
+   "roi_2x": -1.0,
+   "roi_held": -1.0,
+   "settled": "2026-12-04T16:01:04.693792+00:00",
    "side": "yes",
    "spread": 0.05,
    "spread_cost": 0.0,
-   "status": "open",
+   "status": "settled",
    "traded_to_entry": 0.31,
    "word": "Francis Waitai"
   }
  ],
  "error": null,
  "events": {
+  "KXBOXING-26DEC04ANIMASCLEARY": "2026-12-04T16:01:04.693792+00:00",
   "KXBOXING-26DEC04MCINTYWAITAI": "2026-12-04T10:00:49.193743+00:00",
   "KXBOXING-26DEC04TALLEYMENDY": "2026-12-04T14:00:45.291916+00:00",
   "KXBOXING-26NOV06AOKUSOKHAHRA": "2026-11-06T08:00:17.982079+00:00",
@@ -2345,18 +2353,30 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-04T15:01:02.815612+00:00",
+ "last_success": "2026-12-04T16:01:04.693792+00:00",
  "observations": {
-  "at": "2026-12-04T15:01:02.815612+00:00",
+  "at": "2026-12-04T16:01:04.693792+00:00",
   "entered": 0,
-  "events": 1,
+  "events": 2,
   "filled": 0,
   "no_start": 0,
-  "skipped": 0,
+  "skipped": 2,
   "unverified": 2,
-  "waiting": 73
+  "waiting": 72
  },
  "skips": {
+  "KXBOXING-26DEC04ANIMASCLEARY-ANIMAS": {
+   "event": "KXBOXING-26DEC04ANIMASCLEARY",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-04T16:00:00+00:00",
+   "word": "Raheem Animashaun"
+  },
+  "KXBOXING-26DEC04ANIMASCLEARY-CLEARY": {
+   "event": "KXBOXING-26DEC04ANIMASCLEARY",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-04T16:00:00+00:00",
+   "word": "Jake Jon Cleary"
+  },
   "KXBOXING-26DEC04MCINTYWAITAI-MCINTY": {
    "event": "KXBOXING-26DEC04MCINTYWAITAI",
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
@@ -3600,7 +3620,7 @@
   "KXBOXING-26DEC04SIRENKMARTIN": "2026-12-04T17:00:00+00:00",
   "KXBOXING-26DEC04TALLEYMENDY": "2026-12-04T13:50:00+00:00",
   "KXBOXING-26DEC04TUTAKINADEN": "2026-12-05T03:30:00+00:00",
-  "KXBOXING-26DEC04WHALEFAULKN": "2026-12-04T19:40:00+00:00",
+  "KXBOXING-26DEC04WHALEFAULKN": "2026-12-04T20:00:00+00:00",
   "KXBOXING-26DEC05AYTONWILLET": "2026-12-05T19:00:00+00:00",
   "KXBOXING-26DEC05BELLAHALILI": "2026-12-06T03:30:00+00:00",
   "KXBOXING-26DEC05BENAVICIESLA": "2026-12-05T21:00:00+00:00",
