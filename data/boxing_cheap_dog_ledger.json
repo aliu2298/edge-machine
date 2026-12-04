@@ -2282,9 +2282,11 @@
    "ask_check": {
     "book": null,
     "first_quotes": false,
+    "how": "print",
     "last_trade": 0.1,
+    "printed": 2345.8,
     "source": "replayed",
-    "status": "checking"
+    "status": "verified"
    },
    "bid": 0.05,
    "entry_at": "2026-12-04T16:01:00+00:00",
@@ -2324,12 +2326,67 @@
    "status": "filled",
    "traded_to_entry": 0.0,
    "word": "Gaetan NTambwe"
+  },
+  {
+   "ask_check": {
+    "book": 136747.11,
+    "first_quotes": false,
+    "how": "book",
+    "last_trade": 0.15,
+    "source": "live",
+    "status": "verified"
+   },
+   "bid": 0.13,
+   "book": {
+    "ask_depth": 190551.43,
+    "ask_levels": 40,
+    "ask_size": 128487.01,
+    "at": "2026-12-04T18:00:53.082933+00:00",
+    "at_or_under": 136747.11,
+    "best_ask": 0.01,
+    "best_bid": null,
+    "bid_depth": 0,
+    "bid_levels": 0,
+    "bid_size": null
+   },
+   "book_at": "2026-12-04T18:00:53.082933+00:00",
+   "book_size": 136747.11,
+   "entry_at": "2026-12-04T17:51:00+00:00",
+   "event": "KXBOXING-26DEC04ALIATKINS",
+   "fight_start": "2026-12-04T18:40:00+00:00",
+   "id": "KXBOXING-26DEC04ALIATKINS-ATKINS",
+   "last_trade": 0.15,
+   "last_trade_at": "2026-12-04T17:50:00+00:00",
+   "legs": [
+    {
+     "multiple": 2.0,
+     "share": 0.5,
+     "target": 0.3
+    },
+    {
+     "multiple": 3.0,
+     "share": 0.5,
+     "target": 0.45
+    }
+   ],
+   "logged": "2026-12-04T18:00:53.082933+00:00",
+   "minutes_to_start": 49.0,
+   "payout": null,
+   "price": 0.15,
+   "side": "yes",
+   "spread": 0.02,
+   "spread_cost": 0.0,
+   "status": "open",
+   "traded_to_entry": 4660.19,
+   "word": "James Atkins"
   }
  ],
  "error": null,
  "events": {
+  "KXBOXING-26DEC04ALIATKINS": "2026-12-04T18:00:53.082933+00:00",
   "KXBOXING-26DEC04ANIMASCLEARY": "2026-12-04T16:01:04.693792+00:00",
   "KXBOXING-26DEC04CHELLIHART": "2026-12-04T17:01:03.685809+00:00",
+  "KXBOXING-26DEC04FLYNNLOPEZ": "2026-12-04T18:00:53.082933+00:00",
   "KXBOXING-26DEC04MASSEYTABITI": "2026-12-04T17:01:03.685809+00:00",
   "KXBOXING-26DEC04MCINTYWAITAI": "2026-12-04T10:00:49.193743+00:00",
   "KXBOXING-26DEC04MCKENNALEKSE": "2026-12-04T17:01:03.685809+00:00",
@@ -2458,18 +2515,24 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-04T17:01:03.685809+00:00",
+ "last_success": "2026-12-04T18:00:53.082933+00:00",
  "observations": {
-  "at": "2026-12-04T17:01:03.685809+00:00",
-  "entered": 2,
-  "events": 5,
-  "filled": 2,
+  "at": "2026-12-04T18:00:53.082933+00:00",
+  "entered": 1,
+  "events": 4,
+  "filled": 0,
   "no_start": 0,
-  "skipped": 8,
+  "skipped": 3,
   "unverified": 2,
-  "waiting": 67
+  "waiting": 65
  },
  "skips": {
+  "KXBOXING-26DEC04ALIATKINS-ALI": {
+   "event": "KXBOXING-26DEC04ALIATKINS",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-04T18:40:00+00:00",
+   "word": "Mohammad Bilal Ali"
+  },
   "KXBOXING-26DEC04ANIMASCLEARY-ANIMAS": {
    "event": "KXBOXING-26DEC04ANIMASCLEARY",
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
@@ -2493,6 +2556,18 @@
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
    "start": "2026-12-04T17:00:00+00:00",
    "word": "Jesse Hart"
+  },
+  "KXBOXING-26DEC04FLYNNLOPEZ-FLYNN": {
+   "event": "KXBOXING-26DEC04FLYNNLOPEZ",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-04T18:20:00+00:00",
+   "word": "Jordan Flynn"
+  },
+  "KXBOXING-26DEC04FLYNNLOPEZ-LOPEZ": {
+   "event": "KXBOXING-26DEC04FLYNNLOPEZ",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-04T18:20:00+00:00",
+   "word": "Erick Omar Lopez"
   },
   "KXBOXING-26DEC04MASSEYTABITI-MASSEY": {
    "event": "KXBOXING-26DEC04MASSEYTABITI",
