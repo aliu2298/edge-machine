@@ -26,6 +26,19 @@
    "status": "lost",
    "ticker": "KXEPL2HBTTS-26DEC02BREARS-BTTS"
   },
+  "T1:KXLIGUE1TEAMTOTAL-26DEC04TFCPSG": {
+   "bid": 0.32,
+   "event": "KXLIGUE1TEAMTOTAL-26DEC04TFCPSG",
+   "kind": "2h",
+   "lane": "T1",
+   "match": "Toulouse v Paris Saint-Germain",
+   "price": 0.35,
+   "quote": true,
+   "recorded": "2026-12-04T18:17:02.022078+00:00",
+   "start": "2026-12-04T19:45Z",
+   "status": "open",
+   "ticker": "KXLIGUE12HBTTS-26DEC04TFCPSG-BTTS"
+  },
   "T1:KXLIGUE1TEAMTOTAL-26NOV21NICPSG": {
    "event": "KXLIGUE1TEAMTOTAL-26NOV21NICPSG",
    "kind": "2h",
@@ -183,6 +196,22 @@
    "scoreless": true,
    "start": "2026-12-02T20:15Z",
    "status": "done"
+  },
+  "T1:KXLIGUE1TEAMTOTAL-26DEC04TFCPSG:away": {
+   "lane": "T1",
+   "match": "Toulouse v Paris Saint-Germain",
+   "pick": "T1:KXLIGUE1TEAMTOTAL-26DEC04TFCPSG:away",
+   "price": 0.74,
+   "start": "2026-12-04T19:45Z",
+   "status": "pending"
+  },
+  "T1:KXLIGUE1TEAMTOTAL-26DEC04TFCPSG:home": {
+   "lane": "T1",
+   "match": "Toulouse v Paris Saint-Germain",
+   "pick": "T1:KXLIGUE1TEAMTOTAL-26DEC04TFCPSG:home",
+   "price": 0.32,
+   "start": "2026-12-04T19:45Z",
+   "status": "pending"
   },
   "T1:KXLIGUE1TEAMTOTAL-26NOV21NICPSG:away": {
    "action": "hold",
@@ -409,14 +438,9 @@
    "status": "done"
   }
  },
- "last_run": "2026-12-04T18:02:16.529678+00:00",
+ "last_run": "2026-12-04T18:17:02.022078+00:00",
  "registered": "2026-11-21",
  "runs": [
-  {
-   "at": "2026-11-29T15:02:12.505205+00:00",
-   "btts": 7,
-   "ht": 14
-  },
   {
    "at": "2026-11-29T15:17:19.765617+00:00",
    "btts": 7,
@@ -666,6 +690,11 @@
    "at": "2026-12-04T18:02:16.529678+00:00",
    "btts": 10,
    "ht": 20
+  },
+  {
+   "at": "2026-12-04T18:17:02.022078+00:00",
+   "btts": 11,
+   "ht": 22
   }
  ],
  "version": "shadows-v1"
