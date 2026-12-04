@@ -672,6 +672,11 @@
    "entries": "duplicate",
    "pool": "duplicate"
   },
+  "[\"daily\", \"econ_nc_yes\", [\"KXAAAGASD-26DEC04-3.4950\", \"yes\"]]": {
+   "at": "2026-12-04T04:14:14.211898+00:00",
+   "entries": "entered",
+   "pool": "entered"
+  },
   "[\"daily\", \"econ_nc_yes\", [\"KXAAAGASD-26NOV16-3.8100\", \"yes\"]]": {
    "at": "2026-11-16T04:05:07.079764+00:00",
    "entries": "entered",
@@ -9106,11 +9111,98 @@
    "sport": "Crypto",
    "src": "sandbox",
    "status": "lost"
+  },
+  {
+   "contract": "KXAAAGASD-26DEC04-3.4950",
+   "entered_at": "2026-12-04T04:14:14.211898+00:00",
+   "entities": [
+    "AAA gas"
+   ],
+   "id": "superpack:[\"daily\", \"econ_nc_yes\", [\"KXAAAGASD-26DEC04-3.4950\", \"yes\"]]",
+   "lane": "econ_nc_yes",
+   "logged": "2026-12-04T04:01:02.735903+00:00",
+   "matched": [
+    "AAA gas"
+   ],
+   "pid": "[\"daily\", \"econ_nc_yes\", [\"KXAAAGASD-26DEC04-3.4950\", \"yes\"]]",
+   "price": 0.92,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": {
+    "as_of": "2026-12-04T04:01:02.735903+00:00",
+    "names": [
+     {
+      "bets": 61,
+      "name": "AAA gas",
+      "profit": 9.1929,
+      "sport": "Commodities"
+     },
+     {
+      "bets": 5,
+      "name": "AS Roma",
+      "profit": 5.8257,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "AC Milan",
+      "profit": 5.4689,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Hull City",
+      "profit": 4.8685,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Napoli",
+      "profit": 4.6377,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 5,
+      "name": "AEK Athens",
+      "profit": 4.4399,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Como",
+      "profit": 3.8027,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Charlotte FC",
+      "profit": 3.5293,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 5,
+      "name": "Tottenham Hotspur",
+      "profit": 3.2574,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 13,
+      "name": "Ethereum",
+      "profit": 3.0317,
+      "sport": "Crypto"
+     }
+    ]
+   },
+   "sport": "Commodities",
+   "src": "daily",
+   "status": "open"
   }
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-04T04:05:25.102441+00:00",
+ "last_run": "2026-12-04T04:14:14.211898+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -27076,6 +27168,29 @@
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXAAAGASD-26DEC04-3.4950",
+   "entered_at": "2026-12-04T04:14:14.211898+00:00",
+   "entities": [
+    "AAA gas"
+   ],
+   "id": "superpack:[\"daily\", \"econ_nc_yes\", [\"KXAAAGASD-26DEC04-3.4950\", \"yes\"]]",
+   "lane": "econ_nc_yes",
+   "logged": "2026-12-04T04:01:02.735903+00:00",
+   "matched": [
+    "AAA gas"
+   ],
+   "pid": "[\"daily\", \"econ_nc_yes\", [\"KXAAAGASD-26DEC04-3.4950\", \"yes\"]]",
+   "price": 0.92,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Commodities",
+   "src": "daily",
    "status": "open"
   }
  ],
