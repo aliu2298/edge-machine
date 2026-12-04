@@ -6,8 +6,8 @@
   "rule": "LOW under the threshold set on the server"
  },
  "engine": {
-  "beat_age_s": 555,
-  "cycle": 42,
+  "beat_age_s": 519,
+  "cycle": 48,
   "last_error": null,
   "mode": "LIVE",
   "service_active": true,
@@ -22,59 +22,59 @@
  "feeds": {
   "production": {
    "actionable": 1,
-   "age_min": 18,
+   "age_min": 19,
    "leads": 23,
    "problems": 0,
    "status": "HTTP 200"
   },
   "production_challenger": {
    "actionable": 0,
-   "age_min": 22,
+   "age_min": 15,
    "leads": 36,
    "problems": 0,
-   "status": "HTTP 304 (cached)"
+   "status": "HTTP 200"
   },
   "production_econ": {
    "actionable": 0,
-   "age_min": 22,
+   "age_min": 17,
    "leads": 12,
    "problems": 0,
-   "status": "HTTP 304 (cached)"
+   "status": "HTTP 200"
   },
   "production_gas_week": {
    "actionable": 0,
-   "age_min": 22,
+   "age_min": 15,
    "leads": 0,
    "problems": 0,
-   "status": "HTTP 304 (cached)"
+   "status": "HTTP 200"
   },
   "production_nba_qlines": {
    "actionable": 0,
-   "age_min": 22,
+   "age_min": 17,
    "leads": 2,
    "problems": 0,
-   "status": "HTTP 304 (cached)"
+   "status": "HTTP 200"
   },
   "production_nba_value": {
    "actionable": 0,
-   "age_min": 22,
+   "age_min": 17,
    "leads": 0,
    "problems": 0,
-   "status": "HTTP 304 (cached)"
+   "status": "HTTP 200"
   },
   "production_soccer_rules": {
    "actionable": 0,
-   "age_min": 22,
+   "age_min": 15,
    "leads": 7,
    "problems": 0,
-   "status": "HTTP 304 (cached)"
+   "status": "HTTP 200"
   },
   "production_soccer_team_rules": {
    "actionable": 0,
-   "age_min": 22,
+   "age_min": 17,
    "leads": 0,
    "problems": 0,
-   "status": "HTTP 304 (cached)"
+   "status": "HTTP 200"
   }
  },
  "loss_cap": {
@@ -88,7 +88,7 @@
   "today": "up",
   "yesterday": "up"
  },
- "published_at": "2026-12-04T13:23:03+00:00",
+ "published_at": "2026-12-04T14:23:02+00:00",
  "schema": 1,
  "security": {
   "checked_age_min": 3,
@@ -96,8 +96,8 @@
   "status": "green"
  },
  "server": {
-  "backup_age_h": 6.9,
-  "disk_pct": 38,
+  "backup_age_h": 7.9,
+  "disk_pct": 39,
   "jobs": {
    "bot-backup": {
     "last": "ok",
@@ -112,6 +112,6 @@
     "timer": "active"
    }
   },
-  "mem_free_mb": 554
+  "mem_free_mb": 555
  }
 }
