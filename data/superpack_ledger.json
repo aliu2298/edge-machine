@@ -2092,6 +2092,11 @@
    "mirror": "entered",
    "pool": "entered"
   },
+  "[\"sandbox\", \"liga_u15_dog_24h\", [\"liga_u15_dog_24h:KXLALIGATOTAL-26DEC05BARRCC-2\", \"b\"]]": {
+   "at": "2026-12-04T20:06:51.956921+00:00",
+   "mirror": "entered",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"liga_u15_dog_24h\", [\"liga_u15_dog_24h:KXLALIGATOTAL-26NOV21RMARCC-2\", \"b\"]]": {
    "at": "2026-11-20T20:04:49.025284+00:00",
    "entries": "entered",
@@ -9431,7 +9436,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-04T19:58:32.053167+00:00",
+ "last_run": "2026-12-04T20:06:51.956921+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -13283,6 +13288,94 @@
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
    "status": "lost"
+  },
+  {
+   "contract": "KXLALIGATOTAL-26DEC05BARRCC-2",
+   "entered_at": "2026-12-04T20:06:51.956921+00:00",
+   "entities": [
+    "Barcelona",
+    "Celta Vigo"
+   ],
+   "id": "superpack:[\"sandbox\", \"liga_u15_dog_24h\", [\"liga_u15_dog_24h:KXLALIGATOTAL-26DEC05BARRCC-2\", \"b\"]]",
+   "lane": "liga_u15_dog_24h",
+   "logged": "2026-12-04T20:06:20+00:00",
+   "matched": [
+    "Barcelona"
+   ],
+   "pid": "[\"sandbox\", \"liga_u15_dog_24h\", [\"liga_u15_dog_24h:KXLALIGATOTAL-26DEC05BARRCC-2\", \"b\"]]",
+   "price": 0.09,
+   "profit": null,
+   "scope": "soccer_o15",
+   "settled": null,
+   "side": "b",
+   "snapshot": {
+    "as_of": "2026-12-04T20:06:20+00:00",
+    "names": [
+     {
+      "bets": 9,
+      "name": "Feyenoord Rotterdam",
+      "profit": -7.0676,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "PSV Eindhoven",
+      "profit": -6.6111,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Real Betis",
+      "profit": -6.0335,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 14,
+      "name": "Liverpool",
+      "profit": -5.3961,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Club Brugge",
+      "profit": -4.6406,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 13,
+      "name": "Brighton & Hove Albion",
+      "profit": -4.5346,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 13,
+      "name": "Real Madrid",
+      "profit": -4.2589,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Rayo Vallecano",
+      "profit": -3.6491,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 5,
+      "name": "SC Freiburg",
+      "profit": -3.1733,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Barcelona",
+      "profit": -2.6435,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
   }
  ],
  "pool": [
@@ -27705,6 +27798,31 @@
    "side": "b",
    "snapshot": null,
    "sport": "Crypto",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXLALIGATOTAL-26DEC05BARRCC-2",
+   "entered_at": "2026-12-04T20:06:51.956921+00:00",
+   "entities": [
+    "Barcelona",
+    "Celta Vigo"
+   ],
+   "id": "superpack:[\"sandbox\", \"liga_u15_dog_24h\", [\"liga_u15_dog_24h:KXLALIGATOTAL-26DEC05BARRCC-2\", \"b\"]]",
+   "lane": "liga_u15_dog_24h",
+   "logged": "2026-12-04T20:06:20+00:00",
+   "matched": [
+    "Barcelona",
+    "Celta Vigo"
+   ],
+   "pid": "[\"sandbox\", \"liga_u15_dog_24h\", [\"liga_u15_dog_24h:KXLALIGATOTAL-26DEC05BARRCC-2\", \"b\"]]",
+   "price": 0.09,
+   "profit": null,
+   "scope": "soccer_o15",
+   "settled": null,
+   "side": "b",
+   "snapshot": null,
+   "sport": "Soccer",
    "src": "sandbox",
    "status": "open"
   }
