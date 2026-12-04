@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-04T18:16:51.703554+00:00",
+ "last_run": "2026-12-04T18:31:43.410629+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -3566,6 +3566,29 @@
      "ticker": "KXLALIGATOTAL-26NOV29RSOSEV-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Real Sociedad O+D- v Sevilla O-D- \u00b7 Over 2.5 YES 0.57"
+    },
+    {
+     "ask": 0.45,
+     "bid": 0.44,
+     "event": "KXLALIGATOTAL-26DEC04ALAESP",
+     "group": "C",
+     "id": "C2:KXLALIGATOTAL-26DEC04ALAESP",
+     "labels": {
+      "away": "O-D-",
+      "home": "O+D-"
+     },
+     "league": "La Liga",
+     "line": 2.5,
+     "logged": "2026-12-04T18:31:43.410629+00:00",
+     "match": "Alav\u00e9s v Espanyol",
+     "price": 0.45,
+     "rule": "C2",
+     "side": "yes",
+     "start": "2026-12-04T20:00Z",
+     "status": "open",
+     "ticker": "KXLALIGATOTAL-26DEC04ALAESP-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Alav\u00e9s O+D- v Espanyol O-D- \u00b7 Over 2.5 YES 0.45"
     }
    ]
   },
@@ -6361,14 +6384,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-30T18:17:18.209377+00:00",
-   "candidates": 0,
-   "due": 1,
-   "labelled": 1,
-   "matched": 0,
-   "new": 0
-  },
-  {
    "at": "2026-11-30T18:32:13.624489+00:00",
    "candidates": 1,
    "due": 2,
@@ -6767,6 +6782,14 @@
    "labelled": 4,
    "matched": 2,
    "new": 2
+  },
+  {
+   "at": "2026-12-04T18:31:43.410629+00:00",
+   "candidates": 3,
+   "due": 5,
+   "labelled": 5,
+   "matched": 3,
+   "new": 1
   }
  ],
  "version": "soccer-rules-v1"
