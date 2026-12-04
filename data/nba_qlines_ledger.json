@@ -7,10 +7,10 @@
   "source": "candles@tip-30"
  },
  "error": null,
- "games_through": "2026-12-02",
+ "games_through": "2026-12-03",
  "last_live_read": "2026-12-04T02:30:32.754206+00:00",
- "last_run": "2026-12-04T03:00:31.758866+00:00",
- "last_settle": "2026-12-04T03:00:31.758866+00:00",
+ "last_run": "2026-12-04T04:00:35.447916+00:00",
+ "last_settle": "2026-12-04T04:00:35.447916+00:00",
  "looks": {
   "401909314": {
    "at": "2026-11-24T23:30:33.063986+00:00",
@@ -18373,6 +18373,7 @@
      "bid": 0.65,
      "direction": "under",
      "entered": "2026-12-04T00:31:18.374509+00:00",
+     "fee_in": 0.016,
      "game": "CLE @ CHI",
      "game_id": "401910087",
      "id": "qlines_2H_under_blind:KXNBA2HTOTAL-26DEC03CLECHI-115",
@@ -18381,13 +18382,17 @@
      "night": "2026-12-03",
      "no_ask": 0.35,
      "offset": 1,
+     "payout": 1.0,
      "price": 0.35,
+     "profit": 0.634,
+     "ret": 1.7322,
      "rule": "qlines_2H_under_blind",
      "rung": 114.5,
      "section": "2H",
+     "settled": "2026-12-04T04:00:35.447916+00:00",
      "side": "no",
      "start": "2026-12-04T01:00:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "CHI": "9/20",
       "CLE": "10/21"
@@ -25113,6 +25118,7 @@
      "bid": 0.75,
      "direction": "over",
      "entered": "2026-12-04T00:31:18.374509+00:00",
+     "fee_in": 0.0112,
      "game": "CLE @ CHI",
      "game_id": "401910087",
      "id": "qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC03CLECHI-55",
@@ -25121,13 +25127,17 @@
      "night": "2026-12-03",
      "no_ask": 0.25,
      "offset": 1,
+     "payout": 0.0,
      "price": 0.8,
+     "profit": -0.8112,
+     "ret": -1.0,
      "rule": "qlines_3Q_over_blind",
      "rung": 54.5,
      "section": "3Q",
+     "settled": "2026-12-04T04:00:35.447916+00:00",
      "side": "yes",
      "start": "2026-12-04T01:00:00+00:00",
-     "status": "open",
+     "status": "lost",
      "teams": {
       "CHI": "14/20",
       "CLE": "16/21"
@@ -29213,6 +29223,7 @@
      "bid": 0.81,
      "direction": "over",
      "entered": "2026-12-04T00:31:18.374509+00:00",
+     "fee_in": 0.0095,
      "game": "CLE @ CHI",
      "game_id": "401910087",
      "id": "qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC03CLECHI-50",
@@ -29221,13 +29232,17 @@
      "night": "2026-12-03",
      "no_ask": 0.19,
      "offset": 1,
+     "payout": 1.0,
      "price": 0.84,
+     "profit": 0.1505,
+     "ret": 0.1772,
      "rule": "qlines_4Q_over_blind",
      "rung": 49.5,
      "section": "4Q",
+     "settled": "2026-12-04T04:00:35.447916+00:00",
      "side": "yes",
      "start": "2026-12-04T01:00:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "CHI": "17/20",
       "CLE": "14/21"
@@ -32324,6 +32339,7 @@
      "direction": "over",
      "entered": "2026-12-04T00:31:18.374509+00:00",
      "faded_from": "qlines_3Q_over_blind",
+     "fee_in": 0.0132,
      "game": "CLE @ CHI",
      "game_id": "401910087",
      "id": "qlines_fade_qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC03CLECHI-55",
@@ -32332,13 +32348,17 @@
      "night": "2026-12-03",
      "no_ask": 0.25,
      "offset": 1,
+     "payout": 1.0,
      "price": 0.25,
+     "profit": 0.7368,
+     "ret": 2.7994,
      "rule": "qlines_fade_qlines_3Q_over_blind",
      "rung": 54.5,
      "section": "3Q",
+     "settled": "2026-12-04T04:00:35.447916+00:00",
      "side": "no",
      "start": "2026-12-04T01:00:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "CHI": "14/20",
       "CLE": "16/21"
@@ -32358,6 +32378,7 @@
      "direction": "over",
      "entered": "2026-12-04T00:31:18.374509+00:00",
      "faded_from": "qlines_4Q_over_blind",
+     "fee_in": 0.0108,
      "game": "CLE @ CHI",
      "game_id": "401910087",
      "id": "qlines_fade_qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC03CLECHI-50",
@@ -32366,13 +32387,17 @@
      "night": "2026-12-03",
      "no_ask": 0.19,
      "offset": 1,
+     "payout": 0.0,
      "price": 0.19,
+     "profit": -0.2008,
+     "ret": -1.0,
      "rule": "qlines_fade_qlines_4Q_over_blind",
      "rung": 49.5,
      "section": "4Q",
+     "settled": "2026-12-04T04:00:35.447916+00:00",
      "side": "no",
      "start": "2026-12-04T01:00:00+00:00",
-     "status": "open",
+     "status": "lost",
      "teams": {
       "CHI": "17/20",
       "CLE": "14/21"
@@ -32410,12 +32435,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-11-30T23:30:31.906340+00:00",
-   "due": 2,
-   "games": 0,
-   "new": 24
-  },
   {
    "at": "2026-12-01T00:00:37.266624+00:00",
    "due": 2,
@@ -32715,10 +32734,15 @@
    "due": 0,
    "games": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-04T04:00:35.447916+00:00",
+   "due": 0,
+   "games": 2,
+   "new": 0
   }
  ],
  "schedule": [
-  "2026-12-04T03:00:00+00:00",
   "2026-12-05T00:00:00+00:00",
   "2026-12-05T02:30:00+00:00"
  ],
