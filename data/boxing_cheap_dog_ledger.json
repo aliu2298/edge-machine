@@ -2257,11 +2257,17 @@
    "last_trade_at": "2026-12-04T16:21:00+00:00",
    "legs": [
     {
+     "fill_px": 0.06,
+     "fill_volume": 764.0,
+     "filled_at": "2026-12-04T18:09:00+00:00",
      "multiple": 2.0,
      "share": 0.5,
      "target": 0.06
     },
     {
+     "fill_px": 0.09,
+     "fill_volume": 764.0,
+     "filled_at": "2026-12-04T18:09:00+00:00",
      "multiple": 3.0,
      "share": 0.5,
      "target": 0.09
@@ -2270,11 +2276,14 @@
    "logged": "2026-12-04T17:01:03.685809+00:00",
    "minutes_to_start": 59.0,
    "payout": null,
+   "pnl": 0.0418,
    "price": 0.03,
+   "roi": 1.3033,
+   "roi_2x": 0.842,
    "side": "yes",
    "spread": 0.03,
    "spread_cost": 0.0,
-   "status": "open",
+   "status": "filled",
    "traded_to_entry": 32.77,
    "word": "Jevgenijs Aleksejevs"
   },
@@ -2315,15 +2324,17 @@
    ],
    "logged": "2026-12-04T17:01:03.685809+00:00",
    "minutes_to_start": 59.0,
-   "payout": null,
+   "payout": 1.0,
    "pnl": 0.1405,
    "price": 0.1,
    "roi": 1.3214,
    "roi_2x": 0.8551,
+   "roi_held": 8.4073,
+   "settled": "2026-12-04T19:01:02.620570+00:00",
    "side": "yes",
    "spread": 0.05,
    "spread_cost": null,
-   "status": "filled",
+   "status": "settled",
    "traded_to_entry": 0.0,
    "word": "Gaetan NTambwe"
   },
@@ -2379,14 +2390,107 @@
    "status": "open",
    "traded_to_entry": 4660.19,
    "word": "James Atkins"
+  },
+  {
+   "ask_check": {
+    "book": 0,
+    "first_quotes": false,
+    "last_trade": 0.08,
+    "source": "live",
+    "status": "checking"
+   },
+   "bid": 0.06,
+   "book": {
+    "ask_depth": 56409.95,
+    "ask_levels": 45,
+    "ask_size": 49.65,
+    "at": "2026-12-04T19:01:02.620570+00:00",
+    "at_or_under": 0,
+    "best_ask": 0.08,
+    "best_bid": 0.05,
+    "bid_depth": 258.5,
+    "bid_levels": 4,
+    "bid_size": 152.01
+   },
+   "book_at": "2026-12-04T19:01:02.620570+00:00",
+   "book_size": 0,
+   "entry_at": "2026-12-04T18:25:00+00:00",
+   "event": "KXBOXING-26DEC04AZIMTORRES",
+   "fight_start": "2026-12-04T19:20:00+00:00",
+   "id": "KXBOXING-26DEC04AZIMTORRES-TORRES",
+   "last_trade": null,
+   "last_trade_at": null,
+   "legs": [
+    {
+     "multiple": 2.0,
+     "share": 0.5,
+     "target": 0.14
+    },
+    {
+     "multiple": 3.0,
+     "share": 0.5,
+     "target": 0.21
+    }
+   ],
+   "logged": "2026-12-04T19:01:02.620570+00:00",
+   "minutes_to_start": 55.0,
+   "payout": null,
+   "price": 0.07,
+   "side": "yes",
+   "spread": 0.01,
+   "spread_cost": null,
+   "status": "open",
+   "traded_to_entry": 0.0,
+   "word": "Ruben Torres"
+  },
+  {
+   "ask_check": {
+    "book": null,
+    "first_quotes": false,
+    "last_trade": 0.09,
+    "source": "replayed",
+    "status": "checking"
+   },
+   "bid": 0.05,
+   "entry_at": "2026-12-04T18:01:00+00:00",
+   "event": "KXBOXING-26DEC04ELEZAJPEJSAR",
+   "fight_start": "2026-12-04T19:00:00+00:00",
+   "id": "KXBOXING-26DEC04ELEZAJPEJSAR-PEJSAR",
+   "last_trade": null,
+   "last_trade_at": null,
+   "legs": [
+    {
+     "multiple": 2.0,
+     "share": 0.5,
+     "target": 0.16
+    },
+    {
+     "multiple": 3.0,
+     "share": 0.5,
+     "target": 0.24
+    }
+   ],
+   "logged": "2026-12-04T19:01:02.620570+00:00",
+   "minutes_to_start": 59.0,
+   "payout": null,
+   "price": 0.08,
+   "side": "yes",
+   "spread": 0.03,
+   "spread_cost": null,
+   "status": "open",
+   "traded_to_entry": 0.0,
+   "word": "Vaclav Pejsar"
   }
  ],
  "error": null,
  "events": {
   "KXBOXING-26DEC04ALIATKINS": "2026-12-04T18:00:53.082933+00:00",
   "KXBOXING-26DEC04ANIMASCLEARY": "2026-12-04T16:01:04.693792+00:00",
+  "KXBOXING-26DEC04AZIMTORRES": "2026-12-04T19:01:02.620570+00:00",
   "KXBOXING-26DEC04CHELLIHART": "2026-12-04T17:01:03.685809+00:00",
+  "KXBOXING-26DEC04ELEZAJPEJSAR": "2026-12-04T19:01:02.620570+00:00",
   "KXBOXING-26DEC04FLYNNLOPEZ": "2026-12-04T18:00:53.082933+00:00",
+  "KXBOXING-26DEC04KHANGRIFFI": "2026-12-04T19:01:02.620570+00:00",
   "KXBOXING-26DEC04MASSEYTABITI": "2026-12-04T17:01:03.685809+00:00",
   "KXBOXING-26DEC04MCINTYWAITAI": "2026-12-04T10:00:49.193743+00:00",
   "KXBOXING-26DEC04MCKENNALEKSE": "2026-12-04T17:01:03.685809+00:00",
@@ -2515,16 +2619,16 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-04T18:00:53.082933+00:00",
+ "last_success": "2026-12-04T19:01:02.620570+00:00",
  "observations": {
-  "at": "2026-12-04T18:00:53.082933+00:00",
-  "entered": 1,
-  "events": 4,
-  "filled": 0,
+  "at": "2026-12-04T19:01:02.620570+00:00",
+  "entered": 2,
+  "events": 6,
+  "filled": 2,
   "no_start": 0,
-  "skipped": 3,
+  "skipped": 4,
   "unverified": 2,
-  "waiting": 65
+  "waiting": 62
  },
  "skips": {
   "KXBOXING-26DEC04ALIATKINS-ALI": {
@@ -2545,6 +2649,12 @@
    "start": "2026-12-04T16:00:00+00:00",
    "word": "Jake Jon Cleary"
   },
+  "KXBOXING-26DEC04AZIMTORRES-AZIM": {
+   "event": "KXBOXING-26DEC04AZIMTORRES",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-04T19:20:00+00:00",
+   "word": "Hassan Azim"
+  },
   "KXBOXING-26DEC04CHELLIHART-CHELLI": {
    "event": "KXBOXING-26DEC04CHELLIHART",
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
@@ -2557,6 +2667,12 @@
    "start": "2026-12-04T17:00:00+00:00",
    "word": "Jesse Hart"
   },
+  "KXBOXING-26DEC04ELEZAJPEJSAR-ELEZAJ": {
+   "event": "KXBOXING-26DEC04ELEZAJPEJSAR",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-04T19:00:00+00:00",
+   "word": "Ergal Elezaj"
+  },
   "KXBOXING-26DEC04FLYNNLOPEZ-FLYNN": {
    "event": "KXBOXING-26DEC04FLYNNLOPEZ",
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
@@ -2568,6 +2684,18 @@
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
    "start": "2026-12-04T18:20:00+00:00",
    "word": "Erick Omar Lopez"
+  },
+  "KXBOXING-26DEC04KHANGRIFFI-GRIFFI": {
+   "event": "KXBOXING-26DEC04KHANGRIFFI",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-04T19:00:00+00:00",
+   "word": "Ryan Griffiths"
+  },
+  "KXBOXING-26DEC04KHANGRIFFI-KHAN": {
+   "event": "KXBOXING-26DEC04KHANGRIFFI",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-04T19:00:00+00:00",
+   "word": "Abdul Khan"
   },
   "KXBOXING-26DEC04MASSEYTABITI-MASSEY": {
    "event": "KXBOXING-26DEC04MASSEYTABITI",
