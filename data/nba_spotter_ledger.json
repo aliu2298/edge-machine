@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-04",
  "error": null,
- "last_run": "2026-12-04T22:30:38.534665+00:00",
+ "last_run": "2026-12-04T22:45:33.172607+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -609,6 +609,24 @@
    },
    "spread": -8.5,
    "usable": 145
+  },
+  "401909450": {
+   "at": "2026-12-04T22:45:33.172607+00:00",
+   "batch": 1,
+   "entered": {
+    "spotter_fade": 3,
+    "spotter_hold": 4,
+    "spotter_spike": 4
+   },
+   "game": "PHI @ ATL",
+   "night": "2026-12-04",
+   "out": 51,
+   "skipped": {
+    "no quote": 4,
+    "outside 5-60c": 92
+   },
+   "spread": 1.5,
+   "usable": 170
   },
   "401910007": {
    "at": "2026-11-18T23:12:11.631686+00:00",
@@ -3769,6 +3787,67 @@
      ],
      [
       "3908809",
+      "pts"
+     ]
+    ]
+   }
+  },
+  "2026-12-04": {
+   "spotter_fade": {
+    "n": 3,
+    "players": [
+     [
+      "4397020",
+      "pra"
+     ],
+     [
+      "4397183",
+      "pra"
+     ],
+     [
+      "4869342",
+      "pra"
+     ]
+    ]
+   },
+   "spotter_hold": {
+    "n": 4,
+    "players": [
+     [
+      "4870562",
+      "reb"
+     ],
+     [
+      "4870562",
+      "pts"
+     ],
+     [
+      "4870562",
+      "m3"
+     ],
+     [
+      "4431678",
+      "m3"
+     ]
+    ]
+   },
+   "spotter_spike": {
+    "n": 4,
+    "players": [
+     [
+      "4870562",
+      "pts"
+     ],
+     [
+      "5124612",
+      "pts"
+     ],
+     [
+      "3059318",
+      "pts"
+     ],
+     [
+      "1966",
       "pts"
      ]
     ]
@@ -7237,6 +7316,81 @@
      "unit": "points+rebounds+assists",
      "why": "opponent gives up a lot of this",
      "yes_ask": 0.38
+    },
+    {
+     "bid": 0.47,
+     "edge": 0.0726,
+     "entered": "2026-12-04T22:45:33.172607+00:00",
+     "game": "PHI @ ATL",
+     "game_id": "401909450",
+     "id": "spotter_fade:KXNBAPRA-26DEC04PHIATL-ATLLDORT0-15",
+     "lead_min": 74.4,
+     "night": "2026-12-04",
+     "p": 0.5726,
+     "pid": "4397020",
+     "player": "Luguentz Dort",
+     "price": 0.53,
+     "rule": "spotter_fade",
+     "rung": 15,
+     "side": "no",
+     "start": "2026-12-05T00:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "ATL",
+     "ticker": "KXNBAPRA-26DEC04PHIATL-ATLLDORT0-15",
+     "unit": "points+rebounds+assists",
+     "why": "came off the bench last game",
+     "yes_ask": 0.5
+    },
+    {
+     "bid": 0.56,
+     "edge": 0.056,
+     "entered": "2026-12-04T22:45:33.172607+00:00",
+     "game": "PHI @ ATL",
+     "game_id": "401909450",
+     "id": "spotter_fade:KXNBAPRA-26DEC04PHIATL-ATLAWIGGINS2-15",
+     "lead_min": 74.4,
+     "night": "2026-12-04",
+     "p": 0.486,
+     "pid": "4397183",
+     "player": "Aaron Wiggins",
+     "price": 0.44,
+     "rule": "spotter_fade",
+     "rung": 15,
+     "side": "no",
+     "start": "2026-12-05T00:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "ATL",
+     "ticker": "KXNBAPRA-26DEC04PHIATL-ATLAWIGGINS2-15",
+     "unit": "points+rebounds+assists",
+     "why": "came off the bench last game",
+     "yes_ask": 0.57
+    },
+    {
+     "bid": 0.52,
+     "edge": 0.0559,
+     "entered": "2026-12-04T22:45:33.172607+00:00",
+     "game": "PHI @ ATL",
+     "game_id": "401909450",
+     "id": "spotter_fade:KXNBAPRA-26DEC04PHIATL-ATLDDANIELS5-25",
+     "lead_min": 74.4,
+     "night": "2026-12-04",
+     "p": 0.5259,
+     "pid": "4869342",
+     "player": "Dyson Daniels",
+     "price": 0.48,
+     "rule": "spotter_fade",
+     "rung": 25,
+     "side": "no",
+     "start": "2026-12-05T00:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "ATL",
+     "ticker": "KXNBAPRA-26DEC04PHIATL-ATLDDANIELS5-25",
+     "unit": "points+rebounds+assists",
+     "why": "fewer shots than last season",
+     "yes_ask": 0.53
     }
    ]
   },
@@ -10760,6 +10914,84 @@
      "unit": "points",
      "why": "drawn at random from this game's rungs at about the pick's price, NO side",
      "yes_ask": 0.4
+    },
+    {
+     "bid": 0.48,
+     "entered": "2026-12-04T22:45:33.172607+00:00",
+     "game": "PHI @ ATL",
+     "game_id": "401909450",
+     "id": "spotter_fade_blind:KXNBAPTS-26DEC04PHIATL-ATLOOKONGWU17-15",
+     "lead_min": 74.4,
+     "matches": "spotter_fade:KXNBAPRA-26DEC04PHIATL-ATLLDORT0-15",
+     "night": "2026-12-04",
+     "p": null,
+     "pid": "4431680",
+     "player": "Onyeka Okongwu",
+     "price": 0.52,
+     "rule": "spotter_fade_blind",
+     "rung": 15,
+     "side": "no",
+     "start": "2026-12-05T00:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "ATL",
+     "ticker": "KXNBAPTS-26DEC04PHIATL-ATLOOKONGWU17-15",
+     "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.49
+    },
+    {
+     "bid": 0.57,
+     "entered": "2026-12-04T22:45:33.172607+00:00",
+     "game": "PHI @ ATL",
+     "game_id": "401909450",
+     "id": "spotter_fade_blind:KXNBAAST-26DEC04PHIATL-ATLKFLEMINGS4-4",
+     "lead_min": 74.4,
+     "matches": "spotter_fade:KXNBAPRA-26DEC04PHIATL-ATLAWIGGINS2-15",
+     "night": "2026-12-04",
+     "p": null,
+     "pid": "5149077",
+     "player": "Kingston Flemings",
+     "price": 0.43,
+     "rule": "spotter_fade_blind",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-05T00:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "ATL",
+     "ticker": "KXNBAAST-26DEC04PHIATL-ATLKFLEMINGS4-4",
+     "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.58
+    },
+    {
+     "bid": 0.52,
+     "entered": "2026-12-04T22:45:33.172607+00:00",
+     "game": "PHI @ ATL",
+     "game_id": "401909450",
+     "id": "spotter_fade_blind:KXNBAAST-26DEC04PHIATL-PHITMAXEY0-6",
+     "lead_min": 74.4,
+     "matches": "spotter_fade:KXNBAPRA-26DEC04PHIATL-ATLDDANIELS5-25",
+     "night": "2026-12-04",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": null,
+     "pid": "4431678",
+     "player": "Tyrese Maxey",
+     "price": 0.48,
+     "rule": "spotter_fade_blind",
+     "rung": 6,
+     "side": "no",
+     "start": "2026-12-05T00:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBAAST-26DEC04PHIATL-PHITMAXEY0-6",
+     "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.53
     }
    ]
   },
@@ -14337,6 +14569,110 @@
      "ticker": "KXNBAAST-26DEC03UTAPOR-UTAJNURKIC30-8",
      "unit": "assists",
      "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.53,
+     "edge": 0.0972,
+     "entered": "2026-12-04T22:45:33.172607+00:00",
+     "game": "PHI @ ATL",
+     "game_id": "401909450",
+     "id": "spotter_hold:KXNBAREB-26DEC04PHIATL-PHIDBARLOW25-6",
+     "lead_min": 74.4,
+     "night": "2026-12-04",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": 0.6372,
+     "pid": "4870562",
+     "player": "Dominick Barlow",
+     "price": 0.54,
+     "rule": "spotter_hold",
+     "rung": 6,
+     "start": "2026-12-05T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBAREB-26DEC04PHIATL-PHIDBARLOW25-6",
+     "unit": "rebounds",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.42,
+     "edge": 0.0952,
+     "entered": "2026-12-04T22:45:33.172607+00:00",
+     "game": "PHI @ ATL",
+     "game_id": "401909450",
+     "id": "spotter_hold:KXNBAPTS-26DEC04PHIATL-PHIDBARLOW25-10",
+     "lead_min": 74.4,
+     "night": "2026-12-04",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": 0.5252,
+     "pid": "4870562",
+     "player": "Dominick Barlow",
+     "price": 0.43,
+     "rule": "spotter_hold",
+     "rung": 10,
+     "start": "2026-12-05T00:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBAPTS-26DEC04PHIATL-PHIDBARLOW25-10",
+     "unit": "points",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.2,
+     "edge": 0.0947,
+     "entered": "2026-12-04T22:45:33.172607+00:00",
+     "game": "PHI @ ATL",
+     "game_id": "401909450",
+     "id": "spotter_hold:KXNBA3PT-26DEC04PHIATL-PHIDBARLOW25-1",
+     "lead_min": 74.4,
+     "night": "2026-12-04",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": 0.3147,
+     "pid": "4870562",
+     "player": "Dominick Barlow",
+     "price": 0.22,
+     "rule": "spotter_hold",
+     "rung": 1,
+     "start": "2026-12-05T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBA3PT-26DEC04PHIATL-PHIDBARLOW25-1",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.42,
+     "edge": 0.0754,
+     "entered": "2026-12-04T22:45:33.172607+00:00",
+     "game": "PHI @ ATL",
+     "game_id": "401909450",
+     "id": "spotter_hold:KXNBA3PT-26DEC04PHIATL-PHITMAXEY0-3",
+     "lead_min": 74.4,
+     "night": "2026-12-04",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": 0.5054,
+     "pid": "4431678",
+     "player": "Tyrese Maxey",
+     "price": 0.43,
+     "rule": "spotter_hold",
+     "rung": 3,
+     "start": "2026-12-05T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBA3PT-26DEC04PHIATL-PHITMAXEY0-3",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
     }
    ]
   },
@@ -17821,6 +18157,104 @@
      "team": "POR",
      "ticker": "KXNBAPTS-26DEC03UTAPOR-PORDCLINGAN23-15",
      "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.5,
+     "entered": "2026-12-04T22:45:33.172607+00:00",
+     "game": "PHI @ ATL",
+     "game_id": "401909450",
+     "id": "spotter_hold_blind:KXNBAPTS-26DEC04PHIATL-PHITMAXEY0-25",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBAREB-26DEC04PHIATL-PHIDBARLOW25-6",
+     "night": "2026-12-04",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": null,
+     "pid": "4431678",
+     "player": "Tyrese Maxey",
+     "price": 0.51,
+     "rule": "spotter_hold_blind",
+     "rung": 25,
+     "start": "2026-12-05T00:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBAPTS-26DEC04PHIATL-PHITMAXEY0-25",
+     "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.42,
+     "entered": "2026-12-04T22:45:33.172607+00:00",
+     "game": "PHI @ ATL",
+     "game_id": "401909450",
+     "id": "spotter_hold_blind:KXNBAPRA-26DEC04PHIATL-PHILJAMES23-35",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBAPTS-26DEC04PHIATL-PHIDBARLOW25-10",
+     "night": "2026-12-04",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": null,
+     "pid": "1966",
+     "player": "LeBron James",
+     "price": 0.43,
+     "rule": "spotter_hold_blind",
+     "rung": 35,
+     "start": "2026-12-05T00:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBAPRA-26DEC04PHIATL-PHILJAMES23-35",
+     "unit": "points+rebounds+assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.24,
+     "entered": "2026-12-04T22:45:33.172607+00:00",
+     "game": "PHI @ ATL",
+     "game_id": "401909450",
+     "id": "spotter_hold_blind:KXNBAAST-26DEC04PHIATL-ATLKFLEMINGS4-6",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBA3PT-26DEC04PHIATL-PHIDBARLOW25-1",
+     "night": "2026-12-04",
+     "p": null,
+     "pid": "5149077",
+     "player": "Kingston Flemings",
+     "price": 0.25,
+     "rule": "spotter_hold_blind",
+     "rung": 6,
+     "start": "2026-12-05T00:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "ATL",
+     "ticker": "KXNBAAST-26DEC04PHIATL-ATLKFLEMINGS4-6",
+     "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.42,
+     "entered": "2026-12-04T22:45:33.172607+00:00",
+     "game": "PHI @ ATL",
+     "game_id": "401909450",
+     "id": "spotter_hold_blind:KXNBAREB-26DEC04PHIATL-ATLLDORT0-4",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBA3PT-26DEC04PHIATL-PHITMAXEY0-3",
+     "night": "2026-12-04",
+     "p": null,
+     "pid": "4397020",
+     "player": "Luguentz Dort",
+     "price": 0.43,
+     "rule": "spotter_hold_blind",
+     "rung": 4,
+     "start": "2026-12-05T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "ATL",
+     "ticker": "KXNBAREB-26DEC04PHIATL-ATLLDORT0-4",
+     "unit": "rebounds",
      "why": "drawn at random from this game's rungs at about the pick's price"
     }
    ]
@@ -21690,6 +22124,114 @@
      "ticker": "KXNBAPTS-26DEC03CLECHI-CLEDMITCHELL45-30",
      "unit": "points",
      "why": "a steady player in this stat"
+    },
+    {
+     "bid": 0.42,
+     "edge": 0.1027,
+     "entered": "2026-12-04T22:45:33.172607+00:00",
+     "game": "PHI @ ATL",
+     "game_id": "401909450",
+     "id": "spotter_spike:KXNBAPTS-26DEC04PHIATL-PHIDBARLOW25-10",
+     "lead_min": 74.4,
+     "night": "2026-12-04",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": 0.6027,
+     "pid": "4870562",
+     "player": "Dominick Barlow",
+     "price": 0.43,
+     "rule": "spotter_spike",
+     "rung": 10,
+     "start": "2026-12-05T00:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "target": 0.86,
+     "team": "PHI",
+     "ticker": "KXNBAPTS-26DEC04PHIATL-PHIDBARLOW25-10",
+     "unit": "points",
+     "why": "minutes down on last season"
+    },
+    {
+     "bid": 0.44,
+     "edge": 0.0768,
+     "entered": "2026-12-04T22:45:33.172607+00:00",
+     "game": "PHI @ ATL",
+     "game_id": "401909450",
+     "id": "spotter_spike:KXNBAPTS-26DEC04PHIATL-PHIVEDGECOMBE77-15",
+     "lead_min": 74.4,
+     "night": "2026-12-04",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": 0.5768,
+     "pid": "5124612",
+     "player": "VJ Edgecombe",
+     "price": 0.45,
+     "rule": "spotter_spike",
+     "rung": 15,
+     "start": "2026-12-05T00:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "target": 0.9,
+     "team": "PHI",
+     "ticker": "KXNBAPTS-26DEC04PHIATL-PHIVEDGECOMBE77-15",
+     "unit": "points",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.44,
+     "edge": 0.0688,
+     "entered": "2026-12-04T22:45:33.172607+00:00",
+     "game": "PHI @ ATL",
+     "game_id": "401909450",
+     "id": "spotter_spike:KXNBAPTS-26DEC04PHIATL-PHIJEMBIID21-25",
+     "lead_min": 74.4,
+     "night": "2026-12-04",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": 0.5688,
+     "pid": "3059318",
+     "player": "Joel Embiid",
+     "price": 0.45,
+     "rule": "spotter_spike",
+     "rung": 25,
+     "start": "2026-12-05T00:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "target": 0.9,
+     "team": "PHI",
+     "ticker": "KXNBAPTS-26DEC04PHIATL-PHIJEMBIID21-25",
+     "unit": "points",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.41,
+     "edge": 0.0624,
+     "entered": "2026-12-04T22:45:33.172607+00:00",
+     "game": "PHI @ ATL",
+     "game_id": "401909450",
+     "id": "spotter_spike:KXNBAPTS-26DEC04PHIATL-PHILJAMES23-20",
+     "lead_min": 74.4,
+     "night": "2026-12-04",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": 0.5624,
+     "pid": "1966",
+     "player": "LeBron James",
+     "price": 0.42,
+     "rule": "spotter_spike",
+     "rung": 20,
+     "start": "2026-12-05T00:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "target": 0.84,
+     "team": "PHI",
+     "ticker": "KXNBAPTS-26DEC04PHIATL-PHILJAMES23-20",
+     "unit": "points",
+     "why": "a hot run the price has followed up"
     }
    ]
   },
@@ -25553,17 +26095,116 @@
      "ticker": "KXNBAREB-26DEC03CLECHI-CHIMBUZELIS14-6",
      "unit": "rebounds",
      "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.44,
+     "entered": "2026-12-04T22:45:33.172607+00:00",
+     "game": "PHI @ ATL",
+     "game_id": "401909450",
+     "id": "spotter_spike_blind:KXNBA3PT-26DEC04PHIATL-PHILJAMES23-2",
+     "lead_min": 74.4,
+     "matches": "spotter_spike:KXNBAPTS-26DEC04PHIATL-PHIDBARLOW25-10",
+     "night": "2026-12-04",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": null,
+     "pid": "1966",
+     "player": "LeBron James",
+     "price": 0.45,
+     "rule": "spotter_spike_blind",
+     "rung": 2,
+     "start": "2026-12-05T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "target": 0.9,
+     "team": "PHI",
+     "ticker": "KXNBA3PT-26DEC04PHIATL-PHILJAMES23-2",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.41,
+     "entered": "2026-12-04T22:45:33.172607+00:00",
+     "game": "PHI @ ATL",
+     "game_id": "401909450",
+     "id": "spotter_spike_blind:KXNBA3PT-26DEC04PHIATL-ATLKFLEMINGS4-1",
+     "lead_min": 74.4,
+     "matches": "spotter_spike:KXNBAPTS-26DEC04PHIATL-PHIVEDGECOMBE77-15",
+     "night": "2026-12-04",
+     "p": null,
+     "pid": "5149077",
+     "player": "Kingston Flemings",
+     "price": 0.42,
+     "rule": "spotter_spike_blind",
+     "rung": 1,
+     "start": "2026-12-05T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "target": 0.84,
+     "team": "ATL",
+     "ticker": "KXNBA3PT-26DEC04PHIATL-ATLKFLEMINGS4-1",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.42,
+     "entered": "2026-12-04T22:45:33.172607+00:00",
+     "game": "PHI @ ATL",
+     "game_id": "401909450",
+     "id": "spotter_spike_blind:KXNBAPRA-26DEC04PHIATL-PHILJAMES23-35",
+     "lead_min": 74.4,
+     "matches": "spotter_spike:KXNBAPTS-26DEC04PHIATL-PHIJEMBIID21-25",
+     "night": "2026-12-04",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": null,
+     "pid": "1966",
+     "player": "LeBron James",
+     "price": 0.43,
+     "rule": "spotter_spike_blind",
+     "rung": 35,
+     "start": "2026-12-05T00:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "target": 0.86,
+     "team": "PHI",
+     "ticker": "KXNBAPRA-26DEC04PHIATL-PHILJAMES23-35",
+     "unit": "points+rebounds+assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.43,
+     "entered": "2026-12-04T22:45:33.172607+00:00",
+     "game": "PHI @ ATL",
+     "game_id": "401909450",
+     "id": "spotter_spike_blind:KXNBAPRA-26DEC04PHIATL-PHIKCALDWELLPOPE1-10",
+     "lead_min": 74.4,
+     "matches": "spotter_spike:KXNBAPTS-26DEC04PHIATL-PHILJAMES23-20",
+     "night": "2026-12-04",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": null,
+     "pid": "2581018",
+     "player": "Kentavious Caldwell-Pope",
+     "price": 0.44,
+     "rule": "spotter_spike_blind",
+     "rung": 10,
+     "start": "2026-12-05T00:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "target": 0.88,
+     "team": "PHI",
+     "ticker": "KXNBAPRA-26DEC04PHIATL-PHIKCALDWELLPOPE1-10",
+     "unit": "points+rebounds+assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-12-02T08:30:31.136257+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
   {
    "at": "2026-12-02T11:17:42.351047+00:00",
    "box": 0,
@@ -25863,6 +26504,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-04T22:45:33.172607+00:00",
+   "box": 0,
+   "due": 1,
+   "new": 22
   }
  ],
  "schedule": [
