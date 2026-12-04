@@ -4,23 +4,23 @@
    "kalshi_venue": 32,
    "polymarket_us": 27,
    "polymarket_us_listed": 27,
-   "polymarket_us_priced": 10
+   "polymarket_us_priced": 11
   },
   "commodities": {
    "cmd_market": {
-    "offered": 225,
-    "picked": 225
+    "offered": 235,
+    "picked": 235
    },
-   "kalshi_venue": 225
+   "kalshi_venue": 235
   },
   "commodities_fav": {
    "kalshi_venue": 60
   },
   "cricket": {
    "kalshi_venue": 6,
-   "polymarket_us": 11,
-   "polymarket_us_listed": 11,
-   "polymarket_us_priced": 6
+   "polymarket_us": 12,
+   "polymarket_us_listed": 12,
+   "polymarket_us_priced": 7
   },
   "crypto": {
    "kalshi_venue": 100
@@ -61,7 +61,7 @@
     "offered": 9,
     "picked": 0
    },
-   "kalshi_venue": 225,
+   "kalshi_venue": 250,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -108,14 +108,14 @@
   },
   "soccer_ftts": {
    "ftts_lineup_lag": {
-    "offered": 60,
+    "offered": 58,
     "picked": 0
    },
    "ftts_market": {
-    "offered": 60,
-    "picked": 60
+    "offered": 58,
+    "picked": 58
    },
-   "kalshi_venue": 60
+   "kalshi_venue": 58
   },
   "soccer_o05": {
    "kalshi_venue": 0,
@@ -197,7 +197,7 @@
    "kalshi_venue": 171,
    "mls_fade_home": {
     "offered": 5,
-    "picked": 1
+    "picked": 0
    }
   },
   "soccer_p05_cup": {
@@ -315,7 +315,7 @@
    "kalshi_venue": 13,
    "polymarket_us": 40,
    "polymarket_us_listed": 287,
-   "polymarket_us_priced": 127
+   "polymarket_us_priced": 138
   },
   "tennis_combo": {
    "combo": 0,
@@ -330,43 +330,43 @@
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-04T03:34:02+00:00",
-   "commodities": "2026-12-04T03:34:02+00:00",
-   "commodities_fav": "2026-12-04T03:34:02+00:00",
-   "cricket": "2026-12-04T03:34:02+00:00",
-   "crypto": "2026-12-04T03:34:02+00:00",
-   "crypto_fav": "2026-12-04T03:34:02+00:00",
-   "economics": "2026-12-04T03:34:02+00:00",
-   "finance": "2026-12-04T03:34:02+00:00",
-   "mma": "2026-12-04T03:34:02+00:00",
-   "nfl": "2026-12-04T03:34:02+00:00",
-   "nhl_pl": "2026-12-04T03:34:02+00:00",
-   "nhl_rest": "2026-12-04T03:34:02+00:00",
-   "soccer": "2026-12-04T03:34:02+00:00",
-   "soccer_btts": "2026-12-04T03:34:02+00:00",
-   "soccer_btts_cup": "2026-12-04T03:34:02+00:00",
+   "boxing": "2026-12-04T04:04:56+00:00",
+   "commodities": "2026-12-04T04:04:56+00:00",
+   "commodities_fav": "2026-12-04T04:04:56+00:00",
+   "cricket": "2026-12-04T04:04:56+00:00",
+   "crypto": "2026-12-04T04:04:56+00:00",
+   "crypto_fav": "2026-12-04T04:04:56+00:00",
+   "economics": "2026-12-04T04:04:56+00:00",
+   "finance": "2026-12-04T04:04:56+00:00",
+   "mma": "2026-12-04T04:04:56+00:00",
+   "nfl": "2026-12-04T04:04:56+00:00",
+   "nhl_pl": "2026-12-04T04:04:56+00:00",
+   "nhl_rest": "2026-12-04T04:04:56+00:00",
+   "soccer": "2026-12-04T04:04:56+00:00",
+   "soccer_btts": "2026-12-04T04:04:56+00:00",
+   "soccer_btts_cup": "2026-12-04T04:04:56+00:00",
    "soccer_btts_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_corners": "2026-12-04T03:34:02+00:00",
-   "soccer_ftts": "2026-12-04T03:34:02+00:00",
-   "soccer_o15": "2026-12-04T03:34:02+00:00",
-   "soccer_o15_cup": "2026-12-04T03:34:02+00:00",
+   "soccer_corners": "2026-12-04T04:04:56+00:00",
+   "soccer_ftts": "2026-12-04T04:04:56+00:00",
+   "soccer_o15": "2026-12-04T04:04:56+00:00",
+   "soccer_o15_cup": "2026-12-04T04:04:56+00:00",
    "soccer_o15_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_o25": "2026-12-04T03:34:02+00:00",
-   "soccer_o25_cup": "2026-12-04T03:34:02+00:00",
+   "soccer_o25": "2026-12-04T04:04:56+00:00",
+   "soccer_o25_cup": "2026-12-04T04:04:56+00:00",
    "soccer_o25_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_p05": "2026-12-04T03:34:02+00:00",
-   "soccer_p05_cup": "2026-12-04T03:34:02+00:00",
+   "soccer_p05": "2026-12-04T04:04:56+00:00",
+   "soccer_p05_cup": "2026-12-04T04:04:56+00:00",
    "soccer_p05_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_team1": "2026-12-04T03:34:02+00:00",
+   "soccer_team1": "2026-12-04T04:04:56+00:00",
    "soccer_team1_cup": "2026-12-03T19:56:40+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-04T03:34:02+00:00",
+   "soccer_team2": "2026-12-04T04:04:56+00:00",
    "soccer_team2_cup": "2026-12-03T19:56:40+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-04T03:34:02+00:00",
-   "soccer_u35_cup": "2026-12-04T03:34:02+00:00",
+   "soccer_u35": "2026-12-04T04:04:56+00:00",
+   "soccer_u35_cup": "2026-12-04T04:04:56+00:00",
    "soccer_u35_intl": "2026-11-17T23:27:07+00:00",
-   "tennis": "2026-12-04T03:34:02+00:00",
+   "tennis": "2026-12-04T04:04:56+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -850,7 +850,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-04T03:34:02+00:00",
+   "at": "2026-12-04T04:04:56+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -871,7 +871,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 3736,
+  "runs": 3737,
   "tennis_shortlist": {
    "audit": [
     {
@@ -883,7 +883,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-04T03:34:28+00:00"
+  "updated": "2026-12-04T04:05:23+00:00"
  },
  "quotes": [
   {
@@ -233290,40 +233290,6 @@
    "bet": false,
    "date": "2026-11-27",
    "edge": -0.01,
-   "id": "polymarket_us:aec-itfwo-enakoi-hiksat-2026-11-27",
-   "label": "Ena Koike vs Hikaru Sato",
-   "liquidity": null,
-   "logged": "2026-11-26T17:12:32+00:00",
-   "market_id": "aec-itfwo-enakoi-hiksat-2026-11-27",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.6,
-   "price_b": 0.42,
-   "price_draw": null,
-   "prob_a": 0.59,
-   "result": "a",
-   "settled": "2026-11-27T04:03:55+00:00",
-   "side_a": "Ena Koike",
-   "side_b": "Hikaru Sato",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.02,
-   "stake": 0.0,
-   "start": "2026-11-27T01:30:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "itfwo",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/itfwo-enakoi-hiksat-2026-11-27",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-11-27",
-   "edge": -0.01,
    "id": "polymarket_us:aec-itfwo-aoiito-emejon-2026-11-27",
    "label": "Aoi Ito vs Emerson Jones",
    "liquidity": null,
@@ -237342,39 +237308,6 @@
   {
    "bet": false,
    "date": "2026-11-27",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-atp-rionog-haymat-2026-11-26",
-   "label": "Rio Noguchi vs Hayato Matsuoka",
-   "liquidity": null,
-   "logged": "2026-11-26T20:03:58+00:00",
-   "market_id": "aec-atp-rionog-haymat-2026-11-26",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.62,
-   "price_b": 0.39,
-   "price_draw": null,
-   "prob_a": 0.615,
-   "result": "b",
-   "settled": "2026-11-27T04:04:13+00:00",
-   "side_a": "Rio Noguchi",
-   "side_b": "Hayato Matsuoka",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-11-27T02:00:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/atp-rionog-haymat-2026-11-26",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-11-27",
    "edge": -0.05,
    "espn_away": "Caen",
    "espn_home": "Pays de Saint-Omer",
@@ -237443,39 +237376,6 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/atpdb-bayldofancut-falcksuarez-2026-11-26",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-11-27",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-atp-yutshi-naohon-2026-11-26",
-   "label": "Yuta Shimizu vs Naoya Honda",
-   "liquidity": null,
-   "logged": "2026-11-26T20:10:52+00:00",
-   "market_id": "aec-atp-yutshi-naohon-2026-11-26",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.76,
-   "price_b": 0.25,
-   "price_draw": null,
-   "prob_a": 0.755,
-   "result": "b",
-   "settled": "2026-11-27T04:04:14+00:00",
-   "side_a": "Yuta Shimizu",
-   "side_b": "Naoya Honda",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-11-27T02:00:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/atp-yutshi-naohon-2026-11-26",
    "venue": "polymarket_us",
    "venue_start": null
   },
@@ -328470,7 +328370,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-04T03:34:02+00:00",
+   "close_at": "2026-12-04T04:04:56+00:00",
    "close_price": 0.51,
    "date": "2026-12-04",
    "edge": null,
@@ -400241,7 +400141,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-04T03:34:02+00:00",
+   "close_at": "2026-12-04T04:04:56+00:00",
    "close_price": 0.8,
    "date": "2026-12-05",
    "edge": null,
@@ -423420,8 +423320,8 @@
    "price_b": 0.78,
    "price_draw": null,
    "prob_a": 0.225,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-04T04:05:20+00:00",
    "side_a": "Marco Alvarez",
    "side_b": "Derrick Chen",
    "source": "polymarket_us",
@@ -423430,7 +423330,7 @@
    "stake": 0.0,
    "start": "2026-12-03T17:00:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "itfme",
    "uncovered": null,
    "untraded": false,
@@ -430612,8 +430512,9 @@
    "price_b": 0.5,
    "price_draw": null,
    "prob_a": 0.505,
-   "result": null,
-   "settled": null,
+   "result": "price",
+   "settle_px": 0.5,
+   "settled": "2026-12-04T04:05:20+00:00",
    "side_a": "Desai, Nikita",
    "side_b": "Suchovsky, Suri",
    "source": "polymarket_us",
@@ -430622,7 +430523,7 @@
    "stake": 0.0,
    "start": "2026-12-04T00:10:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "settled",
    "tier": "utr",
    "uncovered": null,
    "untraded": false,
@@ -436122,7 +436023,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-04T03:34:02+00:00",
+   "close_at": "2026-12-04T04:04:56+00:00",
    "close_price": 0.56,
    "date": "2026-12-06",
    "edge": null,
@@ -436326,6 +436227,39 @@
    "url": "https://kalshi.com/markets/kxaaagascdtx",
    "venue": "kalshi_binary",
    "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-05",
+   "edge": -0.025,
+   "id": "polymarket_us:aec-boxing-tiaayt-torwil-2026-12-04",
+   "label": "Tiah Mai Ayton vs Tori-Ellis Willetts",
+   "liquidity": null,
+   "logged": "2026-12-04T04:04:56+00:00",
+   "market_id": "aec-boxing-tiaayt-torwil-2026-12-04",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.96,
+   "price_b": 0.09,
+   "price_draw": null,
+   "prob_a": 0.935,
+   "result": null,
+   "settled": null,
+   "side_a": "Tiah Mai Ayton",
+   "side_b": "Tori-Ellis Willetts",
+   "source": "polymarket_us",
+   "sport": "boxing",
+   "spread": 0.05,
+   "stake": 0.0,
+   "start": "2026-12-05T19:40:00+00:00",
+   "start_source": "pinnacle",
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/boxing-tiaayt-torwil-2026-12-04",
+   "venue": "polymarket_us",
+   "venue_start": "2026-12-05T21:30:00+00:00"
   }
  ],
  "retired": {
@@ -436781,10 +436715,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 22524,
-   "brier_sum": 4158.846258119838,
+   "brier_n": 22527,
+   "brier_sum": 4159.9626081198385,
    "pnl": 0.0,
-   "quotes": 23102,
+   "quotes": 23105,
    "settled": 0,
    "staked": 0.0,
    "won": 0
