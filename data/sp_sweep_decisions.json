@@ -1456,30 +1456,30 @@
   "KXINX15M-26DEC041415-15": {
    "bot_version": "spsweep-live-v1",
    "day": "2026-12-04",
-   "decided_at": "2026-12-04T19:00:00+00:00",
+   "decided_at": "2026-12-04T19:15:21+00:00",
    "lane": "sp_sweep_10c",
    "limit": 0.1,
    "open": "2026-12-04T19:00:00+00:00",
-   "outcome": "entered",
+   "outcome": "no_fill",
    "rest_s": 0.6,
+   "result": "yes",
    "rule_ok": true,
    "target": 0.3,
    "ticker": "KXINX15M-26DEC041415-15",
    "why": null
   },
-  "KXINX15M-26NOV201430-30": {
+  "KXINX15M-26DEC041430-30": {
    "bot_version": "spsweep-live-v1",
-   "day": "2026-11-20",
-   "decided_at": "2026-11-20T19:30:21+00:00",
+   "day": "2026-12-04",
+   "decided_at": "2026-12-04T19:15:00+00:00",
    "lane": "sp_sweep_10c",
    "limit": 0.1,
-   "open": "2026-11-20T19:15:00+00:00",
-   "outcome": "no_fill",
-   "rest_s": 1.05,
-   "result": "no",
+   "open": "2026-12-04T19:15:00+00:00",
+   "outcome": "entered",
+   "rest_s": 1.22,
    "rule_ok": true,
    "target": 0.3,
-   "ticker": "KXINX15M-26NOV201430-30",
+   "ticker": "KXINX15M-26DEC041430-30",
    "why": null
   },
   "KXINX15M-26NOV201445-45": {
@@ -3377,6 +3377,6 @@
    "why": null
   }
  },
- "updated_at": "2026-12-04T19:00:37+00:00",
+ "updated_at": "2026-12-04T19:15:21+00:00",
  "version": 1
 }
