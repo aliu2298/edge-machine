@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """A settled live sweep bet never leaves the count silently (2026-12-03). The executor's decisions file is a rolling window; the live record reads the
 append-only archive plus that file, so when the file drops its oldest rows the count stays."""
+import datetime
 import json
 import os
 import sys
@@ -46,7 +47,29 @@ try:
 except RuntimeError:
     check("merge never drops a key", False, True)
 check("a window's later copy replaces its earlier one (open, then settled)", A.merge({"a": dict(first, result=None)}, {"a": first})["a"]["result"], "no")
-check("the shipped archive holds every decision the committed file shows", set(A._load(PL.SP_SWEEP_PATH)) <= set(A._load(PL.SP_SWEEP_ARCHIVE)), True)
+
+
+def settled_in(decisions, now, grace_h=6):
+    """Keys whose window opened more than grace_h hours before now. The VPS writes the decisions file every 10 minutes and swing15.yml archives it
+    hourly, so a window decided in the last hour is legitimately not in the archive yet (PR CI failed on every open PR on 2026-12-03 for that)."""
+    cut = now - datetime.timedelta(hours=grace_h)
+    out = set()
+    for k, v in decisions.items():
+        try:
+            t = datetime.datetime.fromisoformat(str((v or {}).get("open")).replace("Z", "+00:00"))
+        except ValueError:
+            out.add(k)                                       # no readable time: hold it to the strict rule
+            continue
+        if t <= cut:
+            out.add(k)
+    return out
+
+
+_now = datetime.datetime(2026, 12, 3, 20, 0, tzinfo=datetime.timezone.utc)
+_d = {"old": dict(first, open="2026-12-03T10:00:00+00:00"), "new": dict(third, open="2026-12-03T19:45:00+00:00"), "bad": dict(first, open=None)}
+check("a window decided in the last hour may still be waiting for the hourly archive", settled_in(_d, _now), {"old", "bad"})
+check("the shipped archive holds every decision the committed file shows (older than the archive's hourly lag)",
+      settled_in(A._load(PL.SP_SWEEP_PATH), datetime.datetime.now(datetime.timezone.utc)) <= set(A._load(PL.SP_SWEEP_ARCHIVE)), True)
 real = PL.sp_sweep_rows()
 t = PO.tally(real, True)
 check("the shipped record counts the Nov 18 bets (first live row Nov 18)", real[0]["ko"][:10], "2026-11-18")
