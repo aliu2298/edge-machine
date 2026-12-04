@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-03T16:00:54.024596+00:00",
+ "last_run": "2026-12-04T03:00:33.970584+00:00",
  "nights": {
   "2026-11-15": {
    "errors": [],
@@ -115,6 +115,12 @@
    "first_run": "2026-12-03T03:00:36.985176+00:00",
    "lag_min": 0.6,
    "rows": 53
+  },
+  "2026-12-04": {
+   "errors": [],
+   "first_run": "2026-12-04T03:00:33.970584+00:00",
+   "lag_min": 0.6,
+   "rows": 58
   }
  },
  "rows": [
@@ -68777,6 +68783,8 @@
    "station": "AUS",
    "status": "open",
    "ticker": "KXHIGHAUS-26DEC03-B83.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.06,
@@ -68837,6 +68845,8 @@
    "station": "MDW",
    "status": "open",
    "ticker": "KXHIGHCHI-26DEC03-B63.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.02,
@@ -68897,6 +68907,8 @@
    "station": "DEN",
    "status": "open",
    "ticker": "KXHIGHDEN-26DEC03-B45.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.08,
@@ -68957,6 +68969,8 @@
    "station": "ATL",
    "status": "open",
    "ticker": "KXHIGHTATL-26DEC03-B68.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.07,
@@ -69017,6 +69031,8 @@
    "station": "BOS",
    "status": "open",
    "ticker": "KXHIGHTBOS-26DEC03-T59",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.02,
@@ -69077,6 +69093,8 @@
    "station": "DFW",
    "status": "open",
    "ticker": "KXHIGHTDAL-26DEC03-B73.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.09,
@@ -69137,6 +69155,8 @@
    "station": "DCA",
    "status": "open",
    "ticker": "KXHIGHTDC-26DEC03-B63.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.05,
@@ -69197,6 +69217,8 @@
    "station": "LAS",
    "status": "open",
    "ticker": "KXHIGHTLV-26DEC03-T63",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.05,
@@ -69257,6 +69279,8 @@
    "station": "MSP",
    "status": "open",
    "ticker": "KXHIGHTMIN-26DEC03-B50.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.09,
@@ -69317,6 +69341,8 @@
    "station": "OKC",
    "status": "open",
    "ticker": "KXHIGHTOKC-26DEC03-B70.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.07,
@@ -69377,6 +69403,8 @@
    "station": "PHX",
    "status": "open",
    "ticker": "KXHIGHTPHX-26DEC03-B69.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.05,
@@ -69437,6 +69465,8 @@
    "station": "SAN",
    "status": "open",
    "ticker": "KXHIGHTSAN-26DEC03-B71.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.03,
@@ -69497,6 +69527,8 @@
    "station": "SAT",
    "status": "open",
    "ticker": "KXHIGHTSATX-26DEC03-B82.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.06,
@@ -69557,6 +69589,8 @@
    "station": "SEA",
    "status": "open",
    "ticker": "KXHIGHTSEA-26DEC03-B50.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.06,
@@ -69617,6 +69651,8 @@
    "station": "SFO",
    "status": "open",
    "ticker": "KXHIGHTSFO-26DEC03-T62",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.02,
@@ -69686,6 +69722,8 @@
    "station": "AUS",
    "status": "open",
    "ticker": "KXHIGHAUS-26DEC03-T77",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.08,
@@ -69755,6 +69793,8 @@
    "station": "MDW",
    "status": "open",
    "ticker": "KXHIGHCHI-26DEC03-T57",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.07,
@@ -69824,6 +69864,8 @@
    "station": "LAX",
    "status": "open",
    "ticker": "KXHIGHLAX-26DEC03-T65",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.02,
@@ -69893,6 +69935,8 @@
    "station": "MIA",
    "status": "open",
    "ticker": "KXHIGHMIA-26DEC03-B81.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.02,
@@ -69962,6 +70006,8 @@
    "station": "NYC",
    "status": "open",
    "ticker": "KXHIGHNY-26DEC03-T54",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.04,
@@ -70031,6 +70077,8 @@
    "station": "ATL",
    "status": "open",
    "ticker": "KXHIGHTATL-26DEC03-T62",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.11,
@@ -70100,6 +70148,8 @@
    "station": "BOS",
    "status": "open",
    "ticker": "KXHIGHTBOS-26DEC03-B52.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.03,
@@ -70169,6 +70219,8 @@
    "station": "DCA",
    "status": "open",
    "ticker": "KXHIGHTDC-26DEC03-T57",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.06,
@@ -70238,6 +70290,8 @@
    "station": "HOU",
    "status": "open",
    "ticker": "KXHIGHTHOU-26DEC03-B78.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.08,
@@ -70307,6 +70361,8 @@
    "station": "LAS",
    "status": "open",
    "ticker": "KXHIGHTLV-26DEC03-B56.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.02,
@@ -70376,6 +70432,8 @@
    "station": "MSY",
    "status": "open",
    "ticker": "KXHIGHTNOLA-26DEC03-B74.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.08,
@@ -70445,6 +70503,8 @@
    "station": "SAN",
    "status": "open",
    "ticker": "KXHIGHTSAN-26DEC03-T65",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.02,
@@ -70514,6 +70574,8 @@
    "station": "SEA",
    "status": "open",
    "ticker": "KXHIGHTSEA-26DEC03-T44",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.02,
@@ -70583,6 +70645,8 @@
    "station": "SFO",
    "status": "open",
    "ticker": "KXHIGHTSFO-26DEC03-B55.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.02,
@@ -70643,6 +70707,8 @@
    "station": "ATL",
    "status": "open",
    "ticker": "KXLOWTATL-26DEC03-B39.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.03,
@@ -70703,6 +70769,8 @@
    "station": "DFW",
    "status": "open",
    "ticker": "KXLOWTDAL-26DEC03-B55.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.21,
@@ -70763,6 +70831,8 @@
    "station": "DCA",
    "status": "open",
    "ticker": "KXLOWTDC-26DEC03-B34.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.08,
@@ -70823,6 +70893,8 @@
    "station": "DEN",
    "status": "open",
    "ticker": "KXLOWTDEN-26DEC03-B28.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.24,
@@ -70883,6 +70955,8 @@
    "station": "HOU",
    "status": "open",
    "ticker": "KXLOWTHOU-26DEC03-B62.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.05,
@@ -70943,6 +71017,8 @@
    "station": "LAX",
    "status": "open",
    "ticker": "KXLOWTLAX-26DEC03-B54.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.11,
@@ -71003,6 +71079,8 @@
    "station": "LAS",
    "status": "open",
    "ticker": "KXLOWTLV-26DEC03-B43.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.1,
@@ -71063,6 +71141,8 @@
    "station": "MIA",
    "status": "open",
    "ticker": "KXLOWTMIA-26DEC03-B72.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.02,
@@ -71123,6 +71203,8 @@
    "station": "MSP",
    "status": "open",
    "ticker": "KXLOWTMIN-26DEC03-B31.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.04,
@@ -71183,6 +71265,8 @@
    "station": "MSY",
    "status": "open",
    "ticker": "KXLOWTNOLA-26DEC03-B56.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.3,
@@ -71243,6 +71327,8 @@
    "station": "NYC",
    "status": "open",
    "ticker": "KXLOWTNYC-26DEC03-B36.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.02,
@@ -71303,6 +71389,8 @@
    "station": "OKC",
    "status": "open",
    "ticker": "KXLOWTOKC-26DEC03-T49",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.13,
@@ -71363,6 +71451,8 @@
    "station": "PHX",
    "status": "open",
    "ticker": "KXLOWTPHX-26DEC03-B48.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.05,
@@ -71423,6 +71513,8 @@
    "station": "SAN",
    "status": "open",
    "ticker": "KXLOWTSAN-26DEC03-B54.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.16,
@@ -71483,6 +71575,8 @@
    "station": "SAT",
    "status": "open",
    "ticker": "KXLOWTSATX-26DEC03-T57",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.03,
@@ -71543,6 +71637,8 @@
    "station": "SEA",
    "status": "open",
    "ticker": "KXLOWTSEA-26DEC03-B37.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.03,
@@ -71603,6 +71699,8 @@
    "station": "SFO",
    "status": "open",
    "ticker": "KXLOWTSFO-26DEC03-B48.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.07,
@@ -71663,6 +71761,8 @@
    "station": "AUS",
    "status": "open",
    "ticker": "KXLOWTAUS-26DEC03-B60.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.22,
@@ -71723,6 +71823,8 @@
    "station": "BOS",
    "status": "open",
    "ticker": "KXLOWTBOS-26DEC03-B39.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.04,
@@ -71783,6 +71885,8 @@
    "station": "DFW",
    "status": "open",
    "ticker": "KXLOWTDAL-26DEC03-T62",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.02,
@@ -71843,6 +71947,8 @@
    "station": "HOU",
    "status": "open",
    "ticker": "KXLOWTHOU-26DEC03-T69",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.02,
@@ -71903,6 +72009,8 @@
    "station": "MSP",
    "status": "open",
    "ticker": "KXLOWTMIN-26DEC03-T38",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.02,
@@ -71963,6 +72071,8 @@
    "station": "OKC",
    "status": "open",
    "ticker": "KXLOWTOKC-26DEC03-B55.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.12,
@@ -72023,10 +72133,3636 @@
    "station": "SAT",
    "status": "open",
    "ticker": "KXLOWTSATX-26DEC03-B63.5",
+   "venue_expires": "2026-12-10T15:00:00Z",
+   "venue_status": "active",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.06,
    "yes_bid": 0.03
+  },
+  {
+   "bracket": "62\u00b0 to 63\u00b0",
+   "city": "Chicago",
+   "cost": 0.9907,
+   "day": "2026-12-04",
+   "depth_bid": 735.0,
+   "event": "KXHIGHCHI-26DEC04",
+   "favourite": "KXHIGHCHI-26DEC04-B58.5",
+   "favourite_bracket": "58\u00b0 to 59\u00b0",
+   "favourite_mid": 0.535,
+   "fee": 0.0007,
+   "id": "c1v2|control|KXHIGHCHI-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.99,
+   "quotes": [
+    [
+     "T58",
+     0.26,
+     0.27
+    ],
+    [
+     "B58.5",
+     0.52,
+     0.55
+    ],
+    [
+     "B60.5",
+     0.19,
+     0.2
+    ],
+    [
+     "B62.5",
+     0.01,
+     0.02
+    ],
+    [
+     "B64.5",
+     0.0,
+     0.01
+    ],
+    [
+     "T65",
+     0.0,
+     0.01
+    ]
+   ],
+   "rel": 2,
+   "roi": null,
+   "role": "control",
+   "series": "KXHIGHCHI",
+   "station": "MDW",
+   "status": "open",
+   "ticker": "KXHIGHCHI-26DEC04-B62.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.02,
+   "yes_bid": 0.01
+  },
+  {
+   "bracket": "88\u00b0 to 89\u00b0",
+   "city": "Miami",
+   "cost": 0.9907,
+   "day": "2026-12-04",
+   "depth_bid": 79.0,
+   "event": "KXHIGHMIA-26DEC04",
+   "favourite": "KXHIGHMIA-26DEC04-B84.5",
+   "favourite_bracket": "84\u00b0 to 85\u00b0",
+   "favourite_mid": 0.63,
+   "fee": 0.0007,
+   "id": "c1v2|control|KXHIGHMIA-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.99,
+   "quotes": [
+    [
+     "T82",
+     0.0,
+     0.01
+    ],
+    [
+     "B82.5",
+     0.02,
+     0.03
+    ],
+    [
+     "B84.5",
+     0.62,
+     0.64
+    ],
+    [
+     "B86.5",
+     0.34,
+     0.37
+    ],
+    [
+     "B88.5",
+     0.01,
+     0.02
+    ],
+    [
+     "T89",
+     0.0,
+     0.01
+    ]
+   ],
+   "rel": 2,
+   "roi": null,
+   "role": "control",
+   "series": "KXHIGHMIA",
+   "station": "MIA",
+   "status": "open",
+   "ticker": "KXHIGHMIA-26DEC04-B88.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.02,
+   "yes_bid": 0.01
+  },
+  {
+   "bracket": "66\u00b0 or above",
+   "city": "Philadelphia",
+   "cost": 0.9814,
+   "day": "2026-12-04",
+   "depth_bid": 48.98,
+   "event": "KXHIGHPHIL-26DEC04",
+   "favourite": "KXHIGHPHIL-26DEC04-B62.5",
+   "favourite_bracket": "62\u00b0 to 63\u00b0",
+   "favourite_mid": 0.505,
+   "fee": 0.0014,
+   "id": "c1v2|control|KXHIGHPHIL-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.98,
+   "quotes": [
+    [
+     "T58",
+     0.0,
+     0.01
+    ],
+    [
+     "B58.5",
+     0.05,
+     0.06
+    ],
+    [
+     "B60.5",
+     0.16,
+     0.27
+    ],
+    [
+     "B62.5",
+     0.49,
+     0.52
+    ],
+    [
+     "B64.5",
+     0.19,
+     0.25
+    ],
+    [
+     "T65",
+     0.02,
+     0.04
+    ]
+   ],
+   "rel": 2,
+   "roi": null,
+   "role": "control",
+   "series": "KXHIGHPHIL",
+   "station": "PHL",
+   "status": "open",
+   "ticker": "KXHIGHPHIL-26DEC04-T65",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.04,
+   "yes_bid": 0.02
+  },
+  {
+   "bracket": "72\u00b0 to 73\u00b0",
+   "city": "Atlanta",
+   "cost": 0.9814,
+   "day": "2026-12-04",
+   "depth_bid": 47.0,
+   "event": "KXHIGHTATL-26DEC04",
+   "favourite": "KXHIGHTATL-26DEC04-B68.5",
+   "favourite_bracket": "68\u00b0 to 69\u00b0",
+   "favourite_mid": 0.425,
+   "fee": 0.0014,
+   "id": "c1v2|control|KXHIGHTATL-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.98,
+   "quotes": [
+    [
+     "T68",
+     0.38,
+     0.4
+    ],
+    [
+     "B68.5",
+     0.39,
+     0.46
+    ],
+    [
+     "B70.5",
+     0.14,
+     0.18
+    ],
+    [
+     "B72.5",
+     0.02,
+     0.03
+    ],
+    [
+     "B74.5",
+     0.0,
+     0.01
+    ],
+    [
+     "T75",
+     0.0,
+     0.01
+    ]
+   ],
+   "rel": 2,
+   "roi": null,
+   "role": "control",
+   "series": "KXHIGHTATL",
+   "station": "ATL",
+   "status": "open",
+   "ticker": "KXHIGHTATL-26DEC04-B72.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.03,
+   "yes_bid": 0.02
+  },
+  {
+   "bracket": "56\u00b0 to 57\u00b0",
+   "city": "Boston",
+   "cost": 0.9721,
+   "day": "2026-12-04",
+   "depth_bid": 67.34,
+   "event": "KXHIGHTBOS-26DEC04",
+   "favourite": "KXHIGHTBOS-26DEC04-B52.5",
+   "favourite_bracket": "52\u00b0 to 53\u00b0",
+   "favourite_mid": 0.48,
+   "fee": 0.0021,
+   "id": "c1v2|control|KXHIGHTBOS-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.97,
+   "quotes": [
+    [
+     "T50",
+     0.01,
+     0.02
+    ],
+    [
+     "B50.5",
+     0.07,
+     0.11
+    ],
+    [
+     "B52.5",
+     0.46,
+     0.5
+    ],
+    [
+     "B54.5",
+     0.36,
+     0.39
+    ],
+    [
+     "B56.5",
+     0.03,
+     0.04
+    ],
+    [
+     "T57",
+     0.0,
+     0.01
+    ]
+   ],
+   "rel": 2,
+   "roi": null,
+   "role": "control",
+   "series": "KXHIGHTBOS",
+   "station": "BOS",
+   "status": "open",
+   "ticker": "KXHIGHTBOS-26DEC04-B56.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.04,
+   "yes_bid": 0.03
+  },
+  {
+   "bracket": "80\u00b0 to 81\u00b0",
+   "city": "Dallas",
+   "cost": 0.9907,
+   "day": "2026-12-04",
+   "depth_bid": 58.0,
+   "event": "KXHIGHTDAL-26DEC04",
+   "favourite": "KXHIGHTDAL-26DEC04-B76.5",
+   "favourite_bracket": "76\u00b0 to 77\u00b0",
+   "favourite_mid": 0.415,
+   "fee": 0.0007,
+   "id": "c1v2|control|KXHIGHTDAL-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.99,
+   "quotes": [
+    [
+     "T74",
+     0.07,
+     0.08
+    ],
+    [
+     "B74.5",
+     0.39,
+     0.4
+    ],
+    [
+     "B76.5",
+     0.41,
+     0.42
+    ],
+    [
+     "B78.5",
+     0.07,
+     0.08
+    ],
+    [
+     "B80.5",
+     0.01,
+     0.02
+    ],
+    [
+     "T81",
+     0.0,
+     0.01
+    ]
+   ],
+   "rel": 2,
+   "roi": null,
+   "role": "control",
+   "series": "KXHIGHTDAL",
+   "station": "DFW",
+   "status": "open",
+   "ticker": "KXHIGHTDAL-26DEC04-B80.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.02,
+   "yes_bid": 0.01
+  },
+  {
+   "bracket": "66\u00b0 or above",
+   "city": "Washington",
+   "cost": 0.9907,
+   "day": "2026-12-04",
+   "depth_bid": 63.99,
+   "event": "KXHIGHTDC-26DEC04",
+   "favourite": "KXHIGHTDC-26DEC04-B62.5",
+   "favourite_bracket": "62\u00b0 to 63\u00b0",
+   "favourite_mid": 0.455,
+   "fee": 0.0007,
+   "id": "c1v2|control|KXHIGHTDC-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.99,
+   "quotes": [
+    [
+     "T58",
+     0.01,
+     0.02
+    ],
+    [
+     "B58.5",
+     0.03,
+     0.07
+    ],
+    [
+     "B60.5",
+     0.27,
+     0.3
+    ],
+    [
+     "B62.5",
+     0.42,
+     0.49
+    ],
+    [
+     "B64.5",
+     0.12,
+     0.17
+    ],
+    [
+     "T65",
+     0.01,
+     0.02
+    ]
+   ],
+   "rel": 2,
+   "roi": null,
+   "role": "control",
+   "series": "KXHIGHTDC",
+   "station": "DCA",
+   "status": "open",
+   "ticker": "KXHIGHTDC-26DEC04-T65",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.02,
+   "yes_bid": 0.01
+  },
+  {
+   "bracket": "87\u00b0 or above",
+   "city": "Houston",
+   "cost": 0.9907,
+   "day": "2026-12-04",
+   "depth_bid": 65.0,
+   "event": "KXHIGHTHOU-26DEC04",
+   "favourite": "KXHIGHTHOU-26DEC04-B83.5",
+   "favourite_bracket": "83\u00b0 to 84\u00b0",
+   "favourite_mid": 0.44,
+   "fee": 0.0007,
+   "id": "c1v2|control|KXHIGHTHOU-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.99,
+   "quotes": [
+    [
+     "T79",
+     0.01,
+     0.02
+    ],
+    [
+     "B79.5",
+     0.02,
+     0.05
+    ],
+    [
+     "B81.5",
+     0.2,
+     0.23
+    ],
+    [
+     "B83.5",
+     0.42,
+     0.46
+    ],
+    [
+     "B85.5",
+     0.23,
+     0.28
+    ],
+    [
+     "T86",
+     0.01,
+     0.02
+    ]
+   ],
+   "rel": 2,
+   "roi": null,
+   "role": "control",
+   "series": "KXHIGHTHOU",
+   "station": "HOU",
+   "status": "open",
+   "ticker": "KXHIGHTHOU-26DEC04-T86",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.02,
+   "yes_bid": 0.01
+  },
+  {
+   "bracket": "62\u00b0 to 63\u00b0",
+   "city": "Las Vegas",
+   "cost": 0.9907,
+   "day": "2026-12-04",
+   "depth_bid": 170.0,
+   "event": "KXHIGHTLV-26DEC04",
+   "favourite": "KXHIGHTLV-26DEC04-B58.5",
+   "favourite_bracket": "58\u00b0 to 59\u00b0",
+   "favourite_mid": 0.67,
+   "fee": 0.0007,
+   "id": "c1v2|control|KXHIGHTLV-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.99,
+   "quotes": [
+    [
+     "T56",
+     0.01,
+     0.02
+    ],
+    [
+     "B56.5",
+     0.22,
+     0.24
+    ],
+    [
+     "B58.5",
+     0.65,
+     0.69
+    ],
+    [
+     "B60.5",
+     0.06,
+     0.07
+    ],
+    [
+     "B62.5",
+     0.01,
+     0.02
+    ],
+    [
+     "T63",
+     0.0,
+     0.01
+    ]
+   ],
+   "rel": 2,
+   "roi": null,
+   "role": "control",
+   "series": "KXHIGHTLV",
+   "station": "LAS",
+   "status": "open",
+   "ticker": "KXHIGHTLV-26DEC04-B62.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.02,
+   "yes_bid": 0.01
+  },
+  {
+   "bracket": "50\u00b0 to 51\u00b0",
+   "city": "Minneapolis",
+   "cost": 0.9814,
+   "day": "2026-12-04",
+   "depth_bid": 27.0,
+   "event": "KXHIGHTMIN-26DEC04",
+   "favourite": "KXHIGHTMIN-26DEC04-B46.5",
+   "favourite_bracket": "46\u00b0 to 47\u00b0",
+   "favourite_mid": 0.635,
+   "fee": 0.0014,
+   "id": "c1v2|control|KXHIGHTMIN-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.98,
+   "quotes": [
+    [
+     "T46",
+     0.17,
+     0.23
+    ],
+    [
+     "B46.5",
+     0.6,
+     0.67
+    ],
+    [
+     "B48.5",
+     0.12,
+     0.18
+    ],
+    [
+     "B50.5",
+     0.02,
+     0.03
+    ],
+    [
+     "B52.5",
+     0.01,
+     0.02
+    ],
+    [
+     "T53",
+     0.0,
+     0.01
+    ]
+   ],
+   "rel": 2,
+   "roi": null,
+   "role": "control",
+   "series": "KXHIGHTMIN",
+   "station": "MSP",
+   "status": "open",
+   "ticker": "KXHIGHTMIN-26DEC04-B50.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.03,
+   "yes_bid": 0.02
+  },
+  {
+   "bracket": "70\u00b0 to 71\u00b0",
+   "city": "San Diego",
+   "cost": 0.9814,
+   "day": "2026-12-04",
+   "depth_bid": 178.0,
+   "event": "KXHIGHTSAN-26DEC04",
+   "favourite": "KXHIGHTSAN-26DEC04-B66.5",
+   "favourite_bracket": "66\u00b0 to 67\u00b0",
+   "favourite_mid": 0.595,
+   "fee": 0.0014,
+   "id": "c1v2|control|KXHIGHTSAN-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.98,
+   "quotes": [
+    [
+     "T64",
+     0.01,
+     0.02
+    ],
+    [
+     "B64.5",
+     0.06,
+     0.13
+    ],
+    [
+     "B66.5",
+     0.51,
+     0.68
+    ],
+    [
+     "B68.5",
+     0.2,
+     0.3
+    ],
+    [
+     "B70.5",
+     0.02,
+     0.07
+    ],
+    [
+     "T71",
+     0.01,
+     0.02
+    ]
+   ],
+   "rel": 2,
+   "roi": null,
+   "role": "control",
+   "series": "KXHIGHTSAN",
+   "station": "SAN",
+   "status": "open",
+   "ticker": "KXHIGHTSAN-26DEC04-B70.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.07,
+   "yes_bid": 0.02
+  },
+  {
+   "bracket": "86\u00b0 to 87\u00b0",
+   "city": "San Antonio",
+   "cost": 0.9907,
+   "day": "2026-12-04",
+   "depth_bid": 101.0,
+   "event": "KXHIGHTSATX-26DEC04",
+   "favourite": "KXHIGHTSATX-26DEC04-B82.5",
+   "favourite_bracket": "82\u00b0 to 83\u00b0",
+   "favourite_mid": 0.685,
+   "fee": 0.0007,
+   "id": "c1v2|control|KXHIGHTSATX-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.99,
+   "quotes": [
+    [
+     "T80",
+     0.01,
+     0.03
+    ],
+    [
+     "B80.5",
+     0.16,
+     0.18
+    ],
+    [
+     "B82.5",
+     0.68,
+     0.69
+    ],
+    [
+     "B84.5",
+     0.15,
+     0.17
+    ],
+    [
+     "B86.5",
+     0.01,
+     0.02
+    ],
+    [
+     "T87",
+     0.0,
+     0.01
+    ]
+   ],
+   "rel": 2,
+   "roi": null,
+   "role": "control",
+   "series": "KXHIGHTSATX",
+   "station": "SAT",
+   "status": "open",
+   "ticker": "KXHIGHTSATX-26DEC04-B86.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.02,
+   "yes_bid": 0.01
+  },
+  {
+   "bracket": "52\u00b0 to 53\u00b0",
+   "city": "Seattle",
+   "cost": 0.9907,
+   "day": "2026-12-04",
+   "depth_bid": 140.98,
+   "event": "KXHIGHTSEA-26DEC04",
+   "favourite": "KXHIGHTSEA-26DEC04-B48.5",
+   "favourite_bracket": "48\u00b0 to 49\u00b0",
+   "favourite_mid": 0.745,
+   "fee": 0.0007,
+   "id": "c1v2|control|KXHIGHTSEA-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.99,
+   "quotes": [
+    [
+     "T46",
+     0.01,
+     0.02
+    ],
+    [
+     "B46.5",
+     0.12,
+     0.13
+    ],
+    [
+     "B48.5",
+     0.74,
+     0.75
+    ],
+    [
+     "B50.5",
+     0.15,
+     0.16
+    ],
+    [
+     "B52.5",
+     0.01,
+     0.02
+    ],
+    [
+     "T53",
+     0.0,
+     0.01
+    ]
+   ],
+   "rel": 2,
+   "roi": null,
+   "role": "control",
+   "series": "KXHIGHTSEA",
+   "station": "SEA",
+   "status": "open",
+   "ticker": "KXHIGHTSEA-26DEC04-B52.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.02,
+   "yes_bid": 0.01
+  },
+  {
+   "bracket": "63\u00b0 to 64\u00b0",
+   "city": "San Francisco",
+   "cost": 0.9907,
+   "day": "2026-12-04",
+   "depth_bid": 161.0,
+   "event": "KXHIGHTSFO-26DEC04",
+   "favourite": "KXHIGHTSFO-26DEC04-B59.5",
+   "favourite_bracket": "59\u00b0 to 60\u00b0",
+   "favourite_mid": 0.64,
+   "fee": 0.0007,
+   "id": "c1v2|control|KXHIGHTSFO-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.99,
+   "quotes": [
+    [
+     "T57",
+     0.01,
+     0.02
+    ],
+    [
+     "B57.5",
+     0.3,
+     0.32
+    ],
+    [
+     "B59.5",
+     0.62,
+     0.66
+    ],
+    [
+     "B61.5",
+     0.05,
+     0.06
+    ],
+    [
+     "B63.5",
+     0.01,
+     0.02
+    ],
+    [
+     "T64",
+     0.0,
+     0.01
+    ]
+   ],
+   "rel": 2,
+   "roi": null,
+   "role": "control",
+   "series": "KXHIGHTSFO",
+   "station": "SFO",
+   "status": "open",
+   "ticker": "KXHIGHTSFO-26DEC04-B63.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.02,
+   "yes_bid": 0.01
+  },
+  {
+   "bracket": "80\u00b0 to 81\u00b0",
+   "city": "Austin",
+   "cost": 0.9814,
+   "day": "2026-12-04",
+   "depth_bid": 68.8,
+   "event": "KXHIGHAUS-26DEC04",
+   "favourite": "KXHIGHAUS-26DEC04-B84.5",
+   "favourite_bracket": "84\u00b0 to 85\u00b0",
+   "favourite_mid": 0.465,
+   "fee": 0.0014,
+   "forecast": {
+    "run": "2026-12-04T00:00Z",
+    "shift": -0.14,
+    "tmp": 82.0,
+    "txn": 82.0,
+    "txn_run": "2026-12-04T00:00Z",
+    "value": 82.0
+   },
+   "forecast_above": false,
+   "id": "c1v2|main|KXHIGHAUS-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.98,
+   "quotes": [
+    [
+     "T80",
+     0.01,
+     0.02
+    ],
+    [
+     "B80.5",
+     0.02,
+     0.03
+    ],
+    [
+     "B82.5",
+     0.36,
+     0.4
+    ],
+    [
+     "B84.5",
+     0.46,
+     0.47
+    ],
+    [
+     "B86.5",
+     0.08,
+     0.13
+    ],
+    [
+     "T87",
+     0.0,
+     0.02
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "main",
+   "series": "KXHIGHAUS",
+   "station": "AUS",
+   "status": "open",
+   "ticker": "KXHIGHAUS-26DEC04-B80.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.03,
+   "yes_bid": 0.02
+  },
+  {
+   "bracket": "46\u00b0 to 47\u00b0",
+   "city": "Denver",
+   "cost": 0.9346,
+   "day": "2026-12-04",
+   "depth_bid": 3.0,
+   "event": "KXHIGHDEN-26DEC04",
+   "favourite": "KXHIGHDEN-26DEC04-B50.5",
+   "favourite_bracket": "50\u00b0 to 51\u00b0",
+   "favourite_mid": 0.355,
+   "fee": 0.0046,
+   "forecast": {
+    "run": "2026-12-04T00:00Z",
+    "shift": 0.19,
+    "tmp": 46.0,
+    "txn": 49.0,
+    "txn_run": "2026-12-04T00:00Z",
+    "value": 49.0
+   },
+   "forecast_above": false,
+   "id": "c1v2|main|KXHIGHDEN-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.93,
+   "quotes": [
+    [
+     "T44",
+     0.01,
+     0.02
+    ],
+    [
+     "B44.5",
+     0.01,
+     0.02
+    ],
+    [
+     "B46.5",
+     0.07,
+     0.11
+    ],
+    [
+     "B48.5",
+     0.21,
+     0.24
+    ],
+    [
+     "B50.5",
+     0.33,
+     0.38
+    ],
+    [
+     "T51",
+     0.34,
+     0.35
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "main",
+   "series": "KXHIGHDEN",
+   "station": "DEN",
+   "status": "open",
+   "ticker": "KXHIGHDEN-26DEC04-B46.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.11,
+   "yes_bid": 0.07
+  },
+  {
+   "bracket": "55\u00b0 or below",
+   "city": "New York",
+   "cost": 0.9814,
+   "day": "2026-12-04",
+   "depth_bid": 122.0,
+   "event": "KXHIGHNY-26DEC04",
+   "favourite": "KXHIGHNY-26DEC04-B58.5",
+   "favourite_bracket": "58\u00b0 to 59\u00b0",
+   "favourite_mid": 0.575,
+   "fee": 0.0014,
+   "forecast": {
+    "run": "2026-12-04T00:00Z",
+    "shift": -0.01,
+    "tmp": 56.0,
+    "txn": 57.0,
+    "txn_run": "2026-12-04T00:00Z",
+    "value": 57.0
+   },
+   "forecast_above": false,
+   "id": "c1v2|main|KXHIGHNY-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.98,
+   "quotes": [
+    [
+     "T56",
+     0.02,
+     0.03
+    ],
+    [
+     "B56.5",
+     0.25,
+     0.26
+    ],
+    [
+     "B58.5",
+     0.57,
+     0.58
+    ],
+    [
+     "B60.5",
+     0.13,
+     0.15
+    ],
+    [
+     "B62.5",
+     0.0,
+     0.01
+    ],
+    [
+     "T63",
+     0.0,
+     0.01
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "main",
+   "series": "KXHIGHNY",
+   "station": "NYC",
+   "status": "open",
+   "ticker": "KXHIGHNY-26DEC04-T56",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.03,
+   "yes_bid": 0.02
+  },
+  {
+   "bracket": "58\u00b0 to 59\u00b0",
+   "city": "Philadelphia",
+   "cost": 0.9534,
+   "day": "2026-12-04",
+   "depth_bid": 5.0,
+   "event": "KXHIGHPHIL-26DEC04",
+   "favourite": "KXHIGHPHIL-26DEC04-B62.5",
+   "favourite_bracket": "62\u00b0 to 63\u00b0",
+   "favourite_mid": 0.505,
+   "fee": 0.0034,
+   "forecast": {
+    "run": "2026-12-04T00:00Z",
+    "shift": 0.15,
+    "tmp": 59.0,
+    "txn": 61.0,
+    "txn_run": "2026-12-04T00:00Z",
+    "value": 61.0
+   },
+   "forecast_above": false,
+   "id": "c1v2|main|KXHIGHPHIL-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.95,
+   "quotes": [
+    [
+     "T58",
+     0.0,
+     0.01
+    ],
+    [
+     "B58.5",
+     0.05,
+     0.06
+    ],
+    [
+     "B60.5",
+     0.16,
+     0.27
+    ],
+    [
+     "B62.5",
+     0.49,
+     0.52
+    ],
+    [
+     "B64.5",
+     0.19,
+     0.25
+    ],
+    [
+     "T65",
+     0.02,
+     0.04
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "main",
+   "series": "KXHIGHPHIL",
+   "station": "PHL",
+   "status": "open",
+   "ticker": "KXHIGHPHIL-26DEC04-B58.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.06,
+   "yes_bid": 0.05
+  },
+  {
+   "bracket": "49\u00b0 or below",
+   "city": "Boston",
+   "cost": 0.9907,
+   "day": "2026-12-04",
+   "depth_bid": 51.0,
+   "event": "KXHIGHTBOS-26DEC04",
+   "favourite": "KXHIGHTBOS-26DEC04-B52.5",
+   "favourite_bracket": "52\u00b0 to 53\u00b0",
+   "favourite_mid": 0.48,
+   "fee": 0.0007,
+   "forecast": {
+    "run": "2026-12-04T00:00Z",
+    "shift": 0.3,
+    "tmp": 50.0,
+    "txn": 52.0,
+    "txn_run": "2026-12-04T00:00Z",
+    "value": 52.0
+   },
+   "forecast_above": false,
+   "id": "c1v2|main|KXHIGHTBOS-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.99,
+   "quotes": [
+    [
+     "T50",
+     0.01,
+     0.02
+    ],
+    [
+     "B50.5",
+     0.07,
+     0.11
+    ],
+    [
+     "B52.5",
+     0.46,
+     0.5
+    ],
+    [
+     "B54.5",
+     0.36,
+     0.39
+    ],
+    [
+     "B56.5",
+     0.03,
+     0.04
+    ],
+    [
+     "T57",
+     0.0,
+     0.01
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "main",
+   "series": "KXHIGHTBOS",
+   "station": "BOS",
+   "status": "open",
+   "ticker": "KXHIGHTBOS-26DEC04-T50",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.02,
+   "yes_bid": 0.01
+  },
+  {
+   "bracket": "73\u00b0 or below",
+   "city": "Dallas",
+   "cost": 0.9346,
+   "day": "2026-12-04",
+   "depth_bid": 7.0,
+   "event": "KXHIGHTDAL-26DEC04",
+   "favourite": "KXHIGHTDAL-26DEC04-B76.5",
+   "favourite_bracket": "76\u00b0 to 77\u00b0",
+   "favourite_mid": 0.415,
+   "fee": 0.0046,
+   "forecast": {
+    "run": "2026-12-04T00:00Z",
+    "shift": -0.24,
+    "tmp": 73.0,
+    "txn": 75.0,
+    "txn_run": "2026-12-04T00:00Z",
+    "value": 75.0
+   },
+   "forecast_above": false,
+   "id": "c1v2|main|KXHIGHTDAL-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.93,
+   "quotes": [
+    [
+     "T74",
+     0.07,
+     0.08
+    ],
+    [
+     "B74.5",
+     0.39,
+     0.4
+    ],
+    [
+     "B76.5",
+     0.41,
+     0.42
+    ],
+    [
+     "B78.5",
+     0.07,
+     0.08
+    ],
+    [
+     "B80.5",
+     0.01,
+     0.02
+    ],
+    [
+     "T81",
+     0.0,
+     0.01
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "main",
+   "series": "KXHIGHTDAL",
+   "station": "DFW",
+   "status": "open",
+   "ticker": "KXHIGHTDAL-26DEC04-T74",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.08,
+   "yes_bid": 0.07
+  },
+  {
+   "bracket": "58\u00b0 to 59\u00b0",
+   "city": "Washington",
+   "cost": 0.9721,
+   "day": "2026-12-04",
+   "depth_bid": 127.0,
+   "event": "KXHIGHTDC-26DEC04",
+   "favourite": "KXHIGHTDC-26DEC04-B62.5",
+   "favourite_bracket": "62\u00b0 to 63\u00b0",
+   "favourite_mid": 0.455,
+   "fee": 0.0021,
+   "forecast": {
+    "run": "2026-12-04T00:00Z",
+    "shift": 0.28,
+    "tmp": 59.0,
+    "txn": 63.0,
+    "txn_run": "2026-12-04T00:00Z",
+    "value": 63.0
+   },
+   "forecast_above": false,
+   "id": "c1v2|main|KXHIGHTDC-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.97,
+   "quotes": [
+    [
+     "T58",
+     0.01,
+     0.02
+    ],
+    [
+     "B58.5",
+     0.03,
+     0.07
+    ],
+    [
+     "B60.5",
+     0.27,
+     0.3
+    ],
+    [
+     "B62.5",
+     0.42,
+     0.49
+    ],
+    [
+     "B64.5",
+     0.12,
+     0.17
+    ],
+    [
+     "T65",
+     0.01,
+     0.02
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "main",
+   "series": "KXHIGHTDC",
+   "station": "DCA",
+   "status": "open",
+   "ticker": "KXHIGHTDC-26DEC04-B58.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.07,
+   "yes_bid": 0.03
+  },
+  {
+   "bracket": "79\u00b0 to 80\u00b0",
+   "city": "Houston",
+   "cost": 0.9814,
+   "day": "2026-12-04",
+   "depth_bid": 137.0,
+   "event": "KXHIGHTHOU-26DEC04",
+   "favourite": "KXHIGHTHOU-26DEC04-B83.5",
+   "favourite_bracket": "83\u00b0 to 84\u00b0",
+   "favourite_mid": 0.44,
+   "fee": 0.0014,
+   "forecast": {
+    "run": "2026-12-04T00:00Z",
+    "shift": -0.25,
+    "tmp": 80.0,
+    "txn": 82.0,
+    "txn_run": "2026-12-04T00:00Z",
+    "value": 82.0
+   },
+   "forecast_above": false,
+   "id": "c1v2|main|KXHIGHTHOU-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.98,
+   "quotes": [
+    [
+     "T79",
+     0.01,
+     0.02
+    ],
+    [
+     "B79.5",
+     0.02,
+     0.05
+    ],
+    [
+     "B81.5",
+     0.2,
+     0.23
+    ],
+    [
+     "B83.5",
+     0.42,
+     0.46
+    ],
+    [
+     "B85.5",
+     0.23,
+     0.28
+    ],
+    [
+     "T86",
+     0.01,
+     0.02
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "main",
+   "series": "KXHIGHTHOU",
+   "station": "HOU",
+   "status": "open",
+   "ticker": "KXHIGHTHOU-26DEC04-B79.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.05,
+   "yes_bid": 0.02
+  },
+  {
+   "bracket": "55\u00b0 or below",
+   "city": "Las Vegas",
+   "cost": 0.9907,
+   "day": "2026-12-04",
+   "depth_bid": 11.0,
+   "event": "KXHIGHTLV-26DEC04",
+   "favourite": "KXHIGHTLV-26DEC04-B58.5",
+   "favourite_bracket": "58\u00b0 to 59\u00b0",
+   "favourite_mid": 0.67,
+   "fee": 0.0007,
+   "forecast": {
+    "run": "2026-12-04T00:00Z",
+    "shift": -0.08,
+    "tmp": 57.0,
+    "txn": 58.0,
+    "txn_run": "2026-12-04T00:00Z",
+    "value": 58.0
+   },
+   "forecast_above": false,
+   "id": "c1v2|main|KXHIGHTLV-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.99,
+   "quotes": [
+    [
+     "T56",
+     0.01,
+     0.02
+    ],
+    [
+     "B56.5",
+     0.22,
+     0.24
+    ],
+    [
+     "B58.5",
+     0.65,
+     0.69
+    ],
+    [
+     "B60.5",
+     0.06,
+     0.07
+    ],
+    [
+     "B62.5",
+     0.01,
+     0.02
+    ],
+    [
+     "T63",
+     0.0,
+     0.01
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "main",
+   "series": "KXHIGHTLV",
+   "station": "LAS",
+   "status": "open",
+   "ticker": "KXHIGHTLV-26DEC04-T56",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.02,
+   "yes_bid": 0.01
+  },
+  {
+   "bracket": "80\u00b0 to 81\u00b0",
+   "city": "New Orleans",
+   "cost": 0.9534,
+   "day": "2026-12-04",
+   "depth_bid": 6.0,
+   "event": "KXHIGHTNOLA-26DEC04",
+   "favourite": "KXHIGHTNOLA-26DEC04-T83",
+   "favourite_bracket": "84\u00b0 or above",
+   "favourite_mid": 0.595,
+   "fee": 0.0034,
+   "forecast": {
+    "run": "2026-12-04T00:00Z",
+    "shift": -0.34,
+    "tmp": 79.0,
+    "txn": 81.0,
+    "txn_run": "2026-12-04T00:00Z",
+    "value": 81.0
+   },
+   "forecast_above": false,
+   "id": "c1v2|main|KXHIGHTNOLA-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.95,
+   "quotes": [
+    [
+     "T76",
+     0.0,
+     0.01
+    ],
+    [
+     "B76.5",
+     0.0,
+     0.01
+    ],
+    [
+     "B78.5",
+     0.04,
+     0.05
+    ],
+    [
+     "B80.5",
+     0.05,
+     0.1
+    ],
+    [
+     "B82.5",
+     0.32,
+     0.35
+    ],
+    [
+     "T83",
+     0.56,
+     0.63
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "main",
+   "series": "KXHIGHTNOLA",
+   "station": "MSY",
+   "status": "open",
+   "ticker": "KXHIGHTNOLA-26DEC04-B80.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.1,
+   "yes_bid": 0.05
+  },
+  {
+   "bracket": "61\u00b0 to 62\u00b0",
+   "city": "Oklahoma City",
+   "cost": 0.9534,
+   "day": "2026-12-04",
+   "depth_bid": 27.0,
+   "event": "KXHIGHTOKC-26DEC04",
+   "favourite": "KXHIGHTOKC-26DEC04-B65.5",
+   "favourite_bracket": "65\u00b0 to 66\u00b0",
+   "favourite_mid": 0.51,
+   "fee": 0.0034,
+   "forecast": {
+    "run": "2026-12-04T00:00Z",
+    "shift": -0.17,
+    "tmp": 63.0,
+    "txn": 64.0,
+    "txn_run": "2026-12-04T00:00Z",
+    "value": 64.0
+   },
+   "forecast_above": false,
+   "id": "c1v2|main|KXHIGHTOKC-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.95,
+   "quotes": [
+    [
+     "T61",
+     0.0,
+     0.01
+    ],
+    [
+     "B61.5",
+     0.05,
+     0.07
+    ],
+    [
+     "B63.5",
+     0.37,
+     0.38
+    ],
+    [
+     "B65.5",
+     0.48,
+     0.54
+    ],
+    [
+     "B67.5",
+     0.05,
+     0.06
+    ],
+    [
+     "T68",
+     0.0,
+     0.01
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "main",
+   "series": "KXHIGHTOKC",
+   "station": "OKC",
+   "status": "open",
+   "ticker": "KXHIGHTOKC-26DEC04-B61.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.07,
+   "yes_bid": 0.05
+  },
+  {
+   "bracket": "64\u00b0 to 65\u00b0",
+   "city": "Phoenix",
+   "cost": 0.878,
+   "day": "2026-12-04",
+   "depth_bid": 5.0,
+   "event": "KXHIGHTPHX-26DEC04",
+   "favourite": "KXHIGHTPHX-26DEC04-B68.5",
+   "favourite_bracket": "68\u00b0 to 69\u00b0",
+   "favourite_mid": 0.4,
+   "fee": 0.008,
+   "forecast": {
+    "run": "2026-12-04T00:00Z",
+    "shift": -0.11,
+    "tmp": 67.0,
+    "txn": 67.0,
+    "txn_run": "2026-12-04T00:00Z",
+    "value": 67.0
+   },
+   "forecast_above": false,
+   "id": "c1v2|main|KXHIGHTPHX-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.87,
+   "quotes": [
+    [
+     "T64",
+     0.01,
+     0.02
+    ],
+    [
+     "B64.5",
+     0.13,
+     0.16
+    ],
+    [
+     "B66.5",
+     0.26,
+     0.3
+    ],
+    [
+     "B68.5",
+     0.39,
+     0.41
+    ],
+    [
+     "B70.5",
+     0.16,
+     0.19
+    ],
+    [
+     "T71",
+     0.0,
+     0.01
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "main",
+   "series": "KXHIGHTPHX",
+   "station": "PHX",
+   "status": "open",
+   "ticker": "KXHIGHTPHX-26DEC04-B64.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.16,
+   "yes_bid": 0.13
+  },
+  {
+   "bracket": "63\u00b0 or below",
+   "city": "San Diego",
+   "cost": 0.9907,
+   "day": "2026-12-04",
+   "depth_bid": 12.0,
+   "event": "KXHIGHTSAN-26DEC04",
+   "favourite": "KXHIGHTSAN-26DEC04-B66.5",
+   "favourite_bracket": "66\u00b0 to 67\u00b0",
+   "favourite_mid": 0.595,
+   "fee": 0.0007,
+   "forecast": {
+    "run": "2026-12-04T00:00Z",
+    "shift": 0.0,
+    "tmp": 63.0,
+    "txn": 66.0,
+    "txn_run": "2026-12-04T00:00Z",
+    "value": 66.0
+   },
+   "forecast_above": false,
+   "id": "c1v2|main|KXHIGHTSAN-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.99,
+   "quotes": [
+    [
+     "T64",
+     0.01,
+     0.02
+    ],
+    [
+     "B64.5",
+     0.06,
+     0.13
+    ],
+    [
+     "B66.5",
+     0.51,
+     0.68
+    ],
+    [
+     "B68.5",
+     0.2,
+     0.3
+    ],
+    [
+     "B70.5",
+     0.02,
+     0.07
+    ],
+    [
+     "T71",
+     0.01,
+     0.02
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "main",
+   "series": "KXHIGHTSAN",
+   "station": "SAN",
+   "status": "open",
+   "ticker": "KXHIGHTSAN-26DEC04-T64",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.02,
+   "yes_bid": 0.01
+  },
+  {
+   "bracket": "79\u00b0 or below",
+   "city": "San Antonio",
+   "cost": 0.9907,
+   "day": "2026-12-04",
+   "depth_bid": 529.01,
+   "event": "KXHIGHTSATX-26DEC04",
+   "favourite": "KXHIGHTSATX-26DEC04-B82.5",
+   "favourite_bracket": "82\u00b0 to 83\u00b0",
+   "favourite_mid": 0.685,
+   "fee": 0.0007,
+   "forecast": {
+    "run": "2026-12-04T00:00Z",
+    "shift": 0.0,
+    "tmp": 82.0,
+    "txn": 82.0,
+    "txn_run": "2026-12-04T00:00Z",
+    "value": 82.0
+   },
+   "forecast_above": false,
+   "id": "c1v2|main|KXHIGHTSATX-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.99,
+   "quotes": [
+    [
+     "T80",
+     0.01,
+     0.03
+    ],
+    [
+     "B80.5",
+     0.16,
+     0.18
+    ],
+    [
+     "B82.5",
+     0.68,
+     0.69
+    ],
+    [
+     "B84.5",
+     0.15,
+     0.17
+    ],
+    [
+     "B86.5",
+     0.01,
+     0.02
+    ],
+    [
+     "T87",
+     0.0,
+     0.01
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "main",
+   "series": "KXHIGHTSATX",
+   "station": "SAT",
+   "status": "open",
+   "ticker": "KXHIGHTSATX-26DEC04-T80",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.03,
+   "yes_bid": 0.01
+  },
+  {
+   "bracket": "45\u00b0 or below",
+   "city": "Seattle",
+   "cost": 0.9907,
+   "day": "2026-12-04",
+   "depth_bid": 118.99,
+   "event": "KXHIGHTSEA-26DEC04",
+   "favourite": "KXHIGHTSEA-26DEC04-B48.5",
+   "favourite_bracket": "48\u00b0 to 49\u00b0",
+   "favourite_mid": 0.745,
+   "fee": 0.0007,
+   "forecast": {
+    "run": "2026-12-04T00:00Z",
+    "shift": 0.0,
+    "tmp": 47.0,
+    "txn": 49.0,
+    "txn_run": "2026-12-04T00:00Z",
+    "value": 49.0
+   },
+   "forecast_above": false,
+   "id": "c1v2|main|KXHIGHTSEA-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.99,
+   "quotes": [
+    [
+     "T46",
+     0.01,
+     0.02
+    ],
+    [
+     "B46.5",
+     0.12,
+     0.13
+    ],
+    [
+     "B48.5",
+     0.74,
+     0.75
+    ],
+    [
+     "B50.5",
+     0.15,
+     0.16
+    ],
+    [
+     "B52.5",
+     0.01,
+     0.02
+    ],
+    [
+     "T53",
+     0.0,
+     0.01
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "main",
+   "series": "KXHIGHTSEA",
+   "station": "SEA",
+   "status": "open",
+   "ticker": "KXHIGHTSEA-26DEC04-T46",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.02,
+   "yes_bid": 0.01
+  },
+  {
+   "bracket": "56\u00b0 or below",
+   "city": "San Francisco",
+   "cost": 0.9907,
+   "day": "2026-12-04",
+   "depth_bid": 111.0,
+   "event": "KXHIGHTSFO-26DEC04",
+   "favourite": "KXHIGHTSFO-26DEC04-B59.5",
+   "favourite_bracket": "59\u00b0 to 60\u00b0",
+   "favourite_mid": 0.64,
+   "fee": 0.0007,
+   "forecast": {
+    "run": "2026-12-04T00:00Z",
+    "shift": 0.0,
+    "tmp": 56.0,
+    "txn": 59.0,
+    "txn_run": "2026-12-04T00:00Z",
+    "value": 59.0
+   },
+   "forecast_above": false,
+   "id": "c1v2|main|KXHIGHTSFO-26DEC04",
+   "lag_min": 0.6,
+   "lane": "c1v2",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.99,
+   "quotes": [
+    [
+     "T57",
+     0.01,
+     0.02
+    ],
+    [
+     "B57.5",
+     0.3,
+     0.32
+    ],
+    [
+     "B59.5",
+     0.62,
+     0.66
+    ],
+    [
+     "B61.5",
+     0.05,
+     0.06
+    ],
+    [
+     "B63.5",
+     0.01,
+     0.02
+    ],
+    [
+     "T64",
+     0.0,
+     0.01
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "main",
+   "series": "KXHIGHTSFO",
+   "station": "SFO",
+   "status": "open",
+   "ticker": "KXHIGHTSFO-26DEC04-T57",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.02,
+   "yes_bid": 0.01
+  },
+  {
+   "bracket": "54\u00b0 to 55\u00b0",
+   "city": "Atlanta",
+   "cost": 0.9721,
+   "day": "2026-12-04",
+   "depth_bid": 10.0,
+   "event": "KXLOWTATL-26DEC04",
+   "favourite": "KXLOWTATL-26DEC04-B58.5",
+   "favourite_bracket": "58\u00b0 to 59\u00b0",
+   "favourite_mid": 0.55,
+   "fee": 0.0021,
+   "id": "l1|control|KXLOWTATL-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.97,
+   "quotes": [
+    [
+     "T52",
+     0.0,
+     0.01
+    ],
+    [
+     "B52.5",
+     0.01,
+     0.02
+    ],
+    [
+     "B54.5",
+     0.03,
+     0.06
+    ],
+    [
+     "B56.5",
+     0.25,
+     0.34
+    ],
+    [
+     "B58.5",
+     0.45,
+     0.65
+    ],
+    [
+     "T59",
+     0.07,
+     0.08
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "control",
+   "series": "KXLOWTATL",
+   "station": "ATL",
+   "status": "open",
+   "ticker": "KXLOWTATL-26DEC04-B54.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.06,
+   "yes_bid": 0.03
+  },
+  {
+   "bracket": "49\u00b0 to 50\u00b0",
+   "city": "Austin",
+   "cost": 0.9534,
+   "day": "2026-12-04",
+   "depth_bid": null,
+   "event": "KXLOWTAUS-26DEC04",
+   "favourite": "KXLOWTAUS-26DEC04-B53.5",
+   "favourite_bracket": "53\u00b0 to 54\u00b0",
+   "favourite_mid": 0.315,
+   "fee": 0.0034,
+   "id": "l1|control|KXLOWTAUS-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.95,
+   "quotes": [
+    [
+     "T49",
+     0.0,
+     0.02
+    ],
+    [
+     "B49.5",
+     0.05,
+     0.08
+    ],
+    [
+     "B51.5",
+     0.27,
+     0.28
+    ],
+    [
+     "B53.5",
+     0.24,
+     0.39
+    ],
+    [
+     "B55.5",
+     0.13,
+     0.27
+    ],
+    [
+     "T56",
+     0.07,
+     0.08
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "control",
+   "series": "KXLOWTAUS",
+   "station": "AUS",
+   "status": "open",
+   "ticker": "KXLOWTAUS-26DEC04-B49.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.08,
+   "yes_bid": 0.05
+  },
+  {
+   "bracket": "40\u00b0 to 41\u00b0",
+   "city": "Boston",
+   "cost": 0.9814,
+   "day": "2026-12-04",
+   "depth_bid": 24.0,
+   "event": "KXLOWTBOS-26DEC04",
+   "favourite": "KXLOWTBOS-26DEC04-B44.5",
+   "favourite_bracket": "44\u00b0 to 45\u00b0",
+   "favourite_mid": 0.49,
+   "fee": 0.0014,
+   "id": "l1|control|KXLOWTBOS-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.98,
+   "quotes": [
+    [
+     "T40",
+     0.01,
+     0.02
+    ],
+    [
+     "B40.5",
+     0.02,
+     0.03
+    ],
+    [
+     "B42.5",
+     0.21,
+     0.31
+    ],
+    [
+     "B44.5",
+     0.45,
+     0.53
+    ],
+    [
+     "B46.5",
+     0.18,
+     0.22
+    ],
+    [
+     "T47",
+     0.01,
+     0.02
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "control",
+   "series": "KXLOWTBOS",
+   "station": "BOS",
+   "status": "open",
+   "ticker": "KXLOWTBOS-26DEC04-B40.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.03,
+   "yes_bid": 0.02
+  },
+  {
+   "bracket": "44\u00b0 to 45\u00b0",
+   "city": "Chicago",
+   "cost": 0.9814,
+   "day": "2026-12-04",
+   "depth_bid": 8.0,
+   "event": "KXLOWTCHI-26DEC04",
+   "favourite": "KXLOWTCHI-26DEC04-B48.5",
+   "favourite_bracket": "48\u00b0 to 49\u00b0",
+   "favourite_mid": 0.53,
+   "fee": 0.0014,
+   "id": "l1|control|KXLOWTCHI-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.98,
+   "quotes": [
+    [
+     "T44",
+     0.0,
+     0.01
+    ],
+    [
+     "B44.5",
+     0.02,
+     0.03
+    ],
+    [
+     "B46.5",
+     0.05,
+     0.1
+    ],
+    [
+     "B48.5",
+     0.49,
+     0.57
+    ],
+    [
+     "B50.5",
+     0.33,
+     0.43
+    ],
+    [
+     "T51",
+     0.01,
+     0.02
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "control",
+   "series": "KXLOWTCHI",
+   "station": "MDW",
+   "status": "open",
+   "ticker": "KXLOWTCHI-26DEC04-B44.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.03,
+   "yes_bid": 0.02
+  },
+  {
+   "bracket": "47\u00b0 to 48\u00b0",
+   "city": "Dallas",
+   "cost": 0.9907,
+   "day": "2026-12-04",
+   "depth_bid": 70.0,
+   "event": "KXLOWTDAL-26DEC04",
+   "favourite": "KXLOWTDAL-26DEC04-B51.5",
+   "favourite_bracket": "51\u00b0 to 52\u00b0",
+   "favourite_mid": 0.405,
+   "fee": 0.0007,
+   "id": "l1|control|KXLOWTDAL-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.99,
+   "quotes": [
+    [
+     "T47",
+     0.0,
+     0.01
+    ],
+    [
+     "B47.5",
+     0.01,
+     0.02
+    ],
+    [
+     "B49.5",
+     0.07,
+     0.11
+    ],
+    [
+     "B51.5",
+     0.4,
+     0.41
+    ],
+    [
+     "B53.5",
+     0.3,
+     0.35
+    ],
+    [
+     "T54",
+     0.05,
+     0.08
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "control",
+   "series": "KXLOWTDAL",
+   "station": "DFW",
+   "status": "open",
+   "ticker": "KXLOWTDAL-26DEC04-B47.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.02,
+   "yes_bid": 0.01
+  },
+  {
+   "bracket": "37\u00b0 to 38\u00b0",
+   "city": "Washington",
+   "cost": 0.9721,
+   "day": "2026-12-04",
+   "depth_bid": 70.0,
+   "event": "KXLOWTDC-26DEC04",
+   "favourite": "KXLOWTDC-26DEC04-B41.5",
+   "favourite_bracket": "41\u00b0 to 42\u00b0",
+   "favourite_mid": 0.465,
+   "fee": 0.0021,
+   "id": "l1|control|KXLOWTDC-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.97,
+   "quotes": [
+    [
+     "T35",
+     0.0,
+     0.02
+    ],
+    [
+     "B35.5",
+     0.01,
+     0.02
+    ],
+    [
+     "B37.5",
+     0.03,
+     0.06
+    ],
+    [
+     "B39.5",
+     0.32,
+     0.42
+    ],
+    [
+     "B41.5",
+     0.42,
+     0.51
+    ],
+    [
+     "T42",
+     0.12,
+     0.13
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "control",
+   "series": "KXLOWTDC",
+   "station": "DCA",
+   "status": "open",
+   "ticker": "KXLOWTDC-26DEC04-B37.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.06,
+   "yes_bid": 0.03
+  },
+  {
+   "bracket": "27\u00b0 to 28\u00b0",
+   "city": "Denver",
+   "cost": 0.8112,
+   "day": "2026-12-04",
+   "depth_bid": 5.0,
+   "event": "KXLOWTDEN-26DEC04",
+   "favourite": "KXLOWTDEN-26DEC04-T30",
+   "favourite_bracket": "31\u00b0 or above",
+   "favourite_mid": 0.4,
+   "fee": 0.0112,
+   "id": "l1|control|KXLOWTDEN-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.8,
+   "quotes": [
+    [
+     "T23",
+     0.0,
+     0.02
+    ],
+    [
+     "B23.5",
+     0.03,
+     0.08
+    ],
+    [
+     "B25.5",
+     0.09,
+     0.12
+    ],
+    [
+     "B27.5",
+     0.2,
+     0.24
+    ],
+    [
+     "B29.5",
+     0.18,
+     0.29
+    ],
+    [
+     "T30",
+     0.24,
+     0.56
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "control",
+   "series": "KXLOWTDEN",
+   "station": "DEN",
+   "status": "open",
+   "ticker": "KXLOWTDEN-26DEC04-B27.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.24,
+   "yes_bid": 0.2
+  },
+  {
+   "bracket": "66\u00b0 to 67\u00b0",
+   "city": "Houston",
+   "cost": 0.944,
+   "day": "2026-12-04",
+   "depth_bid": 11.0,
+   "event": "KXLOWTHOU-26DEC04",
+   "favourite": "KXLOWTHOU-26DEC04-B70.5",
+   "favourite_bracket": "70\u00b0 to 71\u00b0",
+   "favourite_mid": 0.3,
+   "fee": 0.004,
+   "id": "l1|control|KXLOWTHOU-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.94,
+   "quotes": [
+    [
+     "T64",
+     0.0,
+     0.01
+    ],
+    [
+     "B64.5",
+     0.02,
+     0.04
+    ],
+    [
+     "B66.5",
+     0.06,
+     0.08
+    ],
+    [
+     "B68.5",
+     0.17,
+     0.38
+    ],
+    [
+     "B70.5",
+     0.25,
+     0.35
+    ],
+    [
+     "T71",
+     0.12,
+     0.43
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "control",
+   "series": "KXLOWTHOU",
+   "station": "HOU",
+   "status": "open",
+   "ticker": "KXLOWTHOU-26DEC04-B66.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.08,
+   "yes_bid": 0.06
+  },
+  {
+   "bracket": "51\u00b0 to 52\u00b0",
+   "city": "Los Angeles",
+   "cost": 0.944,
+   "day": "2026-12-04",
+   "depth_bid": 5.0,
+   "event": "KXLOWTLAX-26DEC04",
+   "favourite": "KXLOWTLAX-26DEC04-T54",
+   "favourite_bracket": "55\u00b0 or above",
+   "favourite_mid": 0.565,
+   "fee": 0.004,
+   "id": "l1|control|KXLOWTLAX-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.94,
+   "quotes": [
+    [
+     "T47",
+     0.0,
+     0.02
+    ],
+    [
+     "B47.5",
+     0.0,
+     0.02
+    ],
+    [
+     "B49.5",
+     0.02,
+     0.03
+    ],
+    [
+     "B51.5",
+     0.06,
+     0.11
+    ],
+    [
+     "B53.5",
+     0.29,
+     0.39
+    ],
+    [
+     "T54",
+     0.43,
+     0.7
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "control",
+   "series": "KXLOWTLAX",
+   "station": "LAX",
+   "status": "open",
+   "ticker": "KXLOWTLAX-26DEC04-B51.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.11,
+   "yes_bid": 0.06
+  },
+  {
+   "bracket": "42\u00b0 to 43\u00b0",
+   "city": "Las Vegas",
+   "cost": 0.9063,
+   "day": "2026-12-04",
+   "depth_bid": 6.0,
+   "event": "KXLOWTLV-26DEC04",
+   "favourite": "KXLOWTLV-26DEC04-B46.5",
+   "favourite_bracket": "46\u00b0 to 47\u00b0",
+   "favourite_mid": 0.295,
+   "fee": 0.0063,
+   "id": "l1|control|KXLOWTLV-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.9,
+   "quotes": [
+    [
+     "T40",
+     0.01,
+     0.02
+    ],
+    [
+     "B40.5",
+     0.04,
+     0.05
+    ],
+    [
+     "B42.5",
+     0.1,
+     0.11
+    ],
+    [
+     "B44.5",
+     0.2,
+     0.3
+    ],
+    [
+     "B46.5",
+     0.26,
+     0.33
+    ],
+    [
+     "T47",
+     0.25,
+     0.26
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "control",
+   "series": "KXLOWTLV",
+   "station": "LAS",
+   "status": "open",
+   "ticker": "KXLOWTLV-26DEC04-B42.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.11,
+   "yes_bid": 0.1
+  },
+  {
+   "bracket": "73\u00b0 to 74\u00b0",
+   "city": "Miami",
+   "cost": 0.9907,
+   "day": "2026-12-04",
+   "depth_bid": 73.0,
+   "event": "KXLOWTMIA-26DEC04",
+   "favourite": "KXLOWTMIA-26DEC04-B77.5",
+   "favourite_bracket": "77\u00b0 to 78\u00b0",
+   "favourite_mid": 0.615,
+   "fee": 0.0007,
+   "id": "l1|control|KXLOWTMIA-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.99,
+   "quotes": [
+    [
+     "T71",
+     0.0,
+     0.01
+    ],
+    [
+     "B71.5",
+     0.0,
+     0.01
+    ],
+    [
+     "B73.5",
+     0.01,
+     0.02
+    ],
+    [
+     "B75.5",
+     0.06,
+     0.13
+    ],
+    [
+     "B77.5",
+     0.57,
+     0.66
+    ],
+    [
+     "T78",
+     0.28,
+     0.33
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "control",
+   "series": "KXLOWTMIA",
+   "station": "MIA",
+   "status": "open",
+   "ticker": "KXLOWTMIA-26DEC04-B73.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.02,
+   "yes_bid": 0.01
+  },
+  {
+   "bracket": "36\u00b0 to 37\u00b0",
+   "city": "Minneapolis",
+   "cost": 0.9814,
+   "day": "2026-12-04",
+   "depth_bid": 25.0,
+   "event": "KXLOWTMIN-26DEC04",
+   "favourite": "KXLOWTMIN-26DEC04-B40.5",
+   "favourite_bracket": "40\u00b0 to 41\u00b0",
+   "favourite_mid": 0.43,
+   "fee": 0.0014,
+   "id": "l1|control|KXLOWTMIN-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.98,
+   "quotes": [
+    [
+     "T36",
+     0.0,
+     0.01
+    ],
+    [
+     "B36.5",
+     0.02,
+     0.04
+    ],
+    [
+     "B38.5",
+     0.22,
+     0.37
+    ],
+    [
+     "B40.5",
+     0.36,
+     0.5
+    ],
+    [
+     "B42.5",
+     0.19,
+     0.27
+    ],
+    [
+     "T43",
+     0.01,
+     0.02
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "control",
+   "series": "KXLOWTMIN",
+   "station": "MSP",
+   "status": "open",
+   "ticker": "KXLOWTMIN-26DEC04-B36.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.04,
+   "yes_bid": 0.02
+  },
+  {
+   "bracket": "66\u00b0 to 67\u00b0",
+   "city": "New Orleans",
+   "cost": 0.8874,
+   "day": "2026-12-04",
+   "depth_bid": 5.0,
+   "event": "KXLOWTNOLA-26DEC04",
+   "favourite": "KXLOWTNOLA-26DEC04-T69",
+   "favourite_bracket": "70\u00b0 or above",
+   "favourite_mid": 0.435,
+   "fee": 0.0074,
+   "id": "l1|control|KXLOWTNOLA-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.88,
+   "quotes": [
+    [
+     "T62",
+     0.01,
+     0.02
+    ],
+    [
+     "B62.5",
+     0.01,
+     0.06
+    ],
+    [
+     "B64.5",
+     0.03,
+     0.08
+    ],
+    [
+     "B66.5",
+     0.12,
+     0.19
+    ],
+    [
+     "B68.5",
+     0.27,
+     0.4
+    ],
+    [
+     "T69",
+     0.26,
+     0.61
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "control",
+   "series": "KXLOWTNOLA",
+   "station": "MSY",
+   "status": "open",
+   "ticker": "KXLOWTNOLA-26DEC04-B66.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.19,
+   "yes_bid": 0.12
+  },
+  {
+   "bracket": "43\u00b0 to 44\u00b0",
+   "city": "New York",
+   "cost": 0.9907,
+   "day": "2026-12-04",
+   "depth_bid": 140.0,
+   "event": "KXLOWTNYC-26DEC04",
+   "favourite": "KXLOWTNYC-26DEC04-T46",
+   "favourite_bracket": "47\u00b0 or above",
+   "favourite_mid": 0.91,
+   "fee": 0.0007,
+   "id": "l1|control|KXLOWTNYC-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.99,
+   "quotes": [
+    [
+     "T39",
+     0.0,
+     0.01
+    ],
+    [
+     "B39.5",
+     0.0,
+     0.01
+    ],
+    [
+     "B41.5",
+     0.0,
+     0.01
+    ],
+    [
+     "B43.5",
+     0.01,
+     0.02
+    ],
+    [
+     "B45.5",
+     0.07,
+     0.09
+    ],
+    [
+     "T46",
+     0.89,
+     0.93
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "control",
+   "series": "KXLOWTNYC",
+   "station": "NYC",
+   "status": "open",
+   "ticker": "KXLOWTNYC-26DEC04-B43.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.02,
+   "yes_bid": 0.01
+  },
+  {
+   "bracket": "39\u00b0 to 40\u00b0",
+   "city": "Oklahoma City",
+   "cost": 0.9721,
+   "day": "2026-12-04",
+   "depth_bid": 25.0,
+   "event": "KXLOWTOKC-26DEC04",
+   "favourite": "KXLOWTOKC-26DEC04-B43.5",
+   "favourite_bracket": "43\u00b0 to 44\u00b0",
+   "favourite_mid": 0.37,
+   "fee": 0.0021,
+   "id": "l1|control|KXLOWTOKC-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.97,
+   "quotes": [
+    [
+     "T39",
+     0.01,
+     0.02
+    ],
+    [
+     "B39.5",
+     0.03,
+     0.09
+    ],
+    [
+     "B41.5",
+     0.32,
+     0.36
+    ],
+    [
+     "B43.5",
+     0.33,
+     0.41
+    ],
+    [
+     "B45.5",
+     0.17,
+     0.19
+    ],
+    [
+     "T46",
+     0.01,
+     0.02
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "control",
+   "series": "KXLOWTOKC",
+   "station": "OKC",
+   "status": "open",
+   "ticker": "KXLOWTOKC-26DEC04-B39.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.09,
+   "yes_bid": 0.03
+  },
+  {
+   "bracket": "37\u00b0 to 38\u00b0",
+   "city": "Philadelphia",
+   "cost": 0.9814,
+   "day": "2026-12-04",
+   "depth_bid": 9.0,
+   "event": "KXLOWTPHIL-26DEC04",
+   "favourite": "KXLOWTPHIL-26DEC04-B41.5",
+   "favourite_bracket": "41\u00b0 to 42\u00b0",
+   "favourite_mid": 0.465,
+   "fee": 0.0014,
+   "id": "l1|control|KXLOWTPHIL-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.98,
+   "quotes": [
+    [
+     "T35",
+     0.0,
+     0.01
+    ],
+    [
+     "B35.5",
+     0.01,
+     0.02
+    ],
+    [
+     "B37.5",
+     0.02,
+     0.03
+    ],
+    [
+     "B39.5",
+     0.25,
+     0.43
+    ],
+    [
+     "B41.5",
+     0.42,
+     0.51
+    ],
+    [
+     "T42",
+     0.13,
+     0.15
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "control",
+   "series": "KXLOWTPHIL",
+   "station": "PHL",
+   "status": "open",
+   "ticker": "KXLOWTPHIL-26DEC04-B37.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.03,
+   "yes_bid": 0.02
+  },
+  {
+   "bracket": "50\u00b0 to 51\u00b0",
+   "city": "Phoenix",
+   "cost": 0.9907,
+   "day": "2026-12-04",
+   "depth_bid": 166.0,
+   "event": "KXLOWTPHX-26DEC04",
+   "favourite": "KXLOWTPHX-26DEC04-T53",
+   "favourite_bracket": "54\u00b0 or above",
+   "favourite_mid": 0.97,
+   "fee": 0.0007,
+   "id": "l1|control|KXLOWTPHX-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.99,
+   "quotes": [
+    [
+     "T46",
+     0.0,
+     0.02
+    ],
+    [
+     "B46.5",
+     0.0,
+     0.02
+    ],
+    [
+     "B48.5",
+     0.01,
+     0.02
+    ],
+    [
+     "B50.5",
+     0.01,
+     0.02
+    ],
+    [
+     "B52.5",
+     0.02,
+     0.05
+    ],
+    [
+     "T53",
+     0.96,
+     0.98
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "control",
+   "series": "KXLOWTPHX",
+   "station": "PHX",
+   "status": "open",
+   "ticker": "KXLOWTPHX-26DEC04-B50.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.02,
+   "yes_bid": 0.01
+  },
+  {
+   "bracket": "52\u00b0 to 53\u00b0",
+   "city": "San Diego",
+   "cost": 0.8495,
+   "day": "2026-12-04",
+   "depth_bid": 5.0,
+   "event": "KXLOWTSAN-26DEC04",
+   "favourite": "KXLOWTSAN-26DEC04-T55",
+   "favourite_bracket": "56\u00b0 or above",
+   "favourite_mid": 0.405,
+   "fee": 0.0095,
+   "id": "l1|control|KXLOWTSAN-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.84,
+   "quotes": [
+    [
+     "T48",
+     0.01,
+     0.02
+    ],
+    [
+     "B48.5",
+     0.01,
+     0.02
+    ],
+    [
+     "B50.5",
+     0.04,
+     0.12
+    ],
+    [
+     "B52.5",
+     0.16,
+     0.27
+    ],
+    [
+     "B54.5",
+     0.23,
+     0.37
+    ],
+    [
+     "T55",
+     0.2,
+     0.61
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "control",
+   "series": "KXLOWTSAN",
+   "station": "SAN",
+   "status": "open",
+   "ticker": "KXLOWTSAN-26DEC04-B52.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.27,
+   "yes_bid": 0.16
+  },
+  {
+   "bracket": "51\u00b0 to 52\u00b0",
+   "city": "San Antonio",
+   "cost": 0.9721,
+   "day": "2026-12-04",
+   "depth_bid": 25.0,
+   "event": "KXLOWTSATX-26DEC04",
+   "favourite": "KXLOWTSATX-26DEC04-B55.5",
+   "favourite_bracket": "55\u00b0 to 56\u00b0",
+   "favourite_mid": 0.37,
+   "fee": 0.0021,
+   "id": "l1|control|KXLOWTSATX-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.97,
+   "quotes": [
+    [
+     "T51",
+     0.0,
+     0.02
+    ],
+    [
+     "B51.5",
+     0.03,
+     0.1
+    ],
+    [
+     "B53.5",
+     0.24,
+     0.28
+    ],
+    [
+     "B55.5",
+     0.29,
+     0.45
+    ],
+    [
+     "B57.5",
+     0.17,
+     0.27
+    ],
+    [
+     "T58",
+     0.02,
+     0.08
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "control",
+   "series": "KXLOWTSATX",
+   "station": "SAT",
+   "status": "open",
+   "ticker": "KXLOWTSATX-26DEC04-B51.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.1,
+   "yes_bid": 0.03
+  },
+  {
+   "bracket": "38\u00b0 to 39\u00b0",
+   "city": "Seattle",
+   "cost": 0.9907,
+   "day": "2026-12-04",
+   "depth_bid": 196.0,
+   "event": "KXLOWTSEA-26DEC04",
+   "favourite": "KXLOWTSEA-26DEC04-B42.5",
+   "favourite_bracket": "42\u00b0 to 43\u00b0",
+   "favourite_mid": 0.465,
+   "fee": 0.0007,
+   "id": "l1|control|KXLOWTSEA-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.99,
+   "quotes": [
+    [
+     "T36",
+     0.0,
+     0.01
+    ],
+    [
+     "B36.5",
+     0.01,
+     0.02
+    ],
+    [
+     "B38.5",
+     0.01,
+     0.03
+    ],
+    [
+     "B40.5",
+     0.16,
+     0.18
+    ],
+    [
+     "B42.5",
+     0.39,
+     0.54
+    ],
+    [
+     "T43",
+     0.33,
+     0.36
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "control",
+   "series": "KXLOWTSEA",
+   "station": "SEA",
+   "status": "open",
+   "ticker": "KXLOWTSEA-26DEC04-B38.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.03,
+   "yes_bid": 0.01
+  },
+  {
+   "bracket": "45\u00b0 to 46\u00b0",
+   "city": "San Francisco",
+   "cost": 0.9158,
+   "day": "2026-12-04",
+   "depth_bid": 7.0,
+   "event": "KXLOWTSFO-26DEC04",
+   "favourite": "KXLOWTSFO-26DEC04-B49.5",
+   "favourite_bracket": "49\u00b0 to 50\u00b0",
+   "favourite_mid": 0.41,
+   "fee": 0.0058,
+   "id": "l1|control|KXLOWTSFO-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.91,
+   "quotes": [
+    [
+     "T45",
+     0.01,
+     0.02
+    ],
+    [
+     "B45.5",
+     0.09,
+     0.14
+    ],
+    [
+     "B47.5",
+     0.37,
+     0.44
+    ],
+    [
+     "B49.5",
+     0.37,
+     0.45
+    ],
+    [
+     "B51.5",
+     0.02,
+     0.05
+    ],
+    [
+     "T52",
+     0.0,
+     0.02
+    ]
+   ],
+   "rel": -2,
+   "roi": null,
+   "role": "control",
+   "series": "KXLOWTSFO",
+   "station": "SFO",
+   "status": "open",
+   "ticker": "KXLOWTSFO-26DEC04-B45.5",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.14,
+   "yes_bid": 0.09
+  },
+  {
+   "bracket": "57\u00b0 or above",
+   "city": "Austin",
+   "cost": 0.9346,
+   "day": "2026-12-04",
+   "depth_bid": 25.0,
+   "event": "KXLOWTAUS-26DEC04",
+   "favourite": "KXLOWTAUS-26DEC04-B53.5",
+   "favourite_bracket": "53\u00b0 to 54\u00b0",
+   "favourite_mid": 0.315,
+   "fee": 0.0046,
+   "id": "l1|main|KXLOWTAUS-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.93,
+   "quotes": [
+    [
+     "T49",
+     0.0,
+     0.02
+    ],
+    [
+     "B49.5",
+     0.05,
+     0.08
+    ],
+    [
+     "B51.5",
+     0.27,
+     0.28
+    ],
+    [
+     "B53.5",
+     0.24,
+     0.39
+    ],
+    [
+     "B55.5",
+     0.13,
+     0.27
+    ],
+    [
+     "T56",
+     0.07,
+     0.08
+    ]
+   ],
+   "rel": 2,
+   "roi": null,
+   "role": "main",
+   "series": "KXLOWTAUS",
+   "station": "AUS",
+   "status": "open",
+   "ticker": "KXLOWTAUS-26DEC04-T56",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.08,
+   "yes_bid": 0.07
+  },
+  {
+   "bracket": "48\u00b0 or above",
+   "city": "Boston",
+   "cost": 0.9907,
+   "day": "2026-12-04",
+   "depth_bid": 35.0,
+   "event": "KXLOWTBOS-26DEC04",
+   "favourite": "KXLOWTBOS-26DEC04-B44.5",
+   "favourite_bracket": "44\u00b0 to 45\u00b0",
+   "favourite_mid": 0.49,
+   "fee": 0.0007,
+   "id": "l1|main|KXLOWTBOS-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.99,
+   "quotes": [
+    [
+     "T40",
+     0.01,
+     0.02
+    ],
+    [
+     "B40.5",
+     0.02,
+     0.03
+    ],
+    [
+     "B42.5",
+     0.21,
+     0.31
+    ],
+    [
+     "B44.5",
+     0.45,
+     0.53
+    ],
+    [
+     "B46.5",
+     0.18,
+     0.22
+    ],
+    [
+     "T47",
+     0.01,
+     0.02
+    ]
+   ],
+   "rel": 2,
+   "roi": null,
+   "role": "main",
+   "series": "KXLOWTBOS",
+   "station": "BOS",
+   "status": "open",
+   "ticker": "KXLOWTBOS-26DEC04-T47",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.02,
+   "yes_bid": 0.01
+  },
+  {
+   "bracket": "52\u00b0 or above",
+   "city": "Chicago",
+   "cost": 0.9907,
+   "day": "2026-12-04",
+   "depth_bid": 76.0,
+   "event": "KXLOWTCHI-26DEC04",
+   "favourite": "KXLOWTCHI-26DEC04-B48.5",
+   "favourite_bracket": "48\u00b0 to 49\u00b0",
+   "favourite_mid": 0.53,
+   "fee": 0.0007,
+   "id": "l1|main|KXLOWTCHI-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.99,
+   "quotes": [
+    [
+     "T44",
+     0.0,
+     0.01
+    ],
+    [
+     "B44.5",
+     0.02,
+     0.03
+    ],
+    [
+     "B46.5",
+     0.05,
+     0.1
+    ],
+    [
+     "B48.5",
+     0.49,
+     0.57
+    ],
+    [
+     "B50.5",
+     0.33,
+     0.43
+    ],
+    [
+     "T51",
+     0.01,
+     0.02
+    ]
+   ],
+   "rel": 2,
+   "roi": null,
+   "role": "main",
+   "series": "KXLOWTCHI",
+   "station": "MDW",
+   "status": "open",
+   "ticker": "KXLOWTCHI-26DEC04-T51",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.02,
+   "yes_bid": 0.01
+  },
+  {
+   "bracket": "55\u00b0 or above",
+   "city": "Dallas",
+   "cost": 0.9534,
+   "day": "2026-12-04",
+   "depth_bid": 21.0,
+   "event": "KXLOWTDAL-26DEC04",
+   "favourite": "KXLOWTDAL-26DEC04-B51.5",
+   "favourite_bracket": "51\u00b0 to 52\u00b0",
+   "favourite_mid": 0.405,
+   "fee": 0.0034,
+   "id": "l1|main|KXLOWTDAL-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.95,
+   "quotes": [
+    [
+     "T47",
+     0.0,
+     0.01
+    ],
+    [
+     "B47.5",
+     0.01,
+     0.02
+    ],
+    [
+     "B49.5",
+     0.07,
+     0.11
+    ],
+    [
+     "B51.5",
+     0.4,
+     0.41
+    ],
+    [
+     "B53.5",
+     0.3,
+     0.35
+    ],
+    [
+     "T54",
+     0.05,
+     0.08
+    ]
+   ],
+   "rel": 2,
+   "roi": null,
+   "role": "main",
+   "series": "KXLOWTDAL",
+   "station": "DFW",
+   "status": "open",
+   "ticker": "KXLOWTDAL-26DEC04-T54",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.08,
+   "yes_bid": 0.05
+  },
+  {
+   "bracket": "44\u00b0 or above",
+   "city": "Minneapolis",
+   "cost": 0.9907,
+   "day": "2026-12-04",
+   "depth_bid": 154.0,
+   "event": "KXLOWTMIN-26DEC04",
+   "favourite": "KXLOWTMIN-26DEC04-B40.5",
+   "favourite_bracket": "40\u00b0 to 41\u00b0",
+   "favourite_mid": 0.43,
+   "fee": 0.0007,
+   "id": "l1|main|KXLOWTMIN-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.99,
+   "quotes": [
+    [
+     "T36",
+     0.0,
+     0.01
+    ],
+    [
+     "B36.5",
+     0.02,
+     0.04
+    ],
+    [
+     "B38.5",
+     0.22,
+     0.37
+    ],
+    [
+     "B40.5",
+     0.36,
+     0.5
+    ],
+    [
+     "B42.5",
+     0.19,
+     0.27
+    ],
+    [
+     "T43",
+     0.01,
+     0.02
+    ]
+   ],
+   "rel": 2,
+   "roi": null,
+   "role": "main",
+   "series": "KXLOWTMIN",
+   "station": "MSP",
+   "status": "open",
+   "ticker": "KXLOWTMIN-26DEC04-T43",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.02,
+   "yes_bid": 0.01
+  },
+  {
+   "bracket": "47\u00b0 or above",
+   "city": "Oklahoma City",
+   "cost": 0.9907,
+   "day": "2026-12-04",
+   "depth_bid": 38.0,
+   "event": "KXLOWTOKC-26DEC04",
+   "favourite": "KXLOWTOKC-26DEC04-B43.5",
+   "favourite_bracket": "43\u00b0 to 44\u00b0",
+   "favourite_mid": 0.37,
+   "fee": 0.0007,
+   "id": "l1|main|KXLOWTOKC-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.99,
+   "quotes": [
+    [
+     "T39",
+     0.01,
+     0.02
+    ],
+    [
+     "B39.5",
+     0.03,
+     0.09
+    ],
+    [
+     "B41.5",
+     0.32,
+     0.36
+    ],
+    [
+     "B43.5",
+     0.33,
+     0.41
+    ],
+    [
+     "B45.5",
+     0.17,
+     0.19
+    ],
+    [
+     "T46",
+     0.01,
+     0.02
+    ]
+   ],
+   "rel": 2,
+   "roi": null,
+   "role": "main",
+   "series": "KXLOWTOKC",
+   "station": "OKC",
+   "status": "open",
+   "ticker": "KXLOWTOKC-26DEC04-T46",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.02,
+   "yes_bid": 0.01
+  },
+  {
+   "bracket": "59\u00b0 or above",
+   "city": "San Antonio",
+   "cost": 0.9814,
+   "day": "2026-12-04",
+   "depth_bid": 0.5,
+   "event": "KXLOWTSATX-26DEC04",
+   "favourite": "KXLOWTSATX-26DEC04-B55.5",
+   "favourite_bracket": "55\u00b0 to 56\u00b0",
+   "favourite_mid": 0.37,
+   "fee": 0.0014,
+   "id": "l1|main|KXLOWTSATX-26DEC04",
+   "lag_min": 0.6,
+   "lane": "l1",
+   "logged": "2026-12-04T03:00:33.970584+00:00",
+   "price": 0.98,
+   "quotes": [
+    [
+     "T51",
+     0.0,
+     0.02
+    ],
+    [
+     "B51.5",
+     0.03,
+     0.1
+    ],
+    [
+     "B53.5",
+     0.24,
+     0.28
+    ],
+    [
+     "B55.5",
+     0.29,
+     0.45
+    ],
+    [
+     "B57.5",
+     0.17,
+     0.27
+    ],
+    [
+     "T58",
+     0.02,
+     0.08
+    ]
+   ],
+   "rel": 2,
+   "roi": null,
+   "role": "main",
+   "series": "KXLOWTSATX",
+   "station": "SAT",
+   "status": "open",
+   "ticker": "KXLOWTSATX-26DEC04-T58",
+   "version": "climate-v1",
+   "won": null,
+   "yes_ask": 0.08,
+   "yes_bid": 0.02
   }
  ],
  "since": "2026-11-15",
@@ -72038,6 +75774,7 @@
   "c1v2|KXHIGHAUS-26NOV23": "no bracket two away, or its YES bid is 0",
   "c1v2|KXHIGHAUS-26NOV27": "no bracket two away, or its YES bid is 0",
   "c1v2|KXHIGHAUS-26NOV30": "no bracket two away, or its YES bid is 0",
+  "c1v2|KXHIGHCHI-26DEC04": "no bracket two away, or its YES bid is 0",
   "c1v2|KXHIGHCHI-26NOV22": "no bracket two away, or its YES bid is 0",
   "c1v2|KXHIGHCHI-26NOV24": "no bracket two away, or its YES bid is 0",
   "c1v2|KXHIGHCHI-26NOV25": "no bracket two away, or its YES bid is 0",
@@ -72046,10 +75783,12 @@
   "c1v2|KXHIGHDEN-26NOV23": "no bracket two away, or its YES bid is 0",
   "c1v2|KXHIGHDEN-26NOV25": "no bracket two away, or its YES bid is 0",
   "c1v2|KXHIGHLAX-26DEC02": "no bracket two away, or its YES bid is 0",
+  "c1v2|KXHIGHLAX-26DEC04": "no bracket two away, or its YES bid is 0",
   "c1v2|KXHIGHLAX-26NOV17": "no bracket two away, or its YES bid is 0",
   "c1v2|KXHIGHLAX-26NOV22": "no bracket two away, or its YES bid is 0",
   "c1v2|KXHIGHLAX-26NOV28": "no bracket two away, or its YES bid is 0",
   "c1v2|KXHIGHMIA-26DEC02": "no bracket two away, or its YES bid is 0",
+  "c1v2|KXHIGHMIA-26DEC04": "no bracket two away, or its YES bid is 0",
   "c1v2|KXHIGHMIA-26NOV15": "no bracket two away, or its YES bid is 0",
   "c1v2|KXHIGHMIA-26NOV16": "no bracket two away, or its YES bid is 0",
   "c1v2|KXHIGHMIA-26NOV17": "no bracket two away, or its YES bid is 0",
@@ -72073,6 +75812,7 @@
   "c1v2|KXHIGHPHIL-26NOV26": "no bracket two away, or its YES bid is 0",
   "c1v2|KXHIGHPHIL-26NOV27": "no bracket two away, or its YES bid is 0",
   "c1v2|KXHIGHPHIL-26NOV30": "no bracket two away, or its YES bid is 0",
+  "c1v2|KXHIGHTATL-26DEC04": "no bracket two away, or its YES bid is 0",
   "c1v2|KXHIGHTATL-26NOV21": "no bracket two away, or its YES bid is 0",
   "c1v2|KXHIGHTATL-26NOV22": "no bracket two away, or its YES bid is 0",
   "c1v2|KXHIGHTATL-26NOV23": "no bracket two away, or its YES bid is 0",
@@ -72109,6 +75849,7 @@
   "c1v2|KXHIGHTLV-26NOV28": "no bracket two away, or its YES bid is 0",
   "c1v2|KXHIGHTLV-26NOV29": "no bracket two away, or its YES bid is 0",
   "c1v2|KXHIGHTMIN-26DEC03": "no bracket two away, or its YES bid is 0",
+  "c1v2|KXHIGHTMIN-26DEC04": "no bracket two away, or its YES bid is 0",
   "c1v2|KXHIGHTMIN-26NOV22": "no bracket two away, or its YES bid is 0",
   "c1v2|KXHIGHTMIN-26NOV24": "no bracket two away, or its YES bid is 0",
   "c1v2|KXHIGHTMIN-26NOV26": "no bracket two away, or its YES bid is 0",
@@ -72156,6 +75897,7 @@
   "c1v2|KXHIGHTSFO-26NOV28": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTATL-26DEC02": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTATL-26DEC03": "no bracket two away, or its YES bid is 0",
+  "l1|KXLOWTATL-26DEC04": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTATL-26NOV15": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTATL-26NOV16": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTATL-26NOV17": "no bracket two away, or its YES bid is 0",
@@ -72200,6 +75942,7 @@
   "l1|KXLOWTDAL-26NOV27": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTDC-26DEC01": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTDC-26DEC03": "no bracket two away, or its YES bid is 0",
+  "l1|KXLOWTDC-26DEC04": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTDC-26NOV15": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTDC-26NOV16": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTDC-26NOV20": "no bracket two away, or its YES bid is 0",
@@ -72215,11 +75958,13 @@
   "l1|KXLOWTDEN-26DEC01": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTDEN-26DEC02": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTDEN-26DEC03": "no bracket two away, or its YES bid is 0",
+  "l1|KXLOWTDEN-26DEC04": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTDEN-26NOV15": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTDEN-26NOV16": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTDEN-26NOV27": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTDEN-26NOV30": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTHOU-26DEC02": "no bracket two away, or its YES bid is 0",
+  "l1|KXLOWTHOU-26DEC04": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTHOU-26NOV17": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTHOU-26NOV18": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTHOU-26NOV19": "no bracket two away, or its YES bid is 0",
@@ -72229,6 +75974,7 @@
   "l1|KXLOWTHOU-26NOV28": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTLAX-26DEC02": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTLAX-26DEC03": "no bracket two away, or its YES bid is 0",
+  "l1|KXLOWTLAX-26DEC04": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTLAX-26NOV15": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTLAX-26NOV16": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTLAX-26NOV17": "no bracket two away, or its YES bid is 0",
@@ -72241,6 +75987,7 @@
   "l1|KXLOWTLAX-26NOV28": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTLV-26DEC01": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTLV-26DEC03": "no bracket two away, or its YES bid is 0",
+  "l1|KXLOWTLV-26DEC04": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTLV-26NOV15": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTLV-26NOV16": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTLV-26NOV18": "no bracket two away, or its YES bid is 0",
@@ -72255,6 +76002,7 @@
   "l1|KXLOWTMIA-26DEC01": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTMIA-26DEC02": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTMIA-26DEC03": "no bracket two away, or its YES bid is 0",
+  "l1|KXLOWTMIA-26DEC04": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTMIA-26NOV15": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTMIA-26NOV20": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTMIA-26NOV21": "no bracket two away, or its YES bid is 0",
@@ -72280,6 +76028,7 @@
   "l1|KXLOWTMIN-26NOV29": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTMIN-26NOV30": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTNOLA-26DEC03": "no bracket two away, or its YES bid is 0",
+  "l1|KXLOWTNOLA-26DEC04": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTNOLA-26NOV15": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTNOLA-26NOV17": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTNOLA-26NOV18": "no bracket two away, or its YES bid is 0",
@@ -72290,6 +76039,7 @@
   "l1|KXLOWTNOLA-26NOV27": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTNYC-26DEC01": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTNYC-26DEC03": "no bracket two away, or its YES bid is 0",
+  "l1|KXLOWTNYC-26DEC04": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTNYC-26NOV15": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTNYC-26NOV16": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTNYC-26NOV17": "no bracket two away, or its YES bid is 0",
@@ -72308,6 +76058,7 @@
   "l1|KXLOWTPHIL-26DEC01": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTPHIL-26DEC02": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTPHIL-26DEC03": "no bracket two away, or its YES bid is 0",
+  "l1|KXLOWTPHIL-26DEC04": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTPHIL-26NOV15": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTPHIL-26NOV16": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTPHIL-26NOV17": "no bracket two away, or its YES bid is 0",
@@ -72323,6 +76074,7 @@
   "l1|KXLOWTPHIL-26NOV30": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTPHX-26DEC01": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTPHX-26DEC03": "no bracket two away, or its YES bid is 0",
+  "l1|KXLOWTPHX-26DEC04": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTPHX-26NOV15": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTPHX-26NOV16": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTPHX-26NOV18": "no bracket two away, or its YES bid is 0",
@@ -72340,6 +76092,7 @@
   "l1|KXLOWTPHX-26NOV30": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTSAN-26DEC02": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTSAN-26DEC03": "no bracket two away, or its YES bid is 0",
+  "l1|KXLOWTSAN-26DEC04": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTSAN-26NOV15": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTSAN-26NOV16": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTSAN-26NOV19": "no bracket two away, or its YES bid is 0",
@@ -72352,6 +76105,7 @@
   "l1|KXLOWTSEA-26DEC01": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTSEA-26DEC02": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTSEA-26DEC03": "no bracket two away, or its YES bid is 0",
+  "l1|KXLOWTSEA-26DEC04": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTSEA-26NOV18": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTSEA-26NOV19": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTSEA-26NOV20": "no bracket two away, or its YES bid is 0",
@@ -72365,6 +76119,7 @@
   "l1|KXLOWTSFO-26DEC01": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTSFO-26DEC02": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTSFO-26DEC03": "no bracket two away, or its YES bid is 0",
+  "l1|KXLOWTSFO-26DEC04": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTSFO-26NOV21": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTSFO-26NOV25": "no bracket two away, or its YES bid is 0",
   "l1|KXLOWTSFO-26NOV30": "no bracket two away, or its YES bid is 0"
