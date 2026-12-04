@@ -2083,6 +2083,10 @@
    "at": "2026-11-28T15:18:39.764814+00:00",
    "pool": "entered"
   },
+  "[\"sandbox\", \"mls_fade_home\", [\"mls_fade_home:KXMLSGAME-26DEC06CLTCIN-CLT\", \"b\"]]": {
+   "at": "2026-12-04T03:12:10.514030+00:00",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"mls_fade_home\", [\"mls_fade_home:KXMLSGAME-26NOV07HOUSTL-HOU\", \"b\"]]": {
    "at": "2026-11-07T23:11:18.227740+00:00",
    "mirror": "entered",
@@ -9106,7 +9110,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-04T03:04:42.830116+00:00",
+ "last_run": "2026-12-04T03:12:10.514030+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -27050,6 +27054,29 @@
    "sport": "Crypto",
    "src": "sandbox",
    "status": "lost"
+  },
+  {
+   "contract": "KXMLSGAME-26DEC06CLTCIN-CLT",
+   "entered_at": "2026-12-04T03:12:10.514030+00:00",
+   "entities": [
+    "FC Cincinnati"
+   ],
+   "id": "superpack:[\"sandbox\", \"mls_fade_home\", [\"mls_fade_home:KXMLSGAME-26DEC06CLTCIN-CLT\", \"b\"]]",
+   "lane": "mls_fade_home",
+   "logged": "2026-12-04T03:11:45+00:00",
+   "matched": [
+    "FC Cincinnati"
+   ],
+   "pid": "[\"sandbox\", \"mls_fade_home\", [\"mls_fade_home:KXMLSGAME-26DEC06CLTCIN-CLT\", \"b\"]]",
+   "price": 0.56,
+   "profit": null,
+   "scope": "soccer_p05",
+   "settled": null,
+   "side": "b",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
   }
  ],
  "registered": "2026-11-05",
