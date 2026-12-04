@@ -6569,6 +6569,31 @@
    "result": "yes",
    "title": "Will over 1.5 goals be scored?",
    "version": "top5dip-v1"
+  },
+  {
+   "buys": {
+    "55": null,
+    "65": null
+   },
+   "event": "KXEPLTOTAL-26DEC03TOTFUL",
+   "id": "KXEPLTOTAL-26DEC03TOTFUL-2",
+   "kickoff": 1796328000,
+   "league": "EPL",
+   "logged": "2026-12-04T06:25:09.213440+00:00",
+   "matchday": "2026-12-03",
+   "p": 0.74,
+   "p_at": 1796324460,
+   "p_bid": 0.73,
+   "p_check": {
+    "how": "print",
+    "last_trade": 0.74,
+    "printed": 27733.59,
+    "status": "verified"
+   },
+   "prints": 1776,
+   "result": "yes",
+   "title": "Will over 1.5 goals be scored?",
+   "version": "top5dip-v1"
   }
  ],
  "error": null,
@@ -20623,11 +20648,11 @@
   ]
  },
  "lane": "top5_goalless_dip",
- "last_run": "2026-12-03T05:41:49.081675+00:00",
+ "last_run": "2026-12-04T06:25:09.213440+00:00",
  "observations": {
-  "at": "2026-12-03T05:41:49.081675+00:00",
+  "at": "2026-12-04T06:25:09.213440+00:00",
   "errors": [],
-  "new": 10,
+  "new": 1,
   "skipped": 0,
   "waiting": 0
  },
@@ -20668,57 +20693,6 @@
   "KXUCLTOTAL-26NOV24SLORBB": "pregame ask unverified: 3.92 contracts traded at or through the ask within 60 minutes (under 10)",
   "KXUCLTOTAL-26NOV25SBHBAR": "pregame ask 0.96 outside 10-95c"
  },
- "upcoming": [
-  {
-   "event": "KXEPLTOTAL-26DEC03TOTFUL",
-   "kickoff": 1796328000,
-   "title": "Tottenham vs Fulham: Total Goals"
-  },
-  {
-   "event": "KXBUNDESLIGATOTAL-26DEC04BMUPAD",
-   "kickoff": 1796412600,
-   "title": "Bayern Munich vs Paderborn: Total Goals"
-  },
-  {
-   "event": "KXSERIEATOTAL-26DEC04BFCROM",
-   "kickoff": 1796413500,
-   "title": "Bologna vs Roma: Total Goals"
-  },
-  {
-   "event": "KXLIGUE1TOTAL-26DEC04TFCPSG",
-   "kickoff": 1796413500,
-   "title": "Toulouse vs PSG: Total Goals"
-  },
-  {
-   "event": "KXLALIGATOTAL-26DEC04ALAESP",
-   "kickoff": 1796414400,
-   "title": "Alaves vs Espanyol: Total Goals"
-  },
-  {
-   "event": "KXEPLTOTAL-26DEC05CFCLFC",
-   "kickoff": 1796473800,
-   "title": "Chelsea vs Liverpool: Total Goals"
-  },
-  {
-   "event": "KXLALIGATOTAL-26DEC05SANDEP",
-   "kickoff": 1796475600,
-   "title": "Santander vs Deportivo De La Coruna: Total Goals"
-  },
-  {
-   "event": "KXSERIEATOTAL-26DEC05MONCOM",
-   "kickoff": 1796479200,
-   "title": "Monza vs Como: Total Goals"
-  },
-  {
-   "event": "KXBUNDESLIGATOTAL-26DEC05FCAKOE",
-   "kickoff": 1796481000,
-   "title": "Augsburg vs FC K\u00f6ln: Total Goals"
-  },
-  {
-   "event": "KXBUNDESLIGATOTAL-26DEC05LEVBMG",
-   "kickoff": 1796481000,
-   "title": "Leverkusen vs M\u00b4gladbach: Total Goals"
-  }
- ],
+ "upcoming": [],
  "version": "top5dip-v1"
 }
