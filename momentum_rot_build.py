@@ -121,14 +121,16 @@ def k5_card(state=None):
         rule = ('The 30-day rule on a smaller list: only S&amp;P 500 stocks that also trade as a stock perp on Kalshi, five holdings. '
                 'Exit when the 21-day return is 0 or below, then fill from the names up over every window, best 63-day return first. '
                 'This is the paper twin: ideal fills at the stock\'s next open, 10 bp a side. It never skips a name.')
+        live = ('<p class="sm"><b>Live in Production:</b> switched on Dec 4, first buys at the Mon Dec 7 open. Its live record is on the '
+                'Production page; this card stays the paper twin it is judged against.</p>')
         if not r:
             return (f'<div class="mom-card" id="{esc(K.LANE)}"><h3>{esc(K.NAME)} {L.sig("scheduled", "n")}</h3>'
                     f'<p class="sm mut">Rule id {esc(K.LANE)} · from the {esc(K.START_CHECK)} close · none yet</p>'
-                    f'<p class="sm">{rule}</p><p class="sm mut">{ref}</p></div>')
+                    f'<p class="sm">{rule}</p>{live}<p class="sm mut">{ref}</p></div>')
         v_ = r["verdict"]
         note = state.get("note")
         return (f'<div class="mom-card" id="{esc(K.LANE)}"><h3>{esc(K.NAME)} {L.sig(v_["text"], v_["tone"])}</h3>'
-                f'<p class="sm mut">Rule id {esc(K.LANE)} · paper twin · {esc(span(r))}</p><p class="sm">{rule}</p>'
+                f'<p class="sm mut">Rule id {esc(K.LANE)} · paper twin · {esc(span(r))}</p><p class="sm">{rule}</p>{live}'
                 f'{_stats_table(r)}<p class="sm mut">{ref}</p>{f"<p class=sm>{esc(note)}</p>" if note else ""}'
                 f'{_pending(r)}{_holdings(r)}{_trades(r)}</div>')
     except Exception:                                            # noqa: BLE001  the other rules' cards never depend on this one

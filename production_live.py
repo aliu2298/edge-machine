@@ -129,6 +129,7 @@ LIVE_FEEDS = {
     "top5_dip_decisions.json": ("top5_dip",), "top5_dip_live.json": ("top5_dip",),
     "nba_wm_decisions.json": ("nba_wm_yes", "nba_wm_nofade"),
     "sp_sweep_decisions.json": ("sp_sweep",),
+    "live_record.json": ("momentum_k5",),      # 2026-12-04: switched on; its trades come from the follower's own-state export (live_record_publish.py)
 }
 # The S&P 500 opening sweep (lane sp_sweep_10c), LIVE on Kalshi since 2026-11-18 from its own executor: its whitelisted public decision
 # rows (sp_sweep_publish.py -> data/sp_sweep_decisions.json) are its live record. One entered window = one trade.

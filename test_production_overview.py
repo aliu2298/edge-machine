@@ -63,7 +63,7 @@ check("its paper record adds the versions' Sandbox records", (n["paper"]["n"], n
 check("live since the first trade, last bet the latest", (n["since"][:10], n["last"][:10]), ("2026-11-03", "2026-11-09"))
 
 print("\ngroups and tiles")
-check("a lane with no settled bet waits (open only, and no rows at all); the NO fade (back in the Sandbox 2026-11-28, no pair here) is no longer a waiting lane", sorted(l["key"] for l in m["waiting"]), ["arg_dip", "sp_sweep", "waiting_pair|soccer_o25"])
+check("a lane with no settled bet waits (open only, and no rows at all); the NO fade (back in the Sandbox 2026-11-28, no pair here) is no longer a waiting lane", sorted(l["key"] for l in m["waiting"]), ["arg_dip", "momentum_k5", "sp_sweep", "waiting_pair|soccer_o25"])     # momentum_k5 switched on 2026-12-04, no trade yet
 check("running lanes are the ones with a settled live bet", sorted(l["key"] for l in m["running"]),
       ["crypto_a|crypto_fav", "mls_x|soccer_p05", "nba_wm_yes", "sr_a1|soccer_u35"])
 check("retired = the pulled lane + the retired own-state lane, with their final records",
@@ -147,9 +147,9 @@ open(_f, "w").write(_json.dumps({"lanes": _reg + [dict(name="no key")]}))
 check("the registry loads from a file; a row with no key is ignored", [r["key"] for r in PO.load_approved(_f)], ["a|x", "b|y"])
 check("a missing file is an empty registry", PO.load_approved(_os.path.join(_os.path.dirname(_f), "nope.json")), [])
 _real = PO.load_approved()
-check("the shipped registry carries the six approved lanes (Dec 3: two African qualifier rules and Club 82), each with the fields the row needs",
+check("the shipped registry carries the five approved lanes (Dec 3: two African qualifier rules and Club 82; Dec 4: Momentum Kalshi 5 went live and left it), each with the fields the row needs",
       ([r["key"] for r in _real], all(r.get("venue") and r.get("waiting_on") for r in _real)),
-      (["qlines_2H_over_blind|nba_2h", "momentum_k5", "safe_stakes_multis", "afq_u35_80|soccer_u35_intl", "afq_dog_score|soccer_team1_intl", "club82_v2_tt15_value|soccer_team_rung"], True))
+      (["qlines_2H_over_blind|nba_2h", "safe_stakes_multis", "afq_u35_80|soccer_u35_intl", "afq_dog_score|soccer_team1_intl", "club82_v2_tt15_value|soccer_team_rung"], True))
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)
