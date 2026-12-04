@@ -2447,9 +2447,11 @@
    "ask_check": {
     "book": null,
     "first_quotes": false,
+    "how": "print",
     "last_trade": 0.09,
+    "printed": 167.0,
     "source": "replayed",
-    "status": "checking"
+    "status": "verified"
    },
    "bid": 0.05,
    "entry_at": "2026-12-04T18:01:00+00:00",
@@ -2490,6 +2492,7 @@
   "KXBOXING-26DEC04CHELLIHART": "2026-12-04T17:01:03.685809+00:00",
   "KXBOXING-26DEC04ELEZAJPEJSAR": "2026-12-04T19:01:02.620570+00:00",
   "KXBOXING-26DEC04FLYNNLOPEZ": "2026-12-04T18:00:53.082933+00:00",
+  "KXBOXING-26DEC04HENNESWONYOU": "2026-12-04T19:17:26.658608+00:00",
   "KXBOXING-26DEC04KHANGRIFFI": "2026-12-04T19:01:02.620570+00:00",
   "KXBOXING-26DEC04MASSEYTABITI": "2026-12-04T17:01:03.685809+00:00",
   "KXBOXING-26DEC04MCINTYWAITAI": "2026-12-04T10:00:49.193743+00:00",
@@ -2497,6 +2500,7 @@
   "KXBOXING-26DEC04ROZICKNTAMBW": "2026-12-04T17:01:03.685809+00:00",
   "KXBOXING-26DEC04SIRENKMARTIN": "2026-12-04T17:01:03.685809+00:00",
   "KXBOXING-26DEC04TALLEYMENDY": "2026-12-04T14:00:45.291916+00:00",
+  "KXBOXING-26DEC04WHALEFAULKN": "2026-12-04T19:17:26.658608+00:00",
   "KXBOXING-26NOV06AOKUSOKHAHRA": "2026-11-06T08:00:17.982079+00:00",
   "KXBOXING-26NOV06FADELKUMAR": "2026-11-06T06:00:20.435378+00:00",
   "KXBOXING-26NOV06GALLENASOFAS": "2026-11-06T09:31:52.370870+00:00",
@@ -2619,16 +2623,16 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-04T19:01:02.620570+00:00",
+ "last_success": "2026-12-04T19:17:26.658608+00:00",
  "observations": {
-  "at": "2026-12-04T19:01:02.620570+00:00",
-  "entered": 2,
+  "at": "2026-12-04T19:17:26.658608+00:00",
+  "entered": 0,
   "events": 6,
-  "filled": 2,
+  "filled": 0,
   "no_start": 0,
   "skipped": 4,
   "unverified": 2,
-  "waiting": 62
+  "waiting": 60
  },
  "skips": {
   "KXBOXING-26DEC04ALIATKINS-ALI": {
@@ -2684,6 +2688,18 @@
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
    "start": "2026-12-04T18:20:00+00:00",
    "word": "Erick Omar Lopez"
+  },
+  "KXBOXING-26DEC04HENNESWONYOU-HENNES": {
+   "event": "KXBOXING-26DEC04HENNESWONYOU",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-04T20:00:00+00:00",
+   "word": "Francesca Hennessy"
+  },
+  "KXBOXING-26DEC04HENNESWONYOU-WONYOU": {
+   "event": "KXBOXING-26DEC04HENNESWONYOU",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-04T20:00:00+00:00",
+   "word": "Johanna Wonyou"
   },
   "KXBOXING-26DEC04KHANGRIFFI-GRIFFI": {
    "event": "KXBOXING-26DEC04KHANGRIFFI",
@@ -2750,6 +2766,18 @@
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
    "start": "2026-12-04T13:50:00+00:00",
    "word": "Jamar Talley"
+  },
+  "KXBOXING-26DEC04WHALEFAULKN-FAULKN": {
+   "event": "KXBOXING-26DEC04WHALEFAULKN",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-04T20:00:00+00:00",
+   "word": "Bobby Faulkner"
+  },
+  "KXBOXING-26DEC04WHALEFAULKN-WHALE": {
+   "event": "KXBOXING-26DEC04WHALEFAULKN",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-04T20:00:00+00:00",
+   "word": "Elliot Whale"
   },
   "KXBOXING-26NOV06AOKUSOKHAHRA-AOKUSO": {
    "event": "KXBOXING-26NOV06AOKUSOKHAHRA",
