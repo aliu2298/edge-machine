@@ -194,11 +194,9 @@ import nba_pace_build as NB
 import json
 if __import__("os").path.exists(NB.SRC):
     page = NB.build(json.load(open(NB.SRC)))
-    ids = re.findall(r'<section id="([^"]+)"', page[page.find("<main"):])
-    # 2026-11-05: the lanes are Rules rows; the tracker sits in the folded Research block, before Games.
-    check("on the NBA page: Rules, then the tracker in the Observation group (2026-11-28), then the games",
-          [i for i in ids if i in ("rules", "observation", "tracker", "games", "matchups")], ["rules", "observation", "tracker", "games", "matchups"])
-    check("with a nav link to Observation", 'href="#observation"' in page, True)
+    # 2026-12-04 (Olu, NBA review): the tracker and its comeback line are retired from the page; the Retired block names them.
+    check("retired from the NBA page: no tracker section, no Observation link; named in the Retired block with its data kept",
+          ('id="tracker"' in page, 'href="#observation"' in page, "Win margin tracker" in page and "data is kept" in page), (False, False, True))
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)

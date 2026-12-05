@@ -616,9 +616,12 @@ def _retired_items():
     return out             # the retired Spotter spike board is a row of the Retired table (2026-12-04), not a line here
 
 
-RETIRED_BOARDS = ('<p class="sm mut" id="retired-boards">Also retired 2026-12-04, observation only with no record: the <b>Ladder tracker</b> '
-                  '(every Kalshi team-total rung, every game) and the <b>Games</b> board (next 24h, results and the team reference). Both fed '
-                  'lanes retired on 2026-10-28 and the Safe Card; nothing running reads them. Their data is kept.</p>')
+RETIRED_BOARDS = ('<p class="sm mut" id="retired-boards">Also retired 2026-12-04, observation only with no record, so the page has no '
+                  'Observation section: the <b>Ladder tracker</b> (every Kalshi team-total rung, every game) and the <b>Games</b> board (next 24h, '
+                  'results and the team reference), whose lanes retired on 2026-10-28 with the Safe Card; and the <b>Win margin tracker</b> with its '
+                  '<b>comeback underdog spread line</b>: tracker contracts came out about −11% held, the comeback line was three blowout games out of '
+                  '33, and no price band or line worked either way. Nothing running reads any of them. Their data is kept.</p>')
+
 
 MOVED = []          # [retired rows html, their count] from nba_page.rules_section (2026-12-04)
 
@@ -682,13 +685,10 @@ def _build_page(blob=None, now=None):
 {head_html}
 {rules_html}
 {_retired_block()}
-{_club90_summary()}
-<section id="observation" class="sp-section"><details class="fold nba-observation" open><summary><h3>Observation</h3><span class="sm mut">· no buying or selling rule, no record · win margin tracker {_tracker_line()} · and the comeback underdog spread line</span></summary>
-<details class="section-disclosure" id="obs-tracker"><summary><b>Win margin tracker</b><span>{_tracker_line()} · and the comeback underdog spread line</span></summary>{_tracker_html()}</details>
-</details></section>
 <section id="method" class="sp-method"><details><summary><b>Method</b><small>how these lanes are read</small></summary><div>
 {_how_read()}
 </div></details></section>
+{_club90_reference()}
 <footer>Read-only static export · rebuilt by GitHub Actions · research, not betting advice.</footer>
 
 """
@@ -696,7 +696,7 @@ def _build_page(blob=None, now=None):
         "Edge Machine · NBA",
         "NBA win margin lanes on Kalshi, their records and the games they trade. Research, not betting advice.",
         "nba",
-        (("rules", "Rules"), ("retired", "Retired"), ("qlines", "Club 90"), ("observation", "Observation"), ("method", "Method")),
+        (("rules", "Rules"), ("retired", "Retired"), ("method", "Method"), ("qlines-teams", "Club 90 teams")),
         C.stamp(clock),
         body,
         script_src="./site.js",
@@ -717,57 +717,19 @@ def _how_read():
         return ""
 
 
-def _spotter_section():
-    """NBA Spotter (Sandbox), paper: the frozen player-prop model's two boards (nba_spotter_build.py). Never breaks the board."""
-    try:
-        import nba_spotter_build
-        return nba_spotter_build.section(now=datetime.datetime.now(datetime.timezone.utc))
-    except Exception as exc:                                    # noqa: BLE001
-        return f'<section id="spotter" class="sp-section"><p class="sm mut">NBA Spotter unavailable ({esc(type(exc).__name__)}).</p></section>'
 
 
-def _qlines_section():
-    """Club 90 (NBA quarter and half lines, Sandbox), paper: six collapsed sections of game-total lines (nba_qlines_build.py). Never breaks the board."""
+
+
+def _club90_reference():
+    """The Club 90 team reference fold under Method (nba_qlines_build.reference, 2026-12-04). Never breaks the board."""
     try:
         import nba_qlines_build
-        return nba_qlines_build.section()
+        return nba_qlines_build.reference()
     except Exception as exc:                                    # noqa: BLE001
-        return f'<section id="qlines" class="sp-section"><p class="sm mut">Club 90 unavailable ({esc(type(exc).__name__)}).</p></section>'
+        return f'<p class="sm mut" id="qlines-teams">Club 90 team reference unavailable ({esc(type(exc).__name__)}).</p>'
 
 
-def _club90_summary():
-    """Club 90's section x direction summary, kept as one collapsed fold under the index (the rows above carry every lane)."""
-    try:
-        import nba_qlines_build
-        return ('<details class="fold nba-qline-summary" id="qlines-summary"><summary><h3>Club 90 · section × direction summary</h3>'
-                f'<span class="sm mut">repeats the Club 90 rows above, by section and direction · {esc(", ".join(l for _, l in nba_qlines_build.KINDS))}, the bets, the team cushions</span></summary>'
-                + nba_qlines_build.section() + '</details>')
-    except Exception as exc:                                    # noqa: BLE001
-        return f'<p class="sm mut" id="qlines">Club 90 summary unavailable ({esc(type(exc).__name__)}).</p>'
-
-
-def _tracker_line():
-    try:
-        import nba_winmargin_build
-        return esc(nba_winmargin_build.summary_line())
-    except Exception:                                           # noqa: BLE001
-        return "observation only"
-
-
-def _spotter_line():
-    try:
-        import nba_spotter_build
-        return esc(nba_spotter_build.summary_line(__import__("nba_spotter").load()))
-    except Exception:                                           # noqa: BLE001
-        return "paper boards on Kalshi player props"
-
-
-def _tracker_html():
-    try:
-        import nba_winmargin_build
-        return nba_winmargin_build.section()
-    except Exception as exc:                                    # noqa: BLE001
-        return f'<p class="sm mut" id="tracker">Win margin tracker unavailable ({esc(type(exc).__name__)}).</p>'
 
 
 

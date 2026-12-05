@@ -67,7 +67,7 @@ for page, html in pages.items():
         L = next(x for x in chaos_lanes.LANES if x["id"] == lane)
         if L.get("retired"):
             if page == "nba":                    # 2026-12-04 (Olu: nothing hidden): the NBA Retired block is open, one row per lane
-                _r = html[html.find('<section id="retired"'):html.find('id="qlines-summary"')]
+                _r = html[html.find('<section id="retired"'):html.find('<section id="method"')]
                 check(f"{page}: {lane} (retired) is a row of the open Retired block", f'<tr data-lane="{lane}"' in _r, True)
             else:
                 check(f"{page}: {lane} (retired) is in the collapsed Retired block", folded(html, f'<li data-lane="{lane}"'), True)

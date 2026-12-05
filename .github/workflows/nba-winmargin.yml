@@ -1,8 +1,8 @@
 name: NBA win margin tracker
 on:
-  schedule:
-    # Hourly. Every settled game is read once, after the fact, from its candles and trades.
-    - cron: '47 * * * *'
+  # RETIRED 2026-12-04 (Olu, NBA review): the tracker and its comeback underdog spread line were observation only and showed no price band
+  # or line that works either way. The hourly cron is off and nothing is collected; data/nba_winmargin_tracker.json is kept as it is.
+  # Nothing running reads it (the NO first-hour 85% lane reads the NO fade ledger, and the Production feed reads Kalshi directly).
   workflow_dispatch:
 permissions:
   contents: write

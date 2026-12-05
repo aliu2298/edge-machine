@@ -441,6 +441,31 @@ def section(state=None, games_doc=None, now=None):
 </section>"""
 
 
+def reference(state=None, games_doc=None):
+    """The Club 90 team reference (2026-12-04, Olu: the section x direction summary repeated the Rules list and is gone): one fold under
+    Method, labelled reference. Per section, who qualifies tonight and the All teams table for each direction; then the qualifying rule
+    and the last read and settle. The records, bets, control bets and team cushions are in each rule's row."""
+    state = state if state is not None else Q.load()
+    games = (games_doc if games_doc is not None else Q.load_games())["games"]
+    last, settled = last_live_read(state), state.get("last_settle")
+    err = f" · {esc(state['error'])}" if state.get("error") else ""
+    body = ""
+    for sec in Q.SECTIONS:
+        q = qualifying_now(games, sec)
+        head = " · ".join(f"{d}: {', '.join(code(t) for t in q[d]) or 'none'}" for d in Q.DIRS)
+        tables = "".join(f'<details class="section-disclosure"><summary><b>All teams · {esc(sec)} {esc(d)} {Q.LINES[sec][d]}</b><span>every team, '
+                         f'{len(Q.team_rows(games, sec, d))} in all</span></summary>{teams_table(games, sec, d, True)}</details>' for d in Q.DIRS)
+        body += f'<h4 class="sm" id="qlines-teams-{esc(sec.lower())}">{esc(sec)}</h4><p class="sm">Qualifying now (games before tonight) · {esc(head)}</p>{tables}'
+    through = max((g["day"] for g in games), default=None) or "not yet"
+    rule = (f'<p class="sm">A team qualifies on a line when its season hit rate on games before tonight is {Q.THRESHOLD * 100:.0f}% or better over '
+            f'{Q.MIN_GAMES}+ games. Over: the YES ask. Under: the NO price. The ask is read 15 to 40 minutes before the tip (spread 5c or less), held to '
+            f'settlement. Each rule\'s record, bets, control bets and team cushions are in its row in the Rules list.</p>')
+    return (f'<section id="qlines-teams" class="sp-section"><details class="fold nba-qline-teams"><summary><h3>Club 90 · team reference</h3>'
+            f'<span class="sm mut">reference, not a record · All teams hit rates for 1Q to 2H, over and under · tracker through {esc(through)}</span></summary>'
+            f'{rule}{body}<p class="sm mut">Last live read {esc(fmt.when(last) if last else "none yet")} · Last settle '
+            f'{esc(fmt.when(settled) if settled else "none yet")}{err}. Registered {esc(Q.REGISTERED)}.</p></details></section>')
+
+
 def index_html(state=None):
     """The Sandbox page's index of the six sections: one row each, linking to its fold on the NBA page."""
     state = state if state is not None else Q.load()
@@ -451,10 +476,10 @@ def index_html(state=None):
                 continue
             a, b = Q.stats(_picks(state, Q.lane(sec, d))), Q.stats(_picks(state, Q.lane(sec, d, True)))
             body += (f'<tr data-lane="{esc(Q.lane(sec, d))}"><td><b>Club 90 · {esc(line_name(state, sec, d, "v1", pooled=True))}</b></td>'
-                     f'<td><a href="./nba.html#qlines-{esc(sec.lower())}">NBA</a></td><td class="num">{_won_lost(a)}</td>'
+                     f'<td><a href="./nba.html#rules">NBA</a></td><td class="num">{_won_lost(a)}</td>'
                      f'<td class="num">{_pct(a["ret"], True)}</td><td class="num">{_won_lost(b)} · {_pct(b["ret"], True)}</td>'
                      f'<td>{esc(Q.status_text(a["n"]))}</td></tr>')
     return ('<section id="qlines-index"><h2>Club 90 · quarter &amp; half lines</h2><p class="shell-kicker">Quarter and half game-total lines · teams at 90% or better over 10+ games · '
-            'each lane is on the NBA page beside its blind control · paper · not in Production</p>'
+            'each lane is a row of the NBA page\'s Rules list beside its blind control · paper · not in Production</p>'
             '<div class="tbl"><table class="shadow-index qline-index"><tr><th>Lane</th><th>Page</th><th class="num">Won-lost</th><th class="num">Return after fees</th>'
             '<th class="num">Blind control</th><th>Status</th></tr>' + body + '</table></div></section>')

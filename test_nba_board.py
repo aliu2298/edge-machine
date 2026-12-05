@@ -30,11 +30,9 @@ check("no Games, Next 24h, Results, Team reference or Ladder section, and no gam
       [i for i in ("games", "matchups", "graded", "teams", "ladder", "obs-games", "obs-ladder", "accuracy") if f'id="{i}"' in html]
       + [c for c in ("nba-games", "nba-detail", "nba-upcoming", "nba-results", "nba-teams") if c in html], [])
 check("the method no longer explains the board", "The board: 1Q, 1H and FT" in html, False)
-obs = html[html.find('<section id="observation"'):html.find('<section id="method"')]
-check("Observation is open and holds only the win margin tracker (with the comeback underdog spread line)",
-      ('class="fold nba-observation" open' in obs, re.findall(r'<details class="section-disclosure" id="([^"]+)"', obs), "comeback underdog spread line" in obs),
-      (True, ["obs-tracker"], True))
-ret = html[html.find('<section id="retired"'):html.find('id="qlines-summary"')]
+check("no Observation section and no sub-nav link to it (the win margin tracker retired too, 2026-12-04)",
+      ('id="observation"' in html, 'href="#observation"' in html, 'id="tracker"' in html), (False, False, False))
+ret = html[html.find('<section id="retired"'):html.find('<section id="method"')]
 check("the Retired block names both, dated, with their data kept",
       all(x in ret for x in ('id="retired-boards"', "Ladder tracker", "<b>Games</b>", "2026-12-04", "data is kept")), True)
 check("no dangling in-page link", [a for a in re.findall(r'href="#([a-z0-9-]+)"', html) if f'id="{a}"' not in html], [])
@@ -44,6 +42,8 @@ check("the pace file's tips still time the Club 90 reads", len(W.nba_qlines_wind
 wf = open(".github/workflows/nba-pace.yml").read()
 check("the pace job still writes nba_pace.json on its cron", ("cron:" in wf, "python3 nba_pace.py --run" in wf), (True, True))
 nv = open(".github/workflows/nba-value.yml").read()
+wm = open(".github/workflows/nba-winmargin.yml").read()
+check("the win margin tracker collects nothing: nba-winmargin.yml is manual only", ("cron:" in wm, "workflow_dispatch:" in wm), (False, True))
 check("the ladder tracker collects nothing: nba-value.yml is manual only", ("cron:" in nv, "push:" in nv, "workflow_dispatch:" in nv), (False, False, True))
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")

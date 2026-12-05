@@ -91,13 +91,10 @@ check("the stage decides: a win margin lane pulled back to the Sandbox is no lon
 page = NPB.build(json.load(open(NPB.SRC))) if __import__("os").path.exists(NPB.SRC) else ""
 if page:
     main = page[page.find("<main"):]
-    check("one index (2026-12-04, nothing hidden): Rules (the table, Spotter boards included), Retired open under it, the Club 90 summary fold, "
-          "Observation (tracker, ladder, games), Method; no stand-alone panels",
-          re.findall(r'<section id="(rules|qlines|observation|retired|method|spotter|research)"', main)[:5], ["rules", "retired", "qlines", "observation", "method"])
-    obs = main[main.find('<section id="observation"'):main.find('<section id="method"')]
-    check("Observation is open (2026-12-04), one line each inside", (obs.count('class="section-disclosure"') >= 3,
-          obs.split(">", 2)[1].startswith('<details class="fold nba-observation" open')), (True, True))
-    check("anchors links rely on stay: wm-yes, wm-no, qlines-1q, retired", all(f'id="{i}"' in page for i in ("wm-yes", "wm-no", "qlines-1q", "retired")), True)
+    check("one index (2026-12-04, nothing hidden): Rules (the table, Spotter boards included), Retired open under it, Method, "
+          "then the Club 90 team reference (no Observation section since 2026-12-04); no summary fold, no stand-alone panels",
+          re.findall(r'<section id="(rules|qlines|qlines-teams|observation|retired|method|spotter|research)"', main), ["rules", "retired", "method", "qlines-teams"])
+    check("anchors links rely on stay: wm-yes, wm-no, rules, retired, qlines-teams", all(f'id="{i}"' in page for i in ("wm-yes", "wm-no", "rules", "retired", "qlines-teams")), True)
 
 print("\nALL PASS" if not FAILS else f"\n{len(FAILS)} FAILED: {FAILS}")
 sys.exit(1 if FAILS else 0)

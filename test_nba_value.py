@@ -523,15 +523,15 @@ empty_html = VB.section(V.empty(), T.empty())
 check("an empty ledger renders", "No tracked game yet" in empty_html and "No entries yet" in empty_html, True)
 import nba_pace_build
 page = nba_pace_build.build(json.load(open(nba_pace_build.SRC)), now=TIP)
-check("the NBA page no longer shows the ladder tracker (retired 2026-12-04); the Retired block names it", ('id="ladder"' in page, "Ladder tracker" in page, 'href="#observation"' in page), (False, True, True))
+check("the NBA page no longer shows the ladder tracker (retired 2026-12-04); the Retired block names it", ('id="ladder"' in page, "Ladder tracker" in page, 'href="#observation"' in page), (False, True, False))
 import re
 # 2026-12-04 (Olu: "I don't want anything hidden"): Retired is open, directly under the Rules, before the Club 90 summary and Observation.
 ret_i = page.index('<section id="retired"')
-ret_part = page[ret_i:page.index('id="qlines-summary"')]
+ret_part = page[ret_i:page.index('<section id="method"')]
 above = page[:page.index('<section id="rules"')] + page[page.index('<section id="rules"'):ret_i]
-check("the Retired block is open, right under the Rules: before the Club 90 summary and Observation",
+check("the Retired block is open, right under the Rules, before the method",
       ('<details class="section-disclosure nba-retired" open>' in ret_part,
-       ret_i < page.index('id="qlines-summary"') < page.index('<section id="observation"') < page.index('<section id="method"')), (True, True))
+       ret_i < page.index('<section id="method"')), (True, True))
 check("one line each for every retired lane: R1-R7, six value lanes and controls, four baselines, the cheap-side lanes "
       "(the moneyline underdog retired 2026-11-01)",
       sorted(re.findall(r'<tr data-lane="([^"]+)"', ret_part)),
@@ -542,7 +542,7 @@ check("each line carries its date and reason (R2 keeps its Oct 24 note)",
 check("above the fold only the active lanes: no retired lane id, label table or entry list",
       [x for x in ("R1:", "nba_tt_value", "nba_1q_value", "fade_overs", "base_nba", "nba_tt_cheap_tp30", "Value lanes",
                    "Level guard", "Model level v Kalshi level", "Calibration · team totals", "Retired 2026") if x in above], [])
-below = page[page.index('id="qlines-summary"'):]
+below = page[page.index('<section id="method"'):]
 check("the page shows the lanes' Rules, then Retired (with the Safe Card), then Observation; no ladder or games section (retired 2026-12-04)",
       ([i for i in ("rules", "ladder", "matchups", "graded", "teams") if f'id="{i}"' in page], 'id="safe-card"' in ret_part, "Retired 2026-10-30" in ret_part),
       (["rules"], True, True))

@@ -38,9 +38,14 @@ print("order")
 # 2026-12-04 (Olu: "I don't want anything hidden"): the Rules list, then Retired open directly under it, then the Club 90 summary (it repeats the
 # rows), then Observation (only what has no rule), then the method. The Spotter boards are Rules rows; no Spotter section.
 check("one index (2026-12-04): the rules list, Retired open under it, the Club 90 summary, Observation (the win margin tracker only; the ladder tracker and the Games board retired 2026-12-04), method",
-      ids, ["rules", "retired", "qlines", "observation", "tracker", "method"])
-check("the jump pills: Rules, Retired, Club 90, Observation, Method",
-      re.findall(r'href="#([^"]+)"', re.findall(r'<nav class="toc".*?</nav>', page, re.S)[0]), ["rules", "retired", "qlines", "observation", "method"])
+      ids, ["rules", "retired", "method", "qlines-teams"])
+check("the jump pills: Rules, Retired, Method, Club 90 teams (the summary fold is gone, 2026-12-04)",
+      re.findall(r'href="#([^"]+)"', re.findall(r'<nav class="toc".*?</nav>', page, re.S)[0]), ["rules", "retired", "method", "qlines-teams"])
+_ref = page[page.find('<section id="qlines-teams"'):]
+check("Club 90 team reference (2026-12-04): one fold under Method, labelled reference, the twelve All teams tables, who qualifies now; "
+      "no summary fold, no duplicate rule table, no combined bets log",
+      ("reference, not a record" in _ref, _ref.count("<b>All teams · "), _ref.count("Qualifying now"), page.find('<section id="method"') < page.find('<section id="qlines-teams"'),
+       'id="qlines-summary"' in page, 'id="qlines-bets"' in page, "Club 90 · section × direction summary" in page), (True, 12, 6, True, False, False, False))
 # 2026-11-30 (Olu: simple reads): three tiles with short labels; the live one is the retired win margin history until a lane is live.
 # 2026-12-01: the 2H over line in every game is live from nba_qlines_production.GO_LIVE; once its pair is listed it takes the live tile.
 import nba_qlines_production as QP
@@ -52,7 +57,7 @@ check("no filter chips: one table", ('data-filter="stage"' in main, 'data-filter
 
 print("\nthe Rules table")
 r_prod = main[main.find('<section id="rules"'):main.find('<section id="retired"')]
-ret_block = main[main.find('<section id="retired"'):main.find('id="qlines-summary"')]
+ret_block = main[main.find('<section id="retired"'):main.find('<section id="method"')]
 spot = lambda h, k: re.findall(r'data-source="(spotter_[a-z_]+)" data-sport="nba_spotter"', h)          # noqa: E731
 check("the Spotter boards are rows (2026-12-04): hold and the two new lanes in Rules under Player props; spike and fade under Retired",
       (spot(r_prod, 0), sorted(spot(ret_block, 0)), 'data-group="Player props"' in r_prod, "<section id=\"spotter\"" in main),
@@ -125,20 +130,16 @@ check("stale_tag: none inside the window, one past it",
       ("", True))
 
 print("\nresearch, games, retired, method")
-res = main[main.find('<section id="observation"'):main.find('<section id="method"')]
-check("Observation (2026-12-04) is open, only what has no rule, with its headline numbers: the win margin tracker and the comeback underdog spread line; "
-      "the ladder tracker and the Games board are retired, named in the Retired block",
-      (res.split(">", 2)[1].startswith('<details class="fold nba-observation" open'), "no buying or selling rule" in res, 'id="obs-spotter"' in res, 'id="tracker"' in res,
-       'id="comeback-spread"' in res, 'id="ladder"' in page, 'id="obs-games"' in page, 'id="games"' in page, "contracts ·" in res[:res.find("</summary>")],
-       re.findall(r'<details class="section-disclosure" id="([^"]+)"', res)),
-      (True, True, False, True, True, False, False, False, True, ["obs-tracker"]))
-check("the Retired block names the ladder tracker and the Games board, with the date and that their data is kept",
-      all(x in ret_block for x in ('id="retired-boards"', "Ladder tracker", "<b>Games</b>", "2026-12-04", "data is kept")), True)
+check("no Observation section (2026-12-04): the win margin tracker, its comeback line, the ladder tracker and the Games board are retired, "
+      "named in the Retired block with their data kept",
+      ([x for x in ('id="observation"', 'id="tracker"', 'id="comeback-spread"', 'id="ladder"', 'id="games"', 'nba-observation') if x in page],
+       all(x in ret_block for x in ('id="retired-boards"', "Ladder tracker", "<b>Games</b>", "Win margin tracker", "comeback underdog spread line",
+                                    "2026-12-04", "data is kept"))), ([], True))
 ret = main[main.find('<section id="retired"'):main.find('<section id="method"')]
 ret = ret_block
 check("Retired is open (2026-12-04), right under the Rules, its rule rows in the same columns and one row per earlier lane",
       ('<details class="section-disclosure nba-retired" open>' in ret, 'data-list="retired"' in ret,
-       ret.count("<tr data-lane=") == len(NB._retired_items()), main.find('<section id="retired"') < main.find('id="qlines-summary"')), (True, True, True, True))
+       ret.count("<tr data-lane=") == len(NB._retired_items()), main.find('<section id="retired"') < main.find('<section id="method"')), (True, True, True, True))
 check("the moneyline underdog's line is there with its record and reason",
       ('<tr data-lane="nba_ml_dog_tp50"' in ret, "36 settled events, 10 won" in ret, "fair in 3 periods" in ret), (True, True, True))
 meth = main[main.find('<section id="method"'):]
@@ -161,7 +162,7 @@ check("the index links land on the new rows", (CB.home_href("nba_winmargin_live"
 
 print("\nstyle rules")
 check("no inline style or SVG in the lanes (the NBA page forbids both)", ("style=" in r, "<svg" in r), (False, False))
-check("public copy passes the guard", sandbox_audit.COPY_RE.search(r + res + meth), None)
+check("public copy passes the guard", sandbox_audit.COPY_RE.search(r + ret_block + meth), None)
 
 print("\n" + ("ALL PASS" if not FAILS else f"{len(FAILS)} FAILED"))
 sys.exit(1 if FAILS else 0)

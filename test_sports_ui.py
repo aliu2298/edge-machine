@@ -102,7 +102,7 @@ if playwright is not None:
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), (sport, width, "nav")
                 if sport == "nba":
                     # 2026-12-04: the Games board is retired; Observation is open and holds only the win margin tracker.
-                    assert page.locator("a[href='#observation']").count() == 1
+                    assert page.locator("a[href='#observation'], #observation").count() == 0
                     assert page.locator("#games, #matchups, tr.nba-detail").count() == 0
                 if sport == "soccer":
                     assert page.locator("#method > details").get_attribute("open") is None
