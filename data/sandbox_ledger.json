@@ -28,15 +28,15 @@
   "crypto_fav": {
    "crypto_fav_band_below": {
     "offered": 295,
-    "picked": 4
+    "picked": 2
    },
    "kalshi_venue": 295
   },
   "economics": {
-   "kalshi_venue": 34
+   "kalshi_venue": 30
   },
   "finance": {
-   "kalshi_venue": 45
+   "kalshi_venue": 30
   },
   "mma": {
    "kalshi_venue": 0,
@@ -61,7 +61,7 @@
     "offered": 5,
     "picked": 1
    },
-   "kalshi_venue": 152,
+   "kalshi_venue": 167,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -108,14 +108,14 @@
   },
   "soccer_ftts": {
    "ftts_lineup_lag": {
-    "offered": 48,
+    "offered": 56,
     "picked": 0
    },
    "ftts_market": {
-    "offered": 48,
-    "picked": 48
+    "offered": 56,
+    "picked": 56
    },
-   "kalshi_venue": 48
+   "kalshi_venue": 56
   },
   "soccer_o05": {
    "kalshi_venue": 0,
@@ -197,7 +197,7 @@
    "kalshi_venue": 111,
    "mls_fade_home": {
     "offered": 5,
-    "picked": 0
+    "picked": 1
    }
   },
   "soccer_p05_cup": {
@@ -223,12 +223,12 @@
   },
   "soccer_team1_cup": {
    "goals_market": {
-    "offered": 6,
-    "picked": 6
+    "offered": 12,
+    "picked": 12
    },
-   "kalshi_venue": 6,
+   "kalshi_venue": 12,
    "team1_form_l5": {
-    "offered": 6,
+    "offered": 12,
     "picked": 0
    }
   },
@@ -252,12 +252,12 @@
   },
   "soccer_team2_cup": {
    "goals_market": {
-    "offered": 6,
-    "picked": 6
+    "offered": 12,
+    "picked": 12
    },
-   "kalshi_venue": 6,
+   "kalshi_venue": 12,
    "team2_form_l10": {
-    "offered": 6,
+    "offered": 12,
     "picked": 0
    }
   },
@@ -311,7 +311,7 @@
    "kalshi_venue": 0,
    "polymarket_us": 40,
    "polymarket_us_listed": 405,
-   "polymarket_us_priced": 126
+   "polymarket_us_priced": 137
   },
   "tennis_combo": {
    "combo": 0,
@@ -326,43 +326,43 @@
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-05T19:03:43+00:00",
-   "commodities": "2026-12-05T19:03:43+00:00",
-   "commodities_fav": "2026-12-05T19:03:43+00:00",
-   "cricket": "2026-12-05T19:03:43+00:00",
-   "crypto": "2026-12-05T19:03:43+00:00",
-   "crypto_fav": "2026-12-05T19:03:43+00:00",
-   "economics": "2026-12-05T19:03:43+00:00",
-   "finance": "2026-12-05T19:03:43+00:00",
-   "mma": "2026-12-05T19:03:43+00:00",
-   "nfl": "2026-12-05T19:03:43+00:00",
-   "nhl_pl": "2026-12-05T19:03:43+00:00",
-   "nhl_rest": "2026-12-05T19:03:43+00:00",
-   "soccer": "2026-12-05T19:03:43+00:00",
-   "soccer_btts": "2026-12-05T19:03:43+00:00",
-   "soccer_btts_cup": "2026-12-05T19:03:43+00:00",
+   "boxing": "2026-12-05T19:12:05+00:00",
+   "commodities": "2026-12-05T19:12:05+00:00",
+   "commodities_fav": "2026-12-05T19:12:05+00:00",
+   "cricket": "2026-12-05T19:12:05+00:00",
+   "crypto": "2026-12-05T19:12:05+00:00",
+   "crypto_fav": "2026-12-05T19:12:05+00:00",
+   "economics": "2026-12-05T19:12:05+00:00",
+   "finance": "2026-12-05T19:12:05+00:00",
+   "mma": "2026-12-05T19:12:05+00:00",
+   "nfl": "2026-12-05T19:12:05+00:00",
+   "nhl_pl": "2026-12-05T19:12:05+00:00",
+   "nhl_rest": "2026-12-05T19:12:05+00:00",
+   "soccer": "2026-12-05T19:12:05+00:00",
+   "soccer_btts": "2026-12-05T19:12:05+00:00",
+   "soccer_btts_cup": "2026-12-05T19:12:05+00:00",
    "soccer_btts_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_corners": "2026-12-05T19:03:43+00:00",
-   "soccer_ftts": "2026-12-05T19:03:43+00:00",
-   "soccer_o15": "2026-12-05T19:03:43+00:00",
-   "soccer_o15_cup": "2026-12-05T19:03:43+00:00",
+   "soccer_corners": "2026-12-05T19:12:05+00:00",
+   "soccer_ftts": "2026-12-05T19:12:05+00:00",
+   "soccer_o15": "2026-12-05T19:12:05+00:00",
+   "soccer_o15_cup": "2026-12-05T19:12:05+00:00",
    "soccer_o15_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_o25": "2026-12-05T19:03:43+00:00",
-   "soccer_o25_cup": "2026-12-05T19:03:43+00:00",
+   "soccer_o25": "2026-12-05T19:12:05+00:00",
+   "soccer_o25_cup": "2026-12-05T19:12:05+00:00",
    "soccer_o25_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_p05": "2026-12-05T19:03:43+00:00",
-   "soccer_p05_cup": "2026-12-05T19:03:43+00:00",
+   "soccer_p05": "2026-12-05T19:12:05+00:00",
+   "soccer_p05_cup": "2026-12-05T19:12:05+00:00",
    "soccer_p05_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_team1": "2026-12-05T19:03:43+00:00",
-   "soccer_team1_cup": "2026-12-05T19:03:43+00:00",
+   "soccer_team1": "2026-12-05T19:12:05+00:00",
+   "soccer_team1_cup": "2026-12-05T19:12:05+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-05T19:03:43+00:00",
-   "soccer_team2_cup": "2026-12-05T19:03:43+00:00",
+   "soccer_team2": "2026-12-05T19:12:05+00:00",
+   "soccer_team2_cup": "2026-12-05T19:12:05+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-05T19:03:43+00:00",
-   "soccer_u35_cup": "2026-12-05T19:03:43+00:00",
+   "soccer_u35": "2026-12-05T19:12:05+00:00",
+   "soccer_u35_cup": "2026-12-05T19:12:05+00:00",
    "soccer_u35_intl": "2026-11-17T23:27:07+00:00",
-   "tennis": "2026-12-05T19:03:43+00:00",
+   "tennis": "2026-12-05T19:12:05+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -375,7 +375,7 @@
      "start": "2026-12-05T15:00:00+00:00"
     },
     "kalshi:26DEC05BREMCI": {
-     "at": "2026-12-05T19:03:43.109285+00:00",
+     "at": "2026-12-05T19:12:05.069051+00:00",
      "label": "Brentford v Manchester City",
      "league": "Premier League",
      "reason": "no clear favourite: 0.46 de-vigged, under 0.55",
@@ -440,7 +440,7 @@
      "start": "2026-12-05T15:00:00+00:00"
     },
     "kalshi:26DEC05BREMCI": {
-     "at": "2026-12-05T19:03:43.109655+00:00",
+     "at": "2026-12-05T19:12:05.069344+00:00",
      "label": "Brentford v Manchester City",
      "league": "Premier League",
      "reason": "no rung with a No ask of 0.60 or more and a No book 5c or tighter",
@@ -969,7 +969,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-05T19:03:43+00:00",
+   "at": "2026-12-05T19:12:05+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -990,7 +990,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 3900,
+  "runs": 3901,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1002,7 +1002,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-05T19:04:14+00:00"
+  "updated": "2026-12-05T19:12:37+00:00"
  },
  "quotes": [
   {
@@ -225348,46 +225348,6 @@
   },
   {
    "bet": false,
-   "date": "2026-11-28",
-   "edge": -0.035,
-   "espn_away": "Avranches",
-   "espn_home": "FC Chambly",
-   "event": "KXCOUPEDEFRANCEGAME-26NOV28FCCAVR",
-   "id": "goals_market:KXCOUPEDEFRANCEGAME-26NOV28FCCAVR-AVR",
-   "kalshi_title": "Avranches",
-   "label": "FC Chambly v Avranches: Avranches to win (No = FC Chambly +0.5)",
-   "league": "Coupe de France",
-   "liquidity": null,
-   "logged": "2026-11-27T14:25:16+00:00",
-   "market_id": "KXCOUPEDEFRANCEGAME-26NOV28FCCAVR-AVR",
-   "opponent": "Avranches",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.3,
-   "price_b": 0.77,
-   "price_draw": null,
-   "prob_a": 0.265,
-   "result": "b",
-   "settled": "2026-11-28T19:07:36+00:00",
-   "side_a": "Yes",
-   "side_b": "No",
-   "source": "goals_market",
-   "sport": "soccer_p05_cup",
-   "spread": null,
-   "stake": 0.0,
-   "start": "2026-11-28T17:00:00+00:00",
-   "start_source": "espn",
-   "status": "graded",
-   "team": "FC Chambly",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://kalshi.com/markets/kxcoupedefrancegame",
-   "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
-   "bet": false,
    "date": "2026-11-30",
    "edge": 0.0,
    "id": "cmd_market:KXWTI-26NOV3014-T78.49",
@@ -225826,46 +225786,6 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://kalshi.com/markets/kxserieateamtotal",
-   "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-11-28",
-   "edge": -0.035,
-   "espn_away": "Avranches",
-   "espn_home": "FC Chambly",
-   "event": "KXCOUPEDEFRANCEGAME-26NOV28FCCAVR",
-   "id": "goals_market:KXCOUPEDEFRANCEGAME-26NOV28FCCAVR-FCC",
-   "kalshi_title": "FC Chambly Oise",
-   "label": "FC Chambly v Avranches: FC Chambly to win (No = Avranches +0.5)",
-   "league": "Coupe de France",
-   "liquidity": null,
-   "logged": "2026-11-27T14:59:26+00:00",
-   "market_id": "KXCOUPEDEFRANCEGAME-26NOV28FCCAVR-FCC",
-   "opponent": "FC Chambly",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.47,
-   "price_b": 0.6,
-   "price_draw": null,
-   "prob_a": 0.435,
-   "result": "a",
-   "settled": "2026-11-28T19:07:36+00:00",
-   "side_a": "Yes",
-   "side_b": "No",
-   "source": "goals_market",
-   "sport": "soccer_p05_cup",
-   "spread": null,
-   "stake": 0.0,
-   "start": "2026-11-28T17:00:00+00:00",
-   "start_source": "espn",
-   "status": "graded",
-   "team": "Avranches",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://kalshi.com/markets/kxcoupedefrancegame",
    "venue": "kalshi_binary",
    "venue_start": null
   },
@@ -232786,44 +232706,6 @@
    "venue_start": null
   },
   {
-   "bet": false,
-   "date": "2026-11-28",
-   "edge": -0.035,
-   "espn_away": "Avranches",
-   "espn_home": "FC Chambly",
-   "event": "KXCOUPEDEFRANCETOTAL-26NOV28FCCAVR",
-   "id": "goals_market:KXCOUPEDEFRANCETOTAL-26NOV28FCCAVR-2",
-   "kalshi_title": "Over 1.5 goals scored",
-   "label": "FC Chambly v Avranches: over 1.5 goals",
-   "league": "Coupe de France",
-   "liquidity": null,
-   "logged": "2026-11-28T03:34:09+00:00",
-   "market_id": "KXCOUPEDEFRANCETOTAL-26NOV28FCCAVR-2",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.74,
-   "price_b": 0.33,
-   "price_draw": null,
-   "prob_a": 0.705,
-   "result": "b",
-   "settled": "2026-11-28T19:07:37+00:00",
-   "side_a": "Yes",
-   "side_b": "No",
-   "source": "goals_market",
-   "sport": "soccer_o15_cup",
-   "spread": null,
-   "stake": 0.0,
-   "start": "2026-11-28T17:00:00+00:00",
-   "start_source": "espn",
-   "status": "graded",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://kalshi.com/markets/kxcoupedefrancetotal",
-   "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
    "bet": true,
    "close_at": "2026-11-28T14:48:17+00:00",
    "close_price": 0.62,
@@ -232948,44 +232830,6 @@
   {
    "bet": false,
    "date": "2026-11-28",
-   "edge": -0.035,
-   "espn_away": "Avranches",
-   "espn_home": "FC Chambly",
-   "event": "KXCOUPEDEFRANCETOTAL-26NOV28FCCAVR",
-   "id": "goals_market:KXCOUPEDEFRANCETOTAL-26NOV28FCCAVR-3",
-   "kalshi_title": "Over 2.5 goals scored",
-   "label": "FC Chambly v Avranches: over 2.5 goals",
-   "league": "Coupe de France",
-   "liquidity": null,
-   "logged": "2026-11-28T04:03:37+00:00",
-   "market_id": "KXCOUPEDEFRANCETOTAL-26NOV28FCCAVR-3",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.49,
-   "price_b": 0.58,
-   "price_draw": null,
-   "prob_a": 0.455,
-   "result": "b",
-   "settled": "2026-11-28T19:07:37+00:00",
-   "side_a": "Yes",
-   "side_b": "No",
-   "source": "goals_market",
-   "sport": "soccer_o25_cup",
-   "spread": null,
-   "stake": 0.0,
-   "start": "2026-11-28T17:00:00+00:00",
-   "start_source": "espn",
-   "status": "graded",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://kalshi.com/markets/kxcoupedefrancetotal",
-   "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-11-28",
    "edge": -0.015,
    "espn_away": "Chateaubriant",
    "espn_home": "La Roche-sur-Yon",
@@ -233018,44 +232862,6 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://kalshi.com/markets/kxcoupedefrancetotal",
-   "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-11-28",
-   "edge": -0.025,
-   "espn_away": "Avranches",
-   "espn_home": "FC Chambly",
-   "event": "KXCOUPEDEFRANCEBTTS-26NOV28FCCAVR",
-   "id": "btts_market:KXCOUPEDEFRANCEBTTS-26NOV28FCCAVR-BTTS",
-   "kalshi_title": "Both Teams To Score",
-   "label": "FC Chambly v Avranches: both teams to score",
-   "league": "Coupe de France",
-   "liquidity": null,
-   "logged": "2026-11-28T05:08:02+00:00",
-   "market_id": "KXCOUPEDEFRANCEBTTS-26NOV28FCCAVR-BTTS",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.54,
-   "price_b": 0.51,
-   "price_draw": null,
-   "prob_a": 0.515,
-   "result": "b",
-   "settled": "2026-11-28T19:07:37+00:00",
-   "side_a": "Yes",
-   "side_b": "No",
-   "source": "btts_market",
-   "sport": "soccer_btts_cup",
-   "spread": null,
-   "stake": 0.0,
-   "start": "2026-11-28T17:00:00+00:00",
-   "start_source": "espn",
-   "status": "graded",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://kalshi.com/markets/kxcoupedefrancebtts",
    "venue": "kalshi_binary",
    "venue_start": null
   },
@@ -329922,8 +329728,8 @@
    "price_b": 0.75,
    "price_draw": null,
    "prob_a": 0.255,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-05T19:12:05+00:00",
    "side_a": "Mairon Santos",
    "side_b": "Akbar Abdullaev",
    "source": "polymarket_us",
@@ -329932,7 +329738,7 @@
    "stake": 0.0,
    "start": "2026-12-05T14:30:00+00:00",
    "start_source": "pinnacle",
-   "status": "open",
+   "status": "graded",
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/ufc-maisan-akbabd-2026-12-05",
@@ -365705,8 +365511,8 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-05T19:03:43+00:00",
-   "close_price": 0.8,
+   "close_at": "2026-12-05T19:12:05+00:00",
+   "close_price": 0.81,
    "date": "2026-12-05",
    "edge": null,
    "espn_away": "PEC Zwolle",
@@ -401592,7 +401398,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-05T19:03:43+00:00",
+   "close_at": "2026-12-05T19:12:05+00:00",
    "close_price": 0.58,
    "date": "2026-12-06",
    "edge": null,
@@ -403304,7 +403110,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-05T19:03:43+00:00",
+   "close_at": "2026-12-05T19:12:05+00:00",
    "close_price": 0.51,
    "date": "2026-12-06",
    "edge": null,
@@ -425121,7 +424927,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-05T19:03:43+00:00",
+   "close_at": "2026-12-05T19:12:05+00:00",
    "close_price": 0.11,
    "date": "2026-12-05",
    "edge": null,
@@ -435843,7 +435649,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-05T19:03:43+00:00",
+   "close_at": "2026-12-05T19:12:05+00:00",
    "close_price": 0.21,
    "date": "2026-12-06",
    "edge": null,
@@ -438897,7 +438703,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-05T19:03:43+00:00",
+   "close_at": "2026-12-05T19:12:05+00:00",
    "close_price": 0.39,
    "date": "2026-12-05",
    "edge": null,
@@ -438937,7 +438743,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-05T19:03:43+00:00",
+   "close_at": "2026-12-05T19:12:05+00:00",
    "close_price": 0.39,
    "date": "2026-12-05",
    "edge": null,
@@ -442089,7 +441895,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-05T19:03:43+00:00",
+   "close_at": "2026-12-05T19:12:05+00:00",
    "close_price": 0.8,
    "date": "2026-12-05",
    "edge": null,
@@ -442124,8 +441930,8 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-05T19:03:43+00:00",
-   "close_price": 0.78,
+   "close_at": "2026-12-05T19:12:05+00:00",
+   "close_price": 0.82,
    "date": "2026-12-05",
    "edge": null,
    "id": "crypto_fav_band_below:KXHYPED-26DEC0517-T59.9999",
@@ -442417,7 +442223,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-05T19:03:43+00:00",
+   "close_at": "2026-12-05T19:12:05+00:00",
    "close_price": 0.75,
    "date": "2026-12-05",
    "edge": null,
@@ -442700,8 +442506,8 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-05T19:03:43+00:00",
-   "close_price": 0.7,
+   "close_at": "2026-12-05T19:12:05+00:00",
+   "close_price": 0.67,
    "date": "2026-12-05",
    "edge": null,
    "id": "crypto_fav_band_below:KXETHD-26DEC0517-T1339.99",
@@ -442790,10 +442596,10 @@
   },
   "btts_market": {
    "bets": 0,
-   "brier_n": 1443,
-   "brier_sum": 350.9014500000001,
+   "brier_n": 1444,
+   "brier_sum": 351.1666750000001,
    "pnl": 0.0,
-   "quotes": 1472,
+   "quotes": 1473,
    "settled": 0,
    "staked": 0.0,
    "won": 0
@@ -443000,10 +442806,10 @@
   },
   "goals_market": {
    "bets": 0,
-   "brier_n": 10786,
-   "brier_sum": 2102.8004750000223,
+   "brier_n": 10790,
+   "brier_sum": 2103.8939750000227,
    "pnl": 0.0,
-   "quotes": 10957,
+   "quotes": 10961,
    "settled": 0,
    "staked": 0.0,
    "won": 0
