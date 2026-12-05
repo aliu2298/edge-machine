@@ -620,6 +620,14 @@ def _retired_items():
     for cfg in chaos_lanes.LANES:
         if cfg["id"] in chaos_build.HOMES["nba"] and cfg.get("retired"):
             out.append((cfg["id"], cfg["label"], chaos_build.retired_line(cfg)))
+    try:                                                        # 2026-12-04: the NBA Spotter spike board
+        import nba_spotter as SP
+        st = SP.load()
+        for b in SP.BOARDS:
+            if not SP.running(b):
+                out.append((b, SP.NAMES[b], SP.retired_line(st, b)))
+    except Exception:                                           # noqa: BLE001
+        pass
     return out
 
 

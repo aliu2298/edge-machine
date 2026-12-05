@@ -57,6 +57,27 @@ WINDOW_MIN = (35, 80)                      # minutes before tip: the VPS asks at
 LATENCY_S = 25                             # the sell is not up before this long after the entry
 BLIND_BAND = 0.03
 READ_AT = 200
+# 2026-12-04 (Olu via the coordinator, "retire the spike board"): retired before its 200-pick read, by decision. No new spike entries (nor its
+# blind control's) from this night; open picks still settle. The hold and fade boards run on unchanged to their read.
+RETIRED = {"spotter_spike": "2026-12-04"}
+RETIRED_WHY = {"spotter_spike": "early, before its 200-pick read, by decision on the record so far: it lost after fees while its blind "
+                                "control was about flat"}
+
+
+def running(board):
+    return board not in RETIRED
+
+
+def retired_line(state, board):
+    """The board's final record and reason, as one line for the Retired block."""
+    a, b = stats(state["rules"][board]["picks"]), stats(state["rules"][BLIND[board]]["picks"])
+    hit = f"{a['won'] / a['n'] * 100:.0f}% hit" if a["n"] else "no graded pick"
+    sg = lambda v: v.replace("-", "\u2212")                                     # noqa: E731
+    ret = "—" if a["ret"] is None else sg(f"{a['ret'] * 100:+.1f}%")
+    bret = "—" if b["ret"] is None else sg(f"{b['ret'] * 100:+.1f}%")
+    t = "" if a["t"] is None else sg(f", t {a['t']:+.2f} over {a['nights']} nights")
+    return (f"Retired {RETIRED[board]}, {RETIRED_WHY[board]}. Final record {a['n']} graded, {hit}, {ret} after fees against the blind "
+            f"control's {bret}{t}. Open picks still settle.")
 EPS = 1e-9
 ESPN_SB = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=%s"
 ESPN_SUM = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=%s"
@@ -560,6 +581,8 @@ def look_many(state, W, games, markets, out_pids, now):
         for board in BOARDS:
             if board == "spotter_fade" and night < FADE_FROM:
                 continue
+            if board in RETIRED and night >= RETIRED[board]:
+                continue
             key, flt, pk, wk = spec[board]
             used = {tuple(x) for x in nt[board]["players"]}
             cands = sorted(((r, g, rows) for g, rows, _s in here for r in rows if flt(r)), key=lambda c: (-c[0][key], c[0]["tk"]))
@@ -690,6 +713,8 @@ def versus_blind(state, board):
 
 
 def read_text(state, board):
+    if board in RETIRED:
+        return f"retired {RETIRED[board]}, before its read"
     s = stats(state["rules"][board]["picks"])
     n = s["n"]
     if n < READ_AT:
