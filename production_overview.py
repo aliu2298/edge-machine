@@ -17,10 +17,11 @@ import production_live as PL
 GROUPS = ("NBA", "Soccer", "Crypto · Econ · S&P")
 EARLY_N = 10                         # under this many settled bets a return is grey ("too early")
 # The own-state lanes the follower runs from its own state files, and the lane a Production pair's live bets are read from.
-OWN_RUNNING = ("arg_dip", "sp_sweep")     # sp_sweep: the S&P 500 opening sweep, live on Kalshi since 2026-11-18 (its own executor)           # nba_wm_yes and nba_wm_nofade went back to the Sandbox 2026-11-28: their live fills are Retired lines
+OWN_RUNNING = ("arg_dip", "sp_sweep", "momentum_k5")     # momentum_k5: switched on 2026-12-04, first buys at the Mon Dec 7 open; sp_sweep: the S&P 500 opening sweep, live on Kalshi since 2026-11-18 (its own executor)           # nba_wm_yes and nba_wm_nofade went back to the Sandbox 2026-11-28: their live fills are Retired lines
 OWN_RETIRED = ("o35_cheap_no", "top5_dip", "nba_wm_yes", "nba_wm_nofade")
-# momentum_k5 (Kalshi stock perps) has its group and rule here but is NOT in OWN_RUNNING: it joins that list, and production_live.LIVE_FEEDS,
-# in the same change that takes it live, so it is never listed as a Production lane before it is one.
+# momentum_k5 (Kalshi stock perps) joined OWN_RUNNING and production_live.LIVE_FEEDS on 2026-12-04, when its switch went on. Until its first
+# live trade it is a lane waiting for a first bet, with OWN_WAITING_NOTE; no record is shown before one.
+OWN_WAITING_NOTE = {"momentum_k5": "Switched on Dec 4. The first buys are at the Mon Dec 7 open."}
 OWN_GROUP = {"momentum_k5": "Crypto · Econ · S&P", "sp_sweep": "Crypto · Econ · S&P", "nba_wm_yes": "NBA", "nba_wm_nofade": "NBA", "arg_dip": "Soccer", "o35_cheap_no": "Soccer", "top5_dip": "Soccer"}
 OWN_RULE = {
     "momentum_k5": ("Holds up to five S&P 500 stocks that are up over every window from three years to one week, as Kalshi stock perps; "
@@ -229,8 +230,9 @@ def build(live_blob, pairs, now=None):
     # an own-state lane in the file with live rows but no Production pair on the page yet still counts as running
     for lane in OWN_RUNNING:
         if lane not in lanes:
-            add(lane, PL.LANE_NAMES.get(lane, lane), group_of(lane), list(own_rows.get(lane) or []), True, dict(n=0, won=0, roi=None),
-                notes=[], rule=OWN_RULE.get(lane, ""), clv=None)
+            rows = list(own_rows.get(lane) or [])
+            add(lane, PL.LANE_NAMES.get(lane, lane), group_of(lane), rows, True, dict(n=0, won=0, roi=None),
+                notes=[OWN_WAITING_NOTE[lane]] if lane in OWN_WAITING_NOTE and not rows else [], rule=OWN_RULE.get(lane, ""), clv=None)
 
     running, waiting = [], []
     for lane in lanes.values():

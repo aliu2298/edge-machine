@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-05T01:00:31.526630+00:00",
+ "last_run": "2026-12-05T03:00:44.782729+00:00",
  "rules": {
   "R1": {
    "picks": [
@@ -2752,11 +2752,14 @@
      },
      "logged": "2026-12-04T22:30:32.961410+00:00",
      "match": "PHI @ ATL",
+     "payout": 0.0,
      "price": 0.26,
+     "profit": -100.0,
      "rule": "R4",
+     "settled": "2026-12-05T03:00:44.782729+00:00",
      "side": "no",
      "start": "2026-12-05T00:00Z",
-     "status": "open",
+     "status": "lost",
      "strike": 105.5,
      "team": "ATL",
      "ticker": "KXNBATEAMTOTAL-26DEC04PHIATL-ATL106",
@@ -2774,11 +2777,14 @@
      },
      "logged": "2026-12-04T22:30:32.961410+00:00",
      "match": "PHI @ ATL",
+     "payout": 1.0,
      "price": 0.28,
+     "profit": 240.01,
      "rule": "R4",
+     "settled": "2026-12-05T03:00:44.782729+00:00",
      "side": "no",
      "start": "2026-12-05T00:00Z",
-     "status": "open",
+     "status": "won",
      "strike": 106.5,
      "team": "PHI",
      "ticker": "KXNBATEAMTOTAL-26DEC04PHIATL-PHI107",
@@ -6708,11 +6714,14 @@
      },
      "logged": "2026-12-04T22:30:32.961410+00:00",
      "match": "PHI @ ATL",
+     "payout": 1.0,
      "price": 0.6,
+     "profit": 62.13,
      "rule": "R7",
+     "settled": "2026-12-05T03:00:44.782729+00:00",
      "side": "no",
      "start": "2026-12-05T00:00Z",
-     "status": "open",
+     "status": "won",
      "strike": 115.5,
      "team": "ATL",
      "ticker": "KXNBATEAMTOTAL-26DEC04PHIATL-ATL116",
@@ -6730,11 +6739,14 @@
      },
      "logged": "2026-12-04T22:30:32.961410+00:00",
      "match": "PHI @ ATL",
+     "payout": 1.0,
      "price": 0.54,
+     "profit": 79.41,
      "rule": "R7",
+     "settled": "2026-12-05T03:00:44.782729+00:00",
      "side": "no",
      "start": "2026-12-05T00:00Z",
-     "status": "open",
+     "status": "won",
      "strike": 114.5,
      "team": "PHI",
      "ticker": "KXNBATEAMTOTAL-26DEC04PHIATL-PHI115",
@@ -6745,21 +6757,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-01T00:45:31.801930+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-12-01T01:00:36.111998+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-12-01T01:06:32.428307+00:00",
-   "due": 0,
-   "new": 0
-  },
   {
    "at": "2026-12-01T01:30:31.990690+00:00",
    "due": 1,
@@ -6998,6 +6995,21 @@
   {
    "at": "2026-12-05T01:00:31.526630+00:00",
    "due": 1,
+   "new": 0
+  },
+  {
+   "at": "2026-12-05T01:30:30.782660+00:00",
+   "due": 1,
+   "new": 0
+  },
+  {
+   "at": "2026-12-05T02:15:30.624422+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-05T03:00:44.782729+00:00",
+   "due": 0,
    "new": 0
   }
  ],
