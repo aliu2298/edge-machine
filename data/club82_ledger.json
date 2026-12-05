@@ -521,9 +521,9 @@
    },
    {
     "median": -0.5,
-    "n": 14,
+    "n": 15,
     "name": "Levante",
-    "rate": 0.2857,
+    "rate": 0.2667,
     "safe": null
    },
    {
@@ -598,9 +598,9 @@
    },
    {
     "median": -0.5,
-    "n": 13,
+    "n": 14,
     "name": "Rayo Vallecano",
-    "rate": 0.3077,
+    "rate": 0.3571,
     "safe": null
    },
    {
@@ -1209,9 +1209,9 @@
    },
    {
     "median": 0.5,
-    "n": 14,
+    "n": 15,
     "name": "Levante",
-    "rate": 0.5714,
+    "rate": 0.6,
     "safe": 6.5
    },
    {
@@ -1258,9 +1258,9 @@
    },
    {
     "median": 0.5,
-    "n": 13,
+    "n": 14,
     "name": "Rayo Vallecano",
-    "rate": 0.7692,
+    "rate": 0.7857,
     "safe": 5.5
    },
    {
@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-05",
- "last_run": "2026-12-05T17:00:31.509548+00:00",
+ "last_run": "2026-12-05T18:00:34.540577+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -6989,16 +6989,19 @@
      "logged": "2026-12-05T14:15:28.260150+00:00",
      "match": "AFC Bournemouth v Hull City",
      "opponent": "Hull City",
+     "payout": 0.0,
      "price": 0.66,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "6/13",
       "home": "8/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-05T18:00:34.540577+00:00",
      "side": "yes",
      "start": "2026-12-05T15:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "AFC Bournemouth",
      "team_side": "home",
      "ticker": "KXEPLTEAMTOTAL-26DEC05BOUHUL-BOU2"
@@ -7015,16 +7018,19 @@
      "logged": "2026-12-05T14:15:28.260150+00:00",
      "match": "AFC Bournemouth v Hull City",
      "opponent": "AFC Bournemouth",
+     "payout": 1.0,
      "price": 0.16,
+     "profit": 490.29,
      "qualifying": false,
      "rates": {
       "away": "6/13",
       "home": "8/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-05T18:00:34.540577+00:00",
      "side": "yes",
      "start": "2026-12-05T15:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Hull City",
      "team_side": "away",
      "ticker": "KXEPLTEAMTOTAL-26DEC05BOUHUL-HUL2"
@@ -7041,16 +7047,19 @@
      "logged": "2026-12-05T14:15:28.260150+00:00",
      "match": "Aston Villa v Crystal Palace",
      "opponent": "Crystal Palace",
+     "payout": 1.0,
      "price": 0.65,
+     "profit": 50.17,
      "qualifying": false,
      "rates": {
       "away": "5/13",
       "home": "9/18"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-05T18:00:34.540577+00:00",
      "side": "yes",
      "start": "2026-12-05T15:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Aston Villa",
      "team_side": "home",
      "ticker": "KXEPLTEAMTOTAL-26DEC05AVLCRY-AVL2"
@@ -7067,16 +7076,19 @@
      "logged": "2026-12-05T14:15:28.260150+00:00",
      "match": "Aston Villa v Crystal Palace",
      "opponent": "Aston Villa",
+     "payout": 1.0,
      "price": 0.28,
+     "profit": 240.01,
      "qualifying": false,
      "rates": {
       "away": "5/13",
       "home": "9/18"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-05T18:00:34.540577+00:00",
      "side": "yes",
      "start": "2026-12-05T15:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Crystal Palace",
      "team_side": "away",
      "ticker": "KXEPLTEAMTOTAL-26DEC05AVLCRY-CRY2"
@@ -7203,16 +7215,19 @@
      "logged": "2026-12-05T14:15:28.260150+00:00",
      "match": "Rayo Vallecano v Levante",
      "opponent": "Levante",
+     "payout": 1.0,
      "price": 0.54,
+     "profit": 79.41,
      "qualifying": false,
      "rates": {
       "away": "4/14",
       "home": "4/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-05T18:00:34.540577+00:00",
      "side": "yes",
      "start": "2026-12-05T15:15Z",
-     "status": "open",
+     "status": "won",
      "team": "Rayo Vallecano",
      "team_side": "home",
      "ticker": "KXLALIGATEAMTOTAL-26DEC05RVCLEV-RVC2"
@@ -7229,16 +7244,19 @@
      "logged": "2026-12-05T14:15:28.260150+00:00",
      "match": "Rayo Vallecano v Levante",
      "opponent": "Rayo Vallecano",
+     "payout": 0.0,
      "price": 0.3,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "4/14",
       "home": "4/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-05T18:00:34.540577+00:00",
      "side": "yes",
      "start": "2026-12-05T15:15Z",
-     "status": "open",
+     "status": "lost",
      "team": "Levante",
      "team_side": "away",
      "ticker": "KXLALIGATEAMTOTAL-26DEC05RVCLEV-LEV2"
@@ -11914,11 +11932,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-30T19:30:36.719774+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-11-30T20:00:32.671819+00:00",
    "due": 0,
    "new": 0
@@ -12167,11 +12180,14 @@
    "at": "2026-12-05T17:00:31.509548+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-05T18:00:34.540577+00:00",
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
-  "2026-12-05T17:00Z",
-  "2026-12-05T17:30Z",
   "2026-12-05T19:45Z",
   "2026-12-05T20:00Z",
   "2026-12-06T11:30Z",
@@ -12225,11 +12241,11 @@
     "since": null
    },
    {
-    "hits": 4,
-    "n": 13,
+    "hits": 5,
+    "n": 14,
     "name": "Rayo Vallecano",
     "qualifies": false,
-    "rate": 0.3076923076923077,
+    "rate": 0.35714285714285715,
     "since": null
    },
    {
@@ -12258,10 +12274,10 @@
    },
    {
     "hits": 4,
-    "n": 14,
+    "n": 15,
     "name": "Levante",
     "qualifies": false,
-    "rate": 0.2857142857142857,
+    "rate": 0.26666666666666666,
     "since": null
    },
    {
@@ -13115,11 +13131,11 @@
     "since": null
    },
    {
-    "hits": 10,
-    "n": 13,
+    "hits": 11,
+    "n": 14,
     "name": "Rayo Vallecano",
     "qualifies": false,
-    "rate": 0.7692307692307693,
+    "rate": 0.7857142857142857,
     "since": null
    },
    {
@@ -13147,11 +13163,11 @@
     "since": "2026-10-09"
    },
    {
-    "hits": 8,
-    "n": 14,
+    "hits": 9,
+    "n": 15,
     "name": "Levante",
     "qualifies": false,
-    "rate": 0.5714285714285714,
+    "rate": 0.6,
     "since": null
    },
    {
