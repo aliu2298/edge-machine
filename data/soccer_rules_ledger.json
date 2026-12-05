@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-05T18:46:57.573863+00:00",
+ "last_run": "2026-12-05T19:01:53.792552+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -7564,11 +7564,14 @@
      "line": 2.5,
      "logged": "2026-12-05T15:31:46.708769+00:00",
      "match": "Frosinone v Internazionale",
+     "payout": 1.0,
      "price": 0.78,
+     "profit": 26.26,
      "rule": "X-SerieA-2.5-yes",
+     "settled": "2026-12-05T19:01:53.792552+00:00",
      "side": "yes",
      "start": "2026-12-05T17:00Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXSERIEATOTAL-26DEC05FROINT-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Frosinone v Internazionale \u00b7 Over 2.5 YES 0.78"
@@ -7606,14 +7609,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-03T22:02:11.415600+00:00",
-   "candidates": 0,
-   "due": 0,
-   "labelled": 0,
-   "matched": 0,
-   "new": 0
-  },
   {
    "at": "2026-12-04T11:32:05.641727+00:00",
    "candidates": 0,
@@ -8011,6 +8006,14 @@
    "candidates": 8,
    "due": 8,
    "labelled": 8,
+   "matched": 8,
+   "new": 0
+  },
+  {
+   "at": "2026-12-05T19:01:53.792552+00:00",
+   "candidates": 8,
+   "due": 9,
+   "labelled": 9,
    "matched": 8,
    "new": 0
   }
