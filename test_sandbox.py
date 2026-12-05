@@ -4793,8 +4793,8 @@ eq((S.SOURCES["p05_unbeaten"]["sports"], sorted(S.SOURCES["p05_unbeaten"]["retir
    ([], ["soccer_p05", "soccer_p05_cup", "soccer_p05_intl"]),
    "p05_unbeaten is retired on all three scopes: Clubs and Internationals 2026-10-14, Cups 2026-11-04")
 # btts_form_l10's Clubs scope was retired and faded on 2026-10-11; its twins keep running.
-eq(S.SOURCES["btts_form_l10"]["sports"], ["soccer_btts_cup", "soccer_btts_intl"],
-   "btts_form_l10 runs its Cups and Internationals pairs; Clubs is now btts_form_l10_fade")
+eq(S.SOURCES["btts_form_l10"]["sports"], ["soccer_btts_intl"],
+   "btts_form_l10 runs its Internationals pair; Clubs is now btts_form_l10_fade and Cups was retired 2026-12-04 (no bet since it was registered)")
 eq(S.SPORTS["soccer_o15_intl"], "Soccer · Over 1.5 · Internationals", "twins are labelled for review under Soccer")
 ok([k for k in T.PAIR_OVERRIDES if "_cup" in k] == ["u35_low_scoring|soccer_u35_cup"], "one cup pair is in Production: the under's Cups scope (2026-11-06)")
 ok("team1_form_l5|soccer_team1_intl" in T.PAIR_OVERRIDES
@@ -7840,7 +7840,7 @@ eq((S.fetch_liga_btts_even("soccer_o15", universe=_lu), S.fetch_liga_u15_dog("so
    ([], []), "each lane answers only for its own domain")
 
 for _n, _sp in (("liga_btts_even", "soccer_btts"), ("liga_u15_dog", "soccer_o15")):
-    eq((S.SOURCES[_n]["sports"], S.SOURCES[_n]["baseline"]), ([_sp], "population"),
+    eq((S.SOURCES[_n]["sports"] or list(S.SOURCES[_n].get("retired_sports") or ()), S.SOURCES[_n]["baseline"]), ([_sp], "population"),     # liga_btts_even retired 2026-12-04
        f"{_n} is registered on its own domain, judged against the population")
     ok(not S.lane_paused(_n, _sp), f"{_n} is not paused")
 ok("z +3.52" in S.SOURCES["liga_btts_even"]["note"] and "4.16" in S.SOURCES["liga_btts_even"]["note"],

@@ -9,6 +9,9 @@ from datetime import datetime, timezone
 import production as PR
 import sandbox_sources as S
 import sandbox_track as T
+import sport_rows_testlib as _SRT_NC
+_KEEP_NC = _SRT_NC.running_again("liga_btts_even|soccer_btts")      # retired 2026-12-04 (test_soccer_dec4_review.py): the machinery is tested on it
+_KEEP_NC.__enter__()
 
 FAILS = []
 

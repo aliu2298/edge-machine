@@ -1894,6 +1894,10 @@ def publish(d, universe, coverage, verbose=True, now=None):
                     fixture = S.corners_fixture_key(r)
                     if fixture is None or fixture in corners_fixtures:
                         continue
+                if (S.SOURCES.get(name) or {}).get("one_per_corners_fixture_own"):       # a control: only its own earlier bets count
+                    fixture = S.corners_fixture_key(r)
+                    if fixture is None or any(S.corners_fixture_key(q) == fixture for q in prior.get((name, sport), ()) if q.get("bet")):
+                        continue
                 if sport in ONE_LANE_SPORTS and mid in one_lane.get(sport, ()):
                     continue
                 # Strictly before the start, for every source and every venue, checked at

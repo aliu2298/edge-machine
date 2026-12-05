@@ -22,6 +22,8 @@ import sandbox_sources as S
 import sport_rows_testlib as _SRT_CTU
 _KEEP_CTU = _SRT_CTU.running_again("corners_total_under|soccer_corners")   # retired 2026-11-22 (Olu): replayed here, test_retired_2026_11_22 holds the retirement
 _KEEP_CTU.__enter__()
+_KEEP_LIGA = _SRT_CTU.running_again("liga_btts_even|soccer_btts")   # retired 2026-12-04 (Olu): replayed here, test_soccer_dec4_review.py holds the retirement
+_KEEP_LIGA.__enter__()
 import sport_page as SP
 
 FAILS = []

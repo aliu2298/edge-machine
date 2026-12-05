@@ -67,7 +67,7 @@ ld = {"meta": {}, "quotes": [bet("bund_o35", "soccer_u35", "KXBUNDESLIGATOTAL-26
 row = next(r for r in B.pair_list(ld, {"pairs": {}}, show_retired=True) if r["name"] == "bund_o35")
 ok((row["side"], B.side_label(row), SC.market(ld, row)) == ("a", "Soccer · Over 3.5", "Over 3.5"),
    f"bund_o35 reads Over 3.5 in the scorecard and on the Soccer page ({B.side_label(row)!r}, {SC.market(ld, row)!r})")
-fade = next(r for r in B.pair_list({"meta": {}, "quotes": []}, {"pairs": {}}) if r["name"] == "team2_ranked_fade")
+fade = next(r for r in B.pair_list({"meta": {}, "quotes": []}, {"pairs": {}}, show_retired=True) if r["name"] == "team2_ranked_fade")      # retired 2026-12-04
 ok(B.side_label(fade) == "Soccer · Team 2+ · No · Internationals",
    f"a fade with no bets yet reads its No side, ahead of the scope ({B.side_label(fade)!r})")
 sc = CC.scorecard_rows([row])

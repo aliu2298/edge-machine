@@ -1,6 +1,7 @@
 """The Soccer page's collapsible "Club 82" block (club82.py): two Sandbox paper lanes, each with its record beside its control, the teams at 82%+ now,
 the 75-81% watch teams, recent picks and the logged skips. Percentages only. Tables carry no thead so the shared label pass names every cell for the
 phone cards. Never breaks the page: soccer_build wraps the call."""
+import datetime as dt
 import html as _h
 
 import club82 as C
@@ -32,7 +33,7 @@ def record_table(state):
     for k in C.KINDS:
         a, b = C.stats(_picks(state, C.lane(k))), C.stats(_picks(state, C.lane(k, True)))
         body += (f'<tr data-source="{esc(C.lane(k))}"><td><b>{esc(C.NAMES[k])}</b></td><td class="num">{_wl(a)}</td><td class="num">{_pct(a["ret"], True)}</td>'
-                 f'<td class="num">{_wl(b)} · {_pct(b["ret"], True)}</td><td class="num">{a["open"]}</td><td>{esc(C.status_text(a["n"]))}</td></tr>')
+                 f'<td class="num">{_wl(b)} · {_pct(b["ret"], True)}</td><td class="num">{a["open"]}</td><td>{esc("Retired " + C.ENDED_KINDS[k] if C.kind_ended(k, dt.datetime.now(dt.timezone.utc)) else C.status_text(a["n"]))}</td></tr>')
     return ('<div class="tbl"><table class="club82-record"><tr><th>Lane</th><th class="num">Won-lost</th><th class="num">Return after fees</th>'
             f'<th class="num">Every-game control</th><th class="num">Open</th><th>Read</th></tr>{body}</table></div>')
 

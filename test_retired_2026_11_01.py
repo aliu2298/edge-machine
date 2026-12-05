@@ -63,7 +63,7 @@ tsec = TRB.section(state)
 check("the team section marks T2 retired 2026-11-01 with its record, and T1 carries the re-read note",
       (re.findall(r'data-rule="(T\d)" data-retired="2026-11-01"', tsec), "−21.8% after fees at the 10-bet review" in tsec,
        "Re-read at 50 settled (Olu, 2026-11-01)" in tsec, tsec.count("data-rule=\"T1\"")), (["T2"], True, True, 1))
-check("T1 is not marked retired", 'data-rule="T1" data-retired' in tsec, False)
+check("T1 was not retired that day; it retired later (2026-12-04, test_soccer_dec4_review.py)", 'data-rule="T1" data-retired="2026-12-04"' in tsec, True)
 srules = SRB.section({"rules": {k: {"picks": []} for k in SR.RULES}})
 check("the label-rules section marks D3 retired 2026-11-01 with its record",
       (re.findall(r'data-rule="(D3)"[^>]*data-retired="([^"]+)"', srules), "+1.6% after fees past the 30-bet decision" in srules),

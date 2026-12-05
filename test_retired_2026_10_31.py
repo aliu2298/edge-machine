@@ -66,8 +66,8 @@ sec = SRB.section(state)
 marked = sorted(set(re.findall(r'data-rule="([A-Z]\d)"[^>]*data-retired="([^"]+)"', sec)))
 check("the label-rules section marks D1, C5-C7 (2026-10-31) and D2 (2026-10-24), dated with their records",
       (marked, "retired at 27: 14 won, 13 lost" in sec and "0–10 across C5-C7" in sec),
-      ([("C5", "2026-10-31"), ("C6", "2026-10-31"), ("C7", "2026-10-31"), ("D1", "2026-10-31"), ("D2", "2026-10-24"),
-       ("D3", "2026-11-01")], True))      # D3 followed on 2026-11-01 (test_retired_2026_11_01.py)
+      ([("A7", "2026-12-04"), ("B5", "2026-12-04"), ("C5", "2026-10-31"), ("C6", "2026-10-31"), ("C7", "2026-10-31"), ("D1", "2026-10-31"), ("D2", "2026-10-24"),
+       ("D3", "2026-11-01")], True))      # D3 followed on 2026-11-01 (test_retired_2026_11_01.py), A7 and B5 on 2026-12-04 (test_soccer_dec4_review.py)
 tsec = TRB.section({"rules": {k: {"picks": []} for k in TR.RULES}})
 check("the team-rules section marks T6 and T8 (2026-10-31), with their records; T2 followed on 2026-11-01",
       (sorted(re.findall(r'data-rule="(T\d)" data-retired="2026-10-31"', tsec)), "−23.0% after fees on 15 bets" in tsec, "−51.6% after fees on 11 bets" in tsec),

@@ -273,6 +273,39 @@ def label_rows(state=None):
     return live, gone_rows, quotes
 
 
+# ------------------------------------------------------------------ the Premier League over 2.5 fade (2026-12-04, Olu)
+FADE_NAME, FADE_CTRL = "pl_o25_fade", "pl_o25_fade_all"
+
+
+def fade_rows(state=None):
+    """The fade of B5 (soccer_rules.FADES) as one Sandbox row, with its every-match control as a second row that the Rules list folds inside it."""
+    import soccer_rules as SR
+    state = state if state is not None else (SR.load() if os.path.exists(SR.PATH) else {"rules": {}})
+    out = []
+    for key, name, market in (("B5F", FADE_NAME, "Over 2.5 \u00b7 NO"), ("B5X", FADE_CTRL, "Over 2.5 \u00b7 NO \u00b7 control")):
+        picks = (state.get("rules", {}).get(key) or {}).get("picks") or []
+        meta = SR.FADES[key]
+        params = [("Bet", "NO on over 2.5 goals at the real NO ask (the YES bid taken from one), taker fee 7% \u00d7 p \u00d7 (1 \u2212 p), held to Kalshi's own settlement; one entry a match"),
+                  ("Window", f"{SR.WINDOW_MIN[0]} to {SR.WINDOW_MIN[1]} minutes before kickoff, spread 5c or less, the same read the label rules use")]
+        if key == "B5F":
+            params += [("Selection", "The same matches the retired rule B5 would pick: a Premier League match where one side is O+D\u2212 and the other O+D\u2212, with the over 2.5 YES ask at 65c or less. "
+                                     "Nothing about the selection is retuned: only the side changes"),
+                       ("Look-back", "Chosen after seeing it: B5's YES side went 0 of 7 at an average 57c (priced to win 4.0). That record is the reason for looking and counts toward "
+                                     "nothing here; in-sample bets never count. Pre-registered 2026-12-04 before the first entry"),
+                       ("Control", "NO on over 2.5 on every Premier League match, same window, no selection: it shows whether the label filter adds anything to the NO side"),
+                       ("Record", f"Fresh from {SR.FADE_REGISTERED}, paper, review at 10 settled, decide at 30")]
+        else:
+            params += [("Matches", "Every Premier League match with a total market in the window, labelled or not"),
+                       ("Record", f"Fresh from {SR.FADE_REGISTERED}; the control of {FADE_NAME}, never a lane of its own")]
+        cols = [KICK, MATCH, ("Labels", lambda p: f'{(p.get("labels") or {}).get("home") or ""} v {(p.get("labels") or {}).get("away") or ""}'),
+                ("Side", lambda p: str(p.get("side") or "").upper()), PRICE, RESULT]
+        r = row(name, "soccer_o25", meta["name"], market, pick_record(picks), params_html(params), open_n=sum(p.get("status") == "open" for p in picks),
+                entries=entries_table(picks, cols))
+        r["span_days"] = span_of(p.get("start") for p in picks if p.get("status") in ("won", "lost"))
+        out.append(r)
+    return out
+
+
 # ------------------------------------------------------------------ team scoring (soccer_team_rules.py)
 SHORT = {"Premier League": "EPL", "Champions League": "UCL", "Europa League": "UEL"}
 
@@ -848,12 +881,16 @@ def africa_leg_rows(state, cols):
         ("DOG", src, sport, name, "Team 1+", False, None, "Rule",
          [("Bet", "YES on the underdog to score: the side whose to-score YES ask is under 60c, at the ask, held to settlement"),
           ("Evidence", "Post hoc, on the Nov 12 to 14 window: 14 of 21 at an average price of 39c. September: each side to score was 9.7 points underpriced on 91 sides"),
-          ("Stage", "A Production leg Nov 16 to Nov 17 2026 (Olu); back in the Sandbox Nov 17 until it has real team and matchup filters, since it is a blind "
-                    "selection. The record continues, with no reset"), pre]),
+          ("Stage", "A Production leg Nov 16 to Nov 17 2026 (Olu); back in the Sandbox Nov 17 since it is a blind selection. Approved for Production again "
+                    "(Olu, Nov 20 and again Dec 3), waiting for the March 2027 window; the follower side is deployed and the feed switch is the only step left. "
+                    "The record continues, with no reset"), pre]),
         ("U35_80", "afq_u35_80", "soccer_u35_intl", "African qualifiers · NO on over 3.5 when the NO ask is 80c or more", "Under 3.5", False, None, "Rule",
          [("Bet", "NO on over 3.5 goals only when the NO ask is 80c or more, at the ask, held to settlement"),
           ("Evidence", "Post hoc, on the Nov 12 to 14 window: 7 of 7. In the September window the same filter went 22 of 29 at 83c, about 10% under break-even"),
-          ("Stage", "Sandbox paper, not in Production: the two windows disagree"), pre]),
+          ("Disagreement", "September disagreed with November (22 of 29 at 83c, about \u221210%). All the profit so far is in the 80 to 85c band (12\u20130); 85c and above is 4\u20131. "
+                           "Read it as a small trial, not a proven edge"),
+          ("Stage", "Approved for Production as a small trial (Olu, Nov 20 and again Dec 3), waiting for the March 2027 window; the follower side is deployed and the feed "
+                    "switch is the only step left. Until then it stays Sandbox paper"), pre]),
         ("O15_V2", "afq_o15_v2", "soccer_o15_intl", "African qualifiers · YES on over 1.5 when the favourite's to-score ask is 90c or more", "Over 1.5", False, None, "Rule",
          [("Bet", "YES on over 1.5 goals only when the favourite's to-score YES ask is 90c or more (a clear mismatch), at the ask, held to settlement"),
           ("In sample", "The same rule on the Nov 12 to 14 matches: see the second line below. Shown, never counted"),
@@ -1050,6 +1087,53 @@ def arg_live_row(live_ledger, now):
                pair=f"{TP.LANE}|{TP.SPORT}", kind="In-play")
 
 
+# ------------------------------------------------------------------ retired by hand, 2026-12-04 (Olu, the Soccer review)
+# Each own-ledger lane below reached 10+ settled and lost. It moves to the Retired fold with its final record and its reason;
+# its entry writer stops (see the lane's own module); its rows stay on file and its open bets settle. Keyed by the row's name.
+RETIRED_DEC4_TAIL = " No new entries from 2026-12-04; its rows stay on file and its open bets still settle."
+RETIRED_DEC4 = {
+    "st_t1m": "5\u20139, \u221236.1% after fees on 14",
+    "t1m_sell15": "5\u20135, \u221230.4% after fees on 10",
+    "ko_bid_national": "9\u20135, \u221222.6% after fees on 14",
+    "shadow_t1_ht_sell": "8\u201314, \u221217.8% after fees on 22",
+    "p4_mid_no": "6\u20137, \u221211.8% after fees on 13",
+    "top5_dip_live_run": "6\u20136, \u221210.6% after fees on 12",
+    "mls_tie_split": "7\u201314, \u22127.9% after fees on 21",
+    "st_t1h": "8\u20136, \u22124.2% after fees on 14",
+}
+
+
+# Retired with a reason of its own (Olu, Dec 4): the whole-window read, not a count of settled bets.
+RETIRED_DEC4_WHY = {
+    "arg_dip_live_run": "0\u20132 on 2: the live run ended on 2026-12-03 and has made no bet since, so there is nothing left to read.",
+    "shadow_a7_2h_btts": "1\u20133, \u221240.0% after fees on 4; it reads its source rule A7's picks and A7 is retired, so it ends with it.",
+    "shadow_a7_ht_sell": "1\u20137, \u221264.3% after fees on 8; it reads its source rule A7's picks and A7 is retired, so it ends with it.",
+    "shadow_t1_2h_btts": "1\u20134, \u221252.0% after fees on 5; it reads its source rule T1's picks and T1 is retired, so it ends with it.",
+    "afq_o15_v2": "0\u20133 counted since the filter began, and across the whole November window the filter went 11\u20134, \u22128.6%, against every match +1.5%: "
+                  "the filter did worse than no filter.",
+}
+
+
+def retire_dec4(live):
+    """(still running, newly retired): the rows named in RETIRED_DEC4 get their retirement line and the retired verdict."""
+    keep, out = [], []
+    for r in live:
+        why = RETIRED_DEC4_WHY.get(r.get("name"))
+        if why and not r.get("gone"):
+            r["gone"] = f"Retired 2026-12-04: {why}" + RETIRED_DEC4_TAIL
+            r["v"] = "retired"
+            out.append(r)
+            continue
+        rec = RETIRED_DEC4.get(r.get("name"))
+        if rec and not r.get("gone"):
+            r["gone"] = f"Retired 2026-12-04: negative after more than 10 settled: {rec}." + RETIRED_DEC4_TAIL
+            r["v"] = "retired"
+            out.append(r)
+        else:
+            keep.append(r)
+    return keep, out
+
+
 # ------------------------------------------------------------------ everything
 def rows_and_inputs(d, st, now):
     """(live rows, retired rows, d, st): the own-ledger lanes as rows, and the page's ledger and stages with their
@@ -1061,7 +1145,7 @@ def rows_and_inputs(d, st, now):
             live, gone, extra = live + lv, gone + gn, extra + qs
         except Exception as exc:                                # noqa: BLE001
             print(f"soccer_lanes: {fn.__name__} failed: {type(exc).__name__}: {exc}")
-    for fn in (contender_rows, sa_rows, btts_sa_rows, lambda: (flipped_rows() + piggyback_rows() + shadow_rows(), [])):
+    for fn in (contender_rows, sa_rows, btts_sa_rows, lambda: (flipped_rows() + piggyback_rows() + shadow_rows() + fade_rows(), [])):
         try:
             lv, gn = fn()
             live, gone = live + lv, gone + gn
@@ -1151,6 +1235,8 @@ def rows_and_inputs(d, st, now):
     except Exception as exc:                                    # noqa: BLE001
         print(f"soccer_lanes: the Argentina dip in Production failed: {type(exc).__name__}: {exc}")
     # A row built already retired (the Nations League watch, the over 3.5 cheap NO, 2026-11-16) goes to the Retired fold.
+    live, newly = retire_dec4(live)
+    gone += newly
     gone += [r for r in live if r.get("gone")]
     live = [r for r in live if not r.get("gone")]
     return live, gone, d, st
