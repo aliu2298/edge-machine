@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-05T12:01:47.222738+00:00",
+ "last_run": "2026-12-05T12:32:02.864267+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -6547,7 +6547,31 @@
    "picks": []
   },
   "X-SerieA-2.5-yes": {
-   "picks": []
+   "picks": [
+    {
+     "ask": 0.64,
+     "bid": 0.63,
+     "event": "KXSERIEATOTAL-26DEC05MONCOM",
+     "group": "B",
+     "id": "X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC05MONCOM",
+     "labels": {
+      "away": "O+D-",
+      "home": "O+D+"
+     },
+     "league": "Serie A",
+     "line": 2.5,
+     "logged": "2026-12-05T12:32:02.864267+00:00",
+     "match": "Monza v Como",
+     "price": 0.64,
+     "rule": "X-SerieA-2.5-yes",
+     "side": "yes",
+     "start": "2026-12-05T14:00Z",
+     "status": "open",
+     "ticker": "KXSERIEATOTAL-26DEC05MONCOM-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Monza v Como \u00b7 Over 2.5 YES 0.64"
+    }
+   ]
   },
   "X-UEFANationsLeague-2.5-no": {
    "picks": []
@@ -6557,14 +6581,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-02T19:19:51.158809+00:00",
-   "candidates": 2,
-   "due": 11,
-   "labelled": 11,
-   "matched": 2,
-   "new": 0
-  },
   {
    "at": "2026-12-02T19:34:40.849613+00:00",
    "candidates": 2,
@@ -6964,6 +6980,14 @@
    "labelled": 3,
    "matched": 2,
    "new": 0
+  },
+  {
+   "at": "2026-12-05T12:32:02.864267+00:00",
+   "candidates": 2,
+   "due": 3,
+   "labelled": 3,
+   "matched": 2,
+   "new": 1
   }
  ],
  "version": "soccer-rules-v1"
