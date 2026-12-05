@@ -929,10 +929,12 @@ def o35_row(state=None):
     state = state if state is not None else (O.load() if os.path.exists(O.PATH) else O.load("/nonexistent"))
     entries = [e for e in state.get("entries") or [] if e.get("version") == O.VERSION]
     s = CR.stats([r for r in O.trade_rows(entries, field="honest") if r["variant"] == OB.HEAD])
-    return row(OP.LANE, OP.SPORT, f"{O.LABEL}", "Under 3.5 · in-play",
-               inplay_record(s["n"], s["won"], s["roi"], s["z"]), OB.panel(state), prod=False, pair=None, gone=O35_RETIRED["original"],
-               anchor="cheap-side", kind="In-play",
-               note=f"Record: v4 re-scored under the honesty rules, headline exit (bid {round(O.HEADLINE * 100)}c, sell at {O.HEAD_MULT:g}x).")
+    r = row(OP.LANE, OP.SPORT, f"{O.LABEL}", "Under 3.5 · in-play",
+            inplay_record(s["n"], s["won"], s["roi"], s["z"]), OB.panel(state), prod=False, pair=None, gone=O35_RETIRED["original"],
+            anchor="cheap-side", kind="In-play",
+            note=f"Record: v4 re-scored under the honesty rules, headline exit (bid {round(O.HEADLINE * 100)}c, sell at {O.HEAD_MULT:g}x).")
+    r["span_days"] = span_of(e.get("night") for e in entries)             # 2026-12-04: the dates the record covers (a retired row still says them)
+    return r
 
 
 def o35_v5_row(state=None):
@@ -943,9 +945,11 @@ def o35_v5_row(state=None):
     state = state if state is not None else (O.load() if os.path.exists(O.PATH) else O.load("/nonexistent"))
     es = [e for e in state.get("entries") or [] if e.get("night", "") >= O.SINCE_V5 and "v5" in e]
     s = CR.stats([r for r in O.trade_rows(es, field="v5") if r["variant"] == OB.HEAD])
-    return row("o35_cheap_no_v5", OP.SPORT, O.V5_LABEL, "Under 3.5 · in-play",
-               inplay_record(s["n"], s["won"], s["roi"], s["z"]), OB.v5_panel(state), prod=False, pair=None, gone=O35_RETIRED["v5"],
-               anchor="o35-v5", kind="In-play", note="Record: the 10c bid cancelled at minute 80, sell at 4x, honest rules, fresh from 2026-11-06.")
+    r = row("o35_cheap_no_v5", OP.SPORT, O.V5_LABEL, "Under 3.5 · in-play",
+            inplay_record(s["n"], s["won"], s["roi"], s["z"]), OB.v5_panel(state), prod=False, pair=None, gone=O35_RETIRED["v5"],
+            anchor="o35-v5", kind="In-play", note="Record: the 10c bid cancelled at minute 80, sell at 4x, honest rules, fresh from 2026-11-06.")
+    r["span_days"] = span_of(e.get("night") for e in es)
+    return r
 
 
 # 2026-11-16 (Olu): the over 3.5 cheap NO is retired, all three rows (o35_cheap_no.RETIRED_ON stops new games; the rows and their records stay).
@@ -966,8 +970,10 @@ def o35_live_row():
         ("Why it stopped", "Paper showed sells printing within a minute of the fill; live fills came 68 to 131 minutes in, behind the queue. "
                            "The paper lane is being re-scored under queue and latency rules before it returns."),
     ])
-    return row("o35_cheap_no_wave_live", OP.SPORT, "Over 3.5 cheap NO · live run (ended)", "Under 3.5 · in-play", a, details,
-               prod=False, pair=None, kind="In-play", note="The follower's own fills, closed.", gone=O35_RETIRED["live"])
+    r = row("o35_cheap_no_wave_live", OP.SPORT, "Over 3.5 cheap NO · live run (ended)", "Under 3.5 · in-play", a, details,
+            prod=False, pair=None, kind="In-play", note="The follower's own fills, closed.", gone=O35_RETIRED["live"])
+    r["span_days"] = [dt.date.fromisoformat(OP.MOVED_ON), dt.date.fromisoformat(L["ended"])]
+    return r
 
 
 def ere_draw_maker_row(state=None):
