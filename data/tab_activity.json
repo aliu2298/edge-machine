@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T10:59Z",
+ "generated": "2026-12-05T11:07Z",
  "rule": "active = not retired, not a baseline, a bet or an open pick in its current record window",
  "tabs": {
   "commodities": {
@@ -90,6 +90,8 @@
     "btts_form_l10|soccer_btts_intl",
     "btts_sa_arg",
     "btts_sa_no",
+    "corners_fav_fade_all|soccer_corners",
+    "corners_fav_fade|soccer_corners",
     "corners_ucl_fade|soccer_corners",
     "ere_draw_home|soccer",
     "ere_draw_maker",
@@ -104,6 +106,7 @@
     "o15_ranked|soccer_o15_intl",
     "p4_late_over",
     "p4_late_under",
+    "pl_o25_fade_all",
     "quiet_first_half",
     "safe_stakes_multis",
     "sr_a1",
