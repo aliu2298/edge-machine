@@ -79,6 +79,27 @@ rec = B.records(st)
 check("four rows, kept apart", (sorted(rec), rec["ufc"]["games"], rec["nfl"]["games"], rec["boxing"]["games"]), (["boxing", "cricket", "nfl", "ufc"], 1, 1, 0))
 check("one fill an event in the first-fill column of the dump test", rec["ufc"]["first"]["n"] <= rec["ufc"]["headline"]["n"], True)
 
+print("\ncricket retired 2026-12-03 (Olu)")
+import bs_bid_build as _BB
+import tab_activity as _TA
+_rc = B.records(B.load())["cricket"]
+check("the retired read names the date and the reason", (_rc["read"].startswith("retired 2026-12-03: negative on every column"), "three fills short of the 60 read" in _rc["read"]), (True, True))
+check("the frozen record: 57 fills, 60 on the 2-second column, 24 first fills", (_rc["headline"]["n"], _rc["compare"]["n"], _rc["first"]["n"]), (57, 60, 24))
+check("every column is negative", all(_rc[k]["roi"] < 0 for k in ("headline", "compare", "first")), True)
+check("the retired group is not replayed any more", B.todo([dict(event_ticker="KXT20MATCH-26DEC05AAABBB", markets=[dict(ticker="X", result="yes")])], B.empty(), "KXT20MATCH"), [])
+check("the replay job reads no cricket series", all(B.GROUPS[B.GROUP_OF[s]].get("retired") is None for s in B.GROUP_OF if B.GROUP_OF[s] != "cricket"), True)
+check("a match is 'matches' in the plural, never 'matchs'", (_BB._plural("match", 348), _BB._plural("match", 1), _BB._plural("fight", 2), _BB._plural("game", 3)), ("matches", "match", "fights", "games"))
+check("the page text has no 'matchs'", "matchs" in _BB.section(["cricket"], st, anchor="bs-bid-cricket"), False)
+_rows = [r for r in _TA.kept_rows("cricket") if r[0].startswith("Cricket · Kalshi before-start bid")]
+check("the Archives keeps three retired rows with their own unique names", ([r[1] for r in _rows], len({r[0] for r in _rows})), (["retired"] * 3, 3))
+import site_chrome as _SC
+check("Cricket is held out of the nav by hand from 2026-12-03, with its archive note", ("cricket" in _TA.RETIRED_TABS, "retired 2026-12-03" in _TA.NOTES["cricket"]), (True, True))
+check("no nav has a Cricket pill off its own page, and every nav link points at a built page",
+      ("cricket" in [k for k, _l, _h in _SC.shown_pages("sandbox")], [h for _k, _l, h in _SC.shown_pages("sandbox") if h.split("#")[0].lstrip("./") not in set(_SC.PAGE_FILES.values()) | {"sandbox.html", "production.html"}]),
+      (False, []))
+check("the Archives entry still links the built Cricket page", 'href="./cricket.html"' in _TA.archive_html(), True)
+check("none of them is named just 'Polymarket'", [r[0] for r in _rows if r[0] == "Polymarket"], [])
+
 print("\ncricket's own read: 30 and 60 fills, positive at both, above +5% at 60")
 mkrow = lambda i, roi: (roi, f"E{i}", dict(day=f"2026-11-{14 + i // 20:02d}", fill=i, ticker=f"t{i}", back=True, sold=True))
 def cr(rois):

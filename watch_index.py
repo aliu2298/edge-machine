@@ -40,6 +40,8 @@ def rows():
         where = {"ufc": ("./fights.html#bs-bid-ufc", "Fights"), "boxing": ("./fights.html#bs-bid-boxing", "Fights"),
                  "nfl": ("./nfl.html#bs-bid-nfl", "NFL"), "cricket": ("./cricket.html#bs-bid-cricket", "Cricket")}
         for g, (href, page) in where.items():
+            if B.GROUPS[g].get("retired"):               # cricket retired 2026-12-03 (Olu): its frozen record is on the Archives page (tab_activity)
+                continue
             r = rec[g]
             out.append(_row(f"bs_bid_{g}", f"{B.GROUPS[g]['label']} · before-start bid · paper watch", href, page, r["games"], r["headline"]["n"], r["headline"]["roi"], r["read"]))
     except Exception:                                           # noqa: BLE001

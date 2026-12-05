@@ -27,9 +27,10 @@ PATH = os.path.join(ROOT, "data", "tab_activity.json")
 TABS = ("nba", "nfl", "nhl", "soccer", "tennis", "cricket", "crypto", "commodities", "econ_daily", "finance_daily", "culture", "fights")
 # The one line an archived tab's Archives entry carries (2026-11-05). A tab archived with no note here gets the rule's words.
 NOTES = {
-    "cricket": ("Archived 2026-11-05 (Olu: if nothing is running, archive it): Oddspedia and Cricket consensus are retired, "
-                "and Polymarket (international) has logged no cricket bet on its current record (6 bets Sep 13-19, before "
-                "its 2026-10-12 reset). It is not retired: it keeps logging, and the tab returns on its first pick."),
+    "cricket": ("Archived 2026-11-05 (Olu: if nothing is running, archive it): Oddspedia and Cricket consensus are retired, and Polymarket (international) "
+                "has logged no cricket bet on its current record (6 bets Sep 13-19, before its 2026-10-12 reset). Its last watch, the Kalshi before-start "
+                "bid, was retired 2026-12-03 (Olu): negative on every column, 57 fills in 24 of 348 matches watched, −12.7% at 25 seconds, −18.2% at "
+                "2 seconds, −6.7% on the first fill of each match. Held out of the nav by hand from then; the ledgers and records are kept."),
     "nhl": ("Archived 2026-11-11 (Olu: END NHL for now): both NHL goal lanes are retired, NHL over YES after a goal "
             "6-1 (−9.3%, 7 bets) and NHL puck line NO after a goal 0-1 (1 bet). No edge in two full NHL studies (Oct 30, "
             "Nov 8): moneyline, totals and puck line priced fairly. Paused until something new comes up; the ledger and the "
@@ -58,7 +59,7 @@ NOTES = {
 PINNED = {}
 # Tabs taken out of the nav by hand (2026-11-11, Olu: "END NHL for now"): archived on every check, whatever its adapter says
 # (an adapter error never brings it back), and its Archives entry keeps the retired lanes with their final records.
-RETIRED_TABS = {"nhl": "2026-11-11", "nfl": "2026-11-11", "culture": "2026-11-28", "tennis": "2026-11-28"}
+RETIRED_TABS = {"nhl": "2026-11-11", "nfl": "2026-11-11", "culture": "2026-11-28", "tennis": "2026-11-28", "cricket": "2026-11-05"}
 
 
 def _row_active(r):
@@ -361,6 +362,25 @@ def _tennis_kept():
     return out
 
 
+def _cricket_kept():
+    """The Kalshi before-start bid paper watch on cricket, retired 2026-12-03 (Olu): its three frozen columns, each its own row with its own name."""
+    import bs_bid as BS
+    import sandbox_build as B
+    out = []
+    try:
+        r = BS.records(BS.load())["cricket"]
+        why = f'retired {BS.GROUPS["cricket"]["retired"]["on"]}: negative on every column; three fills short of the 60 read'
+        for label, key, kind in (("Cricket · Kalshi before-start bid · paper watch · 25 seconds (headline)", "headline", "fills"),
+                                 ("Cricket · Kalshi before-start bid · paper watch · 2 seconds", "compare", "fills"),
+                                 ("Cricket · Kalshi before-start bid · paper watch · first fill of each match", "first", "matches")):
+            c = r[key]
+            out.append((label, "retired", f'{c["n"]} {kind}' + (f' in {r["first"]["n"]} of {r["games"]} matches watched' if key == "headline" else ""),
+                        "—" if c["roi"] is None else B.pct(c["roi"], sign=True), why))
+    except Exception:                                           # noqa: BLE001
+        pass
+    return out
+
+
 def kept_rows(tab, d=None, st=None):
     """(lane, status, record, roi, note) for every lane an archived tab keeps: its retired lanes and baselines, and a
     registered lane with no pick on its current record. Records are each engine's own, as its page shows them."""
@@ -395,6 +415,8 @@ def kept_rows(tab, d=None, st=None):
         out += _culture_kept()
     if tab == "tennis":
         out += _tennis_kept()
+    if tab == "cricket":
+        out += _cricket_kept()
     if tab == "fights":
         import fights_split as FS
         import mentions_split as MS
