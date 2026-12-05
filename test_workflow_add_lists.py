@@ -43,7 +43,7 @@ WRITES = {
         "shadows.py": [shadows.GROUPS["soccer"]],
         "soccer_rules_production.py": [],                  # the derived feed: staged by --derived
     },
-    "club82.yml": {"club82.py": [club82.PATH]},
+    "club82.yml": {"club82.py": [club82.PATH], "club82_production.py": []},   # the derived feed: staged by --derived
     "nba-qlines.yml": {"nba_qlines.py": [nba_qlines.PATH, nba_qlines.GAMES_PATH]},
     "soccer-team-rules.yml": {
         "soccer_team_rules.py": [soccer_team_rules.PATH], "shadows.py": [shadows.GROUPS["team"]],
