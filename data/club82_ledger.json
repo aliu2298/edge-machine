@@ -115,13 +115,6 @@
    },
    {
     "median": 0.5,
-    "n": 13,
-    "name": "Brighton & Hove Albion",
-    "rate": 0.5385,
-    "safe": null
-   },
-   {
-    "median": 0.5,
     "n": 14,
     "name": "Chelsea",
     "rate": 0.6429,
@@ -143,9 +136,9 @@
    },
    {
     "median": 0.5,
-    "n": 11,
+    "n": 12,
     "name": "Eintracht Frankfurt",
-    "rate": 0.5455,
+    "rate": 0.5833,
     "safe": 0.5
    },
    {
@@ -227,13 +220,6 @@
    },
    {
     "median": 0.5,
-    "n": 15,
-    "name": "Real Sociedad",
-    "rate": 0.5333,
-    "safe": null
-   },
-   {
-    "median": 0.5,
     "n": 12,
     "name": "SC Freiburg",
     "rate": 0.5833,
@@ -269,16 +255,16 @@
    },
    {
     "median": 0.5,
-    "n": 19,
+    "n": 20,
     "name": "Villarreal",
-    "rate": 0.6316,
+    "rate": 0.65,
     "safe": null
    },
    {
     "median": 0.5,
-    "n": 11,
+    "n": 12,
     "name": "Werder Bremen",
-    "rate": 0.7273,
+    "rate": 0.6667,
     "safe": 0.5
    },
    {
@@ -287,6 +273,13 @@
     "name": "Brest",
     "rate": 0.5,
     "safe": 0.5
+   },
+   {
+    "median": 0.0,
+    "n": 14,
+    "name": "Brighton & Hove Albion",
+    "rate": 0.5,
+    "safe": null
    },
    {
     "median": 0.0,
@@ -327,6 +320,13 @@
     "median": 0.0,
     "n": 12,
     "name": "Paris FC",
+    "rate": 0.5,
+    "safe": null
+   },
+   {
+    "median": 0.0,
+    "n": 16,
+    "name": "Real Sociedad",
     "rate": 0.5,
     "safe": null
    },
@@ -570,13 +570,6 @@
    },
    {
     "median": -0.5,
-    "n": 13,
-    "name": "Nottingham Forest",
-    "rate": 0.3077,
-    "safe": null
-   },
-   {
-    "median": -0.5,
     "n": 14,
     "name": "Osasuna",
     "rate": 0.2857,
@@ -724,6 +717,13 @@
    },
    {
     "median": -1.0,
+    "n": 14,
+    "name": "Nottingham Forest",
+    "rate": 0.2857,
+    "safe": null
+   },
+   {
+    "median": -1.0,
     "n": 12,
     "name": "Troyes",
     "rate": 0.3333,
@@ -824,9 +824,9 @@
    },
    {
     "median": 1.5,
-    "n": 13,
+    "n": 14,
     "name": "Brighton & Hove Albion",
-    "rate": 0.6923,
+    "rate": 0.7143,
     "safe": 5.5
    },
    {
@@ -943,9 +943,9 @@
    },
    {
     "median": 1.5,
-    "n": 13,
+    "n": 14,
     "name": "Nottingham Forest",
-    "rate": 0.6923,
+    "rate": 0.7143,
     "safe": 4.5
    },
    {
@@ -1398,9 +1398,9 @@
    },
    {
     "median": -0.5,
-    "n": 11,
+    "n": 12,
     "name": "Eintracht Frankfurt",
-    "rate": 0.2727,
+    "rate": 0.3333,
     "safe": 5.5
    },
    {
@@ -1482,9 +1482,9 @@
    },
    {
     "median": -0.5,
-    "n": 15,
+    "n": 16,
     "name": "Real Sociedad",
-    "rate": 0.4667,
+    "rate": 0.4375,
     "safe": 5.5
    },
    {
@@ -1531,16 +1531,16 @@
    },
    {
     "median": -0.5,
-    "n": 19,
+    "n": 20,
     "name": "Villarreal",
-    "rate": 0.4737,
+    "rate": 0.45,
     "safe": 5.5
    },
    {
     "median": -0.5,
-    "n": 11,
+    "n": 12,
     "name": "Werder Bremen",
-    "rate": 0.2727,
+    "rate": 0.3333,
     "safe": 5.5
    },
    {
@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-05",
- "last_run": "2026-12-05T19:15:29.864683+00:00",
+ "last_run": "2026-12-05T19:30:29.648724+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -7424,16 +7424,19 @@
      "logged": "2026-12-05T16:45:30.606742+00:00",
      "match": "Nottingham Forest v Brighton & Hove Albion",
      "opponent": "Brighton & Hove Albion",
+     "payout": 0.0,
      "price": 0.32,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "7/13",
       "home": "4/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-05T19:30:29.648724+00:00",
      "side": "yes",
      "start": "2026-12-05T17:30Z",
-     "status": "open",
+     "status": "lost",
      "team": "Nottingham Forest",
      "team_side": "home",
      "ticker": "KXEPLTEAMTOTAL-26DEC05NFOBRI-NFO2"
@@ -7450,16 +7453,19 @@
      "logged": "2026-12-05T16:45:30.606742+00:00",
      "match": "Nottingham Forest v Brighton & Hove Albion",
      "opponent": "Nottingham Forest",
+     "payout": 0.0,
      "price": 0.41,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "7/13",
       "home": "4/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-05T19:30:29.648724+00:00",
      "side": "yes",
      "start": "2026-12-05T17:30Z",
-     "status": "open",
+     "status": "lost",
      "team": "Brighton & Hove Albion",
      "team_side": "away",
      "ticker": "KXEPLTEAMTOTAL-26DEC05NFOBRI-BRI2"
@@ -7476,16 +7482,19 @@
      "logged": "2026-12-05T16:45:30.606742+00:00",
      "match": "Villarreal v Real Sociedad",
      "opponent": "Real Sociedad",
+     "payout": 1.0,
      "price": 0.62,
+     "profit": 57.11,
      "qualifying": false,
      "rates": {
       "away": "8/15",
       "home": "12/19"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-05T19:30:29.648724+00:00",
      "side": "yes",
      "start": "2026-12-05T17:30Z",
-     "status": "open",
+     "status": "won",
      "team": "Villarreal",
      "team_side": "home",
      "ticker": "KXLALIGATEAMTOTAL-26DEC05VILRSO-VIL2"
@@ -7502,16 +7511,19 @@
      "logged": "2026-12-05T16:45:30.606742+00:00",
      "match": "Villarreal v Real Sociedad",
      "opponent": "Villarreal",
+     "payout": 0.0,
      "price": 0.43,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "8/15",
       "home": "12/19"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-05T19:30:29.648724+00:00",
      "side": "yes",
      "start": "2026-12-05T17:30Z",
-     "status": "open",
+     "status": "lost",
      "team": "Real Sociedad",
      "team_side": "away",
      "ticker": "KXLALIGATEAMTOTAL-26DEC05VILRSO-RSO2"
@@ -12405,11 +12417,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-30T22:00:31.957186+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-01T06:57:06.183537+00:00",
    "due": 0,
    "new": 0
@@ -12658,6 +12665,11 @@
    "at": "2026-12-05T19:15:29.864683+00:00",
    "due": 2,
    "new": 0
+  },
+  {
+   "at": "2026-12-05T19:30:29.648724+00:00",
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
@@ -12730,11 +12742,11 @@
     "since": null
    },
    {
-    "hits": 12,
-    "n": 19,
+    "hits": 13,
+    "n": 20,
     "name": "Villarreal",
     "qualifies": false,
-    "rate": 0.631578947368421,
+    "rate": 0.65,
     "since": null
    },
    {
@@ -12827,10 +12839,10 @@
    },
    {
     "hits": 8,
-    "n": 15,
+    "n": 16,
     "name": "Real Sociedad",
     "qualifies": false,
-    "rate": 0.5333333333333333,
+    "rate": 0.5,
     "since": null
    },
    {
@@ -12883,10 +12895,10 @@
    },
    {
     "hits": 4,
-    "n": 13,
+    "n": 14,
     "name": "Nottingham Forest",
     "qualifies": false,
-    "rate": 0.3076923076923077,
+    "rate": 0.2857142857142857,
     "since": null
    },
    {
@@ -13107,10 +13119,10 @@
    },
    {
     "hits": 7,
-    "n": 13,
+    "n": 14,
     "name": "Brighton & Hove Albion",
     "qualifies": false,
-    "rate": 0.5384615384615384,
+    "rate": 0.5,
     "since": null
    },
    {
@@ -13338,11 +13350,11 @@
     "since": null
    },
    {
-    "hits": 6,
-    "n": 11,
+    "hits": 7,
+    "n": 12,
     "name": "Eintracht Frankfurt",
     "qualifies": false,
-    "rate": 0.5454545454545454,
+    "rate": 0.5833333333333334,
     "since": null
    },
    {
@@ -13435,10 +13447,10 @@
    },
    {
     "hits": 8,
-    "n": 11,
+    "n": 12,
     "name": "Werder Bremen",
     "qualifies": false,
-    "rate": 0.7272727272727273,
+    "rate": 0.6666666666666666,
     "since": null
    },
    {
@@ -13621,10 +13633,10 @@
    },
    {
     "hits": 9,
-    "n": 19,
+    "n": 20,
     "name": "Villarreal",
     "qualifies": false,
-    "rate": 0.47368421052631576,
+    "rate": 0.45,
     "since": null
    },
    {
@@ -13717,10 +13729,10 @@
    },
    {
     "hits": 7,
-    "n": 15,
+    "n": 16,
     "name": "Real Sociedad",
     "qualifies": false,
-    "rate": 0.4666666666666667,
+    "rate": 0.4375,
     "since": null
    },
    {
@@ -13772,11 +13784,11 @@
     "since": "2026-11-21"
    },
    {
-    "hits": 9,
-    "n": 13,
+    "hits": 10,
+    "n": 14,
     "name": "Nottingham Forest",
     "qualifies": false,
-    "rate": 0.6923076923076923,
+    "rate": 0.7142857142857143,
     "since": null
    },
    {
@@ -13996,11 +14008,11 @@
     "since": "2026-11-28"
    },
    {
-    "hits": 9,
-    "n": 13,
+    "hits": 10,
+    "n": 14,
     "name": "Brighton & Hove Albion",
     "qualifies": false,
-    "rate": 0.6923076923076923,
+    "rate": 0.7142857142857143,
     "since": null
    },
    {
@@ -14228,11 +14240,11 @@
     "since": null
    },
    {
-    "hits": 3,
-    "n": 11,
+    "hits": 4,
+    "n": 12,
     "name": "Eintracht Frankfurt",
     "qualifies": false,
-    "rate": 0.2727272727272727,
+    "rate": 0.3333333333333333,
     "since": null
    },
    {
@@ -14324,11 +14336,11 @@
     "since": null
    },
    {
-    "hits": 3,
-    "n": 11,
+    "hits": 4,
+    "n": 12,
     "name": "Werder Bremen",
     "qualifies": false,
-    "rate": 0.2727272727272727,
+    "rate": 0.3333333333333333,
     "since": null
    },
    {
