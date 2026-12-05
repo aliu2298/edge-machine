@@ -10120,7 +10120,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-05T19:28:16.758002+00:00",
+ "last_run": "2026-12-05T19:35:51.673336+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -28888,14 +28888,14 @@
    ],
    "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC05NFOBRI-11\", \"a\"]]",
    "price": 0.37,
-   "profit": null,
+   "profit": -1.0,
    "scope": "soccer_corners",
-   "settled": null,
+   "settled": "2026-12-05T19:35:33+00:00",
    "side": "a",
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXLALIGACORNERS-26DEC05VILRSO-12",
@@ -28913,14 +28913,14 @@
    ],
    "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC05VILRSO-12\", \"a\"]]",
    "price": 0.41,
-   "profit": null,
+   "profit": 1.439,
    "scope": "soccer_corners",
-   "settled": null,
+   "settled": "2026-12-05T19:35:33+00:00",
    "side": "a",
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXSCOTTISHPREMTOTAL-26DEC05MOTKIL-4",
