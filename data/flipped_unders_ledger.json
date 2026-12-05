@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-05T11:16:51.165125+00:00",
+ "last_run": "2026-12-05T11:32:03.639392+00:00",
  "registered": "2026-11-21",
  "rules": {
   "FU": {
@@ -236,18 +236,37 @@
      "title": "Will over 2.5 goals be scored?",
      "under_no": 0.47,
      "why": "C6 would pick Lyon O-D- v AS Monaco O+D- (under NO 0.47) \u00b7 flipped: over 2.5 YES 0.54"
+    },
+    {
+     "ask": 0.54,
+     "bid": 0.53,
+     "event": "KXSUPERLIGTOTAL-26DEC05AMSALA",
+     "id": "FU:KXSUPERLIGTOTAL-26DEC05AMSALA:2.5",
+     "labels": {
+      "away": "O-D+",
+      "home": "O+D-"
+     },
+     "league": "Turkish Super Lig",
+     "line": 2.5,
+     "logged": "2026-12-05T11:32:03.639392+00:00",
+     "match": "Amed SFK v Alanyaspor",
+     "price": 0.54,
+     "rule": "FU",
+     "side": "yes",
+     "sources": [
+      "C7"
+     ],
+     "start": "2026-12-05T13:00Z",
+     "status": "open",
+     "ticker": "KXSUPERLIGTOTAL-26DEC05AMSALA-3",
+     "title": "Will over 2.5 goals be scored?",
+     "under_no": 0.47,
+     "why": "C7 would pick Amed SFK O+D- v Alanyaspor O-D+ (under NO 0.47) \u00b7 flipped: over 2.5 YES 0.54"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-12-02T18:18:03.496002+00:00",
-   "due": 6,
-   "matched": 0,
-   "new": 0,
-   "selected": 0
-  },
   {
    "at": "2026-12-02T18:32:06.392360+00:00",
    "due": 6,
@@ -597,6 +616,13 @@
    "matched": 0,
    "new": 0,
    "selected": 0
+  },
+  {
+   "at": "2026-12-05T11:32:03.639392+00:00",
+   "due": 2,
+   "matched": 1,
+   "new": 1,
+   "selected": 1
   }
  ],
  "version": "flipped-unders-v1"
