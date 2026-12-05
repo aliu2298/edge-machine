@@ -9715,9 +9715,9 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC05BOUHUL\", \"no\"]]",
    "price": 0.44,
-   "profit": null,
+   "profit": 1.187,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-05T17:16:38.001684+00:00",
    "side": "no",
    "snapshot": {
     "as_of": "2026-12-05T13:31:56.691639+00:00",
@@ -9786,12 +9786,12 @@
    },
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   }
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-05T17:12:51.881101+00:00",
+ "last_run": "2026-12-05T17:33:42.063083+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -28272,14 +28272,14 @@
    ],
    "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC05RVCLEV-12\", \"a\"]]",
    "price": 0.33,
-   "profit": null,
+   "profit": 2.0303,
    "scope": "soccer_corners",
-   "settled": null,
+   "settled": "2026-12-05T17:33:34+00:00",
    "side": "a",
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXLALIGATOTAL-26DEC05SANDEP-3",
@@ -28547,14 +28547,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC05AVLCRY\", \"no\"]]",
    "price": 0.4,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-05T17:16:38.001684+00:00",
    "side": "no",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXEPLTOTAL-26DEC05BOUHUL-3",
@@ -28572,14 +28572,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC05BOUHUL\", \"no\"]]",
    "price": 0.44,
-   "profit": null,
+   "profit": 1.187,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-05T17:16:38.001684+00:00",
    "side": "no",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXEPLTOTAL-26DEC05LEEIPS-3",
