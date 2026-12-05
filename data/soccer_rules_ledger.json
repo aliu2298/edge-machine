@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-05T17:01:53.352646+00:00",
+ "last_run": "2026-12-05T17:16:38.001684+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -3186,11 +3186,14 @@
      "line": 2.5,
      "logged": "2026-12-05T13:31:56.691639+00:00",
      "match": "AFC Bournemouth v Hull City",
+     "payout": 1.0,
      "price": 0.44,
+     "profit": 118.7,
      "rule": "B5X",
+     "settled": "2026-12-05T17:16:38.001684+00:00",
      "side": "no",
      "start": "2026-12-05T15:00Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXEPLTOTAL-26DEC05BOUHUL-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "AFC Bournemouth v Hull City \u00b7 Under 2.5 NO 0.44"
@@ -3209,11 +3212,14 @@
      "line": 2.5,
      "logged": "2026-12-05T13:31:56.691639+00:00",
      "match": "Aston Villa v Crystal Palace",
+     "payout": 0.0,
      "price": 0.4,
+     "profit": -100.0,
      "rule": "B5X",
+     "settled": "2026-12-05T17:16:38.001684+00:00",
      "side": "no",
      "start": "2026-12-05T15:00Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXEPLTOTAL-26DEC05AVLCRY-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Aston Villa v Crystal Palace \u00b7 Under 2.5 NO 0.40"
@@ -7307,14 +7313,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-03T16:01:55.656514+00:00",
-   "candidates": 0,
-   "due": 1,
-   "labelled": 1,
-   "matched": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-03T16:32:14.405155+00:00",
    "candidates": 0,
    "due": 1,
@@ -7712,6 +7710,14 @@
    "due": 6,
    "labelled": 6,
    "matched": 5,
+   "new": 0
+  },
+  {
+   "at": "2026-12-05T17:16:38.001684+00:00",
+   "candidates": 1,
+   "due": 2,
+   "labelled": 2,
+   "matched": 1,
    "new": 0
   }
  ],
