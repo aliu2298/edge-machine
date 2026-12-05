@@ -1299,6 +1299,10 @@
    "entries": "entered",
    "pool": "entered"
   },
+  "[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXLALIGACORNERS-26DEC05BARRCC-11\", \"a\"]]": {
+   "at": "2026-12-05T16:03:57.930676+00:00",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC05BOUHUL-12\", \"a\"]]": {
    "at": "2026-12-05T11:07:50.595569+00:00",
    "entries": "duplicate",
@@ -1307,6 +1311,10 @@
   "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC05NFOBRI-11\", \"a\"]]": {
    "at": "2026-12-05T13:33:49.729711+00:00",
    "pool": "entered"
+  },
+  "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC05BARRCC-11\", \"a\"]]": {
+   "at": "2026-12-05T16:03:57.930676+00:00",
+   "pool": "duplicate"
   },
   "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC05RVCLEV-12\", \"a\"]]": {
    "at": "2026-12-05T11:18:15.649176+00:00",
@@ -9743,7 +9751,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-05T15:49:07.758041+00:00",
+ "last_run": "2026-12-05T16:03:57.930676+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -28599,14 +28607,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-SaudiProLeague-2.5-yes\", [\"X-SaudiProLeague-2.5-yes:KXSAUDIPLTOTAL-26DEC05RIYHAZ\", \"yes\"]]",
    "price": 0.53,
-   "profit": null,
+   "profit": 0.8267,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-05T15:46:39.813677+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXSCOTTISHPREMTOTAL-26DEC05ABEDUU-4",
@@ -28781,6 +28789,31 @@
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXLALIGACORNERS-26DEC05BARRCC-11",
+   "entered_at": "2026-12-05T16:03:57.930676+00:00",
+   "entities": [
+    "Barcelona",
+    "Celta Vigo"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXLALIGACORNERS-26DEC05BARRCC-11\", \"a\"]]",
+   "lane": "corners_fav_fade",
+   "logged": "2026-12-05T16:03:40+00:00",
+   "matched": [
+    "Barcelona",
+    "Celta Vigo"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXLALIGACORNERS-26DEC05BARRCC-11\", \"a\"]]",
+   "price": 0.4,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
    "status": "open"
   }
  ],
