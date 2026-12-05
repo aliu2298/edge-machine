@@ -10120,7 +10120,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-05T19:35:51.673336+00:00",
+ "last_run": "2026-12-05T19:43:27.516431+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -29288,14 +29288,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"A2\", [\"A2:KXBUNDESLIGATOTAL-26DEC05SGESVW\", \"yes\"]]",
    "price": 0.45,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-05T19:32:13.470193+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXEPLTOTAL-26DEC05NFOBRI-3",
@@ -29313,14 +29313,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC05NFOBRI\", \"no\"]]",
    "price": 0.53,
-   "profit": null,
+   "profit": 0.8267,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-05T19:32:13.470193+00:00",
    "side": "no",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXLALIGATOTAL-26DEC05VILRSO-3",
@@ -29338,14 +29338,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-LaLiga-2.5-yes\", [\"X-LaLiga-2.5-yes:KXLALIGATOTAL-26DEC05VILRSO\", \"yes\"]]",
    "price": 0.69,
-   "profit": null,
+   "profit": 0.4185,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-05T19:32:13.470193+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXSCOTTISHPREMTOTAL-26DEC05MIRHOM-4",
@@ -29363,14 +29363,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-ScottishPremiership-3.5-no\", [\"X-ScottishPremiership-3.5-no:KXSCOTTISHPREMTOTAL-26DEC05MIRHOM\", \"no\"]]",
    "price": 0.63,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-05T19:32:13.470193+00:00",
    "side": "no",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXLALIGATEAMTOTAL-26DEC05VILRSO-RSO3",
