@@ -1625,6 +1625,11 @@
    "entries": "entered",
    "pool": "entered"
   },
+  "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-26DEC0517-T1339.99\", \"b\"]]": {
+   "at": "2026-12-05T19:04:15.470255+00:00",
+   "entries": "entered",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-26NOV0517-T2259.99\", \"b\"]]": {
    "at": "2026-11-05T19:09:22.391845+00:00",
    "pool": "entered"
@@ -10024,11 +10029,98 @@
    "sport": "Crypto",
    "src": "sandbox",
    "status": "open"
+  },
+  {
+   "contract": "KXETHD-26DEC0517-T1339.99",
+   "entered_at": "2026-12-05T19:04:15.470255+00:00",
+   "entities": [
+    "Ethereum"
+   ],
+   "id": "superpack:[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-26DEC0517-T1339.99\", \"b\"]]",
+   "lane": "crypto_fav_band_below",
+   "logged": "2026-12-05T19:03:43+00:00",
+   "matched": [
+    "Ethereum"
+   ],
+   "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-26DEC0517-T1339.99\", \"b\"]]",
+   "price": 0.7,
+   "profit": null,
+   "scope": "crypto_fav",
+   "settled": null,
+   "side": "b",
+   "snapshot": {
+    "as_of": "2026-12-05T19:03:43+00:00",
+    "names": [
+     {
+      "bets": 8,
+      "name": "Hull City",
+      "profit": 9.2772,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 62,
+      "name": "AAA gas",
+      "profit": 9.2738,
+      "sport": "Commodities"
+     },
+     {
+      "bets": 5,
+      "name": "AFC Bournemouth",
+      "profit": 4.7279,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 14,
+      "name": "Ethereum",
+      "profit": 3.3138,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 5,
+      "name": "Levante",
+      "profit": 2.3135,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 5,
+      "name": "Lazio",
+      "profit": 2.2862,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 28,
+      "name": "S&P 500",
+      "profit": 1.9872,
+      "sport": "Finance"
+     },
+     {
+      "bets": 41,
+      "name": "Bitcoin",
+      "profit": 1.7218,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 9,
+      "name": "XRP",
+      "profit": 1.6939,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 5,
+      "name": "North Macedonia",
+      "profit": 1.615,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Crypto",
+   "src": "sandbox",
+   "status": "open"
   }
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-05T18:49:48.541267+00:00",
+ "last_run": "2026-12-05T19:04:15.470255+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -28946,14 +29038,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC05MUNCOV\", \"no\"]]",
    "price": 0.36,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-05T18:46:57.573863+00:00",
    "side": "no",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXSAUDIPLTOTAL-26DEC05RIYHAZ-3",
@@ -29636,6 +29728,29 @@
    ],
    "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXXRPD-26DEC0517-T0.7399\", \"b\"]]",
    "price": 0.75,
+   "profit": null,
+   "scope": "crypto_fav",
+   "settled": null,
+   "side": "b",
+   "snapshot": null,
+   "sport": "Crypto",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXETHD-26DEC0517-T1339.99",
+   "entered_at": "2026-12-05T19:04:15.470255+00:00",
+   "entities": [
+    "Ethereum"
+   ],
+   "id": "superpack:[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-26DEC0517-T1339.99\", \"b\"]]",
+   "lane": "crypto_fav_band_below",
+   "logged": "2026-12-05T19:03:43+00:00",
+   "matched": [
+    "Ethereum"
+   ],
+   "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-26DEC0517-T1339.99\", \"b\"]]",
+   "price": 0.7,
    "profit": null,
    "scope": "crypto_fav",
    "settled": null,

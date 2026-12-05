@@ -1,5 +1,5 @@
 {
- "board_built_at": "2026-12-05T18:49:48+00:00",
+ "board_built_at": "2026-12-05T19:04:15+00:00",
  "corners_selections": {
   "kalshi:26NOV24RMAPSV": "2026-11-24|Real Madrid|PSV Eindhoven|10+ corners \u00b7 Corners total fade, Champions League",
   "kalshi:26NOV25SPOMUN": "2026-11-25|Sporting CP|Manchester United|7+ corners \u00b7 Corners total fade, Champions League",
@@ -933,7 +933,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "lane": "production",
    "last_seen": "2026-12-05",
-   "last_seen_at": "2026-12-05T18:49:48+00:00",
+   "last_seen_at": "2026-12-05T19:04:15+00:00",
    "league": "Eredivisie",
    "match": "Fortuna Sittard v PEC Zwolle",
    "pair": "ere_o15|soccer_o15",
@@ -970,7 +970,7 @@
    "kickoff": "2026-12-05T22:05Z",
    "lane": "production",
    "last_seen": "2026-12-05",
-   "last_seen_at": "2026-12-05T18:49:48+00:00",
+   "last_seen_at": "2026-12-05T19:04:15+00:00",
    "league": "Crypto \u00b7 Favourite band",
    "match": "Bitcoin price on Dec 5, 2026",
    "pair": "crypto_fav_band_below|crypto_fav",
@@ -992,6 +992,43 @@
    "sport": "crypto_fav",
    "status": "pending"
   },
+  "2026-12-05|KXETHD-26DEC0517-T1339.99|Below $1,340 at the close \u00b7 Crypto favourite band, below": {
+   "away": null,
+   "bet": {
+    "kind": "ladder",
+    "side": "no"
+   },
+   "date": "2026-12-05",
+   "edge_at_log": null,
+   "first_seen": "2026-12-05",
+   "headline": "Below $1,340 at the close",
+   "home": null,
+   "id": "2026-12-05|KXETHD-26DEC0517-T1339.99|Below $1,340 at the close \u00b7 Crypto favourite band, below",
+   "kickoff": "2026-12-05T22:05Z",
+   "lane": "production",
+   "last_seen": "2026-12-05",
+   "last_seen_at": "2026-12-05T19:04:15+00:00",
+   "league": "Crypto \u00b7 Favourite band",
+   "match": "Ethereum price at Dec 5, 2026 at 5pm EST",
+   "pair": "crypto_fav_band_below|crypto_fav",
+   "price_at_log": 0.7,
+   "published_at": "2026-12-05T19:04:15+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 180,
+   "route": {
+    "claim": "Below $1,340 at the close",
+    "event": "KXETHD-26DEC0517",
+    "market": "KXETHD-26DEC0517-T1339.99",
+    "outcome": "$1,340 or above",
+    "outcome_side": "no",
+    "price_at_log": 0.7,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "crypto_fav_band_below:KXETHD-26DEC0517-T1339.99",
+   "source": "crypto_fav_band_below",
+   "sport": "crypto_fav",
+   "status": "pending"
+  },
   "2026-12-05|KXHYPED-26DEC0517-T59.9999|Below $60 at the close \u00b7 Crypto favourite band, below": {
    "away": null,
    "bet": {
@@ -1007,7 +1044,7 @@
    "kickoff": "2026-12-05T22:05Z",
    "lane": "production",
    "last_seen": "2026-12-05",
-   "last_seen_at": "2026-12-05T18:49:48+00:00",
+   "last_seen_at": "2026-12-05T19:04:15+00:00",
    "league": "Crypto \u00b7 Favourite band",
    "match": "HYPE price on Dec 5, 2026",
    "pair": "crypto_fav_band_below|crypto_fav",
@@ -1044,7 +1081,7 @@
    "kickoff": "2026-12-05T22:05Z",
    "lane": "production",
    "last_seen": "2026-12-05",
-   "last_seen_at": "2026-12-05T18:49:48+00:00",
+   "last_seen_at": "2026-12-05T19:04:15+00:00",
    "league": "Crypto \u00b7 Favourite band",
    "match": "Ripple price at Dec 5, 2026 at 5pm EST",
    "pair": "crypto_fav_band_below|crypto_fav",
@@ -1075,9 +1112,9 @@
    "ready_at": "2026-10-21T00:47:16+00:00",
    "route": "moved by hand on 2026-10-20",
    "routing": {
-    "leads": 25,
+    "leads": 26,
     "problem": null,
-    "routed": 25,
+    "routed": 26,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -1089,7 +1126,7 @@
    "sandbox_roi_fee": 0.0657,
    "timing": {
     "late": [],
-    "timed": 3,
+    "timed": 4,
     "under_target": 0
    }
   },
@@ -1223,5 +1260,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-05T18:49:48+00:00"
+ "updated_at": "2026-12-05T19:04:15+00:00"
 }
