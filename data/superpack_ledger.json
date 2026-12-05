@@ -2909,6 +2909,10 @@
    "at": "2026-12-05T13:16:12.553914+00:00",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"X-Eredivisie-3.5-yes\", [\"X-Eredivisie-3.5-yes:KXEREDIVISIETOTAL-26DEC05WILFEY\", \"yes\"]]": {
+   "at": "2026-12-05T14:11:04.754118+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_rules_ledger.json\", \"X-LaLiga-2.5-yes\", [\"X-LaLiga-2.5-yes:KXLALIGATOTAL-26DEC05RVCLEV\", \"yes\"]]": {
    "at": "2026-12-05T13:55:47.539284+00:00",
    "pool": "entered"
@@ -9731,7 +9735,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-05T14:03:44.624323+00:00",
+ "last_run": "2026-12-05T14:11:04.754118+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -28137,14 +28141,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-SaudiProLeague-2.5-yes\", [\"X-SaudiProLeague-2.5-yes:KXSAUDIPLTOTAL-26DEC05FAYFAT\", \"yes\"]]",
    "price": 0.56,
-   "profit": null,
+   "profit": 0.7324,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-05T14:02:05.038915+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXEPLTOTAL-26DEC05CFCLFC-3",
@@ -28687,6 +28691,31 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-LaLiga-2.5-yes\", [\"X-LaLiga-2.5-yes:KXLALIGATOTAL-26DEC05RVCLEV\", \"yes\"]]",
    "price": 0.56,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXEREDIVISIETOTAL-26DEC05WILFEY-4",
+   "entered_at": "2026-12-05T14:11:04.754118+00:00",
+   "entities": [
+    "Willem II",
+    "Feyenoord Rotterdam"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"X-Eredivisie-3.5-yes\", [\"X-Eredivisie-3.5-yes:KXEREDIVISIETOTAL-26DEC05WILFEY\", \"yes\"]]",
+   "lane": "X-Eredivisie-3.5-yes",
+   "logged": "2026-12-05T14:02:05.038915+00:00",
+   "matched": [
+    "Feyenoord Rotterdam",
+    "Willem II"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"X-Eredivisie-3.5-yes\", [\"X-Eredivisie-3.5-yes:KXEREDIVISIETOTAL-26DEC05WILFEY\", \"yes\"]]",
+   "price": 0.48,
    "profit": null,
    "scope": null,
    "settled": null,

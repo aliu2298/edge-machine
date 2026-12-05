@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T14:03Z",
+ "generated": "2026-12-05T14:11Z",
  "rule": "active = not retired, not a baseline, a bet or an open pick in its current record window",
  "tabs": {
   "commodities": {
@@ -83,6 +83,7 @@
   "soccer": {
    "active": [
     "X-Bundesliga-3.5-yes",
+    "X-Eredivisie-3.5-yes",
     "X-LaLiga-2.5-yes",
     "X-LaLiga-3.5-no",
     "X-LaLiga-3.5-yes",
