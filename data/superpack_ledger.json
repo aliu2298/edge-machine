@@ -10120,7 +10120,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-05T22:00:20.876050+00:00",
+ "last_run": "2026-12-05T22:07:30.780945+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -13988,9 +13988,9 @@
    ],
    "pid": "[\"sandbox\", \"liga_u15_dog_24h\", [\"liga_u15_dog_24h:KXLALIGATOTAL-26DEC05BARRCC-2\", \"b\"]]",
    "price": 0.09,
-   "profit": null,
+   "profit": -1.0,
    "scope": "soccer_o15",
-   "settled": null,
+   "settled": "2026-12-05T22:07:06+00:00",
    "side": "b",
    "snapshot": {
     "as_of": "2026-12-04T20:06:20+00:00",
@@ -14059,7 +14059,7 @@
    },
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXHYPED-26DEC0517-T59.9999",
@@ -28068,14 +28068,14 @@
    ],
    "pid": "[\"sandbox\", \"ere_o15\", [\"ere_o15:KXEREDIVISIETOTAL-26DEC05FORZWO-2\", \"a\"]]",
    "price": 0.81,
-   "profit": null,
+   "profit": -1.0,
    "scope": "soccer_o15",
-   "settled": null,
+   "settled": "2026-12-05T22:07:00+00:00",
    "side": "a",
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXMLSTEAMTOTAL-26DEC02STLLAFC-LAFC3",
@@ -28588,14 +28588,14 @@
    ],
    "pid": "[\"sandbox\", \"liga_u15_dog_24h\", [\"liga_u15_dog_24h:KXLALIGATOTAL-26DEC05BARRCC-2\", \"b\"]]",
    "price": 0.09,
-   "profit": null,
+   "profit": -1.0,
    "scope": "soccer_o15",
-   "settled": null,
+   "settled": "2026-12-05T22:07:06+00:00",
    "side": "b",
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXSAUDIPLTOTAL-26DEC05FAYFAT-3",
@@ -29263,14 +29263,14 @@
    ],
    "pid": "[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXLALIGACORNERS-26DEC05BARRCC-11\", \"a\"]]",
    "price": 0.4,
-   "profit": null,
+   "profit": -1.0,
    "scope": "soccer_corners",
-   "settled": null,
+   "settled": "2026-12-05T22:07:22+00:00",
    "side": "a",
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXBUNDESLIGATOTAL-26DEC05SGESVW-4",
@@ -29459,14 +29459,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"B3\", [\"B3:KXEREDIVISIETOTAL-26DEC05AZAPSV\", \"yes\"]]",
    "price": 0.5,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-05T22:01:51.791929+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXLIGUE1TOTAL-26DEC05ASMANG-3",
@@ -29484,14 +29484,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-Ligue1-2.5-yes\", [\"X-Ligue1-2.5-yes:KXLIGUE1TOTAL-26DEC05ASMANG\", \"yes\"]]",
    "price": 0.62,
-   "profit": null,
+   "profit": 0.5711,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-05T22:01:51.791929+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXLIGUE1TOTAL-26DEC05PARMAN-3",
@@ -29509,14 +29509,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-Ligue1-2.5-yes\", [\"X-Ligue1-2.5-yes:KXLIGUE1TOTAL-26DEC05PARMAN\", \"yes\"]]",
    "price": 0.59,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-05T22:01:51.791929+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXLIGUE1TOTAL-26DEC05RCLHAC-3",
@@ -29534,14 +29534,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-Ligue1-2.5-yes\", [\"X-Ligue1-2.5-yes:KXLIGUE1TOTAL-26DEC05RCLHAC\", \"yes\"]]",
    "price": 0.65,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-05T22:01:51.791929+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXLIGUE1TOTAL-26DEC05RCSFCL-3",
@@ -29559,14 +29559,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-Ligue1-2.5-yes\", [\"X-Ligue1-2.5-yes:KXLIGUE1TOTAL-26DEC05RCSFCL\", \"yes\"]]",
    "price": 0.47,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-05T22:01:51.791929+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXSERIEATOTAL-26DEC05NAPLEC-3",
@@ -29584,14 +29584,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC05NAPLEC\", \"yes\"]]",
    "price": 0.67,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-05T22:01:51.791929+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXBTCD-26DEC0517-T44249.99",
@@ -29655,14 +29655,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC05BREMCI\", \"no\"]]",
    "price": 0.38,
-   "profit": null,
+   "profit": 1.5221,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-05T22:01:51.791929+00:00",
    "side": "no",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXEREDIVISIETOTAL-26DEC05FORZWO-4",
@@ -29680,14 +29680,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-Eredivisie-3.5-yes\", [\"X-Eredivisie-3.5-yes:KXEREDIVISIETOTAL-26DEC05FORZWO\", \"yes\"]]",
    "price": 0.34,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-05T22:01:51.791929+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXLALIGATOTAL-26DEC05BARRCC-3",
@@ -29803,6 +29803,7 @@
   "[\"contract\", \"boxing_cheap_dog_ledger.json\", [\"KXBOXING-26DEC04MCINTYWAITAI-WAITAI\", \"yes\"]]": "2026-12-04T16:12:51.867932+00:00",
   "[\"contract\", \"boxing_cheap_dog_ledger.json\", [\"KXBOXING-26DEC04MCKENNALEKSE-ALEKSE\", \"yes\"]]": "2026-12-04T22:07:38.935722+00:00",
   "[\"contract\", \"boxing_cheap_dog_ledger.json\", [\"KXBOXING-26DEC04ROZICKNTAMBW-NTAMBW\", \"yes\"]]": "2026-12-04T19:16:50.000334+00:00",
+  "[\"contract\", \"boxing_cheap_dog_ledger.json\", [\"KXBOXING-26DEC05AYTONWILLET-WILLET\", \"yes\"]]": "2026-12-05T22:07:30.780945+00:00",
   "[\"contract\", \"boxing_cheap_dog_ledger.json\", [\"KXBOXING-26NOV06AOKUSOKHAHRA-KHAHRA\", \"yes\"]]": "2026-11-06T14:04:36.831738+00:00",
   "[\"contract\", \"boxing_cheap_dog_ledger.json\", [\"KXBOXING-26NOV06FADELKUMAR-KUMAR\", \"yes\"]]": "2026-11-06T17:14:17.437391+00:00",
   "[\"contract\", \"boxing_cheap_dog_ledger.json\", [\"KXBOXING-26NOV06KAENABEAUCH-BEAUCH\", \"yes\"]]": "2026-11-06T17:14:17.437391+00:00",
