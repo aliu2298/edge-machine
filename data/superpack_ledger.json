@@ -10120,7 +10120,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-05T20:13:35.589448+00:00",
+ "last_run": "2026-12-05T21:04:57.501908+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -29434,14 +29434,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-Eredivisie-3.5-yes\", [\"X-Eredivisie-3.5-yes:KXEREDIVISIETOTAL-26DEC05SPANIJ\", \"yes\"]]",
    "price": 0.5,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-05T20:16:40.458902+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXEREDIVISIETOTAL-26DEC05AZAPSV-4",
