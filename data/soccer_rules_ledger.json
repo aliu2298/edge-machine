@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-05T16:17:10.848826+00:00",
+ "last_run": "2026-12-05T16:31:57.126047+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -6646,11 +6646,14 @@
      "line": 3.5,
      "logged": "2026-12-05T13:02:11.047379+00:00",
      "match": "FC Augsburg v FC Cologne",
+     "payout": 0.0,
      "price": 0.46,
+     "profit": -100.0,
      "rule": "X-Bundesliga-3.5-yes",
+     "settled": "2026-12-05T16:31:57.126047+00:00",
      "side": "yes",
      "start": "2026-12-05T14:30Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXBUNDESLIGATOTAL-26DEC05FCAKOE-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "FC Augsburg v FC Cologne \u00b7 Over 3.5 YES 0.46"
@@ -7274,14 +7277,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-03T02:46:38.929831+00:00",
-   "candidates": 0,
-   "due": 0,
-   "labelled": 0,
-   "matched": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-03T13:17:11.931268+00:00",
    "candidates": 0,
    "due": 2,
@@ -7680,6 +7675,14 @@
    "labelled": 6,
    "matched": 6,
    "new": 1
+  },
+  {
+   "at": "2026-12-05T16:31:57.126047+00:00",
+   "candidates": 6,
+   "due": 7,
+   "labelled": 7,
+   "matched": 6,
+   "new": 0
   }
  ],
  "version": "soccer-rules-v1"
