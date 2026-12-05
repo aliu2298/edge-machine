@@ -164,7 +164,7 @@
    "time": "after-hours"
   }
  ],
- "calendar_at": "2026-12-05T00:00:42Z",
+ "calendar_at": "2026-12-05T01:21:32Z",
  "kpi_reads": [
   {
    "at": "2026-11-07T03:49:31Z",
@@ -8879,9 +8879,29 @@
     "width": 737179.487179488
    },
    "sym": "COST"
+  },
+  {
+   "at": "2026-12-05T01:01:23Z",
+   "event": "KXCOST-26DECCARDS",
+   "read": {
+    "median": 151400000.0,
+    "rungs": 10,
+    "width": 737179.487179488
+   },
+   "sym": "COST"
+  },
+  {
+   "at": "2026-12-05T01:22:21Z",
+   "event": "KXCOST-26DECCARDS",
+   "read": {
+    "median": 151400000.0,
+    "rungs": 10,
+    "width": 737179.487179488
+   },
+   "sym": "COST"
   }
  ],
- "last_run": "2026-12-05T00:01:36Z",
+ "last_run": "2026-12-05T01:22:24Z",
  "predictions": [
   {
    "call": {
