@@ -39,8 +39,17 @@ ch = {r["name"]: r for r in NI.cheap_rows(st)}
 check("named by role, fresh from Dec 5, the every-game lane as the control, the look-back in the details only",
       ([ch[k]["label"] for k in Q.CHEAP_LANES], {r["since"] for r in ch.values()}, [r["control"]["label"] for r in ch.values()],
        all("Why it exists (in-sample, not its record)" in r["detail_html"] for r in ch.values())),
-      (["1H under · every game · under 60c", "1Q under · every game · under 60c"], {"2026-12-05"}, ["1H under · every game", "1Q under · every game"], True))
-check("pre-registered", os.path.exists("docs/prereg_nba_qlines_under_cheap_2026-12-04.md"), True)
+      (["1H under · every game · under 60c", "1Q under · every game · under 60c", "2Q under · every game · under 80c"], {"2026-12-05"},
+       ["1H under · every game", "1Q under · every game", "2Q under · every game"], True))
+check("pre-registered", (os.path.exists("docs/prereg_nba_qlines_under_cheap_2026-12-04.md"), os.path.exists("docs/prereg_nba_qlines_2q_under_cheap_2026-12-04.md")), (True, True))
+b2 = dict(b, id="qlines_2Q_under_blind:T", rule=Q.lane("2Q", "under", True), section="2Q", price=0.75)
+check("2Q under (task 12, 2026-12-04): its own 80c cap from Dec 5, line 63.5; 80c is out, 75c is in, and 75c stays out of the 60c lanes",
+      ((Q.cheap_row(b2, "2026-12-05") or {}).get("rule"), Q.cheap_row(dict(b2, price=0.80), "2026-12-05"), Q.cheap_row(b2, "2026-12-04"),
+       Q.cheap_row(dict(b, price=0.75), "2026-12-05"), Q.LINES["2Q"]["under"], "under 80c" in ch["qlines_2Q_under_cheap"]["market"],
+       "21–3 at 73c" in ch["qlines_2Q_under_cheap"]["detail_html"] and "t +0.13" in ch["qlines_2Q_under_cheap"]["detail_html"]),
+      ("qlines_2Q_under_cheap", None, None, None, 63.5, True, True))
+check("the 2Q under filtered rules are untouched and keep running", [Q.lane("2Q", "under") in Q.RETIRED] + [Q.lane_v2("2Q", "under", k) in Q.RETIRED for k in ("cushion", "value")],
+      [False, False, False])
 
 print("\nmarket by market")
 rows = NI.rows(st) + NI.fade_rows(st) + cr + list(ch.values())

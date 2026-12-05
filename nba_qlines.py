@@ -122,14 +122,18 @@ def fade_from(src):
 # records from CHEAP_FROM, no backfill. Pre-registration: docs/prereg_nba_qlines_under_cheap_2026-12-04.md. Control: the matching every-game lane.
 CHEAP_FROM = "2026-12-05"
 CHEAP_MAX = 0.60
-CHEAP = {("1H", "under"): "qlines_1H_under_cheap", ("1Q", "under"): "qlines_1Q_under_cheap"}
+CHEAP = {("1H", "under"): "qlines_1H_under_cheap", ("1Q", "under"): "qlines_1Q_under_cheap", ("2Q", "under"): "qlines_2Q_under_cheap"}
 CHEAP_LANES = tuple(CHEAP.values())
+# 2026-12-04 (Olu, NBA review, task 12): the 2Q under every game below 80c, built the same way, its own cap and start night.
+# Pre-registration: docs/prereg_nba_qlines_2q_under_cheap_2026-12-04.md.
+CHEAP_CAP = {"qlines_1H_under_cheap": CHEAP_MAX, "qlines_1Q_under_cheap": CHEAP_MAX, "qlines_2Q_under_cheap": 0.80}
+CHEAP_START = {"qlines_1H_under_cheap": CHEAP_FROM, "qlines_1Q_under_cheap": CHEAP_FROM, "qlines_2Q_under_cheap": "2026-12-05"}
 
 
 def cheap_row(blind, night):
-    """The cheap lane's copy of an every-game control row, or None (another section, before CHEAP_FROM, or the price 60c or more)."""
+    """The cheap lane's copy of an every-game control row, or None (another section, before the lane's start night, or the price at its cap or more)."""
     ln = CHEAP.get((blind["section"], blind["direction"]))
-    if not ln or night < CHEAP_FROM or blind["price"] >= CHEAP_MAX - 1e-9:
+    if not ln or night < CHEAP_START[ln] or blind["price"] >= CHEAP_CAP[ln] - 1e-9:
         return None
     return dict(blind, id=f"{ln}:{blind['ticker']}", rule=ln, status="open", matches=blind["id"])
 

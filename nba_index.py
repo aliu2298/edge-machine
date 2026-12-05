@@ -154,38 +154,47 @@ def control_rows(state, skip=()):
 
 
 # ---------------------------------------------------------------- the under-60c lanes (2026-12-04)
-CHEAP_NAMES = {"qlines_1H_under_cheap": "1H under · every game · under 60c", "qlines_1Q_under_cheap": "1Q under · every game · under 60c"}
+CHEAP_NAMES = {"qlines_1H_under_cheap": "1H under · every game · under 60c", "qlines_1Q_under_cheap": "1Q under · every game · under 60c",
+               "qlines_2Q_under_cheap": "2Q under · every game · under 80c"}
 CHEAP_WHY = {"1H": "1H under every game 56–11, +15.4%, of which under 60c was 12–2, +64.8%",
              "1Q": "1Q under every game 49–18, +16.4%, of which under 60c was 22–8, +38.8%"}
 
 
 def cheap_rows(state):
-    """The two under-60c lanes (nba_qlines.CHEAP): fresh records from CHEAP_FROM; the control inside the row is the matching every-game lane over
-    the same nights. The look-back that found them is in the details only."""
+    """The every-game under lanes with a price cap (nba_qlines.CHEAP): the 1H and 1Q under 60c lanes and (2026-12-04) the 2Q under 80c lane. Fresh
+    records from each lane's start night; the control inside the row is the matching every-game lane over the same nights. The look-back that
+    found them is in the details only."""
     out = []
     for (sec, d), ln in Q.CHEAP.items():
+        start, cap = Q.CHEAP_START[ln], Q.CHEAP_CAP[ln]
+        cents = f"{cap * 100:.0f}c"
         picks = B.live(B._picks(state, ln))
         s = B.live_stats(picks)
-        c = B.live_stats([p for p in B.live(B._picks(state, Q.lane(sec, d, True))) if p.get("night", "") >= Q.CHEAP_FROM])
+        c = B.live_stats([p for p in B.live(B._picks(state, Q.lane(sec, d, True))) if p.get("night", "") >= start])
         line = Q.LINES[sec][d]
         name = CHEAP_NAMES[ln]
         rows_ = [dict(p, line=p.get("line", line)) for p in picks]
-        bets = P.bets_block(rows_, lambda p: B.game_name(p["game"]), lambda p: f"under 60c · {p['section']} {p['direction']} {p['rung']:g}",
+        bets = P.bets_block(rows_, lambda p, cents=cents: B.game_name(p["game"]), lambda p, cents=cents: f"under {cents} · {p['section']} {p['direction']} {p['rung']:g}",
                             lambda p: p.get("ret"), limit=20)
-        detail_html = (f'<p class="sm mut">Line {line:g} · from {B.day(Q.CHEAP_FROM)}.</p>'
+        if sec == "2Q":
+            why = (f'a look back at the 2Q under control\'s live record Nov 24 to Dec 4 (50 bets): under 80c was 21–3 at 73c on average, +17.1%; 80c or '
+                   f'more was 19–7, −16.9%. The 80c cut was chosen after seeing those results and is not steady by night (t +0.13), so some fall-back is '
+                   f'expected. The 2Q under filtered, filtered · cushion and filtered · value rules keep running to 30 as the comparison.')
+        else:
+            why = (f'a look back at the controls\' live records Nov 24 to Dec 3 (nine nights): {esc(CHEAP_WHY[sec])}. The 1H and 1Q lanes share the same '
+                   f'games and are one finding; the Nov 27 slate went 11–0 on both, and the Nov 23 registration measured every-game baselines at −8.4% '
+                   f'to +8.6%, so some fall-back is expected.')
+        detail_html = (f'<p class="sm mut">Line {line:g} · from {B.day(start)}.</p>'
                        f'<p class="sm">Every game the {sec} under control bets (the {line:g} line, the same rung rule, read 15 to 40 minutes before the '
                        f'tip, spread 5c or less, taker fee, held to settlement), entered only when the under\'s price (the NO price paid) is below '
-                       f'{Q.CHEAP_MAX * 100:.0f}c. Its control is the {sec} under every game over the same nights. Paper only. Fresh record from '
-                       f'{B.day(Q.CHEAP_FROM)}, no backfill; read at 10 settled, decide at 30: kept only if above zero after fees and ahead of its '
-                       f'control per contract.</p><p class="sm mut"><b>Why it exists (in-sample, not its record):</b> a look back at the controls\' '
-                       f'live records Nov 24 to Dec 3 (nine nights): {esc(CHEAP_WHY[sec])}. The 1H and 1Q lanes share the same games and are one '
-                       f'finding; the Nov 27 slate went 11–0 on both, and the Nov 23 registration measured every-game baselines at −8.4% to +8.6%, '
-                       f'so some fall-back is expected.</p>{bets}')
+                       f'{cents}. Its control is the {sec} under every game over the same nights. Paper only. Fresh record from '
+                       f'{B.day(start)}, no backfill; read at 10 settled, decide at 30: kept only if above zero after fees and ahead of its '
+                       f'control per contract.</p><p class="sm mut"><b>Why it exists (in-sample, not its record):</b> {why}</p>{bets}')
         out.append(dict(name=ln, sport="nba_qlines", meta=dict(label=name, kind="Rule"), a=dict(n=s["n"], won=s["won"], n_price=0, roi_fee=s["roi"],
-                        expected=None, unit="bet"), prod=False, open=s["open"], since=Q.CHEAP_FROM, v=verdict(s["n"], s["roi"]), label=name,
-                        market=f"{Q.NAMES[sec].capitalize()} total under {line:g} · every game · under 60c", stage_text="Sandbox · paper",
+                        expected=None, unit="bet"), prod=False, open=s["open"], since=start, v=verdict(s["n"], s["roi"]), label=name,
+                        market=f"{Q.NAMES[sec].capitalize()} total under {line:g} · every game · under {cents}", stage_text="Sandbox · paper",
                         control=dict(n=c["n"], won=c["won"], ret=c["roi"], label=f"{sec} under · every game"),
-                        read=f'{read_text(s["n"])} · from {B.day(Q.CHEAP_FROM)}', detail_html=detail_html))
+                        read=f'{read_text(s["n"])} · from {B.day(start)}', detail_html=detail_html))
     return out
 
 

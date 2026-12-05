@@ -81,8 +81,8 @@ check("the Rules section is ONE open table, no fold: Club 90's 36 rules, the mar
       # 2026-12-03: 13 losing over rules and YES 6-10 retired, 18 fades added: 23 kept Club 90 rules + 18 fades = 41 nba_qlines rows; + the 85% NO lane
       # 2026-12-04: the three 4Q under filtered rules retired, one fade added: 20 kept + 19 fades = 39; the twelve every-game controls are rows
       # too (the 2H over one is the Production row once listed): 50 or 51; + the 85% NO lane + three Spotter rows (hold, threes, fade rebounds)
-      # + the two under-60c lanes (1H, 1Q): 52 or 53 nba_qlines rows, 57 in all
-      (True, 0, 52 if PROD_LIVE else 53, True, 57, PROD_LIVE, PROD_LIVE))
+      # + the two under-60c lanes (1H, 1Q) + the 2Q under 80c lane (task 12): 53 or 54 nba_qlines rows, 58 in all
+      (True, 0, 53 if PROD_LIVE else 54, True, 58, PROD_LIVE, PROD_LIVE))
 v3 = V3.load()
 _v4p = V4P.load()
 cur = _v4p if _v4p.get("since") else v3     # the record the page headlines: version 4 once it has a first night, else version 3
