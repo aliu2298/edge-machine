@@ -66,7 +66,11 @@ for page, html in pages.items():
     for lane in CB.HOMES[page]:
         L = next(x for x in chaos_lanes.LANES if x["id"] == lane)
         if L.get("retired"):
-            check(f"{page}: {lane} (retired) is in the collapsed Retired block", folded(html, f'<li data-lane="{lane}"'), True)
+            if page == "nba":                    # 2026-12-04 (Olu: nothing hidden): the NBA Retired block is open, one row per lane
+                _r = html[html.find('<section id="retired"'):html.find('<section id="qlines-teams"')]
+                check(f"{page}: {lane} (retired) is a row of the open Retired block", f'<tr data-lane="{lane}"' in _r, True)
+            else:
+                check(f"{page}: {lane} (retired) is in the collapsed Retired block", folded(html, f'<li data-lane="{lane}"'), True)
         elif page == "tennis" and lane in (C.load().get("lanes") or {}):
             # 2026-11-11: the tennis page is one row per live lane (its baseline's result beside it); the rule, voids,
             # skips and trades sit in closed folds, and the baseline's own fold keeps its anchor.
@@ -79,6 +83,9 @@ for page, html in pages.items():
         elif L.get("baseline") and lane in (C.load().get("lanes") or {}):
             check(f"{page}: {lane} (baseline) is its own open Baseline block, not under Retired",
                   (folded(html, f'id="baseline-{lane}" open>'), f'<li data-lane="{lane}"' in html), (False, False))
+        elif L.get("insample") and page == "nba":
+            # 2026-12-04 (task 13): the NBA retired rows show their facts only; the in-sample research folds left the page (the data stays).
+            check(f"{page}: {lane} (in-sample) is not on the page any more", f'id="{L["id"].replace("_insample", "")}-insample"' in html, False)
         elif L.get("insample"):
             check(f"{page}: {lane} (in-sample) sits in its lane's in-sample fold", f'id="{L["id"].replace("_insample", "")}-insample"' in html or "nofade-insample" in html, True)
         elif page == "nba" and lane in (C.load().get("lanes") or {}):
@@ -122,12 +129,12 @@ check("the ledger carries the retirement", st["lanes"]["challenger_dog_tp30"]["r
 tt = next(x for x in chaos_lanes.LANES if x["id"] == "nba_tt_cheap_tp30")
 check("nba_tt_cheap_tp30 retired 2026-10-27 with its record", (tt["retired"]["on"], "145 settled, 26 won" in tt["retired"]["at"]),
       ("2026-10-27", True))
-check("the NBA page folds nba_ml_dog_tp50 (retired 2026-11-01) and nba_tt_cheap_tp30 into Retired, no baseline block",
-      (folded(pages["nba"], '<li data-lane="nba_ml_dog_tp50"'), folded(pages["nba"], '<li data-lane="nba_tt_cheap_tp30"'),
+check("the NBA page lists nba_ml_dog_tp50 (retired 2026-11-01) and nba_tt_cheap_tp30 under Retired (open, 2026-12-04), no baseline block",
+      ('<tr data-lane="nba_ml_dog_tp50"' in pages["nba"], '<tr data-lane="nba_tt_cheap_tp30"' in pages["nba"],
        'id="baseline-nba_ml_dog_tp50"' in pages["nba"]), (True, True, False))
-rules = pages["nba"][pages["nba"].find('<section id="rules"'):pages["nba"].find('<section id="observation"')]
+rules = pages["nba"][pages["nba"].find('<section id="rules"'):pages["nba"].find('<section id="retired"')]
 _ids = re.findall(r'<details class="sp-rule[^"]*" id="([^"]+)"', rules)
-_ret = pages["nba"][pages["nba"].find('<section id="retired"'):pages["nba"].find('<section id="method"')]
+_ret = pages["nba"][pages["nba"].find('<section id="retired"'):pages["nba"].find('<section id="qlines-teams"')]
 _cmp = ["wm-no-75-row", "wm-no-v5-row", "wm-yes-v3-paper-row", "wm-yes-v5-row"]
 _old = ["wm-no", "wm-yes"]                     # the two Nov 8 rules, retired 2026-11-29
 check("NBA: the Rules table lists no Production lane since 2026-11-28; since 2026-11-29 the two Nov 8 rules (#wm-yes, #wm-no) are in the Retired block, and its rows are the "

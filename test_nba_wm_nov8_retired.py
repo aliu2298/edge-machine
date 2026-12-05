@@ -32,12 +32,12 @@ check("the replay engine is the version 3 one, untouched", V4P.CFG["take"] is V4
 
 print("\nthe NBA page")
 h = nba_pace_build.build()
-rules = h[h.find('<section id="rules"'):h.find('<section id="observation"')]
-ret = h[h.find('<section id="retired"'):h.find('<section id="method"')]
+rules = h[h.find('<section id="rules"'):h.find('<section id="retired"')]        # 2026-12-04: Retired sits right under the Rules
+ret = h[h.find('<section id="retired"'):h.find('<section id="qlines-teams"')]
 for anchor, name in (("wm-yes", "NBA margin YES · Nov 8 rules"), ("wm-no", "NBA margin NO · Nov 8 rules")):
     m = re.search(rf'<details class="sp-rule[^"]*" id="{anchor}".*?</summary>', ret, re.S)
     check(f"{name}: in the Retired block, not in Rules, with its record", (f'id="{anchor}"' in rules, bool(m) and name in m.group(0),
-          bool(m) and bool(re.search(r'data-l="Record">\d+–\d+', m.group(0)))), (False, True, True))
+          bool(m) and bool(re.search(r'data-l="W–L">\d+–\d+', m.group(0)))), (False, True, True))     # the Rules columns (2026-12-04)
 check("the YES live record is labelled won–flat–lost (22 flat exits within 2%)", "YES 147–22–192 (won–flat–lost) +3.4%" in P.RETIRE_REASON, True)
 check("the dated reason shows on both", ret.count("Retired 2026-11-29: the in-game price spike") >= 2 and P.RETIRE_REASON.startswith("Retired 2026-11-29: "), True)
 check("the lanes that read other replays keep running (YES 6-10 was retired 2026-12-03, a losing lane)", ('id="wm-no85-1h-row"' in rules, 'id="wm-yes-610-row"' in ret), (True, True))

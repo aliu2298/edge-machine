@@ -30,8 +30,11 @@ def wl(won, n):
     return f"{won}–{n - won}" if n else "—"
 
 
-def settled(n):
-    """The settled count against the next read point: "7 / 10", "12 / 30", then the count alone."""
+def settled(n, read_at=None):
+    """The settled count against the next read point: "7 / 10", "12 / 30", then the count alone; a lane with one read point of its own (the
+    Spotter boards, 200) shows "110 / 200"."""
+    if read_at:
+        return f"{n} / {read_at}" if n < read_at else str(n)
     return f"{n} / 10" if n < 10 else f"{n} / 30" if n < 30 else str(n)
 
 
@@ -58,6 +61,7 @@ def cells(r):
     c = r.get("control") or None
     cn = int((c or {}).get("n") or 0)
     tag = ('<span class="badge stage">Live · Production</span>' if r.get("prod")
+           else '<span class="badge stage tag-retired">retired</span>' if r.get("gone") or r.get("v") == "retired"
            else '<span class="badge stage tag-early">too early</span>' if n < EARLY else "")
     name = r.get("label") or r["name"]
     return (f'<span class="sp-cell sp-c-name"><span class="sp-chev" aria-hidden="true">›</span><b class="sp-name" title="{esc(name)}">{esc(name)}</b>'
@@ -66,7 +70,7 @@ def cells(r):
             f'<span class="sp-cell num{_tone(roi if n else None)}" data-l="ROI">{pct(roi) if n else "—"}</span>'
             f'<span class="sp-cell num" data-l="Control W–L">{wl(int(c.get("won") or 0), cn) if c else "—"}</span>'
             f'<span class="sp-cell num{_tone(c.get("ret") if c and cn else None)}" data-l="Control ROI">{pct(c.get("ret")) if c and cn else "—"}</span>'
-            f'<span class="sp-cell num" data-l="Settled">{settled(n)}</span>')
+            f'<span class="sp-cell num" data-l="Settled">{n if (r.get("gone") or r.get("v") == "retired") else settled(n, r.get("read_at"))}</span>')
 
 
 def details(sp, d, r, now):
@@ -85,24 +89,120 @@ def details(sp, d, r, now):
 
 def row_html(sp, d, r, now):
     n, _w, _roi = _a(r)
-    early = n < EARLY and not r.get("prod")
+    early = n < EARLY and not r.get("prod") and not r.get("gone")
     anchor = f' id="{esc(r["anchor"])}"' if r.get("anchor") else ""
     return (f'<details class="sp-rule nba-simple{" is-early" if early else ""}"{anchor} data-source="{esc(r["name"])}" data-sport="{esc(r["sport"])}"'
             f' data-stage="{"production" if r.get("prod") else "sandbox"}"{" data-early=\"1\"" if early else ""}>'
             f'<summary class="sp-line is-simple">{cells(r)}</summary>{details(sp, d, r, now)}</details>')
 
 
-def rules_html(sp, d, rows, now, _ev_list=()):
-    """The open table (sport_page's rules_fn hook): every active NBA rule, one row each."""
-    active = [r for r in rows if r.get("v") != "retired" and not r.get("gone")]
+# 2026-12-04 (Olu: "I want to see everything on that list"): the list reads market by market. Production first; then each period, 1Q to 2H,
+# its unders, overs and fades together (each with its control inside the row); then win margin; then player props (the Spotter boards).
+PERIODS = ("1Q", "2Q", "3Q", "4Q", "1H", "2H")
+PERIOD_NAMES = {"1Q": "1st quarter", "2Q": "2nd quarter", "3Q": "3rd quarter", "4Q": "4th quarter", "1H": "1st half", "2H": "2nd half"}
+GROUPS = tuple(PERIOD_NAMES[p] for p in PERIODS) + ("Win margin", "Player props")
+_KIND = {"v1": 0, "cushion": 1, "value": 2, "control": 3}
+
+
+def _parts(r):
+    """(period, side rank, kind rank) of a Club 90 row: under rules 0, over rules 1, fades 2."""
+    import nba_qlines_build as QB
+    name = r["name"]
+    if name.endswith("_cheap"):                                # the under-60c lanes sit after their every-game control (2026-12-04)
+        _q, sec, d, _c = name.split("_")
+        return sec, (0 if d == "under" else 1), (0 if d == "under" else 1, 4)
+    fade = name.startswith("qlines_fade_")
+    sec, d, kind = QB.src_parts(name[len("qlines_fade_"):] if fade else name)
+    return sec, (2 if fade else 0 if d == "under" else 1), (0 if d == "under" else 1, _KIND.get(kind, 9))
+
+
+def group_of(r):
+    sport = r.get("sport")
+    if sport == "nba_qlines":
+        try:
+            return PERIOD_NAMES[_parts(r)[0]]
+        except Exception:                                      # noqa: BLE001
+            return "Win margin"
+    if sport == "nba_spotter":
+        return "Player props"
+    return "Win margin"
+
+
+def grouped(rows):
+    """[(group, [rows])] in GROUPS order; inside a period: unders, overs, fades, each by kind; elsewhere by name."""
+    out = []
+    for g in GROUPS:
+        mine = [r for r in rows if group_of(r) == g]
+        if not mine:
+            continue
+        def key(r):
+            if r.get("sport") == "nba_qlines":
+                try:
+                    _sec, side, kind = _parts(r)
+                    return (side, kind, r.get("label") or r["name"])
+                except Exception:                              # noqa: BLE001
+                    pass
+            order_ = ("spotter_hold", "spotter_hold_threes", "spotter_fade", "spotter_spike")
+            return (9, (order_.index(r["name"]) if r["name"] in order_ else 9, 9), r.get("label") or r["name"])
+        out.append((g, sorted(mine, key=key)))
+    return out
+
+
+def _group_head(g, rows):
+    n = len(rows)
+    return (f'<div class="sp-line nba-group-line" data-group="{esc(g)}"><span class="sp-cell sp-c-name"><b>{esc(g)}</b>'
+            f'<span class="sm mut"> · {n} rule{"s" if n != 1 else ""}</span></span></div>')
+
+
+def _list(sp, d, rows, now):
+    return "".join(_group_head(g, rs) + "".join(row_html(sp, d, r, now) for r in rs) for g, rs in grouped(rows))
+
+
+def _head_line():
     head = "".join(f'<span class="sp-cell{" sp-c-name" if i == 0 else " num"}">{esc(h)}</span>' for i, h in enumerate(HEAD))
-    body = "".join(row_html(sp, d, r, now) for r in order(active))
+    return f'<div class="sp-line sp-head-line is-simple" aria-hidden="true">{head}</div>'
+
+
+def rules_html(sp, d, rows, now, _ev_list=()):
+    """The open table (sport_page's rules_fn hook): every active NBA rule, one row each, the Production row first, then market by market."""
+    active = [r for r in rows if r.get("v") != "retired" and not r.get("gone")]
+    prod = [r for r in active if r.get("prod")]
+    body = "".join(row_html(sp, d, r, now) for r in prod) + _list(sp, d, [r for r in active if not r.get("prod")], now)
     n_early = sum(1 for r in active if _a(r)[0] < EARLY and not r.get("prod"))
-    n_prod = sum(1 for r in active if r.get("prod"))
-    count = f'{len(active)} rules · {n_prod} in Production · {n_early} too early (under {EARLY} settled, greyed)'
+    count = f'{len(active)} rules · {len(prod)} in Production · {n_early} too early (under {EARLY} settled, greyed)'
     return (f'<section id="rules" class="sp-section"><div class="sp-section-head"><h2>Rules</h2><span class="sm mut">{esc(count)}</span></div>'
-            '<p class="sm mut">W–L and ROI are each rule\'s paper record, logged as the games happened (no backfill); only a row tagged Live · Production '
-            'is traded live. Control = the same line in every game (or the lane\'s blind set, or the every-game fade) over the same nights. Click a rule '
-            'for its market, the record with the backfill, the verdict and the bets.</p>'
-            f'<div class="sp-rules-list nba-simple-list" data-list="rules"><div class="sp-line sp-head-line is-simple" aria-hidden="true">{head}</div>'
+            '<p class="sm mut">Paper records, logged as the games happen; only a row tagged Live · Production is traded live.<br>'
+            'Club 90 lines are entered about 30 minutes before the tip; Control is the same line in every game (or the blind set) over the same nights.<br>'
+            'Read at 10 settled, decide at 30 (the Spotter hold board at 200). Click a rule for its market, record and bets.</p>'
+            f'<div class="sp-rules-list nba-simple-list" data-list="rules">{_head_line()}'
             f'{body or "<p class=\"sp-empty\">No NBA rule is running.</p>"}</div></section>')
+
+
+def retired_details(r):
+    """A retired row's details (2026-12-04, Olu: "I don't want things on the page that are not relevant"): the market, its dates, the final
+    record, the control and the reason it retired. No bets, sub-folds or research; the data files keep everything."""
+    n, won, roi = _a(r)
+    c = r.get("control")
+    facts = [("Market", esc(r.get("market") or "—")), ("Dates", esc(r.get("read") or (f"from {r['since']}" if r.get("since") else "—"))),
+             ("Final record", esc(f"{wl(won, n)} · {pct(roi) if n else '—'} after fees · {n} settled"))]
+    if c:
+        facts.append(("Control", esc(f'{c.get("label") or "control"}: {wl(int(c.get("won") or 0), int(c.get("n") or 0))} · {pct(c.get("ret"))} · {int(c.get("n") or 0)} settled')))
+    why = r.get("gone") if isinstance(r.get("gone"), str) else "Retired; its record is kept."
+    facts.append(("Why retired", esc(why)))
+    return ('<div class="sp-details-body"><dl class="sp-params nba-facts">' + "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in facts) + "</dl></div>")
+
+
+def retired_row_html(r):
+    anchor = f' id="{esc(r["anchor"])}"' if r.get("anchor") else ""
+    return (f'<details class="sp-rule nba-simple is-retired"{anchor} data-source="{esc(r["name"])}" data-sport="{esc(r["sport"])}"'
+            f' data-stage="{"production" if r.get("prod") else "sandbox"}">'
+            f'<summary class="sp-line is-simple">{cells(r)}</summary>{retired_details(r)}</details>')
+
+
+def retired_html(sp, d, rows, now):
+    """The Retired rows (final records), in the same columns and the same market order, open on the page; each row's details are its facts only."""
+    gone = [r for r in rows if r.get("v") == "retired" or r.get("gone")]
+    if not gone:
+        return ""
+    body = "".join(_group_head(g, rs) + "".join(retired_row_html(r) for r in rs) for g, rs in grouped(gone))
+    return f'<div class="sp-rules-list nba-simple-list" data-list="retired">{_head_line()}{body}</div>'

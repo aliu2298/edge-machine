@@ -117,6 +117,27 @@ def fade_from(src):
     return UNDER4Q_FADE_FROM if src == UNDER4Q_FADE_SOURCE else FADE_FROM
 
 
+# 2026-12-04 (Olu: "yes send it"): two new paper lanes on the every-game 1H and 1Q under controls, entered only when the under's entry price (the NO
+# price paid, 1 minus the YES bid) is below CHEAP_MAX. Same game, rung, read window, spread gate and fee as the control; held to settlement. Fresh
+# records from CHEAP_FROM, no backfill. Pre-registration: docs/prereg_nba_qlines_under_cheap_2026-12-04.md. Control: the matching every-game lane.
+CHEAP_FROM = "2026-12-05"
+CHEAP_MAX = 0.60
+CHEAP = {("1H", "under"): "qlines_1H_under_cheap", ("1Q", "under"): "qlines_1Q_under_cheap", ("2Q", "under"): "qlines_2Q_under_cheap"}
+CHEAP_LANES = tuple(CHEAP.values())
+# 2026-12-04 (Olu, NBA review, task 12): the 2Q under every game below 80c, built the same way, its own cap and start night.
+# Pre-registration: docs/prereg_nba_qlines_2q_under_cheap_2026-12-04.md.
+CHEAP_CAP = {"qlines_1H_under_cheap": CHEAP_MAX, "qlines_1Q_under_cheap": CHEAP_MAX, "qlines_2Q_under_cheap": 0.80}
+CHEAP_START = {"qlines_1H_under_cheap": CHEAP_FROM, "qlines_1Q_under_cheap": CHEAP_FROM, "qlines_2Q_under_cheap": "2026-12-05"}
+
+
+def cheap_row(blind, night):
+    """The cheap lane's copy of an every-game control row, or None (another section, before the lane's start night, or the price at its cap or more)."""
+    ln = CHEAP.get((blind["section"], blind["direction"]))
+    if not ln or night < CHEAP_START[ln] or blind["price"] >= CHEAP_CAP[ln] - 1e-9:
+        return None
+    return dict(blind, id=f"{ln}:{blind['ticker']}", rule=ln, status="open", matches=blind["id"])
+
+
 def fee(p):
     return F.fee(p)
 
@@ -131,7 +152,7 @@ def lane_label(sec, d, blind=False):
 
 # ---------------------------------------------------------------- state
 def empty():
-    return {"version": VERSION, "registered": REGISTERED, "rules": {k: {"picks": []} for k in ALL_LANES + V2_LANES + FADE_LANES}, "looks": {}, "runs": [], "schedule": [],
+    return {"version": VERSION, "registered": REGISTERED, "rules": {k: {"picks": []} for k in ALL_LANES + V2_LANES + FADE_LANES + CHEAP_LANES}, "looks": {}, "runs": [], "schedule": [],
             "last_run": None, "error": None}
 
 
@@ -139,7 +160,7 @@ def load(path=PATH):
     if os.path.exists(path):
         with open(path) as f:
             st = json.load(f)
-        for k in ALL_LANES + V2_LANES + FADE_LANES:
+        for k in ALL_LANES + V2_LANES + FADE_LANES + CHEAP_LANES:
             st.setdefault("rules", {}).setdefault(k, {"picks": []})
         return st
     return empty()
@@ -398,6 +419,11 @@ def look_many(state, games_doc, due_games, markets, now, tag=None):
                 blind = _row(sec, d, True, g, night, rung, now, dict(teams=info, **tag))
                 _place(state, blind, night, new)
                 entered[f"{sec} {d} blind"] += 1
+                ch = cheap_row(blind, night)
+                if ch:
+                    state["rules"][ch["rule"]]["picks"].append(ch)
+                    new.append(ch["id"])
+                    entered[f"{sec} {d} cheap"] += 1
                 if qual:
                     pk = _row(sec, d, False, g, night, rung, now, dict(qualifying=qual, teams=info, matches=blind["id"], **tag))
                     _place(state, pk, night, new)
@@ -677,7 +703,7 @@ def slate(now, get=S.espn_get):
 def run(state, games_doc, now=None, get=S.espn_get, fetch=D.get):
     """One pass: new finals into the played games, entries for games 15-40 minutes from tip, then settle. Returns (new row ids, errors)."""
     now = now or dt.datetime.now(dt.timezone.utc)
-    for k in ALL_LANES + V2_LANES:
+    for k in ALL_LANES + V2_LANES + FADE_LANES + CHEAP_LANES:
         state["rules"].setdefault(k, {"picks": []})
     errs, new, nnew = [], [], 0
     try:

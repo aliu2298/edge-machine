@@ -1,18 +1,9 @@
 name: NBA value lanes and ladder tracker
 on:
-  schedule:
-    # Hourly: refresh ESPN's games, track every finished game's Kalshi ladders (backfills on the
-    # first run), settle, and rewrite the tip schedule the VPS reads. Entries need a read 90-60
-    # minutes and 26-18 hours before each tip, which GitHub's cron cannot hold, so the VPS asks.
-    - cron: '23 * * * *'
+  # RETIRED 2026-12-04 (Olu, NBA review): the value lanes retired 2026-10-28 and nothing running reads the ladder tracker, so the hourly
+  # cron and the VPS stamp trigger are off and nothing is collected. data/nba_value_ledger.json and data/nba_ladder_track.json are kept
+  # as they are. A manual run still works if a later study wants the ladder history extended.
   workflow_dispatch:
-  # The VPS asks for each read by pushing a stamp (scripts/vps_window_requests.sh,
-  # lane_windows.nba_value_windows): two windows per ESPN tip.
-  push:
-    branches: [main]
-    paths:
-      - "data/nba_value_window/**"
-      - "data/nba_value_settle_window/**"
 permissions:
   contents: write
 concurrency:

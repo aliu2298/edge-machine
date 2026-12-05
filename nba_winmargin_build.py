@@ -106,6 +106,17 @@ def spread_block(state):
             f'{table("Underdog", ("Comeback team as underdog", "Other underdogs"), rows, key)}</details></div>')
 
 
+def summary_line(state=None):
+    """The tracker's headline numbers for a collapsed summary line."""
+    if state is None:
+        state = W.load() if os.path.exists(W.PATH) else W.load("/nonexistent")
+    rows = W.eligible(state.get("rows") or [])
+    spread = W.eligible(state.get("spread_rows") or [])
+    if not rows:
+        return "no games yet"
+    return f'{len(rows)} contracts · {len(state.get("seen") or {})} games since {state.get("since")} · {len(spread)} underdog spread rungs'
+
+
 def section(state=None):
     if state is None:
         state = W.load() if os.path.exists(W.PATH) else W.load("/nonexistent")

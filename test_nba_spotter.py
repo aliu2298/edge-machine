@@ -243,8 +243,9 @@ check("a pick shows its price, model chance and reason", all(x in html for x in 
 check("an empty ledger still renders", "No open picks" in B.section(S.empty(), now2), True)
 
 print("\nthe spike board retired 2026-12-04 (Olu via the coordinator: retire the spike board)")
-check("spike retired Dec 4; hold and fade keep running", (S.RETIRED, S.running("spotter_hold"), S.running("spotter_fade"), S.running("spotter_spike")),
-      ({"spotter_spike": "2026-12-04"}, True, True, False))
+check("spike and (same day, Olu: 'retire the rest and keep the rebound') fade retired Dec 4; hold keeps running",
+      (S.RETIRED, S.running("spotter_hold"), S.running("spotter_fade"), S.running("spotter_spike")),
+      ({"spotter_spike": "2026-12-04", "spotter_fade": "2026-12-04"}, True, False, False))
 st7 = S.empty()
 S.read_game = lambda W_, g_, m_, o_: (fake, {})
 try:
@@ -256,11 +257,49 @@ check("from Dec 4 no new spike pick (nor spike blind); hold still enters", (len(
       len(st7["rules"]["spotter_hold"]["picks"]) > 0), (0, 0, True))
 _live = S.load()
 check("the records table lists the running boards only; spike's final record sits under it and in the NBA Retired block",
-      ("spotter_spike" in B.records_html(_live), 'data-retired="spotter_spike"' in B.section(_live, now2), "spike retired" in B.summary_line(_live)), (False, True, True))
+      ("spotter_spike" in B.records_html(_live), 'data-retired="spotter_spike"' in B.section(_live, now2), "spike, fade retired" in B.summary_line(_live)), (False, True, True))
 import nba_pace_build as _PB
-check("the NBA page's Retired block carries the spike board with its date and record",
-      [("Retired 2026-12-04" in t and "after fees" in t) for i, _n, t in _PB._retired_items() if i == "spotter_spike"], [True])
+_rr = {r["name"]: r for r in B.rule_rows(_live)}
+check("the NBA page's Retired rows carry the spike board with its date and record (a row, 2026-12-04)",
+      (_rr["spotter_spike"]["v"], "Retired 2026-12-04" in _rr["spotter_spike"]["gone"] and "after fees" in _rr["spotter_spike"]["gone"]), ("retired", True))
 check("its read says retired, not too early", S.read_text(_live, "spotter_spike"), "retired 2026-12-04, before its read")
+
+print("\nthe new lanes (2026-12-04): hold · threes · gap under 10, and fade · rebounds; fade retired")
+def _r(i, stat, edge, ask=0.40, gap=None, no_ask=None, pid=None):
+    return dict(rung=i, bid=ask - 0.02, ask=ask, tk=f"K-{stat}-{i}", name=f"P{i}", pid=pid or f"{stat}{i}", stat=stat, team="AAA", p_hold=ask + edge,
+                edge=edge, why_hold="w", outs=[], gap=gap if gap is not None else -1.0, no_ask=no_ask, p_fade=0.3, why_fade="w")
+rows8 = ([_r(i, "m3", 0.05 + i / 100) for i in range(8)] + [_r(20 + i, "pts", 0.07) for i in range(4)]
+         + [_r(40 + i, "reb", -0.1, gap=0.06 + i / 100, no_ask=0.55) for i in range(4)] + [_r(60 + i, "ast", -0.1, gap=0.08, no_ask=0.55) for i in range(3)]
+         + [_r(80 + i, "m3", 0.0, ask=0.41) for i in range(6)] + [_r(90 + i, "reb", 0.0, gap=0.0, no_ask=0.56) for i in range(6)])
+def _run(night_utc):
+    stn = S.empty()
+    S.read_game = lambda W_, g_, m_, o_: (rows8, {})
+    try:
+        S.look_many(stn, W, [dict(id="gT", tip=night_utc, home="H", away="A")], {}, set(), night_utc - dt.timedelta(minutes=60))
+    finally:
+        S.read_game = orig
+    return stn
+stn = _run(dt.datetime(2026, 12, 5, 23, 0, tzinfo=dt.timezone.utc))
+th, rb = stn["rules"]["spotter_hold_threes"]["picks"], stn["rules"]["spotter_fade_reb"]["picks"]
+check("threes: made-threes only, gap 5 to under 10 points, largest first, 4 a game",
+      ([p["stat"] for p in th], [p["edge"] for p in th]), (["m3"] * 4, [0.09, 0.08, 0.07, 0.06]))
+check("threes blind: made threes only, never the pick's player, one a pick",
+      (len(stn["rules"]["spotter_hold_threes_blind"]["picks"]), {p["stat"] for p in stn["rules"]["spotter_hold_threes_blind"]["picks"]},
+       any(b["pid"] in {p["pid"] for p in th} for b in stn["rules"]["spotter_hold_threes_blind"]["picks"])), (4, {"m3"}, False))
+check("fade · rebounds: rebound rungs only, NO at the NO ask, largest gap first",
+      ([p["stat"] for p in rb], [p["side"] for p in rb], [p["price"] for p in rb][:1]), (["reb"] * 4, ["no"] * 4, [0.55]))
+check("fade · rebounds blind: rebound NO rungs only", ({p["stat"] for p in stn["rules"]["spotter_fade_reb_blind"]["picks"]},
+      {p["side"] for p in stn["rules"]["spotter_fade_reb_blind"]["picks"]}), ({"reb"}, {"no"}))
+check("the retired fade and spike boards take nothing from Dec 4", (stn["rules"]["spotter_fade"]["picks"], stn["rules"]["spotter_spike"]["picks"]), ([], []))
+old_n = _run(dt.datetime(2026, 12, 4, 23, 0, tzinfo=dt.timezone.utc))
+check("the new lanes start Dec 5 (no backfill): nothing on Dec 4", (old_n["rules"]["spotter_hold_threes"]["picks"], old_n["rules"]["spotter_fade_reb"]["picks"]), ([], []))
+_rr2 = {r["name"]: r for r in B.rule_rows(_live)}
+check("both are Rules rows, named by role, read at 10 then 30, fresh from Dec 5; the in-sample figures are in the details only",
+      ([_rr2[k]["label"] for k in ("spotter_hold_threes", "spotter_fade_reb")], [_rr2[k]["since"] for k in ("spotter_hold_threes", "spotter_fade_reb")],
+       [_rr2[k].get("read_at") for k in ("spotter_hold_threes", "spotter_fade_reb")], "25–16" in _rr2["spotter_hold_threes"]["detail_html"],
+       "Not a found edge" in _rr2["spotter_fade_reb"]["detail_html"]),
+      (["NBA Spotter · hold · threes · gap under 10", "NBA Spotter · fade · rebounds"], ["2026-12-05", "2026-12-05"], [None, None], True, True))
+check("both are pre-registered", all(os.path.exists(f"docs/prereg_nba_spotter_{x}_2026-12-04.md") for x in ("hold_threes", "fade_reb")), True)
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)

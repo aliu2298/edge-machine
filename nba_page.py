@@ -711,7 +711,7 @@ def rules_section(chaos=None, nofade=None, v3=None, live=None, now=None, v4=None
         # The comparison lanes (version 3, 75%, version 5 paper) are no-edge comparisons: the Retired group.
         for r in rows_:
             if r["name"] in (YES3P_ID, NO75_ID, YES5_ID, NO5_ID):
-                r["v"], r["gone"] = "retired", "Paper comparison lane: no edge; its record stays"
+                r["v"], r["gone"] = "retired", "Retired 2026-11-28: a paper comparison lane with no edge; its record stays"
             elif r["name"] in (YES_ID, NO_ID):
                 r["v"], r["gone"] = "retired", RETIRE_REASON
             elif r["name"] == YES610_ID:                     # 2026-12-03 (Olu: retire the losing lanes)
@@ -720,6 +720,14 @@ def rules_section(chaos=None, nofade=None, v3=None, live=None, now=None, v4=None
             import nba_qlines as _Q
             _st = _Q.load()
             rows_ = rows_ + NI.rows(_st) + NI.fade_rows(_st)          # 2026-12-03: the fades of the retired over rules and their every-game controls
+            # 2026-12-04: the every-game controls are rows too; the 2H over one is already the Production row once listed
+            _prod = {r["name"] for r in prod_rows(live, now)}
+            rows_ = rows_ + NI.control_rows(_st, skip=_prod) + NI.cheap_rows(_st)        # + the two under-60c lanes (2026-12-04)
+        except Exception:                                       # noqa: BLE001
+            pass
+        try:                                                    # 2026-12-04 (Olu: nothing hidden): the Spotter boards are Rules rows
+            import nba_spotter_build as _SPB
+            rows_ = rows_ + _SPB.rule_rows(now=now)
         except Exception:                                       # noqa: BLE001
             pass
     if moved_out is not None:
@@ -729,7 +737,9 @@ def rules_section(chaos=None, nofade=None, v3=None, live=None, now=None, v4=None
         moved = [r for r in rows_ if r["name"] in cmp_ids or r.get("gone")]
         keep = prod_rows(live, now) + [r for r in rows_ if r["name"] not in cmp_ids and not r.get("gone")]
         head = tiles([r for r in keep if r.get("v") != "retired"], d, st, live, v3, v4p)
-        moved_out.append(f'<div class="sp-rules-list" data-list="retired">{SP.list_head(False, sp=sp)}' + "".join(SP.rule_row(sp, d, r, now, False, []) for r in moved) + "</div>" if moved else "")
+        # 2026-12-04: the Retired rows in the Rules table's own columns and market order, open under the running rows (nba_pace_build).
+        moved_out.append(__import__("nba_simple").retired_html(sp, d, moved, now))
+        moved_out.append(len(moved))
         return head, SP.rules_html(sp, d, keep, now, []), rows_
     head = tiles(rows_, d, st, live, v3, v4p) + SP.filters_html(sp, rows_)
     return head, SP.rules_html(sp, d, rows_, now, []), rows_
