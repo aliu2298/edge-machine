@@ -59,7 +59,7 @@ def rows(state):
                 read = f'{read_text(s["n"])} · live {B.wl(s)}'
                 if pr["backfill"]:
                     read += f' · incl. {B.day(Q.BACKFILL_DAY)} backfill {B.wl(pr["rule_all"])}'
-                gone = Q.RETIRED_WHY if ids[kind] in Q.RETIRED else None          # 2026-12-03: the losing over rules, final records kept
+                gone = Q.retired_why(ids[kind])          # 2026-12-03 the losing over rules, 2026-12-04 the 4Q under filtered rules: final records kept
                 out.append(dict(
                     name=ids[kind], sport="nba_qlines", meta=dict(label=title, kind="Rule"), a=a, prod=False, open=s["open"], since=B.RULE_START[kind],
                     v="retired" if gone else verdict(s["n"], s["roi"]), gone=gone, label=title, market=f"{Q.NAMES[sec].capitalize()} total {d} {line:g}",
@@ -125,25 +125,31 @@ def control_cell(row):
 
 # ---------------------------------------------------------------- the fades (2026-12-03)
 def fade_rows(state):
-    """One row per fade lane (nba_qlines.FADE_LANES): the five every-game fades (their own control: none) and the thirteen fades of the retired over
-    rules, each with the every-game fade of the same line as its control. Fresh records from FADE_FROM; the in-sample figure (the fade of the rule's
-    past picks) is in the details only, never the headline."""
+    """One row per fade lane (nba_qlines.FADE_LANES): the five every-game fades (their own control: none), the thirteen fades of the retired over
+    rules, each with the every-game fade of the same line as its control, and (2026-12-04) the fade of the 4Q under filtered rule, with the
+    every-game 4Q over as its control. Fresh records from each fade's start night; the in-sample figure (the fade of the rule's past picks) is in
+    the details only, never the headline."""
     out = []
     for src in Q.FADE_SOURCES:
         sec, d, kind = B.src_parts(src)
         fl = Q.fade_lane(src)
+        start = Q.fade_from(src)
         picks = B._picks(state, fl)
         s = B.live_stats(picks)
         ctl = None
-        if kind != "control":
+        if d == "under":
+            c = B.live_stats([p for p in B._picks(state, Q.lane(sec, "over", True)) if p.get("night", "") >= start])
+            ctl = dict(n=c["n"], won=c["won"], ret=c["roi"], label=f"every game {sec} over")
+        elif kind != "control":
             c = B.live_stats(B._picks(state, Q.fade_lane(Q.lane(sec, d, True))))
             ctl = dict(n=c["n"], won=c["won"], ret=c["roi"], label="every game fade")
         line = Q.LINES[sec][d]
         name = B.fade_name(state, src)
         a = dict(n=s["n"], won=s["won"], n_price=0, roi_fee=s["roi"], expected=None, unit="bet")
-        out.append(dict(name=fl, sport="nba_qlines", meta=dict(label=name, kind="Rule"), a=a, prod=False, open=s["open"], since=Q.FADE_FROM,
-                        v=verdict(s["n"], s["roi"]), label=name, market=f"NO on {Q.NAMES[sec]} over {line:g}", stage_text="Sandbox · paper",
-                        control=ctl, read=f'{read_text(s["n"])} · from {B.day(Q.FADE_FROM)}',
+        market = f"YES on {Q.NAMES[sec]} over {line:g}" if d == "under" else f"NO on {Q.NAMES[sec]} over {line:g}"
+        out.append(dict(name=fl, sport="nba_qlines", meta=dict(label=name, kind="Rule"), a=a, prod=False, open=s["open"], since=start,
+                        v=verdict(s["n"], s["roi"]), label=name, market=market, stage_text="Sandbox · paper",
+                        control=ctl, read=f'{read_text(s["n"])} · from {B.day(start)}',
                         detail_html=fade_detail(state, src, picks)))
     return out
 
@@ -151,14 +157,25 @@ def fade_rows(state):
 def fade_detail(state, src, picks):
     sec, d, kind = B.src_parts(src)
     line = Q.LINES[sec][d]
+    start = Q.fade_from(src)
+    ins = B.in_sample_fade(B._picks(state, src), src)
+    rows_ = [dict(p, line=p.get("line", line)) for p in picks]
+    if d == "under":
+        ins_txt = ("no settled past pick" if not ins["n"] else
+                   f'{ins["won"]}–{ins["n"] - ins["won"]} on {ins["n"]} settled, {B._pct(ins["roi"], True)} after fees (YES at the ask)')
+        bets = P.bets_block(rows_, lambda p: B.game_name(p["game"]), lambda p: f"YES · {p['section']} over {p['rung']:g}", lambda p: p.get("ret"), limit=20)
+        return (f'<p class="sm mut">Lines {esc(B.rungs(state, sec, d, kind))} · from {B.day(start)}.</p>'
+                f'<p class="sm">YES on the games the retired {esc(B.line_name(state, sec, d, kind))} rule would still pick, on the contract it would '
+                f'have bought NO on, at the YES ask, read 15 to 40 minutes before the tip, spread 5c or less, held to settlement, taker fee. The cushion '
+                f'and value versions pick the same games, so this one row fades all three. Its control is the every-game {sec} over from '
+                f'{B.day(start)}. Paper only. Fresh record from {B.day(start)}; read at {Q.REVIEW_AT[0]} settled, decide at {Q.REVIEW_AT[1]}.</p>'
+                f'<p class="sm mut"><b>In-sample (not the record):</b> why it was started, the same fade on the rule\'s past picks, {esc(ins_txt)}.</p>{bets}')
     who = (f"every game's {Q.NAMES[sec]} over {line:g} (the every-game control's contract)" if kind == "control"
            else f"the games the retired {B.line_name(state, sec, d, kind)} would still pick, on the contract it would have bought")
-    ins = B.in_sample_fade(B._picks(state, src))
     ins_txt = ("no settled past pick" if not ins["n"] else
                f'{ins["won"]}–{ins["n"] - ins["won"]} on {ins["n"]} settled, {B._pct(ins["roi"], True)} after fees (NO at 1 minus the YES bid)')
-    rows_ = [dict(p, line=p.get("line", line)) for p in picks]
     bets = P.bets_block(rows_, lambda p: B.game_name(p["game"]), lambda p: f"NO · {p['section']} over {p['rung']:g}", lambda p: p.get("ret"), limit=20)
-    return (f'<p class="sm mut">Lines {esc(B.rungs(state, sec, d, kind))} · from {B.day(Q.FADE_FROM)}.</p>'
+    return (f'<p class="sm mut">Lines {esc(B.rungs(state, sec, d, kind))} · from {B.day(start)}.</p>'
             f'<p class="sm">NO on {esc(who)}, at the NO ask (1 minus the YES bid where no NO ask is quoted), read 15 to 40 minutes before the tip, '
-            f'spread 5c or less, held to settlement, taker fee. Paper only. Fresh record from {B.day(Q.FADE_FROM)}; review at {Q.REVIEW_AT[0]} settled, '
+            f'spread 5c or less, held to settlement, taker fee. Paper only. Fresh record from {B.day(start)}; review at {Q.REVIEW_AT[0]} settled, '
             f'read at {Q.REVIEW_AT[1]}.</p><p class="sm mut"><b>In-sample (not the record):</b> the same fade on the rule\'s past picks, {esc(ins_txt)}.</p>{bets}')

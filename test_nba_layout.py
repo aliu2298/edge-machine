@@ -75,7 +75,8 @@ check("the Rules section is ONE open table, no fold: Club 90's 36 rules, the mar
        f"{1 if PROD_LIVE else 0} in Production" in r_prod, len(re.findall(r'class="sp-rule nba-simple', r_prod)),
        re.search(r'class="sp-rule nba-simple[^"]*"(?: id="([^"]+)")?', r_prod).group(1) == "qlines-2h-prod", "Live · Production" in r_prod),
       # 2026-12-03: 13 losing over rules and YES 6-10 retired, 18 fades added: 23 kept Club 90 rules + 18 fades = 41 nba_qlines rows; + the 85% NO lane
-      (True, 0, 41, True, 43 if PROD_LIVE else 42, PROD_LIVE, PROD_LIVE))
+      # 2026-12-04: the three 4Q under filtered rules retired, one fade added: 20 kept + 19 fades = 39
+      (True, 0, 39, True, 41 if PROD_LIVE else 40, PROD_LIVE, PROD_LIVE))
 v3 = V3.load()
 _v4p = V4P.load()
 cur = _v4p if _v4p.get("since") else v3     # the record the page headlines: version 4 once it has a first night, else version 3

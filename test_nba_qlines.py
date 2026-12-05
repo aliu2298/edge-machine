@@ -189,7 +189,8 @@ check("every one of the 30 teams maps to a code the leaderboard uses", sorted(B.
 check("a game name is shown with Kalshi codes", B.game_name("NY @ GS"), "NYK @ GSW")
 check("n of 10 shows", "of 10 settled" in html, True)
 idx = B.index_html(st)
-check("the Sandbox index links each section", all(f"./nba.html#qlines-{s}" in idx for s in ("1q", "2q", "3q", "4q", "1h", "2h")), True)
+check("the Sandbox index links each section with a running filtered rule (4Q: over retired Dec 3, under Dec 4)",
+      (all(f"./nba.html#qlines-{s}" in idx for s in ("1q", "2q", "3q", "1h", "2h")), "./nba.html#qlines-4q" in idx), (True, False))
 bad = [m.group(0) for m in sandbox_audit.COPY_RE.finditer(html + idx)]
 check("public copy passes the guard", bad, [])
 check("no inline style or SVG", ("style=" in html or "<svg" in html), False)
