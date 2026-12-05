@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-05T16:47:00.775494+00:00",
+ "last_run": "2026-12-05T17:01:57.974183+00:00",
  "registered": "2026-11-21",
  "rules": {
   "FU": {
@@ -279,14 +279,17 @@
      "line": 3.5,
      "logged": "2026-12-05T13:32:00.502990+00:00",
      "match": "Motherwell v Kilmarnock",
+     "payout": 0.0,
      "price": 0.38,
+     "profit": -100.0,
      "rule": "FU",
+     "settled": "2026-12-05T17:01:57.974183+00:00",
      "side": "yes",
      "sources": [
       "B4"
      ],
      "start": "2026-12-05T15:00Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXSCOTTISHPREMTOTAL-26DEC05MOTKIL-4",
      "title": "Will over 3.5 goals be scored?",
      "under_no": 0.63,
@@ -325,13 +328,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-03T13:46:45.807956+00:00",
-   "due": 2,
-   "matched": 0,
-   "new": 0,
-   "selected": 0
-  },
   {
    "at": "2026-12-03T16:01:55.978764+00:00",
    "due": 1,
@@ -677,6 +673,13 @@
   },
   {
    "at": "2026-12-05T16:47:00.775494+00:00",
+   "due": 1,
+   "matched": 0,
+   "new": 0,
+   "selected": 0
+  },
+  {
+   "at": "2026-12-05T17:01:57.974183+00:00",
    "due": 1,
    "matched": 0,
    "new": 0,
