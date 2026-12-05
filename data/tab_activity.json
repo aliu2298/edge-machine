@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T11:35Z",
+ "generated": "2026-12-05T11:50Z",
  "rule": "active = not retired, not a baseline, a bet or an open pick in its current record window",
  "tabs": {
   "commodities": {
@@ -82,6 +82,9 @@
   },
   "soccer": {
    "active": [
+    "X-LaLiga-2.5-yes",
+    "X-LaLiga-3.5-no",
+    "X-LaLiga-3.5-yes",
     "X-SaudiProLeague-2.5-yes",
     "afq_btts",
     "afq_dog_score",
