@@ -2544,23 +2544,30 @@
    "legs": [
     {
      "multiple": 2.0,
+     "settled_px": 0.0,
      "share": 0.5,
      "target": 0.16
     },
     {
      "multiple": 3.0,
+     "settled_px": 0.0,
      "share": 0.5,
      "target": 0.24
     }
    ],
    "logged": "2026-12-04T20:01:00.804035+00:00",
    "minutes_to_start": 59.0,
-   "payout": null,
+   "payout": 0.0,
+   "pnl": -0.0852,
    "price": 0.08,
+   "roi": -1.0,
+   "roi_2x": -1.0,
+   "roi_held": -1.0,
+   "settled": "2026-12-05T01:56:24.502323+00:00",
    "side": "yes",
    "spread": 0.01,
    "spread_cost": null,
-   "status": "open",
+   "status": "settled",
    "traded_to_entry": 0.0,
    "word": "Gabriel Gollaz Valenzuela"
   }
@@ -2705,9 +2712,9 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-05T01:00:47.714335+00:00",
+ "last_success": "2026-12-05T01:56:24.502323+00:00",
  "observations": {
-  "at": "2026-12-05T01:00:47.714335+00:00",
+  "at": "2026-12-05T01:56:24.502323+00:00",
   "entered": 0,
   "events": 1,
   "filled": 0,
