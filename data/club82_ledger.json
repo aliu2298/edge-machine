@@ -3,9 +3,9 @@
   "tt15": [
    {
     "median": 2.5,
-    "n": 20,
+    "n": 21,
     "name": "Barcelona",
-    "rate": 0.95,
+    "rate": 0.9524,
     "safe": 1.5
    },
    {
@@ -395,6 +395,13 @@
    },
    {
     "median": -0.5,
+    "n": 15,
+    "name": "Celta Vigo",
+    "rate": 0.1333,
+    "safe": null
+   },
+   {
+    "median": -0.5,
     "n": 14,
     "name": "Coventry City",
     "rate": 0.2857,
@@ -703,13 +710,6 @@
    },
    {
     "median": -1.0,
-    "n": 14,
-    "name": "Celta Vigo",
-    "rate": 0.1429,
-    "safe": null
-   },
-   {
-    "median": -1.0,
     "n": 12,
     "name": "Hamburg SV",
     "rate": 0.3333,
@@ -838,9 +838,9 @@
    },
    {
     "median": 1.5,
-    "n": 14,
+    "n": 15,
     "name": "Celta Vigo",
-    "rate": 0.9286,
+    "rate": 0.8667,
     "safe": 3.5
    },
    {
@@ -1552,16 +1552,16 @@
    },
    {
     "median": -1.5,
-    "n": 20,
+    "n": 21,
     "name": "Barcelona",
-    "rate": 0.3,
+    "rate": 0.2857,
     "safe": 7.5
    }
   ]
  },
  "error": null,
  "games_through": "2026-12-05",
- "last_run": "2026-12-05T22:00:30.469744+00:00",
+ "last_run": "2026-12-05T22:20:36.235822+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -2027,7 +2027,9 @@
      "match": "Barcelona v Celta Vigo",
      "matches": "club82_tt15_blind:KXLALIGATEAMTOTAL-26DEC05BARRCC:home",
      "opponent": "Celta Vigo",
+     "payout": 1.0,
      "price": 0.82,
+     "profit": 20.43,
      "qualifying_teams": [
       "Barcelona"
      ],
@@ -2036,9 +2038,10 @@
       "home": "19/20"
      },
      "rule": "club82_tt15",
+     "settled": "2026-12-05T22:20:36.235822+00:00",
      "side": "yes",
      "start": "2026-12-05T20:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Barcelona",
      "team_side": "home",
      "ticker": "KXLALIGATEAMTOTAL-26DEC05BARRCC-BAR2"
@@ -7656,16 +7659,19 @@
      "logged": "2026-12-05T19:00:31.432332+00:00",
      "match": "Barcelona v Celta Vigo",
      "opponent": "Celta Vigo",
+     "payout": 1.0,
      "price": 0.82,
+     "profit": 20.43,
      "qualifying": true,
      "rates": {
       "away": "2/14",
       "home": "19/20"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-05T22:20:36.235822+00:00",
      "side": "yes",
      "start": "2026-12-05T20:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Barcelona",
      "team_side": "home",
      "ticker": "KXLALIGATEAMTOTAL-26DEC05BARRCC-BAR2"
@@ -7682,16 +7688,19 @@
      "logged": "2026-12-05T19:00:31.432332+00:00",
      "match": "Barcelona v Celta Vigo",
      "opponent": "Barcelona",
+     "payout": 0.0,
      "price": 0.18,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "2/14",
       "home": "19/20"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-05T22:20:36.235822+00:00",
      "side": "yes",
      "start": "2026-12-05T20:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Celta Vigo",
      "team_side": "away",
      "ticker": "KXLALIGATEAMTOTAL-26DEC05BARRCC-RCC2"
@@ -10964,7 +10973,9 @@
      "logged": "2026-12-05T19:00:31.432332+00:00",
      "match": "Barcelona v Celta Vigo",
      "opponent": "Celta Vigo",
+     "payout": 1.0,
      "price": 0.82,
+     "profit": 20.43,
      "qualifying_teams": [
       "Barcelona"
      ],
@@ -10972,9 +10983,10 @@
      "rated_team": "Barcelona",
      "rule": "club82_v2_tt15_cushion",
      "rung": 1.5,
+     "settled": "2026-12-05T22:20:36.235822+00:00",
      "side": "yes",
      "start": "2026-12-05T20:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Barcelona",
      "team_side": "home",
      "ticker": "KXLALIGATEAMTOTAL-26DEC05BARRCC-BAR2",
@@ -11305,7 +11317,9 @@
      "logged": "2026-12-05T19:00:31.432332+00:00",
      "match": "Barcelona v Celta Vigo",
      "opponent": "Celta Vigo",
+     "payout": 1.0,
      "price": 0.82,
+     "profit": 20.43,
      "qualifying_teams": [
       "Barcelona"
      ],
@@ -11313,9 +11327,10 @@
      "rated_team": "Barcelona",
      "rule": "club82_v2_tt15_value",
      "rung": 1.5,
+     "settled": "2026-12-05T22:20:36.235822+00:00",
      "side": "yes",
      "start": "2026-12-05T20:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Barcelona",
      "team_side": "home",
      "ticker": "KXLALIGATEAMTOTAL-26DEC05BARRCC-BAR2",
@@ -12459,11 +12474,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-01T21:00:34.528956+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-01T22:00:34.704958+00:00",
    "due": 0,
    "new": 0
@@ -12710,6 +12720,11 @@
   },
   {
    "at": "2026-12-05T22:00:30.469744+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-05T22:20:36.235822+00:00",
    "due": 0,
    "new": 0
   }
@@ -13031,10 +13046,10 @@
    },
    {
     "hits": 2,
-    "n": 14,
+    "n": 15,
     "name": "Celta Vigo",
     "qualifies": false,
-    "rate": 0.14285714285714285,
+    "rate": 0.13333333333333333,
     "since": null
    },
    {
@@ -13302,11 +13317,11 @@
     "since": null
    },
    {
-    "hits": 19,
-    "n": 20,
+    "hits": 20,
+    "n": 21,
     "name": "Barcelona",
     "qualifies": true,
-    "rate": 0.95,
+    "rate": 0.9523809523809523,
     "since": "2026-09-19"
    },
    {
@@ -13921,10 +13936,10 @@
    },
    {
     "hits": 13,
-    "n": 14,
+    "n": 15,
     "name": "Celta Vigo",
     "qualifies": true,
-    "rate": 0.9285714285714286,
+    "rate": 0.8666666666666667,
     "since": "2026-10-11"
    },
    {
@@ -14193,10 +14208,10 @@
    },
    {
     "hits": 6,
-    "n": 20,
+    "n": 21,
     "name": "Barcelona",
     "qualifies": false,
-    "rate": 0.3,
+    "rate": 0.2857142857142857,
     "since": null
    },
    {
