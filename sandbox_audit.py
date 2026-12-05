@@ -89,6 +89,9 @@ COPY_RE = re.compile(_COPY.replace(" ", r"[\s#/*]+"), re.I)
 # Spelled in two halves for the same reason the patterns are encoded.
 _FN = "place" + "able"
 _IDENT = re.compile(rf"\bdef {_FN}\b|\b{_FN}\(|\.{_FN}\b")
+# A team name the venue wrote, rendered on a page (a Nepali cricket club, Dec 5 2026), is not our
+# copy. Matched case-sensitively as the proper noun only, so the guarded word in a sentence still fails.
+VENUE_NAMES = re.compile(r"\b" + "Arm" + r"ed (?:Police|Forces?)\b")   # spelled in halves, like _FN
 COPY_TYPES = (".py", ".yml", ".yaml", ".sh", ".md", ".html", ".txt")
 # data/ is public too, but most of it is text the venues and tipsters wrote, which is not ours
 # to police. These two carry prose this repository writes itself (stage reasons, lead routes).
@@ -835,7 +838,10 @@ def check_copy(rep):
         except OSError:
             continue
         lines = text.splitlines()
+        names = [n.span() for n in VENUE_NAMES.finditer(text)]
         for m in COPY_RE.finditer(text):
+            if any(a <= m.start() < b for a, b in names):
+                continue
             i = text.count("\n", 0, m.start()) + 1
             line = lines[i - 1] if i <= len(lines) else ""
             # An internal function name, and nothing else guarded on its line, is not copy.
