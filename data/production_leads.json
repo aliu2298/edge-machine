@@ -1,5 +1,5 @@
 {
- "board_built_at": "2026-12-05T16:56:32+00:00",
+ "board_built_at": "2026-12-05T17:04:49+00:00",
  "corners_selections": {
   "kalshi:26NOV24RMAPSV": "2026-11-24|Real Madrid|PSV Eindhoven|10+ corners \u00b7 Corners total fade, Champions League",
   "kalshi:26NOV25SPOMUN": "2026-11-25|Sporting CP|Manchester United|7+ corners \u00b7 Corners total fade, Champions League",
@@ -883,6 +883,41 @@
    "sport": "crypto_fav",
    "status": "hit"
   },
+  "2026-12-05|Exeter City|Stevenage|Under 3.5 goals \u00b7 Under 3.5 low-scoring rule": {
+   "away": "Stevenage",
+   "bet": {
+    "kind": "total_lte",
+    "n": 3
+   },
+   "date": "2026-12-05",
+   "edge_at_log": null,
+   "first_seen": "2026-12-04",
+   "headline": "Under 3.5 goals",
+   "home": "Exeter City",
+   "id": "2026-12-05|Exeter City|Stevenage|Under 3.5 goals \u00b7 Under 3.5 low-scoring rule",
+   "kickoff": "2026-12-05T15:00Z",
+   "lane": "production",
+   "league": "FA Cup",
+   "match": "Exeter City v Stevenage",
+   "pair": "u35_low_scoring|soccer_u35_cup",
+   "price_at_log": 0.8,
+   "published_at": "2026-12-05T17:04:49+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": null,
+   "route": {
+    "claim": "Under 3.5 goals",
+    "event": "KXFACUPTOTAL-26DEC05EXCSTE",
+    "market": "KXFACUPTOTAL-26DEC05EXCSTE-4",
+    "outcome": "Reg Time: Over 3.5 goals scored",
+    "outcome_side": "no",
+    "price_at_log": 0.8,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "u35_low_scoring:KXFACUPTOTAL-26DEC05EXCSTE-4",
+   "source": "u35_low_scoring",
+   "sport": "soccer_u35_cup",
+   "status": "miss"
+  },
   "2026-12-05|Fortuna Sittard|PEC Zwolle|Over 1.5 goals \u00b7 Eredivisie over 1.5, underdog priced 3.21-4.00": {
    "away": "PEC Zwolle",
    "bet": {
@@ -898,7 +933,7 @@
    "kickoff": "2026-12-05T20:00Z",
    "lane": "production",
    "last_seen": "2026-12-05",
-   "last_seen_at": "2026-12-05T16:56:32+00:00",
+   "last_seen_at": "2026-12-05T17:04:49+00:00",
    "league": "Eredivisie",
    "match": "Fortuna Sittard v PEC Zwolle",
    "pair": "ere_o15|soccer_o15",
@@ -1029,18 +1064,18 @@
    "ready_at": "2026-11-06T21:10:55+00:00",
    "route": "moved by hand on 2026-11-06",
    "routing": {
-    "leads": 2,
+    "leads": 3,
     "problem": null,
-    "routed": 2,
+    "routed": 3,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
     "why": []
    },
-   "sandbox_clv": 0.01,
-   "sandbox_n": 3,
-   "sandbox_roi": -0.0751,
-   "sandbox_roi_fee": -0.0929,
+   "sandbox_clv": 0.0125,
+   "sandbox_n": 4,
+   "sandbox_roi": -0.3063,
+   "sandbox_roi_fee": -0.3196,
    "timing": {
     "late": [],
     "timed": 0,
@@ -1077,5 +1112,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-05T16:56:32+00:00"
+ "updated_at": "2026-12-05T17:04:49+00:00"
 }
