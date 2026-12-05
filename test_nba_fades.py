@@ -23,13 +23,13 @@ def check(label, got, want):
 
 
 print("which rules retire and which are faded")
-check("13 over rules retire: v1 1H/1Q/2Q/3Q/4Q and both Nov 25 kinds of 1H/1Q/2Q/3Q", sorted(Q.RETIRED), sorted(
+check("13 over rules retire: v1 1H/1Q/2Q/3Q/4Q and both Nov 25 kinds of 1H/1Q/2Q/3Q", sorted(Q.OVER_RETIRED), sorted(
     [Q.lane(s, "over") for s in ("1H", "1Q", "2Q", "3Q", "4Q")] + [Q.lane_v2(s, "over", k) for s in ("1H", "1Q", "2Q", "3Q") for k in ("cushion", "value")]))
-check("kept: the two 4Q over Nov 25 lanes, every under, every 2H lane",
+check("kept: the two 4Q over Nov 25 lanes, every under but the 4Q filtered ones, every 2H lane",
       [x in Q.RETIRED for x in (Q.lane_v2("4Q", "over", "cushion"), Q.lane_v2("4Q", "over", "value"), Q.lane("1Q", "under"), Q.lane("2H", "over"),
                                 Q.lane_v2("2H", "over", "value"))], [False] * 5)
-check("18 fades: the five every-game over controls (not 2H over, live in Production) and the 13 retired rules",
-      (len(Q.FADE_LANES), Q.fade_lane(Q.lane("2H", "over", True)) in Q.FADE_LANES, Q.FADE_FROM), (18, False, "2026-12-03"))
+check("19 fades: the five every-game over controls (not 2H over, live in Production), the 13 retired over rules and (Dec 4) the 4Q under filtered rule",
+      (len(Q.FADE_LANES), Q.fade_lane(Q.lane("2H", "over", True)) in Q.FADE_LANES, Q.FADE_FROM), (19, False, "2026-12-03"))
 
 print("\nthe engine")
 st = Q.empty()
@@ -59,7 +59,7 @@ check("the fade wins when the over misses, after the taker fee", (f["status"], r
 
 print("\nnames and rows")
 names = [B.fade_name(Q.empty(), s) for s in Q.FADE_SOURCES]
-check("unique, each says Fade and its role (Olu 2026-12-03: by role, no date)", (len(set(names)), all(n.startswith("Fade · ") and (n.endswith(" · control") or " · filtered" in n) for n in names)), (18, True))
+check("unique, each says Fade and its role (Olu 2026-12-03: by role, no date)", (len(set(names)), all(n.startswith("Fade · ") and (n.endswith(" · control") or " · filtered" in n) for n in names)), (19, True))
 check("the control's fade and a rule's fade name what they fade",
       (B.fade_name(Q.empty(), Q.lane("1H", "over", True)), B.fade_name(Q.empty(), Q.lane("1H", "over")), B.fade_name(Q.empty(), Q.lane_v2("3Q", "over", "value"))),
       ("Fade · 1H over · control", "Fade · 1H over · filtered", "Fade · 3Q over · filtered · value"))
@@ -72,11 +72,37 @@ fr = {r["name"]: r for r in NI.fade_rows(Q.load())}
 check("each filtered fade carries the every-game fade of the same line as its control; the every-game fades have none",
       (fr[Q.fade_lane(Q.lane("1H", "over"))]["control"]["label"], fr[Q.fade_lane(Q.lane("1H", "over", True))]["control"]), ("every game fade", None))
 check("the market says plainly what is bought", fr[Q.fade_lane(Q.lane("2Q", "over"))]["market"], "NO on 2nd quarter over 50.5")
-check("the in-sample figure is in the details, labelled, not the headline", all("In-sample (not the record)" in r["detail_html"] and r["since"] == "2026-12-03"
+check("the in-sample figure is in the details, labelled, not the headline", all("In-sample (not the record)" in r["detail_html"] and r["since"] == ("2026-12-05" if r["name"] == Q.fade_lane(Q.lane("4Q", "under")) else "2026-12-03")
                                                                               for r in fr.values()), True)
 rows = {r["name"]: r for r in NI.rows(Q.load())}
 check("the retired rows are retired with their reason; the kept 4Q over Nov 25 lanes are not",
       (rows[Q.lane("1H", "over")]["v"], bool(rows[Q.lane("1H", "over")]["gone"]), rows[Q.lane_v2("4Q", "over", "cushion")]["v"] == "retired"), ("retired", True, False))
+
+print("\nthe 4Q under filtered rules (2026-12-04)")
+U, UC, UV = Q.lane("4Q", "under"), Q.lane_v2("4Q", "under", "cushion"), Q.lane_v2("4Q", "under", "value")
+check("all three retire on Dec 4; the 4Q under every-game control keeps running; only the v1 rule is faded",
+      ({x: Q.RETIRED_ON[x] for x in (U, UC, UV)}, Q.lane("4Q", "under", True) in Q.RETIRED, [Q.fade_lane(x) in Q.FADE_LANES for x in (U, UC, UV)]),
+      ({U: "2026-12-04", UC: "2026-12-04", UV: "2026-12-04"}, False, [True, False, False]))
+urow = dict(row, id="qlines_4Q_under:T9", rule=U, ticker="T9", section="4Q", direction="under", side="no", bid=0.80, ask=0.83, price=0.2, rung=61.5)
+for night, want in (("2026-12-03", (1, 0)), ("2026-12-04", (0, 0)), ("2026-12-05", (0, 1))):
+    su = Q.empty()
+    Q._place(su, dict(urow), night, [])
+    check(f"{night}: the rule logs {want[0]}, its fade {want[1]}", (len(su["rules"][U]["picks"]), len(su["rules"][Q.fade_lane(U)]["picks"])), want)
+fp = su["rules"][Q.fade_lane(U)]["picks"][0]
+check("the fade buys YES on the same contract at the YES ask", (fp["side"], fp["price"], fp["ticker"], fp["faded_from"]), ("yes", 0.83, "T9", U))
+check("the fade wins when the under misses (the total went over)", Q.settle_row(dict(fp), 1.0)["status"], "won")
+sv = Q.empty()
+Q._place(sv, dict(urow, rule=UC, id="nba_qlines_v2_4Q_under_cushion:T9"), "2026-12-05", [])
+check("the retired cushion version logs nothing and has no fade of its own", sum(len(v["picks"]) for v in sv["rules"].values()), 0)
+fu = fr[Q.fade_lane(U)]
+check("one fade row, named by role, a fresh record from Dec 5, YES on the 4Q over contract, the every-game 4Q over as its control",
+      (fu["label"], fu["since"], fu["market"].startswith("YES on 4th quarter over"), fu["control"]["label"]),
+      ("Fade · 4Q under · filtered", "2026-12-05", True, "every game 4Q over"))
+check("the in-sample games are in the details only, never the record", ("In-sample (not the record)" in fu["detail_html"], fu["a"]["n"] == B.live_stats(B._picks(Q.load(), Q.fade_lane(U)))["n"]), (True, True))
+uin = B.in_sample_fade([dict(direction="under", status="lost", ask=0.2, bid=0.18, night="2026-12-01"), dict(direction="under", status="won", ask=0.2, bid=0.18, night="2026-12-02"),
+                        dict(direction="under", status="lost", ask=0.2, bid=0.18, night="2026-12-05")], U)
+check("in-sample for an under rule: YES at the ask, before Dec 5 only", (uin["n"], uin["won"]), (2, 1))
+check("the three retired rows carry the Dec 4 reason", [(rows[x]["v"], "2026-12-04" in rows[x]["gone"]) for x in (U, UC, UV)], [("retired", True)] * 3)
 
 print("\nYES 6-10 and the page words")
 _y = Y.run(Y.load("/nonexistent"), {"rows": [dict(id="late", night="2026-12-03", bucket="6-10")]})

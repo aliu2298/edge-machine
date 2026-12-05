@@ -242,5 +242,25 @@ check("no dollar sign, inline style or SVG", ("$" in html, "style=" in html, "<s
 check("a pick shows its price, model chance and reason", all(x in html for x in ("c →", "%")), True)
 check("an empty ledger still renders", "No open picks" in B.section(S.empty(), now2), True)
 
+print("\nthe spike board retired 2026-12-04 (Olu via the coordinator: retire the spike board)")
+check("spike retired Dec 4; hold and fade keep running", (S.RETIRED, S.running("spotter_hold"), S.running("spotter_fade"), S.running("spotter_spike")),
+      ({"spotter_spike": "2026-12-04"}, True, True, False))
+st7 = S.empty()
+S.read_game = lambda W_, g_, m_, o_: (fake, {})
+try:
+    late = dt.datetime(2026, 12, 5, 23, 0, tzinfo=dt.timezone.utc)
+    S.look_many(st7, W, [dict(id="gL", tip=late, home="H", away="A")], {}, set(), late - dt.timedelta(minutes=60))
+finally:
+    S.read_game = orig
+check("from Dec 4 no new spike pick (nor spike blind); hold still enters", (len(st7["rules"]["spotter_spike"]["picks"]), len(st7["rules"]["spotter_spike_blind"]["picks"]),
+      len(st7["rules"]["spotter_hold"]["picks"]) > 0), (0, 0, True))
+_live = S.load()
+check("the records table lists the running boards only; spike's final record sits under it and in the NBA Retired block",
+      ("spotter_spike" in B.records_html(_live), 'data-retired="spotter_spike"' in B.section(_live, now2), "spike retired" in B.summary_line(_live)), (False, True, True))
+import nba_pace_build as _PB
+check("the NBA page's Retired block carries the spike board with its date and record",
+      [("Retired 2026-12-04" in t and "after fees" in t) for i, _n, t in _PB._retired_items() if i == "spotter_spike"], [True])
+check("its read says retired, not too early", S.read_text(_live, "spotter_spike"), "retired 2026-12-04, before its read")
+
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)

@@ -30,7 +30,7 @@ def _picks(state, lane):
 
 def records_html(state):
     rows = []
-    for board in S.BOARDS:
+    for board in (b for b in S.BOARDS if S.running(b)):
         a, b = S.stats(_picks(state, board)), S.stats(_picks(state, S.BLIND[board]))
         ex, tx, k = S.versus_blind(state, board)
         hit = "—" if not a["n"] else _pct(a["won"] / a["n"])
@@ -44,6 +44,13 @@ def records_html(state):
     return ('<div class="tbl"><table><thead><tr><th>Board</th><th class="num">Graded</th><th class="num">Hit</th><th class="num">Avg price</th>'
             '<th class="num">Return after fees</th><th class="num">t (by night)</th><th class="num">Blind control</th><th class="num">Over blind</th>'
             f'<th class="num">Open</th><th>Read</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>')
+
+
+def retired_html(state):
+    """The retired boards, one line each, under the running boards' table."""
+    out = "".join(f'<p class="sm mut" data-retired="{esc(b)}"><b>{esc(S.NAMES[b])}</b>: {esc(S.retired_line(state, b))}</p>'
+                  for b in S.BOARDS if not S.running(b))
+    return out
 
 
 def _row(p, now):
@@ -81,11 +88,12 @@ def picks_html(state, now):
 def summary_line(state):
     """One line for the collapsed section: each board's return after fees against its blind control, and how far the 200-pick read is."""
     parts = []
-    for board in S.BOARDS:
+    for board in (b for b in S.BOARDS if S.running(b)):
         a, b = S.stats(_picks(state, board)), S.stats(_picks(state, S.BLIND[board]))
         name = S.NAMES[board].replace("NBA Spotter, ", "").split(" (")[0]
         parts.append(f"{name} {_pct(a['ret'], True, 1)} v blind {_pct(b['ret'], True, 1)} ({a['n']} graded)")
-    return " · ".join(parts)
+    gone = [S.NAMES[b].replace("NBA Spotter, ", "").split(" (")[0] for b in S.BOARDS if not S.running(b)]
+    return " · ".join(parts) + (f" · {', '.join(gone)} retired" if gone else "")
 
 
 def section(state=None, now=None):
@@ -96,8 +104,9 @@ def section(state=None, now=None):
     err = f" · {esc(state['error'])}" if state.get("error") else ""
     return f"""<section id="spotter" class="sp-section">
 <details class="fold nba-spotter" id="spotter-fold"><summary><h3>NBA Spotter (Sandbox)</h3><span class="sm mut">· paper · {len(looks)} read · {esc(summary_line(state))} · read once at {S.READ_AT} graded picks a board</span></summary>
-<p class="sm">Paper only, on Kalshi player props. A frozen model scores every priced player rung about an hour before tip and enters three boards a night, up to 8 each. Hold: the model's chance is 5+ points above the ask, held to the end. Spike: rungs at 49c or less ranked by the spike model, with a paper sell at 2x. Fade (from Nov 19): buy NO where the model's chance is 5+ points below the YES ask, at the real NO ask of 90c or less, held to the end. Each board has a blind control: a random rung in the same game at about the same price with the same exit (the fade's on the NO side).</p>
+<p class="sm">Paper only, on Kalshi player props. A frozen model scores every priced player rung about an hour before tip and enters two boards a night, up to 8 each. Hold: the model's chance is 5+ points above the ask, held to the end. Spike (retired Dec 4; its final record is under Retired): rungs at 49c or less ranked by the spike model, with a paper sell at 2x. Fade (from Nov 19): buy NO where the model's chance is 5+ points below the YES ask, at the real NO ask of 90c or less, held to the end. Each board has a blind control: a random rung in the same game at about the same price with the same exit (the fade's on the NO side).</p>
 {records_html(state)}
+{retired_html(state)}
 {picks_html(state, now)}
 <details class="section-disclosure"><summary><b>Rules and pre-registration</b><span>registered {esc(S.REGISTERED)}</span></summary>
 <p class="sm">Model: fitted once on Oct 20 to Nov 6 2026 and frozen, no refit. Inputs known at entry only: the ask, the injury report's Out list, box scores to date, last season, the spread. Rungs 5c to 60c, spread 5c or less, one rung a player-stat a night, 4 a game at most so the first game does not take every slot. The sell fills only on a later trade print strictly above the target, 25 seconds after the entry at the earliest; fees on both legs; unsold means held to the end.</p>

@@ -49,10 +49,12 @@ check("three tiles: open bets, rules running, the live record (the 2H over line 
 check("no filter chips: one table", ('data-filter="stage"' in main, 'data-filter="scope"' in main), (False, False))
 
 sp = main[main.find('<section id="spotter"'):main.find('<section id="tracker"')]
-check("the Spotter is one collapsed fold (2026-11-22): closed by default, its summary line names the three boards against their blind controls",
+_sps = re.sub(r"<[^>]+>", "", sp[sp.find("<summary>"):sp.find("</summary>")])
+check("the Spotter is one collapsed fold (2026-11-22): closed by default, its summary line names the running boards (hold, fade) against their blind "
+      "controls; spike retired 2026-12-04",
       (sp.count("<details"), "<details class=\"fold nba-spotter\" id=\"spotter-fold\">" in sp, " open" in sp[:sp.find("</summary>")],
-       re.sub(r"<[^>]+>", "", sp[sp.find("<summary>"):sp.find("</summary>")]).count(" v blind ")),
-      (sp.count("<details"), True, False, 3))
+       _sps.count(" v blind "), "spike retired" in _sps),
+      (sp.count("<details"), True, False, 2, True))
 check("the Spotter's records table, open picks and graded picks all sit inside the fold", sp.find("<details") < sp.find("<table") and sp.rfind("</details>") > sp.rfind("</table>"), True)
 
 print("\nthe Rules table")
@@ -75,7 +77,8 @@ check("the Rules section is ONE open table, no fold: Club 90's 36 rules, the mar
        f"{1 if PROD_LIVE else 0} in Production" in r_prod, len(re.findall(r'class="sp-rule nba-simple', r_prod)),
        re.search(r'class="sp-rule nba-simple[^"]*"(?: id="([^"]+)")?', r_prod).group(1) == "qlines-2h-prod", "Live · Production" in r_prod),
       # 2026-12-03: 13 losing over rules and YES 6-10 retired, 18 fades added: 23 kept Club 90 rules + 18 fades = 41 nba_qlines rows; + the 85% NO lane
-      (True, 0, 41, True, 43 if PROD_LIVE else 42, PROD_LIVE, PROD_LIVE))
+      # 2026-12-04: the three 4Q under filtered rules retired, one fade added: 20 kept + 19 fades = 39
+      (True, 0, 39, True, 41 if PROD_LIVE else 40, PROD_LIVE, PROD_LIVE))
 v3 = V3.load()
 _v4p = V4P.load()
 cur = _v4p if _v4p.get("since") else v3     # the record the page headlines: version 4 once it has a first night, else version 3

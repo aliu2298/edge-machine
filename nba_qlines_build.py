@@ -84,19 +84,20 @@ def fade_name(state, src):
     return f"Fade · {sec} {d} · {dict(KINDS)[kind]}"
 
 
-def in_sample_fade(picks):
-    """The fade computed on a rule's past live picks, before FADE_FROM (in-sample, never the headline): NO at 1 minus the YES bid, taker fee.
-    dict(n, won, roi) over the settled ones."""
+def in_sample_fade(picks, src=None):
+    """The fade computed on a rule's past live picks, before its fade's start (in-sample, never the headline), taker fee: NO at 1 minus the YES
+    bid for an over rule, YES at the ask for an under rule. dict(n, won, roi) over the settled ones."""
     out = dict(n=0, won=0, roi=None)
     prof = cst = 0.0
+    start = Q.fade_from(src) if src else Q.FADE_FROM
     for p in picks:
-        if p.get("backfilled") or p.get("status") not in ("won", "lost") or p.get("night", "") >= Q.FADE_FROM or p.get("bid") is None:
+        if p.get("backfilled") or p.get("status") not in ("won", "lost") or p.get("night", "") >= start:
             continue
-        px = round(1 - p["bid"], 4)
-        if not 0 < px < 1:
+        px = p.get("ask") if p.get("direction") == "under" else (None if p.get("bid") is None else round(1 - p["bid"], 4))
+        if px is None or not 0 < px < 1:
             continue
         c = Q.cost(px)
-        win = p["status"] == "lost"                   # the over lost: its NO won
+        win = p["status"] == "lost"                   # the rule's side lost: the other side won
         out["n"] += 1
         out["won"] += win
         prof += (1.0 if win else 0.0) - c
