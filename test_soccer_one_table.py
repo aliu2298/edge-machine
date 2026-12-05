@@ -93,8 +93,8 @@ for page in AB.PAGES:
     sm = A.summary(es, page["cfg"]["headline"])
     a = L.dip_row(page)["a"]
     check(f"{page['id']}: the headline buy's fills and ROI", (a["n"], a["roi_fee"]), (sm["fills"], sm["roi"]))
-check("an in-play exit has no priced-win count: a dash (in the row's fold since 2026-11-11)", re.search(
-    r'data-source="o35_cheap_no_wave".*?sp-details-figures">.*? won ([^ ]*) priced', main, re.S).group(1), "—")
+check("the retired cheap NO opens to its name and market only (2026-12-04): no figures line, no priced-win count", re.search(
+    r'data-source="o35_cheap_no_wave".*?sp-details-figures', main[main.find('id="retired"'):], re.S) is None, True)
 
 print("\nthe row's fold holds the words, collapsed")
 k = main.find('id="cheap-side"')
@@ -102,9 +102,8 @@ fold = main[k:main.find('</details>', main.find('class="sp-details-body"', k))]
 check("the cheap NO row is closed on load", main[k - 40:k].count(" open") == 0 and ' open' not in main[k:k + 30], True)
 for word in ("<b>Exits</b>", "<b>Honest re-score by version</b>", "<b>Live run</b>", "<b>Before the honesty rules</b>", "<b>Fills</b>", "First-half fills", "v3", "v2", "v1"):
     check(f"its fold has {word!r}", word in OB.panel(o), True)
-check("the dips' folds carry the buy levels and the in-sample research",
-      all("<b>Buy levels</b>" in AB.panel(AB.load_state(p), p) for p in AB.PAGES)
-      and 'id="top5-dip-insample"' in AB.panel(AB.load_state(AB.TOP5_PAGE), AB.TOP5_PAGE), True)
+check("the dips' folds carry the buy levels, and no in-sample research (out 2026-12-04)",
+      all("<b>Buy levels</b>" in AB.panel(AB.load_state(p), p) and "In-sample research" not in AB.panel(AB.load_state(p), p) for p in AB.PAGES), True)
 check("a label rule's fold lists every entry", "<b>Entries</b>" in main, True)
 
 print("\nraised stake: a badge, no amount")

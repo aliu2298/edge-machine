@@ -148,9 +148,9 @@ def _own_ledger_note():
     import fmt
     import soccer_lanes as L
     bits = []
+    # 2026-12-04 (Olu: nothing on the page that is not relevant): the title contenders' overs and Argentina & Brasileirão over 1.5 are retired, so their reads are gone.
     for title, mod in (("Label rules", "soccer_rules"), ("Team scoring rules", "soccer_team_rules"),
-                       ("Title contenders' overs", "contender_overs"), ("Argentina & Brasileirão over 1.5", "sa_o15"), ("Brazil and Argentina BTTS YES", "btts_sa"),
-                       ("African qualifiers goals check", "africa_goals")):
+                       ("Argentina BTTS YES", "btts_sa"), ("African qualifiers goals check", "africa_goals")):
         try:
             m = __import__(mod)
             st = m.load() if os.path.exists(m.PATH) else {}
@@ -209,7 +209,7 @@ def build(d=None, st=None, now=None, own_lanes=True):
         family=FAMILY, key=KEY, title=TITLE, description=DESCRIPTION, scope=SCOPE,
         venue="Kalshi", rows=rows, events=soccer_cards.events,
         rule_name=rule_name, market=market, definition=definition,
-        recent=recent, method=method(idle), retired=retired,
+        recent=recent, method=method(idle), retired=retired, retired_lean=True,
         **dict(LAYOUT, **({} if not LAYOUT else dict(
             extra_cols=STAGE_COLS, rules_count=lambda rows_: SI.running_counts(rows_, _club_state(own_lanes)), rules_fn=lambda sp_, d_, rows_, now_, ev_: SI.rules_section(sp_, d_, rows_, now_, ev_, club_state=_club_state(own_lanes))))))
     if own_lanes:

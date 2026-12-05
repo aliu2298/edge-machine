@@ -121,6 +121,8 @@ def spec(**kw):
         # retired_extra: html listed under the retired rows (lanes kept outside the tracker, e.g. the NFL page's
         # retired college football cheap-side lanes, 2026-11-11), each its final record and dated reason.
         retired_extra="",
+        # retired_lean (2026-12-04, Soccer): a retired row opens to its name and market only; the row and the line under it carry the final record and the dated reason.
+        retired_lean=False,
     )
     out.update(kw)
     return out
@@ -538,7 +540,15 @@ def rule_details(sp, d, row, now, ev_list=()):
     return f'<div class="sp-details-body">{inner}</div>'
 
 
-def rule_row(sp, d, row, now, scoped, ev_list=()):
+def lean_details(sp, d, row):
+    """A retired row's fold (2026-12-04, Olu: nothing on the page that is not relevant): its name and market, and nothing else.
+    The final record, dates, control and the dated reason are on the row and the line under it; no picks, research or shadows."""
+    market = sp["market"](d, row) if sp["market"] else ""
+    return (f'<div class="sp-details-body"><p class="sp-details-name"><b>{esc(sp["rule_name"](row))}</b>'
+            f'{" · " + esc(market) if market else ""}</p></div>')
+
+
+def rule_row(sp, d, row, now, scoped, ev_list=(), lean=False):
     """One rule on one line: name and badges, market, (scope,) record, ROI after fees,
     won v priced, evidence n/30, verdict. The row is the summary of a closed
     <details> named "Rule details"; opening it shows the words."""
@@ -584,7 +594,7 @@ def rule_row(sp, d, row, now, scoped, ev_list=()):
         f'<span class="sp-cell num" data-l="{esc(roi_label)}">{roi_cell}</span>{extra["roi"]}'
         f'{figures}'
         f'<span class="sp-cell sp-c-verdict" data-l="Verdict">{verdict_badge(row, row.get("floor") or EVIDENCE_FLOOR)}</span>'
-        f'</summary>{rule_details(sp, d, row, now, ev_list)}</details>')
+        f'</summary>{lean_details(sp, d, row) if lean else rule_details(sp, d, row, now, ev_list)}</details>')
 
 
 def _extra_cells(sp, row):
@@ -744,7 +754,7 @@ def retired_html(sp, d, now):
         return ""
     scoped = sp["scoped"] and not sp.get("index_cells") and len(scopes_present(gone)) > 1
     body = "".join(
-        rule_row(sp, d, r, now, scoped)
+        rule_row(sp, d, r, now, scoped, lean=bool(sp.get("retired_lean")))
         + f'<p class="sm mut sp-retired-why" data-source="{esc(r["name"])}" data-sport="{esc(r["sport"])}">'
           f'{esc(r.get("gone") or "")}</p>'
         for r in gone)
