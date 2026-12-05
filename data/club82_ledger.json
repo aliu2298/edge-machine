@@ -17,6 +17,13 @@
    },
    {
     "median": 1.5,
+    "n": 19,
+    "name": "Internazionale",
+    "rate": 0.7895,
+    "safe": 0.5
+   },
+   {
+    "median": 1.5,
     "n": 5,
     "name": "LASK Linz",
     "rate": 0.6,
@@ -31,10 +38,10 @@
    },
    {
     "median": 1.0,
-    "n": 18,
-    "name": "Internazionale",
-    "rate": 0.7778,
-    "safe": 0.5
+    "n": 14,
+    "name": "Frosinone",
+    "rate": 0.6429,
+    "safe": null
    },
    {
     "median": 0.5,
@@ -147,13 +154,6 @@
     "name": "FC Augsburg",
     "rate": 0.8333,
     "safe": 1.5
-   },
-   {
-    "median": 0.5,
-    "n": 13,
-    "name": "Frosinone",
-    "rate": 0.6154,
-    "safe": null
    },
    {
     "median": 0.5,
@@ -346,9 +346,9 @@
    },
    {
     "median": -0.5,
-    "n": 12,
+    "n": 13,
     "name": "AJ Auxerre",
-    "rate": 0.25,
+    "rate": 0.2308,
     "safe": 0.5
    },
    {
@@ -402,9 +402,9 @@
    },
    {
     "median": -0.5,
-    "n": 13,
+    "n": 14,
     "name": "Coventry City",
-    "rate": 0.3077,
+    "rate": 0.2857,
     "safe": null
    },
    {
@@ -528,9 +528,9 @@
    },
    {
     "median": -0.5,
-    "n": 17,
+    "n": 18,
     "name": "Lille",
-    "rate": 0.4118,
+    "rate": 0.3889,
     "safe": 0.5
    },
    {
@@ -549,9 +549,9 @@
    },
    {
     "median": -0.5,
-    "n": 18,
+    "n": 19,
     "name": "Manchester United",
-    "rate": 0.3333,
+    "rate": 0.3684,
     "safe": null
    },
    {
@@ -915,9 +915,9 @@
    },
    {
     "median": 1.5,
-    "n": 17,
+    "n": 18,
     "name": "Lille",
-    "rate": 0.8235,
+    "rate": 0.8333,
     "safe": 3.5
    },
    {
@@ -1083,6 +1083,13 @@
    },
    {
     "median": 0.5,
+    "n": 13,
+    "name": "AJ Auxerre",
+    "rate": 0.5385,
+    "safe": 5.5
+   },
+   {
+    "median": 0.5,
     "n": 15,
     "name": "Alav\u00e9s",
     "rate": 0.7333,
@@ -1146,13 +1153,6 @@
    },
    {
     "median": 0.5,
-    "n": 13,
-    "name": "Coventry City",
-    "rate": 0.5385,
-    "safe": 5.5
-   },
-   {
-    "median": 0.5,
     "n": 5,
     "name": "Feyenoord Rotterdam",
     "rate": 0.6,
@@ -1167,9 +1167,9 @@
    },
    {
     "median": 0.5,
-    "n": 13,
+    "n": 14,
     "name": "Frosinone",
-    "rate": 0.6154,
+    "rate": 0.5714,
     "safe": 6.5
    },
    {
@@ -1314,8 +1314,8 @@
    },
    {
     "median": 0.0,
-    "n": 12,
-    "name": "AJ Auxerre",
+    "n": 14,
+    "name": "Coventry City",
     "rate": 0.5,
     "safe": 5.5
    },
@@ -1323,13 +1323,6 @@
     "median": 0.0,
     "n": 12,
     "name": "Hamburg SV",
-    "rate": 0.5,
-    "safe": 5.5
-   },
-   {
-    "median": 0.0,
-    "n": 18,
-    "name": "Internazionale",
     "rate": 0.5,
     "safe": 5.5
    },
@@ -1344,13 +1337,6 @@
     "median": 0.0,
     "n": 18,
     "name": "Manchester City",
-    "rate": 0.5,
-    "safe": 5.5
-   },
-   {
-    "median": 0.0,
-    "n": 18,
-    "name": "Manchester United",
     "rate": 0.5,
     "safe": 5.5
    },
@@ -1440,6 +1426,13 @@
    },
    {
     "median": -0.5,
+    "n": 19,
+    "name": "Internazionale",
+    "rate": 0.4737,
+    "safe": 7.5
+   },
+   {
+    "median": -0.5,
     "n": 5,
     "name": "LASK Linz",
     "rate": 0.4,
@@ -1450,6 +1443,13 @@
     "n": 12,
     "name": "Mainz",
     "rate": 0.3333,
+    "safe": 5.5
+   },
+   {
+    "median": -0.5,
+    "n": 19,
+    "name": "Manchester United",
+    "rate": 0.4737,
     "safe": 5.5
    },
    {
@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-05",
- "last_run": "2026-12-05T18:00:34.540577+00:00",
+ "last_run": "2026-12-05T19:00:31.432332+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -2013,6 +2013,35 @@
      "team": "FC Augsburg",
      "team_side": "home",
      "ticker": "KXBUNDESLIGATEAMTOTAL-26DEC05FCAKOE-FCA2"
+    },
+    {
+     "ask": 0.82,
+     "bid": 0.79,
+     "event": "KXLALIGATEAMTOTAL-26DEC05BARRCC",
+     "id": "club82_tt15:KXLALIGATEAMTOTAL-26DEC05BARRCC:home",
+     "kind": "tt15",
+     "lead_min": 59.5,
+     "league": "La Liga",
+     "line": 1.5,
+     "logged": "2026-12-05T19:00:31.432332+00:00",
+     "match": "Barcelona v Celta Vigo",
+     "matches": "club82_tt15_blind:KXLALIGATEAMTOTAL-26DEC05BARRCC:home",
+     "opponent": "Celta Vigo",
+     "price": 0.82,
+     "qualifying_teams": [
+      "Barcelona"
+     ],
+     "rates": {
+      "away": "2/14",
+      "home": "19/20"
+     },
+     "rule": "club82_tt15",
+     "side": "yes",
+     "start": "2026-12-05T20:00Z",
+     "status": "open",
+     "team": "Barcelona",
+     "team_side": "home",
+     "ticker": "KXLALIGATEAMTOTAL-26DEC05BARRCC-BAR2"
     }
    ]
   },
@@ -7163,16 +7192,19 @@
      "logged": "2026-12-05T14:15:28.260150+00:00",
      "match": "Manchester United v Coventry City",
      "opponent": "Coventry City",
+     "payout": 1.0,
      "price": 0.64,
+     "profit": 52.41,
      "qualifying": false,
      "rates": {
       "away": "4/13",
       "home": "6/18"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-05T19:00:31.432332+00:00",
      "side": "yes",
      "start": "2026-12-05T15:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Manchester United",
      "team_side": "home",
      "ticker": "KXEPLTEAMTOTAL-26DEC05MUNCOV-MUN2"
@@ -7189,16 +7221,19 @@
      "logged": "2026-12-05T14:15:28.260150+00:00",
      "match": "Manchester United v Coventry City",
      "opponent": "Manchester United",
+     "payout": 0.0,
      "price": 0.32,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "4/13",
       "home": "6/18"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-05T19:00:31.432332+00:00",
      "side": "yes",
      "start": "2026-12-05T15:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Coventry City",
      "team_side": "away",
      "ticker": "KXEPLTEAMTOTAL-26DEC05MUNCOV-COV2"
@@ -7273,16 +7308,19 @@
      "logged": "2026-12-05T15:30:32.933773+00:00",
      "match": "Lille v AJ Auxerre",
      "opponent": "AJ Auxerre",
+     "payout": 0.0,
      "price": 0.64,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "3/12",
       "home": "7/17"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-05T19:00:31.432332+00:00",
      "side": "yes",
      "start": "2026-12-05T16:15Z",
-     "status": "open",
+     "status": "lost",
      "team": "Lille",
      "team_side": "home",
      "ticker": "KXLIGUE1TEAMTOTAL-26DEC05LILAUX-LIL2"
@@ -7299,16 +7337,19 @@
      "logged": "2026-12-05T15:30:32.933773+00:00",
      "match": "Lille v AJ Auxerre",
      "opponent": "Lille",
+     "payout": 0.0,
      "price": 0.18,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "3/12",
       "home": "7/17"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-05T19:00:31.432332+00:00",
      "side": "yes",
      "start": "2026-12-05T16:15Z",
-     "status": "open",
+     "status": "lost",
      "team": "AJ Auxerre",
      "team_side": "away",
      "ticker": "KXLIGUE1TEAMTOTAL-26DEC05LILAUX-AUX2"
@@ -7520,6 +7561,370 @@
      "team": "Werder Bremen",
      "team_side": "away",
      "ticker": "KXBUNDESLIGATEAMTOTAL-26DEC05SGESVW-SVW2"
+    },
+    {
+     "ask": 0.44,
+     "bid": 0.42,
+     "event": "KXEPLTEAMTOTAL-26DEC05BREMCI",
+     "id": "club82_tt15_blind:KXEPLTEAMTOTAL-26DEC05BREMCI:home",
+     "kind": "tt15",
+     "lead_min": 59.5,
+     "league": "Premier League",
+     "line": 1.5,
+     "logged": "2026-12-05T19:00:31.432332+00:00",
+     "match": "Brentford v Manchester City",
+     "opponent": "Manchester City",
+     "price": 0.44,
+     "qualifying": false,
+     "rates": {
+      "away": "12/18",
+      "home": "7/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-05T20:00Z",
+     "status": "open",
+     "team": "Brentford",
+     "team_side": "home",
+     "ticker": "KXEPLTEAMTOTAL-26DEC05BREMCI-BRE2"
+    },
+    {
+     "ask": 0.57,
+     "bid": 0.55,
+     "event": "KXEPLTEAMTOTAL-26DEC05BREMCI",
+     "id": "club82_tt15_blind:KXEPLTEAMTOTAL-26DEC05BREMCI:away",
+     "kind": "tt15",
+     "lead_min": 59.5,
+     "league": "Premier League",
+     "line": 1.5,
+     "logged": "2026-12-05T19:00:31.432332+00:00",
+     "match": "Brentford v Manchester City",
+     "opponent": "Brentford",
+     "price": 0.57,
+     "qualifying": false,
+     "rates": {
+      "away": "12/18",
+      "home": "7/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-05T20:00Z",
+     "status": "open",
+     "team": "Manchester City",
+     "team_side": "away",
+     "ticker": "KXEPLTEAMTOTAL-26DEC05BREMCI-MCI2"
+    },
+    {
+     "ask": 0.82,
+     "bid": 0.79,
+     "event": "KXLALIGATEAMTOTAL-26DEC05BARRCC",
+     "id": "club82_tt15_blind:KXLALIGATEAMTOTAL-26DEC05BARRCC:home",
+     "kind": "tt15",
+     "lead_min": 59.5,
+     "league": "La Liga",
+     "line": 1.5,
+     "logged": "2026-12-05T19:00:31.432332+00:00",
+     "match": "Barcelona v Celta Vigo",
+     "opponent": "Celta Vigo",
+     "price": 0.82,
+     "qualifying": true,
+     "rates": {
+      "away": "2/14",
+      "home": "19/20"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-05T20:00Z",
+     "status": "open",
+     "team": "Barcelona",
+     "team_side": "home",
+     "ticker": "KXLALIGATEAMTOTAL-26DEC05BARRCC-BAR2"
+    },
+    {
+     "ask": 0.18,
+     "bid": 0.16,
+     "event": "KXLALIGATEAMTOTAL-26DEC05BARRCC",
+     "id": "club82_tt15_blind:KXLALIGATEAMTOTAL-26DEC05BARRCC:away",
+     "kind": "tt15",
+     "lead_min": 59.5,
+     "league": "La Liga",
+     "line": 1.5,
+     "logged": "2026-12-05T19:00:31.432332+00:00",
+     "match": "Barcelona v Celta Vigo",
+     "opponent": "Barcelona",
+     "price": 0.18,
+     "qualifying": false,
+     "rates": {
+      "away": "2/14",
+      "home": "19/20"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-05T20:00Z",
+     "status": "open",
+     "team": "Celta Vigo",
+     "team_side": "away",
+     "ticker": "KXLALIGATEAMTOTAL-26DEC05BARRCC-RCC2"
+    },
+    {
+     "ask": 0.72,
+     "bid": 0.7,
+     "event": "KXSERIEATEAMTOTAL-26DEC05NAPLEC",
+     "id": "club82_tt15_blind:KXSERIEATEAMTOTAL-26DEC05NAPLEC:home",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Serie A",
+     "line": 1.5,
+     "logged": "2026-12-05T19:00:31.432332+00:00",
+     "match": "Napoli v Lecce",
+     "opponent": "Lecce",
+     "price": 0.72,
+     "qualifying": false,
+     "rates": {
+      "away": "3/13",
+      "home": "7/18"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-05T19:45Z",
+     "status": "open",
+     "team": "Napoli",
+     "team_side": "home",
+     "ticker": "KXSERIEATEAMTOTAL-26DEC05NAPLEC-NAP2"
+    },
+    {
+     "ask": 0.21,
+     "bid": 0.19,
+     "event": "KXSERIEATEAMTOTAL-26DEC05NAPLEC",
+     "id": "club82_tt15_blind:KXSERIEATEAMTOTAL-26DEC05NAPLEC:away",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Serie A",
+     "line": 1.5,
+     "logged": "2026-12-05T19:00:31.432332+00:00",
+     "match": "Napoli v Lecce",
+     "opponent": "Napoli",
+     "price": 0.21,
+     "qualifying": false,
+     "rates": {
+      "away": "3/13",
+      "home": "7/18"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-05T19:45Z",
+     "status": "open",
+     "team": "Lecce",
+     "team_side": "away",
+     "ticker": "KXSERIEATEAMTOTAL-26DEC05NAPLEC-LEC2"
+    },
+    {
+     "ask": 0.74,
+     "bid": 0.72,
+     "event": "KXLIGUE1TEAMTOTAL-26DEC05ASMANG",
+     "id": "club82_tt15_blind:KXLIGUE1TEAMTOTAL-26DEC05ASMANG:home",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Ligue 1",
+     "line": 1.5,
+     "logged": "2026-12-05T19:00:31.432332+00:00",
+     "match": "AS Monaco v Angers",
+     "opponent": "Angers",
+     "price": 0.74,
+     "qualifying": false,
+     "rates": {
+      "away": "4/12",
+      "home": "5/12"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-05T19:45Z",
+     "status": "open",
+     "team": "AS Monaco",
+     "team_side": "home",
+     "ticker": "KXLIGUE1TEAMTOTAL-26DEC05ASMANG-ASM2"
+    },
+    {
+     "ask": 0.16,
+     "bid": 0.13,
+     "event": "KXLIGUE1TEAMTOTAL-26DEC05ASMANG",
+     "id": "club82_tt15_blind:KXLIGUE1TEAMTOTAL-26DEC05ASMANG:away",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Ligue 1",
+     "line": 1.5,
+     "logged": "2026-12-05T19:00:31.432332+00:00",
+     "match": "AS Monaco v Angers",
+     "opponent": "AS Monaco",
+     "price": 0.16,
+     "qualifying": false,
+     "rates": {
+      "away": "4/12",
+      "home": "5/12"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-05T19:45Z",
+     "status": "open",
+     "team": "Angers",
+     "team_side": "away",
+     "ticker": "KXLIGUE1TEAMTOTAL-26DEC05ASMANG-ANG2"
+    },
+    {
+     "ask": 0.71,
+     "bid": 0.69,
+     "event": "KXLIGUE1TEAMTOTAL-26DEC05RCLHAC",
+     "id": "club82_tt15_blind:KXLIGUE1TEAMTOTAL-26DEC05RCLHAC:home",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Ligue 1",
+     "line": 1.5,
+     "logged": "2026-12-05T19:00:31.432332+00:00",
+     "match": "Lens v Le Havre AC",
+     "opponent": "Le Havre AC",
+     "price": 0.71,
+     "qualifying": false,
+     "rates": {
+      "away": "2/12",
+      "home": "7/17"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-05T19:45Z",
+     "status": "open",
+     "team": "Lens",
+     "team_side": "home",
+     "ticker": "KXLIGUE1TEAMTOTAL-26DEC05RCLHAC-RCL2"
+    },
+    {
+     "ask": 0.22,
+     "bid": 0.21,
+     "event": "KXLIGUE1TEAMTOTAL-26DEC05RCLHAC",
+     "id": "club82_tt15_blind:KXLIGUE1TEAMTOTAL-26DEC05RCLHAC:away",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Ligue 1",
+     "line": 1.5,
+     "logged": "2026-12-05T19:00:31.432332+00:00",
+     "match": "Lens v Le Havre AC",
+     "opponent": "Lens",
+     "price": 0.22,
+     "qualifying": false,
+     "rates": {
+      "away": "2/12",
+      "home": "7/17"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-05T19:45Z",
+     "status": "open",
+     "team": "Le Havre AC",
+     "team_side": "away",
+     "ticker": "KXLIGUE1TEAMTOTAL-26DEC05RCLHAC-HAC2"
+    },
+    {
+     "ask": 0.65,
+     "bid": 0.63,
+     "event": "KXLIGUE1TEAMTOTAL-26DEC05PARMAN",
+     "id": "club82_tt15_blind:KXLIGUE1TEAMTOTAL-26DEC05PARMAN:home",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Ligue 1",
+     "line": 1.5,
+     "logged": "2026-12-05T19:00:31.432332+00:00",
+     "match": "Paris FC v Le Mans",
+     "opponent": "Le Mans",
+     "price": 0.65,
+     "qualifying": false,
+     "rates": {
+      "away": "6/12",
+      "home": "6/12"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-05T19:45Z",
+     "status": "open",
+     "team": "Paris FC",
+     "team_side": "home",
+     "ticker": "KXLIGUE1TEAMTOTAL-26DEC05PARMAN-PAR2"
+    },
+    {
+     "ask": 0.21,
+     "bid": 0.2,
+     "event": "KXLIGUE1TEAMTOTAL-26DEC05PARMAN",
+     "id": "club82_tt15_blind:KXLIGUE1TEAMTOTAL-26DEC05PARMAN:away",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Ligue 1",
+     "line": 1.5,
+     "logged": "2026-12-05T19:00:31.432332+00:00",
+     "match": "Paris FC v Le Mans",
+     "opponent": "Paris FC",
+     "price": 0.21,
+     "qualifying": false,
+     "rates": {
+      "away": "6/12",
+      "home": "6/12"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-05T19:45Z",
+     "status": "open",
+     "team": "Le Mans",
+     "team_side": "away",
+     "ticker": "KXLIGUE1TEAMTOTAL-26DEC05PARMAN-MAN2"
+    },
+    {
+     "ask": 0.46,
+     "bid": 0.44,
+     "event": "KXLIGUE1TEAMTOTAL-26DEC05RCSFCL",
+     "id": "club82_tt15_blind:KXLIGUE1TEAMTOTAL-26DEC05RCSFCL:home",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Ligue 1",
+     "line": 1.5,
+     "logged": "2026-12-05T19:00:31.432332+00:00",
+     "match": "Strasbourg v Lorient",
+     "opponent": "Lorient",
+     "price": 0.46,
+     "qualifying": false,
+     "rates": {
+      "away": "2/12",
+      "home": "4/12"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-05T19:45Z",
+     "status": "open",
+     "team": "Strasbourg",
+     "team_side": "home",
+     "ticker": "KXLIGUE1TEAMTOTAL-26DEC05RCSFCL-RCS2"
+    },
+    {
+     "ask": 0.29,
+     "bid": 0.27,
+     "event": "KXLIGUE1TEAMTOTAL-26DEC05RCSFCL",
+     "id": "club82_tt15_blind:KXLIGUE1TEAMTOTAL-26DEC05RCSFCL:away",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Ligue 1",
+     "line": 1.5,
+     "logged": "2026-12-05T19:00:31.432332+00:00",
+     "match": "Strasbourg v Lorient",
+     "opponent": "Strasbourg",
+     "price": 0.29,
+     "qualifying": false,
+     "rates": {
+      "away": "2/12",
+      "home": "4/12"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-05T19:45Z",
+     "status": "open",
+     "team": "Lorient",
+     "team_side": "away",
+     "ticker": "KXLIGUE1TEAMTOTAL-26DEC05RCSFCL-FCL2"
     }
    ]
   },
@@ -10484,6 +10889,37 @@
      "ticker": "KXBUNDESLIGATEAMTOTAL-26DEC05FCAKOE-FCA2",
      "v1_line": 1.5,
      "value": 0.2112
+    },
+    {
+     "ask": 0.82,
+     "bid": 0.79,
+     "event": "KXLALIGATEAMTOTAL-26DEC05BARRCC",
+     "games": 20,
+     "id": "club82_v2_tt15_cushion:KXLALIGATEAMTOTAL-26DEC05BARRCC-BAR2",
+     "kind": "tt15",
+     "kind_v2": "cushion",
+     "lead_min": 59.5,
+     "league": "La Liga",
+     "line": 1.5,
+     "logged": "2026-12-05T19:00:31.432332+00:00",
+     "match": "Barcelona v Celta Vigo",
+     "opponent": "Celta Vigo",
+     "price": 0.82,
+     "qualifying_teams": [
+      "Barcelona"
+     ],
+     "rate": 0.95,
+     "rated_team": "Barcelona",
+     "rule": "club82_v2_tt15_cushion",
+     "rung": 1.5,
+     "side": "yes",
+     "start": "2026-12-05T20:00Z",
+     "status": "open",
+     "team": "Barcelona",
+     "team_side": "home",
+     "ticker": "KXLALIGATEAMTOTAL-26DEC05BARRCC-BAR2",
+     "v1_line": 1.5,
+     "value": 0.1196
     }
    ]
   },
@@ -10794,6 +11230,37 @@
      "ticker": "KXBUNDESLIGATEAMTOTAL-26DEC05FCAKOE-FCA2",
      "v1_line": 1.5,
      "value": 0.2112
+    },
+    {
+     "ask": 0.82,
+     "bid": 0.79,
+     "event": "KXLALIGATEAMTOTAL-26DEC05BARRCC",
+     "games": 20,
+     "id": "club82_v2_tt15_value:KXLALIGATEAMTOTAL-26DEC05BARRCC-BAR2",
+     "kind": "tt15",
+     "kind_v2": "value",
+     "lead_min": 59.5,
+     "league": "La Liga",
+     "line": 1.5,
+     "logged": "2026-12-05T19:00:31.432332+00:00",
+     "match": "Barcelona v Celta Vigo",
+     "opponent": "Celta Vigo",
+     "price": 0.82,
+     "qualifying_teams": [
+      "Barcelona"
+     ],
+     "rate": 0.95,
+     "rated_team": "Barcelona",
+     "rule": "club82_v2_tt15_value",
+     "rung": 1.5,
+     "side": "yes",
+     "start": "2026-12-05T20:00Z",
+     "status": "open",
+     "team": "Barcelona",
+     "team_side": "home",
+     "ticker": "KXLALIGATEAMTOTAL-26DEC05BARRCC-BAR2",
+     "v1_line": 1.5,
+     "value": 0.1196
     }
    ]
   },
@@ -11932,11 +12399,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-30T20:00:32.671819+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-11-30T21:00:35.116411+00:00",
    "due": 0,
    "new": 0
@@ -12185,6 +12647,11 @@
    "at": "2026-12-05T18:00:34.540577+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-05T19:00:31.432332+00:00",
+   "due": 7,
+   "new": 17
   }
  ],
  "schedule": [
@@ -12338,10 +12805,10 @@
    },
    {
     "hits": 4,
-    "n": 13,
+    "n": 14,
     "name": "Coventry City",
     "qualifies": false,
-    "rate": 0.3076923076923077,
+    "rate": 0.2857142857142857,
     "since": null
    },
    {
@@ -12369,11 +12836,11 @@
     "since": null
    },
    {
-    "hits": 6,
-    "n": 18,
+    "hits": 7,
+    "n": 19,
     "name": "Manchester United",
     "qualifies": false,
-    "rate": 0.3333333333333333,
+    "rate": 0.3684210526315789,
     "since": null
    },
    {
@@ -12442,10 +12909,10 @@
    },
    {
     "hits": 3,
-    "n": 12,
+    "n": 13,
     "name": "AJ Auxerre",
     "qualifies": false,
-    "rate": 0.25,
+    "rate": 0.23076923076923078,
     "since": null
    },
    {
@@ -12465,11 +12932,11 @@
     "since": null
    },
    {
-    "hits": 14,
-    "n": 18,
+    "hits": 15,
+    "n": 19,
     "name": "Internazionale",
     "qualifies": false,
-    "rate": 0.7777777777777778,
+    "rate": 0.7894736842105263,
     "since": null
    },
    {
@@ -12626,10 +13093,10 @@
    },
    {
     "hits": 7,
-    "n": 17,
+    "n": 18,
     "name": "Lille",
     "qualifies": false,
-    "rate": 0.4117647058823529,
+    "rate": 0.3888888888888889,
     "since": null
    },
    {
@@ -12697,11 +13164,11 @@
     "since": null
    },
    {
-    "hits": 8,
-    "n": 13,
+    "hits": 9,
+    "n": 14,
     "name": "Frosinone",
     "qualifies": false,
-    "rate": 0.6153846153846154,
+    "rate": 0.6428571428571429,
     "since": null
    },
    {
@@ -13228,10 +13695,10 @@
    },
    {
     "hits": 7,
-    "n": 13,
+    "n": 14,
     "name": "Coventry City",
     "qualifies": false,
-    "rate": 0.5384615384615384,
+    "rate": 0.5,
     "since": null
    },
    {
@@ -13260,10 +13727,10 @@
    },
    {
     "hits": 9,
-    "n": 18,
+    "n": 19,
     "name": "Manchester United",
     "qualifies": false,
-    "rate": 0.5,
+    "rate": 0.47368421052631576,
     "since": null
    },
    {
@@ -13331,11 +13798,11 @@
     "since": null
    },
    {
-    "hits": 6,
-    "n": 12,
+    "hits": 7,
+    "n": 13,
     "name": "AJ Auxerre",
     "qualifies": false,
-    "rate": 0.5,
+    "rate": 0.5384615384615384,
     "since": null
    },
    {
@@ -13356,10 +13823,10 @@
    },
    {
     "hits": 9,
-    "n": 18,
+    "n": 19,
     "name": "Internazionale",
     "qualifies": false,
-    "rate": 0.5,
+    "rate": 0.47368421052631576,
     "since": null
    },
    {
@@ -13515,11 +13982,11 @@
     "since": null
    },
    {
-    "hits": 14,
-    "n": 17,
+    "hits": 15,
+    "n": 18,
     "name": "Lille",
     "qualifies": true,
-    "rate": 0.8235294117647058,
+    "rate": 0.8333333333333334,
     "since": "2026-11-28"
    },
    {
@@ -13588,10 +14055,10 @@
    },
    {
     "hits": 8,
-    "n": 13,
+    "n": 14,
     "name": "Frosinone",
     "qualifies": false,
-    "rate": 0.6153846153846154,
+    "rate": 0.5714285714285714,
     "since": null
    },
    {
