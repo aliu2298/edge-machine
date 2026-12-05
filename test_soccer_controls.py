@@ -48,7 +48,10 @@ for m in re.finditer(r'<details class="sp-rule[^>]*data-source="(sr_[a-z0-9]+)"[
     cell = re.findall(r'data-l="v control"[^>]*>(.*?)</span>(?=<span class="sp-cell|</summary>)', m.group(0), re.S)
     srs[m.group(1)] = re.sub(r"<[^>]+>", "", cell[0]).strip() if cell else None
 check("every running label rule row reads a control, none a dash", sorted(k for k, v in srs.items() if not v or v == "—"), [])
-check("a new control reads 'from Dec 5'", all(v == "from Dec 5" for k, v in srs.items() if k != "sr_a6"), True)
+# A control reads its start date until it settles a pick, then its record (sr_a4 went 1-0 on Dec 5), so
+# a live page must not be held to the date for ever: each reads 'from Dec 5' or a W-L record.
+check("a new control reads 'from Dec 5' until it has a record",
+      sorted(k for k, v in srs.items() if k != "sr_a6" and v != "from Dec 5" and not re.match(r"\d+–\d+", v or "")), [])
 check("the controls are never rows of their own", [k for k in SR.XCTRL if f'data-source="{k}"' in page[:cut]], [])
 check("header counts unchanged", re.search(r"10 Production · 36 Sandbox · 3 Club 82", text) is not None, True)
 
