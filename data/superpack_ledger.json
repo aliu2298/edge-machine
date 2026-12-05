@@ -2518,6 +2518,10 @@
    "at": "2026-11-29T02:13:47.761998+00:00",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"A2\", [\"A2:KXBUNDESLIGATOTAL-26DEC05SGESVW\", \"yes\"]]": {
+   "at": "2026-12-05T16:10:22.664633+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_rules_ledger.json\", \"A2\", [\"A2:KXBUNDESLIGATOTAL-26NOV07RBLFCA\", \"yes\"]]": {
    "at": "2026-11-07T14:03:40.378413+00:00",
    "pool": "entered"
@@ -2807,6 +2811,10 @@
    "at": "2026-12-05T13:48:35.671981+00:00",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC05NFOBRI\", \"no\"]]": {
+   "at": "2026-12-05T16:10:22.664633+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_rules_ledger.json\", \"B6\", [\"B6:KXLIGUE1TOTAL-26DEC04TFCPSG\", \"yes\"]]": {
    "at": "2026-12-04T18:20:58.789195+00:00",
    "pool": "entered"
@@ -2913,6 +2921,10 @@
    "at": "2026-12-05T13:16:12.553914+00:00",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"X-Bundesliga-3.5-yes\", [\"X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC05SGESVW\", \"yes\"]]": {
+   "at": "2026-12-05T16:10:22.664633+00:00",
+   "pool": "duplicate"
+  },
   "[\"soccer_rules_ledger.json\", \"X-Bundesliga-3.5-yes\", [\"X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC05UNIHSV\", \"yes\"]]": {
    "at": "2026-12-05T13:16:12.553914+00:00",
    "pool": "entered"
@@ -2929,6 +2941,10 @@
    "at": "2026-12-05T11:50:16.870423+00:00",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"X-LaLiga-2.5-yes\", [\"X-LaLiga-2.5-yes:KXLALIGATOTAL-26DEC05VILRSO\", \"yes\"]]": {
+   "at": "2026-12-05T16:10:22.664633+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-no\", [\"X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC05RVCLEV\", \"no\"]]": {
    "at": "2026-12-05T13:55:47.539284+00:00",
    "pool": "opposite"
@@ -2937,12 +2953,20 @@
    "at": "2026-12-05T11:50:16.870423+00:00",
    "pool": "opposite"
   },
+  "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-no\", [\"X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC05VILRSO\", \"no\"]]": {
+   "at": "2026-12-05T16:10:22.664633+00:00",
+   "pool": "opposite"
+  },
   "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-yes\", [\"X-LaLiga-3.5-yes:KXLALIGATOTAL-26DEC05RVCLEV\", \"yes\"]]": {
    "at": "2026-12-05T13:55:47.539284+00:00",
    "pool": "opposite"
   },
   "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-yes\", [\"X-LaLiga-3.5-yes:KXLALIGATOTAL-26DEC05SANDEP\", \"yes\"]]": {
    "at": "2026-12-05T11:50:16.870423+00:00",
+   "pool": "opposite"
+  },
+  "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-yes\", [\"X-LaLiga-3.5-yes:KXLALIGATOTAL-26DEC05VILRSO\", \"yes\"]]": {
+   "at": "2026-12-05T16:10:22.664633+00:00",
    "pool": "opposite"
   },
   "[\"soccer_rules_ledger.json\", \"X-Ligue1-2.5-yes\", [\"X-Ligue1-2.5-yes:KXLIGUE1TOTAL-26DEC05LILAUX\", \"yes\"]]": {
@@ -2967,6 +2991,10 @@
   },
   "[\"soccer_rules_ledger.json\", \"X-ScottishPremiership-3.5-no\", [\"X-ScottishPremiership-3.5-no:KXSCOTTISHPREMTOTAL-26DEC05DUNFAL\", \"no\"]]": {
    "at": "2026-12-05T13:48:35.671981+00:00",
+   "pool": "entered"
+  },
+  "[\"soccer_rules_ledger.json\", \"X-ScottishPremiership-3.5-no\", [\"X-ScottishPremiership-3.5-no:KXSCOTTISHPREMTOTAL-26DEC05MIRHOM\", \"no\"]]": {
+   "at": "2026-12-05T16:10:22.664633+00:00",
    "pool": "entered"
   },
   "[\"soccer_rules_ledger.json\", \"X-ScottishPremiership-3.5-no\", [\"X-ScottishPremiership-3.5-no:KXSCOTTISHPREMTOTAL-26DEC05MOTKIL\", \"no\"]]": {
@@ -3266,6 +3294,14 @@
   },
   "[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXEPLTEAMTOTAL-26NOV28LEECOV:home\", \"no\"]]": {
    "at": "2026-11-28T13:45:41.348693+00:00",
+   "pool": "entered"
+  },
+  "[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXLALIGATEAMTOTAL-26DEC05VILRSO:away\", \"no\"]]": {
+   "at": "2026-12-05T16:10:22.664633+00:00",
+   "pool": "entered"
+  },
+  "[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXLALIGATEAMTOTAL-26DEC05VILRSO:home\", \"no\"]]": {
+   "at": "2026-12-05T16:10:22.664633+00:00",
    "pool": "entered"
   },
   "[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXLALIGATEAMTOTAL-26NOV08RSORVC:away\", \"no\"]]": {
@@ -9751,7 +9787,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-05T16:03:57.930676+00:00",
+ "last_run": "2026-12-05T16:10:22.664633+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -28815,6 +28851,152 @@
    "sport": "Soccer",
    "src": "sandbox",
    "status": "open"
+  },
+  {
+   "contract": "KXBUNDESLIGATOTAL-26DEC05SGESVW-4",
+   "entered_at": "2026-12-05T16:10:22.664633+00:00",
+   "entities": [
+    "Eintracht Frankfurt",
+    "Werder Bremen"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"A2\", [\"A2:KXBUNDESLIGATOTAL-26DEC05SGESVW\", \"yes\"]]",
+   "lane": "A2",
+   "logged": "2026-12-05T16:01:44.944772+00:00",
+   "matched": [
+    "Eintracht Frankfurt",
+    "Werder Bremen"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"A2\", [\"A2:KXBUNDESLIGATOTAL-26DEC05SGESVW\", \"yes\"]]",
+   "price": 0.45,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLTOTAL-26DEC05NFOBRI-3",
+   "entered_at": "2026-12-05T16:10:22.664633+00:00",
+   "entities": [
+    "Nottingham Forest",
+    "Brighton & Hove Albion"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC05NFOBRI\", \"no\"]]",
+   "lane": "B5X",
+   "logged": "2026-12-05T16:01:44.944772+00:00",
+   "matched": [
+    "Brighton & Hove Albion",
+    "Nottingham Forest"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC05NFOBRI\", \"no\"]]",
+   "price": 0.53,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXLALIGATOTAL-26DEC05VILRSO-3",
+   "entered_at": "2026-12-05T16:10:22.664633+00:00",
+   "entities": [
+    "Villarreal",
+    "Real Sociedad"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"X-LaLiga-2.5-yes\", [\"X-LaLiga-2.5-yes:KXLALIGATOTAL-26DEC05VILRSO\", \"yes\"]]",
+   "lane": "X-LaLiga-2.5-yes",
+   "logged": "2026-12-05T16:01:44.944772+00:00",
+   "matched": [
+    "Real Sociedad",
+    "Villarreal"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"X-LaLiga-2.5-yes\", [\"X-LaLiga-2.5-yes:KXLALIGATOTAL-26DEC05VILRSO\", \"yes\"]]",
+   "price": 0.69,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXSCOTTISHPREMTOTAL-26DEC05MIRHOM-4",
+   "entered_at": "2026-12-05T16:10:22.664633+00:00",
+   "entities": [
+    "St Mirren",
+    "Heart of Midlothian"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"X-ScottishPremiership-3.5-no\", [\"X-ScottishPremiership-3.5-no:KXSCOTTISHPREMTOTAL-26DEC05MIRHOM\", \"no\"]]",
+   "lane": "X-ScottishPremiership-3.5-no",
+   "logged": "2026-12-05T16:01:44.944772+00:00",
+   "matched": [
+    "Heart of Midlothian",
+    "St Mirren"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"X-ScottishPremiership-3.5-no\", [\"X-ScottishPremiership-3.5-no:KXSCOTTISHPREMTOTAL-26DEC05MIRHOM\", \"no\"]]",
+   "price": 0.63,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXLALIGATEAMTOTAL-26DEC05VILRSO-RSO3",
+   "entered_at": "2026-12-05T16:10:22.664633+00:00",
+   "entities": [
+    "Real Sociedad"
+   ],
+   "id": "superpack:[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXLALIGATEAMTOTAL-26DEC05VILRSO:away\", \"no\"]]",
+   "lane": "T7",
+   "logged": "2026-12-05T16:02:21.917961+00:00",
+   "matched": [
+    "Real Sociedad"
+   ],
+   "pid": "[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXLALIGATEAMTOTAL-26DEC05VILRSO:away\", \"no\"]]",
+   "price": 0.82,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_team_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXLALIGATEAMTOTAL-26DEC05VILRSO-VIL3",
+   "entered_at": "2026-12-05T16:10:22.664633+00:00",
+   "entities": [
+    "Villarreal"
+   ],
+   "id": "superpack:[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXLALIGATEAMTOTAL-26DEC05VILRSO:home\", \"no\"]]",
+   "lane": "T7",
+   "logged": "2026-12-05T16:02:21.917961+00:00",
+   "matched": [
+    "Villarreal"
+   ],
+   "pid": "[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXLALIGATEAMTOTAL-26DEC05VILRSO:home\", \"no\"]]",
+   "price": 0.69,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_team_rules_ledger.json",
+   "status": "open"
   }
  ],
  "registered": "2026-11-05",
@@ -30385,6 +30567,24 @@
    "list": "pool",
    "logged": "2026-12-05T13:47:00.099516+00:00",
    "pid": "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-yes\", [\"X-LaLiga-3.5-yes:KXLALIGATOTAL-26DEC05RVCLEV\", \"yes\"]]",
+   "side": "yes",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-12-05T16:10:22.664633+00:00",
+   "contract": "KXLALIGATOTAL-26DEC05VILRSO-4",
+   "list": "pool",
+   "logged": "2026-12-05T16:01:44.944772+00:00",
+   "pid": "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-no\", [\"X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC05VILRSO\", \"no\"]]",
+   "side": "no",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-12-05T16:10:22.664633+00:00",
+   "contract": "KXLALIGATOTAL-26DEC05VILRSO-4",
+   "list": "pool",
+   "logged": "2026-12-05T16:01:44.944772+00:00",
+   "pid": "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-yes\", [\"X-LaLiga-3.5-yes:KXLALIGATOTAL-26DEC05VILRSO\", \"yes\"]]",
    "side": "yes",
    "why": "active lanes are on both sides of this contract"
   }
