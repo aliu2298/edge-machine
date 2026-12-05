@@ -153,7 +153,10 @@ promoted = {"pairs": dict((st.get("pairs") or {}),
 crowded = soccer_build.build(d, promoted, NOW, own_lanes=False)   # the tracker rows alone: the count below is theirs
 crowded_rows = sport_tab.family_rows(d, promoted, "Soccer")
 check(crowded, "soccer, all promoted", notes_for(crowded_rows))
-prod = [r for r in crowded_rows if r.get("prod")]
+# A control (soccer_index.CONTROLS) folds into the lane it judges and is never a row of its own, so it is
+# not counted here; corners_fav_fade_all joined the rows when it logged its first pick (Dec 5).
+import soccer_index
+prod = [r for r in crowded_rows if r.get("prod") and r["name"] not in soccer_index.CONTROLS]
 # 2026-11-28 (Olu): the Soccer page's Production list is one open ranked table holding every row (soccer_index).
 fold_p = crowded.split('data-list="production"', 1)
 ok(len(fold_p) == 2 and fold_p[1].split('<section id="events"', 1)[0].split('id="sandbox"', 1)[0].count('<details class="sp-rule') == len(prod),
