@@ -41,12 +41,11 @@ def daily_row(name):
 
 
 print("the same lane, the same live and paper record on both pages")
-for combo_name, daily_name in (("Crypto No single", "Crypto favourite band, No 70–80 · from Oct 18"),
-                               ("S&amp;P No single", "S&amp;P near-certain, No 90–98¢ 3h · from Nov 8")):
+for combo_name, daily_name in (("S&amp;P No single", "S&amp;P near-certain, No 90–98¢ 3h · from Nov 8"),):   # the crypto lane left Production 2026-12-03: its Combo row has no live record and no longer matches Daily Markets
     c, d = combo_row(combo_name), daily_row(daily_name)
     live_c, live_d = re.search(r"Live (\d+–\d+|0 settled)", c), re.search(r"Live (\d+–\d+|0 settled)", d)
     paper_c, paper_d = re.search(r"Paper (\d+–\d+)", c), re.search(r"Paper (\d+–\d+)", d)
-    check(f"{combo_name}: live record", live_c and live_c.group(1), live_d and live_d.group(1))
+    check(f"{combo_name}: live record", live_c and live_c.group(1), live_d and live_d.group(1))   # crypto: both None, back in the Sandbox 2026-12-03
     check(f"{combo_name}: paper record", paper_c and paper_c.group(1), paper_d and paper_d.group(1))
     rc, rd = re.findall(r"(?:Live|Paper) [▲▼]? ?([+−-]\d+\.\d)%", c), re.findall(r"(?:Live|Paper) [▲▼]? ?([+−-]\d+\.\d)%", d)
     check(f"{combo_name}: live and paper return", rc[:2], rd[:2])

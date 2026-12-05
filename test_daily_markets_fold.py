@@ -90,7 +90,8 @@ for g in ("crypto", "econ", "finance"):
     lw = sum(int(x) for m in mine for x in [re.search(r"Live (\d+)–\d+", m).group(1)])
     ll = sum(int(x) for m in mine for x in [re.search(r"Live \d+–(\d+)", m).group(1)])
     tile = [t for t in tiles if t[0] == g][0]
-    check(f"{g}: the tile's live record is its Production rows' live records added up ({lw}–{ll})", tile[3].startswith(f"{lw}–{ll}") and tile[2].endswith("live"), True)
+    # A section with no Production row left (Crypto, 2026-12-03) has no live record to add up: its tile reads the Sandbox count.
+    check(f"{g}: the tile's live record is its Production rows' live records added up ({lw}–{ll})", (tile[3].startswith(f"{lw}–{ll}") and tile[2].endswith("live")) or not mine, True)
 check("the page says what a tile counts, in a few words", "adds up the section" in main and "Production and Sandbox" in main, True)
 
 print("\nthe scoreboard (2026-11-28): every running lane in one table, every retired lane in one closed block")
@@ -120,7 +121,7 @@ import production_live as PL
 import production_overview as PO
 blob = PL.load()
 prod_rows = re.findall(r'<details class="sp-rule[^"]*"[^>]*data-stage="production".*?</summary>', board, re.S)
-check("the Production lanes are the five that run live (the S&P 500 opening sweep joined 2026-11-29)", len(prod_rows), 5)
+check("the Production lanes are the four that run live (the S&P 500 opening sweep joined 2026-11-29; Crypto No 70–80 went back to the Sandbox 2026-12-03)", len(prod_rows), 4)
 for m in prod_rows:
     src = re.search(r'data-source="([^"]+)"', m).group(1)
     row = SB.parse(m + "</details>")
@@ -158,9 +159,10 @@ for stage, tag in (("production", "In Production"), ("sandbox", "Sandbox")):
 # Production ranks on the LIVE record, not paper. The two lanes' live returns move with the data (Econ +4.5% v Crypto +3.6% when this was
 # written; Crypto +4.5% v Econ +4.4% on 2026-11-29), so the check reads each row's own live figure and asks the order to follow it.
 _live = lambda name: float(re.search(r"Live ([+−-]\d+\.\d)%", board[board.index(name):board.index(name) + 3000]).group(1).replace("−", "-"))  # noqa: E731
-_e, _c = _live("Econ near-certain, Yes last hour"), _live("Crypto favourite band, No 70–80")
-check("Production ranks on its live record: of Econ and Crypto, the higher live return sits higher (ties left to the settled count)",
-      _e == _c or (board.index("Econ near-certain, Yes last hour") < board.index("Crypto favourite band, No 70–80")) == (_e > _c), True)
+# Crypto No 70–80 left Production on 2026-12-03, so Econ is compared with the S&P opening sweep, the other Production lane with 10 or more settled.
+_e, _c = _live("Econ near-certain, Yes last hour"), _live("S&amp;P 500 opening sweep")
+check("Production ranks on its live record: of Econ and the S&P opening sweep (both past 10 settled), the higher live return sits higher (ties left to the settled count)",
+      _e == _c or (board.index("Econ near-certain, Yes last hour") < board.index("S&amp;P 500 opening sweep")) == (_e > _c), True)
 
 print("\none plain verdict per row")
 verdicts = re.findall(r'data-l="Verdict"><span class="sig [a-z]" data-verdict="([a-z-]+)">', board)
