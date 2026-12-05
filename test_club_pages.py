@@ -43,7 +43,7 @@ print("\nthe Soccer page as ranked tables")
 import soccer_build
 sp_html = soccer_build.build()
 rules = sp_html[sp_html.find('<section id="rules"'):sp_html.find('<section id="events"')]
-retired = sp_html[sp_html.find('<section id="retired"'):sp_html.find('<section id="method"')]
+retired = sp_html[sp_html.find('<section id="retired"'):sp_html.find('<section id="qlines-teams"')]
 check("Club 82 is a ranked table inside the Rules section, not a block ahead of the tiles", ('<section id="club82"' in sp_html, 'id="club82" open' in rules), (False, True))
 check("the Rules section is Production, Sandbox, then Club 82, each table open",
       [x for x in ('id="production" open', 'id="sandbox" open', 'id="club82" open') if x in rules] == ['id="production" open', 'id="sandbox" open', 'id="club82" open'], True)
@@ -91,9 +91,9 @@ check("the stage decides: a win margin lane pulled back to the Sandbox is no lon
 page = NPB.build(json.load(open(NPB.SRC))) if __import__("os").path.exists(NPB.SRC) else ""
 if page:
     main = page[page.find("<main"):]
-    check("one index (2026-12-04, nothing hidden): Rules (the table, Spotter boards included), Retired open under it, Method, "
-          "then the Club 90 team reference (no Observation section since 2026-12-04); no summary fold, no stand-alone panels",
-          re.findall(r'<section id="(rules|qlines|qlines-teams|observation|retired|method|spotter|research)"', main), ["rules", "retired", "method", "qlines-teams"])
+    check("one index (2026-12-04, nothing hidden): Rules (the table, Spotter boards included), Retired open under it, "
+          "then the Club 90 team reference (no Observation or Method section since 2026-12-04); no summary fold, no stand-alone panels",
+          re.findall(r'<section id="(rules|qlines|qlines-teams|observation|retired|method|spotter|research)"', main), ["rules", "retired", "qlines-teams"])
     check("anchors links rely on stay: wm-yes, wm-no, rules, retired, qlines-teams", all(f'id="{i}"' in page for i in ("wm-yes", "wm-no", "rules", "retired", "qlines-teams")), True)
 
 print("\nALL PASS" if not FAILS else f"\n{len(FAILS)} FAILED: {FAILS}")

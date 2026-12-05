@@ -171,17 +171,38 @@ def rules_html(sp, d, rows, now, _ev_list=()):
     n_early = sum(1 for r in active if _a(r)[0] < EARLY and not r.get("prod"))
     count = f'{len(active)} rules · {len(prod)} in Production · {n_early} too early (under {EARLY} settled, greyed)'
     return (f'<section id="rules" class="sp-section"><div class="sp-section-head"><h2>Rules</h2><span class="sm mut">{esc(count)}</span></div>'
-            '<p class="sm mut">W–L and ROI are each rule\'s paper record, logged as the games happened (no backfill); only a row tagged Live · Production '
-            'is traded live. Control = the same line in every game (or the lane\'s blind set, or the every-game fade) over the same nights. Read by '
-            'market: each period\'s unders, overs and fades, then win margin, then player props. Settled shows the next read point. Click a rule '
-            'for its market, the record with the backfill, the verdict and the bets.</p>'
+            '<p class="sm mut">Paper records, logged as the games happen; only a row tagged Live · Production is traded live.<br>'
+            'Club 90 lines are entered about 30 minutes before the tip; Control is the same line in every game (or the blind set) over the same nights.<br>'
+            'Read at 10 settled, decide at 30 (the Spotter hold board at 200). Click a rule for its market, record and bets.</p>'
             f'<div class="sp-rules-list nba-simple-list" data-list="rules">{_head_line()}'
             f'{body or "<p class=\"sp-empty\">No NBA rule is running.</p>"}</div></section>')
 
 
+def retired_details(r):
+    """A retired row's details (2026-12-04, Olu: "I don't want things on the page that are not relevant"): the market, its dates, the final
+    record, the control and the reason it retired. No bets, sub-folds or research; the data files keep everything."""
+    n, won, roi = _a(r)
+    c = r.get("control")
+    facts = [("Market", esc(r.get("market") or "—")), ("Dates", esc(r.get("read") or (f"from {r['since']}" if r.get("since") else "—"))),
+             ("Final record", esc(f"{wl(won, n)} · {pct(roi) if n else '—'} after fees · {n} settled"))]
+    if c:
+        facts.append(("Control", esc(f'{c.get("label") or "control"}: {wl(int(c.get("won") or 0), int(c.get("n") or 0))} · {pct(c.get("ret"))} · {int(c.get("n") or 0)} settled')))
+    why = r.get("gone") if isinstance(r.get("gone"), str) else "Retired; its record is kept."
+    facts.append(("Why retired", esc(why)))
+    return ('<div class="sp-details-body"><dl class="sp-params nba-facts">' + "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in facts) + "</dl></div>")
+
+
+def retired_row_html(r):
+    anchor = f' id="{esc(r["anchor"])}"' if r.get("anchor") else ""
+    return (f'<details class="sp-rule nba-simple is-retired"{anchor} data-source="{esc(r["name"])}" data-sport="{esc(r["sport"])}"'
+            f' data-stage="{"production" if r.get("prod") else "sandbox"}">'
+            f'<summary class="sp-line is-simple">{cells(r)}</summary>{retired_details(r)}</details>')
+
+
 def retired_html(sp, d, rows, now):
-    """The Retired rows (final records), in the same columns and the same market order, open on the page."""
+    """The Retired rows (final records), in the same columns and the same market order, open on the page; each row's details are its facts only."""
     gone = [r for r in rows if r.get("v") == "retired" or r.get("gone")]
     if not gone:
         return ""
-    return (f'<div class="sp-rules-list nba-simple-list" data-list="retired">{_head_line()}{_list(sp, d, gone, now)}</div>')
+    body = "".join(_group_head(g, rs) + "".join(retired_row_html(r) for r in rs) for g, rs in grouped(gone))
+    return f'<div class="sp-rules-list nba-simple-list" data-list="retired">{_head_line()}{body}</div>'

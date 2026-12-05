@@ -33,7 +33,7 @@ check("the replay engine is the version 3 one, untouched", V4P.CFG["take"] is V4
 print("\nthe NBA page")
 h = nba_pace_build.build()
 rules = h[h.find('<section id="rules"'):h.find('<section id="retired"')]        # 2026-12-04: Retired sits right under the Rules
-ret = h[h.find('<section id="retired"'):h.find('<section id="method"')]
+ret = h[h.find('<section id="retired"'):h.find('<section id="qlines-teams"')]
 for anchor, name in (("wm-yes", "NBA margin YES · Nov 8 rules"), ("wm-no", "NBA margin NO · Nov 8 rules")):
     m = re.search(rf'<details class="sp-rule[^"]*" id="{anchor}".*?</summary>', ret, re.S)
     check(f"{name}: in the Retired block, not in Rules, with its record", (f'id="{anchor}"' in rules, bool(m) and name in m.group(0),

@@ -527,24 +527,24 @@ check("the NBA page no longer shows the ladder tracker (retired 2026-12-04); the
 import re
 # 2026-12-04 (Olu: "I don't want anything hidden"): Retired is open, directly under the Rules, before the Club 90 summary and Observation.
 ret_i = page.index('<section id="retired"')
-ret_part = page[ret_i:page.index('<section id="method"')]
+ret_part = page[ret_i:page.index('<section id="qlines-teams"')]
 above = page[:page.index('<section id="rules"')] + page[page.index('<section id="rules"'):ret_i]
 check("the Retired block is open, right under the Rules, before the method",
       ('<details class="section-disclosure nba-retired" open>' in ret_part,
-       ret_i < page.index('<section id="method"')), (True, True))
+       ret_i < page.index('<section id="qlines-teams"')), (True, True))
 check("one line each for every retired lane: R1-R7, six value lanes and controls, four baselines, the cheap-side lanes "
       "(the moneyline underdog retired 2026-11-01)",
       sorted(re.findall(r'<tr data-lane="([^"]+)"', ret_part)),
-      sorted(["R1", "R2", "R3", "R4", "R5", "R6", "R7", *V.LANES, *V.CONTROLS, *V.BASE.values(), "nba_tt_cheap_tp30", "nba_ml_dog_tp50", "nba_winmargin_split"]))
+      sorted(["R1", "R2", "R3", "R4", "R5", "R6", "R7", *V.LANES, *V.CONTROLS, *V.BASE.values(), "nba_tt_cheap_tp30", "nba_ml_dog_tp50", "nba_winmargin_split", "nba_safe_card"]))
 check("each line carries its date and reason (R2 keeps its Oct 24 note)",
       (ret_part.count("Retired 2026-10-28") >= 16, "Retired 2026-10-24: 3/10" in ret_part, "Retired 2026-10-27 at 145 settled" in ret_part,
        ret_part.count("no edge against Kalshi") >= 10), (True, True, True, True))
 check("above the fold only the active lanes: no retired lane id, label table or entry list",
       [x for x in ("R1:", "nba_tt_value", "nba_1q_value", "fade_overs", "base_nba", "nba_tt_cheap_tp30", "Value lanes",
                    "Level guard", "Model level v Kalshi level", "Calibration · team totals", "Retired 2026") if x in above], [])
-below = page[page.index('<section id="method"'):]
+below = page[page.index('<section id="qlines-teams"'):]
 check("the page shows the lanes' Rules, then Retired (with the Safe Card), then Observation; no ladder or games section (retired 2026-12-04)",
-      ([i for i in ("rules", "ladder", "matchups", "graded", "teams") if f'id="{i}"' in page], 'id="safe-card"' in ret_part, "Retired 2026-10-30" in ret_part),
+      ([i for i in ("rules", "ladder", "matchups", "graded", "teams") if f'id="{i}"' in page], '<tr data-lane="nba_safe_card"' in ret_part, "Retired 2026-10-30" in ret_part),
       (["rules"], True, True))
 check("the retired cheap-side lane is not listed in the cheap-side section", "cheap-side-retired" not in page, True)
 check("no dangling link: every in-page anchor on the page resolves",

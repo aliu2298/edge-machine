@@ -441,6 +441,11 @@ def section(state=None, games_doc=None, now=None):
 </section>"""
 
 
+# 2026-12-04 (task 13): only the lines no running rule row shows. A running filtered rule shows every team's hit rate at its line in its Team
+# cushions; these five lines have none (their filtered rules retired), yet the running fades are built from the teams that qualify on them.
+REFERENCE_LINES = (("1Q", "over"), ("2Q", "over"), ("3Q", "over"), ("1H", "over"), ("4Q", "under"))
+
+
 def reference(state=None, games_doc=None):
     """The Club 90 team reference (2026-12-04, Olu: the section x direction summary repeated the Rules list and is gone): one fold under
     Method, labelled reference. Per section, who qualifies tonight and the All teams table for each direction; then the qualifying rule
@@ -450,18 +455,17 @@ def reference(state=None, games_doc=None):
     last, settled = last_live_read(state), state.get("last_settle")
     err = f" · {esc(state['error'])}" if state.get("error") else ""
     body = ""
-    for sec in Q.SECTIONS:
-        q = qualifying_now(games, sec)
-        head = " · ".join(f"{d}: {', '.join(code(t) for t in q[d]) or 'none'}" for d in Q.DIRS)
-        tables = "".join(f'<details class="section-disclosure"><summary><b>All teams · {esc(sec)} {esc(d)} {Q.LINES[sec][d]}</b><span>every team, '
-                         f'{len(Q.team_rows(games, sec, d))} in all</span></summary>{teams_table(games, sec, d, True)}</details>' for d in Q.DIRS)
-        body += f'<h4 class="sm" id="qlines-teams-{esc(sec.lower())}">{esc(sec)}</h4><p class="sm">Qualifying now (games before tonight) · {esc(head)}</p>{tables}'
+    for sec, d in REFERENCE_LINES:
+        q = ", ".join(code(t) for t in qualifying_now(games, sec)[d]) or "none"
+        body += (f'<details class="section-disclosure" id="qlines-teams-{esc(sec.lower())}-{esc(d)}"><summary><b>All teams · {esc(sec)} {esc(d)} {Q.LINES[sec][d]}</b>'
+                 f'<span>qualifying now: {esc(q)} · every team, {len(Q.team_rows(games, sec, d))} in all</span></summary>{teams_table(games, sec, d, True)}</details>')
     through = max((g["day"] for g in games), default=None) or "not yet"
     rule = (f'<p class="sm">A team qualifies on a line when its season hit rate on games before tonight is {Q.THRESHOLD * 100:.0f}% or better over '
             f'{Q.MIN_GAMES}+ games. Over: the YES ask. Under: the NO price. The ask is read 15 to 40 minutes before the tip (spread 5c or less), held to '
-            f'settlement. Each rule\'s record, bets, control bets and team cushions are in its row in the Rules list.</p>')
+            f'settlement. These five lines have no running filtered rule, but the fades of their retired rules bet against the teams that qualify, so who qualifies '
+            f'is listed here. Every other line\'s teams are in its rule\'s Team cushions in the Rules list.</p>')
     return (f'<section id="qlines-teams" class="sp-section"><details class="fold nba-qline-teams"><summary><h3>Club 90 · team reference</h3>'
-            f'<span class="sm mut">reference, not a record · All teams hit rates for 1Q to 2H, over and under · tracker through {esc(through)}</span></summary>'
+            f'<span class="sm mut">reference, not a record · the five lines the fades are built from · tracker through {esc(through)}</span></summary>'
             f'{rule}{body}<p class="sm mut">Last live read {esc(fmt.when(last) if last else "none yet")} · Last settle '
             f'{esc(fmt.when(settled) if settled else "none yet")}{err}. Registered {esc(Q.REGISTERED)}.</p></details></section>')
 

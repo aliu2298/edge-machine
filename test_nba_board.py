@@ -32,7 +32,7 @@ check("no Games, Next 24h, Results, Team reference or Ladder section, and no gam
 check("the method no longer explains the board", "The board: 1Q, 1H and FT" in html, False)
 check("no Observation section and no sub-nav link to it (the win margin tracker retired too, 2026-12-04)",
       ('id="observation"' in html, 'href="#observation"' in html, 'id="tracker"' in html), (False, False, False))
-ret = html[html.find('<section id="retired"'):html.find('<section id="method"')]
+ret = html[html.find('<section id="retired"'):html.find('<section id="qlines-teams"')]
 check("the Retired block names both, dated, with their data kept",
       all(x in ret for x in ('id="retired-boards"', "Ladder tracker", "<b>Games</b>", "2026-12-04", "data is kept")), True)
 check("no dangling in-page link", [a for a in re.findall(r'href="#([a-z0-9-]+)"', html) if f'id="{a}"' not in html], [])

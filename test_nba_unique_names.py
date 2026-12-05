@@ -33,7 +33,7 @@ def named_records(h):
     h = re.sub(r'<table class="qline-pair">.*?</table>', "", h, flags=re.S)
     for m in re.finditer(r'<summary class="sp-line[^"]*">(.*?)</summary>', h, re.S):
         name = re.search(r'<b class="sp-name"[^>]*>(.*?)</b>', m.group(1), re.S)
-        rec = re.search(r'data-l="Record">\s*(\d+[–-]\d+)', m.group(1))
+        rec = re.search(r'data-l="(?:Record|W–L)">\s*(\d+[–-]\d+)', m.group(1))
         if name and rec:
             out.append((text(name.group(1)), rec.group(1).replace("-", "–")))
     for m in re.finditer(r"<tr[^>]*>(.*?)</tr>", h, re.S):

@@ -613,6 +613,11 @@ def _retired_items():
     for cfg in chaos_lanes.LANES:
         if cfg["id"] in chaos_build.HOMES["nba"] and cfg.get("retired"):
             out.append((cfg["id"], cfg["label"], chaos_build.retired_line(cfg)))
+    try:
+        import nba_safe_card_build
+        out.append(("nba_safe_card", "NBA Safe Card", nba_safe_card_build.retired_line()))
+    except Exception:                                           # noqa: BLE001
+        pass
     return out             # the retired Spotter spike board is a row of the Retired table (2026-12-04), not a line here
 
 
@@ -635,21 +640,13 @@ def _retired_block():
                     for i, n, t in items)
     older_html = ('<h3 class="sm">Earlier retired lanes</h3><div class="tbl"><table class="nba-retired-older"><thead><tr><th>Lane</th>'
                   f'<th>Final record and reason</th></tr></thead><tbody>{older}</tbody></table></div>') if older else ""
-    total = n_rows + len(items) + 1          # + the Safe Card
+    total = n_rows + len(items)              # the Safe Card is one of the items (2026-12-04)
     return ('<section id="retired" class="sp-section"><details class="section-disclosure nba-retired" open><summary><b>Retired</b>'
             f'<span>{total} lanes · final records kept, not deleted</span></summary>'
             '<p class="sm mut">No new entries from each lane\'s retired date. The rows stay and open bets still settle.</p>'
-            f'{rows_html}{older_html}{_safe_card_section()}{RETIRED_BOARDS}</details></section>')
+            f'{rows_html}{older_html}{RETIRED_BOARDS}</details></section>')
 
 
-def _safe_card_section():
-    """The NBA Safe Card (nba_safe_card_build.py, 2026-10-22), retired 2026-10-30: its record sits in the Retired fold.
-    Never breaks the board."""
-    try:
-        import nba_safe_card_build
-        return nba_safe_card_build.section(retired=True)
-    except Exception as exc:                                    # noqa: BLE001
-        return f'<p class="sm mut" id="safe-card">Safe Card unavailable ({esc(type(exc).__name__)}).</p>'
 
 
 def build(blob=None, now=None):
@@ -685,9 +682,6 @@ def _build_page(blob=None, now=None):
 {head_html}
 {rules_html}
 {_retired_block()}
-<section id="method" class="sp-method"><details><summary><b>Method</b><small>how these lanes are read</small></summary><div>
-{_how_read()}
-</div></details></section>
 {_club90_reference()}
 <footer>Read-only static export · rebuilt by GitHub Actions · research, not betting advice.</footer>
 
@@ -696,7 +690,7 @@ def _build_page(blob=None, now=None):
         "Edge Machine · NBA",
         "NBA win margin lanes on Kalshi, their records and the games they trade. Research, not betting advice.",
         "nba",
-        (("rules", "Rules"), ("retired", "Retired"), ("method", "Method"), ("qlines-teams", "Club 90 teams")),
+        (("rules", "Rules"), ("retired", "Retired"), ("qlines-teams", "Club 90 teams")),
         C.stamp(clock),
         body,
         script_src="./site.js",
@@ -707,16 +701,6 @@ def _build_page(blob=None, now=None):
     # phone cards work on this page however it is written out.
     import sandbox_build
     return sandbox_build.label_cells(page)
-
-
-def _how_read():
-    try:
-        import nba_layout
-        return nba_layout.how_read()
-    except Exception:                                           # noqa: BLE001
-        return ""
-
-
 
 
 
