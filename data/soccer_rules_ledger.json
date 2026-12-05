@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-05T18:16:55.065149+00:00",
+ "last_run": "2026-12-05T18:31:56.411740+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -3318,6 +3318,29 @@
      "ticker": "KXEPLTOTAL-26DEC05NFOBRI-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Nottingham Forest v Brighton & Hove Albion \u00b7 Under 2.5 NO 0.53"
+    },
+    {
+     "ask": 0.63,
+     "bid": 0.62,
+     "event": "KXEPLTOTAL-26DEC05BREMCI",
+     "group": "B",
+     "id": "B5X:KXEPLTOTAL-26DEC05BREMCI",
+     "labels": {
+      "away": "O+D+",
+      "home": "O+D-"
+     },
+     "league": "Premier League",
+     "line": 2.5,
+     "logged": "2026-12-05T18:31:56.411740+00:00",
+     "match": "Brentford v Manchester City",
+     "price": 0.38,
+     "rule": "B5X",
+     "side": "no",
+     "start": "2026-12-05T20:00Z",
+     "status": "open",
+     "ticker": "KXEPLTOTAL-26DEC05BREMCI-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Brentford v Manchester City \u00b7 Under 2.5 NO 0.38"
     }
    ]
   },
@@ -6849,6 +6872,29 @@
      "ticker": "KXEREDIVISIETOTAL-26DEC05AZAPSV-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "AZ Alkmaar v PSV Eindhoven \u00b7 Over 3.5 YES 0.50"
+    },
+    {
+     "ask": 0.34,
+     "bid": 0.33,
+     "event": "KXEREDIVISIETOTAL-26DEC05FORZWO",
+     "group": "B",
+     "id": "X-Eredivisie-3.5-yes:KXEREDIVISIETOTAL-26DEC05FORZWO",
+     "labels": {
+      "away": "O-D-",
+      "home": "O-D-"
+     },
+     "league": "Eredivisie",
+     "line": 3.5,
+     "logged": "2026-12-05T18:31:56.411740+00:00",
+     "match": "Fortuna Sittard v PEC Zwolle",
+     "price": 0.34,
+     "rule": "X-Eredivisie-3.5-yes",
+     "side": "yes",
+     "start": "2026-12-05T20:00Z",
+     "status": "open",
+     "ticker": "KXEREDIVISIETOTAL-26DEC05FORZWO-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Fortuna Sittard v PEC Zwolle \u00b7 Over 3.5 YES 0.34"
     }
    ]
   },
@@ -6928,6 +6974,29 @@
      "ticker": "KXLALIGATOTAL-26DEC05VILRSO-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Villarreal v Real Sociedad \u00b7 Over 2.5 YES 0.69"
+    },
+    {
+     "ask": 0.73,
+     "bid": 0.72,
+     "event": "KXLALIGATOTAL-26DEC05BARRCC",
+     "group": "B",
+     "id": "X-LaLiga-2.5-yes:KXLALIGATOTAL-26DEC05BARRCC",
+     "labels": {
+      "away": "O-D-",
+      "home": "O+D+"
+     },
+     "league": "La Liga",
+     "line": 2.5,
+     "logged": "2026-12-05T18:31:56.411740+00:00",
+     "match": "Barcelona v Celta Vigo",
+     "price": 0.73,
+     "rule": "X-LaLiga-2.5-yes",
+     "side": "yes",
+     "start": "2026-12-05T20:00Z",
+     "status": "open",
+     "ticker": "KXLALIGATOTAL-26DEC05BARRCC-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Barcelona v Celta Vigo \u00b7 Over 2.5 YES 0.73"
     }
    ]
   },
@@ -7007,6 +7076,29 @@
      "ticker": "KXLALIGATOTAL-26DEC05VILRSO-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Villarreal v Real Sociedad \u00b7 Under 3.5 NO 0.54"
+    },
+    {
+     "ask": 0.51,
+     "bid": 0.5,
+     "event": "KXLALIGATOTAL-26DEC05BARRCC",
+     "group": "B",
+     "id": "X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC05BARRCC",
+     "labels": {
+      "away": "O-D-",
+      "home": "O+D+"
+     },
+     "league": "La Liga",
+     "line": 3.5,
+     "logged": "2026-12-05T18:31:56.411740+00:00",
+     "match": "Barcelona v Celta Vigo",
+     "price": 0.5,
+     "rule": "X-LaLiga-3.5-no",
+     "side": "no",
+     "start": "2026-12-05T20:00Z",
+     "status": "open",
+     "ticker": "KXLALIGATOTAL-26DEC05BARRCC-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Barcelona v Celta Vigo \u00b7 Under 3.5 NO 0.50"
     }
    ]
   },
@@ -7086,6 +7178,29 @@
      "ticker": "KXLALIGATOTAL-26DEC05VILRSO-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Villarreal v Real Sociedad \u00b7 Over 3.5 YES 0.47"
+    },
+    {
+     "ask": 0.51,
+     "bid": 0.5,
+     "event": "KXLALIGATOTAL-26DEC05BARRCC",
+     "group": "B",
+     "id": "X-LaLiga-3.5-yes:KXLALIGATOTAL-26DEC05BARRCC",
+     "labels": {
+      "away": "O-D-",
+      "home": "O+D+"
+     },
+     "league": "La Liga",
+     "line": 3.5,
+     "logged": "2026-12-05T18:31:56.411740+00:00",
+     "match": "Barcelona v Celta Vigo",
+     "price": 0.51,
+     "rule": "X-LaLiga-3.5-yes",
+     "side": "yes",
+     "start": "2026-12-05T20:00Z",
+     "status": "open",
+     "ticker": "KXLALIGATOTAL-26DEC05BARRCC-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Barcelona v Celta Vigo \u00b7 Over 3.5 YES 0.51"
     }
    ]
   },
@@ -7489,14 +7604,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-03T20:02:17.981070+00:00",
-   "candidates": 0,
-   "due": 0,
-   "labelled": 0,
-   "matched": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-03T21:01:48.782201+00:00",
    "candidates": 0,
    "due": 0,
@@ -7894,6 +8001,14 @@
    "due": 6,
    "labelled": 6,
    "matched": 6,
+   "new": 5
+  },
+  {
+   "at": "2026-12-05T18:31:56.411740+00:00",
+   "candidates": 9,
+   "due": 9,
+   "labelled": 9,
+   "matched": 9,
    "new": 5
   }
  ],
