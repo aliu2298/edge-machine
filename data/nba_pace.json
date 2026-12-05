@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05T03:27:58+00:00",
+ "built": "2026-12-05T13:04:09+00:00",
  "games": [
   {
    "act_ft": 234,
@@ -21775,15 +21775,15 @@
    "start": "2026-12-05T00:00Z"
   },
   {
-   "act_ft": null,
-   "act_h1": null,
-   "act_q1": null,
+   "act_ft": 251,
+   "act_h1": 111,
+   "act_q1": 67,
    "away": "SA",
-   "completed": false,
+   "completed": true,
    "day": "2026-12-04",
-   "err_ft": null,
-   "err_h1": null,
-   "err_q1": null,
+   "err_ft": 27.2,
+   "err_h1": 0.2,
+   "err_q1": 11.1,
    "flipped": [
     "DAL O+D+->O-D+"
    ],
@@ -23840,21 +23840,21 @@
    "roll_away_O_h1": 56.0,
    "roll_away_O_q1": 28.6,
    "roll_away_n": 5,
-   "roll_exp_ft": 221.2,
-   "roll_exp_h1": 108.9,
-   "roll_exp_q1": 55.7,
-   "roll_home_D": 111.6,
-   "roll_home_D_h1": 58.8,
-   "roll_home_D_q1": 31.8,
-   "roll_home_O": 116.2,
-   "roll_home_O_h1": 53.4,
-   "roll_home_O_q1": 26.2,
+   "roll_exp_ft": 223.6,
+   "roll_exp_h1": 108.3,
+   "roll_exp_q1": 55.1,
+   "roll_home_D": 112.8,
+   "roll_home_D_h1": 56.4,
+   "roll_home_D_q1": 30.8,
+   "roll_home_O": 119.8,
+   "roll_home_O_h1": 54.6,
+   "roll_home_O_q1": 26.0,
    "roll_home_n": 5,
    "roll_lab_away_ft": "O-D-",
    "roll_lab_away_h1": "O+D-",
    "roll_lab_away_q1": "O+D-",
    "roll_lab_home_ft": "O+D+",
-   "roll_lab_home_h1": "O-D+",
+   "roll_lab_home_h1": "O+D+",
    "roll_lab_home_q1": "O-D+",
    "roll_pluses": 2,
    "seed_away_D": 113.2,
@@ -24209,6 +24209,9 @@
    "err_ft": null,
    "err_h1": null,
    "err_q1": null,
+   "flipped": [
+    "DAL O-D+->O+D+"
+   ],
    "home": "DAL",
    "id": "401910109",
    "roll_away_D": 111.2,
@@ -24218,23 +24221,23 @@
    "roll_away_O_h1": 56.6,
    "roll_away_O_q1": 30.0,
    "roll_away_n": 5,
-   "roll_exp_ft": 221.5,
-   "roll_exp_h1": 110.5,
-   "roll_exp_q1": 56.2,
-   "roll_home_D": 110.6,
-   "roll_home_D_h1": 53.4,
-   "roll_home_D_q1": 26.0,
-   "roll_home_O": 109.2,
-   "roll_home_O_h1": 56.0,
+   "roll_exp_ft": 223.6,
+   "roll_exp_h1": 109.5,
+   "roll_exp_q1": 56.1,
+   "roll_home_D": 113.6,
+   "roll_home_D_h1": 54.6,
+   "roll_home_D_q1": 25.8,
+   "roll_home_O": 110.4,
+   "roll_home_O_h1": 52.8,
    "roll_home_O_q1": 27.8,
    "roll_home_n": 5,
    "roll_lab_away_ft": "O+D+",
    "roll_lab_away_h1": "O+D+",
    "roll_lab_away_q1": "O+D+",
-   "roll_lab_home_ft": "O-D+",
-   "roll_lab_home_h1": "O+D-",
+   "roll_lab_home_ft": "O+D+",
+   "roll_lab_home_h1": "O-D+",
    "roll_lab_home_q1": "O+D-",
-   "roll_pluses": 3,
+   "roll_pluses": 4,
    "seed_away_D": 116.4,
    "seed_away_O": 112.6,
    "seed_away_n": 5,
@@ -24535,16 +24538,16 @@
    "err_q1": null,
    "home": "CLE",
    "id": "401910115",
-   "roll_away_D": 111.6,
-   "roll_away_D_h1": 58.8,
-   "roll_away_D_q1": 31.8,
-   "roll_away_O": 116.2,
-   "roll_away_O_h1": 53.4,
-   "roll_away_O_q1": 26.2,
+   "roll_away_D": 112.8,
+   "roll_away_D_h1": 56.4,
+   "roll_away_D_q1": 30.8,
+   "roll_away_O": 119.8,
+   "roll_away_O_h1": 54.6,
+   "roll_away_O_q1": 26.0,
    "roll_away_n": 5,
-   "roll_exp_ft": 228.6,
-   "roll_exp_h1": 114.4,
-   "roll_exp_q1": 56.9,
+   "roll_exp_ft": 231.0,
+   "roll_exp_h1": 113.8,
+   "roll_exp_q1": 56.3,
    "roll_home_D": 119.0,
    "roll_home_D_h1": 58.6,
    "roll_home_D_q1": 25.8,
@@ -24553,7 +24556,7 @@
    "roll_home_O_q1": 30.0,
    "roll_home_n": 5,
    "roll_lab_away_ft": "O+D+",
-   "roll_lab_away_h1": "O-D+",
+   "roll_lab_away_h1": "O+D+",
    "roll_lab_away_q1": "O-D+",
    "roll_lab_home_ft": "O+D+",
    "roll_lab_home_h1": "O+D+",
@@ -24639,7 +24642,7 @@
   "CHA": 3,
   "CHI": 12,
   "CLE": 5,
-  "DAL": 11,
+  "DAL": 12,
   "DEN": 12,
   "DET": 4,
   "GS": 10,
@@ -26915,31 +26918,31 @@
   },
   "DAL": {
    "last_game": {
-    "date": "2026-12-02",
+    "date": "2026-12-04",
     "home_away": "home",
-    "id": "401910079",
-    "opp": "ORL",
+    "id": "401909451",
+    "opp": "SA",
     "top_pra": {
-     "ast": 10,
+     "ast": 8,
      "name": "Cooper Flagg",
-     "pra": 46,
-     "pts": 28,
-     "reb": 8
+     "pra": 53,
+     "pts": 38,
+     "reb": 7
     }
    },
    "roll": {
     "ft": {
-     "D": 110.6,
-     "O": 109.2,
+     "D": 113.6,
+     "O": 110.4,
      "n": 5
     },
     "h1": {
-     "D": 53.4,
-     "O": 56.0,
+     "D": 54.6,
+     "O": 52.8,
      "n": 5
     },
     "q1": {
-     "D": 26.0,
+     "D": 25.8,
      "O": 27.8,
      "n": 5
     }
@@ -27523,32 +27526,32 @@
   },
   "SA": {
    "last_game": {
-    "date": "2026-12-02",
-    "home_away": "home",
-    "id": "401910088",
-    "opp": "TOR",
+    "date": "2026-12-04",
+    "home_away": "away",
+    "id": "401909451",
+    "opp": "DAL",
     "top_pra": {
-     "ast": 5,
+     "ast": 2,
      "name": "Victor Wembanyama",
-     "pra": 50,
-     "pts": 34,
-     "reb": 11
+     "pra": 48,
+     "pts": 40,
+     "reb": 6
     }
    },
    "roll": {
     "ft": {
-     "D": 111.6,
-     "O": 116.2,
+     "D": 112.8,
+     "O": 119.8,
      "n": 5
     },
     "h1": {
-     "D": 58.8,
-     "O": 53.4,
+     "D": 56.4,
+     "O": 54.6,
      "n": 5
     },
     "q1": {
-     "D": 31.8,
-     "O": 26.2,
+     "D": 30.8,
+     "O": 26.0,
      "n": 5
     }
    }
