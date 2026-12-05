@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-05T19:00:34.889774+00:00",
+ "last_run": "2026-12-05T20:00:32.529167+00:00",
  "matches": [
   {
    "day": "2026-11-19",
@@ -8591,6 +8591,234 @@
    "logged": "2026-12-05T19:00:34.889774+00:00",
    "timed": 5,
    "title": "Frosinone v Internazionale",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-05",
+   "entries": [
+    {
+     "ask": 0.54,
+     "bid": 0.53,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.54,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Frankfurt",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.56,
+      "depth": 10.25,
+      "filled": false,
+      "roi": -1.0
+     },
+     "team": "home",
+     "ticker": "KXBUNDESLIGAGAME-26DEC05SGESVW-SGE",
+     "ts": 1796488200,
+     "v2": true,
+     "won": false
+    }
+   ],
+   "espn_id": "401884714",
+   "event": "KXBUNDESLIGAGAME-26DEC05SGESVW",
+   "goals": 3,
+   "ht": 1796494804,
+   "ko": 1796491800,
+   "labels": {
+    "away": "O+D-",
+    "home": "O+D-"
+   },
+   "league": "BUNDESLIGA",
+   "logged": "2026-12-05T20:00:32.529167+00:00",
+   "timed": 3,
+   "title": "Eintracht Frankfurt v Werder Bremen",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-05",
+   "entries": [
+    {
+     "ask": 0.59,
+     "bid": 0.58,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.59,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Brighton",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.61,
+      "depth": 2332.31,
+      "filled": true,
+      "roi": 0.6393
+     },
+     "team": "away",
+     "ticker": "KXEPLGAME-26DEC05NFOBRI-BRI",
+     "ts": 1796488200,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401878747",
+   "event": "KXEPLGAME-26DEC05NFOBRI",
+   "goals": 0,
+   "ht": 1796495399,
+   "ko": 1796491800,
+   "labels": {
+    "away": "O-D-",
+    "home": "O-D+"
+   },
+   "league": "EPL",
+   "logged": "2026-12-05T20:00:32.529167+00:00",
+   "timed": 0,
+   "title": "Nottingham Forest v Brighton & Hove Albion",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-05",
+   "entries": [
+    {
+     "ask": 0.51,
+     "bid": 0.5,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.505,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Villarreal",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.53,
+      "depth": 357.78,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": "home",
+     "ticker": "KXLALIGAGAME-26DEC05VILRSO-VIL",
+     "ts": 1796488200,
+     "v2": true,
+     "won": false
+    }
+   ],
+   "espn_id": "401882777",
+   "event": "KXLALIGAGAME-26DEC05VILRSO",
+   "goals": 4,
+   "ht": 1796494806,
+   "ko": 1796491800,
+   "labels": {
+    "away": "O+D+",
+    "home": "O+D+"
+   },
+   "league": "LALIGA",
+   "logged": "2026-12-05T20:00:32.529167+00:00",
+   "timed": 4,
+   "title": "Villarreal v Real Sociedad",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-05",
+   "entries": [
+    {
+     "ask": 0.56,
+     "bid": 0.55,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.56,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Nijmegen",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.58,
+      "depth": 2.1,
+      "filled": false,
+      "roi": -1.0
+     },
+     "team": "away",
+     "ticker": "KXEREDIVISIEGAME-26DEC05SPANIJ-NIJ",
+     "ts": 1796489100,
+     "v2": true,
+     "won": false
+    },
+    {
+     "ask": 0.85,
+     "bid": 0.82,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.83,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "m75",
+     "name": "Over 4.5 goals scored",
+     "score": "0-3",
+     "side": "no",
+     "strike": 4.5,
+     "taker": {
+      "cost": 0.86,
+      "depth": 116.42,
+      "filled": true,
+      "roi": 0.1628
+     },
+     "team": null,
+     "ticker": "KXEREDIVISIETOTAL-26DEC05SPANIJ-5",
+     "ts": 1796498390,
+     "v2": false,
+     "won": true
+    },
+    {
+     "ask": 0.54,
+     "bid": 0.53,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.54,
+      "filled": true,
+      "roi": -1.0
+     },
+     "mom": "m75",
+     "name": "Over 3.5 goals scored",
+     "score": "0-3",
+     "side": "yes",
+     "strike": 3.5,
+     "taker": {
+      "cost": 0.56,
+      "depth": 5440.65,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": null,
+     "ticker": "KXEREDIVISIETOTAL-26DEC05SPANIJ-4",
+     "ts": 1796498390,
+     "v2": false,
+     "won": false
+    }
+   ],
+   "espn_id": "401875523",
+   "event": "KXEREDIVISIEGAME-26DEC05SPANIJ",
+   "goals": 3,
+   "ht": 1796495690,
+   "ko": 1796492700,
+   "labels": {
+    "away": "O+D-",
+    "home": "O-D+"
+   },
+   "league": "EREDIVISIE",
+   "logged": "2026-12-05T20:00:32.529167+00:00",
+   "timed": 3,
+   "title": "Sparta Rotterdam v NEC Nijmegen",
    "version": "soccerp4-v1"
   }
  ],
