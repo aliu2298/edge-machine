@@ -78,11 +78,28 @@ def lane_v2(sec, d, kind):
 # bid where no NO ask is quoted), in the same read window and under the same 5c spread gate, held to settlement, taker fee. Fresh record from
 # FADE_FROM (the first live-read night); nothing before it counts. The live 2H over every-game pair (qlines_2H_over_blind) is untouched.
 FADE_FROM = "2026-12-03"
-RETIRED = {lane("1H", "over"), lane("1Q", "over"), lane("2Q", "over"), lane("3Q", "over"), lane("4Q", "over")} | {
+OVER_RETIRED = {lane("1H", "over"), lane("1Q", "over"), lane("2Q", "over"), lane("3Q", "over"), lane("4Q", "over")} | {
     lane_v2(s, "over", k) for s in ("1H", "1Q", "2Q", "3Q") for k in V2_KINDS}
 RETIRED_WHY = ("Retired 2026-12-03: a losing over rule whose every-game control also loses; its picks are now faded "
                "(NO on the same contract) on a fresh record.")
+# 2026-12-04 (Olu via the coordinator): the three 4Q under filtered rules retire with their final records. The filter picks worse than every game
+# and misses the 90% hit bar. They log no entry from UNDER4Q_RETIRED_ON; open picks still settle. The 4Q under every-game control keeps running.
+# ONE fade of their games (cushion and value pick the same games): YES on the contract the 4Q under rule would have bought NO on, at the YES ask,
+# same window and 5c spread gate, held to settlement, taker fee. Fresh record from UNDER4Q_FADE_FROM (pre-registered in
+# docs/prereg_nba_4q_under_fade_2026-12-04.md); its 16 earlier games are in-sample and never count. Its control is the every-game 4Q over.
+UNDER4Q_RETIRED_ON = "2026-12-04"
+UNDER4Q_FADE_FROM = "2026-12-05"
+UNDER4Q_RETIRED = {lane("4Q", "under"), lane_v2("4Q", "under", "cushion"), lane_v2("4Q", "under", "value")}
+UNDER4Q_RETIRED_WHY = ("Retired 2026-12-04: the 90% filter picks worse than every game (the every-game control is about break-even) and misses "
+                       "the 90% hit bar. Its games are now faded (YES on the same contract) on a fresh record.")
+RETIRED = OVER_RETIRED | UNDER4Q_RETIRED
+RETIRED_ON = {**{x: FADE_FROM for x in OVER_RETIRED}, **{x: UNDER4Q_RETIRED_ON for x in UNDER4Q_RETIRED}}
 FADE_CONTROL_SECTIONS = ("1H", "1Q", "2Q", "3Q", "4Q")          # the every-game over controls that are faded (2H over is live in Production: not faded)
+
+
+def retired_why(ln):
+    """The retired reason of a lane, or None while it runs."""
+    return UNDER4Q_RETIRED_WHY if ln in UNDER4Q_RETIRED else RETIRED_WHY if ln in OVER_RETIRED else None
 
 
 def fade_lane(src):
@@ -90,8 +107,14 @@ def fade_lane(src):
     return f"qlines_fade_{src}"
 
 
-FADE_SOURCES = tuple(lane(s, "over", True) for s in FADE_CONTROL_SECTIONS) + tuple(sorted(RETIRED))
+UNDER4Q_FADE_SOURCE = lane("4Q", "under")
+FADE_SOURCES = tuple(lane(s, "over", True) for s in FADE_CONTROL_SECTIONS) + tuple(sorted(OVER_RETIRED)) + (UNDER4Q_FADE_SOURCE,)
 FADE_LANES = tuple(fade_lane(x) for x in FADE_SOURCES)
+
+
+def fade_from(src):
+    """The first night a fade's record counts."""
+    return UNDER4Q_FADE_FROM if src == UNDER4Q_FADE_SOURCE else FADE_FROM
 
 
 def fee(p):
@@ -320,25 +343,32 @@ def fade_price(rung):
 
 
 def fade_row(src_row, night):
-    """The fade of one over row (a control's, or a retired rule's selection): NO on the same contract at the NO ask. None before FADE_FROM or
-    without a price."""
-    if night < FADE_FROM:
+    """The fade of one row (a control's, or a retired rule's selection) on the same contract: NO at the NO ask for an over row, YES at the YES ask
+    for an under row. None before the fade's start night or without a price."""
+    src = src_row["rule"]
+    if src not in FADE_SOURCES or night < fade_from(src):
         return None
-    px = fade_price(src_row)
-    if px is None:
-        return None
-    fl = fade_lane(src_row["rule"])
-    return dict(src_row, id=f"{fl}:{src_row['ticker']}", rule=fl, side="no", price=px, faded_from=src_row["rule"], status="open")
+    if src_row.get("direction") == "under":
+        side, px = "yes", src_row.get("ask")
+        if px is None or not 0 < px < 1:
+            return None
+    else:
+        side, px = "no", fade_price(src_row)
+        if px is None:
+            return None
+    fl = fade_lane(src)
+    return dict(src_row, id=f"{fl}:{src_row['ticker']}", rule=fl, side=side, price=px, faded_from=src, status="open")
 
 
 def _place(state, row, night, new):
-    """Log an over row: a retired rule logs nothing from FADE_FROM, its fade takes the row instead; a faded control logs its own row and its fade's."""
+    """Log a row: a retired rule logs nothing from its retire night, its fade (if it has one) takes the row instead; a faded control logs its own
+    row and its fade's."""
     src = row["rule"]
-    retired = src in RETIRED and night >= FADE_FROM
+    retired = src in RETIRED and night >= RETIRED_ON[src]
     if not retired:
         state["rules"][src]["picks"].append(row)
         new.append(row["id"])
-    if retired or (src in FADE_SOURCES and src.endswith("_blind")):
+    if (retired or src.endswith("_blind")) and src in FADE_SOURCES:
         f = fade_row(row, night)
         if f:
             state["rules"][f["rule"]]["picks"].append(f)
