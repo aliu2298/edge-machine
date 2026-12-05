@@ -49,10 +49,12 @@ check("three tiles: open bets, rules running, the live record (the 2H over line 
 check("no filter chips: one table", ('data-filter="stage"' in main, 'data-filter="scope"' in main), (False, False))
 
 sp = main[main.find('<section id="spotter"'):main.find('<section id="tracker"')]
-check("the Spotter is one collapsed fold (2026-11-22): closed by default, its summary line names the three boards against their blind controls",
+_sps = re.sub(r"<[^>]+>", "", sp[sp.find("<summary>"):sp.find("</summary>")])
+check("the Spotter is one collapsed fold (2026-11-22): closed by default, its summary line names the running boards (hold, fade) against their blind "
+      "controls; spike retired 2026-12-04",
       (sp.count("<details"), "<details class=\"fold nba-spotter\" id=\"spotter-fold\">" in sp, " open" in sp[:sp.find("</summary>")],
-       re.sub(r"<[^>]+>", "", sp[sp.find("<summary>"):sp.find("</summary>")]).count(" v blind ")),
-      (sp.count("<details"), True, False, 3))
+       _sps.count(" v blind "), "spike retired" in _sps),
+      (sp.count("<details"), True, False, 2, True))
 check("the Spotter's records table, open picks and graded picks all sit inside the fold", sp.find("<details") < sp.find("<table") and sp.rfind("</details>") > sp.rfind("</table>"), True)
 
 print("\nthe Rules table")
