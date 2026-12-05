@@ -2570,6 +2570,44 @@
    "status": "settled",
    "traded_to_entry": 0.0,
    "word": "Gabriel Gollaz Valenzuela"
+  },
+  {
+   "ask_check": {
+    "book": null,
+    "first_quotes": false,
+    "last_trade": 0.01,
+    "source": "replayed",
+    "status": "checking"
+   },
+   "bid": 0.02,
+   "entry_at": "2026-12-05T20:01:00+00:00",
+   "event": "KXBOXING-26DEC05AYTONWILLET",
+   "fight_start": "2026-12-05T21:00:00+00:00",
+   "id": "KXBOXING-26DEC05AYTONWILLET-WILLET",
+   "last_trade": 0.01,
+   "last_trade_at": "2026-12-05T20:01:00+00:00",
+   "legs": [
+    {
+     "multiple": 2.0,
+     "share": 0.5,
+     "target": 0.1
+    },
+    {
+     "multiple": 3.0,
+     "share": 0.5,
+     "target": 0.15
+    }
+   ],
+   "logged": "2026-12-05T21:00:45.852117+00:00",
+   "minutes_to_start": 59.0,
+   "payout": null,
+   "price": 0.05,
+   "side": "yes",
+   "spread": 0.03,
+   "spread_cost": 0.04,
+   "status": "open",
+   "traded_to_entry": 85.0,
+   "word": "Tori-Ellis Willetts"
   }
  ],
  "error": null,
@@ -2598,6 +2636,8 @@
   "KXBOXING-26DEC04TALLEYMENDY": "2026-12-04T14:00:45.291916+00:00",
   "KXBOXING-26DEC04TUTAKINADEN": "2026-12-05T03:01:03.059346+00:00",
   "KXBOXING-26DEC04WHALEFAULKN": "2026-12-04T19:17:26.658608+00:00",
+  "KXBOXING-26DEC05AYTONWILLET": "2026-12-05T21:00:45.852117+00:00",
+  "KXBOXING-26DEC05WALKERROCHA": "2026-12-05T21:00:45.852117+00:00",
   "KXBOXING-26NOV06AOKUSOKHAHRA": "2026-11-06T08:00:17.982079+00:00",
   "KXBOXING-26NOV06FADELKUMAR": "2026-11-06T06:00:20.435378+00:00",
   "KXBOXING-26NOV06GALLENASOFAS": "2026-11-06T09:31:52.370870+00:00",
@@ -2720,16 +2760,16 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-05T20:00:49.339001+00:00",
+ "last_success": "2026-12-05T21:00:45.852117+00:00",
  "observations": {
-  "at": "2026-12-05T20:00:49.339001+00:00",
-  "entered": 0,
-  "events": 0,
+  "at": "2026-12-05T21:00:45.852117+00:00",
+  "entered": 1,
+  "events": 2,
   "filled": 0,
   "no_start": 0,
-  "skipped": 0,
+  "skipped": 3,
   "unverified": 2,
-  "waiting": 60
+  "waiting": 61
  },
  "skips": {
   "KXBOXING-26DEC04ALIATKINS-ALI": {
@@ -2977,6 +3017,24 @@
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
    "start": "2026-12-04T20:00:00+00:00",
    "word": "Elliot Whale"
+  },
+  "KXBOXING-26DEC05AYTONWILLET-AYTON": {
+   "event": "KXBOXING-26DEC05AYTONWILLET",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-05T21:00:00+00:00",
+   "word": "Tiah Mai Ayton"
+  },
+  "KXBOXING-26DEC05WALKERROCHA-ROCHA": {
+   "event": "KXBOXING-26DEC05WALKERROCHA",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-05T21:20:00+00:00",
+   "word": "Alexis Rocha"
+  },
+  "KXBOXING-26DEC05WALKERROCHA-WALKER": {
+   "event": "KXBOXING-26DEC05WALKERROCHA",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-05T21:20:00+00:00",
+   "word": "Conah Walker"
   },
   "KXBOXING-26NOV06AOKUSOKHAHRA-AOKUSO": {
    "event": "KXBOXING-26NOV06AOKUSOKHAHRA",
@@ -4204,6 +4262,7 @@
   "KXBOXING-26DEC04TALLEYMENDY": "2026-12-04T13:50:00+00:00",
   "KXBOXING-26DEC04TUTAKINADEN": "2026-12-05T03:30:00+00:00",
   "KXBOXING-26DEC04WHALEFAULKN": "2026-12-04T20:00:00+00:00",
+  "KXBOXING-26DEC05ACOSTAALVARE": "2026-12-06T03:30:00+00:00",
   "KXBOXING-26DEC05AYTONWILLET": "2026-12-05T21:00:00+00:00",
   "KXBOXING-26DEC05BELLAHALILI": "2026-12-06T03:30:00+00:00",
   "KXBOXING-26DEC05BENAVICIESLA": "2026-12-06T01:00:00+00:00",
@@ -4211,6 +4270,7 @@
   "KXBOXING-26DEC05BURROWFIORIL": "2026-12-06T03:30:00+00:00",
   "KXBOXING-26DEC05CHERIFLOGERI": "2026-12-06T03:30:00+00:00",
   "KXBOXING-26DEC05CROLLASTANBU": "2026-12-06T03:30:00+00:00",
+  "KXBOXING-26DEC05FEBUSMCARABA": "2026-12-06T03:30:00+00:00",
   "KXBOXING-26DEC05GARCIAOTOOLE": "2026-12-06T03:30:00+00:00",
   "KXBOXING-26DEC05GONZALTORRES": "2026-12-06T03:30:00+00:00",
   "KXBOXING-26DEC05HERNANCRUZ": "2026-12-06T03:30:00+00:00",
@@ -4222,6 +4282,7 @@
   "KXBOXING-26DEC05MACACHAZAR": "2026-12-06T03:30:00+00:00",
   "KXBOXING-26DEC05MITCHEMORILL": "2026-12-06T03:30:00+00:00",
   "KXBOXING-26DEC05MOSQUECALIK": "2026-12-06T03:30:00+00:00",
+  "KXBOXING-26DEC05MOTONREYES": "2026-12-06T03:30:00+00:00",
   "KXBOXING-26DEC05NUNEZSHIMOM": "2026-12-06T03:30:00+00:00",
   "KXBOXING-26DEC05ORTIZJMENDOZ": "2026-12-06T00:40:00+00:00",
   "KXBOXING-26DEC05PAGANGONZAL": "2026-12-06T03:30:00+00:00",
