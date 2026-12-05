@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-05T13:47:00.099516+00:00",
+ "last_run": "2026-12-05T14:02:05.038915+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -6655,7 +6655,31 @@
    ]
   },
   "X-Eredivisie-3.5-yes": {
-   "picks": []
+   "picks": [
+    {
+     "ask": 0.48,
+     "bid": 0.47,
+     "event": "KXEREDIVISIETOTAL-26DEC05WILFEY",
+     "group": "B",
+     "id": "X-Eredivisie-3.5-yes:KXEREDIVISIETOTAL-26DEC05WILFEY",
+     "labels": {
+      "away": "O-D+",
+      "home": "O-D+"
+     },
+     "league": "Eredivisie",
+     "line": 3.5,
+     "logged": "2026-12-05T14:02:05.038915+00:00",
+     "match": "Willem II v Feyenoord Rotterdam",
+     "price": 0.48,
+     "rule": "X-Eredivisie-3.5-yes",
+     "side": "yes",
+     "start": "2026-12-05T15:30Z",
+     "status": "open",
+     "ticker": "KXEREDIVISIETOTAL-26DEC05WILFEY-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Willem II v Feyenoord Rotterdam \u00b7 Over 3.5 YES 0.48"
+    }
+   ]
   },
   "X-LaLiga-2.5-yes": {
    "picks": [
@@ -6832,11 +6856,14 @@
      "line": 2.5,
      "logged": "2026-12-05T10:47:08.300618+00:00",
      "match": "Al Fayha v Al Fateh",
+     "payout": 1.0,
      "price": 0.56,
+     "profit": 73.24,
      "rule": "X-SaudiProLeague-2.5-yes",
+     "settled": "2026-12-05T14:02:05.038915+00:00",
      "side": "yes",
      "start": "2026-12-05T12:15Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXSAUDIPLTOTAL-26DEC05FAYFAT-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Al Fayha v Al Fateh \u00b7 Over 2.5 YES 0.56"
@@ -6997,14 +7024,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-02T21:01:48.359521+00:00",
-   "candidates": 0,
-   "due": 0,
-   "labelled": 0,
-   "matched": 0,
-   "new": 0
-  },
   {
    "at": "2026-12-02T22:02:22.570903+00:00",
    "candidates": 0,
@@ -7404,6 +7423,14 @@
    "labelled": 15,
    "matched": 15,
    "new": 3
+  },
+  {
+   "at": "2026-12-05T14:02:05.038915+00:00",
+   "candidates": 16,
+   "due": 17,
+   "labelled": 17,
+   "matched": 16,
+   "new": 1
   }
  ],
  "version": "soccer-rules-v1"
