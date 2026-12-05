@@ -44,7 +44,7 @@ for key, (prod, closed, stage, gone) in sorted(seen.items()):
     if gone:
         continue
     check(f"{key}: Production, or a closed live record beside the paper one", prod or bool(closed and "ended" in closed and "–" in closed), True)
-    check(f"{key}: not labelled paper only", prod or "live" in (stage or ""), True)
+    check(f"{key}: not labelled paper only", prod or "live" in (stage or "") or "Approved for Production" in (stage or ""), True)
 
 rec = PO.lane_closed("afq_dog_score|soccer_team1_intl", blob)
 check("a pulled pair's closed record counts every settled live order", bool(rec) and rec[0]["won"] + rec[0]["lost"] == rec[0]["n"], True)

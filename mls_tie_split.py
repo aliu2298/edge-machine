@@ -49,6 +49,7 @@ LABEL = "MLS tie · split sell 2x/3x"
 SERIES = "KXMLSGAME"
 ESPN_PATH = "soccer/usa.1"
 SINCE = "2026-11-08"
+LAST_DAY = "2026-12-03"            # retired 2026-12-04 (Olu, the Soccer review): no game day after this one is read; the ledger stays
 INSAMPLE = ("2026-08-01", "2026-11-07")
 LEAD_MIN = 60
 ASK_RANGE = (0.01, 0.35)
@@ -191,7 +192,7 @@ def run(state, now=None, fetch=D.get, backfill=False, kick_fn=None):
     now = now or dt.datetime.now(UTC)
     book = state["insample"] if backfill else state
     lo, hi = ((dt.date.fromisoformat(INSAMPLE[0]), dt.date.fromisoformat(INSAMPLE[1])) if backfill
-              else (dt.date.fromisoformat(state["since"]), now.date()))
+              else (dt.date.fromisoformat(state["since"]), min(now.date(), dt.date.fromisoformat(LAST_DAY))))
     seen = {e["event"] for e in book["entries"]} | set(book["skips"])
     errors, done = [], 0
     try:

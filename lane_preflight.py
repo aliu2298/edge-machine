@@ -116,7 +116,8 @@ def board_sport(lane, kind):
     """The universe key the lane reads for this kind of series."""
     if kind == "three_way":
         return "soccer"
-    return S.SOURCES[lane]["sports"][0]
+    meta = S.SOURCES[lane]
+    return (meta["sports"] or list(meta.get("retired_sports") or ()))[0]       # a retired lane (liga_btts_even, 2026-12-04) still names its board
 
 
 def _series_url(ticker):

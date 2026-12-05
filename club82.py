@@ -46,6 +46,15 @@ V2_VALUE_MIN = 0.05
 V2_LANES = tuple(f"club82_v2_{k}_{v}" for k in KINDS for v in V2_KINDS)
 
 
+# Under 3.5 retired 2026-12-04 (Olu, the Soccer review): all three rules (v1, v2 value, v2 cushion) were behind the every-match control, and that control had no
+# other use, so it stops with them. No new read for the kind from that day (UTC) on; every row stays on file and its open bets settle. Team 2+ is unchanged.
+ENDED_KINDS = {"u35": "2026-12-04"}
+
+
+def kind_ended(kind, now):
+    return bool(ENDED_KINDS.get(kind)) and now.date().isoformat() >= ENDED_KINDS[kind]
+
+
 def lane_v2(kind, v):
     return f"club82_v2_{kind}_{v}"
 
@@ -284,6 +293,8 @@ def read_game(state, f, events, rows_by_kind, now, seen, values_by_kind=None):
     """One game's read: for each lane's market, the control row and (when the qualifier says so) the lane row. Returns the new row ids."""
     new = []
     for kind in KINDS:
+        if kind_ended(kind, now):
+            continue
         series_events = events.get(kind)
         ev = SR.find_event(f, series_events) if series_events is not None else None
         teams = [None] if kind == "u35" else ["home", "away"]
@@ -340,7 +351,7 @@ def run(state, fixtures, now=None, fetch=D.get):
         try:
             ev_by_kind = {}
             for kind, table in (("u35", SR.SERIES), ("tt15", STR.SERIES)):
-                series = table.get(f["league"])
+                series = None if kind_ended(kind, now) else table.get(f["league"])
                 if series is None:
                     ev_by_kind[kind] = None
                     continue

@@ -43,6 +43,8 @@ VERSION = "ko-bid-v1"
 REGISTERED = "2026-11-14"
 FROM_TS = int(dt.datetime(2026, 11, 14, 12, 0, tzinfo=dt.timezone.utc).timestamp())   # only bids from here on count
 FROM_DAY = "2026-11-14"
+# National teams retired 2026-12-04 (Olu, the Soccer review): no game day after the last one read (2026-12-03) is added; the ledger stays.
+GROUP_LAST_DAY = {"national": "2026-12-03"}
 CUT_BEFORE_EXPIRY_S = 6 * 3600       # expected expiration minus 6 hours = 3 hours before the listed kickoff
 DEPTH = 0.15
 ROW = {"B15": dict(depth=DEPTH, ex="A")}
@@ -97,6 +99,8 @@ def todo(events, state, series):
     for ev in events:
         day = N.event_day(ev.get("event_ticker"))
         if not day or day < FROM_DAY:
+            continue
+        if GROUP_LAST_DAY.get(GROUP_OF.get(series)) and day > GROUP_LAST_DAY[GROUP_OF[series]]:
             continue
         for m in ev.get("markets") or []:
             if m.get("result") in ("yes", "no") and m["ticker"] not in state["markets"]:

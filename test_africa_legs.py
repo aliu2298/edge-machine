@@ -84,7 +84,8 @@ check("the controls are baselines", (by["afq_ctrl_fav"]["meta"]["kind"], by["afq
 text = " ".join(r["own"]["details"] + r["own"]["entries"] + r["own"]["label"] + r["meta"]["note"] for r in rows)
 check("no dollar amount on the page", "$" in text, False)
 check("no guarded phrase", sandbox_audit.COPY_RE.search(text), None)
-check("the u35 leg says it is not in Production and why", "22 of 29 at 83c" in by["afq_u35_80"]["own"]["details"] and "not in Production" in by["afq_u35_80"]["own"]["details"], True)
+check("the u35 leg discloses September's 22 of 29 at 83c, and says it is approved for Production as a small trial, not yet live (2026-12-04)",
+      "22 of 29 at 83c" in by["afq_u35_80"]["own"]["details"] and "Approved for Production as a small trial" in by["afq_u35_80"]["own"]["details"] and "stays Sandbox paper" in by["afq_u35_80"]["own"]["details"], True)
 
 print()
 if FAILS:

@@ -28,6 +28,8 @@ TOO_EARLY = 10
 # Controls and baselines on this page, folded into the lanes they judge (lane_controls.fold).
 CONTROLS = {
     "btts_sa_no": dict(label="BTTS NO on Argentina's matches", parents=["btts_sa_arg"]),
+    "pl_o25_fade_all": dict(label="NO on over 2.5, every Premier League match", parents=["pl_o25_fade"]),
+    "corners_fav_fade_all": dict(label="Yes on the same rung, every match (no favourite filter)", parents=["corners_fav_fade"]),
     "afq_ctrl_fav": dict(label="favourite to score at 85c or more", parents=["afq_dog_score"]),
     "afq_ctrl_u35": dict(label="NO on over 3.5 under 80c", parents=["afq_u35_80"]),
     "futures_longshot_no_top4": dict(label="Top 4 market", parents=["futures_longshot_no"]),
@@ -44,6 +46,17 @@ KIND_MARKET = {"u35": "Under 3.5 · NO", "tt15": "Team over 1.5 · YES"}
 
 def esc(x):
     return _h.escape("" if x is None else str(x))
+
+
+APPROVED_TEXT = "Approved for Production · waiting for the March 2027 window"
+
+
+def _approved_keys():
+    """The pair keys the Production page lists as approved and waiting (data/approved_lanes.json); empty when unreadable. Wording only: nothing here switches a lane."""
+    try:
+        return {r["key"] for r in PO.load_approved()}
+    except Exception:                                        # noqa: BLE001
+        return set()
 
 
 # ------------------------------------------------------------------ percentages, never money
@@ -139,8 +152,17 @@ def _picks(state, ln):
     return ((state.get("rules") or {}).get(ln) or {}).get("picks") or []
 
 
-def club82_rows(state):
-    """One row per market and version (v1, v2 cushion, v2 value) and its control: 8 in all. The same shape as Club 90's rows on nba.html."""
+# Club 82 Under 3.5 retired 2026-12-04 (Olu, the Soccer review): each version's final record, with the every-match control it ended behind.
+CLUB82_RETIRED = {
+    "u35": {"v1": "13\u20137, \u22124.7% after fees on 20", "value": "12\u20136, \u22127.8% after fees on 18", "cushion": "11\u20137, \u221212.2% after fees on 18",
+            "control": "47\u201331, \u22123.1% after fees on 78"},
+}
+
+
+def club82_rows(state, now=None):
+    """One row per market and version (v1, v2 cushion, v2 value) and its control: 8 in all. The same shape as Club 90's rows on nba.html.
+    A kind that has ended (C.ENDED_KINDS) comes back with its rows retired: gone text, the retired verdict and stage."""
+    now = now or dt.datetime.now(dt.timezone.utc)
     out = []
     for k in C.KINDS:
         ids = {"v1": C.lane(k), "cushion": C.lane_v2(k, "cushion"), "value": C.lane_v2(k, "value"), "control": C.lane(k, True)}
@@ -160,9 +182,12 @@ def club82_rows(state):
                                 lambda p: None if p.get("profit") is None else p["profit"] / 100, limit=PICK_CAP)
             days = [_day(p.get("start")) for p in picks if p.get("status") in ("won", "lost")]
             a = dict(n=s["n"], won=s["won"], n_price=0, roi_fee=s["ret"], expected=None, unit="bet")
-            out.append(dict(
+            ended = C.kind_ended(k, now) and CLUB82_RETIRED.get(k)
+            gone = (f"Retired {C.ENDED_KINDS[k]}: behind its every-match control ({CLUB82_RETIRED[k]['control']}): {CLUB82_RETIRED[k][kind]}. "
+                    "No new entries from that day; the control stops with it, its rows stay on file and open bets still settle.") if ended else None
+            out.append(dict(gone=gone,
                 name=ids[kind], sport="soccer_club82", meta=dict(label=title, kind="Rule"), a=a, prod=False, open=s["open"], since=C.REGISTERED,
-                v=NI.verdict(s["n"], s["ret"]), label=title, market=KIND_MARKET[k], stage_text="Sandbox · paper",
+                v="retired" if gone else NI.verdict(s["n"], s["ret"]), label=title, market=KIND_MARKET[k], stage_text="Retired" if gone else "Sandbox · paper",
                 control=ctl, read=NI.read_text(s["n"]), span=span_text(days), club82=True,
                 detail_html=cap(control_line + f'<p class="sm">{esc(what)} Paper only, on Kalshi; the price is read 30 to 60 minutes before the kickoff and held to settlement. '
                             f'Registered {esc(C.REGISTERED)}; read at {C.REVIEW_AT[0]} settled, then {C.REVIEW_AT[1]}.</p>{bets}')))
@@ -225,6 +250,8 @@ def display(row, name, spans):
             r["read"] = r["read"] + f" · {r['live_closed']}"
             r["earlier_html"] = (f'<p class="sm lane-controls"><b>live run ({esc(PO._day(first) if PO._day(first) == PO._day(last) else PO._day(first) + " – " + PO._day(last))}, ended):</b> '
                                  f'{rec["won"]}–{rec["lost"]}{roi} live, stake-weighted after fees, then pulled. The paper record beside it keeps running.</p>')
+    if r.get("_basis") == "paper" and not row.get("prod") and not row.get("gone") and f'{row["name"]}|{row["sport"]}' in _approved_keys():
+        r["stage_text"] = APPROVED_TEXT                      # the Production page's 'Approved, going live' list (data/approved_lanes.json): the same words here
     own = row.get("own") or {}
     days = (spans.get((row["name"], row["sport"])) or row.get("span_days") or days_from_entries(own.get("entries"))
             or days_from_entries(own.get("details"), only_read_range=True))     # a lane that prints its own range ('12 game days read, Nov 19 ... to Dec 1')
@@ -304,12 +331,18 @@ def _table(sp, d, now, ident, title, hint, rows, scoped, divider=True):
             f'<div class="sp-rules-list" data-list="{ident}">{SP.list_head(scoped, sp=sp)}{body}</div></details>')
 
 
+def club82_split(state, now=None):
+    """(running rows, retired rows) of Club 82."""
+    rows = club82_rows(state, now)
+    return [r for r in rows if not r.get("gone")], [r for r in rows if r.get("gone")]
+
+
 def running_counts(rows, club_state=None):
     """(Production, Sandbox, Club 82) counts of the rules the Rules list shows as running: the same filter and control fold rules_section uses."""
     live = [r for r in rows if r.get("v") != "retired" and not r.get("gone")]
     live, _ = LC.fold(live, CONTROLS)
     prod = sum(1 for r in live if r.get("prod"))
-    return prod, len(live) - prod, len(club82_rows(club_state)) if club_state is not None else 0
+    return prod, len(live) - prod, len(club82_split(club_state)[0]) if club_state is not None else 0
 
 
 def rules_section(sp, d, rows, now, ev_list, club_state=None):
@@ -327,7 +360,7 @@ def rules_section(sp, d, rows, now, ev_list, club_state=None):
     sand = [r for r in shown if not r.get("prod")]
     club = []
     if club_state is not None:
-        club = club82_rows(club_state)
+        club = club82_split(club_state)[0]
     scoped = False
     family = "soccer"
     parts = []

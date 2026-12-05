@@ -204,14 +204,22 @@ RETIRED = {
     "T2": dict(on="2026-11-01", reason="4 won of 10, −21.8% after fees at the 10-bet review; research was +29%"),
     # 2026-11-16 (Olu). T5 was read at 22 settled; its 23rd, a Nov 8 match left unsettled by the idle break, settled afterwards (a win), so the ledger now says 13-10, -0.3%.
     "T3": dict(on="2026-11-16", reason="6 won, 19 lost on 25, −24.7% after fees", line="Retired Nov 16 by Olu: 6 won, 19 lost on 25, −24.7% after fees."),
+    # 2026-12-04 (Olu, the Soccer review): T1 itself, read done and flat. Its siblings and its shadows end with it.
+    "T1": dict(on="2026-12-04", reason="41 won, 35 lost on 76, +2.6% after fees; the read is done and the record is flat"),
+    "T4": dict(on="2026-12-04", reason="14 won, 9 lost on 23, +1.5% after fees (won 14 v 13.7 priced); flat at its read"),
     "T5": dict(on="2026-11-16", reason="13 won, 10 lost on 23, −0.3% after fees (−5.7% on the first 22)",
                line="Retired Nov 16 by Olu at 22 settled, −5.7% after fees; its 23rd then settled a win: 13 won, 10 lost, −0.3%."),
+}
+# 2026-12-04 (Olu, the Soccer review): the two T1 siblings, no new entry from the dated day on (their rows stay and settle).
+SIBLING_RETIRED = {
+    "T1H": dict(on="2026-12-04", reason="8 won, 6 lost on 14, −4.2% after fees"),
+    "T1M": dict(on="2026-12-04", reason="5 won, 9 lost on 14, −36.1% after fees"),
 }
 
 
 def retired(rule, now):
     """True once `rule` is retired as of `now` (its dated day, Eastern, or later)."""
-    r = RETIRED.get(rule)
+    r = RETIRED.get(rule) or SIBLING_RETIRED.get(rule)
     return bool(r) and now.astimezone(SR.ET).date().isoformat() >= r["on"]
 
 
@@ -335,8 +343,8 @@ def run(state, fixtures, now=None, fetch=D.get):
             if ev:
                 stats["matched"] += 1
                 picks = picks_for(f, labs, ev, now)
-            sib = [("T1H", lambda: t1h_pick(f, labs, ev, now))]
-            if t1_sides(f["league"], labs):
+            sib = [] if retired("T1H", now) else [("T1H", lambda: t1h_pick(f, labs, ev, now))]
+            if t1_sides(f["league"], labs) and not retired("T1M", now):
                 total = SR.SERIES.get(f["league"])
                 if total and total not in cache:
                     cache[total] = SR.series_events(total, fetch)

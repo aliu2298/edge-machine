@@ -163,6 +163,11 @@ UTR_SHORTLIST_RETIRED_WHY = ("Retired 2026-11-02 by Olu: at the price — 20 won
 RETIRED_TAIL_2026_12_03 = (" No new entries from 2026-12-03; its rows stay on file and its open bets "
                            "still settle.")
 TEAM2_RANKED_CLUBS_RETIRED_WHY = ("Retired 2026-12-03: negative after more than 30 settled: 22\u201322, \u22127.8% after fees on 44." + RETIRED_TAIL_2026_12_03)
+RETIRED_TAIL_2026_12_04 = (" No new entries from 2026-12-04; its rows stay on file and its open bets "
+                           "still settle.")
+TEAM2_RANKED_FADE_INTL_RETIRED_WHY = ("Retired 2026-12-04: negative after more than 10 settled: 6\u20136, \u221217.9% after fees on 12." + RETIRED_TAIL_2026_12_04)
+LIGA_BTTS_EVEN_RETIRED_WHY = ("Retired 2026-12-04: negative after more than 10 settled: 5\u20137, \u221222.4% after fees on 12." + RETIRED_TAIL_2026_12_04)
+CORNERS_FAV_NO_RETIRED_WHY = ("Retired 2026-12-04: negative after more than 10 settled: 5\u20138, \u221243.0% after fees on 13 (the maker entry, its headline)." + RETIRED_TAIL_2026_12_04)
 FTTS_NO_70_80_RETIRED_WHY = ("Retired 2026-12-03: negative after more than 30 settled: 31\u201311, \u22122.0% after fees on 42." + RETIRED_TAIL_2026_12_03)
 ESPN_FPI_NFL_RETIRED_WHY = ("Retired 2026-11-02 by Olu: no edge at 35 settled — 14 won v 17.8 priced, −26.4% after fees."
                             + RETIRED_TAIL_2026_11_02)
@@ -381,7 +386,8 @@ SOURCES = {
              "Nothing about the selection is retuned: only the side changes."),
     "team2_ranked_fade": dict(
         label="Favourite to score 2+, ranked, faded · Internationals (back under 2)", kind="Rule", connected=True,
-        site="edge-machine", sports=["soccer_team2_intl"], baseline="population",
+        site="edge-machine", sports=[], baseline="population",
+        retired_sports={"soccer_team2_intl": TEAM2_RANKED_FADE_INTL_RETIRED_WHY},
         note="REGISTERED 2026-10-11 by Olu, before it logged anything. The other side of "
              "team2_ranked on Internationals: the same day's top 2 favourites by margin (5pp+, "
              "low blocks skipped), backing NO on 'favourite scores 2+' at the Kalshi No ask. "
@@ -398,8 +404,9 @@ SOURCES = {
              "backing Yes on every match would have made over the same period."),
     "btts_form_l10": dict(
         label="BTTS form rule (both teams 7+ of last 10)", kind="Rule", connected=True,
-        site="edge-machine", sports=["soccer_btts_cup", "soccer_btts_intl"], baseline="population",
+        site="edge-machine", sports=["soccer_btts_intl"], baseline="population",
         retired_sports={
+            "soccer_btts_cup": "Retired 2026-12-04 by Olu: dead. No bet since it was registered on 2026-09-16, so there is no record to read." + RETIRED_TAIL_2026_12_04,
             "soccer_btts": "Retired 2026-10-11 by Olu and FADED: 11 won, 10 lost on 21 settled, "
                            "-20.7% after fees, while the other side of the same bets made +19.7% "
                            "after fees per contract (+20.4% at $100 a bet). The Clubs scope now "
@@ -1111,7 +1118,8 @@ SOURCES = {
              "mismatches specifically, not Turkish football in general."),
     "liga_btts_even": dict(
         label="La Liga BTTS in balanced matches (favourite 1.60-2.00)", kind="Rule",
-        connected=True, site="edge-machine", sports=["soccer_btts"], baseline="population",
+        connected=True, site="edge-machine", sports=[], baseline="population",
+        retired_sports={"soccer_btts": LIGA_BTTS_EVEN_RETIRED_WHY},
         note="Pre-registered 2026-09-26, before it logged anything. Back BOTH TEAMS TO SCORE "
              "on a Kalshi La Liga match when that fixture's own three-way board prices the "
              "favourite at a de-vigged 0.470-0.590 — the span of bookmaker decimal 1.60-2.00 "
@@ -1465,7 +1473,8 @@ SOURCES = {
              "already bet is never entered again. Read at 30 settled."),
     "corners_fav_no": dict(
         label="Corners total · favourite-side NO (v2)", kind="Rule",
-        connected=True, site="edge-machine", sports=["soccer_corners"], baseline="population",
+        connected=True, site="edge-machine", sports=[], baseline="population",
+        retired_sports={"soccer_corners": CORNERS_FAV_NO_RETIRED_WHY},
         one_per_corners_fixture=True, day_cap=5,
         note="REGISTERED 2026-11-06 by Olu, before it logged anything; corners_total_under stays unchanged as the "
              "control. MATCH-TOTAL corner rungs ('N+ corners') in every league the corners feed reads, the Champions "
@@ -1478,6 +1487,32 @@ SOURCES = {
              "a match any corners lane has already bet is never entered again: it is read after corners_total_under "
              "and corners_ucl_fade, so they keep their matches. Review at 10 settled, decide at 30; a match is one "
              "outcome."),
+    "corners_fav_fade": dict(
+        label="Fade · corners total · favourite side", kind="Rule",
+        connected=True, site="edge-machine", sports=["soccer_corners"], baseline="population",
+        one_per_corners_fixture=True, day_cap=5,
+        note="REGISTERED 2026-12-04 by Olu, before it logged anything, on a fresh record. The other side of the retired "
+             "corners_fav_no (favourite-side No, v2): the SAME selection, nothing retuned. A match whose own Kalshi 1X2 "
+             "board has a de-vigged favourite of 0.55 or more, within 4 hours of kickoff; the rung is the one that rule "
+             "would have picked (the LOWEST match-total rung whose No ask is 0.60 or more, No book 5c or tighter, No "
+             "ask 0.95 or less, never a No under 0.30). The bet is the YES on that rung at the real Yes ask, taker "
+             "fee, held to Kalshi's own settlement. One entry a match, five a day, read where the retired rule was "
+             "read (after corners_total_under and corners_ucl_fade, which keep their matches). LOOK-BACK, disclosed: "
+             "the No side went 5-8 on 13 (-43.0% after fees), and two retired corners lanes also lost on the "
+             "under/No side (Corners total under 11-19, Corners team fade 6-13). That is the reason for looking and "
+             "counts toward nothing here; in-sample bets never count. The control is corners_fav_fade_all: the same "
+             "rung rule and the same Yes ask with no favourite filter, every match. Read at 10 settled, decide at 30; "
+             "a match is one outcome."),
+    "corners_fav_fade_all": dict(
+        label="Control · corners total · Yes on the same rung, every match (no favourite filter)", kind="Rule",
+        connected=True, site="edge-machine", sports=["soccer_corners"], baseline="population",
+        one_per_corners_fixture_own=True,
+        note="REGISTERED 2026-12-04 by Olu with corners_fav_fade, as its control and nothing else. The same rung rule "
+             "(the LOWEST match-total rung whose No ask is 0.60 or more, No book 5c or tighter, No ask 0.95 or less), "
+             "the same Yes ask, taker fee, held to settlement, within 4 hours of kickoff, but on EVERY match with "
+             "such a rung: no favourite filter, no board needed, no daily cap. One entry a match for itself (it does "
+             "not yield to or take from any other corners lane). It answers one question: is the favourite filter "
+             "worth anything, or is the Yes on this rung just the Yes on this rung."),
     "corners_team_fade": dict(
         label="Corners team fade (Yes on the team rung the under model picks)", kind="Rule",
         connected=True, site="edge-machine", sports=[], baseline="population",
@@ -8345,7 +8380,21 @@ def cfn_rung(rows):
 
 
 def fetch_corners_fav_no(sport, universe=None, now=None):
-    """NO on one match-total rung of a match whose own 1X2 board has a 0.55+ favourite (see SOURCES)."""
+    """NO on one match-total rung of a match whose own 1X2 board has a 0.55+ favourite (see SOURCES). Retired 2026-12-04."""
+    return _corners_fav_rung(sport, universe, now, "corners_fav_no", "b", need_fav=True)
+
+
+def fetch_corners_fav_fade(sport, universe=None, now=None):
+    """YES at the real Yes ask on the rung corners_fav_no would have picked (2026-12-04, Olu): the same selection, the other side."""
+    return _corners_fav_rung(sport, universe, now, "corners_fav_fade", "a", need_fav=True)
+
+
+def fetch_corners_fav_fade_all(sport, universe=None, now=None):
+    """The fade's control: the same rung rule and the Yes ask, every match, no favourite filter."""
+    return _corners_fav_rung(sport, universe, now, "corners_fav_fade_all", "a", need_fav=False)
+
+
+def _corners_fav_rung(sport, universe, now, lane, pick, need_fav):
     now = now or datetime.now(timezone.utc)
     by_match = {}
     for r, ko in _rule_rows(sport, universe):
@@ -8357,22 +8406,25 @@ def fetch_corners_fav_no(sport, universe=None, now=None):
     out = []
     for key, rows in sorted(by_match.items()):
         r0 = rows[0]
-        skip = lambda why: note_skip("corners_fav_no", key, label=f'{r0.get("espn_home")} v {r0.get("espn_away")}',  # noqa: E731
+        skip = lambda why: note_skip(lane, key, label=f'{r0.get("espn_home")} v {r0.get("espn_away")}',  # noqa: E731
                                      league=r0.get("league"), start=r0.get("start"), reason=why, at=now.isoformat())
-        board = kalshi_1x2(universe, r0)
-        if board is None:
-            skip("no Kalshi 1X2 board for the match")
-            continue
-        fav = max(board[0], board[2])
-        if fav < CFN_FAV_MIN - 1e-9:
-            skip(f"no clear favourite: {fav:.2f} de-vigged, under {CFN_FAV_MIN:.2f}")
-            continue
+        fav = None
+        if need_fav:
+            board = kalshi_1x2(universe, r0)
+            if board is None:
+                skip("no Kalshi 1X2 board for the match")
+                continue
+            fav = max(board[0], board[2])
+            if fav < CFN_FAV_MIN - 1e-9:
+                skip(f"no clear favourite: {fav:.2f} de-vigged, under {CFN_FAV_MIN:.2f}")
+                continue
         r, why = cfn_rung(rows)
         if r is None:
             skip(why)
             continue
-        out.append(dict(market_id=r["market_id"], pick="b",
-                        detail=f"favourite {fav:.2f} · {r['corner_n']}+ corners · No ask {float(r['price_b']):.2f}"))
+        side = "No" if pick == "b" else "Yes"
+        out.append(dict(market_id=r["market_id"], pick=pick,
+                        detail=(f"favourite {fav:.2f} · " if fav is not None else "") + f"{r['corner_n']}+ corners · {side} ask {float(r['price_' + pick]):.2f}"))
     return out
 
 
@@ -11558,6 +11610,8 @@ CHALLENGERS = {
     "corners_ucl_fade": fetch_corners_ucl_fade,
     # 2026-11-06: read after the two match-total lanes, so a match they take stays theirs (one_per_corners_fixture).
     "corners_fav_no": fetch_corners_fav_no,
+    "corners_fav_fade": fetch_corners_fav_fade,
+    "corners_fav_fade_all": fetch_corners_fav_fade_all,
     "corners_team_fade": fetch_corners_team_fade,
     "tennis_fav_band": fetch_tennis_fav_band,
     "tennis_utr_shortlist_v1": lambda sport: [],  # publish() ranks fresh books against the persistent daily quota

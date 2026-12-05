@@ -174,9 +174,10 @@ print("\nthe Soccer page: one row each, right under T1")
 html = SBLD.build()
 rules = html[html.find('<section id="rules"'):html.find('<section id="events"')]
 order = [x for x in re.findall(r'data-source="([^"]+)"', rules)]
-i = order.index("st_t1")
-check("T1-H and T1-M are Production rows now (the Production rules are listed first), T1 stays paper", (order.index("st_t1h") < i, order.index("st_t1m") < i), (True, True))
-check("one row each", (order.count("st_t1h"), order.count("st_t1m")), (1, 1))
+# 2026-12-04 (Olu): T1, T1-H and T1-M are all Retired now, so none is in the Rules list and each is one row in the Retired fold.
+_ret = html[html.find('id="retired"'):]
+check("T1, T1-H and T1-M left the Rules list and each is one row in the Retired fold", ([k for k in ("st_t1", "st_t1h", "st_t1m") if k in order],
+      [_ret.count(f'data-source="{k}"') for k in ("st_t1", "st_t1h", "st_t1m")]), ([], [2, 2, 2]))      # the retired row has its summary and its body, both carrying the key
 check("no new section or heading", (html.count('<section id="'), "T1-H</h" in html), (SBLD.build().count('<section id="'), False))
 live, _gone, _q = L.team_rows(st)
 rows = {r["name"]: r for r in live}

@@ -191,15 +191,19 @@ def build(d=None, st=None, now=None, own_lanes=True):
     if own_lanes:          # 2026-11-06: one row from registration, its headline the maker bid (corners_fav_no_build)
         import corners_fav_no_build
         rows = corners_fav_no_build.place(d, rows)
+        rows = corners_fav_no_build.fade_rows(rows)
+    corners_gone = [r for r in rows if r.get("gone") and r["name"] == "corners_fav_no"]      # retired 2026-12-04: its maker row, with the maker record
+    rows = [r for r in rows if r not in corners_gone]
     idle = sport_tab.idle_lanes(KEY, d, skip=tuple(r["name"] for r in rows))
     # Retired by hand (2026-10-24 and before): their own fold, final record and reason.
-    retired = sport_tab.retired_rows(d, st, FAMILY)
+    retired = [r for r in sport_tab.retired_rows(d, st, FAMILY) if not (corners_gone and r["name"] == "corners_fav_no")]
     # own_lanes=False: the tracker's rows alone (a test that hands in its own ledger reads that ledger only).
     own_live, own_gone, d, st = (soccer_lanes.rows_and_inputs(d, st, now) if own_lanes else ([], [], d, st))
     own_live = sorted(own_live, key=lambda r: not r.get("top"))      # Flipped Unders (2026-11-21) sits first of the Sandbox rules
     rows = [_raised(_tradeable(r, d, st)) for r in rows + own_live]
     spans = SI.spans_by_source(d)
-    retired = [SI.display(r, rule_name(r), spans) for r in list(retired) + own_gone]
+    club_gone = SI.club82_split(_club_state(own_lanes))[1] if _club_state(own_lanes) is not None else []        # Club 82 Under 3.5, retired 2026-12-04
+    retired = [SI.display(r, rule_name(r), spans) for r in list(retired) + own_gone + corners_gone + club_gone]
     rows = [SI.display(r, rule_name(r), spans) if (r.get("v") == "retired" or r.get("gone")) else r for r in rows]
     sp = SP.spec(
         family=FAMILY, key=KEY, title=TITLE, description=DESCRIPTION, scope=SCOPE,
