@@ -36,8 +36,7 @@ rows = PO.load_approved()
 check("approved lanes are read", len(rows) >= 3)
 for r in rows:
     check(f"approved row {r['key']} does not name the owner", not O.GUARD_RE.search(json.dumps(r)))
-check("the Momentum row's waiting-on is the agreed text", any(r["key"] == "momentum_k5" and r["waiting_on"] ==
-      "the first table after the Fri Dec 4 close, and a final go-ahead. Earliest live: the Mon Dec 7 open." for r in rows))
+check("Momentum Kalshi 5 left the approved list when it went live (2026-12-04)", not any(r["key"] == "momentum_k5" for r in rows))
 check("the Safe Stakes row's waiting-on is the agreed text", any(r["key"] == "safe_stakes_multis" and r["waiting_on"] ==
       "a first real quote request, and a final go-ahead." for r in rows))
 
