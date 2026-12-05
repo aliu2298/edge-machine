@@ -34,7 +34,7 @@ def fold(rows, spec):
     for r in rows:
         if r["name"] in spec:
             continue
-        mine = [dict(name=c, label=spec[c]["label"], a=ctrl[c]["a"]) for c in spec if c in ctrl and r["name"] in spec[c]["parents"]]
+        mine = [dict(name=c, label=spec[c]["label"], a=ctrl[c]["a"], since=spec[c].get("since")) for c in spec if c in ctrl and r["name"] in spec[c]["parents"]]
         out.append(dict(r, controls=mine) if mine else r)
     return out, [ctrl[c] for c in spec if c in ctrl]
 
@@ -58,12 +58,22 @@ def line_html(row):
     return ('<p class="sm lane-controls">' + mine + "".join(f" · <b>{esc(c['label'])} (control):</b> {esc(record_text(c['a']))}" + (f" ({esc(c['extra'])})" if c.get("extra") else "") for c in ctl) + "</p>")
 
 
+def _cell_text(c):
+    """A control's record for the cell; one that started on a date and has nothing settled yet says when it started ("from Dec 5")."""
+    text = record_text(c["a"]).replace(", ", " \u00b7 ")
+    if text == "\u2014" and c.get("since"):
+        import datetime as _dt
+        d = _dt.date.fromisoformat(str(c["since"])[:10])
+        return f"from {d.strftime('%b')} {d.day}"
+    return text
+
+
 def cell_html(row):
     """The short cell for a 'v control' column: each control's record, the label in its tooltip; '—' with none."""
     ctl = row.get("controls") or []
     if not ctl:
         return None
-    return " / ".join(f'<span title="{esc(c["label"])} (control)">{esc(record_text(c["a"]).replace(", ", " · "))}</span>' for c in ctl)
+    return " / ".join(f'<span title="{esc(c["label"])} (control)">{esc(_cell_text(c))}</span>' for c in ctl)
 
 
 def fold_archive(rows):
