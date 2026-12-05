@@ -606,12 +606,17 @@ def nfl_windows(now, kickoffs=None):
                  every=NFL_EVERY, last_ask=NFL_LAST_ASK) for t in (kickoffs or ())]
 
 
+NBA_VALUE_RETIRED = True             # 2026-12-04: the value lanes and the ladder tracker collect nothing
+
+
 def nba_value_tips(now, path=None):
     """NBA tips in the next 27 hours, from the schedule nba_value.py writes into its own ledger.
 
     The lane's hourly run refreshes the schedule from ESPN, so the VPS reads the committed ledger
     and makes no request of its own. Only main() calls this, so windows() and the tests never read
-    the file."""
+    the file. Retired 2026-12-04 with the ladder tracker (nba-value.yml is manual only): no tip, so no stamp is asked for."""
+    if NBA_VALUE_RETIRED and path is None:
+        return []
     try:
         with open(path or os.path.join(ROOT, "data", "nba_value_ledger.json")) as f:
             starts = json.load(f).get("schedule") or []

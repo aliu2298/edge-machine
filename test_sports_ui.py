@@ -101,21 +101,9 @@ if playwright is not None:
                 })"""), (sport, width)
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), (sport, width, "nav")
                 if sport == "nba":
-                    # The game row's chevron opens the detail row under it.
-                    assert page.locator("tr.nba-detail:not([hidden])").count() == 0
-                    # 2026-11-28: the games sit in the collapsed Observation group; open it (and its Games line) first.
-                    page.evaluate("document.querySelectorAll('#observation > details, #obs-games').forEach(d => { d.open = true; })")
-                    page.locator("#matchups summary").first.click()      # Upcoming is a folded reference (2026-10-28)
-                    page.locator("button.nba-more").first.click()
-                    assert page.locator("tr.nba-detail:not([hidden])").count() == 1
-                    assert page.locator("tr.nba-detail .nba-side").first.is_visible()
-                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), (sport, width, "analysis")
-                    # Results and the team reference are folds inside Games (2026-11-05; the sub-nav links #observation since 2026-11-28).
+                    # 2026-12-04: the Games board is retired; Observation is open and holds only the win margin tracker.
                     assert page.locator("a[href='#observation']").count() == 1
-                    page.locator("#graded summary").click()
-                    page.locator(".nba-results[open]").wait_for(state="attached")
-                    page.locator("#teams summary").click()
-                    page.locator("#teams > details[open]").wait_for(state="attached")
+                    assert page.locator("#games, #matchups, tr.nba-detail").count() == 0
                 if sport == "soccer":
                     assert page.locator("#method > details").get_attribute("open") is None
                 if sport == "tennis":

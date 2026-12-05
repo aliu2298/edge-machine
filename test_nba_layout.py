@@ -37,8 +37,8 @@ ids = re.findall(r'<section id="([^"]+)"', main)
 print("order")
 # 2026-12-04 (Olu: "I don't want anything hidden"): the Rules list, then Retired open directly under it, then the Club 90 summary (it repeats the
 # rows), then Observation (only what has no rule), then the method. The Spotter boards are Rules rows; no Spotter section.
-check("one index (2026-12-04): the rules list, Retired open under it, the Club 90 summary, Observation (tracker, ladder, games), method",
-      ids, ["rules", "retired", "qlines", "observation", "tracker", "ladder", "games", "matchups", "graded", "teams", "method"])
+check("one index (2026-12-04): the rules list, Retired open under it, the Club 90 summary, Observation (the win margin tracker only; the ladder tracker and the Games board retired 2026-12-04), method",
+      ids, ["rules", "retired", "qlines", "observation", "tracker", "method"])
 check("the jump pills: Rules, Retired, Club 90, Observation, Method",
       re.findall(r'href="#([^"]+)"', re.findall(r'<nav class="toc".*?</nav>', page, re.S)[0]), ["rules", "retired", "qlines", "observation", "method"])
 # 2026-11-30 (Olu: simple reads): three tiles with short labels; the live one is the retired win margin history until a lane is live.
@@ -126,14 +126,14 @@ check("stale_tag: none inside the window, one past it",
 
 print("\nresearch, games, retired, method")
 res = main[main.find('<section id="observation"'):main.find('<section id="method"')]
-check("Observation (2026-12-04) is open, only what has no rule, one line each with its headline numbers: the win margin tracker (with the comeback line), the ladder tracker, the games",
+check("Observation (2026-12-04) is open, only what has no rule, with its headline numbers: the win margin tracker and the comeback underdog spread line; "
+      "the ladder tracker and the Games board are retired, named in the Retired block",
       (res.split(">", 2)[1].startswith('<details class="fold nba-observation" open'), "no buying or selling rule" in res, 'id="obs-spotter"' in res, 'id="tracker"' in res,
-       'id="comeback-spread"' in res, 'id="ladder"' in res, 'id="obs-games"' in res, "contracts ·" in res[:res.find("</summary>")]),
-      (True, True, False, True, True, True, True, True))
-gm = main[main.find('<section id="games"'):main.find('<section id="method"')]
-check("Games: Next 24h, Results and the team reference, each folded (Upcoming starts collapsed, 2026-10-28)",
-      ("<summary><b>Next 24h</b>" in gm, '<details class="section-disclosure nba-upcoming">' in gm,
-       '<details class="section-disclosure nba-results">' in gm, '<details class="section-disclosure nba-teams">' in gm), (True, True, True, True))
+       'id="comeback-spread"' in res, 'id="ladder"' in page, 'id="obs-games"' in page, 'id="games"' in page, "contracts ·" in res[:res.find("</summary>")],
+       re.findall(r'<details class="section-disclosure" id="([^"]+)"', res)),
+      (True, True, False, True, True, False, False, False, True, ["obs-tracker"]))
+check("the Retired block names the ladder tracker and the Games board, with the date and that their data is kept",
+      all(x in ret_block for x in ('id="retired-boards"', "Ladder tracker", "<b>Games</b>", "2026-12-04", "data is kept")), True)
 ret = main[main.find('<section id="retired"'):main.find('<section id="method"')]
 ret = ret_block
 check("Retired is open (2026-12-04), right under the Rules, its rule rows in the same columns and one row per earlier lane",

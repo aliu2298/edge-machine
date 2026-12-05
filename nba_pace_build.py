@@ -579,13 +579,6 @@ def _clock(blob, now):
     return datetime.datetime.now(datetime.timezone.utc)
 
 
-def _ladder_section():
-    """The ladder tracker, folded, as reference (nba_value_build.py). Never breaks the board."""
-    try:
-        import nba_value_build
-        return nba_value_build.ladder_section()
-    except Exception as exc:                                    # noqa: BLE001
-        return f'<section id="ladder"><p class="sm mut">Ladder section unavailable ({esc(type(exc).__name__)}).</p></section>'
 
 
 def _retired_items():
@@ -623,6 +616,10 @@ def _retired_items():
     return out             # the retired Spotter spike board is a row of the Retired table (2026-12-04), not a line here
 
 
+RETIRED_BOARDS = ('<p class="sm mut" id="retired-boards">Also retired 2026-12-04, observation only with no record: the <b>Ladder tracker</b> '
+                  '(every Kalshi team-total rung, every game) and the <b>Games</b> board (next 24h, results and the team reference). Both fed '
+                  'lanes retired on 2026-10-28 and the Safe Card; nothing running reads them. Their data is kept.</p>')
+
 MOVED = []          # [retired rows html, their count] from nba_page.rules_section (2026-12-04)
 
 
@@ -639,7 +636,7 @@ def _retired_block():
     return ('<section id="retired" class="sp-section"><details class="section-disclosure nba-retired" open><summary><b>Retired</b>'
             f'<span>{total} lanes · final records kept, not deleted</span></summary>'
             '<p class="sm mut">No new entries from each lane\'s retired date. The rows stay and open bets still settle.</p>'
-            f'{rows_html}{older_html}{_safe_card_section()}</details></section>')
+            f'{rows_html}{older_html}{_safe_card_section()}{RETIRED_BOARDS}</details></section>')
 
 
 def _safe_card_section():
@@ -665,17 +662,8 @@ def _build_page(blob=None, now=None):
     if not isinstance(blob, dict):
         blob = {}
     clock = _clock(blob, now)
-    upcoming, graded, _soon = _classify(blob, clock)
-    window = blob.get("window")
-    window_txt = esc(window) if window is not None else "—"
-    built = _instant(blob.get("built")) if isinstance(blob, dict) else None
-    fresh = ""
-    if built is not None:
-        fresh = f"Pace data as of {fmt.when(built)}"
-        if abs((clock - built).total_seconds()) > 60:
-            fresh += f" · board cut at {fmt.when(clock)}"
-    fresh_html = f'<p class="nba-fresh">{esc(fresh)}</p>' if fresh else ""
-    n_up = len(upcoming)
+    # 2026-12-04 (Olu, NBA review): the Games board (next 24h, results, team reference) and the Ladder tracker are retired from the page;
+    # nba_pace.json is still written (its tip times time the Club 90 reads, lane_windows.own_schedules) and the ladder file is kept.
     # The Econ Daily layout (2026-11-05, Olu): tiles, the stage filter, Rules (one row per lane), an empty Sandbox fold,
     # Research (observation only), Games, Retired, the method. nba_page draws the lanes; this file the board around them.
     try:
@@ -695,32 +683,11 @@ def _build_page(blob=None, now=None):
 {rules_html}
 {_retired_block()}
 {_club90_summary()}
-<section id="observation" class="sp-section"><details class="fold nba-observation" open><summary><h3>Observation</h3><span class="sm mut">· no buying or selling rule, no record · win margin tracker {_tracker_line()} · ladder tracker, every rung · games {n_up} next 24h, {len(graded)} graded</span></summary>
+<section id="observation" class="sp-section"><details class="fold nba-observation" open><summary><h3>Observation</h3><span class="sm mut">· no buying or selling rule, no record · win margin tracker {_tracker_line()} · and the comeback underdog spread line</span></summary>
 <details class="section-disclosure" id="obs-tracker"><summary><b>Win margin tracker</b><span>{_tracker_line()} · and the comeback underdog spread line</span></summary>{_tracker_html()}</details>
-<details class="section-disclosure" id="obs-ladder"><summary><b>Ladder tracker</b><span>reference · every rung, every game</span></summary>{_ladder_section()}</details>
-<details class="section-disclosure" id="obs-games"><summary><b>Games</b><span>{n_up} next 24h · {len(graded)} graded · results and the team reference</span></summary>
-<section id="games" class="sp-section">
-{fresh_html}
-<section id="matchups">
-<details class="section-disclosure nba-upcoming"><summary><b>Next 24h</b><span>{n_up} game{"s" if n_up != 1 else ""} · expected combined points · the mark is the board's highest in that column</span></summary>
-{upcoming_table(blob, upcoming)}
-<p class="nba-accuracy" id="accuracy">{esc(accuracy_line(graded))}</p>
-</details>
-</section>
-<section id="graded">
-<details class="section-disclosure nba-results"><summary><b>Results</b><span>last 24 hours · {len(graded)} graded · expected / actual, and the file's own error</span></summary>
-{results_table(graded)}
-</details>
-</section>
-<section id="teams">
-<details class="section-disclosure nba-teams"><summary><b>Team reference</b><span>last-{window_txt} scoring and allowing rates, labelled against the league means</span></summary>
-{team_table(blob)}</details>
-</section>
-</section></details>
 </details></section>
-<section id="method" class="sp-method"><details><summary><b>Method</b><small>how these lanes are read · the board</small></summary><div>
+<section id="method" class="sp-method"><details><summary><b>Method</b><small>how these lanes are read</small></summary><div>
 {_how_read()}
-<p class="sm mut">The board: 1Q, 1H and FT are expected combined points for both teams, from each team's last-{window_txt} scoring and allowing rates. A finished game is graded against its actual combined total, and the error shown is actual minus expected as stored in the pace file. These are research expectations, not betting lines or recommendations.</p>
 </div></details></section>
 <footer>Read-only static export · rebuilt by GitHub Actions · research, not betting advice.</footer>
 
@@ -803,18 +770,6 @@ def _tracker_html():
         return f'<p class="sm mut" id="tracker">Win margin tracker unavailable ({esc(type(exc).__name__)}).</p>'
 
 
-def _research_section():
-    """Observation only, no record (2026-11-05): the win margin tracker (with the comeback underdog spread line) and the
-    ladder tracker, in one collapsed block. Never breaks the board."""
-    try:
-        import nba_winmargin_build
-        tracker = nba_winmargin_build.section()
-    except Exception as exc:                                    # noqa: BLE001
-        tracker = f'<p class="sm mut" id="tracker">Win margin tracker unavailable ({esc(type(exc).__name__)}).</p>'
-    return ('<section id="research" class="sp-section"><details class="fold nba-research"><summary><h3>Research</h3>'
-            '<span class="sm mut">· observation only · no buying or selling rule, no record · the win margin tracker, '
-            'the comeback underdog spread line and the ladder tracker</span></summary>'
-            f'{tracker}{_ladder_section()}</details></section>')
 
 
 def main():
