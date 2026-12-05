@@ -58209,15 +58209,273 @@
    "night": "2026-12-02",
    "tip": 1796268600,
    "version": "nofade-v2"
+  },
+  {
+   "buckets": [
+    {
+     "P": 0.87,
+     "ask": {
+      "how": "print",
+      "last": 0.84,
+      "printed": 1823.17,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "bucket": "1-5",
+     "fills": {
+      "d65": null,
+      "d75": null,
+      "d85": {
+       "cost": 0.74337,
+       "fill_at": 1796435940,
+       "fill_print": 0.73,
+       "limit": 0.74,
+       "printed": 765.4,
+       "profit": 0.12465,
+       "profit_touch": 0.12465,
+       "reason": "sold",
+       "sold_at": 1796437077,
+       "sold_touch_at": 1796437077,
+       "won": true
+      }
+     },
+     "id": "KXNBAWINMARGIN-26DEC04PHIATL-PHI1TO5",
+     "no_wins": true,
+     "spread": 0.03,
+     "team": "PHI"
+    },
+    {
+     "P": 0.89,
+     "ask": {
+      "how": "print",
+      "last": 0.88,
+      "printed": 305.94,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "bucket": "6-10",
+     "fills": {
+      "d65": {
+       "cost": 0.58426,
+       "fill_at": 1796437662,
+       "fill_print": 0.5,
+       "limit": 0.58,
+       "printed": 1929.3,
+       "profit": -0.58426,
+       "profit_touch": -0.58426,
+       "reason": "settled",
+       "sold_at": null,
+       "sold_touch_at": null,
+       "won": false
+      },
+      "d75": {
+       "cost": 0.67387,
+       "fill_at": 1796436681,
+       "fill_print": 0.65,
+       "limit": 0.67,
+       "printed": 2277.15,
+       "profit": -0.67387,
+       "profit_touch": -0.67387,
+       "reason": "settled",
+       "sold_at": null,
+       "sold_touch_at": null,
+       "won": false
+      },
+      "d85": {
+       "cost": 0.76319,
+       "fill_at": 1796436681,
+       "fill_print": 0.65,
+       "limit": 0.76,
+       "printed": 2809.2,
+       "profit": -0.76319,
+       "profit_touch": -0.76319,
+       "reason": "settled",
+       "sold_at": null,
+       "sold_touch_at": null,
+       "won": false
+      }
+     },
+     "id": "KXNBAWINMARGIN-26DEC04PHIATL-ATL6TO10",
+     "no_wins": false,
+     "spread": 0.03,
+     "team": "ATL"
+    },
+    {
+     "P": 0.87,
+     "ask": {
+      "last": null,
+      "printed": 0,
+      "reason": "0 contracts traded at or through the ask within 60 minutes (under 10)",
+      "source": "replayed",
+      "status": "unverified"
+     },
+     "bucket": "11-20",
+     "fills": {
+      "d65": null,
+      "d75": null,
+      "d85": null
+     },
+     "id": "KXNBAWINMARGIN-26DEC04PHIATL-ATL11TO20",
+     "no_wins": true,
+     "spread": 0.01,
+     "team": "ATL"
+    },
+    {
+     "P": 0.94,
+     "ask": {
+      "how": "print",
+      "last": 0.93,
+      "printed": 55.44,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "bucket": "21+",
+     "fills": {
+      "d65": null,
+      "d75": null,
+      "d85": null
+     },
+     "id": "KXNBAWINMARGIN-26DEC04PHIATL-PHI21PLUS",
+     "no_wins": true,
+     "spread": 0.02,
+     "team": "PHI"
+    },
+    {
+     "P": 0.85,
+     "ask": {
+      "how": "print",
+      "last": 0.83,
+      "printed": 1364.59,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "bucket": "11-20",
+     "fills": {
+      "d65": null,
+      "d75": null,
+      "d85": {
+       "cost": 0.72353,
+       "fill_at": 1796433013,
+       "fill_print": 0.71,
+       "limit": 0.72,
+       "printed": 310.6,
+       "profit": 0.12424,
+       "profit_touch": 0.12424,
+       "reason": "sold",
+       "sold_at": 1796435841,
+       "sold_touch_at": 1796435841,
+       "won": true
+      }
+     },
+     "id": "KXNBAWINMARGIN-26DEC04PHIATL-PHI11TO20",
+     "no_wins": true,
+     "spread": 0.02,
+     "team": "PHI"
+    },
+    {
+     "P": 0.87,
+     "ask": {
+      "how": "print",
+      "last": 0.85,
+      "printed": 1065.23,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "bucket": "6-10",
+     "fills": {
+      "d65": null,
+      "d75": null,
+      "d85": {
+       "cost": 0.74337,
+       "fill_at": 1796435426,
+       "fill_print": 0.73,
+       "limit": 0.74,
+       "printed": 874.37,
+       "profit": 0.12465,
+       "profit_touch": 0.12465,
+       "reason": "sold",
+       "sold_at": 1796436657,
+       "sold_touch_at": 1796436657,
+       "won": true
+      }
+     },
+     "id": "KXNBAWINMARGIN-26DEC04PHIATL-PHI6TO10",
+     "no_wins": true,
+     "spread": 0.02,
+     "team": "PHI"
+    },
+    {
+     "P": 0.87,
+     "ask": {
+      "how": "print",
+      "last": 0.85,
+      "printed": 1785.71,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "bucket": "1-5",
+     "fills": {
+      "d65": {
+       "cost": 0.57429,
+       "fill_at": 1796437616,
+       "fill_print": 0.56,
+       "limit": 0.57,
+       "printed": 109.34,
+       "profit": 0.29373,
+       "profit_touch": 0.29373,
+       "reason": "sold",
+       "sold_at": 1796438194,
+       "sold_touch_at": 1796437846,
+       "won": true
+      },
+      "d75": {
+       "cost": 0.65398,
+       "fill_at": 1796437397,
+       "fill_print": 0.62,
+       "limit": 0.65,
+       "printed": 1417.23,
+       "profit": 0.21404,
+       "profit_touch": 0.21404,
+       "reason": "sold",
+       "sold_at": 1796438194,
+       "sold_touch_at": 1796437846,
+       "won": true
+      },
+      "d85": {
+       "cost": 0.74337,
+       "fill_at": 1796436578,
+       "fill_print": 0.71,
+       "limit": 0.74,
+       "printed": 5339.73,
+       "profit": 0.12465,
+       "profit_touch": 0.12465,
+       "reason": "sold",
+       "sold_at": 1796438194,
+       "sold_touch_at": 1796437846,
+       "won": true
+      }
+     },
+     "id": "KXNBAWINMARGIN-26DEC04PHIATL-ATL1TO5",
+     "no_wins": true,
+     "spread": 0.01,
+     "team": "ATL"
+    }
+   ],
+   "event": "KXNBAWINMARGIN-26DEC04PHIATL",
+   "insample": false,
+   "logged": "2026-12-05T03:53:22.807912+00:00",
+   "night": "2026-12-04",
+   "tip": 1796428800,
+   "version": "nofade-v2"
   }
  ],
  "error": null,
  "lane": "nba_wm_nofade",
- "last_run": "2026-12-04T22:46:17.899978+00:00",
+ "last_run": "2026-12-05T03:53:22.807912+00:00",
  "observations": {
-  "at": "2026-12-04T22:46:17.899978+00:00",
+  "at": "2026-12-05T03:53:22.807912+00:00",
   "errors": [],
-  "new": 0,
+  "new": 1,
   "waiting": 0
  },
  "seen": {
@@ -58243,6 +58501,7 @@
   "KXNBAWINMARGIN-26DEC03CLECHI": "2026-12-04T06:23:59.345497+00:00",
   "KXNBAWINMARGIN-26DEC03UTAPOR": "2026-12-04T06:23:59.345497+00:00",
   "KXNBAWINMARGIN-26DEC03WASMIA": "2026-12-04T06:23:59.345497+00:00",
+  "KXNBAWINMARGIN-26DEC04PHIATL": "2026-12-05T03:53:22.807912+00:00",
   "KXNBAWINMARGIN-26NOV01BKNIND": "2026-11-02T06:51:09.428079+00:00",
   "KXNBAWINMARGIN-26NOV01BOSORL": "2026-11-01T23:58:23.845437+00:00",
   "KXNBAWINMARGIN-26NOV01LACGSW": "2026-11-02T06:51:09.428079+00:00",
