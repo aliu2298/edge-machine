@@ -173,7 +173,7 @@ def _f(lg="Premier League"):
 NOW9 = dt.datetime(2026, 12, 6, 12, 0, tzinfo=UTC)
 check("B5F applies to an O+D− v O+D− Premier League match, B5X to every one; neither before the registration day",
       (SRL9.fade_rules(_f(), ("O+D-", "O+D-"), NOW9), SRL9.fade_rules(_f(), ("O-D-", "O+D+"), NOW9), SRL9.fade_rules(_f(), (None, None), NOW9),
-       SRL9.fade_rules(_f("La Liga"), ("O+D-", "O+D-"), NOW9), SRL9.fade_rules(_f(), ("O+D-", "O+D-"), dt.datetime(2026, 12, 3, 12, tzinfo=UTC))),
+       [k for k in SRL9.fade_rules(_f("La Liga"), ("O+D-", "O+D-"), NOW9) if not k.startswith("X-")], SRL9.fade_rules(_f(), ("O+D-", "O+D-"), dt.datetime(2026, 12, 3, 12, tzinfo=UTC))),
       (["B5F", "B5X"], ["B5X"], ["B5X"], [], []))
 _ev = dict(event_ticker="KXEPLTOTAL-26DEC06HAA", markets=[dict(ticker="KXEPLTOTAL-26DEC06HAA-3", status="active", title="Will over 2.5 goals be scored?", yes_bid_dollars="0.55", yes_ask_dollars="0.58")])
 got = SRL9.fade_picks(_f(), ("O+D-", "O+D-"), _ev, NOW9, ["B5F", "B5X"])

@@ -193,13 +193,36 @@ FADES = {
 }
 FADE_REGISTERED = "2026-12-04"
 
+# 2026-12-05 (Olu, the Soccer review): a control inside every running label rule that showed "\u2014" under "v control". One per league, line and side: the same market and side
+# on EVERY match of that league in the same entry window and the same read, no label test and no price band. It lives in the ledger beside the rules (state["rules"][key]),
+# is not a rule (never in the Rules list, Production or the rule counts), and starts on XCTRL_FROM: no stored quote exists for the matches a rule did not fire on, so there is
+# no rebuild, and the page says "control from <date>". Costs no new data pull: it reads the same Kalshi events the rules read.
+XCTRL_FROM = "2026-12-05"
+XCTRL = {}
+
+
+def _xkey(r):
+    return "X-" + "".join(c for c in r["league"] if c.isalnum()) + f"-{r['line']:g}-{r['side']}"
+
+
+for _k, _r_ in list(RULES.items()):
+    if _k in RETIRED or _r_["market"] != "total" or _r_["league"] == ALL:
+        continue
+    _x = XCTRL.setdefault(_xkey(_r_), dict(league=_r_["league"], test=None, gate=None, line=_r_["line"], market="total", side=_r_["side"], since=XCTRL_FROM, parents=[],
+                                           name=f"{'Over' if _r_['side'] == 'yes' else 'Under'} {_r_['line']:g} {_r_['side'].upper()}, every {_r_['league']} match"))
+    _x["parents"].append(_k)
+# The Premier League NO on over 2.5 is B5X (above), already every match: A6 judges against it, so no second control for it.
+FADES["B5X"]["parents"] = ["A6"]
+XCTRL.pop("X-PremierLeague-2.5-no", None)
+FADES.update(XCTRL)
+
 
 def fade_rules(f, labs, now):
     """The fade keys that apply to this fixture: B5F when the label test holds, B5X on every Premier League match."""
-    if now.astimezone(ET).date().isoformat() < FADE_REGISTERED:
-        return []
     out = []
     for k, r in FADES.items():
+        if now.astimezone(ET).date().isoformat() < r.get("since", FADE_REGISTERED):
+            continue
         if f.get("league") != r["league"]:
             continue
         if r["test"] is None or (labs and all(labs) and matches(r["test"], *labs)):
@@ -220,12 +243,13 @@ def fade_picks(f, labs, ev, now, keys):
             g = RULES[r["gate"]]
             if not g["lo"] - 1e-9 <= a <= g["hi"] + 1e-9:
                 continue
-        px = round(1 - b, 4)
+        side = r.get("side", "no")
+        px = a if side == "yes" else round(1 - b, 4)
         out.append(dict(id=f"{k}:{ev['event_ticker']}", rule=k, group="B", league=f["league"], event=ev["event_ticker"], match=f"{f['home']} v {f['away']}",
-                        start=f["kickoff"], ticker=m["ticker"], line=r["line"], side="no", price=px, bid=b, ask=a,
+                        start=f["kickoff"], ticker=m["ticker"], line=r["line"], side=side, price=px, bid=b, ask=a,
                         title=m.get("title") or m.get("yes_sub_title"), logged=now.isoformat(), status="open",
                         labels=dict(home=(labs or (None, None))[0], away=(labs or (None, None))[1]),
-                        why=f"{f['home']} v {f['away']} \u00b7 Under {r['line']} NO {px:.2f}"))
+                        why=f"{f['home']} v {f['away']} \u00b7 {'Over' if side == 'yes' else 'Under'} {r['line']} {side.upper()} {px:.2f}"))
     return out
 
 
@@ -518,7 +542,7 @@ def run(state, fixtures, now=None, fetch=D.get):
             continue
         stats["candidates"] += 1
         found = False
-        for market in sorted({RULES[k]["market"] for k in live} | ({"total"} if fades else set())):
+        for market in sorted({RULES[k]["market"] for k in live} | {FADES[k].get("market", "total") for k in fades}):
             series = MARKETS[market][f["league"]]
             try:
                 if series not in cache:
@@ -527,7 +551,7 @@ def run(state, fixtures, now=None, fetch=D.get):
                 if not ev:
                     continue
                 found = True
-                for p in (picks_for(f, labs, ev, now, market) if all(labs) else []) + (fade_picks(f, labs, ev, now, fades) if market == "total" else []):
+                for p in (picks_for(f, labs, ev, now, market) if all(labs) else []) + fade_picks(f, labs, ev, now, [k for k in fades if FADES[k].get("market", "total") == market]):
                     if p["id"] in seen:
                         continue
                     state["rules"][p["rule"]]["picks"].append(p)

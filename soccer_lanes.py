@@ -270,7 +270,26 @@ def label_rows(state=None):
             text = "both teams to score" if btts else f"over {line:g} goals"
             quotes += [q for q in (pick_quote(src, sport, p, text, "Both Teams To Score" if btts else None)
                                    for p in picks) if q]
+    live += xctrl_rows(state)                                   # 2026-12-05: the every-match controls, folded inside the rules by the Rules list
     return live, gone_rows, quotes
+
+
+def xctrl_rows(state):
+    """The every-match controls of the running label rules (soccer_rules.XCTRL, from 2026-12-05) as rows the Rules list folds inside the rules they judge."""
+    import soccer_rules as SR
+    out = []
+    for key, x in SR.XCTRL.items():
+        picks = (state.get("rules", {}).get(key) or {}).get("picks") or []
+        params = [("Bet", f"{'Over' if x['side'] == 'yes' else 'Under'} {x['line']:g} goals {x['side'].upper()} at the real ask, taker fee 7% \u00d7 p \u00d7 (1 \u2212 p), held to Kalshi's own settlement; one entry a match"),
+                  ("Matches", f"Every {x['league']} match with a total market in the entry window, labelled or not; no label test, no price band"),
+                  ("Window", f"{SR.WINDOW_MIN[0]} to {SR.WINDOW_MIN[1]} minutes before kickoff, spread 5c or less, the same read the label rules use"),
+                  ("Record", f"Control from {x['since']}: no quote was stored for the matches a rule did not fire on, so there is no rebuilt record. Never a lane of its own")]
+        cols = [KICK, MATCH, ("Side", lambda p: str(p.get("side") or "").upper()), PRICE, RESULT]
+        r = row(key, "soccer_o25", x["name"], "Control", pick_record(picks), params_html(params), open_n=sum(p.get("status") == "open" for p in picks),
+                entries=entries_table(picks, cols))
+        r["span_days"] = span_of(p.get("start") for p in picks if p.get("status") in ("won", "lost"))
+        out.append(r)
+    return out
 
 
 # ------------------------------------------------------------------ the Premier League over 2.5 fade (2026-12-04, Olu)

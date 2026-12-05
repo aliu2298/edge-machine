@@ -35,6 +35,22 @@ CONTROLS = {
     "futures_longshot_no_top4": dict(label="Top 4 market", parents=["futures_longshot_no"]),
     "futures_longshot_no_relegation": dict(label="Relegation market", parents=["futures_longshot_no"]),
 }
+
+
+def _xcontrols():
+    """The every-match controls of the running label rules (soccer_rules.XCTRL, from 2026-12-05): each folds inside the rule rows it judges, the cell reading "from Dec 5" until it settles."""
+    import soccer_rules as SR
+    import soccer_rules_production as RP
+    src = lambda k: RP.PAIRS[k][0] if k in RP.PAIRS else f"sr_{k.lower()}"      # noqa: E731
+    out = {}
+    for k, x in SR.XCTRL.items():
+        out[k] = dict(label=f"{x['name']}, same window and read, no label test", parents=[src(p) for p in x["parents"]], since=x["since"])
+    CONTROLS["pl_o25_fade_all"]["parents"] = ["pl_o25_fade", src("A6")]
+    CONTROLS["pl_o25_fade_all"]["since"] = SR.FADE_REGISTERED
+    return out
+
+
+CONTROLS.update(_xcontrols())
 PICK_CAP = 10
 PICK_ROW = re.compile(r"<tr\b.*?</tr>", re.S)
 LI_ROW = re.compile(r'<li class="rule-pick".*?</li>', re.S)
