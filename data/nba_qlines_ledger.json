@@ -9,8 +9,8 @@
  "error": null,
  "games_through": "2026-12-04",
  "last_live_read": "2026-12-05T02:00:30.307002+00:00",
- "last_run": "2026-12-05T05:00:32.770900+00:00",
- "last_settle": "2026-12-05T05:00:32.770900+00:00",
+ "last_run": "2026-12-05T06:00:30.043515+00:00",
+ "last_settle": "2026-12-05T06:00:30.043515+00:00",
  "looks": {
   "401909314": {
    "at": "2026-11-24T23:30:33.063986+00:00",
@@ -11941,6 +11941,9 @@
     }
    ]
   },
+  "qlines_1H_under_cheap": {
+   "picks": []
+  },
   "qlines_1Q_over": {
    "picks": [
     {
@@ -17109,6 +17112,9 @@
     }
    ]
   },
+  "qlines_1Q_under_cheap": {
+   "picks": []
+  },
   "qlines_2H_over": {
    "picks": [
     {
@@ -17857,6 +17863,7 @@
      "bid": 0.72,
      "direction": "over",
      "entered": "2026-12-05T02:00:30.307002+00:00",
+     "fee_in": 0.0124,
      "game": "SA @ DAL",
      "game_id": "401909451",
      "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC04SASDAL-102",
@@ -17865,13 +17872,17 @@
      "night": "2026-12-04",
      "no_ask": 0.28,
      "offset": 1,
+     "payout": 1.0,
      "price": 0.77,
+     "profit": 0.2176,
+     "ret": 0.2781,
      "rule": "qlines_2H_over_blind",
      "rung": 101.5,
      "section": "2H",
+     "settled": "2026-12-05T06:00:30.043515+00:00",
      "side": "yes",
      "start": "2026-12-05T02:30:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "DAL": "16/21",
       "SA": "18/23"
@@ -18852,6 +18863,7 @@
      "bid": 0.28,
      "direction": "under",
      "entered": "2026-12-05T02:00:30.307002+00:00",
+     "fee_in": 0.0142,
      "game": "SA @ DAL",
      "game_id": "401909451",
      "id": "qlines_2H_under_blind:KXNBA2HTOTAL-26DEC04SASDAL-116",
@@ -18860,13 +18872,17 @@
      "night": "2026-12-04",
      "no_ask": 0.72,
      "offset": 0,
+     "payout": 0.0,
      "price": 0.72,
+     "profit": -0.7342,
+     "ret": -1.0,
      "rule": "qlines_2H_under_blind",
      "rung": 115.5,
      "section": "2H",
+     "settled": "2026-12-05T06:00:30.043515+00:00",
      "side": "no",
      "start": "2026-12-05T02:30:00+00:00",
-     "status": "open",
+     "status": "lost",
      "teams": {
       "DAL": "13/21",
       "SA": "17/23"
@@ -23694,6 +23710,9 @@
      "ticker": "KXNBA2QTOTAL-26DEC04SASDAL-63"
     }
    ]
+  },
+  "qlines_2Q_under_cheap": {
+   "picks": []
   },
   "qlines_3Q_over": {
    "picks": [
@@ -32558,6 +32577,7 @@
      "bid": 0.11,
      "direction": "under",
      "entered": "2026-12-05T02:00:30.307002+00:00",
+     "fee_in": 0.0069,
      "game": "SA @ DAL",
      "game_id": "401909451",
      "id": "qlines_4Q_under_blind:KXNBA4QTOTAL-26DEC04SASDAL-63",
@@ -32566,13 +32586,17 @@
      "night": "2026-12-04",
      "no_ask": 0.89,
      "offset": 0,
+     "payout": 0.0,
      "price": 0.89,
+     "profit": -0.8969,
+     "ret": -1.0,
      "rule": "qlines_4Q_under_blind",
      "rung": 62.5,
      "section": "4Q",
+     "settled": "2026-12-05T06:00:30.043515+00:00",
      "side": "no",
      "start": "2026-12-05T02:30:00+00:00",
-     "status": "open",
+     "status": "lost",
      "teams": {
       "DAL": "18/21",
       "SA": "20/23"
@@ -33575,12 +33599,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-02T00:30:37.626464+00:00",
-   "due": 1,
-   "games": 0,
-   "new": 11
-  },
-  {
    "at": "2026-12-02T01:00:32.706639+00:00",
    "due": 1,
    "games": 0,
@@ -33878,6 +33896,12 @@
    "at": "2026-12-05T05:00:32.770900+00:00",
    "due": 0,
    "games": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-05T06:00:30.043515+00:00",
+   "due": 0,
+   "games": 1,
    "new": 0
   }
  ],
