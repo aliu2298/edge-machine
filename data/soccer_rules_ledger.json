@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-05T18:02:13.210431+00:00",
+ "last_run": "2026-12-05T18:16:55.065149+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -7105,14 +7105,109 @@
      "line": 2.5,
      "logged": "2026-12-05T14:47:07.010182+00:00",
      "match": "Lille v AJ Auxerre",
+     "payout": 0.0,
      "price": 0.54,
+     "profit": -100.0,
      "rule": "X-Ligue1-2.5-yes",
+     "settled": "2026-12-05T18:16:55.065149+00:00",
      "side": "yes",
      "start": "2026-12-05T16:15Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXLIGUE1TOTAL-26DEC05LILAUX-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Lille v AJ Auxerre \u00b7 Over 2.5 YES 0.54"
+    },
+    {
+     "ask": 0.62,
+     "bid": 0.61,
+     "event": "KXLIGUE1TOTAL-26DEC05ASMANG",
+     "group": "B",
+     "id": "X-Ligue1-2.5-yes:KXLIGUE1TOTAL-26DEC05ASMANG",
+     "labels": {
+      "away": "O-D+",
+      "home": "O+D-"
+     },
+     "league": "Ligue 1",
+     "line": 2.5,
+     "logged": "2026-12-05T18:16:55.065149+00:00",
+     "match": "AS Monaco v Angers",
+     "price": 0.62,
+     "rule": "X-Ligue1-2.5-yes",
+     "side": "yes",
+     "start": "2026-12-05T19:45Z",
+     "status": "open",
+     "ticker": "KXLIGUE1TOTAL-26DEC05ASMANG-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "AS Monaco v Angers \u00b7 Over 2.5 YES 0.62"
+    },
+    {
+     "ask": 0.65,
+     "bid": 0.64,
+     "event": "KXLIGUE1TOTAL-26DEC05RCLHAC",
+     "group": "B",
+     "id": "X-Ligue1-2.5-yes:KXLIGUE1TOTAL-26DEC05RCLHAC",
+     "labels": {
+      "away": "O-D+",
+      "home": "O-D+"
+     },
+     "league": "Ligue 1",
+     "line": 2.5,
+     "logged": "2026-12-05T18:16:55.065149+00:00",
+     "match": "Lens v Le Havre AC",
+     "price": 0.65,
+     "rule": "X-Ligue1-2.5-yes",
+     "side": "yes",
+     "start": "2026-12-05T19:45Z",
+     "status": "open",
+     "ticker": "KXLIGUE1TOTAL-26DEC05RCLHAC-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Lens v Le Havre AC \u00b7 Over 2.5 YES 0.65"
+    },
+    {
+     "ask": 0.59,
+     "bid": 0.58,
+     "event": "KXLIGUE1TOTAL-26DEC05PARMAN",
+     "group": "B",
+     "id": "X-Ligue1-2.5-yes:KXLIGUE1TOTAL-26DEC05PARMAN",
+     "labels": {
+      "away": "O-D+",
+      "home": "O+D-"
+     },
+     "league": "Ligue 1",
+     "line": 2.5,
+     "logged": "2026-12-05T18:16:55.065149+00:00",
+     "match": "Paris FC v Le Mans",
+     "price": 0.59,
+     "rule": "X-Ligue1-2.5-yes",
+     "side": "yes",
+     "start": "2026-12-05T19:45Z",
+     "status": "open",
+     "ticker": "KXLIGUE1TOTAL-26DEC05PARMAN-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Paris FC v Le Mans \u00b7 Over 2.5 YES 0.59"
+    },
+    {
+     "ask": 0.47,
+     "bid": 0.46,
+     "event": "KXLIGUE1TOTAL-26DEC05RCSFCL",
+     "group": "B",
+     "id": "X-Ligue1-2.5-yes:KXLIGUE1TOTAL-26DEC05RCSFCL",
+     "labels": {
+      "away": "O-D-",
+      "home": "O+D+"
+     },
+     "league": "Ligue 1",
+     "line": 2.5,
+     "logged": "2026-12-05T18:16:55.065149+00:00",
+     "match": "Strasbourg v Lorient",
+     "price": 0.47,
+     "rule": "X-Ligue1-2.5-yes",
+     "side": "yes",
+     "start": "2026-12-05T19:45Z",
+     "status": "open",
+     "ticker": "KXLIGUE1TOTAL-26DEC05RCSFCL-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Strasbourg v Lorient \u00b7 Over 2.5 YES 0.47"
     }
    ]
   },
@@ -7359,6 +7454,29 @@
      "ticker": "KXSERIEATOTAL-26DEC05FROINT-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Frosinone v Internazionale \u00b7 Over 2.5 YES 0.78"
+    },
+    {
+     "ask": 0.67,
+     "bid": 0.66,
+     "event": "KXSERIEATOTAL-26DEC05NAPLEC",
+     "group": "B",
+     "id": "X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC05NAPLEC",
+     "labels": {
+      "away": "O-D+",
+      "home": "O+D+"
+     },
+     "league": "Serie A",
+     "line": 2.5,
+     "logged": "2026-12-05T18:16:55.065149+00:00",
+     "match": "Napoli v Lecce",
+     "price": 0.67,
+     "rule": "X-SerieA-2.5-yes",
+     "side": "yes",
+     "start": "2026-12-05T19:45Z",
+     "status": "open",
+     "ticker": "KXSERIEATOTAL-26DEC05NAPLEC-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Napoli v Lecce \u00b7 Over 2.5 YES 0.67"
     }
    ]
   },
@@ -7370,14 +7488,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-03T19:02:11.654802+00:00",
-   "candidates": 1,
-   "due": 1,
-   "labelled": 1,
-   "matched": 1,
-   "new": 0
-  },
   {
    "at": "2026-12-03T20:02:17.981070+00:00",
    "candidates": 0,
@@ -7777,6 +7887,14 @@
    "labelled": 1,
    "matched": 1,
    "new": 0
+  },
+  {
+   "at": "2026-12-05T18:16:55.065149+00:00",
+   "candidates": 6,
+   "due": 6,
+   "labelled": 6,
+   "matched": 6,
+   "new": 5
   }
  ],
  "version": "soccer-rules-v1"
