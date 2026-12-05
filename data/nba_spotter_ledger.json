@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-05",
  "error": null,
- "last_run": "2026-12-05T17:29:12.069159+00:00",
+ "last_run": "2026-12-05T23:27:41.269339+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -645,6 +645,27 @@
    },
    "spread": 8.5,
    "usable": 159
+  },
+  "401909452": {
+   "at": "2026-12-05T23:27:41.269339+00:00",
+   "batch": 1,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 2,
+    "spotter_hold": 2,
+    "spotter_hold_threes": 1,
+    "spotter_spike": 0
+   },
+   "game": "BOS @ DET",
+   "night": "2026-12-05",
+   "out": 52,
+   "skipped": {
+    "no quote": 8,
+    "outside 5-60c": 89,
+    "wide": 2
+   },
+   "spread": 5.5,
+   "usable": 163
   },
   "401910007": {
    "at": "2026-11-18T23:12:11.631686+00:00",
@@ -3901,6 +3922,51 @@
       "ast"
      ]
     ]
+   }
+  },
+  "2026-12-05": {
+   "spotter_fade": {
+    "n": 0,
+    "players": []
+   },
+   "spotter_fade_reb": {
+    "n": 2,
+    "players": [
+     [
+      "4351852",
+      "reb"
+     ],
+     [
+      "4066354",
+      "reb"
+     ]
+    ]
+   },
+   "spotter_hold": {
+    "n": 2,
+    "players": [
+     [
+      "3157465",
+      "pts"
+     ],
+     [
+      "3157465",
+      "m3"
+     ]
+    ]
+   },
+   "spotter_hold_threes": {
+    "n": 1,
+    "players": [
+     [
+      "3157465",
+      "m3"
+     ]
+    ]
+   },
+   "spotter_spike": {
+    "n": 0,
+    "players": []
    }
   }
  },
@@ -11330,10 +11396,115 @@
    ]
   },
   "spotter_fade_reb": {
-   "picks": []
+   "picks": [
+    {
+     "bid": 0.53,
+     "edge": 0.0592,
+     "entered": "2026-12-05T23:27:41.269339+00:00",
+     "game": "BOS @ DET",
+     "game_id": "401909452",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC05BOSDET-BOSMROBINSON4-6",
+     "lead_min": 62.3,
+     "night": "2026-12-05",
+     "p": 0.5192,
+     "pid": "4351852",
+     "player": "Mitchell Robinson",
+     "price": 0.47,
+     "rule": "spotter_fade_reb",
+     "rung": 6,
+     "side": "no",
+     "start": "2026-12-06T00:30:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "BOS",
+     "ticker": "KXNBAREB-26DEC05BOSDET-BOSMROBINSON4-6",
+     "unit": "rebounds",
+     "why": "came off the bench last game",
+     "yes_ask": 0.54
+    },
+    {
+     "bid": 0.35,
+     "edge": 0.0526,
+     "entered": "2026-12-05T23:27:41.269339+00:00",
+     "game": "BOS @ DET",
+     "game_id": "401909452",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC05BOSDET-BOSPPRITCHARD11-4",
+     "lead_min": 62.3,
+     "night": "2026-12-05",
+     "p": 0.6926,
+     "pid": "4066354",
+     "player": "Payton Pritchard",
+     "price": 0.65,
+     "rule": "spotter_fade_reb",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-06T00:30:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "BOS",
+     "ticker": "KXNBAREB-26DEC05BOSDET-BOSPPRITCHARD11-4",
+     "unit": "rebounds",
+     "why": "came off the bench last game",
+     "yes_ask": 0.36
+    }
+   ]
   },
   "spotter_fade_reb_blind": {
-   "picks": []
+   "picks": [
+    {
+     "bid": 0.54,
+     "entered": "2026-12-05T23:27:41.269339+00:00",
+     "game": "BOS @ DET",
+     "game_id": "401909452",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC05BOSDET-BOSJTATUM0-8",
+     "lead_min": 62.3,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC05BOSDET-BOSMROBINSON4-6",
+     "night": "2026-12-05",
+     "p": null,
+     "pid": "4065648",
+     "player": "Jayson Tatum",
+     "price": 0.46,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 8,
+     "side": "no",
+     "start": "2026-12-06T00:30:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "BOS",
+     "ticker": "KXNBAREB-26DEC05BOSDET-BOSJTATUM0-8",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.55
+    },
+    {
+     "bid": 0.35,
+     "entered": "2026-12-05T23:27:41.269339+00:00",
+     "game": "BOS @ DET",
+     "game_id": "401909452",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC05BOSDET-DETKHUERTERSF-4",
+     "lead_min": 62.3,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC05BOSDET-BOSPPRITCHARD11-4",
+     "night": "2026-12-05",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": null,
+     "pid": "4066372",
+     "player": "Kevin Huerter",
+     "price": 0.65,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-06T00:30:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBAREB-26DEC05BOSDET-DETKHUERTERSF-4",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.36
+    }
+   ]
   },
   "spotter_hold": {
    "picks": [
@@ -15037,6 +15208,58 @@
      "ticker": "KXNBA3PT-26DEC04PHIATL-PHITMAXEY0-3",
      "unit": "threes",
      "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.36,
+     "edge": 0.0645,
+     "entered": "2026-12-05T23:27:41.269339+00:00",
+     "game": "BOS @ DET",
+     "game_id": "401909452",
+     "id": "spotter_hold:KXNBAPTS-26DEC05BOSDET-DETDROBINSON55-15",
+     "lead_min": 62.3,
+     "night": "2026-12-05",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": 0.4345,
+     "pid": "3157465",
+     "player": "Duncan Robinson",
+     "price": 0.37,
+     "rule": "spotter_hold",
+     "rung": 15,
+     "start": "2026-12-06T00:30:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBAPTS-26DEC05BOSDET-DETDROBINSON55-15",
+     "unit": "points",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.32,
+     "edge": 0.0572,
+     "entered": "2026-12-05T23:27:41.269339+00:00",
+     "game": "BOS @ DET",
+     "game_id": "401909452",
+     "id": "spotter_hold:KXNBA3PT-26DEC05BOSDET-DETDROBINSON55-4",
+     "lead_min": 62.3,
+     "night": "2026-12-05",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": 0.3872,
+     "pid": "3157465",
+     "player": "Duncan Robinson",
+     "price": 0.33,
+     "rule": "spotter_hold",
+     "rung": 4,
+     "start": "2026-12-06T00:30:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBA3PT-26DEC05BOSDET-DETDROBINSON55-4",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
     }
    ]
   },
@@ -18644,14 +18867,111 @@
      "ticker": "KXNBAREB-26DEC04PHIATL-ATLLDORT0-4",
      "unit": "rebounds",
      "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.36,
+     "entered": "2026-12-05T23:27:41.269339+00:00",
+     "game": "BOS @ DET",
+     "game_id": "401909452",
+     "id": "spotter_hold_blind:KXNBAAST-26DEC05BOSDET-BOSJTATUM0-8",
+     "lead_min": 62.3,
+     "matches": "spotter_hold:KXNBAPTS-26DEC05BOSDET-DETDROBINSON55-15",
+     "night": "2026-12-05",
+     "p": null,
+     "pid": "4065648",
+     "player": "Jayson Tatum",
+     "price": 0.37,
+     "rule": "spotter_hold_blind",
+     "rung": 8,
+     "start": "2026-12-06T00:30:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "BOS",
+     "ticker": "KXNBAAST-26DEC05BOSDET-BOSJTATUM0-8",
+     "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.33,
+     "entered": "2026-12-05T23:27:41.269339+00:00",
+     "game": "BOS @ DET",
+     "game_id": "401909452",
+     "id": "spotter_hold_blind:KXNBAPTS-26DEC05BOSDET-BOSDWHITE9-15",
+     "lead_min": 62.3,
+     "matches": "spotter_hold:KXNBA3PT-26DEC05BOSDET-DETDROBINSON55-4",
+     "night": "2026-12-05",
+     "p": null,
+     "pid": "3078576",
+     "player": "Derrick White",
+     "price": 0.34,
+     "rule": "spotter_hold_blind",
+     "rung": 15,
+     "start": "2026-12-06T00:30:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "BOS",
+     "ticker": "KXNBAPTS-26DEC05BOSDET-BOSDWHITE9-15",
+     "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price"
     }
    ]
   },
   "spotter_hold_threes": {
-   "picks": []
+   "picks": [
+    {
+     "bid": 0.32,
+     "edge": 0.0572,
+     "entered": "2026-12-05T23:27:41.269339+00:00",
+     "game": "BOS @ DET",
+     "game_id": "401909452",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC05BOSDET-DETDROBINSON55-4",
+     "lead_min": 62.3,
+     "night": "2026-12-05",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": 0.3872,
+     "pid": "3157465",
+     "player": "Duncan Robinson",
+     "price": 0.33,
+     "rule": "spotter_hold_threes",
+     "rung": 4,
+     "start": "2026-12-06T00:30:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBA3PT-26DEC05BOSDET-DETDROBINSON55-4",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    }
+   ]
   },
   "spotter_hold_threes_blind": {
-   "picks": []
+   "picks": [
+    {
+     "bid": 0.32,
+     "entered": "2026-12-05T23:27:41.269339+00:00",
+     "game": "BOS @ DET",
+     "game_id": "401909452",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC05BOSDET-BOSJTATUM0-4",
+     "lead_min": 62.3,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC05BOSDET-DETDROBINSON55-4",
+     "night": "2026-12-05",
+     "p": null,
+     "pid": "4065648",
+     "player": "Jayson Tatum",
+     "price": 0.33,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 4,
+     "start": "2026-12-06T00:30:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "BOS",
+     "ticker": "KXNBA3PT-26DEC05BOSDET-BOSJTATUM0-4",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    }
+   ]
   },
   "spotter_spike": {
    "picks": [
@@ -26912,12 +27232,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-03T04:00:44.245576+00:00",
-   "box": 4,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-03T04:30:35.632619+00:00",
    "box": 1,
    "due": 0,
@@ -27216,6 +27530,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-05T23:27:41.269339+00:00",
+   "box": 0,
+   "due": 1,
+   "new": 10
   }
  ],
  "schedule": [
