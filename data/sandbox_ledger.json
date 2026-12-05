@@ -4,7 +4,7 @@
    "kalshi_venue": 25,
    "polymarket_us": 8,
    "polymarket_us_listed": 8,
-   "polymarket_us_priced": 5
+   "polymarket_us_priced": 4
   },
   "commodities": {
    "cmd_market": {
@@ -33,10 +33,10 @@
    "kalshi_venue": 275
   },
   "economics": {
-   "kalshi_venue": 38
+   "kalshi_venue": 40
   },
   "finance": {
-   "kalshi_venue": 46
+   "kalshi_venue": 30
   },
   "mma": {
    "kalshi_venue": 0,
@@ -61,7 +61,7 @@
     "offered": 4,
     "picked": 1
    },
-   "kalshi_venue": 122,
+   "kalshi_venue": 151,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -108,14 +108,14 @@
   },
   "soccer_ftts": {
    "ftts_lineup_lag": {
-    "offered": 38,
+    "offered": 46,
     "picked": 0
    },
    "ftts_market": {
-    "offered": 38,
-    "picked": 38
+    "offered": 46,
+    "picked": 46
    },
-   "kalshi_venue": 38
+   "kalshi_venue": 46
   },
   "soccer_o05": {
    "kalshi_venue": 0,
@@ -197,7 +197,7 @@
    "kalshi_venue": 105,
    "mls_fade_home": {
     "offered": 5,
-    "picked": 0
+    "picked": 1
    }
   },
   "soccer_p05_cup": {
@@ -310,8 +310,8 @@
   "tennis": {
    "kalshi_venue": 0,
    "polymarket_us": 40,
-   "polymarket_us_listed": 430,
-   "polymarket_us_priced": 163
+   "polymarket_us_listed": 433,
+   "polymarket_us_priced": 161
   },
   "tennis_combo": {
    "combo": 0,
@@ -319,50 +319,50 @@
   },
   "tennis_pmcombo": {
    "combo": 0,
-   "legs": 0
+   "legs": 1
   }
  },
  "feed_status": {},
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-05T22:14:49+00:00",
-   "commodities": "2026-12-05T22:14:49+00:00",
-   "commodities_fav": "2026-12-05T22:14:49+00:00",
-   "cricket": "2026-12-05T22:14:49+00:00",
-   "crypto": "2026-12-05T22:14:49+00:00",
-   "crypto_fav": "2026-12-05T22:14:49+00:00",
-   "economics": "2026-12-05T22:14:49+00:00",
-   "finance": "2026-12-05T22:14:49+00:00",
+   "boxing": "2026-12-05T22:25:32+00:00",
+   "commodities": "2026-12-05T22:25:32+00:00",
+   "commodities_fav": "2026-12-05T22:25:32+00:00",
+   "cricket": "2026-12-05T22:25:32+00:00",
+   "crypto": "2026-12-05T22:25:32+00:00",
+   "crypto_fav": "2026-12-05T22:25:32+00:00",
+   "economics": "2026-12-05T22:25:32+00:00",
+   "finance": "2026-12-05T22:25:32+00:00",
    "mma": "2026-12-05T20:12:54+00:00",
-   "nfl": "2026-12-05T22:14:49+00:00",
-   "nhl_pl": "2026-12-05T22:14:49+00:00",
-   "nhl_rest": "2026-12-05T22:14:49+00:00",
-   "soccer": "2026-12-05T22:14:49+00:00",
-   "soccer_btts": "2026-12-05T22:14:49+00:00",
-   "soccer_btts_cup": "2026-12-05T22:14:49+00:00",
+   "nfl": "2026-12-05T22:25:32+00:00",
+   "nhl_pl": "2026-12-05T22:25:32+00:00",
+   "nhl_rest": "2026-12-05T22:25:32+00:00",
+   "soccer": "2026-12-05T22:25:32+00:00",
+   "soccer_btts": "2026-12-05T22:25:32+00:00",
+   "soccer_btts_cup": "2026-12-05T22:25:32+00:00",
    "soccer_btts_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_corners": "2026-12-05T22:14:49+00:00",
-   "soccer_ftts": "2026-12-05T22:14:49+00:00",
-   "soccer_o15": "2026-12-05T22:14:49+00:00",
-   "soccer_o15_cup": "2026-12-05T22:14:49+00:00",
+   "soccer_corners": "2026-12-05T22:25:32+00:00",
+   "soccer_ftts": "2026-12-05T22:25:32+00:00",
+   "soccer_o15": "2026-12-05T22:25:32+00:00",
+   "soccer_o15_cup": "2026-12-05T22:25:32+00:00",
    "soccer_o15_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_o25": "2026-12-05T22:14:49+00:00",
-   "soccer_o25_cup": "2026-12-05T22:14:49+00:00",
+   "soccer_o25": "2026-12-05T22:25:32+00:00",
+   "soccer_o25_cup": "2026-12-05T22:25:32+00:00",
    "soccer_o25_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_p05": "2026-12-05T22:14:49+00:00",
-   "soccer_p05_cup": "2026-12-05T22:14:49+00:00",
+   "soccer_p05": "2026-12-05T22:25:32+00:00",
+   "soccer_p05_cup": "2026-12-05T22:25:32+00:00",
    "soccer_p05_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_team1": "2026-12-05T22:14:49+00:00",
-   "soccer_team1_cup": "2026-12-05T22:14:49+00:00",
+   "soccer_team1": "2026-12-05T22:25:32+00:00",
+   "soccer_team1_cup": "2026-12-05T22:25:32+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-05T22:14:49+00:00",
-   "soccer_team2_cup": "2026-12-05T22:14:49+00:00",
+   "soccer_team2": "2026-12-05T22:25:32+00:00",
+   "soccer_team2_cup": "2026-12-05T22:25:32+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-05T22:14:49+00:00",
-   "soccer_u35_cup": "2026-12-05T22:14:49+00:00",
+   "soccer_u35": "2026-12-05T22:25:32+00:00",
+   "soccer_u35_cup": "2026-12-05T22:25:32+00:00",
    "soccer_u35_intl": "2026-11-17T23:27:07+00:00",
-   "tennis": "2026-12-05T22:14:49+00:00",
+   "tennis": "2026-12-05T22:25:32+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -969,7 +969,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-05T22:14:49+00:00",
+   "at": "2026-12-05T22:25:32+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -990,7 +990,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 3914,
+  "runs": 3915,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1002,7 +1002,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-05T22:15:12+00:00"
+  "updated": "2026-12-05T22:25:58+00:00"
  },
  "quotes": [
   {
@@ -224580,40 +224580,6 @@
   },
   {
    "bet": false,
-   "date": "2026-11-28",
-   "edge": -0.025,
-   "id": "polymarket_us:aec-itfme-murdel-lauroc-2026-11-28",
-   "label": "Murkel Dellien vs Lautaro Rocha",
-   "liquidity": null,
-   "logged": "2026-11-28T12:20:42+00:00",
-   "market_id": "aec-itfme-murdel-lauroc-2026-11-28",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.93,
-   "price_b": 0.12,
-   "price_draw": null,
-   "prob_a": 0.905,
-   "result": "a",
-   "settled": "2026-11-28T22:23:00+00:00",
-   "side_a": "Murkel Dellien",
-   "side_b": "Lautaro Rocha",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.05,
-   "stake": 0.0,
-   "start": "2026-11-28T20:00:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "itfme",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/itfme-murdel-lauroc-2026-11-28",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
    "date": "2026-11-29",
    "edge": 0.0,
    "id": "cmd_market:KXAAAGASCDTN-26NOV29-LI",
@@ -325412,8 +325378,9 @@
    "price_b": 0.41,
    "price_draw": null,
    "prob_a": 0.595,
-   "result": null,
-   "settled": null,
+   "result": "price",
+   "settle_px": 0.57,
+   "settled": "2026-12-05T22:25:33+00:00",
    "side_a": "Israel Adesanya",
    "side_b": "Shara Magomedov",
    "source": "polymarket_us",
@@ -325422,7 +325389,7 @@
    "stake": 0.0,
    "start": "2026-12-05T20:15:00+00:00",
    "start_source": "pinnacle",
-   "status": "open",
+   "status": "settled",
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/ufc-israde-shamag-2026-12-05",
@@ -338095,8 +338062,8 @@
    "price_b": 0.7,
    "price_draw": null,
    "prob_a": 0.33,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-05T22:25:33+00:00",
    "side_a": "Yes",
    "side_b": "No",
    "source": "corners_market",
@@ -338105,7 +338072,7 @@
    "stake": 0.0,
    "start": "2026-12-05T20:00:00+00:00",
    "start_source": "espn",
-   "status": "open",
+   "status": "graded",
    "team": "Celta Vigo",
    "uncovered": null,
    "untraded": false,
@@ -349215,8 +349182,8 @@
    "price_b": 0.59,
    "price_draw": null,
    "prob_a": 0.46,
-   "result": null,
-   "settled": null,
+   "result": "b",
+   "settled": "2026-12-05T22:25:33+00:00",
    "side_a": "Yes",
    "side_b": "No",
    "source": "corners_market",
@@ -349225,7 +349192,7 @@
    "stake": 0.0,
    "start": "2026-12-05T20:00:00+00:00",
    "start_source": "espn",
-   "status": "open",
+   "status": "graded",
    "team": "Barcelona",
    "uncovered": null,
    "untraded": false,
@@ -381824,8 +381791,8 @@
    "price_b": 0.39,
    "price_draw": null,
    "prob_a": 0.615,
-   "result": null,
-   "settled": null,
+   "result": "b",
+   "settled": "2026-12-05T22:25:35+00:00",
    "side_a": "Israel Adesanya",
    "side_b": "Roman Kopylov",
    "source": "polymarket_us",
@@ -381834,7 +381801,7 @@
    "stake": 0.0,
    "start": "2026-12-05T20:15:00+00:00",
    "start_source": "pinnacle",
-   "status": "open",
+   "status": "graded",
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/ufc-israde-romkop-2026-12-05",
@@ -392439,7 +392406,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-05T22:14:49+00:00",
+   "close_at": "2026-12-05T22:25:32+00:00",
    "close_price": 0.59,
    "date": "2026-12-06",
    "edge": null,
@@ -394151,7 +394118,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-05T22:14:49+00:00",
+   "close_at": "2026-12-05T22:25:32+00:00",
    "close_price": 0.51,
    "date": "2026-12-06",
    "edge": null,
@@ -426690,7 +426657,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-05T22:14:49+00:00",
+   "close_at": "2026-12-05T22:25:32+00:00",
    "close_price": 0.21,
    "date": "2026-12-06",
    "edge": null,
@@ -436713,6 +436680,79 @@
    "url": "https://kalshi.com/markets/kxlaligaftts",
    "venue": "kalshi_binary",
    "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-07",
+   "edge": -0.04,
+   "espn_away": "Neftchi Fergana",
+   "espn_home": "Esteghlal FC",
+   "event": "KXAFCCLTEAMTOTAL-26DEC07ESTNEF",
+   "id": "goals_market:KXAFCCLTEAMTOTAL-26DEC07ESTNEF-NEF2",
+   "kalshi_title": "Neftchi over 1.5 goals",
+   "label": "Esteghlal FC v Neftchi Fergana: Neftchi Fergana to score 2+",
+   "league": "AFC Champions League",
+   "liquidity": null,
+   "logged": "2026-12-05T22:25:32+00:00",
+   "market_id": "KXAFCCLTEAMTOTAL-26DEC07ESTNEF-NEF2",
+   "opponent": "Esteghlal FC",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.3,
+   "price_b": 0.78,
+   "price_draw": null,
+   "prob_a": 0.26,
+   "result": null,
+   "settled": null,
+   "side_a": "Yes",
+   "side_b": "No",
+   "source": "goals_market",
+   "sport": "soccer_team2_cup",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2026-12-07T18:15:00+00:00",
+   "start_source": "espn",
+   "status": "open",
+   "team": "Neftchi Fergana",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxafcclteamtotal",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-06",
+   "edge": 0.0,
+   "id": "cmd_market:KXAAAGASCDMD-26DEC06-MC",
+   "label": "Will gas prices show a minimal change?",
+   "liquidity": null,
+   "logged": "2026-12-05T22:25:32+00:00",
+   "market_id": "KXAAAGASCDMD-26DEC06-MC",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.19,
+   "price_b": 0.84,
+   "price_draw": null,
+   "prob_a": 0.19,
+   "result": null,
+   "settled": null,
+   "side_a": "Minimal change",
+   "side_b": "No",
+   "source": "cmd_market",
+   "sport": "commodities",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2026-12-06T15:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxaaagascdmd",
+   "venue": "kalshi_binary",
+   "venue_start": null
   }
  ],
  "retired": {
@@ -437178,10 +437218,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 22818,
-   "brier_sum": 4217.922026809841,
+   "brier_n": 22819,
+   "brier_sum": 4217.931051809841,
    "pnl": 0.0,
-   "quotes": 23403,
+   "quotes": 23404,
    "settled": 0,
    "staked": 0.0,
    "won": 0
