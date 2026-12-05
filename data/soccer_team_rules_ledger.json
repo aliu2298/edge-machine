@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-05T19:17:01.863032+00:00",
+ "last_run": "2026-12-05T19:47:07.951483+00:00",
  "rules": {
   "T1": {
    "picks": [
@@ -6662,11 +6662,14 @@
      "logged": "2026-12-05T16:02:21.917961+00:00",
      "match": "Villarreal v Real Sociedad",
      "opponent": "Real Sociedad",
+     "payout": 0.0,
      "price": 0.69,
+     "profit": -100.0,
      "rule": "T7",
+     "settled": "2026-12-05T19:47:07.951483+00:00",
      "side": "no",
      "start": "2026-12-05T17:30Z",
-     "status": "open",
+     "status": "lost",
      "sub": "Villarreal over 2.5 goals",
      "team": "Villarreal",
      "team_side": "home",
@@ -6689,11 +6692,14 @@
      "logged": "2026-12-05T16:02:21.917961+00:00",
      "match": "Villarreal v Real Sociedad",
      "opponent": "Villarreal",
+     "payout": 1.0,
      "price": 0.82,
+     "profit": 20.43,
      "rule": "T7",
+     "settled": "2026-12-05T19:47:07.951483+00:00",
      "side": "no",
      "start": "2026-12-05T17:30Z",
-     "status": "open",
+     "status": "won",
      "sub": "Real Sociedad over 2.5 goals",
      "team": "Real Sociedad",
      "team_side": "away",
@@ -7094,14 +7100,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-02T18:32:33.230976+00:00",
-   "candidates": 1,
-   "due": 4,
-   "labelled": 4,
-   "matched": 1,
-   "new": 0
-  },
-  {
    "at": "2026-12-02T19:06:44.452779+00:00",
    "candidates": 3,
    "due": 9,
@@ -7499,6 +7497,14 @@
    "due": 7,
    "labelled": 7,
    "matched": 3,
+   "new": 0
+  },
+  {
+   "at": "2026-12-05T19:47:07.951483+00:00",
+   "candidates": 0,
+   "due": 0,
+   "labelled": 0,
+   "matched": 0,
    "new": 0
   }
  ],
