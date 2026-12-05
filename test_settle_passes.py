@@ -97,6 +97,9 @@ for lane, path in [(k, v) for k, v in LW.STAMP.items() if k.endswith("_settle")]
           "nba_value_settle": "nba-value", "climate_settle": "climate-lanes", "club82_settle": "club82",
           "nba_qlines_settle": "nba-qlines"}[lane]
     y = open(f".github/workflows/{wf}.yml").read()
+    if lane == "nba_value_settle":        # 2026-12-04: nba-value.yml retired with the ladder tracker, manual only (no open pick left to settle)
+        check(f"{lane}: retired, its workflow is manual only and triggers on no stamp", ("push:" in y, "schedule:" in y, "workflow_dispatch:" in y), (False, False, True))
+        continue
     check(f"{lane}: allowed on the VPS, triggers {wf}.yml, sets the switch, and matches the window glob",
           (f"{path}" in vps, os.path.dirname(path) + "/**" in y, "EDGE_SETTLE_ONLY=1" in y, bool(re.match(r"data/[a-z_]+_window/request\.txt$", path))),
           (True, True, True, True))

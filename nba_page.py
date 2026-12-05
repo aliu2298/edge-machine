@@ -711,7 +711,7 @@ def rules_section(chaos=None, nofade=None, v3=None, live=None, now=None, v4=None
         # The comparison lanes (version 3, 75%, version 5 paper) are no-edge comparisons: the Retired group.
         for r in rows_:
             if r["name"] in (YES3P_ID, NO75_ID, YES5_ID, NO5_ID):
-                r["v"], r["gone"] = "retired", "Paper comparison lane: no edge; its record stays"
+                r["v"], r["gone"] = "retired", "Retired 2026-11-28: a paper comparison lane with no edge; its record stays"
             elif r["name"] in (YES_ID, NO_ID):
                 r["v"], r["gone"] = "retired", RETIRE_REASON
             elif r["name"] == YES610_ID:                     # 2026-12-03 (Olu: retire the losing lanes)
