@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-05T16:31:57.126047+00:00",
+ "last_run": "2026-12-05T16:46:56.126469+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -6600,11 +6600,14 @@
      "line": 3.5,
      "logged": "2026-12-05T13:02:11.047379+00:00",
      "match": "1. FC Union Berlin v Hamburg SV",
+     "payout": 0.0,
      "price": 0.3,
+     "profit": -100.0,
      "rule": "X-Bundesliga-3.5-yes",
+     "settled": "2026-12-05T16:46:56.126469+00:00",
      "side": "yes",
      "start": "2026-12-05T14:30Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXBUNDESLIGATOTAL-26DEC05UNIHSV-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "1. FC Union Berlin v Hamburg SV \u00b7 Over 3.5 YES 0.30"
@@ -6623,11 +6626,14 @@
      "line": 3.5,
      "logged": "2026-12-05T13:02:11.047379+00:00",
      "match": "Bayer Leverkusen v Borussia M\u00f6nchengladbach",
+     "payout": 1.0,
      "price": 0.55,
+     "profit": 76.27,
      "rule": "X-Bundesliga-3.5-yes",
+     "settled": "2026-12-05T16:46:56.126469+00:00",
      "side": "yes",
      "start": "2026-12-05T14:30Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXBUNDESLIGATOTAL-26DEC05LEVBMG-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Bayer Leverkusen v Borussia M\u00f6nchengladbach \u00b7 Over 3.5 YES 0.55"
@@ -6672,11 +6678,14 @@
      "line": 3.5,
      "logged": "2026-12-05T13:02:11.047379+00:00",
      "match": "RB Leipzig v Mainz",
+     "payout": 1.0,
      "price": 0.5,
+     "profit": 93.24,
      "rule": "X-Bundesliga-3.5-yes",
+     "settled": "2026-12-05T16:46:56.126469+00:00",
      "side": "yes",
      "start": "2026-12-05T14:30Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXBUNDESLIGATOTAL-26DEC05RBLM05-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "RB Leipzig v Mainz \u00b7 Over 3.5 YES 0.50"
@@ -6695,11 +6704,14 @@
      "line": 3.5,
      "logged": "2026-12-05T13:02:11.047379+00:00",
      "match": "SC Freiburg v TSG Hoffenheim",
+     "payout": 0.0,
      "price": 0.42,
+     "profit": -100.0,
      "rule": "X-Bundesliga-3.5-yes",
+     "settled": "2026-12-05T16:46:56.126469+00:00",
      "side": "yes",
      "start": "2026-12-05T14:30Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXBUNDESLIGATOTAL-26DEC05SCFTSG-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "SC Freiburg v TSG Hoffenheim \u00b7 Over 3.5 YES 0.42"
@@ -7277,14 +7289,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-03T13:17:11.931268+00:00",
-   "candidates": 0,
-   "due": 2,
-   "labelled": 2,
-   "matched": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-03T13:46:45.410824+00:00",
    "candidates": 0,
    "due": 2,
@@ -7682,6 +7686,14 @@
    "due": 7,
    "labelled": 7,
    "matched": 6,
+   "new": 0
+  },
+  {
+   "at": "2026-12-05T16:46:56.126469+00:00",
+   "candidates": 5,
+   "due": 6,
+   "labelled": 6,
+   "matched": 5,
    "new": 0
   }
  ],
