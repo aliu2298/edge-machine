@@ -18,10 +18,14 @@ def check(label, got, want):
         FAILS.append(label)
 
 
-led = S.load()
+live = S.load()
+# The live ledger grows as the scheduled track adds posts (2026-12-04), so no check pins its counts: the record checks read a frozen slice of it
+# (the posts made before 2026-11-30, which never change) and the live file is checked for shape and against its own figures.
+led = dict(live, posts=[p for p in live["posts"] if p["posted_utc"] < "2026-11-30"])
 print("the ledger")
-check("12 posts: 11 multis and the one single", (len(S.posts_of(led, "multi")), len(S.posts_of(led, "single"))), (11, 1))
-check("every post in the ledger is valid", [p["id"] for p in led["posts"] if S.problems(p)], [])
+check("every post in the live ledger is valid, ids unique, in posting order", ([p["id"] for p in live["posts"] if S.problems(p)],
+      len({p["id"] for p in live["posts"]}) == len(live["posts"]), [p["posted_utc"] for p in live["posts"]] == sorted(p["posted_utc"] for p in live["posts"])), ([], True, True))
+check("the frozen slice (posts before Nov 30): 12 posts, 11 multis and the one single", (len(S.posts_of(led, "multi")), len(S.posts_of(led, "single"))), (11, 1))
 st = S.stats(S.posts_of(led, "multi"))
 check("the multis' record is 7-4 and about +28% flat at the quoted odds", (st["won"], st["n"], round(st["roi"] * 100, 1)), (7, 11, 27.9))
 check("the single is tracked apart: 0-1", (lambda x: (x["won"], x["n"]))(S.stats(S.posts_of(led, "single"))), (0, 1))
@@ -46,7 +50,8 @@ single = dict(post, id="ss-single", type="single", legs=post["legs"][:1])
 l4 = copy.deepcopy(led); S.add_post(l4, single)
 check("a single is never a lead (multis only)", S.feed(l4, dt.datetime(2026, 11, 30, 14, 0, tzinfo=dt.timezone.utc))["leads"], [])
 l5 = copy.deepcopy(l2); S.grade(l5, "ss-test", "W")
-check("a graded post leaves the feed and joins the record", (S.feed(l5, dt.datetime(2026, 11, 30, 14, 0, tzinfo=dt.timezone.utc))["leads"], S.stats(S.posts_of(l5, "multi"))["n"]), ([], 12))
+check("a graded post leaves the feed and joins the record", (S.feed(l5, dt.datetime(2026, 11, 30, 14, 0, tzinfo=dt.timezone.utc))["leads"], S.stats(S.posts_of(l5, "multi"))["n"]),
+      ([], len(S.posts_of(led, "multi")) + 1))
 
 print("\nvalidation")
 for label, bad in (("a team leg without a team", dict(post, legs=[dict(post["legs"][0], team=None), post["legs"][1]])),
@@ -68,6 +73,9 @@ check("the committed feed has the follower's top-level keys", sorted(committed),
 row = SB.rows(led)[0]
 check("one Soccer row, Sandbox paper, named with its start date", (row["name"], row["prod"], row["meta"]["label"]), ("safe_stakes_multis", False, "Safe Stakes · multis · from Nov 2"))
 check("its record is the multis' record", (row["a"]["won"], row["a"]["n"], round(row["a"]["roi_fee"] * 100, 1)), (7, 11, 27.9))
+lst, lrow = S.stats(S.posts_of(live, "multi")), SB.rows(live)[0]
+check("on the live ledger the row reads the live multis' record", (lrow["a"]["won"], lrow["a"]["n"], round(lrow["a"]["roi_fee"], 6)),
+      (lst["won"], lst["n"], round(lst["roi"], 6)))
 import soccer_build
 import re
 page = soccer_build.build()

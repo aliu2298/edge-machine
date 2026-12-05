@@ -56,7 +56,7 @@ check("the momentum names", (MB.NAMES["momentum_rot_30"], MB.NAMES["momentum_rot
 check("the names render; the old codes are not the row names", all(n in before for n in (EB.NAMES["post_drift"], MB.NAMES["momentum_rot_30"])) and
       "F2b · Post-earnings drift</b>" not in before, True)
 h = EB.section_and_counts()[0]
-check("the family code stays in the details", ("F2b · Post-earnings drift · post_drift" in h, "rule id momentum_rot_30" in before), (True, True))
+check("the family code stays in the details", ("F2b · Post-earnings drift · post_drift" in h, "rule id momentum_rot_30" in before.lower()), (True, True))     # "Rule id" once the record has results (Dec 4 close)
 check("each record carries its date span", ("Span" in h, EB.span([]), EB.span([dict(logged_at="2026-11-13T20:00:00Z"), dict(logged_at="2026-11-25T20:00:00Z")])),
       (True, "no calls yet", "Nov 13 to Nov 25"))
 summ = {"a": dict(avg_net=0.05, settled=12), "b": dict(avg_net=0.09, settled=11), "c": dict(avg_net=0.30, settled=3), "d": dict(avg_net=None, settled=0),
