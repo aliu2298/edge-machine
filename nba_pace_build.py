@@ -620,37 +620,26 @@ def _retired_items():
     for cfg in chaos_lanes.LANES:
         if cfg["id"] in chaos_build.HOMES["nba"] and cfg.get("retired"):
             out.append((cfg["id"], cfg["label"], chaos_build.retired_line(cfg)))
-    try:                                                        # 2026-12-04: the NBA Spotter spike board
-        import nba_spotter as SP
-        st = SP.load()
-        for b in SP.BOARDS:
-            if not SP.running(b):
-                out.append((b, SP.NAMES[b], SP.retired_line(st, b)))
-    except Exception:                                           # noqa: BLE001
-        pass
-    return out
+    return out             # the retired Spotter spike board is a row of the Retired table (2026-12-04), not a line here
 
 
-MOVED = []          # the win margin comparison rows (version 3, 75%, version 5 paper) moved from the Sandbox fold to Retired (2026-11-28)
+MOVED = []          # [retired rows html, their count] from nba_page.rules_section (2026-12-04)
 
 
 def _retired_block():
-    """Every retired NBA lane in one collapsed block near the bottom (2026-10-28), one line each."""
-    items = "".join(f'<li data-lane="{esc(i)}"><b>{esc(n)}</b> ({esc(i)}): {esc(t)}</li>' for i, n, t in _retired_items())
-    return ('<section id="retired"><details class="section-disclosure nba-retired"><summary><b>Retired</b>'
-            f'<span>{len(_retired_items())} lanes · kept, not deleted</span></summary>'
-            '<p class="sm mut">No new entries from each lane\'s retired date. The rows stay and open bets still settle. '
-            'The ladder tracker and the model\'s data keep running.</p>'
-            f'<ul class="sm">{items}</ul>{_comparison_rows()}{_safe_card_section()}</details></section>')
-
-
-def _comparison_rows():
-    """The paper comparison rows the Sandbox fold used to list (win margin YES v3, NO fade 75%, YES and NO version 5): no edge, so they sit here with their records and details."""
-    html = "".join(MOVED)
-    if not html:
-        return ""
-    return ('<details class="section-disclosure" id="wm-comparisons"><summary><b>Win margin comparison lanes (paper)</b><span>version 3 YES, 75% NO bid, version 5 YES and NO · records kept · no edge</span></summary>'
-            f'{html}</details>')
+    """Every retired NBA lane, open directly under the running rows (2026-12-04, Olu: "I don't want anything hidden"): the retired rule rows
+    in the Rules table's columns and market order, then the older retired lanes one row each with their final record, then the Safe Card."""
+    items = _retired_items()
+    rows_html, n_rows = (MOVED + ["", 0])[:2] if MOVED else ("", 0)
+    older = "".join(f'<tr data-lane="{esc(i)}"><td><b>{esc(n)}</b><br><span class="sm mut">{esc(i)}</span></td><td class="sm">{esc(t)}</td></tr>'
+                    for i, n, t in items)
+    older_html = ('<h3 class="sm">Earlier retired lanes</h3><div class="tbl"><table class="nba-retired-older"><thead><tr><th>Lane</th>'
+                  f'<th>Final record and reason</th></tr></thead><tbody>{older}</tbody></table></div>') if older else ""
+    total = n_rows + len(items) + 1          # + the Safe Card
+    return ('<section id="retired" class="sp-section"><details class="section-disclosure nba-retired" open><summary><b>Retired</b>'
+            f'<span>{total} lanes · final records kept, not deleted</span></summary>'
+            '<p class="sm mut">No new entries from each lane\'s retired date. The rows stay and open bets still settle.</p>'
+            f'{rows_html}{older_html}{_safe_card_section()}</details></section>')
 
 
 def _safe_card_section():
@@ -704,10 +693,10 @@ def _build_page(blob=None, now=None):
 </div>
 {head_html}
 {rules_html}
+{_retired_block()}
 {_club90_summary()}
-<section id="observation" class="sp-section"><details class="fold nba-observation"><summary><h3>Observation</h3><span class="sm mut">· no buying or selling rule · the Spotter, the win margin tracker, the ladder tracker, the games</span></summary>
-<details class="section-disclosure" id="obs-spotter"><summary><b>NBA Spotter</b><span>{_spotter_line()}</span></summary>{_spotter_section()}</details>
-<details class="section-disclosure" id="obs-tracker"><summary><b>Win margin tracker</b><span>observation only · the comeback underdog spread line</span></summary>{_tracker_html()}</details>
+<section id="observation" class="sp-section"><details class="fold nba-observation" open><summary><h3>Observation</h3><span class="sm mut">· no buying or selling rule, no record · win margin tracker {_tracker_line()} · ladder tracker, every rung · games {n_up} next 24h, {len(graded)} graded</span></summary>
+<details class="section-disclosure" id="obs-tracker"><summary><b>Win margin tracker</b><span>{_tracker_line()} · and the comeback underdog spread line</span></summary>{_tracker_html()}</details>
 <details class="section-disclosure" id="obs-ladder"><summary><b>Ladder tracker</b><span>reference · every rung, every game</span></summary>{_ladder_section()}</details>
 <details class="section-disclosure" id="obs-games"><summary><b>Games</b><span>{n_up} next 24h · {len(graded)} graded · results and the team reference</span></summary>
 <section id="games" class="sp-section">
@@ -729,7 +718,6 @@ def _build_page(blob=None, now=None):
 </section>
 </section></details>
 </details></section>
-{_retired_block()}
 <section id="method" class="sp-method"><details><summary><b>Method</b><small>how these lanes are read · the board</small></summary><div>
 {_how_read()}
 <p class="sm mut">The board: 1Q, 1H and FT are expected combined points for both teams, from each team's last-{window_txt} scoring and allowing rates. A finished game is graded against its actual combined total, and the error shown is actual minus expected as stored in the pace file. These are research expectations, not betting lines or recommendations.</p>
@@ -741,7 +729,7 @@ def _build_page(blob=None, now=None):
         "Edge Machine · NBA",
         "NBA win margin lanes on Kalshi, their records and the games they trade. Research, not betting advice.",
         "nba",
-        (("rules", "Rules"), ("qlines", "Club 90"), ("observation", "Observation"), ("retired", "Retired"), ("method", "Method")),
+        (("rules", "Rules"), ("retired", "Retired"), ("qlines", "Club 90"), ("observation", "Observation"), ("method", "Method")),
         C.stamp(clock),
         body,
         script_src="./site.js",
@@ -785,10 +773,18 @@ def _club90_summary():
     try:
         import nba_qlines_build
         return ('<details class="fold nba-qline-summary" id="qlines-summary"><summary><h3>Club 90 · section × direction summary</h3>'
-                f'<span class="sm mut">{esc(", ".join(l for _, l in nba_qlines_build.KINDS))}, the bets, the team cushions</span></summary>'
+                f'<span class="sm mut">repeats the Club 90 rows above, by section and direction · {esc(", ".join(l for _, l in nba_qlines_build.KINDS))}, the bets, the team cushions</span></summary>'
                 + nba_qlines_build.section() + '</details>')
     except Exception as exc:                                    # noqa: BLE001
         return f'<p class="sm mut" id="qlines">Club 90 summary unavailable ({esc(type(exc).__name__)}).</p>'
+
+
+def _tracker_line():
+    try:
+        import nba_winmargin_build
+        return esc(nba_winmargin_build.summary_line())
+    except Exception:                                           # noqa: BLE001
+        return "observation only"
 
 
 def _spotter_line():

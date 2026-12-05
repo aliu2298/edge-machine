@@ -37,14 +37,29 @@ PATH = os.path.join(ROOT, "data", "nba_spotter_ledger.json")
 VERSION = "nba-spotter-v1"
 REGISTERED = "2026-11-18"
 ET = ZoneInfo("America/New_York")
-BOARDS = ("spotter_hold", "spotter_spike", "spotter_fade")
-BLIND = {"spotter_hold": "spotter_hold_blind", "spotter_spike": "spotter_spike_blind", "spotter_fade": "spotter_fade_blind"}
+BOARDS = ("spotter_hold", "spotter_spike", "spotter_fade", "spotter_hold_threes", "spotter_fade_reb")
+BLIND = {"spotter_hold": "spotter_hold_blind", "spotter_spike": "spotter_spike_blind", "spotter_fade": "spotter_fade_blind",
+         "spotter_hold_threes": "spotter_hold_threes_blind", "spotter_fade_reb": "spotter_fade_reb_blind"}
+# 2026-12-04 (Olu via the coordinator: "Create a better version ... give it a unique name, and add it to the list"). A NEW paper lane; the parent
+# spotter_hold is unchanged. Pre-registration: docs/prereg_nba_spotter_hold_threes_2026-12-04.md. Made-threes rungs only, model chance minus ask 5
+# points or more AND under 10; everything else as the parent. Its blind control draws only made-threes rungs. Fresh record from THREES_FROM (no
+# backfill); read at 10 settled, decide at 30. The filter was chosen by looking back at the parent's graded picks: those are in-sample, never counted.
+THREES_FROM = "2026-12-05"
+THREES_GAP_MAX = 0.10
+THREES_READ = (10, 30)
+# 2026-12-04 (Olu: "retire the rest and keep the rebound"): spotter_fade retires; a NEW lane, spotter_fade_reb, runs the fade board's exact rule on
+# rebound rungs only, its blind control rebound NO rungs only. Pre-registration: docs/prereg_nba_spotter_fade_reb_2026-12-04.md. Olu's choice to
+# test, not a found edge (the parent had only three rebound picks). Fresh record from REB_FROM, no backfill; read at 10, decide at 30.
+REB_FROM = "2026-12-05"
+NEW_LANES = {"spotter_hold_threes": THREES_FROM, "spotter_fade_reb": REB_FROM}
 FADE_FROM = "2026-11-19"                   # the fade board starts with the first board night after it merged; no backfill
 FADE_MIN_GAP = 0.05                        # fade: YES ask minus the model chance
 FADE_MAX_NO_ASK = 0.90
 NAMES = {"spotter_hold": "NBA Spotter, hold", "spotter_spike": "NBA Spotter, spike (sell at 2x)",
          "spotter_hold_blind": "Blind control, hold", "spotter_spike_blind": "Blind control, spike (sell at 2x)",
-         "spotter_fade": "NBA Spotter, fade (buy NO)", "spotter_fade_blind": "Blind control, fade (buy NO)"}
+         "spotter_fade": "NBA Spotter, fade (buy NO)", "spotter_fade_blind": "Blind control, fade (buy NO)",
+         "spotter_hold_threes": "NBA Spotter, hold, threes, gap under 10", "spotter_hold_threes_blind": "Blind control, hold, threes",
+         "spotter_fade_reb": "NBA Spotter, fade, rebounds", "spotter_fade_reb_blind": "Blind control, fade, rebounds (buy NO)"}
 SERIES = {"KXNBAPTS": "pts", "KXNBA3PT": "m3", "KXNBAREB": "reb", "KXNBAAST": "ast", "KXNBAPRA": "pra"}
 UNIT = {"pts": "points", "m3": "threes", "reb": "rebounds", "ast": "assists", "pra": "points+rebounds+assists"}
 STATS = ("pts", "m3", "reb", "ast", "pra")
@@ -59,9 +74,11 @@ BLIND_BAND = 0.03
 READ_AT = 200
 # 2026-12-04 (Olu via the coordinator, "retire the spike board"): retired before its 200-pick read, by decision. No new spike entries (nor its
 # blind control's) from this night; open picks still settle. The hold and fade boards run on unchanged to their read.
-RETIRED = {"spotter_spike": "2026-12-04"}
+RETIRED = {"spotter_spike": "2026-12-04", "spotter_fade": "2026-12-04"}
 RETIRED_WHY = {"spotter_spike": "early, before its 200-pick read, by decision on the record so far: it lost after fees while its blind "
-                                "control was about flat"}
+                                "control was about flat",
+               "spotter_fade": "early, before its 200-pick read, by decision: about break-even after fees; its rebound rule runs on as a new "
+                               "lane, NBA Spotter · fade · rebounds"}
 
 
 def running(board):
@@ -301,7 +318,10 @@ def empty():
 def load(path=PATH):
     if os.path.exists(path):
         with open(path) as f:
-            return json.load(f)
+            st = json.load(f)
+        for k in (*BOARDS, *BLIND.values()):                 # a board added later (spotter_hold_threes, 2026-12-04) starts empty
+            st.setdefault("rules", {}).setdefault(k, {"picks": []})
+        return st
     return empty()
 
 
@@ -541,8 +561,11 @@ def _pick(board, g, night, r, now, p, why, extra=None):
 
 def draw_blind(board, rows, pick, excluded):
     """One rung from the same game's priced rungs at about the pick's price, drawn by a seed fixed by the pick, never one of the board's own players."""
-    spike, fade = board == "spotter_spike", board == "spotter_fade"
+    spike, fade = board == "spotter_spike", board.startswith("spotter_fade")
     px = "no_ask" if fade else "ask"                    # the fade is priced on the NO side
+    only = {"spotter_hold_threes": "m3", "spotter_fade_reb": "reb"}.get(board)
+    if only:                                            # the new lanes' controls: their stat only, never the pick's player
+        rows = [r for r in rows if r["stat"] == only and r["pid"] != pick["pid"]]
     pool = [r for r in rows if (r["pid"], r["stat"]) not in excluded and (not spike or r["ask"] <= SPIKE_MAX_ASK + EPS)
             and (not fade or (r.get("no_ask") is not None and r["no_ask"] <= FADE_MAX_NO_ASK + EPS))]
     if not pool:
@@ -569,6 +592,9 @@ def look_many(state, W, games, markets, out_pids, now):
         read[g["id"]] = (g, rows, skip)
     spec = {"spotter_hold": ("edge", lambda r: r["edge"] >= EDGE_MIN - EPS, "p_hold", "why_hold"),
             "spotter_spike": ("spike_edge", lambda r: "p_spike" in r, "p_spike", "why_spike"),
+            "spotter_hold_threes": ("edge", lambda r: r["stat"] == "m3" and EDGE_MIN - EPS <= r["edge"] < THREES_GAP_MAX - EPS, "p_hold", "why_hold"),
+            "spotter_fade_reb": ("gap", lambda r: r["stat"] == "reb" and r.get("no_ask") is not None and r["no_ask"] <= FADE_MAX_NO_ASK + EPS
+                                 and r["gap"] >= FADE_MIN_GAP - EPS, "p_fade", "why_fade"),
             "spotter_fade": ("gap", lambda r: r.get("no_ask") is not None and r["no_ask"] <= FADE_MAX_NO_ASK + EPS and r["gap"] >= FADE_MIN_GAP - EPS,
                              "p_fade", "why_fade")}
     new, entered = [], {gid: {b: 0 for b in BOARDS} for gid in read}
@@ -580,6 +606,8 @@ def look_many(state, W, games, markets, out_pids, now):
         here = [v for v in read.values() if night_of(v[0]["tip"]) == night]
         for board in BOARDS:
             if board == "spotter_fade" and night < FADE_FROM:
+                continue
+            if board in NEW_LANES and night < NEW_LANES[board]:
                 continue
             if board in RETIRED and night >= RETIRED[board]:
                 continue
@@ -605,7 +633,7 @@ def look_many(state, W, games, markets, out_pids, now):
             for p, g, rows, r in chosen:                      # blind rungs after the board is set: never one of the board's players
                 b = draw_blind(board, rows, r, taken)
                 if b:
-                    bp = _pick(BLIND[board], g, night, b, now, None, "drawn at random from this game's rungs at about the pick's price" + (", NO side" if board == "spotter_fade" else ""), dict(matches=p["id"]))
+                    bp = _pick(BLIND[board], g, night, b, now, None, "drawn at random from this game's rungs at about the pick's price" + (", NO side" if board.startswith("spotter_fade") else ""), dict(matches=p["id"]))
                     state["rules"][BLIND[board]]["picks"].append(bp)
                     new.append(bp["id"])
     for gid, (g, rows, skip) in read.items():
@@ -717,6 +745,14 @@ def read_text(state, board):
         return f"retired {RETIRED[board]}, before its read"
     s = stats(state["rules"][board]["picks"])
     n = s["n"]
+    if board in NEW_LANES:
+        lo, hi = THREES_READ
+        if n < lo:
+            return f"too early ({n} of {lo} settled; read at {lo}, decide at {hi})"
+        ex, _tx, _k = versus_blind(state, board)
+        ok = s["profit"] > 0 and ex is not None and ex >= 0.02
+        return (f"{'decide now' if n >= hi else f'read at {lo}, decide at {hi}'}: "
+                + ("ahead (above zero after fees, 2+ points over blind)" if ok else "behind (not above zero after fees and 2+ points over blind)"))
     if n < READ_AT:
         return f"too early ({n} of {READ_AT} graded picks; read once at {READ_AT})"
     ex, tx, _k = versus_blind(state, board)

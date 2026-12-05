@@ -523,15 +523,16 @@ import nba_pace_build
 page = nba_pace_build.build(json.load(open(nba_pace_build.SRC)), now=TIP)
 check("the NBA page keeps the ladder tracker, folded in the Observation group, and its nav", all(x in page for x in ('id="ladder"', 'href="#observation"')), True)
 import re
-ret_i = page.index('<section id="retired">')
-ret_part = page[ret_i:page.index("</section>", ret_i)]
-above = page[:ret_i]
-check("the Retired fold is collapsed, near the bottom: after Results and Teams, before the method fold",
-      ('<details class="section-disclosure nba-retired">' in ret_part, "<details open" in ret_part,
-       page.index('id="graded"') < page.index('id="teams"') < ret_i < page.index('<section id="method"')), (True, False, True))
+# 2026-12-04 (Olu: "I don't want anything hidden"): Retired is open, directly under the Rules, before the Club 90 summary and Observation.
+ret_i = page.index('<section id="retired"')
+ret_part = page[ret_i:page.index('id="qlines-summary"')]
+above = page[:page.index('<section id="rules"')] + page[page.index('<section id="rules"'):ret_i]
+check("the Retired block is open, right under the Rules: before the Club 90 summary, Observation, Results and Teams",
+      ('<details class="section-disclosure nba-retired" open>' in ret_part,
+       ret_i < page.index('id="qlines-summary"') < page.index('id="graded"') < page.index('id="teams"') < page.index('<section id="method"')), (True, True))
 check("one line each for every retired lane: R1-R7, six value lanes and controls, four baselines, the cheap-side lanes "
       "(the moneyline underdog retired 2026-11-01)",
-      sorted(re.findall(r'<li data-lane="([^"]+)"', ret_part)),
+      sorted(re.findall(r'<tr data-lane="([^"]+)"', ret_part)),
       sorted(["R1", "R2", "R3", "R4", "R5", "R6", "R7", *V.LANES, *V.CONTROLS, *V.BASE.values(), "nba_tt_cheap_tp30", "nba_ml_dog_tp50", "nba_winmargin_split"]))
 check("each line carries its date and reason (R2 keeps its Oct 24 note)",
       (ret_part.count("Retired 2026-10-28") >= 16, "Retired 2026-10-24: 3/10" in ret_part, "Retired 2026-10-27 at 145 settled" in ret_part,
@@ -539,8 +540,9 @@ check("each line carries its date and reason (R2 keeps its Oct 24 note)",
 check("above the fold only the active lanes: no retired lane id, label table or entry list",
       [x for x in ("R1:", "nba_tt_value", "nba_1q_value", "fade_overs", "base_nba", "nba_tt_cheap_tp30", "Value lanes",
                    "Level guard", "Model level v Kalshi level", "Calibration · team totals", "Retired 2026") if x in above], [])
-check("above the fold the page shows the lanes' Rules, then the folded Research (ladder) and the games; the Safe Card sits in the Retired fold",
-      [i for i in ("rules", "safe-card", "ladder", "matchups", "graded", "teams") if f'id="{i}"' in above] ==
+below = page[page.index('id="qlines-summary"'):]
+check("the page shows the lanes' Rules, then Retired (with the Safe Card), then Observation (ladder) and the games",
+      [i for i in ("rules", "safe-card", "ladder", "matchups", "graded", "teams") if f'id="{i}"' in above + below] ==
       ["rules", "ladder", "matchups", "graded", "teams"] and
       [page.index(f'id="{i}"') for i in ("rules", "ladder", "matchups")] ==
       sorted(page.index(f'id="{i}"') for i in ("rules", "ladder", "matchups")) and

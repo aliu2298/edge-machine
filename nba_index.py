@@ -123,6 +123,72 @@ def control_cell(row):
     return f'{lead}{P.wl(c)} · {P.pct(c["ret"])} · {c["n"]} settled'
 
 
+# ---------------------------------------------------------------- the every-game controls (2026-12-04)
+def control_rows(state, skip=()):
+    """The twelve every-game controls as rows of their own (2026-12-04, Olu: "I don't want anything hidden"): the same section and direction bet
+    in every game, its whole live record (no backfill), named by role ("1H under · control"). They are still each filtered rule's control
+    inside that rule's row. `skip` leaves out a control already on the page as its Production row."""
+    out = []
+    for sec in Q.SECTIONS:
+        for d in Q.DIRS:
+            ln = Q.lane(sec, d, True)
+            if ln in skip:
+                continue
+            picks = B.live(B._picks(state, ln))
+            s = B.live_stats(picks)
+            line = Q.LINES[sec][d]
+            name = B.line_name(state, sec, d, "control")
+            a = dict(n=s["n"], won=s["won"], n_price=0, roi_fee=s["roi"], expected=None, unit="bet")
+            rows_ = [dict(p, line=p.get("line", line)) for p in picks]
+            bets = P.bets_block(rows_, lambda p: B.game_name(p["game"]), lambda p: f"every game · {p['section']} {p['direction']} {p['rung']:g}",
+                                lambda p: p.get("ret"), limit=20)
+            first = s.get("since")
+            detail_html = (f'<p class="sm mut">Lines {esc(B.rungs(state, sec, d, "control"))} · from {B.day(first) if first else "—"}.</p>'
+                           f'<p class="sm">The {d} {line:g} line in every game, qualifying or not, read 15 to 40 minutes before the tip, spread 5c or '
+                           f'less, held to settlement, taker fee. Paper only. It is also the control inside each {sec} {d} filtered rule\'s row, counted '
+                           f'there from the night that rule started.{" Its fade is its own row." if Q.fade_lane(ln) in Q.FADE_LANES else ""}</p>{bets}')
+            out.append(dict(name=ln, sport="nba_qlines", meta=dict(label=name, kind="Rule"), a=a, prod=False, open=s["open"], since=first,
+                            v=verdict(s["n"], s["roi"]), label=name, market=f"{Q.NAMES[sec].capitalize()} total {d} {line:g} · every game",
+                            stage_text="Sandbox · paper", control=None, read=f'{read_text(s["n"])} · live {B.wl(s)}', detail_html=detail_html))
+    return out
+
+
+# ---------------------------------------------------------------- the under-60c lanes (2026-12-04)
+CHEAP_NAMES = {"qlines_1H_under_cheap": "1H under · every game · under 60c", "qlines_1Q_under_cheap": "1Q under · every game · under 60c"}
+CHEAP_WHY = {"1H": "1H under every game 56–11, +15.4%, of which under 60c was 12–2, +64.8%",
+             "1Q": "1Q under every game 49–18, +16.4%, of which under 60c was 22–8, +38.8%"}
+
+
+def cheap_rows(state):
+    """The two under-60c lanes (nba_qlines.CHEAP): fresh records from CHEAP_FROM; the control inside the row is the matching every-game lane over
+    the same nights. The look-back that found them is in the details only."""
+    out = []
+    for (sec, d), ln in Q.CHEAP.items():
+        picks = B.live(B._picks(state, ln))
+        s = B.live_stats(picks)
+        c = B.live_stats([p for p in B.live(B._picks(state, Q.lane(sec, d, True))) if p.get("night", "") >= Q.CHEAP_FROM])
+        line = Q.LINES[sec][d]
+        name = CHEAP_NAMES[ln]
+        rows_ = [dict(p, line=p.get("line", line)) for p in picks]
+        bets = P.bets_block(rows_, lambda p: B.game_name(p["game"]), lambda p: f"under 60c · {p['section']} {p['direction']} {p['rung']:g}",
+                            lambda p: p.get("ret"), limit=20)
+        detail_html = (f'<p class="sm mut">Line {line:g} · from {B.day(Q.CHEAP_FROM)}.</p>'
+                       f'<p class="sm">Every game the {sec} under control bets (the {line:g} line, the same rung rule, read 15 to 40 minutes before the '
+                       f'tip, spread 5c or less, taker fee, held to settlement), entered only when the under\'s price (the NO price paid) is below '
+                       f'{Q.CHEAP_MAX * 100:.0f}c. Its control is the {sec} under every game over the same nights. Paper only. Fresh record from '
+                       f'{B.day(Q.CHEAP_FROM)}, no backfill; read at 10 settled, decide at 30: kept only if above zero after fees and ahead of its '
+                       f'control per contract.</p><p class="sm mut"><b>Why it exists (in-sample, not its record):</b> a look back at the controls\' '
+                       f'live records Nov 24 to Dec 3 (nine nights): {esc(CHEAP_WHY[sec])}. The 1H and 1Q lanes share the same games and are one '
+                       f'finding; the Nov 27 slate went 11–0 on both, and the Nov 23 registration measured every-game baselines at −8.4% to +8.6%, '
+                       f'so some fall-back is expected.</p>{bets}')
+        out.append(dict(name=ln, sport="nba_qlines", meta=dict(label=name, kind="Rule"), a=dict(n=s["n"], won=s["won"], n_price=0, roi_fee=s["roi"],
+                        expected=None, unit="bet"), prod=False, open=s["open"], since=Q.CHEAP_FROM, v=verdict(s["n"], s["roi"]), label=name,
+                        market=f"{Q.NAMES[sec].capitalize()} total under {line:g} · every game · under 60c", stage_text="Sandbox · paper",
+                        control=dict(n=c["n"], won=c["won"], ret=c["roi"], label=f"{sec} under · every game"),
+                        read=f'{read_text(s["n"])} · from {B.day(Q.CHEAP_FROM)}', detail_html=detail_html))
+    return out
+
+
 # ---------------------------------------------------------------- the fades (2026-12-03)
 def fade_rows(state):
     """One row per fade lane (nba_qlines.FADE_LANES): the five every-game fades (their own control: none), the thirteen fades of the retired over

@@ -91,10 +91,12 @@ check("the stage decides: a win margin lane pulled back to the Sandbox is no lon
 page = NPB.build(json.load(open(NPB.SRC))) if __import__("os").path.exists(NPB.SRC) else ""
 if page:
     main = page[page.find("<main"):]
-    check("one index: Rules (the table), the Club 90 summary fold, one collapsed Observation group (spotter, tracker, ladder, games), Retired, Method; no stand-alone panels",
-          re.findall(r'<section id="(rules|qlines|observation|retired|method|spotter|research)"', main)[:6], ["rules", "qlines", "observation", "spotter", "retired", "method"])
-    obs = main[main.find('<section id="observation"'):main.find('<section id="retired"')]
-    check("Observation is collapsed with one line each", (obs.count('class="section-disclosure"') >= 4, bool(re.search(r"<details[^>]*\bopen\b", obs))), (True, False))
+    check("one index (2026-12-04, nothing hidden): Rules (the table, Spotter boards included), Retired open under it, the Club 90 summary fold, "
+          "Observation (tracker, ladder, games), Method; no stand-alone panels",
+          re.findall(r'<section id="(rules|qlines|observation|retired|method|spotter|research)"', main)[:5], ["rules", "retired", "qlines", "observation", "method"])
+    obs = main[main.find('<section id="observation"'):main.find('<section id="method"')]
+    check("Observation is open (2026-12-04), one line each inside", (obs.count('class="section-disclosure"') >= 3,
+          obs.split(">", 2)[1].startswith('<details class="fold nba-observation" open')), (True, True))
     check("anchors links rely on stay: wm-yes, wm-no, qlines-1q, retired", all(f'id="{i}"' in page for i in ("wm-yes", "wm-no", "qlines-1q", "retired")), True)
 
 print("\nALL PASS" if not FAILS else f"\n{len(FAILS)} FAILED: {FAILS}")

@@ -449,9 +449,9 @@ ok(nba_tab is not None and 'aria-current="page"' in nba_tab.group(0)
    and main_nav.count('aria-current="page"') == 1 and HTML.count('<nav class="main"') == 1,
    "only the NBA pill is current")
 ok('<script src="./sports.js"></script>' in HTML, "the NBA page still loads sports.js")
-ok('<nav class="toc" aria-label="On this page"><a href="#rules">Rules</a><a href="#qlines">Club 90</a><a href="#observation">Observation</a><a href="#retired">Retired</a><a href="#method">Method</a></nav>' in HTML
+ok('<nav class="toc" aria-label="On this page"><a href="#rules">Rules</a><a href="#retired">Retired</a><a href="#qlines">Club 90</a><a href="#observation">Observation</a><a href="#method">Method</a></nav>' in HTML
    and "nba-local-nav" not in HTML,
-   "the Rules / Club 90 / Observation / Retired / Method jump pills are the shared sub-nav, not a local pill bar (2026-11-05)")
+   "the Rules / Retired / Club 90 / Observation / Method jump pills are the shared sub-nav, not a local pill bar (2026-11-05; Retired under Rules 2026-12-04)")
 head = HTML.split('<div class="tiles', 1)[0]
 games = HTML[HTML.find('<section id="games"'):HTML.find('<section id="matchups">')]
 ok("<h1>NBA</h1>" in head and '<p class="eyebrow">Rules under test</p>' in head
@@ -492,7 +492,7 @@ ok(HTML.count('data-l=""') >= 1 and 'data-l="" data-l=' not in HTML
    # Upcoming, Results, Teams and the folded ladder's team table (the retired lanes' tables left the
    # page 2026-10-28); the Safe Card's own tables (2026-10-22) read the live ledger, so they are counted apart.
    # Counted on the board alone (Games and the folded ladder): the lane rows' folds carry their own tables (2026-11-05).
-   and (HTML[HTML.find('<section id="games"'):HTML.find('<section id="retired"')].count("<thead>")
+   and (HTML[HTML.find('<section id="games"'):HTML.find('<section id="method"')].count("<thead>")
         + HTML[HTML.find('<section id="ladder"'):HTML.find('<section id="games"')].count("<thead>")) == 4,
    "the page names each column for the phone cards and leaves the detail cell unlabelled")
 ok(sandbox_build.label_cells(HTML) == HTML, "labelling the page again changes nothing")

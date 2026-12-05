@@ -66,7 +66,11 @@ for page, html in pages.items():
     for lane in CB.HOMES[page]:
         L = next(x for x in chaos_lanes.LANES if x["id"] == lane)
         if L.get("retired"):
-            check(f"{page}: {lane} (retired) is in the collapsed Retired block", folded(html, f'<li data-lane="{lane}"'), True)
+            if page == "nba":                    # 2026-12-04 (Olu: nothing hidden): the NBA Retired block is open, one row per lane
+                _r = html[html.find('<section id="retired"'):html.find('id="qlines-summary"')]
+                check(f"{page}: {lane} (retired) is a row of the open Retired block", f'<tr data-lane="{lane}"' in _r, True)
+            else:
+                check(f"{page}: {lane} (retired) is in the collapsed Retired block", folded(html, f'<li data-lane="{lane}"'), True)
         elif page == "tennis" and lane in (C.load().get("lanes") or {}):
             # 2026-11-11: the tennis page is one row per live lane (its baseline's result beside it); the rule, voids,
             # skips and trades sit in closed folds, and the baseline's own fold keeps its anchor.
@@ -122,10 +126,10 @@ check("the ledger carries the retirement", st["lanes"]["challenger_dog_tp30"]["r
 tt = next(x for x in chaos_lanes.LANES if x["id"] == "nba_tt_cheap_tp30")
 check("nba_tt_cheap_tp30 retired 2026-10-27 with its record", (tt["retired"]["on"], "145 settled, 26 won" in tt["retired"]["at"]),
       ("2026-10-27", True))
-check("the NBA page folds nba_ml_dog_tp50 (retired 2026-11-01) and nba_tt_cheap_tp30 into Retired, no baseline block",
-      (folded(pages["nba"], '<li data-lane="nba_ml_dog_tp50"'), folded(pages["nba"], '<li data-lane="nba_tt_cheap_tp30"'),
+check("the NBA page lists nba_ml_dog_tp50 (retired 2026-11-01) and nba_tt_cheap_tp30 under Retired (open, 2026-12-04), no baseline block",
+      ('<tr data-lane="nba_ml_dog_tp50"' in pages["nba"], '<tr data-lane="nba_tt_cheap_tp30"' in pages["nba"],
        'id="baseline-nba_ml_dog_tp50"' in pages["nba"]), (True, True, False))
-rules = pages["nba"][pages["nba"].find('<section id="rules"'):pages["nba"].find('<section id="observation"')]
+rules = pages["nba"][pages["nba"].find('<section id="rules"'):pages["nba"].find('<section id="retired"')]
 _ids = re.findall(r'<details class="sp-rule[^"]*" id="([^"]+)"', rules)
 _ret = pages["nba"][pages["nba"].find('<section id="retired"'):pages["nba"].find('<section id="method"')]
 _cmp = ["wm-no-75-row", "wm-no-v5-row", "wm-yes-v3-paper-row", "wm-yes-v5-row"]
