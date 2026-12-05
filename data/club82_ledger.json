@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-05",
- "last_run": "2026-12-05T15:00:34.345419+00:00",
+ "last_run": "2026-12-05T15:30:32.933773+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -7197,6 +7197,58 @@
      "team": "Levante",
      "team_side": "away",
      "ticker": "KXLALIGATEAMTOTAL-26DEC05RVCLEV-LEV2"
+    },
+    {
+     "ask": 0.64,
+     "bid": 0.63,
+     "event": "KXLIGUE1TEAMTOTAL-26DEC05LILAUX",
+     "id": "club82_tt15_blind:KXLIGUE1TEAMTOTAL-26DEC05LILAUX:home",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Ligue 1",
+     "line": 1.5,
+     "logged": "2026-12-05T15:30:32.933773+00:00",
+     "match": "Lille v AJ Auxerre",
+     "opponent": "AJ Auxerre",
+     "price": 0.64,
+     "qualifying": false,
+     "rates": {
+      "away": "3/12",
+      "home": "7/17"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-05T16:15Z",
+     "status": "open",
+     "team": "Lille",
+     "team_side": "home",
+     "ticker": "KXLIGUE1TEAMTOTAL-26DEC05LILAUX-LIL2"
+    },
+    {
+     "ask": 0.18,
+     "bid": 0.15,
+     "event": "KXLIGUE1TEAMTOTAL-26DEC05LILAUX",
+     "id": "club82_tt15_blind:KXLIGUE1TEAMTOTAL-26DEC05LILAUX:away",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Ligue 1",
+     "line": 1.5,
+     "logged": "2026-12-05T15:30:32.933773+00:00",
+     "match": "Lille v AJ Auxerre",
+     "opponent": "Lille",
+     "price": 0.18,
+     "qualifying": false,
+     "rates": {
+      "away": "3/12",
+      "home": "7/17"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-05T16:15Z",
+     "status": "open",
+     "team": "AJ Auxerre",
+     "team_side": "away",
+     "ticker": "KXLIGUE1TEAMTOTAL-26DEC05LILAUX-AUX2"
     }
    ]
   },
@@ -11597,11 +11649,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-30T16:45:38.749502+00:00",
-   "due": 1,
-   "new": 3
-  },
-  {
    "at": "2026-11-30T17:30:33.986322+00:00",
    "due": 0,
    "new": 0
@@ -11850,11 +11897,14 @@
    "at": "2026-12-05T15:00:34.345419+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-05T15:30:32.933773+00:00",
+   "due": 1,
+   "new": 2
   }
  ],
  "schedule": [
-  "2026-12-05T15:00Z",
-  "2026-12-05T15:15Z",
   "2026-12-05T16:15Z",
   "2026-12-05T17:00Z",
   "2026-12-05T17:30Z",
