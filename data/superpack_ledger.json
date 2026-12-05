@@ -3041,6 +3041,14 @@
    "at": "2026-12-05T18:34:24.586284+00:00",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"X-MLS-3.5-no\", [\"X-MLS-3.5-no:KXMLSTOTAL-26DEC05NECLB\", \"no\"]]": {
+   "at": "2026-12-05T23:12:25.120768+00:00",
+   "pool": "opposite"
+  },
+  "[\"soccer_rules_ledger.json\", \"X-MLS-3.5-yes\", [\"X-MLS-3.5-yes:KXMLSTOTAL-26DEC05NECLB\", \"yes\"]]": {
+   "at": "2026-12-05T23:12:25.120768+00:00",
+   "pool": "opposite"
+  },
   "[\"soccer_rules_ledger.json\", \"X-SaudiProLeague-2.5-yes\", [\"X-SaudiProLeague-2.5-yes:KXSAUDIPLTOTAL-26DEC05FAYFAT\", \"yes\"]]": {
    "at": "2026-12-05T10:59:32.249153+00:00",
    "pool": "entered"
@@ -10120,7 +10128,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-05T23:05:02.907452+00:00",
+ "last_run": "2026-12-05T23:12:25.120768+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -29705,14 +29713,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-LaLiga-2.5-yes\", [\"X-LaLiga-2.5-yes:KXLALIGATOTAL-26DEC05BARRCC\", \"yes\"]]",
    "price": 0.73,
-   "profit": null,
+   "profit": 0.3445,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-05T23:01:41.898466+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXXRPD-26DEC0517-T0.7399",
@@ -31366,6 +31374,24 @@
    "list": "pool",
    "logged": "2026-12-05T18:31:56.411740+00:00",
    "pid": "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-yes\", [\"X-LaLiga-3.5-yes:KXLALIGATOTAL-26DEC05BARRCC\", \"yes\"]]",
+   "side": "yes",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-12-05T23:12:25.120768+00:00",
+   "contract": "KXMLSTOTAL-26DEC05NECLB-4",
+   "list": "pool",
+   "logged": "2026-12-05T23:01:41.898466+00:00",
+   "pid": "[\"soccer_rules_ledger.json\", \"X-MLS-3.5-no\", [\"X-MLS-3.5-no:KXMLSTOTAL-26DEC05NECLB\", \"no\"]]",
+   "side": "no",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-12-05T23:12:25.120768+00:00",
+   "contract": "KXMLSTOTAL-26DEC05NECLB-4",
+   "list": "pool",
+   "logged": "2026-12-05T23:01:41.898466+00:00",
+   "pid": "[\"soccer_rules_ledger.json\", \"X-MLS-3.5-yes\", [\"X-MLS-3.5-yes:KXMLSTOTAL-26DEC05NECLB\", \"yes\"]]",
    "side": "yes",
    "why": "active lanes are on both sides of this contract"
   }
