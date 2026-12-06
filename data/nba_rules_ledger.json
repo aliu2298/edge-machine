@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-06T22:00:31.625254+00:00",
+ "last_run": "2026-12-06T22:30:30.584728+00:00",
  "rules": {
   "R1": {
    "picks": [
@@ -6846,16 +6846,33 @@
      "ticker": "KXNBATEAMTOTAL-26DEC06PHXHOU-PHX109",
      "title": "Phoenix over 108.5 points",
      "why": "PHX O-D- v HOU O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.60"
+    },
+    {
+     "game": "401937100",
+     "id": "R7:KXNBATEAMTOTAL-26DEC06LACMIN-MIN114",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D-",
+      "home": "O+D-",
+      "home_h1": "O-D+"
+     },
+     "logged": "2026-12-06T22:30:30.584728+00:00",
+     "match": "LAC @ MIN",
+     "price": 0.57,
+     "rule": "R7",
+     "side": "no",
+     "start": "2026-12-07T00:00Z",
+     "status": "open",
+     "strike": 113.5,
+     "team": "MIN",
+     "ticker": "KXNBATEAMTOTAL-26DEC06LACMIN-MIN114",
+     "title": "Minnesota over 113.5 points",
+     "why": "MIN O+D- v LAC O-D- \u00b7 both D\u2212 \u00b7 115+ NO 0.57"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-12-02T07:00:34.568453+00:00",
-   "due": 0,
-   "new": 0
-  },
   {
    "at": "2026-12-02T14:32:40.392743+00:00",
    "due": 0,
@@ -7105,6 +7122,11 @@
    "at": "2026-12-06T22:00:31.625254+00:00",
    "due": 2,
    "new": 0
+  },
+  {
+   "at": "2026-12-06T22:30:30.584728+00:00",
+   "due": 4,
+   "new": 1
   }
  ],
  "version": "nba-rules-v1"
