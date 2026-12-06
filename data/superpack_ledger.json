@@ -2564,6 +2564,10 @@
    "at": "2026-11-13T20:04:28.707437+00:00",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"A1\", [\"A1:KXMLSTOTAL-26DEC06DALSTL\", \"no\"]]": {
+   "at": "2026-12-06T19:14:54.647358+00:00",
+   "pool": "opposite"
+  },
   "[\"soccer_rules_ledger.json\", \"A1\", [\"A1:KXMLSTOTAL-26NOV07DALCOL\", \"no\"]]": {
    "at": "2026-11-07T23:04:03.124924+00:00",
    "pool": "entered"
@@ -3214,12 +3218,20 @@
    "at": "2026-12-06T15:44:14.866634+00:00",
    "pool": "opposite"
   },
+  "[\"soccer_rules_ledger.json\", \"X-MLS-3.5-no\", [\"X-MLS-3.5-no:KXMLSTOTAL-26DEC06DALSTL\", \"no\"]]": {
+   "at": "2026-12-06T19:14:54.647358+00:00",
+   "pool": "opposite"
+  },
   "[\"soccer_rules_ledger.json\", \"X-MLS-3.5-yes\", [\"X-MLS-3.5-yes:KXMLSTOTAL-26DEC05NECLB\", \"yes\"]]": {
    "at": "2026-12-05T23:12:25.120768+00:00",
    "pool": "opposite"
   },
   "[\"soccer_rules_ledger.json\", \"X-MLS-3.5-yes\", [\"X-MLS-3.5-yes:KXMLSTOTAL-26DEC06CLTCIN\", \"yes\"]]": {
    "at": "2026-12-06T15:44:14.866634+00:00",
+   "pool": "opposite"
+  },
+  "[\"soccer_rules_ledger.json\", \"X-MLS-3.5-yes\", [\"X-MLS-3.5-yes:KXMLSTOTAL-26DEC06DALSTL\", \"yes\"]]": {
+   "at": "2026-12-06T19:14:54.647358+00:00",
    "pool": "opposite"
   },
   "[\"soccer_rules_ledger.json\", \"X-SaudiProLeague-2.5-yes\", [\"X-SaudiProLeague-2.5-yes:KXSAUDIPLTOTAL-26DEC05FAYFAT\", \"yes\"]]": {
@@ -10406,7 +10418,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-06T19:05:22.264572+00:00",
+ "last_run": "2026-12-06T19:14:54.647358+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -28716,14 +28728,14 @@
    ],
    "pid": "[\"sandbox\", \"mls_fade_home\", [\"mls_fade_home:KXMLSGAME-26DEC06CLTCIN-CLT\", \"b\"]]",
    "price": 0.56,
-   "profit": null,
+   "profit": -1.0,
    "scope": "soccer_p05",
-   "settled": null,
+   "settled": "2026-12-06T19:13:26+00:00",
    "side": "b",
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXAAAGASD-26DEC04-3.4950",
@@ -30763,14 +30775,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC06JUVUDI\", \"yes\"]]",
    "price": 0.46,
-   "profit": null,
+   "profit": 1.0947,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-06T19:01:57.652349+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXLALIGATOTAL-26DEC06GETVCF-3",
@@ -32666,6 +32678,33 @@
    "list": "pool",
    "logged": "2026-12-06T18:32:00.428916+00:00",
    "pid": "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-yes\", [\"X-LaLiga-3.5-yes:KXLALIGATOTAL-26DEC06ATMRBB\", \"yes\"]]",
+   "side": "yes",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-12-06T19:14:54.647358+00:00",
+   "contract": "KXMLSTOTAL-26DEC06DALSTL-4",
+   "list": "pool",
+   "logged": "2026-12-06T19:01:57.652349+00:00",
+   "pid": "[\"soccer_rules_ledger.json\", \"A1\", [\"A1:KXMLSTOTAL-26DEC06DALSTL\", \"no\"]]",
+   "side": "no",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-12-06T19:14:54.647358+00:00",
+   "contract": "KXMLSTOTAL-26DEC06DALSTL-4",
+   "list": "pool",
+   "logged": "2026-12-06T19:01:57.652349+00:00",
+   "pid": "[\"soccer_rules_ledger.json\", \"X-MLS-3.5-no\", [\"X-MLS-3.5-no:KXMLSTOTAL-26DEC06DALSTL\", \"no\"]]",
+   "side": "no",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-12-06T19:14:54.647358+00:00",
+   "contract": "KXMLSTOTAL-26DEC06DALSTL-4",
+   "list": "pool",
+   "logged": "2026-12-06T19:01:57.652349+00:00",
+   "pid": "[\"soccer_rules_ledger.json\", \"X-MLS-3.5-yes\", [\"X-MLS-3.5-yes:KXMLSTOTAL-26DEC06DALSTL\", \"yes\"]]",
    "side": "yes",
    "why": "active lanes are on both sides of this contract"
   }
