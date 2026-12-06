@@ -2699,6 +2699,9 @@
      "target": 0.3
     },
     {
+     "fill_px": 0.45,
+     "fill_volume": 4637.21,
+     "filled_at": "2026-12-06T01:51:00+00:00",
      "multiple": 3.0,
      "share": 0.5,
      "target": 0.45
@@ -2707,11 +2710,14 @@
    "logged": "2026-12-06T00:00:45.398766+00:00",
    "minutes_to_start": 59.0,
    "payout": null,
+   "pnl": 0.2121,
    "price": 0.15,
+   "roi": 1.3344,
+   "roi_2x": 0.8646,
    "side": "yes",
    "spread": 0.02,
    "spread_cost": -0.01,
-   "status": "open",
+   "status": "filled",
    "traded_to_entry": 2.42,
    "word": "Roberto Valenzuela Jr."
   },
@@ -2843,6 +2849,7 @@
   "KXBOXING-26DEC05ORTIZJMENDOZ": "2026-12-06T00:00:45.398766+00:00",
   "KXBOXING-26DEC05TSZYUVALENZ": "2026-12-06T00:00:45.398766+00:00",
   "KXBOXING-26DEC05VARGASJUAREZ": "2026-12-06T00:00:45.398766+00:00",
+  "KXBOXING-26DEC05VAZQUEPINEIR": "2026-12-06T02:00:53.652954+00:00",
   "KXBOXING-26DEC05WALKERROCHA": "2026-12-05T21:00:45.852117+00:00",
   "KXBOXING-26NOV06AOKUSOKHAHRA": "2026-11-06T08:00:17.982079+00:00",
   "KXBOXING-26NOV06FADELKUMAR": "2026-11-06T06:00:20.435378+00:00",
@@ -2966,16 +2973,16 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-06T01:48:03.921771+00:00",
+ "last_success": "2026-12-06T02:00:53.652954+00:00",
  "observations": {
-  "at": "2026-12-06T01:48:03.921771+00:00",
+  "at": "2026-12-06T02:00:53.652954+00:00",
   "entered": 0,
-  "events": 4,
+  "events": 5,
   "filled": 1,
   "no_start": 0,
-  "skipped": 0,
+  "skipped": 2,
   "unverified": 2,
-  "waiting": 55
+  "waiting": 54
  },
  "skips": {
   "KXBOXING-26DEC04ALIATKINS-ALI": {
@@ -3277,6 +3284,18 @@
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
    "start": "2026-12-06T00:00:00+00:00",
    "word": "Emiliano Vargas"
+  },
+  "KXBOXING-26DEC05VAZQUEPINEIR-PINEIR": {
+   "event": "KXBOXING-26DEC05VAZQUEPINEIR",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-06T02:40:00+00:00",
+   "word": "Stephanie Pineiro"
+  },
+  "KXBOXING-26DEC05VAZQUEPINEIR-VAZQUE": {
+   "event": "KXBOXING-26DEC05VAZQUEPINEIR",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-06T02:40:00+00:00",
+   "word": "Litzy Vazquez"
   },
   "KXBOXING-26DEC05WALKERROCHA-ROCHA": {
    "event": "KXBOXING-26DEC05WALKERROCHA",
