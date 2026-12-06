@@ -3109,6 +3109,10 @@
    "at": "2026-12-05T18:34:24.586284+00:00",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC06GENTOR\", \"yes\"]]": {
+   "at": "2026-12-06T10:14:14.179190+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_team_rules_ledger.json\", \"T1\", [\"T1:KXBUNDESLIGATEAMTOTAL-26NOV07RBLFCA:away\", \"yes\"]]": {
    "at": "2026-11-07T14:03:40.378413+00:00",
    "pool": "entered"
@@ -10148,7 +10152,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-06T10:06:07.221127+00:00",
+ "last_run": "2026-12-06T10:14:14.179190+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -29886,6 +29890,31 @@
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXSERIEATOTAL-26DEC06GENTOR-3",
+   "entered_at": "2026-12-06T10:14:14.179190+00:00",
+   "entities": [
+    "Genoa",
+    "Torino"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC06GENTOR\", \"yes\"]]",
+   "lane": "X-SerieA-2.5-yes",
+   "logged": "2026-12-06T10:02:03.395047+00:00",
+   "matched": [
+    "Genoa",
+    "Torino"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC06GENTOR\", \"yes\"]]",
+   "price": 0.4,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
    "status": "open"
   }
  ],
