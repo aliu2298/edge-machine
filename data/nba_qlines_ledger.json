@@ -8,9 +8,9 @@
  },
  "error": null,
  "games_through": "2026-12-05",
- "last_live_read": "2026-12-06T20:00:30.870589+00:00",
- "last_run": "2026-12-06T21:00:30.865169+00:00",
- "last_settle": "2026-12-06T21:00:30.865169+00:00",
+ "last_live_read": "2026-12-06T21:30:30.924531+00:00",
+ "last_run": "2026-12-06T21:30:30.924531+00:00",
+ "last_settle": "2026-12-06T21:30:30.924531+00:00",
  "looks": {
   "401909314": {
    "at": "2026-11-24T23:30:33.063986+00:00",
@@ -2035,6 +2035,31 @@
    "night": "2026-12-06",
    "priced": 12,
    "skipped": {}
+  },
+  "401937097": {
+   "at": "2026-12-06T21:30:30.924531+00:00",
+   "entered": {
+    "1H over blind": 1,
+    "1H under blind": 1,
+    "1Q over blind": 1,
+    "1Q under blind": 1,
+    "1Q under cheap": 1,
+    "2H over": 1,
+    "2H over blind": 1,
+    "2H under blind": 1,
+    "2Q over blind": 1,
+    "2Q under blind": 1,
+    "2Q under cheap": 1,
+    "3Q over blind": 1,
+    "3Q under blind": 1,
+    "4Q over blind": 1,
+    "4Q under blind": 1
+   },
+   "game": "MIL @ UTAH",
+   "lead_min": 29.5,
+   "night": "2026-12-06",
+   "priced": 12,
+   "skipped": {}
   }
  },
  "registered": "2026-11-23",
@@ -3670,6 +3695,34 @@
      "ticker": "KXNBA2HTOTAL-26NOV30NOPSAC-103",
      "v1_line": 100.5,
      "value": 0.0649
+    },
+    {
+     "ask": 0.8,
+     "bid": 0.78,
+     "direction": "over",
+     "entered": "2026-12-06T21:30:30.924531+00:00",
+     "game": "MIL @ UTAH",
+     "game_id": "401937097",
+     "games": 23,
+     "id": "nba_qlines_v2_2H_over_cushion:KXNBA2HTOTAL-26DEC06MILUTA-107",
+     "kind": "cushion",
+     "lead_min": 29.5,
+     "line": 100.5,
+     "night": "2026-12-06",
+     "no_ask": 0.22,
+     "offset": 6.0,
+     "price": 0.8,
+     "rate": 0.913,
+     "rule": "nba_qlines_v2_2H_over_cushion",
+     "rung": 106.5,
+     "section": "2H",
+     "side": "yes",
+     "start": "2026-12-06T22:00:00+00:00",
+     "status": "open",
+     "team": "MIL",
+     "ticker": "KXNBA2HTOTAL-26DEC06MILUTA-107",
+     "v1_line": 100.5,
+     "value": 0.1018
     }
    ]
   },
@@ -3804,6 +3857,34 @@
      "ticker": "KXNBA2HTOTAL-26DEC06PHXHOU-100",
      "v1_line": 100.5,
      "value": 0.1653
+    },
+    {
+     "ask": 0.8,
+     "bid": 0.78,
+     "direction": "over",
+     "entered": "2026-12-06T21:30:30.924531+00:00",
+     "game": "MIL @ UTAH",
+     "game_id": "401937097",
+     "games": 23,
+     "id": "nba_qlines_v2_2H_over_value:KXNBA2HTOTAL-26DEC06MILUTA-107",
+     "kind": "value",
+     "lead_min": 29.5,
+     "line": 100.5,
+     "night": "2026-12-06",
+     "no_ask": 0.22,
+     "offset": 6.0,
+     "price": 0.8,
+     "rate": 0.913,
+     "rule": "nba_qlines_v2_2H_over_value",
+     "rung": 106.5,
+     "section": "2H",
+     "side": "yes",
+     "start": "2026-12-06T22:00:00+00:00",
+     "status": "open",
+     "team": "MIL",
+     "ticker": "KXNBA2HTOTAL-26DEC06MILUTA-107",
+     "v1_line": 100.5,
+     "value": 0.1018
     }
    ]
   },
@@ -9658,6 +9739,32 @@
       "PHX": "19/21"
      },
      "ticker": "KXNBA1HTOTAL-26DEC06PHXHOU-106"
+    },
+    {
+     "ask": 0.73,
+     "bid": 0.71,
+     "direction": "over",
+     "entered": "2026-12-06T21:30:30.924531+00:00",
+     "game": "MIL @ UTAH",
+     "game_id": "401937097",
+     "id": "qlines_1H_over_blind:KXNBA1HTOTAL-26DEC06MILUTA-106",
+     "lead_min": 29.5,
+     "line": 104.5,
+     "night": "2026-12-06",
+     "no_ask": 0.29,
+     "offset": 1,
+     "price": 0.73,
+     "rule": "qlines_1H_over_blind",
+     "rung": 105.5,
+     "section": "1H",
+     "side": "yes",
+     "start": "2026-12-06T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "14/23",
+      "UTAH": "20/23"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC06MILUTA-106"
     }
    ]
   },
@@ -12365,6 +12472,32 @@
       "PHX": "16/21"
      },
      "ticker": "KXNBA1HTOTAL-26DEC06PHXHOU-120"
+    },
+    {
+     "ask": 0.31,
+     "bid": 0.3,
+     "direction": "under",
+     "entered": "2026-12-06T21:30:30.924531+00:00",
+     "game": "MIL @ UTAH",
+     "game_id": "401937097",
+     "id": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC06MILUTA-120",
+     "lead_min": 29.5,
+     "line": 119.5,
+     "night": "2026-12-06",
+     "no_ask": 0.7,
+     "offset": 0,
+     "price": 0.7,
+     "rule": "qlines_1H_under_blind",
+     "rung": 119.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-12-06T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "18/23",
+      "UTAH": "19/23"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC06MILUTA-120"
     }
    ]
   },
@@ -15003,6 +15136,32 @@
       "PHX": "14/21"
      },
      "ticker": "KXNBA1QTOTAL-26DEC06PHXHOU-52"
+    },
+    {
+     "ask": 0.71,
+     "bid": 0.7,
+     "direction": "over",
+     "entered": "2026-12-06T21:30:30.924531+00:00",
+     "game": "MIL @ UTAH",
+     "game_id": "401937097",
+     "id": "qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC06MILUTA-53",
+     "lead_min": 29.5,
+     "line": 51.5,
+     "night": "2026-12-06",
+     "no_ask": 0.3,
+     "offset": 1,
+     "price": 0.71,
+     "rule": "qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "yes",
+     "start": "2026-12-06T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "14/23",
+      "UTAH": "15/23"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC06MILUTA-53"
     }
    ]
   },
@@ -17712,6 +17871,32 @@
       "PHX": "15/21"
      },
      "ticker": "KXNBA1QTOTAL-26DEC06PHXHOU-60"
+    },
+    {
+     "ask": 0.43,
+     "bid": 0.42,
+     "direction": "under",
+     "entered": "2026-12-06T21:30:30.924531+00:00",
+     "game": "MIL @ UTAH",
+     "game_id": "401937097",
+     "id": "qlines_1Q_under_blind:KXNBA1QTOTAL-26DEC06MILUTA-59",
+     "lead_min": 29.5,
+     "line": 59.5,
+     "night": "2026-12-06",
+     "no_ask": 0.58,
+     "offset": 1,
+     "price": 0.58,
+     "rule": "qlines_1Q_under_blind",
+     "rung": 58.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-06T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "20/23",
+      "UTAH": "16/23"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC06MILUTA-59"
     }
    ]
   },
@@ -17748,6 +17933,33 @@
       "POR": "15/22"
      },
      "ticker": "KXNBA1QTOTAL-26DEC05MEMPOR-59"
+    },
+    {
+     "ask": 0.43,
+     "bid": 0.42,
+     "direction": "under",
+     "entered": "2026-12-06T21:30:30.924531+00:00",
+     "game": "MIL @ UTAH",
+     "game_id": "401937097",
+     "id": "qlines_1Q_under_cheap:KXNBA1QTOTAL-26DEC06MILUTA-59",
+     "lead_min": 29.5,
+     "line": 59.5,
+     "matches": "qlines_1Q_under_blind:KXNBA1QTOTAL-26DEC06MILUTA-59",
+     "night": "2026-12-06",
+     "no_ask": 0.58,
+     "offset": 1,
+     "price": 0.58,
+     "rule": "qlines_1Q_under_cheap",
+     "rung": 58.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-06T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "20/23",
+      "UTAH": "16/23"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC06MILUTA-59"
     }
    ]
   },
@@ -17970,6 +18182,36 @@
       "PHX": "17/21"
      },
      "ticker": "KXNBA2HTOTAL-26DEC06PHXHOU-102"
+    },
+    {
+     "ask": 0.91,
+     "bid": 0.88,
+     "direction": "over",
+     "entered": "2026-12-06T21:30:30.924531+00:00",
+     "game": "MIL @ UTAH",
+     "game_id": "401937097",
+     "id": "qlines_2H_over:KXNBA2HTOTAL-26DEC06MILUTA-101",
+     "lead_min": 29.5,
+     "line": 100.5,
+     "matches": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC06MILUTA-101",
+     "night": "2026-12-06",
+     "no_ask": 0.12,
+     "offset": 0,
+     "price": 0.91,
+     "qualifying": [
+      "MIL"
+     ],
+     "rule": "qlines_2H_over",
+     "rung": 100.5,
+     "section": "2H",
+     "side": "yes",
+     "start": "2026-12-06T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "23/23",
+      "UTAH": "20/23"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC06MILUTA-101"
     }
    ]
   },
@@ -18642,6 +18884,32 @@
       "PHX": "17/21"
      },
      "ticker": "KXNBA2HTOTAL-26DEC06PHXHOU-102"
+    },
+    {
+     "ask": 0.91,
+     "bid": 0.88,
+     "direction": "over",
+     "entered": "2026-12-06T21:30:30.924531+00:00",
+     "game": "MIL @ UTAH",
+     "game_id": "401937097",
+     "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC06MILUTA-101",
+     "lead_min": 29.5,
+     "line": 100.5,
+     "night": "2026-12-06",
+     "no_ask": 0.12,
+     "offset": 0,
+     "price": 0.91,
+     "rule": "qlines_2H_over_blind",
+     "rung": 100.5,
+     "section": "2H",
+     "side": "yes",
+     "start": "2026-12-06T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "23/23",
+      "UTAH": "20/23"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC06MILUTA-101"
     }
    ]
   },
@@ -19730,6 +19998,32 @@
       "PHX": "14/21"
      },
      "ticker": "KXNBA2HTOTAL-26DEC06PHXHOU-116"
+    },
+    {
+     "ask": 0.57,
+     "bid": 0.56,
+     "direction": "under",
+     "entered": "2026-12-06T21:30:30.924531+00:00",
+     "game": "MIL @ UTAH",
+     "game_id": "401937097",
+     "id": "qlines_2H_under_blind:KXNBA2HTOTAL-26DEC06MILUTA-115",
+     "lead_min": 29.5,
+     "line": 115.5,
+     "night": "2026-12-06",
+     "no_ask": 0.44,
+     "offset": 1,
+     "price": 0.44,
+     "rule": "qlines_2H_under_blind",
+     "rung": 114.5,
+     "section": "2H",
+     "side": "no",
+     "start": "2026-12-06T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "9/23",
+      "UTAH": "15/23"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC06MILUTA-115"
     }
    ]
   },
@@ -22156,6 +22450,32 @@
       "PHX": "17/21"
      },
      "ticker": "KXNBA2QTOTAL-26DEC06PHXHOU-52"
+    },
+    {
+     "ask": 0.74,
+     "bid": 0.72,
+     "direction": "over",
+     "entered": "2026-12-06T21:30:30.924531+00:00",
+     "game": "MIL @ UTAH",
+     "game_id": "401937097",
+     "id": "qlines_2Q_over_blind:KXNBA2QTOTAL-26DEC06MILUTA-51",
+     "lead_min": 29.5,
+     "line": 50.5,
+     "night": "2026-12-06",
+     "no_ask": 0.28,
+     "offset": 0,
+     "price": 0.74,
+     "rule": "qlines_2Q_over_blind",
+     "rung": 50.5,
+     "section": "2Q",
+     "side": "yes",
+     "start": "2026-12-06T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "16/23",
+      "UTAH": "18/23"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC06MILUTA-51"
     }
    ]
   },
@@ -24793,6 +25113,32 @@
       "PHX": "16/21"
      },
      "ticker": "KXNBA2QTOTAL-26DEC06PHXHOU-64"
+    },
+    {
+     "ask": 0.22,
+     "bid": 0.21,
+     "direction": "under",
+     "entered": "2026-12-06T21:30:30.924531+00:00",
+     "game": "MIL @ UTAH",
+     "game_id": "401937097",
+     "id": "qlines_2Q_under_blind:KXNBA2QTOTAL-26DEC06MILUTA-63",
+     "lead_min": 29.5,
+     "line": 63.5,
+     "night": "2026-12-06",
+     "no_ask": 0.79,
+     "offset": 1,
+     "price": 0.79,
+     "rule": "qlines_2Q_under_blind",
+     "rung": 62.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-12-06T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "17/23",
+      "UTAH": "19/23"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC06MILUTA-63"
     }
    ]
   },
@@ -24829,6 +25175,33 @@
       "POR": "11/22"
      },
      "ticker": "KXNBA2QTOTAL-26DEC05MEMPOR-63"
+    },
+    {
+     "ask": 0.22,
+     "bid": 0.21,
+     "direction": "under",
+     "entered": "2026-12-06T21:30:30.924531+00:00",
+     "game": "MIL @ UTAH",
+     "game_id": "401937097",
+     "id": "qlines_2Q_under_cheap:KXNBA2QTOTAL-26DEC06MILUTA-63",
+     "lead_min": 29.5,
+     "line": 63.5,
+     "matches": "qlines_2Q_under_blind:KXNBA2QTOTAL-26DEC06MILUTA-63",
+     "night": "2026-12-06",
+     "no_ask": 0.79,
+     "offset": 1,
+     "price": 0.79,
+     "rule": "qlines_2Q_under_cheap",
+     "rung": 62.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-12-06T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "17/23",
+      "UTAH": "19/23"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC06MILUTA-63"
     }
    ]
   },
@@ -27012,6 +27385,32 @@
       "PHX": "18/21"
      },
      "ticker": "KXNBA3QTOTAL-26DEC06PHXHOU-55"
+    },
+    {
+     "ask": 0.73,
+     "bid": 0.7,
+     "direction": "over",
+     "entered": "2026-12-06T21:30:30.924531+00:00",
+     "game": "MIL @ UTAH",
+     "game_id": "401937097",
+     "id": "qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC06MILUTA-55",
+     "lead_min": 29.5,
+     "line": 53.5,
+     "night": "2026-12-06",
+     "no_ask": 0.3,
+     "offset": 1,
+     "price": 0.73,
+     "rule": "qlines_3Q_over_blind",
+     "rung": 54.5,
+     "section": "3Q",
+     "side": "yes",
+     "start": "2026-12-06T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "20/23",
+      "UTAH": "15/23"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC06MILUTA-55"
     }
    ]
   },
@@ -29204,6 +29603,32 @@
       "PHX": "18/21"
      },
      "ticker": "KXNBA3QTOTAL-26DEC06PHXHOU-65"
+    },
+    {
+     "ask": 0.31,
+     "bid": 0.27,
+     "direction": "under",
+     "entered": "2026-12-06T21:30:30.924531+00:00",
+     "game": "MIL @ UTAH",
+     "game_id": "401937097",
+     "id": "qlines_3Q_under_blind:KXNBA3QTOTAL-26DEC06MILUTA-65",
+     "lead_min": 29.5,
+     "line": 64.5,
+     "night": "2026-12-06",
+     "no_ask": 0.73,
+     "offset": 0,
+     "price": 0.73,
+     "rule": "qlines_3Q_under_blind",
+     "rung": 64.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-06T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "12/23",
+      "UTAH": "20/23"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC06MILUTA-65"
     }
    ]
   },
@@ -31397,6 +31822,32 @@
       "PHX": "15/21"
      },
      "ticker": "KXNBA4QTOTAL-26DEC06PHXHOU-49"
+    },
+    {
+     "ask": 0.79,
+     "bid": 0.76,
+     "direction": "over",
+     "entered": "2026-12-06T21:30:30.924531+00:00",
+     "game": "MIL @ UTAH",
+     "game_id": "401937097",
+     "id": "qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC06MILUTA-50",
+     "lead_min": 29.5,
+     "line": 48.5,
+     "night": "2026-12-06",
+     "no_ask": 0.24,
+     "offset": 1,
+     "price": 0.79,
+     "rule": "qlines_4Q_over_blind",
+     "rung": 49.5,
+     "section": "4Q",
+     "side": "yes",
+     "start": "2026-12-06T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "18/23",
+      "UTAH": "18/23"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC06MILUTA-50"
     }
    ]
   },
@@ -34109,6 +34560,32 @@
       "PHX": "19/21"
      },
      "ticker": "KXNBA4QTOTAL-26DEC06PHXHOU-63"
+    },
+    {
+     "ask": 0.29,
+     "bid": 0.28,
+     "direction": "under",
+     "entered": "2026-12-06T21:30:30.924531+00:00",
+     "game": "MIL @ UTAH",
+     "game_id": "401937097",
+     "id": "qlines_4Q_under_blind:KXNBA4QTOTAL-26DEC06MILUTA-62",
+     "lead_min": 29.5,
+     "line": 62.5,
+     "night": "2026-12-06",
+     "no_ask": 0.72,
+     "offset": 1,
+     "price": 0.72,
+     "rule": "qlines_4Q_under_blind",
+     "rung": 61.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2026-12-06T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "18/23",
+      "UTAH": "18/23"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC06MILUTA-62"
     }
    ]
   },
@@ -34699,6 +35176,33 @@
       "PHX": "19/21"
      },
      "ticker": "KXNBA1HTOTAL-26DEC06PHXHOU-106"
+    },
+    {
+     "ask": 0.73,
+     "bid": 0.71,
+     "direction": "over",
+     "entered": "2026-12-06T21:30:30.924531+00:00",
+     "faded_from": "qlines_1H_over_blind",
+     "game": "MIL @ UTAH",
+     "game_id": "401937097",
+     "id": "qlines_fade_qlines_1H_over_blind:KXNBA1HTOTAL-26DEC06MILUTA-106",
+     "lead_min": 29.5,
+     "line": 104.5,
+     "night": "2026-12-06",
+     "no_ask": 0.29,
+     "offset": 1,
+     "price": 0.29,
+     "rule": "qlines_fade_qlines_1H_over_blind",
+     "rung": 105.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-12-06T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "14/23",
+      "UTAH": "20/23"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC06MILUTA-106"
     }
    ]
   },
@@ -35030,6 +35534,33 @@
       "PHX": "14/21"
      },
      "ticker": "KXNBA1QTOTAL-26DEC06PHXHOU-52"
+    },
+    {
+     "ask": 0.71,
+     "bid": 0.7,
+     "direction": "over",
+     "entered": "2026-12-06T21:30:30.924531+00:00",
+     "faded_from": "qlines_1Q_over_blind",
+     "game": "MIL @ UTAH",
+     "game_id": "401937097",
+     "id": "qlines_fade_qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC06MILUTA-53",
+     "lead_min": 29.5,
+     "line": 51.5,
+     "night": "2026-12-06",
+     "no_ask": 0.3,
+     "offset": 1,
+     "price": 0.3,
+     "rule": "qlines_fade_qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-06T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "14/23",
+      "UTAH": "15/23"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC06MILUTA-53"
     }
    ]
   },
@@ -35256,6 +35787,33 @@
       "PHX": "17/21"
      },
      "ticker": "KXNBA2QTOTAL-26DEC06PHXHOU-52"
+    },
+    {
+     "ask": 0.74,
+     "bid": 0.72,
+     "direction": "over",
+     "entered": "2026-12-06T21:30:30.924531+00:00",
+     "faded_from": "qlines_2Q_over_blind",
+     "game": "MIL @ UTAH",
+     "game_id": "401937097",
+     "id": "qlines_fade_qlines_2Q_over_blind:KXNBA2QTOTAL-26DEC06MILUTA-51",
+     "lead_min": 29.5,
+     "line": 50.5,
+     "night": "2026-12-06",
+     "no_ask": 0.28,
+     "offset": 0,
+     "price": 0.28,
+     "rule": "qlines_fade_qlines_2Q_over_blind",
+     "rung": 50.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-12-06T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "16/23",
+      "UTAH": "18/23"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC06MILUTA-51"
     }
    ]
   },
@@ -35450,6 +36008,33 @@
       "PHX": "18/21"
      },
      "ticker": "KXNBA3QTOTAL-26DEC06PHXHOU-55"
+    },
+    {
+     "ask": 0.73,
+     "bid": 0.7,
+     "direction": "over",
+     "entered": "2026-12-06T21:30:30.924531+00:00",
+     "faded_from": "qlines_3Q_over_blind",
+     "game": "MIL @ UTAH",
+     "game_id": "401937097",
+     "id": "qlines_fade_qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC06MILUTA-55",
+     "lead_min": 29.5,
+     "line": 53.5,
+     "night": "2026-12-06",
+     "no_ask": 0.3,
+     "offset": 1,
+     "price": 0.3,
+     "rule": "qlines_fade_qlines_3Q_over_blind",
+     "rung": 54.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-06T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "20/23",
+      "UTAH": "15/23"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC06MILUTA-55"
     }
    ]
   },
@@ -35644,6 +36229,33 @@
       "PHX": "15/21"
      },
      "ticker": "KXNBA4QTOTAL-26DEC06PHXHOU-49"
+    },
+    {
+     "ask": 0.79,
+     "bid": 0.76,
+     "direction": "over",
+     "entered": "2026-12-06T21:30:30.924531+00:00",
+     "faded_from": "qlines_4Q_over_blind",
+     "game": "MIL @ UTAH",
+     "game_id": "401937097",
+     "id": "qlines_fade_qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC06MILUTA-50",
+     "lead_min": 29.5,
+     "line": 48.5,
+     "night": "2026-12-06",
+     "no_ask": 0.24,
+     "offset": 1,
+     "price": 0.24,
+     "rule": "qlines_fade_qlines_4Q_over_blind",
+     "rung": 49.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2026-12-06T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "18/23",
+      "UTAH": "18/23"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC06MILUTA-50"
     }
    ]
   },
@@ -35720,12 +36332,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-03T01:30:39.672385+00:00",
-   "due": 1,
-   "games": 0,
-   "new": 9
-  },
   {
    "at": "2026-12-03T02:00:35.496058+00:00",
    "due": 0,
@@ -36025,6 +36631,12 @@
    "due": 0,
    "games": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-06T21:30:30.924531+00:00",
+   "due": 1,
+   "games": 0,
+   "new": 22
   }
  ],
  "schedule": [
