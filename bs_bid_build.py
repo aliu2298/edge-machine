@@ -76,6 +76,11 @@ def _days(state, g):
     return f"{len(days)} event day{'s' if len(days) != 1 else ''} read, {fmt.when(days[0])} to {fmt.when(days[-1])}" if days else "No event read yet"
 
 
+def _plural(unit, n):
+    """'match' -> 'matches' (2026-12-03: it read '348 matchs')."""
+    return unit if n == 1 else unit + ("es" if unit.endswith(("ch", "sh", "s", "x")) else "s")
+
+
 def section(groups, state=None, anchor="bs-bid", title="Before-start bid · paper watch"):
     """One <section> for the given groups: the rule once, then a record table per row."""
     state = state if state is not None else B.load()
@@ -85,8 +90,8 @@ def section(groups, state=None, anchor="bs-bid", title="Before-start bid · pape
     rowsh = ""
     for g in groups:
         cfg, r = B.GROUPS[g], rec[g]
-        rowsh += (f'<h3 id="{anchor}-{g}">{e(cfg["label"])} · {e(cfg["watch"])}</h3>'
-                  f'<p class="sm">{e(r["games"])} {e(cfg["unit"])}{"" if r["games"] == 1 else "s"} watched, {e(r["headline"]["n"])} fill{"" if r["headline"]["n"] == 1 else "s"} so far. '
+        rowsh += (f'<h3 id="{anchor}-{g}">{e(cfg["label"])} · {e("retired " + cfg["retired"]["on"] if cfg.get("retired") else cfg["watch"])}</h3>'
+                  f'<p class="sm">{e(r["games"])} {e(_plural(cfg["unit"], r["games"]))} watched, {e(r["headline"]["n"])} fill{"" if r["headline"]["n"] == 1 else "s"} so far. '
                   f'{e(r["read"][0].upper() + r["read"][1:])}. {e(_days(state, g))}.</p>'
                   f'<p class="sm mut">{e(LEAD[g])}. {e(FEES[cfg["maker"]])}.</p>' + _table(r) + _entries(state, g))
     reads = "".join(f"<li><b>Read, {e(B.GROUPS[g]['label'])}</b> {e(READ[g])}</li>" for g in groups)
