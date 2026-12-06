@@ -473,6 +473,55 @@ else:
     else:
         ok(True, "pr-tests.yml is read-only, pinned, and runs every root test")
 
+
+
+def _shard_faults(text):
+    """A split run must still cover every file: machines 0..N-1, divisor N."""
+    text = _strip_comments(text)
+    listed = re.search(r"(?m)^[ \t]*shard[ \t]*:[ \t]*\[([^\]]*)\]", text)
+    count = re.search(r"""(?m)^[ \t]*SHARDS[ \t]*:[ \t]*["']?(\d+)["']?[ \t]*$""", text)
+    uses_split = re.search(r"%[ \t]*SHARDS\b", text) is not None
+    if not listed and not count and not uses_split:
+        return []
+    if not (listed and count and uses_split):
+        return ["the test split is half set up (machine list, SHARDS, or the i % SHARDS filter is missing)"]
+    faults = []
+    try:
+        machines = [int(x) for x in listed.group(1).split(",") if x.strip()]
+    except ValueError:
+        return ["the machine list is not whole numbers"]
+    n = int(count.group(1))
+    if n < 1 or machines != list(range(n)):
+        faults.append(f"machines {machines} do not cover 0..{n - 1}, so some test files never run")
+    if not re.search(r"SHARD[ \t]*:[ \t]*\$\{\{[ \t]*matrix\.shard[ \t]*\}\}", text):
+        faults.append("SHARD is not the machine's own number")
+    if not re.search(r"\(\([ \t]*i[ \t]*%[ \t]*SHARDS[ \t]*\)\)[ \t]*-ne[ \t]*\"\$SHARD\"", text):
+        faults.append("the filter is not i % SHARDS against this machine's number")
+    return faults
+
+
+print("\nthe split across machines still runs every test file")
+if os.path.isfile(WORKFLOW):
+    _split = _shard_faults(open(WORKFLOW, encoding="utf-8").read())
+    for _f in _split:
+        ok(False, _f)
+    if not _split:
+        ok(True, "every root test file lands on exactly one machine")
+_SPLIT_GOOD = (
+    "    strategy:\n      matrix:\n        shard: [0, 1, 2, 3]\n"
+    "    env:\n      SHARD: ${{ matrix.shard }}\n      SHARDS: \"4\"\n"
+    "          if [ $((i % SHARDS)) -ne \"$SHARD\" ]; then\n")
+ok(_shard_faults(_SPLIT_GOOD) == [], "accepts four machines with a divisor of four")
+ok(_shard_faults("jobs:\n  test:\n    steps: []\n") == [], "accepts a run that is not split")
+ok(bool(_shard_faults(_SPLIT_GOOD.replace("[0, 1, 2, 3]", "[0, 1, 2]"))),
+   "rejects a machine list one short of the divisor")
+ok(bool(_shard_faults(_SPLIT_GOOD.replace('"4"', '"5"'))),
+   "rejects a divisor larger than the machine list")
+ok(bool(_shard_faults(_SPLIT_GOOD.replace("${{ matrix.shard }}", '"0"'))),
+   "rejects every machine running the same slice")
+ok(bool(_shard_faults(_SPLIT_GOOD.replace("i % SHARDS", "i % 2"))),
+   "rejects a filter that ignores the divisor")
+
 print("\nthe checker rejects a workflow that would hide a failure")
 _BAD = [
     ("no pull_request event",
