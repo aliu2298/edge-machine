@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-06T17:02:16.564681+00:00",
+ "last_run": "2026-12-06T17:47:04.183199+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -7395,11 +7395,14 @@
      "line": 2.5,
      "logged": "2026-12-06T13:47:08.683412+00:00",
      "match": "Athletic Club v Real Madrid",
+     "payout": 0.0,
      "price": 0.67,
+     "profit": -100.0,
      "rule": "X-LaLiga-2.5-yes",
+     "settled": "2026-12-06T17:47:04.183199+00:00",
      "side": "yes",
      "start": "2026-12-06T15:15Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXLALIGATOTAL-26DEC06ATHRMA-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Athletic Club v Real Madrid \u00b7 Over 2.5 YES 0.67"
@@ -7575,11 +7578,14 @@
      "line": 3.5,
      "logged": "2026-12-06T13:47:08.683412+00:00",
      "match": "Athletic Club v Real Madrid",
+     "payout": 1.0,
      "price": 0.57,
+     "profit": 70.31,
      "rule": "X-LaLiga-3.5-no",
+     "settled": "2026-12-06T17:47:04.183199+00:00",
      "side": "no",
      "start": "2026-12-06T15:15Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLALIGATOTAL-26DEC06ATHRMA-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Athletic Club v Real Madrid \u00b7 Under 3.5 NO 0.57"
@@ -7755,11 +7761,14 @@
      "line": 3.5,
      "logged": "2026-12-06T13:47:08.683412+00:00",
      "match": "Athletic Club v Real Madrid",
+     "payout": 0.0,
      "price": 0.44,
+     "profit": -100.0,
      "rule": "X-LaLiga-3.5-yes",
+     "settled": "2026-12-06T17:47:04.183199+00:00",
      "side": "yes",
      "start": "2026-12-06T15:15Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXLALIGATOTAL-26DEC06ATHRMA-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Athletic Club v Real Madrid \u00b7 Over 3.5 YES 0.44"
@@ -8434,14 +8443,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-05T14:47:07.010182+00:00",
-   "candidates": 3,
-   "due": 5,
-   "labelled": 5,
-   "matched": 3,
-   "new": 1
-  },
-  {
    "at": "2026-12-05T15:01:38.961874+00:00",
    "candidates": 2,
    "due": 4,
@@ -8839,6 +8840,14 @@
    "due": 2,
    "labelled": 2,
    "matched": 1,
+   "new": 0
+  },
+  {
+   "at": "2026-12-06T17:47:04.183199+00:00",
+   "candidates": 0,
+   "due": 0,
+   "labelled": 0,
+   "matched": 0,
    "new": 0
   }
  ],
