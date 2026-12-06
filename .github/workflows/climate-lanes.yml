@@ -44,7 +44,9 @@ jobs:
       - name: Tests
         env:
           EDGE_SETTLE_ONLY: ""     # the tests exercise entries: never in settle-only mode
-        run: python3 test_climate_lanes.py
+        run: |
+          python3 test_climate_lanes.py
+          python3 test_climate_cool_step.py
       - name: Read tomorrow's ladders (10 pm ET window) and grade settled days
         run: python3 climate_lanes.py
       - name: Save records
@@ -56,5 +58,6 @@ jobs:
           git config user.email "77032228+aliu2298@users.noreply.github.com"
           python3 save_records.py --message "Weather paper lanes" \
             --add data/climate_lanes_ledger.json \
+            --optional data/climate_cool_step_ledger.json \
             --regenerate "python3 climate_lanes.py" \
             --after "gh workflow run sandbox-tracker.yml --ref main"

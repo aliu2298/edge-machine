@@ -46,7 +46,9 @@ def running(page, start=None, end=None):
         live = prod and ("Live" in _text(rec) or "live" in _text(_cell(summ, "Stage")).lower())
         w = WL.search(_text(rec))
         r = PCT.search(_text(ret))
-        out.append(dict(key=f'{_attr(attrs, "source")}|{_attr(attrs, "sport")}', name=_text(nm.group(1)) if nm else _attr(attrs, "source"),
+        par = re.search(r'class="sp-parent[^"]*">(.*?)</span>', summ, re.S)
+        out.append(dict(key=f'{_attr(attrs, "source")}|{_attr(attrs, "sport")}',
+                        name=(_text(nm.group(1)) if nm else _attr(attrs, "source")) + (f" · {_text(par.group(1))}" if par else ""),
                         n=(int(w.group(1)) + int(w.group(2))) if w else 0, roi=(float(r.group(1).replace("−", "-")) / 100) if r else None,
                         prod=prod, live=live))
     return out
