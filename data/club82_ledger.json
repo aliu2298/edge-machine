@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-06",
- "last_run": "2026-12-06T16:00:30.694320+00:00",
+ "last_run": "2026-12-06T16:15:27.939507+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -8123,16 +8123,19 @@
      "logged": "2026-12-06T13:15:32.507583+00:00",
      "match": "Everton v Fulham",
      "opponent": "Fulham",
+     "payout": 1.0,
      "price": 0.41,
+     "profit": 134.23,
      "qualifying": false,
      "rates": {
       "away": "2/13",
       "home": "4/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-06T16:15:27.939507+00:00",
      "side": "yes",
      "start": "2026-12-06T14:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Everton",
      "team_side": "home",
      "ticker": "KXEPLTEAMTOTAL-26DEC06EVEFUL-EVE2"
@@ -8149,16 +8152,19 @@
      "logged": "2026-12-06T13:15:32.507583+00:00",
      "match": "Everton v Fulham",
      "opponent": "Everton",
+     "payout": 1.0,
      "price": 0.31,
+     "profit": 207.72,
      "qualifying": false,
      "rates": {
       "away": "2/13",
       "home": "4/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-06T16:15:27.939507+00:00",
      "side": "yes",
      "start": "2026-12-06T14:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Fulham",
      "team_side": "away",
      "ticker": "KXEPLTEAMTOTAL-26DEC06EVEFUL-FUL2"
@@ -8175,16 +8181,19 @@
      "logged": "2026-12-06T13:15:32.507583+00:00",
      "match": "Newcastle United v Sunderland",
      "opponent": "Sunderland",
+     "payout": 0.0,
      "price": 0.52,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "1/13",
       "home": "7/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-06T16:15:27.939507+00:00",
      "side": "yes",
      "start": "2026-12-06T14:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Newcastle United",
      "team_side": "home",
      "ticker": "KXEPLTEAMTOTAL-26DEC06NEWSUN-NEW2"
@@ -8201,16 +8210,19 @@
      "logged": "2026-12-06T13:15:32.507583+00:00",
      "match": "Newcastle United v Sunderland",
      "opponent": "Newcastle United",
+     "payout": 0.0,
      "price": 0.22,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "1/13",
       "home": "7/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-06T16:15:27.939507+00:00",
      "side": "yes",
      "start": "2026-12-06T14:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Sunderland",
      "team_side": "away",
      "ticker": "KXEPLTEAMTOTAL-26DEC06NEWSUN-SUN2"
@@ -8227,16 +8239,19 @@
      "logged": "2026-12-06T13:15:32.507583+00:00",
      "match": "Lazio v Atalanta",
      "opponent": "Atalanta",
+     "payout": 1.0,
      "price": 0.61,
+     "profit": 59.58,
      "qualifying": false,
      "rates": {
       "away": "7/13",
       "home": "10/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-06T16:15:27.939507+00:00",
      "side": "yes",
      "start": "2026-12-06T14:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Lazio",
      "team_side": "home",
      "ticker": "KXSERIEATEAMTOTAL-26DEC06LAZATA-LAZ2"
@@ -8253,16 +8268,19 @@
      "logged": "2026-12-06T13:15:32.507583+00:00",
      "match": "Lazio v Atalanta",
      "opponent": "Lazio",
+     "payout": 1.0,
      "price": 0.42,
+     "profit": 128.81,
      "qualifying": false,
      "rates": {
       "away": "7/13",
       "home": "10/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-06T16:15:27.939507+00:00",
      "side": "yes",
      "start": "2026-12-06T14:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Atalanta",
      "team_side": "away",
      "ticker": "KXSERIEATEAMTOTAL-26DEC06LAZATA-ATA2"
@@ -8279,16 +8297,19 @@
      "logged": "2026-12-06T13:15:32.507583+00:00",
      "match": "Troyes v Lyon",
      "opponent": "Lyon",
+     "payout": 0.0,
      "price": 0.3,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "5/12",
       "home": "4/12"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-06T16:15:27.939507+00:00",
      "side": "yes",
      "start": "2026-12-06T14:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Troyes",
      "team_side": "home",
      "ticker": "KXLIGUE1TEAMTOTAL-26DEC06ESTOL-EST2"
@@ -8305,16 +8326,19 @@
      "logged": "2026-12-06T13:15:32.507583+00:00",
      "match": "Troyes v Lyon",
      "opponent": "Troyes",
+     "payout": 1.0,
      "price": 0.46,
+     "profit": 109.47,
      "qualifying": false,
      "rates": {
       "away": "5/12",
       "home": "4/12"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-06T16:15:27.939507+00:00",
      "side": "yes",
      "start": "2026-12-06T14:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Lyon",
      "team_side": "away",
      "ticker": "KXLIGUE1TEAMTOTAL-26DEC06ESTOL-OL2"
@@ -8578,6 +8602,58 @@
      "team": "Brest",
      "team_side": "away",
      "ticker": "KXLIGUE1TEAMTOTAL-26DEC06RENSTB-STB2"
+    },
+    {
+     "ask": 0.57,
+     "bid": 0.55,
+     "event": "KXSERIEATEAMTOTAL-26DEC06JUVUDI",
+     "id": "club82_tt15_blind:KXSERIEATEAMTOTAL-26DEC06JUVUDI:home",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Serie A",
+     "line": 1.5,
+     "logged": "2026-12-06T16:15:27.939507+00:00",
+     "match": "Juventus v Udinese",
+     "opponent": "Udinese",
+     "price": 0.57,
+     "qualifying": false,
+     "rates": {
+      "away": "3/13",
+      "home": "7/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T17:00Z",
+     "status": "open",
+     "team": "Juventus",
+     "team_side": "home",
+     "ticker": "KXSERIEATEAMTOTAL-26DEC06JUVUDI-JUV2"
+    },
+    {
+     "ask": 0.16,
+     "bid": 0.15,
+     "event": "KXSERIEATEAMTOTAL-26DEC06JUVUDI",
+     "id": "club82_tt15_blind:KXSERIEATEAMTOTAL-26DEC06JUVUDI:away",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Serie A",
+     "line": 1.5,
+     "logged": "2026-12-06T16:15:27.939507+00:00",
+     "match": "Juventus v Udinese",
+     "opponent": "Juventus",
+     "price": 0.16,
+     "qualifying": false,
+     "rates": {
+      "away": "3/13",
+      "home": "7/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T17:00Z",
+     "status": "open",
+     "team": "Udinese",
+     "team_side": "away",
+     "ticker": "KXSERIEATEAMTOTAL-26DEC06JUVUDI-UDI2"
     }
    ]
   },
@@ -13058,11 +13134,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-03T22:00:34.556123+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-04T06:00:03.223015+00:00",
    "due": 0,
    "new": 0
@@ -13311,6 +13382,11 @@
    "at": "2026-12-06T16:00:30.694320+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-06T16:15:27.939507+00:00",
+   "due": 1,
+   "new": 2
   }
  ],
  "schedule": [
