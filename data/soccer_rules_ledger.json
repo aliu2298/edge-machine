@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-06T12:01:49.862705+00:00",
+ "last_run": "2026-12-06T12:31:41.061225+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -3379,6 +3379,52 @@
      "ticker": "KXEPLTOTAL-26DEC05BREMCI-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Brentford v Manchester City \u00b7 Under 2.5 NO 0.38"
+    },
+    {
+     "ask": 0.47,
+     "bid": 0.46,
+     "event": "KXEPLTOTAL-26DEC06EVEFUL",
+     "group": "B",
+     "id": "B5X:KXEPLTOTAL-26DEC06EVEFUL",
+     "labels": {
+      "away": "O-D-",
+      "home": "O-D+"
+     },
+     "league": "Premier League",
+     "line": 2.5,
+     "logged": "2026-12-06T12:31:41.061225+00:00",
+     "match": "Everton v Fulham",
+     "price": 0.54,
+     "rule": "B5X",
+     "side": "no",
+     "start": "2026-12-06T14:00Z",
+     "status": "open",
+     "ticker": "KXEPLTOTAL-26DEC06EVEFUL-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Everton v Fulham \u00b7 Under 2.5 NO 0.54"
+    },
+    {
+     "ask": 0.47,
+     "bid": 0.46,
+     "event": "KXEPLTOTAL-26DEC06NEWSUN",
+     "group": "B",
+     "id": "B5X:KXEPLTOTAL-26DEC06NEWSUN",
+     "labels": {
+      "away": "O-D-",
+      "home": "O-D+"
+     },
+     "league": "Premier League",
+     "line": 2.5,
+     "logged": "2026-12-06T12:31:41.061225+00:00",
+     "match": "Newcastle United v Sunderland",
+     "price": 0.54,
+     "rule": "B5X",
+     "side": "no",
+     "start": "2026-12-06T14:00Z",
+     "status": "open",
+     "ticker": "KXEPLTOTAL-26DEC06NEWSUN-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Newcastle United v Sunderland \u00b7 Under 2.5 NO 0.54"
     }
    ]
   },
@@ -7564,6 +7610,29 @@
      "ticker": "KXLIGUE1TOTAL-26DEC05RCSFCL-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Strasbourg v Lorient \u00b7 Over 2.5 YES 0.47"
+    },
+    {
+     "ask": 0.5,
+     "bid": 0.49,
+     "event": "KXLIGUE1TOTAL-26DEC06ESTOL",
+     "group": "B",
+     "id": "X-Ligue1-2.5-yes:KXLIGUE1TOTAL-26DEC06ESTOL",
+     "labels": {
+      "away": "O-D-",
+      "home": "O-D+"
+     },
+     "league": "Ligue 1",
+     "line": 2.5,
+     "logged": "2026-12-06T12:31:41.061225+00:00",
+     "match": "Troyes v Lyon",
+     "price": 0.5,
+     "rule": "X-Ligue1-2.5-yes",
+     "side": "yes",
+     "start": "2026-12-06T14:00Z",
+     "status": "open",
+     "ticker": "KXLIGUE1TOTAL-26DEC06ESTOL-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Troyes v Lyon \u00b7 Over 2.5 YES 0.50"
     }
    ]
   },
@@ -7919,6 +7988,29 @@
      "ticker": "KXSERIEATOTAL-26DEC06GENTOR-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Genoa v Torino \u00b7 Over 2.5 YES 0.40"
+    },
+    {
+     "ask": 0.67,
+     "bid": 0.66,
+     "event": "KXSERIEATOTAL-26DEC06LAZATA",
+     "group": "B",
+     "id": "X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC06LAZATA",
+     "labels": {
+      "away": "O+D+",
+      "home": "O+D-"
+     },
+     "league": "Serie A",
+     "line": 2.5,
+     "logged": "2026-12-06T12:31:41.061225+00:00",
+     "match": "Lazio v Atalanta",
+     "price": 0.67,
+     "rule": "X-SerieA-2.5-yes",
+     "side": "yes",
+     "start": "2026-12-06T14:00Z",
+     "status": "open",
+     "ticker": "KXSERIEATOTAL-26DEC06LAZATA-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Lazio v Atalanta \u00b7 Over 2.5 YES 0.67"
     }
    ]
   },
@@ -7930,14 +8022,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-05T09:01:42.944583+00:00",
-   "candidates": 0,
-   "due": 1,
-   "labelled": 1,
-   "matched": 0,
-   "new": 0
-  },
   {
    "at": "2026-12-05T09:32:03.603578+00:00",
    "candidates": 0,
@@ -8337,6 +8421,14 @@
    "labelled": 5,
    "matched": 3,
    "new": 2
+  },
+  {
+   "at": "2026-12-06T12:31:41.061225+00:00",
+   "candidates": 7,
+   "due": 9,
+   "labelled": 9,
+   "matched": 7,
+   "new": 4
   }
  ],
  "version": "soccer-rules-v1"
