@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-06T22:00:35.420058+00:00",
+ "last_run": "2026-12-06T23:00:34.140138+00:00",
  "matches": [
   {
    "day": "2026-11-19",
@@ -10535,6 +10535,94 @@
    "logged": "2026-12-06T22:00:35.420058+00:00",
    "timed": 1,
    "title": "AC Milan v Parma",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-06",
+   "entries": [
+    {
+     "ask": 0.37,
+     "bid": 0.36,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.365,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Atletico",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.39,
+      "depth": 5876.65,
+      "filled": true,
+      "roi": 1.5641
+     },
+     "team": "home",
+     "ticker": "KXLALIGAGAME-26DEC06ATMRBB-ATM",
+     "ts": 1796583600,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401882784",
+   "event": "KXLALIGAGAME-26DEC06ATMRBB",
+   "goals": 11,
+   "ht": 1796590808,
+   "ko": 1796587200,
+   "labels": {
+    "away": "O-D-",
+    "home": "O+D-"
+   },
+   "league": "LALIGA",
+   "logged": "2026-12-06T23:00:34.140138+00:00",
+   "timed": 10,
+   "title": "Atl\u00e9tico Madrid v Real Betis",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-06",
+   "entries": [
+    {
+     "ask": 0.56,
+     "bid": 0.55,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.56,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Famalicao",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.58,
+      "depth": 0,
+      "filled": false,
+      "roi": -1.0
+     },
+     "team": "home",
+     "ticker": "KXLIGAPORTUGALGAME-26DEC06FAMACV-FAM",
+     "ts": 1796585400,
+     "v2": true,
+     "won": false
+    }
+   ],
+   "espn_id": "401885380",
+   "event": "KXLIGAPORTUGALGAME-26DEC06FAMACV",
+   "goals": 4,
+   "ht": 1796592023,
+   "ko": 1796589000,
+   "labels": {
+    "away": "O-D-",
+    "home": "O-D+"
+   },
+   "league": "LIGAPORTUGAL",
+   "logged": "2026-12-06T23:00:34.140138+00:00",
+   "timed": 4,
+   "title": "FC Famalicao v Acad\u00e9mico de Viseu",
    "version": "soccerp4-v1"
   }
  ],
