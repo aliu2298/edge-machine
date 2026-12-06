@@ -37,5 +37,18 @@ check("Crypto No 70–80 is a history pair with its dated reason", ("crypto_fav_
 check("a lead of the pulled pair dated Dec 3 or later is not a Production result; one before it is",
       (PR._after_pull(dict(pair="crypto_fav_band_below|crypto_fav", kickoff="2026-12-03T22:05Z")), PR._after_pull(dict(pair="crypto_fav_band_below|crypto_fav", kickoff="2026-12-02T22:05Z"))), (True, False))
 check("a lead of a pair still in Production is kept", PR._after_pull(dict(pair="sr_a6|soccer_o25", kickoff="2026-12-10T22:05Z")), False)
+check("the AAA gas weekly lane sits in Commodities, not Other", (PO.group_of("gas_week_cheap_no|gas_week"), PO.group_of("commod_fav_band|commodities_fav")), ("Commodities", "Commodities"))
+check("a pulled pair's Retired line carries its dated reason even when it is listed under pulled",
+      [l["notes"] for l in PO.build(dict(pairs={}, lanes={}, pulled={"crypto_fav_band_below|crypto_fav": [dict(id="a", ko="2026-12-02T22:05", r=0.2, w=1.0, st="won", side="no")]}), {})["retired"] if l["key"] == "crypto_fav_band_below|crypto_fav"],
+      [[PL.HISTORY_NOTES["crypto_fav_band_below|crypto_fav"]]])
+import production_overview as _PO2
+_fro = json.load(open("data/final_live_orders.json"))["pairs"]["crypto_fav_band_below|crypto_fav"]
+_m = _PO2.build(dict(pairs={}, lanes={}, pulled={"crypto_fav_band_below|crypto_fav": [dict(o) for o in _fro if "w" not in o or True]}), {})
+_c = [l for l in _m["retired"] if l["key"] == "crypto_fav_band_below|crypto_fav"][0]
+check("Crypto No 70–80's Retired line is the live record it left on: 29–7, -2.4% (stake-weighted)", (_c["live"]["won"], _c["live"]["lost"], round(_c["live"]["roi"] * 100, 1)), (29, 7, -2.4))
+_nw = [{k: v for k, v in o.items() if k != "w"} for o in _fro]
+_m2 = _PO2.build(dict(pairs={}, lanes={}, pulled={"crypto_fav_band_below|crypto_fav": _nw}), {})
+_c2 = [l for l in _m2["retired"] if l["key"] == "crypto_fav_band_below|crypto_fav"][0]
+check("the follower's weightless rows are replaced by the frozen final orders", round(_c2["live"]["roi"] * 100, 1), -2.4)
 print("\nALL PASS" if not FAILS else f"\n{len(FAILS)} FAILED")
 raise SystemExit(1 if FAILS else 0)

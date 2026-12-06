@@ -14,7 +14,7 @@ import os
 
 import production_live as PL
 
-GROUPS = ("NBA", "Soccer", "Crypto · Econ · S&P")
+GROUPS = ("NBA", "Soccer", "Crypto · Econ · S&P", "Commodities")
 EARLY_N = 10                         # under this many settled bets a return is grey ("too early")
 # The own-state lanes the follower runs from its own state files, and the lane a Production pair's live bets are read from.
 OWN_RUNNING = ("arg_dip", "sp_sweep", "momentum_k5")     # momentum_k5: switched on 2026-12-04, first buys at the Mon Dec 7 open; sp_sweep: the S&P 500 opening sweep, live on Kalshi since 2026-11-18 (its own executor)           # nba_wm_yes and nba_wm_nofade went back to the Sandbox 2026-11-28: their live fills are Retired lines
@@ -72,6 +72,8 @@ def group_of(key):
         return "Soccer"
     if sport in ("crypto_fav", "econ_daily", "finance_daily"):
         return "Crypto · Econ · S&P"
+    if sport in ("gas_week", "commodities_fav") or sport.startswith("commod"):     # 2026-12-06: the AAA gas weekly lane is headed Commodities, not Other
+        return "Commodities"
     return "Other"
 
 
@@ -172,6 +174,21 @@ def combine(parts):
                 n=sum(p["n"] for p in parts), roi=(num / den if den else None), num=num, den=den, lanes=len(parts))
 
 
+def _final_orders(key, rows):
+    """A pulled pair's orders for its Retired line. The follower's pulled section carries no stake weights, so the pair's frozen final orders
+    (data/final_live_orders.json, taken while it was listed) stand in when they cover every order the follower still reports: the Retired
+    return is then the live return the pair left Production on (2026-12-06). Orders the file does not know leave the follower's rows as they are."""
+    try:
+        import json
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "final_live_orders.json")) as f:
+            frozen = (json.load(f).get("pairs") or {}).get(key)
+    except (OSError, ValueError):
+        return rows
+    if frozen and {o.get("id") for o in rows} <= {o.get("id") for o in frozen}:
+        return list(frozen)
+    return rows
+
+
 def _own_paper(lane):
     """The paper record of an own-state lane the Production page has no Sandbox pair for. The S&P 500 opening sweep's is the same one the Daily Markets
     row prints: its 10c level, bids up 2 seconds after the open, paper from Nov 14 (sw15c2). Others stay empty."""
@@ -269,10 +286,10 @@ def build(live_blob, pairs, now=None):
     for key, rows in sorted(pulled.items()):
         if key in pairs:
             continue                                              # back in Production: its orders are read from its own pair above
-        rows = list(rows or [])
+        rows = _final_orders(key, list(rows or []))
         src = key.split("|", 1)[0]
         retired.append(dict(key=key, name=plain(_pulled_name(key)), group=group_of(key), own=False, rows=rows, live=tally(rows, False), paper=None,
-                            notes=[], rule="", clv=None, market=_pulled_market(key), since=_span(rows)[0], last=_span(rows)[1]))
+                            notes=[PL.HISTORY_NOTES[key]] if key in PL.HISTORY_NOTES else [], rule="", clv=None, market=_pulled_market(key), since=_span(rows)[0], last=_span(rows)[1]))
     for lane in OWN_RETIRED:
         if lane in lanes:
             continue                                              # still running (its pair is passed in): the running line is its record
@@ -294,6 +311,7 @@ def build(live_blob, pairs, now=None):
         rows = list((lp.get(key) or {}).get("orders") or [])
         if key in pairs or key in pulled or not rows:
             continue
+        rows = _final_orders(key, rows)
         retired.append(dict(key=key, name=plain(PL.HISTORY_NAMES.get(key) or _pulled_name(key)), group=group_of(key), own=False, rows=rows, live=tally(rows, False), paper=None,
                             notes=[PL.HISTORY_NOTES[key]] if key in PL.HISTORY_NOTES else [], rule="", clv=None, market=_pulled_market(key), since=_span(rows)[0], last=_span(rows)[1]))
     retired += history + shown_retired
