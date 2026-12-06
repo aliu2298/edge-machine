@@ -3161,16 +3161,16 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-06T19:24:06.447154+00:00",
+ "last_success": "2026-12-06T20:00:43.163116+00:00",
  "observations": {
-  "at": "2026-12-06T19:24:06.447154+00:00",
+  "at": "2026-12-06T20:00:43.163116+00:00",
   "entered": 0,
   "events": 2,
   "filled": 0,
   "no_start": 0,
-  "skipped": 0,
+  "skipped": 2,
   "unverified": 2,
-  "waiting": 46
+  "waiting": 44
  },
  "skips": {
   "KXBOXING-26DEC04ALIATKINS-ALI": {
@@ -3820,6 +3820,18 @@
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
    "start": "2026-12-06T18:40:00+00:00",
    "word": "Finley James"
+  },
+  "KXBOXING-26DEC06ROMEROSTEWAR-ROMERO": {
+   "event": "KXBOXING-26DEC06ROMEROSTEWAR",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-06T19:40:00+00:00",
+   "word": "Marco Romero"
+  },
+  "KXBOXING-26DEC06ROMEROSTEWAR-STEWAR": {
+   "event": "KXBOXING-26DEC06ROMEROSTEWAR",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-06T19:40:00+00:00",
+   "word": "Cruse Stewart"
   },
   "KXBOXING-26NOV06AOKUSOKHAHRA-AOKUSO": {
    "event": "KXBOXING-26NOV06AOKUSOKHAHRA",
