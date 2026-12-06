@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-06",
  "error": null,
- "last_run": "2026-12-06T13:55:20.604589+00:00",
+ "last_run": "2026-12-06T22:03:27.401506+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -2202,6 +2202,45 @@
    },
    "spread": -10.5,
    "usable": 168
+  },
+  "401937098": {
+   "at": "2026-12-06T22:03:27.401506+00:00",
+   "batch": 2,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 2,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "ORL @ CLE",
+   "night": "2026-12-06",
+   "out": 52,
+   "skipped": {
+    "outside 5-60c": 82
+   },
+   "spread": -1.5,
+   "usable": 139
+  },
+  "401937099": {
+   "at": "2026-12-06T22:03:27.401506+00:00",
+   "batch": 2,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 1,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "WSH @ NY",
+   "night": "2026-12-06",
+   "out": 52,
+   "skipped": {
+    "no quote": 1,
+    "outside 5-60c": 78
+   },
+   "spread": -9.5,
+   "usable": 140
   }
  },
  "nights": {
@@ -3963,6 +4002,41 @@
       "m3"
      ]
     ]
+   },
+   "spotter_spike": {
+    "n": 0,
+    "players": []
+   }
+  },
+  "2026-12-06": {
+   "spotter_fade": {
+    "n": 0,
+    "players": []
+   },
+   "spotter_fade_reb": {
+    "n": 3,
+    "players": [
+     [
+      "4712849",
+      "reb"
+     ],
+     [
+      "4702382",
+      "reb"
+     ],
+     [
+      "3914044",
+      "reb"
+     ]
+    ]
+   },
+   "spotter_hold": {
+    "n": 0,
+    "players": []
+   },
+   "spotter_hold_threes": {
+    "n": 0,
+    "players": []
    },
    "spotter_spike": {
     "n": 0,
@@ -11458,6 +11532,81 @@
      "unit": "rebounds",
      "why": "came off the bench last game",
      "yes_ask": 0.36
+    },
+    {
+     "bid": 0.52,
+     "edge": 0.0555,
+     "entered": "2026-12-06T22:03:27.401506+00:00",
+     "game": "ORL @ CLE",
+     "game_id": "401937098",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC06ORLCLE-ORLABLACK0-4",
+     "lead_min": 56.5,
+     "night": "2026-12-06",
+     "p": 0.5255,
+     "pid": "4712849",
+     "player": "Anthony Black",
+     "price": 0.48,
+     "rule": "spotter_fade_reb",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-06T23:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "ORL",
+     "ticker": "KXNBAREB-26DEC06ORLCLE-ORLABLACK0-4",
+     "unit": "rebounds",
+     "why": "came off the bench last game",
+     "yes_ask": 0.53
+    },
+    {
+     "bid": 0.52,
+     "edge": 0.0521,
+     "entered": "2026-12-06T22:03:27.401506+00:00",
+     "game": "ORL @ CLE",
+     "game_id": "401937098",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC06ORLCLE-ORLTDASILVA23-4",
+     "lead_min": 56.5,
+     "night": "2026-12-06",
+     "p": 0.5221,
+     "pid": "4702382",
+     "player": "Tristan da Silva",
+     "price": 0.48,
+     "rule": "spotter_fade_reb",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-06T23:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "ORL",
+     "ticker": "KXNBAREB-26DEC06ORLCLE-ORLTDASILVA23-4",
+     "unit": "rebounds",
+     "why": "minutes up on last season",
+     "yes_ask": 0.53
+    },
+    {
+     "bid": 0.22,
+     "edge": 0.0518,
+     "entered": "2026-12-06T22:03:27.401506+00:00",
+     "game": "WSH @ NY",
+     "game_id": "401937099",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC06WASNYK-NYKLSHAMET44-4",
+     "lead_min": 56.5,
+     "night": "2026-12-06",
+     "p": 0.8118,
+     "pid": "3914044",
+     "player": "Landry Shamet",
+     "price": 0.78,
+     "rule": "spotter_fade_reb",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-06T23:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "NY",
+     "ticker": "KXNBAREB-26DEC06WASNYK-NYKLSHAMET44-4",
+     "unit": "rebounds",
+     "why": "minutes up on last season",
+     "yes_ask": 0.24
     }
    ]
   },
@@ -11527,6 +11676,81 @@
      "unit": "rebounds",
      "why": "drawn at random from this game's rungs at about the pick's price, NO side",
      "yes_ask": 0.36
+    },
+    {
+     "bid": 0.53,
+     "entered": "2026-12-06T22:03:27.401506+00:00",
+     "game": "ORL @ CLE",
+     "game_id": "401937098",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC06ORLCLE-ORLDBANE3-4",
+     "lead_min": 56.5,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC06ORLCLE-ORLABLACK0-4",
+     "night": "2026-12-06",
+     "p": null,
+     "pid": "4066320",
+     "player": "Desmond Bane",
+     "price": 0.47,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-06T23:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "ORL",
+     "ticker": "KXNBAREB-26DEC06ORLCLE-ORLDBANE3-4",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.54
+    },
+    {
+     "bid": 0.53,
+     "entered": "2026-12-06T22:03:27.401506+00:00",
+     "game": "ORL @ CLE",
+     "game_id": "401937098",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC06ORLCLE-ORLGBITADZE35-6",
+     "lead_min": 56.5,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC06ORLCLE-ORLTDASILVA23-4",
+     "night": "2026-12-06",
+     "p": null,
+     "pid": "4348700",
+     "player": "Goga Bitadze",
+     "price": 0.47,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 6,
+     "side": "no",
+     "start": "2026-12-06T23:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "ORL",
+     "ticker": "KXNBAREB-26DEC06ORLCLE-ORLGBITADZE35-6",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.54
+    },
+    {
+     "bid": 0.23,
+     "entered": "2026-12-06T22:03:27.401506+00:00",
+     "game": "WSH @ NY",
+     "game_id": "401937099",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC06WASNYK-NYKMBRIDGES25-6",
+     "lead_min": 56.5,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC06WASNYK-NYKLSHAMET44-4",
+     "night": "2026-12-06",
+     "p": null,
+     "pid": "3147657",
+     "player": "Mikal Bridges",
+     "price": 0.77,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 6,
+     "side": "no",
+     "start": "2026-12-06T23:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "NY",
+     "ticker": "KXNBAREB-26DEC06WASNYK-NYKMBRIDGES25-6",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.24
     }
    ]
   },
@@ -27292,12 +27516,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-03T05:30:33.571475+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-03T06:00:36.531663+00:00",
    "box": 0,
    "due": 0,
@@ -27596,10 +27814,15 @@
    "box": 1,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-06T22:03:27.401506+00:00",
+   "box": 0,
+   "due": 2,
+   "new": 6
   }
  ],
  "schedule": [
-  "2026-12-06T20:30:00+00:00",
   "2026-12-06T22:00:00+00:00",
   "2026-12-06T23:00:00+00:00",
   "2026-12-06T23:00:00+00:00",
