@@ -9878,9 +9878,9 @@
    ],
    "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXBTCD-26DEC0517-T44249.99\", \"b\"]]",
    "price": 0.7,
-   "profit": null,
+   "profit": 0.4286,
    "scope": "crypto_fav",
-   "settled": null,
+   "settled": "2026-12-06T00:11:31+00:00",
    "side": "b",
    "snapshot": {
     "as_of": "2026-12-05T18:33:47+00:00",
@@ -9949,7 +9949,7 @@
    },
    "sport": "Crypto",
    "src": "sandbox",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXXRPD-26DEC0517-T0.7399",
@@ -9965,9 +9965,9 @@
    ],
    "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXXRPD-26DEC0517-T0.7399\", \"b\"]]",
    "price": 0.75,
-   "profit": null,
+   "profit": -1.0,
    "scope": "crypto_fav",
-   "settled": null,
+   "settled": "2026-12-06T00:11:31+00:00",
    "side": "b",
    "snapshot": {
     "as_of": "2026-12-05T18:49:07+00:00",
@@ -10036,7 +10036,7 @@
    },
    "sport": "Crypto",
    "src": "sandbox",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXETHD-26DEC0517-T1339.99",
@@ -10052,9 +10052,9 @@
    ],
    "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-26DEC0517-T1339.99\", \"b\"]]",
    "price": 0.7,
-   "profit": null,
+   "profit": 0.4286,
    "scope": "crypto_fav",
-   "settled": null,
+   "settled": "2026-12-06T00:11:31+00:00",
    "side": "b",
    "snapshot": {
     "as_of": "2026-12-05T19:03:43+00:00",
@@ -10123,12 +10123,12 @@
    },
    "sport": "Crypto",
    "src": "sandbox",
-   "status": "open"
+   "status": "won"
   }
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-06T00:03:40.431439+00:00",
+ "last_run": "2026-12-06T00:11:34.742444+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -14083,9 +14083,9 @@
    ],
    "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXHYPED-26DEC0517-T59.9999\", \"b\"]]",
    "price": 0.72,
-   "profit": null,
+   "profit": 0.3889,
    "scope": "crypto_fav",
-   "settled": null,
+   "settled": "2026-12-06T00:11:31+00:00",
    "side": "b",
    "snapshot": {
     "as_of": "2026-12-05T18:33:47+00:00",
@@ -14154,7 +14154,7 @@
    },
    "sport": "Crypto",
    "src": "sandbox",
-   "status": "open"
+   "status": "won"
   }
  ],
  "pool": [
@@ -29615,14 +29615,14 @@
    ],
    "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXBTCD-26DEC0517-T44249.99\", \"b\"]]",
    "price": 0.7,
-   "profit": null,
+   "profit": 0.4286,
    "scope": "crypto_fav",
-   "settled": null,
+   "settled": "2026-12-06T00:11:31+00:00",
    "side": "b",
    "snapshot": null,
    "sport": "Crypto",
    "src": "sandbox",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXHYPED-26DEC0517-T59.9999",
@@ -29638,14 +29638,14 @@
    ],
    "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXHYPED-26DEC0517-T59.9999\", \"b\"]]",
    "price": 0.72,
-   "profit": null,
+   "profit": 0.3889,
    "scope": "crypto_fav",
-   "settled": null,
+   "settled": "2026-12-06T00:11:31+00:00",
    "side": "b",
    "snapshot": null,
    "sport": "Crypto",
    "src": "sandbox",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXEPLTOTAL-26DEC05BREMCI-3",
@@ -29736,14 +29736,14 @@
    ],
    "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXXRPD-26DEC0517-T0.7399\", \"b\"]]",
    "price": 0.75,
-   "profit": null,
+   "profit": -1.0,
    "scope": "crypto_fav",
-   "settled": null,
+   "settled": "2026-12-06T00:11:31+00:00",
    "side": "b",
    "snapshot": null,
    "sport": "Crypto",
    "src": "sandbox",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXETHD-26DEC0517-T1339.99",
@@ -29759,14 +29759,14 @@
    ],
    "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-26DEC0517-T1339.99\", \"b\"]]",
    "price": 0.7,
-   "profit": null,
+   "profit": 0.4286,
    "scope": "crypto_fav",
-   "settled": null,
+   "settled": "2026-12-06T00:11:31+00:00",
    "side": "b",
    "snapshot": null,
    "sport": "Crypto",
    "src": "sandbox",
-   "status": "open"
+   "status": "won"
   }
  ],
  "registered": "2026-11-05",
