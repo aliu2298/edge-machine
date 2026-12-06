@@ -1325,6 +1325,10 @@
    "at": "2026-12-06T10:06:07.221127+00:00",
    "pool": "entered"
   },
+  "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC06TOTARS-11\", \"a\"]]": {
+   "at": "2026-12-06T12:34:34.042133+00:00",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC05BARRCC-11\", \"a\"]]": {
    "at": "2026-12-05T16:03:57.930676+00:00",
    "pool": "duplicate"
@@ -10186,7 +10190,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-06T12:21:10.241411+00:00",
+ "last_run": "2026-12-06T12:34:34.042133+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -30137,6 +30141,31 @@
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLCORNERS-26DEC06TOTARS-11",
+   "entered_at": "2026-12-06T12:34:34.042133+00:00",
+   "entities": [
+    "Tottenham Hotspur",
+    "Arsenal"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC06TOTARS-11\", \"a\"]]",
+   "lane": "corners_fav_fade_all",
+   "logged": "2026-12-06T12:33:35+00:00",
+   "matched": [
+    "Arsenal",
+    "Tottenham Hotspur"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC06TOTARS-11\", \"a\"]]",
+   "price": 0.4,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
    "status": "open"
   }
  ],
