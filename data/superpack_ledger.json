@@ -2848,6 +2848,10 @@
    "mirror": "entered",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"B5F\", [\"B5F:KXEPLTOTAL-26DEC06TOTARS\", \"no\"]]": {
+   "at": "2026-12-06T15:13:45.491326+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC05AVLCRY\", \"no\"]]": {
    "at": "2026-12-05T13:48:35.671981+00:00",
    "pool": "entered"
@@ -2884,6 +2888,10 @@
   "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC06NEWSUN\", \"no\"]]": {
    "at": "2026-12-06T12:43:26.830425+00:00",
    "pool": "entered"
+  },
+  "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC06TOTARS\", \"no\"]]": {
+   "at": "2026-12-06T15:13:45.491326+00:00",
+   "pool": "duplicate"
   },
   "[\"soccer_rules_ledger.json\", \"B6\", [\"B6:KXLIGUE1TOTAL-26DEC04TFCPSG\", \"yes\"]]": {
    "at": "2026-12-04T18:20:58.789195+00:00",
@@ -3005,6 +3013,10 @@
   },
   "[\"soccer_rules_ledger.json\", \"X-Bundesliga-3.5-yes\", [\"X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC06SCHBVB\", \"yes\"]]": {
    "at": "2026-12-06T13:17:19.823405+00:00",
+   "pool": "entered"
+  },
+  "[\"soccer_rules_ledger.json\", \"X-Bundesliga-3.5-yes\", [\"X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC06SVEVFB\", \"yes\"]]": {
+   "at": "2026-12-06T15:13:45.491326+00:00",
    "pool": "entered"
   },
   "[\"soccer_rules_ledger.json\", \"X-Eredivisie-3.5-yes\", [\"X-Eredivisie-3.5-yes:KXEREDIVISIETOTAL-26DEC05AZAPSV\", \"yes\"]]": {
@@ -10326,7 +10338,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-06T15:05:25.330145+00:00",
+ "last_run": "2026-12-06T15:13:45.491326+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -30283,14 +30295,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"C2\", [\"C2:KXLALIGATOTAL-26DEC06OSAELC\", \"yes\"]]",
    "price": 0.47,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-06T15:02:02.040015+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXLALIGACORNERS-26DEC06ATHRMA-11",
@@ -30608,6 +30620,56 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-Ligue1-2.5-yes\", [\"X-Ligue1-2.5-yes:KXLIGUE1TOTAL-26DEC06RENSTB\", \"yes\"]]",
    "price": 0.62,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLTOTAL-26DEC06TOTARS-3",
+   "entered_at": "2026-12-06T15:13:45.491326+00:00",
+   "entities": [
+    "Tottenham Hotspur",
+    "Arsenal"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"B5F\", [\"B5F:KXEPLTOTAL-26DEC06TOTARS\", \"no\"]]",
+   "lane": "B5F",
+   "logged": "2026-12-06T15:02:02.040015+00:00",
+   "matched": [
+    "Arsenal",
+    "Tottenham Hotspur"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"B5F\", [\"B5F:KXEPLTOTAL-26DEC06TOTARS\", \"no\"]]",
+   "price": 0.51,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXBUNDESLIGATOTAL-26DEC06SVEVFB-4",
+   "entered_at": "2026-12-06T15:13:45.491326+00:00",
+   "entities": [
+    "SV Elversberg",
+    "VfB Stuttgart"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"X-Bundesliga-3.5-yes\", [\"X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC06SVEVFB\", \"yes\"]]",
+   "lane": "X-Bundesliga-3.5-yes",
+   "logged": "2026-12-06T15:02:02.040015+00:00",
+   "matched": [
+    "SV Elversberg",
+    "VfB Stuttgart"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"X-Bundesliga-3.5-yes\", [\"X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC06SVEVFB\", \"yes\"]]",
+   "price": 0.5,
    "profit": null,
    "scope": null,
    "settled": null,
