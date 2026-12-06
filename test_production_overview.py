@@ -147,9 +147,9 @@ open(_f, "w").write(_json.dumps({"lanes": _reg + [dict(name="no key")]}))
 check("the registry loads from a file; a row with no key is ignored", [r["key"] for r in PO.load_approved(_f)], ["a|x", "b|y"])
 check("a missing file is an empty registry", PO.load_approved(_os.path.join(_os.path.dirname(_f), "nope.json")), [])
 _real = PO.load_approved()
-check("the shipped registry carries the five approved lanes (Dec 3: two African qualifier rules and Club 82; Dec 4: Momentum Kalshi 5 went live and left it), each with the fields the row needs",
+check("the shipped registry carries the four approved lanes (the NBA 2H over control left on Dec 6, back in the Sandbox; Dec 3: two African qualifier rules and Club 82; Dec 4: Momentum Kalshi 5 went live and left it), each with the fields the row needs",
       ([r["key"] for r in _real], all(r.get("venue") and r.get("waiting_on") for r in _real)),
-      (["qlines_2H_over_blind|nba_2h", "safe_stakes_multis", "afq_u35_80|soccer_u35_intl", "afq_dog_score|soccer_team1_intl", "club82_v2_tt15_value|soccer_team_rung"], True))
+      (["safe_stakes_multis", "afq_u35_80|soccer_u35_intl", "afq_dog_score|soccer_team1_intl", "club82_v2_tt15_value|soccer_team_rung"], True))
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)

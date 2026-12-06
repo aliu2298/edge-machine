@@ -36,6 +36,7 @@ def state(picks, last="2026-11-30T00:40:00+00:00", error=None):
 
 
 ORIG = NQ.GO_LIVE
+ORIG_ENDED = NQ.ENDED_ON
 old = row("ORL DET", "2026-11-29T23:00:00+00:00", 101.5, 0.48, entered="2026-11-29T22:30:00+00:00", status="won", profit=0.4, ret=0.7, payout=1.0)
 new = row("ATL NY", "2026-11-30T01:00:00+00:00", 100.5, 0.66)
 st = state([old, new])
@@ -53,6 +54,7 @@ check("and the pairs tile adds no name", NQ.names(NOW), [])
 
 # Listed: from GO_LIVE.
 NQ.GO_LIVE = LIVE
+NQ.ENDED_ON = ""            # the running behaviour; the ended one is checked at the end
 try:
     check("listed once GO_LIVE is set", list(NQ.pairs()), [NQ.PAIR])
     check("the pair key is lane|nba_2h", NQ.PAIR, f"{NQ.LANE}|nba_2h")
@@ -106,8 +108,12 @@ try:
     won = row("BOS WSH", "2026-11-30T00:30:00+00:00", 100.5, 0.6, entered="2026-11-30T00:05:00+00:00", status="won", profit=0.38, ret=0.66, payout=1.0, settled="2026-11-30T03:00:00+00:00")
     qw = NQ.quotes(state([won]))[0]
     check("a won row is a won quote with its return", (qw["status"], qw["pnl"], qw["result"]), ("won", 66.0, "a"))
+    NQ.ENDED_ON = "2026-12-06"
+    check("ENDED_ON set (Olu, 2026-12-06): no pair, no quote, no lead, no tile name", (NQ.pairs(NOW), NQ.quotes(state([won])), NQ.names(NOW), list(NQ.feed(state([won]), now=NOW)["leads"])), ({}, [], [], []))
 finally:
     NQ.GO_LIVE = ORIG
+    NQ.ENDED_ON = ORIG_ENDED
+check("the shipped lane is ended on 2026-12-06", ORIG_ENDED, "2026-12-06")
 
 # Public copy: no names, no dollar figures, nothing the audit guards.
 text = NQ.NAME + " " + NQ.NOTE

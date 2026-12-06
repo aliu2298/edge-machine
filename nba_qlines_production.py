@@ -36,6 +36,9 @@ NAME = "NBA 2H over · control"
 ID_LABEL = "NBA 2H over 100.5 · every game · Nov 23 rules"
 REGISTERED = "2026-11-23"
 GO_LIVE = "2026-12-01T12:00:00+00:00"        # the go-live minute (Olu: typed yes 2026-11-30); the follower switch is on before it; rows entered before it are history, not Production record
+# Olu, 2026-12-06: back to the Sandbox (live 3-3, -30.1% since Dec 2). Empty = running. Once set the feed names no pair and no lead, the follower's fills
+# stay as a Retired line on the Production page (production_live.HISTORY_PAIRS), and the control keeps logging on paper on the NBA page.
+ENDED_ON = "2026-12-06"
 HEALTHY_HOURS = 3
 PAIRS = {LANE: NAME}
 NOTE = "Every game with a spread of 5c or less; no team filter"
@@ -48,8 +51,8 @@ def live(now=None):
 
 
 def pairs(now=None):
-    """The Production listing: the pair from GO_LIVE, nothing before it."""
-    if not GO_LIVE:
+    """The Production listing: the pair from GO_LIVE, nothing before it, nothing once ENDED_ON is set."""
+    if not GO_LIVE or ENDED_ON:
         return {}
     return {PAIR: dict(stage="production", ready_at=GO_LIVE, promoted_at=GO_LIVE, by_hand=str(GO_LIVE)[:10])}
 
@@ -90,7 +93,7 @@ def _quote(r):
 def quotes(state, now=None):
     """The lane's rows as Sandbox-style quotes, from GO_LIVE on only (the Production record starts fresh). Read-only."""
     cut = D.instant(GO_LIVE) if GO_LIVE else None
-    if cut is None:
+    if cut is None or ENDED_ON:
         return []
     out = []
     for r in ((state.get("rules") or {}).get(LANE) or {}).get("picks") or []:
