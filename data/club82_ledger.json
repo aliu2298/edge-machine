@@ -45,9 +45,9 @@
    },
    {
     "median": 0.5,
-    "n": 13,
+    "n": 14,
     "name": "AC Milan",
-    "rate": 0.7692,
+    "rate": 0.7143,
     "safe": 0.5
    },
    {
@@ -178,16 +178,16 @@
    },
    {
     "median": 0.5,
-    "n": 12,
+    "n": 13,
     "name": "Marseille",
-    "rate": 0.75,
+    "rate": 0.6923,
     "safe": 0.5
    },
    {
     "median": 0.5,
-    "n": 12,
+    "n": 13,
     "name": "Nice",
-    "rate": 0.5833,
+    "rate": 0.5385,
     "safe": null
    },
    {
@@ -598,13 +598,6 @@
    },
    {
     "median": -0.5,
-    "n": 13,
-    "name": "Parma",
-    "rate": 0.1538,
-    "safe": null
-   },
-   {
-    "median": -0.5,
     "n": 14,
     "name": "Rayo Vallecano",
     "rate": 0.3571,
@@ -727,6 +720,13 @@
     "n": 14,
     "name": "Nottingham Forest",
     "rate": 0.2857,
+    "safe": null
+   },
+   {
+    "median": -1.0,
+    "n": 14,
+    "name": "Parma",
+    "rate": 0.1429,
     "safe": null
    },
    {
@@ -1069,9 +1069,9 @@
    },
    {
     "median": 0.5,
-    "n": 13,
+    "n": 14,
     "name": "AC Milan",
-    "rate": 0.6154,
+    "rate": 0.6429,
     "safe": 5.5
    },
    {
@@ -1237,16 +1237,16 @@
    },
    {
     "median": 0.5,
-    "n": 12,
+    "n": 13,
     "name": "Marseille",
-    "rate": 0.5833,
+    "rate": 0.6154,
     "safe": 5.5
    },
    {
     "median": 0.5,
-    "n": 12,
+    "n": 13,
     "name": "Nice",
-    "rate": 0.75,
+    "rate": 0.7692,
     "safe": 5.5
    },
    {
@@ -1258,9 +1258,9 @@
    },
    {
     "median": 0.5,
-    "n": 13,
+    "n": 14,
     "name": "Parma",
-    "rate": 0.9231,
+    "rate": 0.9286,
     "safe": 3.5
    },
    {
@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-06",
- "last_run": "2026-12-06T21:00:35.128620+00:00",
+ "last_run": "2026-12-06T21:55:07.620773+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -8813,16 +8813,19 @@
      "logged": "2026-12-06T19:00:33.228135+00:00",
      "match": "AC Milan v Parma",
      "opponent": "Parma",
+     "payout": 0.0,
      "price": 0.71,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "2/13",
       "home": "10/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-06T21:55:07.620773+00:00",
      "side": "yes",
      "start": "2026-12-06T19:45Z",
-     "status": "open",
+     "status": "lost",
      "team": "AC Milan",
      "team_side": "home",
      "ticker": "KXSERIEATEAMTOTAL-26DEC06ACMPAR-ACM2"
@@ -8839,16 +8842,19 @@
      "logged": "2026-12-06T19:00:33.228135+00:00",
      "match": "AC Milan v Parma",
      "opponent": "AC Milan",
+     "payout": 0.0,
      "price": 0.14,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "2/13",
       "home": "10/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-06T21:55:07.620773+00:00",
      "side": "yes",
      "start": "2026-12-06T19:45Z",
-     "status": "open",
+     "status": "lost",
      "team": "Parma",
      "team_side": "away",
      "ticker": "KXSERIEATEAMTOTAL-26DEC06ACMPAR-PAR2"
@@ -8865,16 +8871,19 @@
      "logged": "2026-12-06T19:00:33.228135+00:00",
      "match": "Marseille v Nice",
      "opponent": "Nice",
+     "payout": 0.0,
      "price": 0.53,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "7/12",
       "home": "9/12"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-06T21:55:07.620773+00:00",
      "side": "yes",
      "start": "2026-12-06T19:45Z",
-     "status": "open",
+     "status": "lost",
      "team": "Marseille",
      "team_side": "home",
      "ticker": "KXLIGUE1TEAMTOTAL-26DEC06OLMNIC-OLM2"
@@ -8891,16 +8900,19 @@
      "logged": "2026-12-06T19:00:33.228135+00:00",
      "match": "Marseille v Nice",
      "opponent": "Marseille",
+     "payout": 0.0,
      "price": 0.38,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "7/12",
       "home": "9/12"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-06T21:55:07.620773+00:00",
      "side": "yes",
      "start": "2026-12-06T19:45Z",
-     "status": "open",
+     "status": "lost",
      "team": "Nice",
      "team_side": "away",
      "ticker": "KXLIGUE1TEAMTOTAL-26DEC06OLMNIC-NIC2"
@@ -13384,11 +13396,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-04T22:00:33.933391+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-04T22:33:22.789740+00:00",
    "due": 0,
    "new": 0
@@ -13637,6 +13644,11 @@
    "at": "2026-12-06T21:00:35.128620+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-06T21:55:07.620773+00:00",
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
@@ -13756,10 +13768,10 @@
    },
    {
     "hits": 9,
-    "n": 12,
+    "n": 13,
     "name": "Marseille",
     "qualifies": false,
-    "rate": 0.75,
+    "rate": 0.6923076923076923,
     "since": null
    },
    {
@@ -13988,10 +14000,10 @@
    },
    {
     "hits": 7,
-    "n": 12,
+    "n": 13,
     "name": "Nice",
     "qualifies": false,
-    "rate": 0.5833333333333334,
+    "rate": 0.5384615384615384,
     "since": null
    },
    {
@@ -14004,10 +14016,10 @@
    },
    {
     "hits": 2,
-    "n": 13,
+    "n": 14,
     "name": "Parma",
     "qualifies": false,
-    "rate": 0.15384615384615385,
+    "rate": 0.14285714285714285,
     "since": null
    },
    {
@@ -14212,10 +14224,10 @@
    },
    {
     "hits": 10,
-    "n": 13,
+    "n": 14,
     "name": "AC Milan",
     "qualifies": false,
-    "rate": 0.7692307692307693,
+    "rate": 0.7142857142857143,
     "since": null
    },
    {
@@ -14645,11 +14657,11 @@
     "since": null
    },
    {
-    "hits": 7,
-    "n": 12,
+    "hits": 8,
+    "n": 13,
     "name": "Marseille",
     "qualifies": false,
-    "rate": 0.5833333333333334,
+    "rate": 0.6153846153846154,
     "since": null
    },
    {
@@ -14877,11 +14889,11 @@
     "since": null
    },
    {
-    "hits": 9,
-    "n": 12,
+    "hits": 10,
+    "n": 13,
     "name": "Nice",
     "qualifies": false,
-    "rate": 0.75,
+    "rate": 0.7692307692307693,
     "since": null
    },
    {
@@ -14893,11 +14905,11 @@
     "since": "2026-10-25"
    },
    {
-    "hits": 12,
-    "n": 13,
+    "hits": 13,
+    "n": 14,
     "name": "Parma",
     "qualifies": true,
-    "rate": 0.9230769230769231,
+    "rate": 0.9285714285714286,
     "since": "2026-10-24"
    },
    {
@@ -15101,11 +15113,11 @@
     "since": null
    },
    {
-    "hits": 8,
-    "n": 13,
+    "hits": 9,
+    "n": 14,
     "name": "AC Milan",
     "qualifies": false,
-    "rate": 0.6153846153846154,
+    "rate": 0.6428571428571429,
     "since": null
    },
    {
