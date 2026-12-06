@@ -4,7 +4,7 @@
    "kalshi_venue": 19,
    "polymarket_us": 6,
    "polymarket_us_listed": 6,
-   "polymarket_us_priced": 3
+   "polymarket_us_priced": 4
   },
   "commodities": {
    "cmd_market": {
@@ -18,8 +18,8 @@
   },
   "cricket": {
    "kalshi_venue": 6,
-   "polymarket_us": 7,
-   "polymarket_us_listed": 7,
+   "polymarket_us": 8,
+   "polymarket_us_listed": 8,
    "polymarket_us_priced": 3
   },
   "crypto": {
@@ -36,7 +36,7 @@
    "kalshi_venue": 30
   },
   "finance": {
-   "kalshi_venue": 46
+   "kalshi_venue": 45
   },
   "mma": {
    "kalshi_venue": 0,
@@ -51,17 +51,17 @@
    "polymarket_us_priced": 13
   },
   "nhl_pl": {
-   "kalshi_venue": 13
+   "kalshi_venue": 12
   },
   "nhl_rest": {
-   "kalshi_venue": 25
+   "kalshi_venue": 24
   },
   "soccer": {
    "ere_draw_home": {
     "offered": 4,
     "picked": 1
    },
-   "kalshi_venue": 126,
+   "kalshi_venue": 149,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -108,14 +108,14 @@
   },
   "soccer_ftts": {
    "ftts_lineup_lag": {
-    "offered": 38,
+    "offered": 44,
     "picked": 0
    },
    "ftts_market": {
-    "offered": 38,
-    "picked": 38
+    "offered": 44,
+    "picked": 44
    },
-   "kalshi_venue": 38
+   "kalshi_venue": 44
   },
   "soccer_o05": {
    "kalshi_venue": 0,
@@ -197,7 +197,7 @@
    "kalshi_venue": 104,
    "mls_fade_home": {
     "offered": 4,
-    "picked": 0
+    "picked": 1
    }
   },
   "soccer_p05_cup": {
@@ -310,8 +310,8 @@
   "tennis": {
    "kalshi_venue": 0,
    "polymarket_us": 40,
-   "polymarket_us_listed": 431,
-   "polymarket_us_priced": 168
+   "polymarket_us_listed": 440,
+   "polymarket_us_priced": 190
   },
   "tennis_combo": {
    "combo": 0,
@@ -326,43 +326,43 @@
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-06T00:33:44+00:00",
-   "commodities": "2026-12-06T00:33:44+00:00",
-   "commodities_fav": "2026-12-06T00:33:44+00:00",
-   "cricket": "2026-12-06T00:33:44+00:00",
-   "crypto": "2026-12-06T00:33:44+00:00",
-   "crypto_fav": "2026-12-06T00:33:44+00:00",
-   "economics": "2026-12-06T00:33:44+00:00",
-   "finance": "2026-12-06T00:33:44+00:00",
+   "boxing": "2026-12-06T01:03:45+00:00",
+   "commodities": "2026-12-06T01:03:45+00:00",
+   "commodities_fav": "2026-12-06T01:03:45+00:00",
+   "cricket": "2026-12-06T01:03:45+00:00",
+   "crypto": "2026-12-06T01:03:45+00:00",
+   "crypto_fav": "2026-12-06T01:03:45+00:00",
+   "economics": "2026-12-06T01:03:45+00:00",
+   "finance": "2026-12-06T01:03:45+00:00",
    "mma": "2026-12-05T20:12:54+00:00",
-   "nfl": "2026-12-06T00:33:44+00:00",
-   "nhl_pl": "2026-12-06T00:33:44+00:00",
-   "nhl_rest": "2026-12-06T00:33:44+00:00",
-   "soccer": "2026-12-06T00:33:44+00:00",
-   "soccer_btts": "2026-12-06T00:33:44+00:00",
-   "soccer_btts_cup": "2026-12-06T00:33:44+00:00",
+   "nfl": "2026-12-06T01:03:45+00:00",
+   "nhl_pl": "2026-12-06T01:03:45+00:00",
+   "nhl_rest": "2026-12-06T01:03:45+00:00",
+   "soccer": "2026-12-06T01:03:45+00:00",
+   "soccer_btts": "2026-12-06T01:03:45+00:00",
+   "soccer_btts_cup": "2026-12-06T01:03:45+00:00",
    "soccer_btts_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_corners": "2026-12-06T00:33:44+00:00",
-   "soccer_ftts": "2026-12-06T00:33:44+00:00",
-   "soccer_o15": "2026-12-06T00:33:44+00:00",
-   "soccer_o15_cup": "2026-12-06T00:33:44+00:00",
+   "soccer_corners": "2026-12-06T01:03:45+00:00",
+   "soccer_ftts": "2026-12-06T01:03:45+00:00",
+   "soccer_o15": "2026-12-06T01:03:45+00:00",
+   "soccer_o15_cup": "2026-12-06T01:03:45+00:00",
    "soccer_o15_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_o25": "2026-12-06T00:33:44+00:00",
-   "soccer_o25_cup": "2026-12-06T00:33:44+00:00",
+   "soccer_o25": "2026-12-06T01:03:45+00:00",
+   "soccer_o25_cup": "2026-12-06T01:03:45+00:00",
    "soccer_o25_intl": "2026-11-17T23:27:07+00:00",
-   "soccer_p05": "2026-12-06T00:33:44+00:00",
-   "soccer_p05_cup": "2026-12-06T00:33:44+00:00",
-   "soccer_p05_intl": "2026-12-06T00:33:44+00:00",
-   "soccer_team1": "2026-12-06T00:33:44+00:00",
-   "soccer_team1_cup": "2026-12-06T00:33:44+00:00",
+   "soccer_p05": "2026-12-06T01:03:45+00:00",
+   "soccer_p05_cup": "2026-12-06T01:03:45+00:00",
+   "soccer_p05_intl": "2026-12-06T01:03:45+00:00",
+   "soccer_team1": "2026-12-06T01:03:45+00:00",
+   "soccer_team1_cup": "2026-12-06T01:03:45+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-06T00:33:44+00:00",
-   "soccer_team2_cup": "2026-12-06T00:33:44+00:00",
+   "soccer_team2": "2026-12-06T01:03:45+00:00",
+   "soccer_team2_cup": "2026-12-06T01:03:45+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-06T00:33:44+00:00",
-   "soccer_u35_cup": "2026-12-06T00:33:44+00:00",
+   "soccer_u35": "2026-12-06T01:03:45+00:00",
+   "soccer_u35_cup": "2026-12-06T01:03:45+00:00",
    "soccer_u35_intl": "2026-11-17T23:27:07+00:00",
-   "tennis": "2026-12-06T00:33:44+00:00",
+   "tennis": "2026-12-06T01:03:45+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -969,7 +969,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-06T00:33:44+00:00",
+   "at": "2026-12-06T01:03:45+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -990,7 +990,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 3924,
+  "runs": 3925,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1002,7 +1002,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-06T00:34:02+00:00"
+  "updated": "2026-12-06T01:04:13+00:00"
  },
  "quotes": [
   {
@@ -224774,40 +224774,6 @@
   {
    "bet": false,
    "date": "2026-11-28",
-   "edge": -0.025,
-   "id": "polymarket_us:aec-utr-hamluc-clamil-2026-11-28",
-   "label": "Hammond, Lucas vs Clark, Miles",
-   "liquidity": null,
-   "logged": "2026-11-28T16:33:45+00:00",
-   "market_id": "aec-utr-hamluc-clamil-2026-11-28",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.43,
-   "price_b": 0.62,
-   "price_draw": null,
-   "prob_a": 0.405,
-   "result": "b",
-   "settled": "2026-11-29T00:53:41+00:00",
-   "side_a": "Hammond, Lucas",
-   "side_b": "Clark, Miles",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.05,
-   "stake": 0.0,
-   "start": "2026-11-28T22:30:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "utr",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/utr-hamluc-clamil-2026-11-28",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-11-28",
    "edge": -0.005,
    "id": "polymarket_us:aec-utr-gibjoe-choada-2026-11-28",
    "label": "Gibson, Joel vs Chodur, Adam",
@@ -225159,108 +225125,6 @@
    "untraded": false,
    "url": "https://kalshi.com/markets/kxsuperligtotal",
    "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-11-28",
-   "edge": -0.01,
-   "id": "polymarket_us:aec-utr-juusan-vanemo-2026-11-28",
-   "label": "Juuhl Sivertsen, Sander vs van Loben Sels, Emon",
-   "liquidity": null,
-   "logged": "2026-11-28T16:48:56+00:00",
-   "market_id": "aec-utr-juusan-vanemo-2026-11-28",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.16,
-   "price_b": 0.86,
-   "price_draw": null,
-   "prob_a": 0.15,
-   "result": "b",
-   "settled": "2026-11-29T00:34:04+00:00",
-   "side_a": "Juuhl Sivertsen, Sander",
-   "side_b": "van Loben Sels, Emon",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.02,
-   "stake": 0.0,
-   "start": "2026-11-28T22:30:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "utr",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/utr-juusan-vanemo-2026-11-28",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-11-28",
-   "edge": -0.01,
-   "id": "polymarket_us:aec-utr-smachu-kwobro-2026-11-28",
-   "label": "Smarty, Chukwunoneeru vs Kwon, Brooke",
-   "liquidity": null,
-   "logged": "2026-11-28T16:48:56+00:00",
-   "market_id": "aec-utr-smachu-kwobro-2026-11-28",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.26,
-   "price_b": 0.76,
-   "price_draw": null,
-   "prob_a": 0.25,
-   "result": "b",
-   "settled": "2026-11-29T00:34:04+00:00",
-   "side_a": "Smarty, Chukwunoneeru",
-   "side_b": "Kwon, Brooke",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.02,
-   "stake": 0.0,
-   "start": "2026-11-28T22:30:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "utr",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/utr-smachu-kwobro-2026-11-28",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-11-28",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-utr-lammar-walbra-2026-11-28",
-   "label": "Lambert, Marley vs Walker, Brandy",
-   "liquidity": null,
-   "logged": "2026-11-28T16:48:56+00:00",
-   "market_id": "aec-utr-lammar-walbra-2026-11-28",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.21,
-   "price_b": 0.8,
-   "price_draw": null,
-   "prob_a": 0.205,
-   "result": "a",
-   "settled": "2026-11-29T00:34:04+00:00",
-   "side_a": "Lambert, Marley",
-   "side_b": "Walker, Brandy",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-11-28T22:30:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "utr",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/utr-lammar-walbra-2026-11-28",
-   "venue": "polymarket_us",
    "venue_start": null
   },
   {
@@ -226224,74 +226088,6 @@
    "untraded": false,
    "url": "https://kalshi.com/markets/kxdfbpokalgame",
    "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-11-28",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-utr-mamvio-mirver-2026-11-28",
-   "label": "Mamina, Violetta vs Miroshnichenko, Veronica",
-   "liquidity": null,
-   "logged": "2026-11-28T17:08:01+00:00",
-   "market_id": "aec-utr-mamvio-mirver-2026-11-28",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.46,
-   "price_b": 0.55,
-   "price_draw": null,
-   "prob_a": 0.455,
-   "result": "b",
-   "settled": "2026-11-29T00:34:04+00:00",
-   "side_a": "Mamina, Violetta",
-   "side_b": "Miroshnichenko, Veronica",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-11-28T22:30:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "utr",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/utr-mamvio-mirver-2026-11-28",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-11-28",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-utr-pantan-yuram-2026-11-28",
-   "label": "Pandey, Tanvi vs Yu, Ramey",
-   "liquidity": null,
-   "logged": "2026-11-28T17:08:01+00:00",
-   "market_id": "aec-utr-pantan-yuram-2026-11-28",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.46,
-   "price_b": 0.55,
-   "price_draw": null,
-   "prob_a": 0.455,
-   "result": "a",
-   "settled": "2026-11-29T00:34:04+00:00",
-   "side_a": "Pandey, Tanvi",
-   "side_b": "Yu, Ramey",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-11-28T22:30:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "utr",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/utr-pantan-yuram-2026-11-28",
-   "venue": "polymarket_us",
    "venue_start": null
   },
   {
@@ -390977,7 +390773,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-06T00:33:44+00:00",
+   "close_at": "2026-12-06T01:03:45+00:00",
    "close_price": 0.59,
    "date": "2026-12-06",
    "edge": null,
@@ -392689,7 +392485,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-06T00:33:44+00:00",
+   "close_at": "2026-12-06T01:03:45+00:00",
    "close_price": 0.51,
    "date": "2026-12-06",
    "edge": null,
@@ -425228,7 +425024,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-06T00:33:44+00:00",
+   "close_at": "2026-12-06T01:03:45+00:00",
    "close_price": 0.21,
    "date": "2026-12-06",
    "edge": null,
@@ -430597,8 +430393,8 @@
    "price_b": 0.49,
    "price_draw": null,
    "prob_a": 0.515,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-06T01:04:09+00:00",
    "side_a": "Han, Lucas",
    "side_b": "Korobitsen, Michael",
    "source": "polymarket_us",
@@ -430607,7 +430403,7 @@
    "stake": 0.0,
    "start": "2026-12-05T23:00:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "utr",
    "uncovered": null,
    "untraded": false,
@@ -436815,10 +436611,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 22822,
-   "brier_sum": 4218.1552518098415,
+   "brier_n": 22828,
+   "brier_sum": 4219.540351809841,
    "pnl": 0.0,
-   "quotes": 23407,
+   "quotes": 23413,
    "settled": 0,
    "staked": 0.0,
    "won": 0
