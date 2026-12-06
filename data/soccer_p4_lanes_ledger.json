@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-06T15:00:36.242817+00:00",
+ "last_run": "2026-12-06T16:00:35.249786+00:00",
  "matches": [
   {
    "day": "2026-11-19",
@@ -9542,6 +9542,200 @@
    "logged": "2026-12-06T15:00:36.242817+00:00",
    "timed": 2,
    "title": "Osasuna v Elche",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-06",
+   "entries": [],
+   "espn_id": "401875528",
+   "event": "KXEREDIVISIEGAME-26DEC06AJAFCU",
+   "goals": 4,
+   "ht": 1796566815,
+   "ko": 1796563800,
+   "labels": {
+    "away": null,
+    "home": null
+   },
+   "league": "EREDIVISIE",
+   "logged": "2026-12-06T16:00:35.249786+00:00",
+   "timed": 4,
+   "title": "Ajax Amsterdam v FC Utrecht",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-06",
+   "entries": [
+    {
+     "ask": 0.39,
+     "bid": 0.38,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.385,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Enschede",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.41,
+      "depth": 4.71,
+      "filled": false,
+      "roi": 1.439
+     },
+     "team": "away",
+     "ticker": "KXEREDIVISIEGAME-26DEC06GAETWE-TWE",
+     "ts": 1796560200,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401875525",
+   "event": "KXEREDIVISIEGAME-26DEC06GAETWE",
+   "goals": 5,
+   "ht": 1796566816,
+   "ko": 1796563800,
+   "labels": {
+    "away": "O+D-",
+    "home": "O-D+"
+   },
+   "league": "EREDIVISIE",
+   "logged": "2026-12-06T16:00:35.249786+00:00",
+   "timed": 5,
+   "title": "Go Ahead Eagles v FC Twente",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-06",
+   "entries": [
+    {
+     "ask": 0.6,
+     "bid": 0.59,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.6,
+      "filled": true,
+      "roi": 0.6667
+     },
+     "mom": "pre",
+     "name": "Everton",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.62,
+      "depth": 696.53,
+      "filled": true,
+      "roi": 0.6129
+     },
+     "team": "home",
+     "ticker": "KXEPLGAME-26DEC06EVEFUL-EVE",
+     "ts": 1796562000,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401879212",
+   "event": "KXEPLGAME-26DEC06EVEFUL",
+   "goals": 4,
+   "ht": 1796569202,
+   "ko": 1796565600,
+   "labels": {
+    "away": "O-D-",
+    "home": "O-D+"
+   },
+   "league": "EPL",
+   "logged": "2026-12-06T16:00:35.249786+00:00",
+   "timed": 1,
+   "title": "Everton v Fulham",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-06",
+   "entries": [
+    {
+     "ask": 0.54,
+     "bid": 0.53,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.54,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Lyon",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.56,
+      "depth": 240.94,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": "away",
+     "ticker": "KXLIGUE1GAME-26DEC06ESTOL-OL",
+     "ts": 1796562000,
+     "v2": true,
+     "won": false
+    }
+   ],
+   "espn_id": "401876377",
+   "event": "KXLIGUE1GAME-26DEC06ESTOL",
+   "goals": 3,
+   "ht": 1796568578,
+   "ko": 1796565600,
+   "labels": {
+    "away": "O-D-",
+    "home": "O-D+"
+   },
+   "league": "LIGUE1",
+   "logged": "2026-12-06T16:00:35.249786+00:00",
+   "timed": 2,
+   "title": "Troyes v Lyon",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-06",
+   "entries": [
+    {
+     "ask": 0.5,
+     "bid": 0.49,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.495,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Lazio",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.52,
+      "depth": 630.27,
+      "filled": true,
+      "roi": 0.9231
+     },
+     "team": "home",
+     "ticker": "KXSERIEAGAME-26DEC06LAZATA-LAZ",
+     "ts": 1796562000,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401875029",
+   "event": "KXSERIEAGAME-26DEC06LAZATA",
+   "goals": 4,
+   "ht": 1796568580,
+   "ko": 1796565600,
+   "labels": {
+    "away": "O+D+",
+    "home": "O+D-"
+   },
+   "league": "SERIEA",
+   "logged": "2026-12-06T16:00:35.249786+00:00",
+   "timed": 4,
+   "title": "Lazio v Atalanta",
    "version": "soccerp4-v1"
   }
  ],
