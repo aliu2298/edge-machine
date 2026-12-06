@@ -2622,9 +2622,11 @@
    "ask_check": {
     "book": null,
     "first_quotes": false,
+    "how": "print",
     "last_trade": 0.14,
+    "printed": 29405.16,
     "source": "replayed",
-    "status": "checking"
+    "status": "verified"
    },
    "bid": 0.12,
    "entry_at": "2026-12-05T23:01:00+00:00",
@@ -2660,9 +2662,11 @@
    "ask_check": {
     "book": 0,
     "first_quotes": false,
+    "how": "print",
     "last_trade": 0.16,
+    "printed": 1857.89,
     "source": "live",
-    "status": "checking"
+    "status": "verified"
    },
    "bid": 0.13,
    "book": {
@@ -2712,9 +2716,11 @@
    "ask_check": {
     "book": 0,
     "first_quotes": false,
+    "how": "print",
     "last_trade": 0.11,
+    "printed": 7326.34,
     "source": "live",
-    "status": "checking"
+    "status": "verified"
    },
    "bid": 0.1,
    "book": {
@@ -2759,6 +2765,44 @@
    "status": "open",
    "traded_to_entry": 10.0,
    "word": "Brian Mendoza"
+  },
+  {
+   "ask_check": {
+    "book": null,
+    "first_quotes": false,
+    "last_trade": 0.1,
+    "source": "replayed",
+    "status": "checking"
+   },
+   "bid": 0.09,
+   "entry_at": "2026-12-06T00:01:00+00:00",
+   "event": "KXBOXING-26DEC05BENAVICIESLA",
+   "fight_start": "2026-12-06T01:00:00+00:00",
+   "id": "KXBOXING-26DEC05BENAVICIESLA-CIESLA",
+   "last_trade": 0.1,
+   "last_trade_at": "2026-12-06T00:01:00+00:00",
+   "legs": [
+    {
+     "multiple": 2.0,
+     "share": 0.5,
+     "target": 0.2
+    },
+    {
+     "multiple": 3.0,
+     "share": 0.5,
+     "target": 0.3
+    }
+   ],
+   "logged": "2026-12-06T01:00:46.593756+00:00",
+   "minutes_to_start": 59.0,
+   "payout": null,
+   "price": 0.1,
+   "side": "yes",
+   "spread": 0.01,
+   "spread_cost": 0.0,
+   "status": "open",
+   "traded_to_entry": 1144.2,
+   "word": "Michal Cieslak"
   }
  ],
  "error": null,
@@ -2788,7 +2832,9 @@
   "KXBOXING-26DEC04TUTAKINADEN": "2026-12-05T03:01:03.059346+00:00",
   "KXBOXING-26DEC04WHALEFAULKN": "2026-12-04T19:17:26.658608+00:00",
   "KXBOXING-26DEC05AYTONWILLET": "2026-12-05T21:00:45.852117+00:00",
+  "KXBOXING-26DEC05BENAVICIESLA": "2026-12-06T01:00:46.593756+00:00",
   "KXBOXING-26DEC05CROLLASTANBU": "2026-12-06T00:00:45.398766+00:00",
+  "KXBOXING-26DEC05GARCIAOTOOLE": "2026-12-06T01:00:46.593756+00:00",
   "KXBOXING-26DEC05ORTIZJMENDOZ": "2026-12-06T00:00:45.398766+00:00",
   "KXBOXING-26DEC05TSZYUVALENZ": "2026-12-06T00:00:45.398766+00:00",
   "KXBOXING-26DEC05VARGASJUAREZ": "2026-12-06T00:00:45.398766+00:00",
@@ -2915,16 +2961,16 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-06T00:00:45.398766+00:00",
+ "last_success": "2026-12-06T01:00:46.593756+00:00",
  "observations": {
-  "at": "2026-12-06T00:00:45.398766+00:00",
-  "entered": 3,
-  "events": 4,
+  "at": "2026-12-06T01:00:46.593756+00:00",
+  "entered": 1,
+  "events": 5,
   "filled": 0,
   "no_start": 0,
-  "skipped": 5,
+  "skipped": 3,
   "unverified": 2,
-  "waiting": 57
+  "waiting": 55
  },
  "skips": {
   "KXBOXING-26DEC04ALIATKINS-ALI": {
@@ -3179,6 +3225,12 @@
    "start": "2026-12-05T21:00:00+00:00",
    "word": "Tiah Mai Ayton"
   },
+  "KXBOXING-26DEC05BENAVICIESLA-BENAVI": {
+   "event": "KXBOXING-26DEC05BENAVICIESLA",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-06T01:00:00+00:00",
+   "word": "David Benavidez"
+  },
   "KXBOXING-26DEC05CROLLASTANBU-CROLLA": {
    "event": "KXBOXING-26DEC05CROLLASTANBU",
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
@@ -3190,6 +3242,18 @@
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
    "start": "2026-12-05T19:30:00+00:00",
    "word": "Billy Stanbury"
+  },
+  "KXBOXING-26DEC05GARCIAOTOOLE-GARCIA": {
+   "event": "KXBOXING-26DEC05GARCIAOTOOLE",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-06T01:00:00+00:00",
+   "word": "Elijah Garcia"
+  },
+  "KXBOXING-26DEC05GARCIAOTOOLE-OTOOLE": {
+   "event": "KXBOXING-26DEC05GARCIAOTOOLE",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-06T01:00:00+00:00",
+   "word": "Thomas O'Toole"
   },
   "KXBOXING-26DEC05ORTIZJMENDOZ-ORTIZJ": {
    "event": "KXBOXING-26DEC05ORTIZJMENDOZ",
