@@ -73,9 +73,9 @@
    },
    {
     "median": 0.5,
-    "n": 13,
+    "n": 14,
     "name": "Atalanta",
-    "rate": 0.5385,
+    "rate": 0.5714,
     "safe": 0.5
    },
    {
@@ -150,9 +150,9 @@
    },
    {
     "median": 0.5,
-    "n": 13,
+    "n": 14,
     "name": "Lazio",
-    "rate": 0.7692,
+    "rate": 0.7857,
     "safe": 0.5
    },
    {
@@ -174,13 +174,6 @@
     "n": 12,
     "name": "Marseille",
     "rate": 0.75,
-    "safe": 0.5
-   },
-   {
-    "median": 0.5,
-    "n": 13,
-    "name": "Newcastle United",
-    "rate": 0.5385,
     "safe": 0.5
    },
    {
@@ -311,6 +304,13 @@
    },
    {
     "median": 0.0,
+    "n": 14,
+    "name": "Newcastle United",
+    "rate": 0.5,
+    "safe": null
+   },
+   {
+    "median": 0.0,
     "n": 16,
     "name": "Real Sociedad",
     "rate": 0.5,
@@ -437,9 +437,9 @@
    },
    {
     "median": -0.5,
-    "n": 13,
+    "n": 14,
     "name": "Everton",
-    "rate": 0.3077,
+    "rate": 0.3571,
     "safe": null
    },
    {
@@ -472,9 +472,9 @@
    },
    {
     "median": -0.5,
-    "n": 13,
+    "n": 14,
     "name": "Fulham",
-    "rate": 0.1538,
+    "rate": 0.2143,
     "safe": 0.5
    },
    {
@@ -549,9 +549,9 @@
    },
    {
     "median": -0.5,
-    "n": 12,
+    "n": 13,
     "name": "Lyon",
-    "rate": 0.4167,
+    "rate": 0.4615,
     "safe": null
    },
    {
@@ -661,9 +661,9 @@
    },
    {
     "median": -0.5,
-    "n": 13,
+    "n": 14,
     "name": "Sunderland",
-    "rate": 0.0769,
+    "rate": 0.0714,
     "safe": null
    },
    {
@@ -678,6 +678,13 @@
     "n": 13,
     "name": "Tottenham Hotspur",
     "rate": 0.4615,
+    "safe": null
+   },
+   {
+    "median": -0.5,
+    "n": 13,
+    "name": "Troyes",
+    "rate": 0.3077,
     "safe": null
    },
    {
@@ -720,13 +727,6 @@
     "n": 14,
     "name": "Nottingham Forest",
     "rate": 0.2857,
-    "safe": null
-   },
-   {
-    "median": -1.0,
-    "n": 12,
-    "name": "Troyes",
-    "rate": 0.3333,
     "safe": null
    },
    {
@@ -866,9 +866,9 @@
    },
    {
     "median": 1.5,
-    "n": 13,
+    "n": 14,
     "name": "Everton",
-    "rate": 0.6923,
+    "rate": 0.6429,
     "safe": 4.5
    },
    {
@@ -880,10 +880,10 @@
    },
    {
     "median": 1.5,
-    "n": 13,
+    "n": 14,
     "name": "Fulham",
-    "rate": 0.8462,
-    "safe": 3.5
+    "rate": 0.7857,
+    "safe": 4.5
    },
    {
     "median": 1.5,
@@ -929,9 +929,9 @@
    },
    {
     "median": 1.5,
-    "n": 12,
+    "n": 13,
     "name": "Lyon",
-    "rate": 0.75,
+    "rate": 0.7692,
     "safe": 4.5
    },
    {
@@ -985,9 +985,9 @@
    },
    {
     "median": 1.5,
-    "n": 13,
+    "n": 14,
     "name": "Sunderland",
-    "rate": 0.8462,
+    "rate": 0.8571,
     "safe": 3.5
    },
    {
@@ -999,9 +999,9 @@
    },
    {
     "median": 1.5,
-    "n": 12,
+    "n": 13,
     "name": "Troyes",
-    "rate": 0.6667,
+    "rate": 0.6923,
     "safe": 4.5
    },
    {
@@ -1051,6 +1051,13 @@
     "n": 14,
     "name": "Genoa",
     "rate": 0.7857,
+    "safe": 4.5
+   },
+   {
+    "median": 1.0,
+    "n": 14,
+    "name": "Newcastle United",
+    "rate": 0.6429,
     "safe": 4.5
    },
    {
@@ -1111,9 +1118,9 @@
    },
    {
     "median": 0.5,
-    "n": 13,
+    "n": 14,
     "name": "Atalanta",
-    "rate": 0.6154,
+    "rate": 0.5714,
     "safe": 5.5
    },
    {
@@ -1181,9 +1188,9 @@
    },
    {
     "median": 0.5,
-    "n": 13,
+    "n": 14,
     "name": "Lazio",
-    "rate": 0.7692,
+    "rate": 0.7143,
     "safe": 4.5
    },
    {
@@ -1241,13 +1248,6 @@
     "name": "Marseille",
     "rate": 0.5833,
     "safe": 5.5
-   },
-   {
-    "median": 0.5,
-    "n": 13,
-    "name": "Newcastle United",
-    "rate": 0.6154,
-    "safe": 4.5
    },
    {
     "median": 0.5,
@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-06",
- "last_run": "2026-12-06T15:45:30.616345+00:00",
+ "last_run": "2026-12-06T16:00:30.694320+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -13058,11 +13058,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-03T21:00:41.766498+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-03T22:00:34.556123+00:00",
    "due": 0,
    "new": 0
@@ -13311,6 +13306,11 @@
    "at": "2026-12-06T15:45:30.616345+00:00",
    "due": 2,
    "new": 0
+  },
+  {
+   "at": "2026-12-06T16:00:30.694320+00:00",
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
@@ -13497,11 +13497,11 @@
     "since": null
    },
    {
-    "hits": 4,
-    "n": 13,
+    "hits": 5,
+    "n": 14,
     "name": "Everton",
     "qualifies": false,
-    "rate": 0.3076923076923077,
+    "rate": 0.35714285714285715,
     "since": null
    },
    {
@@ -13522,10 +13522,10 @@
    },
    {
     "hits": 1,
-    "n": 13,
+    "n": 14,
     "name": "Sunderland",
     "qualifies": false,
-    "rate": 0.07692307692307693,
+    "rate": 0.07142857142857142,
     "since": null
    },
    {
@@ -13705,19 +13705,19 @@
     "since": null
    },
    {
-    "hits": 5,
-    "n": 12,
+    "hits": 6,
+    "n": 13,
     "name": "Lyon",
     "qualifies": false,
-    "rate": 0.4166666666666667,
+    "rate": 0.46153846153846156,
     "since": null
    },
    {
     "hits": 4,
-    "n": 12,
+    "n": 13,
     "name": "Troyes",
     "qualifies": false,
-    "rate": 0.3333333333333333,
+    "rate": 0.3076923076923077,
     "since": null
    },
    {
@@ -13802,10 +13802,10 @@
    },
    {
     "hits": 7,
-    "n": 13,
+    "n": 14,
     "name": "Newcastle United",
     "qualifies": false,
-    "rate": 0.5384615384615384,
+    "rate": 0.5,
     "since": null
    },
    {
@@ -13849,11 +13849,11 @@
     "since": null
    },
    {
-    "hits": 7,
-    "n": 13,
+    "hits": 8,
+    "n": 14,
     "name": "Atalanta",
     "qualifies": false,
-    "rate": 0.5384615384615384,
+    "rate": 0.5714285714285714,
     "since": null
    },
    {
@@ -13913,11 +13913,11 @@
     "since": null
    },
    {
-    "hits": 10,
-    "n": 13,
+    "hits": 11,
+    "n": 14,
     "name": "Lazio",
     "qualifies": false,
-    "rate": 0.7692307692307693,
+    "rate": 0.7857142857142857,
     "since": null
    },
    {
@@ -13945,11 +13945,11 @@
     "since": null
    },
    {
-    "hits": 2,
-    "n": 13,
+    "hits": 3,
+    "n": 14,
     "name": "Fulham",
     "qualifies": false,
-    "rate": 0.15384615384615385,
+    "rate": 0.21428571428571427,
     "since": null
    },
    {
@@ -14388,10 +14388,10 @@
    },
    {
     "hits": 9,
-    "n": 13,
+    "n": 14,
     "name": "Everton",
     "qualifies": false,
-    "rate": 0.6923076923076923,
+    "rate": 0.6428571428571429,
     "since": null
    },
    {
@@ -14411,11 +14411,11 @@
     "since": null
    },
    {
-    "hits": 11,
-    "n": 13,
+    "hits": 12,
+    "n": 14,
     "name": "Sunderland",
     "qualifies": true,
-    "rate": 0.8461538461538461,
+    "rate": 0.8571428571428571,
     "since": "2026-11-21"
    },
    {
@@ -14595,19 +14595,19 @@
     "since": null
    },
    {
-    "hits": 9,
-    "n": 12,
+    "hits": 10,
+    "n": 13,
     "name": "Lyon",
     "qualifies": false,
-    "rate": 0.75,
+    "rate": 0.7692307692307693,
     "since": null
    },
    {
-    "hits": 8,
-    "n": 12,
+    "hits": 9,
+    "n": 13,
     "name": "Troyes",
     "qualifies": false,
-    "rate": 0.6666666666666666,
+    "rate": 0.6923076923076923,
     "since": null
    },
    {
@@ -14691,11 +14691,11 @@
     "since": null
    },
    {
-    "hits": 8,
-    "n": 13,
+    "hits": 9,
+    "n": 14,
     "name": "Newcastle United",
     "qualifies": false,
-    "rate": 0.6153846153846154,
+    "rate": 0.6428571428571429,
     "since": null
    },
    {
@@ -14740,10 +14740,10 @@
    },
    {
     "hits": 8,
-    "n": 13,
+    "n": 14,
     "name": "Atalanta",
     "qualifies": false,
-    "rate": 0.6153846153846154,
+    "rate": 0.5714285714285714,
     "since": null
    },
    {
@@ -14804,10 +14804,10 @@
    },
    {
     "hits": 10,
-    "n": 13,
+    "n": 14,
     "name": "Lazio",
     "qualifies": false,
-    "rate": 0.7692307692307693,
+    "rate": 0.7142857142857143,
     "since": null
    },
    {
@@ -14836,11 +14836,11 @@
    },
    {
     "hits": 11,
-    "n": 13,
+    "n": 14,
     "name": "Fulham",
-    "qualifies": true,
-    "rate": 0.8461538461538461,
-    "since": "2026-11-21"
+    "qualifies": false,
+    "rate": 0.7857142857142857,
+    "since": null
    },
    {
     "hits": 8,
