@@ -4,20 +4,6 @@
  "leads": [
   {
    "bid": 0.1,
-   "event": "KXEREDIVISIETOTAL-26DEC06HEECAM",
-   "id": "o35_cheap_no_wave:KXEREDIVISIETOTAL-26DEC06HEECAM-4",
-   "kickoff": "2026-12-06T11:15:00+00:00",
-   "lane": "o35_cheap_no_wave",
-   "league": "Eredivisie",
-   "sell": 0.4,
-   "side": "no",
-   "stake_usd": 1.0,
-   "ticker": "KXEREDIVISIETOTAL-26DEC06HEECAM-4",
-   "title": "Heerenveen vs Cambuur: Total Goals",
-   "version": "o35-v4"
-  },
-  {
-   "bid": 0.1,
    "event": "KXLALIGATOTAL-26DEC06OSAELC",
    "id": "o35_cheap_no_wave:KXLALIGATOTAL-26DEC06OSAELC-4",
    "kickoff": "2026-12-06T13:00:00+00:00",
@@ -365,6 +351,20 @@
    "ticker": "KXSERIEATOTAL-26DEC07VENSAS-4",
    "title": "Venezia vs Sassuolo: Total Goals",
    "version": "o35-v4"
+  },
+  {
+   "bid": 0.1,
+   "event": "KXSERIEATOTAL-26DEC07FIOCAG",
+   "id": "o35_cheap_no_wave:KXSERIEATOTAL-26DEC07FIOCAG-4",
+   "kickoff": "2026-12-07T19:45:00+00:00",
+   "lane": "o35_cheap_no_wave",
+   "league": "Serie A",
+   "sell": 0.4,
+   "side": "no",
+   "stake_usd": 1.0,
+   "ticker": "KXSERIEATOTAL-26DEC07FIOCAG-4",
+   "title": "Fiorentina vs Cagliari: Total Goals",
+   "version": "o35-v4"
   }
  ],
  "moved_on": "2026-11-01",
@@ -390,6 +390,6 @@
   "side": "no",
   "stake_usd": 1.0
  },
- "updated_at": "2026-12-06T13:30:32+00:00",
+ "updated_at": "2026-12-06T13:54:38+00:00",
  "version": "o35-v4"
 }
