@@ -1,5 +1,9 @@
 {
  "decided": {
+  "[\"btts_sa_ledger.json\", \"NO\", [\"NO:KXARGPREMDIVBTTS-26DEC06RIVCAI\", \"no\"]]": {
+   "at": "2026-12-06T20:40:09.867103+00:00",
+   "pool": "opposite"
+  },
   "[\"btts_sa_ledger.json\", \"NO\", [\"NO:KXARGPREMDIVBTTS-26NOV20VELCAB\", \"no\"]]": {
    "at": "2026-11-20T21:37:27.429116+00:00",
    "pool": "opposite"
@@ -202,6 +206,10 @@
   },
   "[\"btts_sa_ledger.json\", \"NO\", [\"NO:KXBRASILEIROBTTS-26NOV29VITSAN\", \"no\"]]": {
    "at": "2026-11-29T17:51:17.460317+00:00",
+   "pool": "opposite"
+  },
+  "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXARGPREMDIVBTTS-26DEC06RIVCAI\", \"yes\"]]": {
+   "at": "2026-12-06T20:40:09.867103+00:00",
    "pool": "opposite"
   },
   "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXARGPREMDIVBTTS-26NOV20VELCAB\", \"yes\"]]": {
@@ -10426,7 +10434,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-06T20:31:59.437382+00:00",
+ "last_run": "2026-12-06T20:40:09.867103+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -32759,6 +32767,24 @@
    "list": "pool",
    "logged": "2026-12-06T19:01:57.652349+00:00",
    "pid": "[\"soccer_rules_ledger.json\", \"X-MLS-3.5-yes\", [\"X-MLS-3.5-yes:KXMLSTOTAL-26DEC06DALSTL\", \"yes\"]]",
+   "side": "yes",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-12-06T20:40:09.867103+00:00",
+   "contract": "KXARGPREMDIVBTTS-26DEC06RIVCAI-BTTS",
+   "list": "pool",
+   "logged": "2026-12-06T20:31:57.407618+00:00",
+   "pid": "[\"btts_sa_ledger.json\", \"NO\", [\"NO:KXARGPREMDIVBTTS-26DEC06RIVCAI\", \"no\"]]",
+   "side": "no",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-12-06T20:40:09.867103+00:00",
+   "contract": "KXARGPREMDIVBTTS-26DEC06RIVCAI-BTTS",
+   "list": "pool",
+   "logged": "2026-12-06T20:31:57.407618+00:00",
+   "pid": "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXARGPREMDIVBTTS-26DEC06RIVCAI\", \"yes\"]]",
    "side": "yes",
    "why": "active lanes are on both sides of this contract"
   }
