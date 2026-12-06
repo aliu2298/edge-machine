@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-05",
- "last_run": "2026-12-06T03:59:26.946662+00:00",
+ "last_run": "2026-12-06T10:45:30.189207+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -7994,6 +7994,58 @@
      "team": "Lorient",
      "team_side": "away",
      "ticker": "KXLIGUE1TEAMTOTAL-26DEC05RCSFCL-FCL2"
+    },
+    {
+     "ask": 0.37,
+     "bid": 0.35,
+     "event": "KXSERIEATEAMTOTAL-26DEC06GENTOR",
+     "id": "club82_tt15_blind:KXSERIEATEAMTOTAL-26DEC06GENTOR:home",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Serie A",
+     "line": 1.5,
+     "logged": "2026-12-06T10:45:30.189207+00:00",
+     "match": "Genoa v Torino",
+     "opponent": "Torino",
+     "price": 0.37,
+     "qualifying": false,
+     "rates": {
+      "away": "4/13",
+      "home": "4/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T11:30Z",
+     "status": "open",
+     "team": "Genoa",
+     "team_side": "home",
+     "ticker": "KXSERIEATEAMTOTAL-26DEC06GENTOR-GEN2"
+    },
+    {
+     "ask": 0.25,
+     "bid": 0.24,
+     "event": "KXSERIEATEAMTOTAL-26DEC06GENTOR",
+     "id": "club82_tt15_blind:KXSERIEATEAMTOTAL-26DEC06GENTOR:away",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Serie A",
+     "line": 1.5,
+     "logged": "2026-12-06T10:45:30.189207+00:00",
+     "match": "Genoa v Torino",
+     "opponent": "Genoa",
+     "price": 0.25,
+     "qualifying": false,
+     "rates": {
+      "away": "4/13",
+      "home": "4/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T11:30Z",
+     "status": "open",
+     "team": "Torino",
+     "team_side": "away",
+     "ticker": "KXSERIEATEAMTOTAL-26DEC06GENTOR-TOR2"
     }
    ]
   },
@@ -12474,11 +12526,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-02T04:34:48.017118+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-02T17:15:31.486782+00:00",
    "due": 1,
    "new": 3
@@ -12727,6 +12774,11 @@
    "at": "2026-12-06T03:59:26.946662+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-06T10:45:30.189207+00:00",
+   "due": 1,
+   "new": 2
   }
  ],
  "schedule": [
