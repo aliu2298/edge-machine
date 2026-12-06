@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-06T18:16:54.582834+00:00",
+ "last_run": "2026-12-06T18:32:00.428916+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -3235,11 +3235,14 @@
      "line": 2.5,
      "logged": "2026-12-06T15:02:02.040015+00:00",
      "match": "Tottenham Hotspur v Arsenal",
+     "payout": 1.0,
      "price": 0.51,
+     "profit": 89.58,
      "rule": "B5F",
+     "settled": "2026-12-06T18:32:00.428916+00:00",
      "side": "no",
      "start": "2026-12-06T16:30Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXEPLTOTAL-26DEC06TOTARS-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Tottenham Hotspur v Arsenal \u00b7 Under 2.5 NO 0.51"
@@ -3496,11 +3499,14 @@
      "line": 2.5,
      "logged": "2026-12-06T15:02:02.040015+00:00",
      "match": "Tottenham Hotspur v Arsenal",
+     "payout": 1.0,
      "price": 0.51,
+     "profit": 89.58,
      "rule": "B5X",
+     "settled": "2026-12-06T18:32:00.428916+00:00",
      "side": "no",
      "start": "2026-12-06T16:30Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXEPLTOTAL-26DEC06TOTARS-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Tottenham Hotspur v Arsenal \u00b7 Under 2.5 NO 0.51"
@@ -4059,6 +4065,29 @@
      "ticker": "KXLALIGATOTAL-26DEC06OSAELC-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Osasuna O+D- v Elche O-D- \u00b7 Over 2.5 YES 0.47"
+    },
+    {
+     "ask": 0.6,
+     "bid": 0.59,
+     "event": "KXLALIGATOTAL-26DEC06ATMRBB",
+     "group": "C",
+     "id": "C2:KXLALIGATOTAL-26DEC06ATMRBB",
+     "labels": {
+      "away": "O-D-",
+      "home": "O+D-"
+     },
+     "league": "La Liga",
+     "line": 2.5,
+     "logged": "2026-12-06T18:32:00.428916+00:00",
+     "match": "Atl\u00e9tico Madrid v Real Betis",
+     "price": 0.6,
+     "rule": "C2",
+     "side": "yes",
+     "start": "2026-12-06T20:00Z",
+     "status": "open",
+     "ticker": "KXLALIGATOTAL-26DEC06ATMRBB-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Atl\u00e9tico Madrid O+D- v Real Betis O-D- \u00b7 Over 2.5 YES 0.60"
     }
    ]
   },
@@ -7452,6 +7481,29 @@
      "ticker": "KXLALIGATOTAL-26DEC06GETVCF-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Getafe v Valencia \u00b7 Over 2.5 YES 0.33"
+    },
+    {
+     "ask": 0.6,
+     "bid": 0.59,
+     "event": "KXLALIGATOTAL-26DEC06ATMRBB",
+     "group": "B",
+     "id": "X-LaLiga-2.5-yes:KXLALIGATOTAL-26DEC06ATMRBB",
+     "labels": {
+      "away": "O-D-",
+      "home": "O+D-"
+     },
+     "league": "La Liga",
+     "line": 2.5,
+     "logged": "2026-12-06T18:32:00.428916+00:00",
+     "match": "Atl\u00e9tico Madrid v Real Betis",
+     "price": 0.6,
+     "rule": "X-LaLiga-2.5-yes",
+     "side": "yes",
+     "start": "2026-12-06T20:00Z",
+     "status": "open",
+     "ticker": "KXLALIGATOTAL-26DEC06ATMRBB-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Atl\u00e9tico Madrid v Real Betis \u00b7 Over 2.5 YES 0.60"
     }
    ]
   },
@@ -7635,6 +7687,29 @@
      "ticker": "KXLALIGATOTAL-26DEC06GETVCF-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Getafe v Valencia \u00b7 Under 3.5 NO 0.86"
+    },
+    {
+     "ask": 0.37,
+     "bid": 0.36,
+     "event": "KXLALIGATOTAL-26DEC06ATMRBB",
+     "group": "B",
+     "id": "X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC06ATMRBB",
+     "labels": {
+      "away": "O-D-",
+      "home": "O+D-"
+     },
+     "league": "La Liga",
+     "line": 3.5,
+     "logged": "2026-12-06T18:32:00.428916+00:00",
+     "match": "Atl\u00e9tico Madrid v Real Betis",
+     "price": 0.64,
+     "rule": "X-LaLiga-3.5-no",
+     "side": "no",
+     "start": "2026-12-06T20:00Z",
+     "status": "open",
+     "ticker": "KXLALIGATOTAL-26DEC06ATMRBB-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Atl\u00e9tico Madrid v Real Betis \u00b7 Under 3.5 NO 0.64"
     }
    ]
   },
@@ -7818,6 +7893,29 @@
      "ticker": "KXLALIGATOTAL-26DEC06GETVCF-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Getafe v Valencia \u00b7 Over 3.5 YES 0.16"
+    },
+    {
+     "ask": 0.37,
+     "bid": 0.36,
+     "event": "KXLALIGATOTAL-26DEC06ATMRBB",
+     "group": "B",
+     "id": "X-LaLiga-3.5-yes:KXLALIGATOTAL-26DEC06ATMRBB",
+     "labels": {
+      "away": "O-D-",
+      "home": "O+D-"
+     },
+     "league": "La Liga",
+     "line": 3.5,
+     "logged": "2026-12-06T18:32:00.428916+00:00",
+     "match": "Atl\u00e9tico Madrid v Real Betis",
+     "price": 0.37,
+     "rule": "X-LaLiga-3.5-yes",
+     "side": "yes",
+     "start": "2026-12-06T20:00Z",
+     "status": "open",
+     "ticker": "KXLALIGATOTAL-26DEC06ATMRBB-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Atl\u00e9tico Madrid v Real Betis \u00b7 Over 3.5 YES 0.37"
     }
    ]
   },
@@ -7993,11 +8091,14 @@
      "line": 2.5,
      "logged": "2026-12-06T14:47:09.614832+00:00",
      "match": "Stade Rennais v Brest",
+     "payout": 1.0,
      "price": 0.62,
+     "profit": 57.11,
      "rule": "X-Ligue1-2.5-yes",
+     "settled": "2026-12-06T18:32:00.428916+00:00",
      "side": "yes",
      "start": "2026-12-06T16:15Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLIGUE1TOTAL-26DEC06RENSTB-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Stade Rennais v Brest \u00b7 Over 2.5 YES 0.62"
@@ -8512,14 +8613,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-05T15:31:46.708769+00:00",
-   "candidates": 2,
-   "due": 3,
-   "labelled": 3,
-   "matched": 2,
-   "new": 1
-  },
-  {
    "at": "2026-12-05T15:46:39.813677+00:00",
    "candidates": 2,
    "due": 2,
@@ -8918,6 +9011,14 @@
    "labelled": 2,
    "matched": 2,
    "new": 3
+  },
+  {
+   "at": "2026-12-06T18:32:00.428916+00:00",
+   "candidates": 3,
+   "due": 3,
+   "labelled": 3,
+   "matched": 3,
+   "new": 4
   }
  ],
  "version": "soccer-rules-v1"
