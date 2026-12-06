@@ -59,9 +59,9 @@
    },
    {
     "median": 0.5,
-    "n": 18,
+    "n": 19,
     "name": "Arsenal",
-    "rate": 0.5556,
+    "rate": 0.5263,
     "safe": 0.5
    },
    {
@@ -108,6 +108,13 @@
    },
    {
     "median": 0.5,
+    "n": 13,
+    "name": "Brest",
+    "rate": 0.5385,
+    "safe": 0.5
+   },
+   {
+    "median": 0.5,
     "n": 14,
     "name": "Chelsea",
     "rate": 0.6429,
@@ -143,9 +150,9 @@
    },
    {
     "median": 0.5,
-    "n": 13,
+    "n": 14,
     "name": "Juventus",
-    "rate": 0.5385,
+    "rate": 0.5714,
     "safe": null
    },
    {
@@ -220,9 +227,9 @@
    },
    {
     "median": 0.5,
-    "n": 12,
+    "n": 13,
     "name": "Stade Rennais",
-    "rate": 0.6667,
+    "rate": 0.6923,
     "safe": 0.5
    },
    {
@@ -257,13 +264,6 @@
     "median": 0.0,
     "n": 14,
     "name": "Brentford",
-    "rate": 0.5,
-    "safe": 0.5
-   },
-   {
-    "median": 0.0,
-    "n": 12,
-    "name": "Brest",
     "rate": 0.5,
     "safe": 0.5
    },
@@ -619,9 +619,9 @@
    },
    {
     "median": -0.5,
-    "n": 11,
+    "n": 12,
     "name": "SV Elversberg",
-    "rate": 0.3636,
+    "rate": 0.4167,
     "safe": null
    },
    {
@@ -675,9 +675,9 @@
    },
    {
     "median": -0.5,
-    "n": 13,
+    "n": 14,
     "name": "Tottenham Hotspur",
-    "rate": 0.4615,
+    "rate": 0.4286,
     "safe": null
    },
    {
@@ -689,9 +689,9 @@
    },
    {
     "median": -0.5,
-    "n": 13,
+    "n": 14,
     "name": "Udinese",
-    "rate": 0.2308,
+    "rate": 0.2143,
     "safe": null
    },
    {
@@ -703,9 +703,9 @@
    },
    {
     "median": -0.5,
-    "n": 16,
+    "n": 17,
     "name": "VfB Stuttgart",
-    "rate": 0.4375,
+    "rate": 0.4706,
     "safe": null
    },
    {
@@ -817,6 +817,13 @@
    },
    {
     "median": 1.5,
+    "n": 19,
+    "name": "Arsenal",
+    "rate": 0.8421,
+    "safe": 3.5
+   },
+   {
+    "median": 1.5,
     "n": 14,
     "name": "Athletic Club",
     "rate": 0.7143,
@@ -908,9 +915,9 @@
    },
    {
     "median": 1.5,
-    "n": 13,
+    "n": 14,
     "name": "Juventus",
-    "rate": 0.7692,
+    "rate": 0.7143,
     "safe": 4.5
    },
    {
@@ -992,9 +999,9 @@
    },
    {
     "median": 1.5,
-    "n": 13,
+    "n": 14,
     "name": "Tottenham Hotspur",
-    "rate": 0.8462,
+    "rate": 0.8571,
     "safe": 3.5
    },
    {
@@ -1020,23 +1027,9 @@
    },
    {
     "median": 1.0,
-    "n": 18,
-    "name": "Arsenal",
-    "rate": 0.8333,
-    "safe": 3.5
-   },
-   {
-    "median": 1.0,
     "n": 14,
     "name": "Brentford",
     "rate": 0.7143,
-    "safe": 4.5
-   },
-   {
-    "median": 1.0,
-    "n": 12,
-    "name": "Brest",
-    "rate": 0.75,
     "safe": 4.5
    },
    {
@@ -1066,13 +1059,6 @@
     "name": "SC Paderborn 07",
     "rate": 0.5833,
     "safe": 4.5
-   },
-   {
-    "median": 1.0,
-    "n": 16,
-    "name": "VfB Stuttgart",
-    "rate": 0.625,
-    "safe": 5.5
    },
    {
     "median": 0.5,
@@ -1135,6 +1121,13 @@
     "n": 17,
     "name": "Borussia Dortmund",
     "rate": 0.7647,
+    "safe": 4.5
+   },
+   {
+    "median": 0.5,
+    "n": 13,
+    "name": "Brest",
+    "rate": 0.6923,
     "safe": 4.5
    },
    {
@@ -1335,9 +1328,16 @@
    },
    {
     "median": 0.5,
-    "n": 13,
+    "n": 14,
     "name": "Udinese",
-    "rate": 0.7692,
+    "rate": 0.7143,
+    "safe": 5.5
+   },
+   {
+    "median": 0.5,
+    "n": 17,
+    "name": "VfB Stuttgart",
+    "rate": 0.5882,
     "safe": 5.5
    },
    {
@@ -1489,13 +1489,6 @@
    },
    {
     "median": -0.5,
-    "n": 11,
-    "name": "SV Elversberg",
-    "rate": 0.4545,
-    "safe": 5.5
-   },
-   {
-    "median": -0.5,
     "n": 5,
     "name": "Sabah FK",
     "rate": 0.4,
@@ -1517,10 +1510,10 @@
    },
    {
     "median": -0.5,
-    "n": 12,
+    "n": 13,
     "name": "Stade Rennais",
-    "rate": 0.4167,
-    "safe": 5.5
+    "rate": 0.3846,
+    "safe": 7.5
    },
    {
     "median": -0.5,
@@ -1551,6 +1544,13 @@
     "safe": 5.5
    },
    {
+    "median": -1.0,
+    "n": 12,
+    "name": "SV Elversberg",
+    "rate": 0.4167,
+    "safe": 7.5
+   },
+   {
     "median": -1.5,
     "n": 21,
     "name": "Barcelona",
@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-06",
- "last_run": "2026-12-06T18:00:31.843644+00:00",
+ "last_run": "2026-12-06T19:00:33.228135+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -8471,16 +8471,19 @@
      "logged": "2026-12-06T15:30:31.649986+00:00",
      "match": "Tottenham Hotspur v Arsenal",
      "opponent": "Arsenal",
+     "payout": 0.0,
      "price": 0.28,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "10/18",
       "home": "6/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-06T19:00:33.228135+00:00",
      "side": "yes",
      "start": "2026-12-06T16:30Z",
-     "status": "open",
+     "status": "lost",
      "team": "Tottenham Hotspur",
      "team_side": "home",
      "ticker": "KXEPLTEAMTOTAL-26DEC06TOTARS-TOT2"
@@ -8497,16 +8500,19 @@
      "logged": "2026-12-06T15:30:31.649986+00:00",
      "match": "Tottenham Hotspur v Arsenal",
      "opponent": "Tottenham Hotspur",
+     "payout": 0.0,
      "price": 0.51,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "10/18",
       "home": "6/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-06T19:00:33.228135+00:00",
      "side": "yes",
      "start": "2026-12-06T16:30Z",
-     "status": "open",
+     "status": "lost",
      "team": "Arsenal",
      "team_side": "away",
      "ticker": "KXEPLTEAMTOTAL-26DEC06TOTARS-ARS2"
@@ -8523,16 +8529,19 @@
      "logged": "2026-12-06T15:30:31.649986+00:00",
      "match": "SV Elversberg v VfB Stuttgart",
      "opponent": "VfB Stuttgart",
+     "payout": 1.0,
      "price": 0.46,
+     "profit": 109.47,
      "qualifying": false,
      "rates": {
       "away": "7/16",
       "home": "4/11"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-06T19:00:33.228135+00:00",
      "side": "yes",
      "start": "2026-12-06T16:30Z",
-     "status": "open",
+     "status": "won",
      "team": "SV Elversberg",
      "team_side": "home",
      "ticker": "KXBUNDESLIGATEAMTOTAL-26DEC06SVEVFB-SVE2"
@@ -8549,16 +8558,19 @@
      "logged": "2026-12-06T15:30:31.649986+00:00",
      "match": "SV Elversberg v VfB Stuttgart",
      "opponent": "SV Elversberg",
+     "payout": 1.0,
      "price": 0.6,
+     "profit": 62.13,
      "qualifying": false,
      "rates": {
       "away": "7/16",
       "home": "4/11"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-06T19:00:33.228135+00:00",
      "side": "yes",
      "start": "2026-12-06T16:30Z",
-     "status": "open",
+     "status": "won",
      "team": "VfB Stuttgart",
      "team_side": "away",
      "ticker": "KXBUNDESLIGATEAMTOTAL-26DEC06SVEVFB-VFB2"
@@ -8575,16 +8587,19 @@
      "logged": "2026-12-06T15:30:31.649986+00:00",
      "match": "Stade Rennais v Brest",
      "opponent": "Brest",
+     "payout": 1.0,
      "price": 0.55,
+     "profit": 76.27,
      "qualifying": false,
      "rates": {
       "away": "6/12",
       "home": "8/12"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-06T19:00:33.228135+00:00",
      "side": "yes",
      "start": "2026-12-06T16:15Z",
-     "status": "open",
+     "status": "won",
      "team": "Stade Rennais",
      "team_side": "home",
      "ticker": "KXLIGUE1TEAMTOTAL-26DEC06RENSTB-REN2"
@@ -8601,16 +8616,19 @@
      "logged": "2026-12-06T15:30:31.649986+00:00",
      "match": "Stade Rennais v Brest",
      "opponent": "Stade Rennais",
+     "payout": 1.0,
      "price": 0.38,
+     "profit": 152.21,
      "qualifying": false,
      "rates": {
       "away": "6/12",
       "home": "8/12"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-06T19:00:33.228135+00:00",
      "side": "yes",
      "start": "2026-12-06T16:15Z",
-     "status": "open",
+     "status": "won",
      "team": "Brest",
      "team_side": "away",
      "ticker": "KXLIGUE1TEAMTOTAL-26DEC06RENSTB-STB2"
@@ -8627,16 +8645,19 @@
      "logged": "2026-12-06T16:15:27.939507+00:00",
      "match": "Juventus v Udinese",
      "opponent": "Udinese",
+     "payout": 1.0,
      "price": 0.57,
+     "profit": 70.31,
      "qualifying": false,
      "rates": {
       "away": "3/13",
       "home": "7/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-06T19:00:33.228135+00:00",
      "side": "yes",
      "start": "2026-12-06T17:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Juventus",
      "team_side": "home",
      "ticker": "KXSERIEATEAMTOTAL-26DEC06JUVUDI-JUV2"
@@ -8653,16 +8674,19 @@
      "logged": "2026-12-06T16:15:27.939507+00:00",
      "match": "Juventus v Udinese",
      "opponent": "Juventus",
+     "payout": 0.0,
      "price": 0.16,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "3/13",
       "home": "7/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-06T19:00:33.228135+00:00",
      "side": "yes",
      "start": "2026-12-06T17:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Udinese",
      "team_side": "away",
      "ticker": "KXSERIEATEAMTOTAL-26DEC06JUVUDI-UDI2"
@@ -8718,6 +8742,162 @@
      "team": "Valencia",
      "team_side": "away",
      "ticker": "KXLALIGATEAMTOTAL-26DEC06GETVCF-VCF2"
+    },
+    {
+     "ask": 0.63,
+     "bid": 0.61,
+     "event": "KXLALIGATEAMTOTAL-26DEC06ATMRBB",
+     "id": "club82_tt15_blind:KXLALIGATEAMTOTAL-26DEC06ATMRBB:home",
+     "kind": "tt15",
+     "lead_min": 59.4,
+     "league": "La Liga",
+     "line": 1.5,
+     "logged": "2026-12-06T19:00:33.228135+00:00",
+     "match": "Atl\u00e9tico Madrid v Real Betis",
+     "opponent": "Real Betis",
+     "price": 0.63,
+     "qualifying": false,
+     "rates": {
+      "away": "9/19",
+      "home": "12/20"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T20:00Z",
+     "status": "open",
+     "team": "Atl\u00e9tico Madrid",
+     "team_side": "home",
+     "ticker": "KXLALIGATEAMTOTAL-26DEC06ATMRBB-ATM2"
+    },
+    {
+     "ask": 0.26,
+     "bid": 0.24,
+     "event": "KXLALIGATEAMTOTAL-26DEC06ATMRBB",
+     "id": "club82_tt15_blind:KXLALIGATEAMTOTAL-26DEC06ATMRBB:away",
+     "kind": "tt15",
+     "lead_min": 59.4,
+     "league": "La Liga",
+     "line": 1.5,
+     "logged": "2026-12-06T19:00:33.228135+00:00",
+     "match": "Atl\u00e9tico Madrid v Real Betis",
+     "opponent": "Atl\u00e9tico Madrid",
+     "price": 0.26,
+     "qualifying": false,
+     "rates": {
+      "away": "9/19",
+      "home": "12/20"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T20:00Z",
+     "status": "open",
+     "team": "Real Betis",
+     "team_side": "away",
+     "ticker": "KXLALIGATEAMTOTAL-26DEC06ATMRBB-RBB2"
+    },
+    {
+     "ask": 0.71,
+     "bid": 0.7,
+     "event": "KXSERIEATEAMTOTAL-26DEC06ACMPAR",
+     "id": "club82_tt15_blind:KXSERIEATEAMTOTAL-26DEC06ACMPAR:home",
+     "kind": "tt15",
+     "lead_min": 44.4,
+     "league": "Serie A",
+     "line": 1.5,
+     "logged": "2026-12-06T19:00:33.228135+00:00",
+     "match": "AC Milan v Parma",
+     "opponent": "Parma",
+     "price": 0.71,
+     "qualifying": false,
+     "rates": {
+      "away": "2/13",
+      "home": "10/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T19:45Z",
+     "status": "open",
+     "team": "AC Milan",
+     "team_side": "home",
+     "ticker": "KXSERIEATEAMTOTAL-26DEC06ACMPAR-ACM2"
+    },
+    {
+     "ask": 0.14,
+     "bid": 0.13,
+     "event": "KXSERIEATEAMTOTAL-26DEC06ACMPAR",
+     "id": "club82_tt15_blind:KXSERIEATEAMTOTAL-26DEC06ACMPAR:away",
+     "kind": "tt15",
+     "lead_min": 44.4,
+     "league": "Serie A",
+     "line": 1.5,
+     "logged": "2026-12-06T19:00:33.228135+00:00",
+     "match": "AC Milan v Parma",
+     "opponent": "AC Milan",
+     "price": 0.14,
+     "qualifying": false,
+     "rates": {
+      "away": "2/13",
+      "home": "10/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T19:45Z",
+     "status": "open",
+     "team": "Parma",
+     "team_side": "away",
+     "ticker": "KXSERIEATEAMTOTAL-26DEC06ACMPAR-PAR2"
+    },
+    {
+     "ask": 0.53,
+     "bid": 0.51,
+     "event": "KXLIGUE1TEAMTOTAL-26DEC06OLMNIC",
+     "id": "club82_tt15_blind:KXLIGUE1TEAMTOTAL-26DEC06OLMNIC:home",
+     "kind": "tt15",
+     "lead_min": 44.4,
+     "league": "Ligue 1",
+     "line": 1.5,
+     "logged": "2026-12-06T19:00:33.228135+00:00",
+     "match": "Marseille v Nice",
+     "opponent": "Nice",
+     "price": 0.53,
+     "qualifying": false,
+     "rates": {
+      "away": "7/12",
+      "home": "9/12"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T19:45Z",
+     "status": "open",
+     "team": "Marseille",
+     "team_side": "home",
+     "ticker": "KXLIGUE1TEAMTOTAL-26DEC06OLMNIC-OLM2"
+    },
+    {
+     "ask": 0.38,
+     "bid": 0.35,
+     "event": "KXLIGUE1TEAMTOTAL-26DEC06OLMNIC",
+     "id": "club82_tt15_blind:KXLIGUE1TEAMTOTAL-26DEC06OLMNIC:away",
+     "kind": "tt15",
+     "lead_min": 44.4,
+     "league": "Ligue 1",
+     "line": 1.5,
+     "logged": "2026-12-06T19:00:33.228135+00:00",
+     "match": "Marseille v Nice",
+     "opponent": "Marseille",
+     "price": 0.38,
+     "qualifying": false,
+     "rates": {
+      "away": "7/12",
+      "home": "9/12"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T19:45Z",
+     "status": "open",
+     "team": "Nice",
+     "team_side": "away",
+     "ticker": "KXLIGUE1TEAMTOTAL-26DEC06OLMNIC-NIC2"
     }
    ]
   },
@@ -13198,11 +13378,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-04T19:00:41.008968+00:00",
-   "due": 3,
-   "new": 6
-  },
-  {
    "at": "2026-12-04T19:15:34.261543+00:00",
    "due": 1,
    "new": 0
@@ -13451,6 +13626,11 @@
    "at": "2026-12-06T18:00:31.843644+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-06T19:00:33.228135+00:00",
+   "due": 3,
+   "new": 6
   }
  ],
  "schedule": [
@@ -13588,10 +13768,10 @@
    },
    {
     "hits": 10,
-    "n": 18,
+    "n": 19,
     "name": "Arsenal",
     "qualifies": false,
-    "rate": 0.5555555555555556,
+    "rate": 0.5263157894736842,
     "since": null
    },
    {
@@ -13716,10 +13896,10 @@
    },
    {
     "hits": 6,
-    "n": 13,
+    "n": 14,
     "name": "Tottenham Hotspur",
     "qualifies": false,
-    "rate": 0.46153846153846156,
+    "rate": 0.42857142857142855,
     "since": null
    },
    {
@@ -13740,10 +13920,10 @@
    },
    {
     "hits": 3,
-    "n": 13,
+    "n": 14,
     "name": "Udinese",
     "qualifies": false,
-    "rate": 0.23076923076923078,
+    "rate": 0.21428571428571427,
     "since": null
    },
    {
@@ -13795,11 +13975,11 @@
     "since": null
    },
    {
-    "hits": 6,
-    "n": 12,
+    "hits": 7,
+    "n": 13,
     "name": "Brest",
     "qualifies": false,
-    "rate": 0.5,
+    "rate": 0.5384615384615384,
     "since": null
    },
    {
@@ -13963,11 +14143,11 @@
     "since": null
    },
    {
-    "hits": 7,
-    "n": 13,
+    "hits": 8,
+    "n": 14,
     "name": "Juventus",
     "qualifies": false,
-    "rate": 0.5384615384615384,
+    "rate": 0.5714285714285714,
     "since": null
    },
    {
@@ -14003,11 +14183,11 @@
     "since": null
    },
    {
-    "hits": 8,
-    "n": 12,
+    "hits": 9,
+    "n": 13,
     "name": "Stade Rennais",
     "qualifies": false,
-    "rate": 0.6666666666666666,
+    "rate": 0.6923076923076923,
     "since": null
    },
    {
@@ -14107,11 +14287,11 @@
     "since": null
    },
    {
-    "hits": 7,
-    "n": 16,
+    "hits": 8,
+    "n": 17,
     "name": "VfB Stuttgart",
     "qualifies": false,
-    "rate": 0.4375,
+    "rate": 0.47058823529411764,
     "since": null
    },
    {
@@ -14179,11 +14359,11 @@
     "since": null
    },
    {
-    "hits": 4,
-    "n": 11,
+    "hits": 5,
+    "n": 12,
     "name": "SV Elversberg",
     "qualifies": false,
-    "rate": 0.36363636363636365,
+    "rate": 0.4166666666666667,
     "since": null
    },
    {
@@ -14477,11 +14657,11 @@
     "since": null
    },
    {
-    "hits": 15,
-    "n": 18,
+    "hits": 16,
+    "n": 19,
     "name": "Arsenal",
     "qualifies": true,
-    "rate": 0.8333333333333334,
+    "rate": 0.8421052631578947,
     "since": "2026-10-13"
    },
    {
@@ -14605,11 +14785,11 @@
     "since": null
    },
    {
-    "hits": 11,
-    "n": 13,
+    "hits": 12,
+    "n": 14,
     "name": "Tottenham Hotspur",
     "qualifies": true,
-    "rate": 0.8461538461538461,
+    "rate": 0.8571428571428571,
     "since": "2026-11-21"
    },
    {
@@ -14630,10 +14810,10 @@
    },
    {
     "hits": 10,
-    "n": 13,
+    "n": 14,
     "name": "Udinese",
     "qualifies": false,
-    "rate": 0.7692307692307693,
+    "rate": 0.7142857142857143,
     "since": null
    },
    {
@@ -14686,10 +14866,10 @@
    },
    {
     "hits": 9,
-    "n": 12,
+    "n": 13,
     "name": "Brest",
     "qualifies": false,
-    "rate": 0.75,
+    "rate": 0.6923076923076923,
     "since": null
    },
    {
@@ -14854,10 +15034,10 @@
    },
    {
     "hits": 10,
-    "n": 13,
+    "n": 14,
     "name": "Juventus",
     "qualifies": false,
-    "rate": 0.7692307692307693,
+    "rate": 0.7142857142857143,
     "since": null
    },
    {
@@ -14894,10 +15074,10 @@
    },
    {
     "hits": 5,
-    "n": 12,
+    "n": 13,
     "name": "Stade Rennais",
     "qualifies": false,
-    "rate": 0.4166666666666667,
+    "rate": 0.38461538461538464,
     "since": null
    },
    {
@@ -14998,10 +15178,10 @@
    },
    {
     "hits": 10,
-    "n": 16,
+    "n": 17,
     "name": "VfB Stuttgart",
     "qualifies": false,
-    "rate": 0.625,
+    "rate": 0.5882352941176471,
     "since": null
    },
    {
@@ -15070,10 +15250,10 @@
    },
    {
     "hits": 5,
-    "n": 11,
+    "n": 12,
     "name": "SV Elversberg",
     "qualifies": false,
-    "rate": 0.45454545454545453,
+    "rate": 0.4166666666666667,
     "since": null
    },
    {
