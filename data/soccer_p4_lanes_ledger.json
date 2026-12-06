@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-06T17:00:35.419374+00:00",
+ "last_run": "2026-12-06T18:00:36.059647+00:00",
  "matches": [
   {
    "day": "2026-11-19",
@@ -9876,6 +9876,190 @@
    "logged": "2026-12-06T17:00:35.419374+00:00",
    "timed": 1,
    "title": "Schalke 04 v Borussia Dortmund",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-06",
+   "entries": [
+    {
+     "ask": 0.37,
+     "bid": 0.36,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.365,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Real Madrid",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.39,
+      "depth": 22117.6,
+      "filled": true,
+      "roi": 1.5641
+     },
+     "team": "away",
+     "ticker": "KXLALIGAGAME-26DEC06ATHRMA-RMA",
+     "ts": 1796566500,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401882785",
+   "event": "KXLALIGAGAME-26DEC06ATHRMA",
+   "goals": 2,
+   "ht": 1796573372,
+   "ko": 1796570100,
+   "labels": {
+    "away": "O+D-",
+    "home": "O+D-"
+   },
+   "league": "LALIGA",
+   "logged": "2026-12-06T18:00:36.059647+00:00",
+   "timed": 1,
+   "title": "Athletic Club v Real Madrid",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-06",
+   "entries": [
+    {
+     "ask": 0.59,
+     "bid": 0.58,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.59,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Vicente Barcelos",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.61,
+      "depth": 40.72,
+      "filled": false,
+      "roi": 0.6393
+     },
+     "team": "away",
+     "ticker": "KXLIGAPORTUGALGAME-26DEC06ESAGIL-GIL",
+     "ts": 1796567400,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401885383",
+   "event": "KXLIGAPORTUGALGAME-26DEC06ESAGIL",
+   "goals": 1,
+   "ht": 1796574284,
+   "ko": 1796571000,
+   "labels": {
+    "away": "O-D-",
+    "home": "O-D+"
+   },
+   "league": "LIGAPORTUGAL",
+   "logged": "2026-12-06T18:00:36.059647+00:00",
+   "timed": 1,
+   "title": "Estrela v Gil Vicente",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-06",
+   "entries": [
+    {
+     "ask": 0.62,
+     "bid": 0.61,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.62,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Rio Ave",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.64,
+      "depth": 41.8,
+      "filled": false,
+      "roi": 0.5625
+     },
+     "team": "home",
+     "ticker": "KXLIGAPORTUGALGAME-26DEC06RAVCAS-RAV",
+     "ts": 1796567400,
+     "v2": true,
+     "won": true
+    },
+    {
+     "ask": 0.47,
+     "bid": 0.44,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.445,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "m75",
+     "name": "Over 3.5 goals scored",
+     "score": "2-1",
+     "side": "yes",
+     "strike": 3.5,
+     "taker": {
+      "cost": 0.49,
+      "depth": 0,
+      "filled": false,
+      "roi": 1.0408
+     },
+     "team": null,
+     "ticker": "KXLIGAPORTUGALTOTAL-26DEC06RAVCAS-4",
+     "ts": 1796576985,
+     "v2": true,
+     "won": true
+    },
+    {
+     "ask": 0.9,
+     "bid": 0.88,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.89,
+      "filled": true,
+      "roi": 0.1236
+     },
+     "mom": "m75",
+     "name": "Over 4.5 goals scored",
+     "score": "2-1",
+     "side": "no",
+     "strike": 4.5,
+     "taker": {
+      "cost": 0.91,
+      "depth": 5033.16,
+      "filled": true,
+      "roi": 0.0989
+     },
+     "team": null,
+     "ticker": "KXLIGAPORTUGALTOTAL-26DEC06RAVCAS-5",
+     "ts": 1796576985,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401885378",
+   "event": "KXLIGAPORTUGALGAME-26DEC06RAVCAS",
+   "goals": 4,
+   "ht": 1796574285,
+   "ko": 1796571000,
+   "labels": {
+    "away": "O-D-",
+    "home": "O-D+"
+   },
+   "league": "LIGAPORTUGAL",
+   "logged": "2026-12-06T18:00:36.059647+00:00",
+   "timed": 4,
+   "title": "Rio Ave v Casa Pia",
    "version": "soccerp4-v1"
   }
  ],
