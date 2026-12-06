@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-06T19:00:39.441055+00:00",
+ "last_run": "2026-12-06T19:31:27.268090+00:00",
  "matches": [
   {
    "day": "2026-11-19",
@@ -10198,6 +10198,50 @@
    "day": "2026-12-06",
    "entries": [
     {
+     "ask": 0.59,
+     "bid": 0.58,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.59,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Charlotte",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.61,
+      "depth": 11.44,
+      "filled": false,
+      "roi": -1.0
+     },
+     "team": "home",
+     "ticker": "KXMLSGAME-26DEC06CLTCIN-CLT",
+     "ts": 1796572800,
+     "v2": true,
+     "won": false
+    }
+   ],
+   "espn_id": "401937455",
+   "event": "KXMLSGAME-26DEC06CLTCIN",
+   "goals": 4,
+   "ht": 1796580006,
+   "ko": 1796576400,
+   "labels": {
+    "away": "O-D-",
+    "home": "O+D-"
+   },
+   "league": "MLS",
+   "logged": "2026-12-06T19:31:27.268090+00:00",
+   "timed": 4,
+   "title": "Charlotte FC v FC Cincinnati",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-06",
+   "entries": [
+    {
      "ask": 0.36,
      "bid": 0.35,
      "kind": "GAME",
@@ -10236,6 +10280,77 @@
    "logged": "2026-12-06T19:00:39.441055+00:00",
    "timed": 4,
    "title": "Juventus v Udinese",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-06",
+   "entries": [
+    {
+     "ask": 0.48,
+     "bid": 0.47,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.475,
+      "filled": true,
+      "roi": 1.1053
+     },
+     "mom": "m75",
+     "name": "Over 2.5 goals scored",
+     "score": "0-0",
+     "side": "yes",
+     "strike": 2.5,
+     "taker": {
+      "cost": 0.5,
+      "depth": 4777.23,
+      "filled": true,
+      "roi": 1.0
+     },
+     "team": null,
+     "ticker": "KXLALIGATOTAL-26DEC06GETVCF-3",
+     "ts": 1796583884,
+     "v2": false,
+     "won": true
+    },
+    {
+     "ask": 0.88,
+     "bid": 0.87,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.88,
+      "filled": true,
+      "roi": 0.1364
+     },
+     "mom": "m75",
+     "name": "Over 3.5 goals scored",
+     "score": "0-0",
+     "side": "no",
+     "strike": 3.5,
+     "taker": {
+      "cost": 0.89,
+      "depth": 7005.58,
+      "filled": true,
+      "roi": 0.1236
+     },
+     "team": null,
+     "ticker": "KXLALIGATOTAL-26DEC06GETVCF-4",
+     "ts": 1796583884,
+     "v2": false,
+     "won": true
+    }
+   ],
+   "espn_id": "401882782",
+   "event": "KXLALIGAGAME-26DEC06GETVCF",
+   "goals": 3,
+   "ht": 1796581184,
+   "ko": 1796578200,
+   "labels": {
+    "away": "O+D-",
+    "home": "O-D+"
+   },
+   "league": "LALIGA",
+   "logged": "2026-12-06T19:31:27.268090+00:00",
+   "timed": 3,
+   "title": "Getafe v Valencia",
    "version": "soccerp4-v1"
   }
  ],
