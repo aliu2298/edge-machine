@@ -1,20 +1,6 @@
 {
  "calendar": [
   {
-   "date": "2026-11-25",
-   "eps_forecast": "$4.07",
-   "fiscal_q": "Oct/2026",
-   "kpi": [],
-   "mentions": [
-    "KXEARNINGSMENTIONDE-26NOV25"
-   ],
-   "n_ests": "1",
-   "name": "Deere & Company",
-   "perp": "KXDEPERP",
-   "sym": "DE",
-   "time": "pre-market"
-  },
-  {
    "date": "2026-12-01",
    "eps_forecast": "$0",
    "fiscal_q": "Oct/2026",
@@ -140,7 +126,7 @@
    "time": "after-hours"
   }
  ],
- "calendar_at": "2026-12-06T04:00:30Z",
+ "calendar_at": "2026-12-06T05:00:38Z",
  "kpi_reads": [
   {
    "at": "2026-11-07T03:49:31Z",
@@ -9175,9 +9161,19 @@
     "width": 738888.8888888955
    },
    "sym": "COST"
+  },
+  {
+   "at": "2026-12-06T05:01:26Z",
+   "event": "KXCOST-26DECCARDS",
+   "read": {
+    "median": 151400000.0,
+    "rungs": 10,
+    "width": 738888.8888888955
+   },
+   "sym": "COST"
   }
  ],
- "last_run": "2026-12-06T04:01:24Z",
+ "last_run": "2026-12-06T05:01:27Z",
  "predictions": [
   {
    "call": {
