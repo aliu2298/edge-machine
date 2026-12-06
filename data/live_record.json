@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T12:07Z",
+ "generated": "2026-12-06T13:07Z",
  "lane_note": "own-state lanes: each entry as a trade after fees (the lane's own fill, the sells it logged, the unsold remainder at the market's settled result); a bet is flat when exited at cost (within +-2% before or after fees), won above +2% after fees, else lost. Entries with a tip before 2026-11-06 18:07Z are reconstructed from the exchange order list; later ones use the sell fills the follower logged",
  "lanes": {
   "arg_dip": [
@@ -7468,66 +7468,6 @@
    ],
    "refused": {}
   },
-  "qlines_2H_over_blind|nba_2h": {
-   "entered": "2026-12-01T12:00:00+00:00",
-   "orders": [
-    {
-     "at": "2026-12-02",
-     "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC01UTAGSW-102",
-     "ko": "2026-12-02T03:00",
-     "r": 0.2625,
-     "side": "yes",
-     "st": "won",
-     "w": 1.06
-    },
-    {
-     "at": "2026-12-03",
-     "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC02ORLDAL-102",
-     "ko": "2026-12-03T01:00",
-     "r": -1.0,
-     "side": "yes",
-     "st": "lost",
-     "w": 0.95
-    },
-    {
-     "at": "2026-12-04",
-     "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC04PHIATL-101",
-     "ko": "2026-12-05T00:00",
-     "r": -1.0,
-     "side": "yes",
-     "st": "lost",
-     "w": 1.06
-    },
-    {
-     "at": "2026-12-05",
-     "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC04SASDAL-102",
-     "ko": "2026-12-05T02:30",
-     "r": 0.3444,
-     "side": "yes",
-     "st": "won",
-     "w": 1.0
-    },
-    {
-     "at": "2026-12-06",
-     "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC05BOSDET-101",
-     "ko": "2026-12-06T00:30",
-     "r": 0.9324,
-     "side": "yes",
-     "st": "won",
-     "w": 0.7
-    },
-    {
-     "at": "2026-12-06",
-     "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC05MEMPOR-101",
-     "ko": "2026-12-06T03:00",
-     "r": -1.0,
-     "side": "yes",
-     "st": "lost",
-     "w": 1.0
-    }
-   ],
-   "refused": {}
-  },
   "sr_a2|soccer_u35": {
    "entered": "2026-11-06T15:00:00+00:00",
    "orders": [
@@ -11471,6 +11411,56 @@
     "r": 0.2821,
     "side": null,
     "st": "won"
+   }
+  ],
+  "qlines_2H_over_blind|nba_2h": [
+   {
+    "at": "2026-12-02",
+    "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC01UTAGSW-102",
+    "ko": "2026-12-02T03:00",
+    "r": 0.2625,
+    "side": "yes",
+    "st": "won"
+   },
+   {
+    "at": "2026-12-03",
+    "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC02ORLDAL-102",
+    "ko": "2026-12-03T01:00",
+    "r": -1.0,
+    "side": "yes",
+    "st": "lost"
+   },
+   {
+    "at": "2026-12-04",
+    "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC04PHIATL-101",
+    "ko": "2026-12-05T00:00",
+    "r": -1.0,
+    "side": "yes",
+    "st": "lost"
+   },
+   {
+    "at": "2026-12-05",
+    "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC04SASDAL-102",
+    "ko": "2026-12-05T02:30",
+    "r": 0.3444,
+    "side": "yes",
+    "st": "won"
+   },
+   {
+    "at": "2026-12-06",
+    "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC05BOSDET-101",
+    "ko": "2026-12-06T00:30",
+    "r": 0.9324,
+    "side": "yes",
+    "st": "won"
+   },
+   {
+    "at": "2026-12-06",
+    "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC05MEMPOR-101",
+    "ko": "2026-12-06T03:00",
+    "r": -1.0,
+    "side": "yes",
+    "st": "lost"
    }
   ],
   "sa_o15_arg|soccer_o15": [
