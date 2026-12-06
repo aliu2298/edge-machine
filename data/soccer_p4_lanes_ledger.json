@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-06T21:00:34.566561+00:00",
+ "last_run": "2026-12-06T22:00:35.420058+00:00",
  "matches": [
   {
    "day": "2026-11-19",
@@ -10421,6 +10421,120 @@
    "logged": "2026-12-06T20:00:37.159263+00:00",
    "timed": 0,
    "title": "Estoril v Vit\u00f3ria de Guimaraes",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-06",
+   "entries": [
+    {
+     "ask": 0.53,
+     "bid": 0.52,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.53,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Marseille",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.55,
+      "depth": 351.8,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": "home",
+     "ticker": "KXLIGUE1GAME-26DEC06OLMNIC-OLM",
+     "ts": 1796582700,
+     "v2": true,
+     "won": false
+    },
+    {
+     "ask": 0.53,
+     "bid": 0.52,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.53,
+      "filled": true,
+      "roi": 0.8868
+     },
+     "mom": "m75",
+     "name": "Over 0.5 goals scored",
+     "score": "0-0",
+     "side": "yes",
+     "strike": 0.5,
+     "taker": {
+      "cost": 0.55,
+      "depth": 27173.16,
+      "filled": true,
+      "roi": 0.8182
+     },
+     "team": null,
+     "ticker": "KXLIGUE1TOTAL-26DEC06OLMNIC-1",
+     "ts": 1796591702,
+     "v2": true,
+     "won": true
+    },
+    {
+     "ask": 0.84,
+     "bid": 0.83,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.84,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "m75",
+     "name": "Over 1.5 goals scored",
+     "score": "0-0",
+     "side": "no",
+     "strike": 1.5,
+     "taker": {
+      "cost": 0.85,
+      "depth": 549.46,
+      "filled": true,
+      "roi": 0.1765
+     },
+     "team": null,
+     "ticker": "KXLIGUE1TOTAL-26DEC06OLMNIC-2",
+     "ts": 1796591702,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401876383",
+   "event": "KXLIGUE1GAME-26DEC06OLMNIC",
+   "goals": 1,
+   "ht": 1796589002,
+   "ko": 1796586300,
+   "labels": {
+    "away": "O+D-",
+    "home": "O+D-"
+   },
+   "league": "LIGUE1",
+   "logged": "2026-12-06T22:00:35.420058+00:00",
+   "timed": 1,
+   "title": "Marseille v Nice",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-06",
+   "entries": [],
+   "espn_id": "401874995",
+   "event": "KXSERIEAGAME-26DEC06ACMPAR",
+   "goals": 1,
+   "ht": 1796589588,
+   "ko": 1796586300,
+   "labels": {
+    "away": null,
+    "home": null
+   },
+   "league": "SERIEA",
+   "logged": "2026-12-06T22:00:35.420058+00:00",
+   "timed": 1,
+   "title": "AC Milan v Parma",
    "version": "soccerp4-v1"
   }
  ],
