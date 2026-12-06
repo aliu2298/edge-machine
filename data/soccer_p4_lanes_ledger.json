@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-06T16:00:35.249786+00:00",
+ "last_run": "2026-12-06T17:00:35.419374+00:00",
  "matches": [
   {
    "day": "2026-11-19",
@@ -9654,6 +9654,50 @@
    "day": "2026-12-06",
    "entries": [
     {
+     "ask": 0.46,
+     "bid": 0.45,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.455,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Newcastle",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.48,
+      "depth": 1024.13,
+      "filled": true,
+      "roi": 1.0833
+     },
+     "team": "home",
+     "ticker": "KXEPLGAME-26DEC06NEWSUN-NEW",
+     "ts": 1796562000,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401878748",
+   "event": "KXEPLGAME-26DEC06NEWSUN",
+   "goals": 1,
+   "ht": 1796569819,
+   "ko": 1796565600,
+   "labels": {
+    "away": "O-D-",
+    "home": "O-D+"
+   },
+   "league": "EPL",
+   "logged": "2026-12-06T17:00:35.419374+00:00",
+   "timed": 1,
+   "title": "Newcastle United v Sunderland",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-06",
+   "entries": [
+    {
      "ask": 0.54,
      "bid": 0.53,
      "kind": "GAME",
@@ -9736,6 +9780,102 @@
    "logged": "2026-12-06T16:00:35.249786+00:00",
    "timed": 4,
    "title": "Lazio v Atalanta",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-06",
+   "entries": [
+    {
+     "ask": 0.42,
+     "bid": 0.41,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.415,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Dortmund",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.44,
+      "depth": 630.6,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": "away",
+     "ticker": "KXBUNDESLIGAGAME-26DEC06SCHBVB-BVB",
+     "ts": 1796563800,
+     "v2": true,
+     "won": false
+    },
+    {
+     "ask": 0.55,
+     "bid": 0.54,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.55,
+      "filled": true,
+      "roi": -1.0
+     },
+     "mom": "m75",
+     "name": "Over 1.5 goals scored",
+     "score": "0-1",
+     "side": "yes",
+     "strike": 1.5,
+     "taker": {
+      "cost": 0.57,
+      "depth": 21486.73,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": null,
+     "ticker": "KXBUNDESLIGATOTAL-26DEC06SCHBVB-2",
+     "ts": 1796573085,
+     "v2": true,
+     "won": false
+    },
+    {
+     "ask": 0.83,
+     "bid": 0.82,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.83,
+      "filled": true,
+      "roi": 0.2048
+     },
+     "mom": "m75",
+     "name": "Over 2.5 goals scored",
+     "score": "0-1",
+     "side": "no",
+     "strike": 2.5,
+     "taker": {
+      "cost": 0.84,
+      "depth": 1436.88,
+      "filled": true,
+      "roi": 0.1905
+     },
+     "team": null,
+     "ticker": "KXBUNDESLIGATOTAL-26DEC06SCHBVB-3",
+     "ts": 1796573085,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401884711",
+   "event": "KXBUNDESLIGAGAME-26DEC06SCHBVB",
+   "goals": 1,
+   "ht": 1796570385,
+   "ko": 1796567400,
+   "labels": {
+    "away": "O-D-",
+    "home": "O-D+"
+   },
+   "league": "BUNDESLIGA",
+   "logged": "2026-12-06T17:00:35.419374+00:00",
+   "timed": 1,
+   "title": "Schalke 04 v Borussia Dortmund",
    "version": "soccerp4-v1"
   }
  ],
