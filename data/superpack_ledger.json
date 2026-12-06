@@ -10366,7 +10366,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-06T17:13:47.704524+00:00",
+ "last_run": "2026-12-06T18:02:27.953505+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -14409,9 +14409,9 @@
    ],
    "pid": "[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXLALIGACORNERS-26DEC06ATHRMA-11\", \"a\"]]",
    "price": 0.41,
-   "profit": null,
+   "profit": 1.439,
    "scope": "soccer_corners",
-   "settled": null,
+   "settled": "2026-12-06T18:01:39+00:00",
    "side": "a",
    "snapshot": {
     "as_of": "2026-12-06T11:35:47+00:00",
@@ -14480,7 +14480,7 @@
    },
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXLALIGATOTAL-26DEC06ATHRMA-3",
@@ -14497,9 +14497,9 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-LaLiga-2.5-yes\", [\"X-LaLiga-2.5-yes:KXLALIGATOTAL-26DEC06ATHRMA\", \"yes\"]]",
    "price": 0.67,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-06T17:47:04.183199+00:00",
    "side": "yes",
    "snapshot": {
     "as_of": "2026-12-06T13:47:08.683412+00:00",
@@ -14568,7 +14568,7 @@
    },
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "lost"
   }
  ],
  "pool": [
@@ -30348,14 +30348,14 @@
    ],
    "pid": "[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXLALIGACORNERS-26DEC06ATHRMA-11\", \"a\"]]",
    "price": 0.41,
-   "profit": null,
+   "profit": 1.439,
    "scope": "soccer_corners",
-   "settled": null,
+   "settled": "2026-12-06T18:01:39+00:00",
    "side": "a",
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXEREDIVISIETOTAL-26DEC06AJAFCU-4",
@@ -30598,14 +30598,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-LaLiga-2.5-yes\", [\"X-LaLiga-2.5-yes:KXLALIGATOTAL-26DEC06ATHRMA\", \"yes\"]]",
    "price": 0.67,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-06T17:47:04.183199+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXEREDIVISIETOTAL-26DEC06ADOEXC-4",
