@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-06T14:00:37.169927+00:00",
+ "last_run": "2026-12-06T15:00:36.242817+00:00",
  "matches": [
   {
    "day": "2026-11-19",
@@ -9498,6 +9498,50 @@
    "logged": "2026-12-06T14:00:37.169927+00:00",
    "timed": 3,
    "title": "Genoa v Torino",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-06",
+   "entries": [
+    {
+     "ask": 0.48,
+     "bid": 0.47,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.475,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Osasuna",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.5,
+      "depth": 274.83,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": "home",
+     "ticker": "KXLALIGAGAME-26DEC06OSAELC-OSA",
+     "ts": 1796558400,
+     "v2": true,
+     "won": false
+    }
+   ],
+   "espn_id": "401882781",
+   "event": "KXLALIGAGAME-26DEC06OSAELC",
+   "goals": 2,
+   "ht": 1796565016,
+   "ko": 1796562000,
+   "labels": {
+    "away": "O-D-",
+    "home": "O+D-"
+   },
+   "league": "LALIGA",
+   "logged": "2026-12-06T15:00:36.242817+00:00",
+   "timed": 2,
+   "title": "Osasuna v Elche",
    "version": "soccerp4-v1"
   }
  ],
