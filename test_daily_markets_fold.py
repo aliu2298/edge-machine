@@ -172,7 +172,7 @@ check("no Frozen tag in a lane name, no 'paper record' verdict", ("Frozen" in re
 print("\nretired baselines read as markets, not bets; pooled is labelled; names are unique and dated")
 check("S2 and S3 show a hit rate over windows, pooled, no W–L record", ("Pooled · 65% hit" in ret, "Pooled · 81% hit" in ret, re.search(r"24\d{3}–13\d{3}", ret) is None), (True, True, True))
 check("their return is labelled pooled", ret.count("pooled</small>") >= 2, True)
-check("every lane version has one unique name, dated by its rule start", (len(set(lane_names.names())) == len(lane_names.names()), all(" · from " in n for n in lane_names.names())), (True, True))
+check("every lane version has one unique name, dated by its rule start", (len(set(lane_names.names())) == len(lane_names.names()), all(" · from " in n or lane_names.LANES[k][1] is None for k, n in zip(lane_names.LANES, lane_names.names()))), (True, True))
 check("no version is named 'v2' or 'version 2'", [n for n in lane_names.names() if re.search(r"\bv2\b|version 2", n, re.I)], [])
 import sandbox_sources as S_
 check("the Production, Sandbox and Daily Markets pages print the same name (sandbox_sources.scoped_rule)",

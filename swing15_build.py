@@ -810,6 +810,39 @@ def live_trial_html(C2, led, path=None):
             + f'<p class="sm mut">{len(settled)} of {len(fills)} live fills settled. Windows with a fill on both: {both}. Median time from the open to both bids resting: {f(rest, " s")}.</p>')
 
 
+def sweep60_row():
+    """S&P 500 opening sweep · 20c bid, cancel at 60 s (sw15c60.py, 2026-12-06): a new version of the live 10c sweep, paper. One row; the parent's paper record on the
+    SAME windows is its control, inside the row. Percentages and counts only."""
+    import sw15c60 as S60
+    st = S60.load()
+    r = S60.record(st)
+    h, c = r["headline"], r["control"]
+    n = h["n"]
+    wl = lambda s_, n_: f'{s_["won"]}–{n_ - s_["won"]}' if n_ else "—"          # noqa: E731
+    cn = c["n"] if "n" in c else 0
+    fr = f'{r["fill_rate"] * 100:.0f}%' if r["fill_rate"] is not None else "—"
+    status = (f'<span class="sig n">Too early ({n}/{S60.READ_AT} fills)</span>' if n < S60.READ_AT else '<span class="sig w">Read due</span>')
+    ctl = f'{wl(c, cn)} · {pct(c["roi"]) if cn else "—"}'
+    body = (f'<p class="sp-details-name"><b>{esc(S60.NAME)}</b> · Kalshi 15-minute windows · paper · {esc(S60.VERSION)}</p>'
+            f'<p class="sm"><b>New version of {esc(S60.PARENT)}</b> (the live rule). {esc(r["read"])}.</p>'
+            f'<p class="sm control-inline"><b>This lane:</b> {wl(h, n)}, {pct(h["roi"]) if n else "—"} on {n} fills ({fr} of {r["windows"]} windows read) · '
+            f'<b>Control (the parent, 10c sell 3x, paper, same windows):</b> {ctl}</p>'
+            f'<p class="sp-def">At each S&amp;P 500 15-minute window open, a resting 20c bid on both sides, cancelled 60 seconds after the open; a fill is sold at 3x (60c), otherwise '
+            f'held to settlement. A fill counts only when a trade prints below 20c inside the first 60 seconds (a touch at exactly 20c is not a fill); a sale counts only when a later '
+            f'trade prints at 60c or above. Resting fills pay no fee. Pre-registered Dec 6 before it logged anything; fresh record from the first window on Mon Dec 7; read at '
+            f'{S60.READ_AT} fills. Lookback on minute bars, not counted: first-minute dips now stop at 16–30c instead of 10c; Nov 18–Dec 4 the 20c bid filled 22 times (13–9, +77% before fees) '
+            f'where the 10c bid filled once; resting 3 minutes drops it to 65 fills, 27–38, +25%.</p>')
+    return (f'<details class="sp-rule{"" if n >= 10 else " is-early"}" id="sw15-c60" data-source="sw15c60" data-sport="sw15c2" data-scope="clubs" data-stage="sandbox">'
+            f'<summary class="sp-line"><span class="sp-cell sp-c-name"><span class="sp-chev" aria-hidden="true">›</span><b class="sp-name" title="{esc(S60.NAME)}">{esc(S60.NAME)}</b>'
+            f'<span class="sp-parent mut sm">new version of {esc(S60.PARENT)}</span><span class="sr-only"> · Rule details</span></span>'
+            f'<span class="sp-cell sp-c-market" data-l="vs control"><span class="mut" title="The parent on the same windows: W–L, return after fees">{ctl}</span></span>'
+            f'<span class="sp-cell num" data-l="Record">{wl(h, n)}</span>'
+            f'<span class="sp-cell num" data-l="Return after fees"><span class="{"mut" if n < 10 else "pos" if (h["roi"] or 0) > 0 else "neg"}">{pct(h["roi"]) if n else "—"}</span></span>'
+            f'<span class="sp-cell num" data-l="Won v priced">{n} fills · {fr} of windows</span>'
+            f'<span class="sp-cell num" data-l="Evidence">{min(n, S60.READ_AT)}/{S60.READ_AT} fills</span>'
+            f'<span class="sp-cell sp-c-verdict" data-l="Status">{status}</span></summary><div class="sp-details-body">{body}</div></details>')
+
+
 def c2_block(state, parts=True):
     """Rule C version 2, "S&P 500 opening sweep" (sw15c2.py, 2026-11-13): three rows, each against its 2-second and 30-second comparison rows
     (honest-v1 fills on trade prints, both bids resting `delay` seconds after the open). One closed row per level, the comparison inside it."""
@@ -878,6 +911,10 @@ def c2_block(state, parts=True):
                f'<span class="sp-cell num" data-l="Evidence">{min(n, r["read_at"])}/{r["read_at"]}</span>'
                f'<span class="sp-cell sp-c-verdict" data-l="Status">{status}</span></summary><div class="sp-details-body">{body}</div></details>')
         cards.append(row)
+    try:
+        cards.append(sweep60_row())                              # the new paper version, its control (the parent) inside the row
+    except Exception:                                           # noqa: BLE001  one lane never breaks the section
+        pass
     return cards, ("C v2 replaces rule C version 1 (retired Nov 13). Each row's figure is the headline fill (bids up 5 seconds after the open); the figure beside it, under 'vs control', is the "
                    "30-second comparison row. The 2-second row is inside each fold. The S&P 500 15-minute market opens only in US cash hours.")
 
