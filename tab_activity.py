@@ -24,7 +24,7 @@ import fmt
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 PATH = os.path.join(ROOT, "data", "tab_activity.json")
-TABS = ("nba", "nfl", "nhl", "soccer", "tennis", "cricket", "crypto", "commodities", "econ_daily", "finance_daily", "culture", "fights")
+TABS = ("nba", "nfl", "nhl", "soccer", "tennis", "cricket", "crypto", "commodities", "econ_daily", "finance_daily", "culture", "fights", "combo")
 # The one line an archived tab's Archives entry carries (2026-11-05). A tab archived with no note here gets the rule's words.
 NOTES = {
     "cricket": ("Archived 2026-11-05 (Olu: if nothing is running, archive it): Oddspedia and Cricket consensus are retired, and Polymarket (international) "
@@ -48,6 +48,11 @@ NOTES = {
                "rule is retired, with its record kept. Challenger underdog who has won here, paper held: 10 of 36 won (+18.4%), "
                "against its blind 15-30c baseline (−8.9% on 299 events); live 2026-11-24 to 2026-11-28: 1–5 (−41.8%). "
                "The ledgers and the research are kept."),
+    "combo": ("Archived 2026-12-03 (Olu, Combo page review): the Crypto No + S&P No paper combo is retired at 6 combos, 4–2 (−8.7%), with its "
+              "legs as singles at −3.2%: its crypto leg lane went back to the Sandbox on Dec 3 after a negative live record, and its pre-registration "
+              "retires it at once if either lane's singles go under zero. The hand picks lines are closed as finished records (10 counted picks, 5–5, "
+              "−11.1%; no pick logged since Nov 25). The Crypto No and S&P No single rows left the page: they are lanes on Daily Markets. Every pick, "
+              "the context picks and the day-by-day record are kept. If hand-placed combos resume, the line reopens under a new dated name with a fresh record."),
     "fights": ("Archived 2026-11-05 (Olu: if nothing is running, archive it): Boxing cheap dog is a baseline (blind, price band "
                "only) and UFC dog is retired; no filtered fights lane is registered. The tab returns when one logs a pick."),
 }
@@ -59,7 +64,7 @@ NOTES = {
 PINNED = {}
 # Tabs taken out of the nav by hand (2026-11-11, Olu: "END NHL for now"): archived on every check, whatever its adapter says
 # (an adapter error never brings it back), and its Archives entry keeps the retired lanes with their final records.
-RETIRED_TABS = {"nhl": "2026-11-11", "nfl": "2026-11-11", "culture": "2026-11-28", "tennis": "2026-11-28", "cricket": "2026-11-05"}
+RETIRED_TABS = {"nhl": "2026-11-11", "nfl": "2026-11-11", "culture": "2026-11-28", "tennis": "2026-11-28", "cricket": "2026-11-05", "combo": "2026-12-03"}
 
 
 def _row_active(r):
@@ -204,7 +209,11 @@ def fights(d, st, now):
     return _own(FS.LIVE)
 
 
-ADAPTERS = dict(nba=nba, nfl=nfl, nhl=nhl, soccer=soccer, tennis=tennis, cricket=cricket, crypto=crypto, commodities=commodities,
+def combo(d, st, now):
+    return []                                                   # closed 2026-12-03: no line is running (RETIRED_TABS holds it out of the nav)
+
+
+ADAPTERS = dict(combo=combo, nba=nba, nfl=nfl, nhl=nhl, soccer=soccer, tennis=tennis, cricket=cricket, crypto=crypto, commodities=commodities,
                 econ_daily=econ_daily, finance_daily=finance_daily, culture=culture, fights=fights)
 
 
@@ -233,7 +242,7 @@ def check(d=None, st=None, now=None, previous=None):
 # ------------------------------------------------------------------ the Archives entry
 FAMILY = dict(nba="NBA", nfl="NFL", soccer="Soccer", tennis="Tennis", cricket="Cricket")
 LABEL = dict(nba="NBA", nfl="NFL", nhl="NHL", soccer="Soccer", tennis="Tennis", cricket="Cricket", crypto="Crypto", commodities="Commodities",
-             econ_daily="Econ Daily", finance_daily="Finance Daily", culture="Culture", fights="Fights")
+             econ_daily="Econ Daily", finance_daily="Finance Daily", culture="Culture", fights="Fights", combo="Combo")
 
 
 def _nfl_kept():
@@ -381,6 +390,23 @@ def _cricket_kept():
     return out
 
 
+def _combo_kept():
+    """The Combo page closed 2026-12-03 (Olu): the paper combo's final record and the hand picks lines, as combo_build reads them."""
+    import combo_build as CB
+    import combo_lane as CL
+    import hand_picks as HP
+    import sandbox_build as B
+    out = []
+    try:
+        for x in CB.all_lines(CL.load(), HP.load()):
+            name = x["name"].replace("&amp;", "&")
+            out.append((name, "retired" if x["key"] == "combo" else "closed", f'{x["won"]}–{x["lost"]} ({x["n"]} {CB.unit_of(x)})',
+                        "—" if x["ret"] is None else B.pct(x["ret"], sign=True), f'closed {CB.CLOSED}; the same legs as singles ' + CB.pct(x["singles"], sign=True)))
+    except Exception:                                           # noqa: BLE001
+        pass
+    return out
+
+
 def kept_rows(tab, d=None, st=None):
     """(lane, status, record, roi, note) for every lane an archived tab keeps: its retired lanes and baselines, and a
     registered lane with no pick on its current record. Records are each engine's own, as its page shows them."""
@@ -417,6 +443,8 @@ def kept_rows(tab, d=None, st=None):
         out += _tennis_kept()
     if tab == "cricket":
         out += _cricket_kept()
+    if tab == "combo":
+        out += _combo_kept()
     if tab == "fights":
         import fights_split as FS
         import mentions_split as MS

@@ -47,10 +47,7 @@ check("a soccer rule prints rule_names' plain, dated name (no O+/D− codes)", s
       PO.dated_name(dict(name="x", key="sr_a6|soccer_o25")))
 check("  ... which is rule_names' own words", soc["sr_a6|soccer_o25"]["name"].startswith(RN.plain_for("sr_a6")), True)
 check("a retired Sandbox lane is not listed", "old_rule|soccer_o25" in soc, False)
-combo = {e["key"]: e for e in es.get("Combo", [])}
-if crypto_pair in combo:
-    check("the Combo crypto line is the same lane under the same name", combo[crypto_pair]["name"], prod_name)
-check("no Combo line keeps the third name 'Crypto No single' while that lane is in Production", any(e["name"] == "Crypto No single" for e in es.get("Combo", [])), False)
+check("the Combo page is closed: the index lists no Combo line, so no third name for a lane", es.get("Combo", []), [])
 
 print("\nSafe Stakes: one name on Production and Soccer")
 import safe_stakes_build as SSB
@@ -123,9 +120,7 @@ if os.path.exists(path):
     pg = pub("trading.html")
     if pg and "Trading" in counts:
         check("Trading: the index counts the page's running + scheduled tiles", counts["Trading"], tile(pg, "rules running") + tile(pg, "scheduled"))
-    pg = pub("combo.html")
-    if pg and "Combo" in counts:
-        check("Combo: the index counts the page's lines", counts["Combo"], len(re.findall(r'<details class="sp-rule[^"]*"', pg[:page_lanes.retired_at(pg)])) or counts["Combo"])
+    check("Combo: closed, the index has no count for it", "Combo" in counts, False)
 else:
     print("  (built page not present: the page checks run after the build)")
 
