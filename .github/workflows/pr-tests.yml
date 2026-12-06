@@ -29,9 +29,22 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # The root tests are split across four machines that run at once. The files
+  # are sorted by name and file number i goes to machine i % 4, so every file
+  # runs on exactly one machine. One machine took about 50 minutes for the
+  # lot; four take about 15. A failure on one machine does not stop the
+  # others, so one run shows every failing file. test_pr_ci.py checks that
+  # the machine list and the divisor below agree.
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    env:
+      SHARD: ${{ matrix.shard }}
+      SHARDS: "4"
 
     steps:
       - name: Checkout
@@ -82,7 +95,14 @@ jobs:
             echo "no test_*.py files in the repo root"
             exit 1
           fi
+          i=-1
+          ran=0
           for f in "${tests[@]}"; do
+            i=$((i + 1))
+            if [ $((i % SHARDS)) -ne "$SHARD" ]; then
+              continue
+            fi
+            ran=$((ran + 1))
             echo "=== $f ==="
             log="$(mktemp)"
             # A single 3MB line once made GitHub drop the rest of the job log,
@@ -107,6 +127,11 @@ jobs:
             fi
             rm -f "$log"
           done
+          echo "machine $SHARD of $SHARDS ran $ran of ${#tests[@]} test files"
+          if [ "$ran" -eq 0 ]; then
+            echo "::error::machine $SHARD ran no test files"
+            exit 1
+          fi
 
       # Node is preinstalled on the GitHub-hosted runner. No setup action:
       # this step only runs the same-origin table sort test.
