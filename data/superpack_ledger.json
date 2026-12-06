@@ -10426,7 +10426,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-06T19:30:09.185288+00:00",
+ "last_run": "2026-12-06T19:39:20.380540+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -30633,14 +30633,14 @@
    ],
    "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC06GETVCF-11\", \"a\"]]",
    "price": 0.32,
-   "profit": null,
+   "profit": -1.0,
    "scope": "soccer_corners",
-   "settled": null,
+   "settled": "2026-12-06T19:38:42+00:00",
    "side": "a",
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXLALIGATOTAL-26DEC06ATHRMA-3",
@@ -30808,14 +30808,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-LaLiga-2.5-yes\", [\"X-LaLiga-2.5-yes:KXLALIGATOTAL-26DEC06GETVCF\", \"yes\"]]",
    "price": 0.33,
-   "profit": null,
+   "profit": 1.8945,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-06T19:31:49.258743+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXLIGUE1TOTAL-26DEC06OLMNIC-3",
