@@ -3158,8 +3158,16 @@
    "at": "2026-12-05T23:12:25.120768+00:00",
    "pool": "opposite"
   },
+  "[\"soccer_rules_ledger.json\", \"X-MLS-3.5-no\", [\"X-MLS-3.5-no:KXMLSTOTAL-26DEC06CLTCIN\", \"no\"]]": {
+   "at": "2026-12-06T15:44:14.866634+00:00",
+   "pool": "opposite"
+  },
   "[\"soccer_rules_ledger.json\", \"X-MLS-3.5-yes\", [\"X-MLS-3.5-yes:KXMLSTOTAL-26DEC05NECLB\", \"yes\"]]": {
    "at": "2026-12-05T23:12:25.120768+00:00",
+   "pool": "opposite"
+  },
+  "[\"soccer_rules_ledger.json\", \"X-MLS-3.5-yes\", [\"X-MLS-3.5-yes:KXMLSTOTAL-26DEC06CLTCIN\", \"yes\"]]": {
+   "at": "2026-12-06T15:44:14.866634+00:00",
    "pool": "opposite"
   },
   "[\"soccer_rules_ledger.json\", \"X-SaudiProLeague-2.5-yes\", [\"X-SaudiProLeague-2.5-yes:KXSAUDIPLTOTAL-26DEC05FAYFAT\", \"yes\"]]": {
@@ -3204,6 +3212,10 @@
   },
   "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC06GENTOR\", \"yes\"]]": {
    "at": "2026-12-06T10:14:14.179190+00:00",
+   "pool": "entered"
+  },
+  "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC06JUVUDI\", \"yes\"]]": {
+   "at": "2026-12-06T15:44:14.866634+00:00",
    "pool": "entered"
   },
   "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC06LAZATA\", \"yes\"]]": {
@@ -10338,7 +10350,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-06T15:35:24.628534+00:00",
+ "last_run": "2026-12-06T15:44:14.866634+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -30345,14 +30357,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-Eredivisie-3.5-yes\", [\"X-Eredivisie-3.5-yes:KXEREDIVISIETOTAL-26DEC06AJAFCU\", \"yes\"]]",
    "price": 0.56,
-   "profit": null,
+   "profit": 0.7324,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-06T15:32:09.579942+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXEREDIVISIETOTAL-26DEC06GAETWE-4",
@@ -30670,6 +30682,31 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-Bundesliga-3.5-yes\", [\"X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC06SVEVFB\", \"yes\"]]",
    "price": 0.5,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXSERIEATOTAL-26DEC06JUVUDI-3",
+   "entered_at": "2026-12-06T15:44:14.866634+00:00",
+   "entities": [
+    "Juventus",
+    "Udinese"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC06JUVUDI\", \"yes\"]]",
+   "lane": "X-SerieA-2.5-yes",
+   "logged": "2026-12-06T15:32:09.579942+00:00",
+   "matched": [
+    "Juventus",
+    "Udinese"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC06JUVUDI\", \"yes\"]]",
+   "price": 0.46,
    "profit": null,
    "scope": null,
    "settled": null,
@@ -32362,6 +32399,24 @@
    "list": "pool",
    "logged": "2026-12-06T13:47:08.683412+00:00",
    "pid": "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-yes\", [\"X-LaLiga-3.5-yes:KXLALIGATOTAL-26DEC06ATHRMA\", \"yes\"]]",
+   "side": "yes",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-12-06T15:44:14.866634+00:00",
+   "contract": "KXMLSTOTAL-26DEC06CLTCIN-4",
+   "list": "pool",
+   "logged": "2026-12-06T15:32:09.579942+00:00",
+   "pid": "[\"soccer_rules_ledger.json\", \"X-MLS-3.5-no\", [\"X-MLS-3.5-no:KXMLSTOTAL-26DEC06CLTCIN\", \"no\"]]",
+   "side": "no",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-12-06T15:44:14.866634+00:00",
+   "contract": "KXMLSTOTAL-26DEC06CLTCIN-4",
+   "list": "pool",
+   "logged": "2026-12-06T15:32:09.579942+00:00",
+   "pid": "[\"soccer_rules_ledger.json\", \"X-MLS-3.5-yes\", [\"X-MLS-3.5-yes:KXMLSTOTAL-26DEC06CLTCIN\", \"yes\"]]",
    "side": "yes",
    "why": "active lanes are on both sides of this contract"
   }
