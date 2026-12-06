@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-06T20:16:40.085974+00:00",
+ "last_run": "2026-12-06T20:31:57.407618+00:00",
  "rules": {
   "NO": {
    "picks": [
@@ -1023,6 +1023,23 @@
      "status": "won",
      "ticker": "KXBRASILEIROBTTS-26DEC02VDGVIT-BTTS",
      "why": "Brazil BTTS NO 0.46"
+    },
+    {
+     "ask": 0.57,
+     "bid": 0.56,
+     "event": "KXARGPREMDIVBTTS-26DEC06RIVCAI",
+     "id": "NO:KXARGPREMDIVBTTS-26DEC06RIVCAI",
+     "league": "Liga Profesional",
+     "league_key": "ARG",
+     "logged": "2026-12-06T20:31:57.407618+00:00",
+     "match": "River Plate v Independiente",
+     "price": 0.57,
+     "rule": "NO",
+     "side": "no",
+     "start": "2026-12-06T22:00Z",
+     "status": "open",
+     "ticker": "KXARGPREMDIVBTTS-26DEC06RIVCAI-BTTS",
+     "why": "Argentina BTTS NO 0.57"
     }
    ]
   },
@@ -2047,18 +2064,28 @@
      "status": "lost",
      "ticker": "KXBRASILEIROBTTS-26DEC02VDGVIT-BTTS",
      "why": "Brazil BTTS YES 0.55"
+    },
+    {
+     "ask": 0.44,
+     "bid": 0.43,
+     "event": "KXARGPREMDIVBTTS-26DEC06RIVCAI",
+     "id": "YES:KXARGPREMDIVBTTS-26DEC06RIVCAI",
+     "league": "Liga Profesional",
+     "league_key": "ARG",
+     "logged": "2026-12-06T20:31:57.407618+00:00",
+     "match": "River Plate v Independiente",
+     "price": 0.44,
+     "rule": "YES",
+     "side": "yes",
+     "start": "2026-12-06T22:00Z",
+     "status": "open",
+     "ticker": "KXARGPREMDIVBTTS-26DEC06RIVCAI-BTTS",
+     "why": "Argentina BTTS YES 0.44"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-12-05T17:01:57.880896+00:00",
-   "due": 0,
-   "matched": 0,
-   "new": 0,
-   "quoted": 0
-  },
   {
    "at": "2026-12-05T17:16:40.978063+00:00",
    "due": 0,
@@ -2408,6 +2435,13 @@
    "matched": 0,
    "new": 0,
    "quoted": 0
+  },
+  {
+   "at": "2026-12-06T20:31:57.407618+00:00",
+   "due": 1,
+   "matched": 1,
+   "new": 2,
+   "quoted": 1
   }
  ],
  "schedule": [
