@@ -18,6 +18,9 @@ GROUPS = ("NBA", "Soccer", "Crypto · Econ · S&P")
 EARLY_N = 10                         # under this many settled bets a return is grey ("too early")
 # The own-state lanes the follower runs from its own state files, and the lane a Production pair's live bets are read from.
 OWN_RUNNING = ("arg_dip", "sp_sweep", "momentum_k5")     # momentum_k5: switched on 2026-12-04, first buys at the Mon Dec 7 open; sp_sweep: the S&P 500 opening sweep, live on Kalshi since 2026-11-18 (its own executor)           # nba_wm_yes and nba_wm_nofade went back to the Sandbox 2026-11-28: their live fills are Retired lines
+# Lanes Olu retired by decision whose pair is still in the published feed: the page shows them under Retired lanes with their final live record and the
+# dated reason (display only: the feed and the follower are not touched here). lane key -> reason shown on the line.
+DISPLAY_RETIRED = {"arg_dip": "Retired in the Soccer review of Dec 4; its live record stays here as its final record. Its last bet was on Nov 29."}
 OWN_RETIRED = ("o35_cheap_no", "top5_dip", "nba_wm_yes", "nba_wm_nofade")
 # momentum_k5 (Kalshi stock perps) joined OWN_RUNNING and production_live.LIVE_FEEDS on 2026-12-04, when its switch went on. Until its first
 # live trade it is a lane waiting for a first bet, with OWN_WAITING_NOTE; no record is shown before one.
@@ -169,6 +172,20 @@ def combine(parts):
                 n=sum(p["n"] for p in parts), roi=(num / den if den else None), num=num, den=den, lanes=len(parts))
 
 
+def _own_paper(lane):
+    """The paper record of an own-state lane the Production page has no Sandbox pair for. The S&P 500 opening sweep's is the same one the Daily Markets
+    row prints: its 10c level, bids up 2 seconds after the open, paper from Nov 14 (sw15c2). Others stay empty."""
+    if lane == "sp_sweep":
+        try:
+            import sw15c2 as C2
+            h = C2.records(C2.load())["10"]["headline"]
+            if h["n"]:
+                return dict(n=h["n"], won=h["sold"], roi=h["roi"])
+        except Exception:                                         # noqa: BLE001  the page still builds without it
+            pass
+    return dict(n=0, won=0, roi=None)
+
+
 def build(live_blob, pairs, now=None):
     """Every lane the page shows, from the follower's live record and the Production page's own per-pair facts.
 
@@ -232,9 +249,17 @@ def build(live_blob, pairs, now=None):
     for lane in OWN_RUNNING:
         if lane not in lanes:
             rows = list(own_rows.get(lane) or [])
-            add(lane, PL.LANE_NAMES.get(lane, lane), group_of(lane), rows, True, dict(n=0, won=0, roi=None),
+            add(lane, PL.LANE_NAMES.get(lane, lane), group_of(lane), rows, True, _own_paper(lane),
                 notes=[OWN_WAITING_NOTE[lane]] if lane in OWN_WAITING_NOTE and not rows else [], rule=OWN_RULE.get(lane, ""), clv=None)
 
+    shown_retired = []
+    for k, why in DISPLAY_RETIRED.items():
+        if k in lanes:
+            lane = lanes.pop(k)
+            lane["since"], lane["last"] = _span(lane["rows"])
+            lane["notes"] = [why] + [n for n in lane.get("notes") or [] if "Fresh live record" not in n]
+            if lane["live"]["n"] or lane["rows"]:
+                shown_retired.append(lane)
     running, waiting = [], []
     for lane in lanes.values():
         lane["since"], lane["last"] = _span(lane["rows"])
@@ -270,8 +295,8 @@ def build(live_blob, pairs, now=None):
         if key in pairs or key in pulled or not rows:
             continue
         retired.append(dict(key=key, name=plain(PL.HISTORY_NAMES.get(key) or _pulled_name(key)), group=group_of(key), own=False, rows=rows, live=tally(rows, False), paper=None,
-                            notes=[], rule="", clv=None, market=_pulled_market(key), since=_span(rows)[0], last=_span(rows)[1]))
-    retired += history
+                            notes=[PL.HISTORY_NOTES[key]] if key in PL.HISTORY_NOTES else [], rule="", clv=None, market=_pulled_market(key), since=_span(rows)[0], last=_span(rows)[1]))
+    retired += history + shown_retired
     retired = [r for r in retired if r["live"]["n"] or r["rows"]]
     key = lambda l: (-(l["live"]["n"]), l["name"])
     running.sort(key=lambda l: (GROUPS.index(l["group"]) if l["group"] in GROUPS else 9, -(l["live"]["roi"] or -9), l["name"]))
@@ -485,7 +510,7 @@ def approved_html(rows):
         bits = [r.get("venue"), r.get("stake")]
         # venue and stake sit in the body: the summary row is a fixed grid (name, W-L, return, paper) and long text there overflows a phone
         body = [f'<p class="sm">{" · ".join(esc(b) for b in bits if b)}</p>'] if any(bits) else []
-        body.append(f'<p class="sm">Waiting on: {esc(r.get("waiting_on") or "—")}</p>')
+        body.append(f'<p class="sm">{esc(r["status"])}</p>' if r.get("status") else f'<p class="sm">Waiting on: {esc(r.get("waiting_on") or "—")}</p>')
         if r.get("record"):
             body.append(f'<p class="sm mut">Paper / control record so far: {esc(r["record"])}</p>')
         if r.get("note"):
