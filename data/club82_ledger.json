@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-06",
- "last_run": "2026-12-06T14:00:31.866976+00:00",
+ "last_run": "2026-12-06T14:30:31.841432+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -8364,6 +8364,58 @@
      "team": "Borussia Dortmund",
      "team_side": "away",
      "ticker": "KXBUNDESLIGATEAMTOTAL-26DEC06SCHBVB-BVB2"
+    },
+    {
+     "ask": 0.31,
+     "bid": 0.3,
+     "event": "KXLALIGATEAMTOTAL-26DEC06ATHRMA",
+     "id": "club82_tt15_blind:KXLALIGATEAMTOTAL-26DEC06ATHRMA:home",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "La Liga",
+     "line": 1.5,
+     "logged": "2026-12-06T14:30:31.841432+00:00",
+     "match": "Athletic Club v Real Madrid",
+     "opponent": "Real Madrid",
+     "price": 0.31,
+     "qualifying": false,
+     "rates": {
+      "away": "16/20",
+      "home": "5/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T15:15Z",
+     "status": "open",
+     "team": "Athletic Club",
+     "team_side": "home",
+     "ticker": "KXLALIGATEAMTOTAL-26DEC06ATHRMA-ATH2"
+    },
+    {
+     "ask": 0.67,
+     "bid": 0.66,
+     "event": "KXLALIGATEAMTOTAL-26DEC06ATHRMA",
+     "id": "club82_tt15_blind:KXLALIGATEAMTOTAL-26DEC06ATHRMA:away",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "La Liga",
+     "line": 1.5,
+     "logged": "2026-12-06T14:30:31.841432+00:00",
+     "match": "Athletic Club v Real Madrid",
+     "opponent": "Athletic Club",
+     "price": 0.67,
+     "qualifying": false,
+     "rates": {
+      "away": "16/20",
+      "home": "5/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T15:15Z",
+     "status": "open",
+     "team": "Real Madrid",
+     "team_side": "away",
+     "ticker": "KXLALIGATEAMTOTAL-26DEC06ATHRMA-RMA2"
     }
    ]
   },
@@ -12844,11 +12896,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-02T23:00:43.421825+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-03T05:08:02.611611+00:00",
    "due": 0,
    "new": 0
@@ -13097,10 +13144,14 @@
    "at": "2026-12-06T14:00:31.866976+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-06T14:30:31.841432+00:00",
+   "due": 1,
+   "new": 2
   }
  ],
  "schedule": [
-  "2026-12-06T14:00Z",
   "2026-12-06T14:30Z",
   "2026-12-06T15:15Z",
   "2026-12-06T16:15Z",
@@ -13108,7 +13159,8 @@
   "2026-12-06T17:00Z",
   "2026-12-06T17:30Z",
   "2026-12-06T19:45Z",
-  "2026-12-06T20:00Z"
+  "2026-12-06T20:00Z",
+  "2026-12-07T17:30Z"
  ],
  "skips": {
   "tt15:2026-12-05T14:30Z:RB Leipzig v Mainz:away": {
