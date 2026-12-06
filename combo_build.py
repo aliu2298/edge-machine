@@ -103,7 +103,7 @@ def crypto_line():
     try:
         a = T.assess(T.load(), CL.CRYPTO_LANE)
         return dict(key="crypto", name="Crypto No single", n=a["n"], floor=READ, won=a["won"], lost=a["n"] - a["won"], ret=a["roi_fee"], singles=None,
-                    a=dict(n=a["n"], z=a["z"], roi_fee=a["roi_fee"] or 0.0), unit="market-days", live=live_of(CRYPTO_PAIR),
+                    a=dict(n=a["n"], z=a["z"], roi_fee=a["roi_fee"] or 0.0), unit="market-days", live=(live_of(CRYPTO_PAIR) if CRYPTO_PAIR in T.PAIR_OVERRIDES else None),   # back in the Sandbox 2026-12-03: paper only here, the live fills stay on the Production page as history
                     paper_from=lane_names.start("crypto_fav_band_below"))
     except Exception:                                           # noqa: BLE001
         return dict(key="crypto", name="Crypto No single", n=0, floor=READ, won=0, lost=0, ret=None, singles=None, a=dict(n=0, z=0.0, roi_fee=0.0))

@@ -94,7 +94,10 @@ if os.path.exists(path):
     named = [c for t in trs for c in t[3:5] if c != "—"]
     check("no code-style label name (O−D−) in best or worst", [c for c in named if re.search(r"\bO[+−-]D[+−-]", c)], [])
     check("no retired lane (win margin) in best or worst", [c for c in named if "win margin" in c.lower()], [])
-    check("no third name for a Production lane ('Crypto No single', 'favourite band, below')", [c for c in named if "No single" in c or "band, below" in c], [])
+    import sandbox_track as _T
+    # Crypto No 70-80 went back to the Sandbox on 2026-12-03: its Combo paper line is then the lane's only name, so the check holds only while it is in Production.
+    check("no third name for a Production lane ('Crypto No single', 'favourite band, below')",
+          [c for c in named if ("No single" in c or "band, below" in c) and crypto_pair in _T.PAIR_OVERRIDES], [])
     check("no negative best", [t[0] for t in trs if re.search(r"−\d+(\.\d+)?%", t[3])], [])
     # every name that names a registered daily-market lane is that lane's display name exactly
     words = {v[0]: LN.display(k) for k, v in LN.LANES.items()}
