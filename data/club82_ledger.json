@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-05",
- "last_run": "2026-12-06T13:00:32.261924+00:00",
+ "last_run": "2026-12-06T13:15:32.507583+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -8098,6 +8098,214 @@
      "team": "Elche",
      "team_side": "away",
      "ticker": "KXLALIGATEAMTOTAL-26DEC06OSAELC-ELC2"
+    },
+    {
+     "ask": 0.41,
+     "bid": 0.4,
+     "event": "KXEPLTEAMTOTAL-26DEC06EVEFUL",
+     "id": "club82_tt15_blind:KXEPLTEAMTOTAL-26DEC06EVEFUL:home",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Premier League",
+     "line": 1.5,
+     "logged": "2026-12-06T13:15:32.507583+00:00",
+     "match": "Everton v Fulham",
+     "opponent": "Fulham",
+     "price": 0.41,
+     "qualifying": false,
+     "rates": {
+      "away": "2/13",
+      "home": "4/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T14:00Z",
+     "status": "open",
+     "team": "Everton",
+     "team_side": "home",
+     "ticker": "KXEPLTEAMTOTAL-26DEC06EVEFUL-EVE2"
+    },
+    {
+     "ask": 0.31,
+     "bid": 0.29,
+     "event": "KXEPLTEAMTOTAL-26DEC06EVEFUL",
+     "id": "club82_tt15_blind:KXEPLTEAMTOTAL-26DEC06EVEFUL:away",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Premier League",
+     "line": 1.5,
+     "logged": "2026-12-06T13:15:32.507583+00:00",
+     "match": "Everton v Fulham",
+     "opponent": "Everton",
+     "price": 0.31,
+     "qualifying": false,
+     "rates": {
+      "away": "2/13",
+      "home": "4/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T14:00Z",
+     "status": "open",
+     "team": "Fulham",
+     "team_side": "away",
+     "ticker": "KXEPLTEAMTOTAL-26DEC06EVEFUL-FUL2"
+    },
+    {
+     "ask": 0.52,
+     "bid": 0.51,
+     "event": "KXEPLTEAMTOTAL-26DEC06NEWSUN",
+     "id": "club82_tt15_blind:KXEPLTEAMTOTAL-26DEC06NEWSUN:home",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Premier League",
+     "line": 1.5,
+     "logged": "2026-12-06T13:15:32.507583+00:00",
+     "match": "Newcastle United v Sunderland",
+     "opponent": "Sunderland",
+     "price": 0.52,
+     "qualifying": false,
+     "rates": {
+      "away": "1/13",
+      "home": "7/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T14:00Z",
+     "status": "open",
+     "team": "Newcastle United",
+     "team_side": "home",
+     "ticker": "KXEPLTEAMTOTAL-26DEC06NEWSUN-NEW2"
+    },
+    {
+     "ask": 0.22,
+     "bid": 0.21,
+     "event": "KXEPLTEAMTOTAL-26DEC06NEWSUN",
+     "id": "club82_tt15_blind:KXEPLTEAMTOTAL-26DEC06NEWSUN:away",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Premier League",
+     "line": 1.5,
+     "logged": "2026-12-06T13:15:32.507583+00:00",
+     "match": "Newcastle United v Sunderland",
+     "opponent": "Newcastle United",
+     "price": 0.22,
+     "qualifying": false,
+     "rates": {
+      "away": "1/13",
+      "home": "7/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T14:00Z",
+     "status": "open",
+     "team": "Sunderland",
+     "team_side": "away",
+     "ticker": "KXEPLTEAMTOTAL-26DEC06NEWSUN-SUN2"
+    },
+    {
+     "ask": 0.61,
+     "bid": 0.59,
+     "event": "KXSERIEATEAMTOTAL-26DEC06LAZATA",
+     "id": "club82_tt15_blind:KXSERIEATEAMTOTAL-26DEC06LAZATA:home",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Serie A",
+     "line": 1.5,
+     "logged": "2026-12-06T13:15:32.507583+00:00",
+     "match": "Lazio v Atalanta",
+     "opponent": "Atalanta",
+     "price": 0.61,
+     "qualifying": false,
+     "rates": {
+      "away": "7/13",
+      "home": "10/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T14:00Z",
+     "status": "open",
+     "team": "Lazio",
+     "team_side": "home",
+     "ticker": "KXSERIEATEAMTOTAL-26DEC06LAZATA-LAZ2"
+    },
+    {
+     "ask": 0.42,
+     "bid": 0.41,
+     "event": "KXSERIEATEAMTOTAL-26DEC06LAZATA",
+     "id": "club82_tt15_blind:KXSERIEATEAMTOTAL-26DEC06LAZATA:away",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Serie A",
+     "line": 1.5,
+     "logged": "2026-12-06T13:15:32.507583+00:00",
+     "match": "Lazio v Atalanta",
+     "opponent": "Lazio",
+     "price": 0.42,
+     "qualifying": false,
+     "rates": {
+      "away": "7/13",
+      "home": "10/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T14:00Z",
+     "status": "open",
+     "team": "Atalanta",
+     "team_side": "away",
+     "ticker": "KXSERIEATEAMTOTAL-26DEC06LAZATA-ATA2"
+    },
+    {
+     "ask": 0.3,
+     "bid": 0.29,
+     "event": "KXLIGUE1TEAMTOTAL-26DEC06ESTOL",
+     "id": "club82_tt15_blind:KXLIGUE1TEAMTOTAL-26DEC06ESTOL:home",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Ligue 1",
+     "line": 1.5,
+     "logged": "2026-12-06T13:15:32.507583+00:00",
+     "match": "Troyes v Lyon",
+     "opponent": "Lyon",
+     "price": 0.3,
+     "qualifying": false,
+     "rates": {
+      "away": "5/12",
+      "home": "4/12"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T14:00Z",
+     "status": "open",
+     "team": "Troyes",
+     "team_side": "home",
+     "ticker": "KXLIGUE1TEAMTOTAL-26DEC06ESTOL-EST2"
+    },
+    {
+     "ask": 0.46,
+     "bid": 0.45,
+     "event": "KXLIGUE1TEAMTOTAL-26DEC06ESTOL",
+     "id": "club82_tt15_blind:KXLIGUE1TEAMTOTAL-26DEC06ESTOL:away",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Ligue 1",
+     "line": 1.5,
+     "logged": "2026-12-06T13:15:32.507583+00:00",
+     "match": "Troyes v Lyon",
+     "opponent": "Troyes",
+     "price": 0.46,
+     "qualifying": false,
+     "rates": {
+      "away": "5/12",
+      "home": "4/12"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T14:00Z",
+     "status": "open",
+     "team": "Lyon",
+     "team_side": "away",
+     "ticker": "KXLIGUE1TEAMTOTAL-26DEC06ESTOL-OL2"
     }
    ]
   },
@@ -12578,11 +12786,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-02T19:45:37.142318+00:00",
-   "due": 1,
-   "new": 0
-  },
-  {
    "at": "2026-12-02T20:00:38.541412+00:00",
    "due": 0,
    "new": 0
@@ -12831,10 +13034,14 @@
    "at": "2026-12-06T13:00:32.261924+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-06T13:15:32.507583+00:00",
+   "due": 4,
+   "new": 8
   }
  ],
  "schedule": [
-  "2026-12-06T13:00Z",
   "2026-12-06T14:00Z",
   "2026-12-06T14:30Z",
   "2026-12-06T15:15Z",
