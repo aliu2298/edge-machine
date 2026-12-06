@@ -1336,6 +1336,8 @@ def _held_note(held, blob):
 
 # The sport sections of the pairs table, in this order; a sport the ledger adds
 # later lands after these, alphabetically. A sport with no pair is not drawn.
+# Sports with no registry label print a readable name, never the raw id (2026-12-06).
+READABLE_SPORT = {"nba_2h": "NBA · 2H over", "gas_week": "Commodities · AAA gas weekly"}
 SPORT_ORDER = ("Soccer", "Cricket", "Tennis", "Crypto", "Commodities")
 # Coming up shows leads inside this many hours by default; later days fold.
 SOON_H = 24
@@ -1351,7 +1353,7 @@ def sport_group(sport):
     """The sport a pair belongs to, from its registered label: 'Soccer · Over 1.5' is
     Soccer, 'Commodities · Favourite band' is Commodities. A lane not in the registry
     is its own group under its key, so a new lane cannot fall out of the page."""
-    label = str(S.SPORTS.get(sport, sport) or sport)
+    label = str(S.SPORTS.get(sport) or READABLE_SPORT.get(sport, sport) or sport)
     return label.split(" · ")[0].strip() or str(sport)
 
 
@@ -1541,7 +1543,7 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
     _sides = _B.pair_sides(d)
     _plain = lambda key: S.SPORTS.get(key.split("|")[1], "Econ Daily" if key.endswith("|econ_daily")
                                       else "Finance Daily" if key.endswith("|finance_daily")
-                                      else S.OWN_LEDGER_SPORTS.get(key.split("|")[1], key.split("|")[1]))
+                                      else S.OWN_LEDGER_SPORTS.get(key.split("|")[1], READABLE_SPORT.get(key.split("|")[1], key.split("|")[1])))
     sport_of = lambda key: (_B.side_words(key.split("|")[1], _sides.get(tuple(key.split("|", 1))), words=_plain(key))
                             if "|" in key and key.split("|")[1] in S.SPORTS else _plain(key))
     label = lambda key: f"{name(key)} · {sport_of(key)}"
@@ -1770,9 +1772,23 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
     lead_head = ('<tr><th>Starts</th><th>Competition</th><th>Match</th><th>Lead</th><th>From</th>'
                  '<th class="num">Logged at</th></tr>')
 
+    # The same lane name as its row on this page (2026-12-06): built here so "From" can read it.
+    overview = PO.build(live_blob, overview_pairs, now_dt)
+    row_name = {}
+    for _l in overview["running"] + overview["waiting"]:
+        row_name[_l["key"]] = PO.dated_name(_l)
+    for _l in overview["retired"]:
+        row_name.setdefault(_l["key"], PO.retired_name(_l))
+    for _pk, _spec in PL.OWN_PAIRS.items():
+        if _spec and _spec[0] in row_name:
+            row_name.setdefault(_pk, row_name[_spec[0]])
+
+    def lane_name(pair_key):
+        return row_name.get(pair_key) or name(pair_key)
+
     def lead_row(l, when):
         return (f"""<tr{lead_attr(l)}><td class="mut">{esc(when)}</td><td>{esc(l.get('league') or sport_of(l['pair']))}</td>
-<td>{esc(fmt.contest(l['match']))}</td><td><b>{esc(l['headline'])}</b>{' <span class="badge neg">too late for the follower</span>' if l.get('published_late') else ''}</td><td class="mut">{esc(name(l['pair']))}</td>
+<td>{esc(fmt.contest(l['match']))}</td><td><b>{esc(l['headline'])}</b>{' <span class="badge neg">too late for the follower</span>' if l.get('published_late') else ''}</td><td class="mut">{esc(lane_name(l['pair']))}</td>
 <td class="num">{fmt.cents(l['price_at_log']) if l.get('price_at_log') else '—'}</td></tr>""")
 
     def day_fold(label, ls, opened):
@@ -1815,7 +1831,7 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
     # cannot be read, so a missing kickoff cannot fall off the end of the list.
     def settled_row(l):
         return (f"""<tr{lead_attr(l)}><td class="mut">{esc(_ct_when(l.get('kickoff')) if _kickoff_known(l) else _KICKOFF_UNKNOWN)}</td><td>{esc(fmt.contest(l['match']))}</td>
-<td>{esc(l['headline'])}{' <span class="badge neg">too late for the follower</span>' if l.get('published_late') else ''}</td><td class="mut">{esc(name(l['pair']))}</td>
+<td>{esc(l['headline'])}{' <span class="badge neg">too late for the follower</span>' if l.get('published_late') else ''}</td><td class="mut">{esc(lane_name(l['pair']))}</td>
 <td class="num"><span class="{'pos' if l['status'] == 'hit' else ('mut' if l['status'] == 'price' else 'neg')}">{'landed' if l['status'] == 'hit' else (T.NO_RESULT_LABEL if l['status'] == 'price' else 'missed')}</span></td></tr>""")
 
     settled_head = ('<tr><th>Kickoff</th><th>Match</th><th>Lead</th><th>From</th>'
@@ -1844,7 +1860,6 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
     # `style` used to be the Sandbox page's inline stylesheet. The shared site.css
     # replaced it. The argument stays so existing callers do not break.
     del style
-    overview = PO.build(live_blob, overview_pairs, now_dt)
     LAST_COUNT.clear()
     LAST_COUNT.update(count_of(overview))
     LAST_LANES.clear()

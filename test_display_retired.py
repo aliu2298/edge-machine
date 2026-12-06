@@ -27,5 +27,10 @@ reg = {r["key"]: r for r in json.load(open("data/approved_lanes.json"))["lanes"]
 html = PO.approved_html([reg["afq_u35_80|soccer_u35_intl"], reg["afq_dog_score|soccer_team1_intl"]])
 check("both African lanes read the soccer page's words", html.count("Approved for Production · waiting for the March 2027 window"), 2)
 check("no go-ahead or follower wording", [w for w in ("go-ahead", "follower update", "owner's own") if w in html], [])
+import production as PR
+sw = PO._own_paper("sp_sweep")
+check("the S&P opening sweep's paper is the Daily Markets row's (14–25 style: sold–not sold, return)", (sw["n"] > 0, sw["won"] <= sw["n"], sw["roi"] is not None), (True, True, True))
+check("an own lane with no paper record stays empty", PO._own_paper("arg_dip"), dict(n=0, won=0, roi=None))
+check("no raw sport id prints as a group or chip", (PR.sport_group("nba_2h"), PR.sport_group("gas_week")), ("NBA", "Commodities"))
 print("\nALL PASS" if not FAILS else f"\n{len(FAILS)} FAILED")
 raise SystemExit(1 if FAILS else 0)

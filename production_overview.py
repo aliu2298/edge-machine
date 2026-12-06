@@ -172,6 +172,20 @@ def combine(parts):
                 n=sum(p["n"] for p in parts), roi=(num / den if den else None), num=num, den=den, lanes=len(parts))
 
 
+def _own_paper(lane):
+    """The paper record of an own-state lane the Production page has no Sandbox pair for. The S&P 500 opening sweep's is the same one the Daily Markets
+    row prints: its 10c level, bids up 2 seconds after the open, paper from Nov 14 (sw15c2). Others stay empty."""
+    if lane == "sp_sweep":
+        try:
+            import sw15c2 as C2
+            h = C2.records(C2.load())["10"]["headline"]
+            if h["n"]:
+                return dict(n=h["n"], won=h["sold"], roi=h["roi"])
+        except Exception:                                         # noqa: BLE001  the page still builds without it
+            pass
+    return dict(n=0, won=0, roi=None)
+
+
 def build(live_blob, pairs, now=None):
     """Every lane the page shows, from the follower's live record and the Production page's own per-pair facts.
 
@@ -235,7 +249,7 @@ def build(live_blob, pairs, now=None):
     for lane in OWN_RUNNING:
         if lane not in lanes:
             rows = list(own_rows.get(lane) or [])
-            add(lane, PL.LANE_NAMES.get(lane, lane), group_of(lane), rows, True, dict(n=0, won=0, roi=None),
+            add(lane, PL.LANE_NAMES.get(lane, lane), group_of(lane), rows, True, _own_paper(lane),
                 notes=[OWN_WAITING_NOTE[lane]] if lane in OWN_WAITING_NOTE and not rows else [], rule=OWN_RULE.get(lane, ""), clv=None)
 
     shown_retired = []
