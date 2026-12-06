@@ -696,9 +696,9 @@
    },
    {
     "median": -0.5,
-    "n": 14,
+    "n": 15,
     "name": "Valencia",
-    "rate": 0.1429,
+    "rate": 0.2,
     "safe": null
    },
    {
@@ -738,9 +738,9 @@
    },
    {
     "median": -1.5,
-    "n": 14,
+    "n": 15,
     "name": "Getafe",
-    "rate": 0.0714,
+    "rate": 0.0667,
     "safe": null
    },
    {
@@ -800,13 +800,6 @@
     "name": "Schalke 04",
     "rate": 0.8333,
     "safe": 3.5
-   },
-   {
-    "median": 2.0,
-    "n": 14,
-    "name": "Valencia",
-    "rate": 0.7143,
-    "safe": 4.5
    },
    {
     "median": 1.5,
@@ -901,9 +894,9 @@
    },
    {
     "median": 1.5,
-    "n": 14,
+    "n": 15,
     "name": "Getafe",
-    "rate": 0.8571,
+    "rate": 0.8667,
     "safe": 3.5
    },
    {
@@ -1009,6 +1002,13 @@
     "n": 13,
     "name": "Troyes",
     "rate": 0.6923,
+    "safe": 4.5
+   },
+   {
+    "median": 1.5,
+    "n": 15,
+    "name": "Valencia",
+    "rate": 0.7333,
     "safe": 4.5
    },
    {
@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-06",
- "last_run": "2026-12-06T19:15:31.824353+00:00",
+ "last_run": "2026-12-06T19:30:39.113185+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -8703,16 +8703,19 @@
      "logged": "2026-12-06T16:45:28.499273+00:00",
      "match": "Getafe v Valencia",
      "opponent": "Valencia",
+     "payout": 0.0,
      "price": 0.28,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "2/14",
       "home": "1/14"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-06T19:30:39.113185+00:00",
      "side": "yes",
      "start": "2026-12-06T17:30Z",
-     "status": "open",
+     "status": "lost",
      "team": "Getafe",
      "team_side": "home",
      "ticker": "KXLALIGATEAMTOTAL-26DEC06GETVCF-GET2"
@@ -8729,16 +8732,19 @@
      "logged": "2026-12-06T16:45:28.499273+00:00",
      "match": "Getafe v Valencia",
      "opponent": "Getafe",
+     "payout": 1.0,
      "price": 0.25,
+     "profit": 280.05,
      "qualifying": false,
      "rates": {
       "away": "2/14",
       "home": "1/14"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-06T19:30:39.113185+00:00",
      "side": "yes",
      "start": "2026-12-06T17:30Z",
-     "status": "open",
+     "status": "won",
      "team": "Valencia",
      "team_side": "away",
      "ticker": "KXLALIGATEAMTOTAL-26DEC06GETVCF-VCF2"
@@ -13378,11 +13384,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-04T19:30:44.104712+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-04T20:00:35.973231+00:00",
    "due": 0,
    "new": 0
@@ -13631,6 +13632,11 @@
    "at": "2026-12-06T19:15:31.824353+00:00",
    "due": 1,
    "new": 0
+  },
+  {
+   "at": "2026-12-06T19:30:39.113185+00:00",
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
@@ -13664,10 +13670,10 @@
    },
    {
     "hits": 1,
-    "n": 14,
+    "n": 15,
     "name": "Getafe",
     "qualifies": false,
-    "rate": 0.07142857142857142,
+    "rate": 0.06666666666666667,
     "since": null
    },
    {
@@ -13935,11 +13941,11 @@
     "since": null
    },
    {
-    "hits": 2,
-    "n": 14,
+    "hits": 3,
+    "n": 15,
     "name": "Valencia",
     "qualifies": false,
-    "rate": 0.14285714285714285,
+    "rate": 0.2,
     "since": null
    },
    {
@@ -14553,11 +14559,11 @@
     "since": null
    },
    {
-    "hits": 12,
-    "n": 14,
+    "hits": 13,
+    "n": 15,
     "name": "Getafe",
     "qualifies": true,
-    "rate": 0.8571428571428571,
+    "rate": 0.8666666666666667,
     "since": "2026-10-10"
    },
    {
@@ -14825,11 +14831,11 @@
     "since": null
    },
    {
-    "hits": 10,
-    "n": 14,
+    "hits": 11,
+    "n": 15,
     "name": "Valencia",
     "qualifies": false,
-    "rate": 0.7142857142857143,
+    "rate": 0.7333333333333333,
     "since": null
    },
    {
