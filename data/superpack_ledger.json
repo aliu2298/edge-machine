@@ -10326,7 +10326,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-06T14:53:37.949620+00:00",
+ "last_run": "2026-12-06T15:05:25.330145+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -28684,14 +28684,14 @@
    ],
    "pid": "[\"sandbox\", \"liga_btts_even\", [\"liga_btts_even:KXLALIGABTTS-26DEC06OSAELC-BTTS\", \"a\"]]",
    "price": 0.51,
-   "profit": null,
+   "profit": -1.0,
    "scope": "soccer_btts",
-   "settled": null,
+   "settled": "2026-12-06T15:04:15+00:00",
    "side": "a",
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXFACUPTOTAL-26DEC05EXCSTE-4",
@@ -30158,14 +30158,14 @@
    ],
    "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC06OSAELC-11\", \"a\"]]",
    "price": 0.3,
-   "profit": null,
+   "profit": 2.3333,
    "scope": "soccer_corners",
-   "settled": null,
+   "settled": "2026-12-06T15:04:44+00:00",
    "side": "a",
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXEREDIVISIETOTAL-26DEC06HEECAM-4",
