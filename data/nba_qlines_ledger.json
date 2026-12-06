@@ -9,8 +9,8 @@
  "error": null,
  "games_through": "2026-12-05",
  "last_live_read": "2026-12-06T02:30:30.722181+00:00",
- "last_run": "2026-12-06T03:12:15.173539+00:00",
- "last_settle": "2026-12-06T03:12:15.173539+00:00",
+ "last_run": "2026-12-06T04:00:30.770029+00:00",
+ "last_settle": "2026-12-06T04:00:30.770029+00:00",
  "looks": {
   "401909314": {
    "at": "2026-11-24T23:30:33.063986+00:00",
@@ -18234,6 +18234,7 @@
      "bid": 0.49,
      "direction": "over",
      "entered": "2026-12-06T00:00:36.551226+00:00",
+     "fee_in": 0.0175,
      "game": "BOS @ DET",
      "game_id": "401909452",
      "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC05BOSDET-101",
@@ -18242,13 +18243,17 @@
      "night": "2026-12-05",
      "no_ask": 0.51,
      "offset": 0,
+     "payout": 1.0,
      "price": 0.5,
+     "profit": 0.4825,
+     "ret": 0.9324,
      "rule": "qlines_2H_over_blind",
      "rung": 100.5,
      "section": "2H",
+     "settled": "2026-12-06T04:00:30.770029+00:00",
      "side": "yes",
      "start": "2026-12-06T00:30:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "BOS": "14/22",
       "DET": "16/21"
@@ -19286,6 +19291,7 @@
      "bid": 0.12,
      "direction": "under",
      "entered": "2026-12-06T00:00:36.551226+00:00",
+     "fee_in": 0.0074,
      "game": "BOS @ DET",
      "game_id": "401909452",
      "id": "qlines_2H_under_blind:KXNBA2HTOTAL-26DEC05BOSDET-115",
@@ -19294,13 +19300,17 @@
      "night": "2026-12-05",
      "no_ask": 0.88,
      "offset": 1,
+     "payout": 1.0,
      "price": 0.88,
+     "profit": 0.1126,
+     "ret": 0.1269,
      "rule": "qlines_2H_under_blind",
      "rung": 114.5,
      "section": "2H",
+     "settled": "2026-12-06T04:00:30.770029+00:00",
      "side": "no",
      "start": "2026-12-06T00:30:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "BOS": "16/22",
       "DET": "15/21"
@@ -30758,6 +30768,7 @@
      "bid": 0.45,
      "direction": "over",
      "entered": "2026-12-06T00:00:36.551226+00:00",
+     "fee_in": 0.0175,
      "game": "BOS @ DET",
      "game_id": "401909452",
      "id": "qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC05BOSDET-50",
@@ -30766,13 +30777,17 @@
      "night": "2026-12-05",
      "no_ask": 0.55,
      "offset": 1,
+     "payout": 0.0,
      "price": 0.47,
+     "profit": -0.4875,
+     "ret": -1.0,
      "rule": "qlines_4Q_over_blind",
      "rung": 49.5,
      "section": "4Q",
+     "settled": "2026-12-06T04:00:30.770029+00:00",
      "side": "yes",
      "start": "2026-12-06T00:30:00+00:00",
-     "status": "open",
+     "status": "lost",
      "teams": {
       "BOS": "15/22",
       "DET": "14/21"
@@ -33434,6 +33449,7 @@
      "bid": 0.05,
      "direction": "under",
      "entered": "2026-12-06T00:00:36.551226+00:00",
+     "fee_in": 0.0034,
      "game": "BOS @ DET",
      "game_id": "401909452",
      "id": "qlines_4Q_under_blind:KXNBA4QTOTAL-26DEC05BOSDET-62",
@@ -33442,13 +33458,17 @@
      "night": "2026-12-05",
      "no_ask": 0.95,
      "offset": 1,
+     "payout": 1.0,
      "price": 0.95,
+     "profit": 0.0466,
+     "ret": 0.0489,
      "rule": "qlines_4Q_under_blind",
      "rung": 61.5,
      "section": "4Q",
+     "settled": "2026-12-06T04:00:30.770029+00:00",
      "side": "no",
      "start": "2026-12-06T00:30:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "BOS": "18/22",
       "DET": "18/21"
@@ -34711,6 +34731,7 @@
      "direction": "over",
      "entered": "2026-12-06T00:00:36.551226+00:00",
      "faded_from": "qlines_4Q_over_blind",
+     "fee_in": 0.0174,
      "game": "BOS @ DET",
      "game_id": "401909452",
      "id": "qlines_fade_qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC05BOSDET-50",
@@ -34719,13 +34740,17 @@
      "night": "2026-12-05",
      "no_ask": 0.55,
      "offset": 1,
+     "payout": 1.0,
      "price": 0.55,
+     "profit": 0.4326,
+     "ret": 0.7624,
      "rule": "qlines_fade_qlines_4Q_over_blind",
      "rung": 49.5,
      "section": "4Q",
+     "settled": "2026-12-06T04:00:30.770029+00:00",
      "side": "no",
      "start": "2026-12-06T00:30:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "BOS": "15/22",
       "DET": "14/21"
@@ -34798,12 +34823,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-02T07:00:34.088349+00:00",
-   "due": 0,
-   "games": 1,
-   "new": 0
-  },
   {
    "at": "2026-12-02T07:04:27.570847+00:00",
    "due": 0,
@@ -35103,10 +35122,15 @@
    "due": 0,
    "games": 1,
    "new": 0
+  },
+  {
+   "at": "2026-12-06T04:00:30.770029+00:00",
+   "due": 0,
+   "games": 0,
+   "new": 0
   }
  ],
  "schedule": [
-  "2026-12-06T03:00:00+00:00",
   "2026-12-06T20:30:00+00:00",
   "2026-12-06T22:00:00+00:00",
   "2026-12-06T23:00:00+00:00",
