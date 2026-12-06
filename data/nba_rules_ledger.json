@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-05T23:30:32.314672+00:00",
+ "last_run": "2026-12-06T01:30:30.817458+00:00",
  "rules": {
   "R1": {
    "picks": [
@@ -6752,16 +6752,55 @@
      "ticker": "KXNBATEAMTOTAL-26DEC04PHIATL-PHI115",
      "title": "Philadelphia over 114.5 points",
      "why": "PHI O-D- v ATL O-D- \u00b7 both D\u2212 \u00b7 115+ NO 0.54"
+    },
+    {
+     "game": "401909453",
+     "id": "R7:KXNBATEAMTOTAL-26DEC05MEMPOR-POR115",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-06T01:30:30.817458+00:00",
+     "match": "MEM @ POR",
+     "price": 0.56,
+     "rule": "R7",
+     "side": "no",
+     "start": "2026-12-06T03:00Z",
+     "status": "open",
+     "strike": 114.5,
+     "team": "POR",
+     "ticker": "KXNBATEAMTOTAL-26DEC05MEMPOR-POR115",
+     "title": "Portland over 114.5 points",
+     "why": "POR O+D- v MEM O-D- \u00b7 both D\u2212 \u00b7 115+ NO 0.56"
+    },
+    {
+     "game": "401909453",
+     "id": "R7:KXNBATEAMTOTAL-26DEC05MEMPOR-MEM110",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-06T01:30:30.817458+00:00",
+     "match": "MEM @ POR",
+     "price": 0.51,
+     "rule": "R7",
+     "side": "no",
+     "start": "2026-12-06T03:00Z",
+     "status": "open",
+     "strike": 109.5,
+     "team": "MEM",
+     "ticker": "KXNBATEAMTOTAL-26DEC05MEMPOR-MEM110",
+     "title": "Memphis over 109.5 points",
+     "why": "MEM O-D- v POR O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.51"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-12-01T22:30:41.633076+00:00",
-   "due": 2,
-   "new": 0
-  },
   {
    "at": "2026-12-01T23:00:33.015952+00:00",
    "due": 3,
@@ -7011,6 +7050,11 @@
    "at": "2026-12-05T23:30:32.314672+00:00",
    "due": 1,
    "new": 0
+  },
+  {
+   "at": "2026-12-06T01:30:30.817458+00:00",
+   "due": 1,
+   "new": 2
   }
  ],
  "version": "nba-rules-v1"
