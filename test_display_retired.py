@@ -32,5 +32,10 @@ sw = PO._own_paper("sp_sweep")
 check("the S&P opening sweep's paper is the Daily Markets row's (14–25 style: sold–not sold, return)", (sw["n"] > 0, sw["won"] <= sw["n"], sw["roi"] is not None), (True, True, True))
 check("an own lane with no paper record stays empty", PO._own_paper("arg_dip"), dict(n=0, won=0, roi=None))
 check("no raw sport id prints as a group or chip", (PR.sport_group("nba_2h"), PR.sport_group("gas_week")), ("NBA", "Commodities"))
+import production_live as PL
+check("Crypto No 70–80 is a history pair with its dated reason", ("crypto_fav_band_below|crypto_fav" in PL.HISTORY_PAIRS, "Dec 3" in PL.HISTORY_NOTES.get("crypto_fav_band_below|crypto_fav", "")), (True, True))
+check("a lead of the pulled pair dated Dec 3 or later is not a Production result; one before it is",
+      (PR._after_pull(dict(pair="crypto_fav_band_below|crypto_fav", kickoff="2026-12-03T22:05Z")), PR._after_pull(dict(pair="crypto_fav_band_below|crypto_fav", kickoff="2026-12-02T22:05Z"))), (True, False))
+check("a lead of a pair still in Production is kept", PR._after_pull(dict(pair="sr_a6|soccer_o25", kickoff="2026-12-10T22:05Z")), False)
 print("\nALL PASS" if not FAILS else f"\n{len(FAILS)} FAILED")
 raise SystemExit(1 if FAILS else 0)

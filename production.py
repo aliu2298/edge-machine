@@ -1345,6 +1345,15 @@ SOON_H = 24
 RECENT_DAYS = 7
 
 
+def _after_pull(lead):
+    """True for a lead of a pair that left Production, dated on or after the day it left (sandbox_track.PAIR_REMOVALS): the feed may still hold
+    it, but no bet was placed, so it is not a Production result (2026-12-06). Leads from before the pull stay as the pair's Production history."""
+    rm = T.PAIR_REMOVALS.get(lead.get("pair") or "")
+    if not rm or lead.get("pair") in T.PAIR_OVERRIDES:
+        return False
+    return str(lead.get("kickoff") or lead.get("date") or "")[:10] >= str(rm.get("removed_on") or "9999")
+
+
 def sport_group(sport):
     if sport == "econ_daily":
         return "Econ Daily"
@@ -1550,7 +1559,7 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
     pct = lambda x: fmt.pct(x, digits=1, sign=True)
     tone = lambda x, n: _tone(x, n, digits=1)
     leads = [l for l in blob.get("leads", {}).values()
-             if not S.removed_row(l) and not _weather_pair(l.get("pair") or "")]
+             if not S.removed_row(l) and not _weather_pair(l.get("pair") or "") and not _after_pull(l)]
     for lead in leads:
         _note_kickoff(lead)
     now_str = now_dt.strftime("%Y-%m-%dT%H:%MZ")

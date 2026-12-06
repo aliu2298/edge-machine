@@ -295,7 +295,7 @@ def build(live_blob, pairs, now=None):
         if key in pairs or key in pulled or not rows:
             continue
         retired.append(dict(key=key, name=plain(PL.HISTORY_NAMES.get(key) or _pulled_name(key)), group=group_of(key), own=False, rows=rows, live=tally(rows, False), paper=None,
-                            notes=[], rule="", clv=None, market=_pulled_market(key), since=_span(rows)[0], last=_span(rows)[1]))
+                            notes=[PL.HISTORY_NOTES[key]] if key in PL.HISTORY_NOTES else [], rule="", clv=None, market=_pulled_market(key), since=_span(rows)[0], last=_span(rows)[1]))
     retired += history + shown_retired
     retired = [r for r in retired if r["live"]["n"] or r["rows"]]
     key = lambda l: (-(l["live"]["n"]), l["name"])
