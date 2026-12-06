@@ -1308,6 +1308,10 @@
    "mirror": "entered",
    "pool": "entered"
   },
+  "[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXLALIGACORNERS-26DEC06ATMRBB-11\", \"a\"]]": {
+   "at": "2026-12-06T18:30:23.405787+00:00",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC05BOUHUL-12\", \"a\"]]": {
    "at": "2026-12-05T11:07:50.595569+00:00",
    "entries": "duplicate",
@@ -1344,6 +1348,10 @@
   "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC06ATHRMA-11\", \"a\"]]": {
    "at": "2026-12-06T11:37:12.421409+00:00",
    "mirror": "duplicate",
+   "pool": "duplicate"
+  },
+  "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC06ATMRBB-11\", \"a\"]]": {
+   "at": "2026-12-06T18:30:23.405787+00:00",
    "pool": "duplicate"
   },
   "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC06GETVCF-11\", \"a\"]]": {
@@ -2901,6 +2909,10 @@
    "at": "2026-12-04T18:20:58.789195+00:00",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"B6\", [\"B6:KXLIGUE1TOTAL-26DEC06OLMNIC\", \"yes\"]]": {
+   "at": "2026-12-06T18:30:23.405787+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_rules_ledger.json\", \"B6\", [\"B6:KXLIGUE1TOTAL-26NOV21NICPSG\", \"yes\"]]": {
    "at": "2026-11-21T15:03:33.195711+00:00",
    "pool": "entered"
@@ -3166,6 +3178,10 @@
    "at": "2026-12-06T12:43:26.830425+00:00",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"X-Ligue1-2.5-yes\", [\"X-Ligue1-2.5-yes:KXLIGUE1TOTAL-26DEC06OLMNIC\", \"yes\"]]": {
+   "at": "2026-12-06T18:30:23.405787+00:00",
+   "pool": "duplicate"
+  },
   "[\"soccer_rules_ledger.json\", \"X-Ligue1-2.5-yes\", [\"X-Ligue1-2.5-yes:KXLIGUE1TOTAL-26DEC06RENSTB\", \"yes\"]]": {
    "at": "2026-12-06T14:53:37.949620+00:00",
    "pool": "entered"
@@ -3224,6 +3240,10 @@
   },
   "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC05NAPLEC\", \"yes\"]]": {
    "at": "2026-12-05T18:34:24.586284+00:00",
+   "pool": "entered"
+  },
+  "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC06ACMPAR\", \"yes\"]]": {
+   "at": "2026-12-06T18:30:23.405787+00:00",
    "pool": "entered"
   },
   "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC06GENTOR\", \"yes\"]]": {
@@ -10366,7 +10386,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-06T18:21:07.864630+00:00",
+ "last_run": "2026-12-06T18:30:23.405787+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -30755,6 +30775,81 @@
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXLIGUE1TOTAL-26DEC06OLMNIC-3",
+   "entered_at": "2026-12-06T18:30:23.405787+00:00",
+   "entities": [
+    "Marseille",
+    "Nice"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"B6\", [\"B6:KXLIGUE1TOTAL-26DEC06OLMNIC\", \"yes\"]]",
+   "lane": "B6",
+   "logged": "2026-12-06T18:16:54.582834+00:00",
+   "matched": [
+    "Marseille",
+    "Nice"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"B6\", [\"B6:KXLIGUE1TOTAL-26DEC06OLMNIC\", \"yes\"]]",
+   "price": 0.58,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXSERIEATOTAL-26DEC06ACMPAR-3",
+   "entered_at": "2026-12-06T18:30:23.405787+00:00",
+   "entities": [
+    "AC Milan",
+    "Parma"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC06ACMPAR\", \"yes\"]]",
+   "lane": "X-SerieA-2.5-yes",
+   "logged": "2026-12-06T18:16:54.582834+00:00",
+   "matched": [
+    "AC Milan",
+    "Parma"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC06ACMPAR\", \"yes\"]]",
+   "price": 0.59,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXLALIGACORNERS-26DEC06ATMRBB-11",
+   "entered_at": "2026-12-06T18:30:23.405787+00:00",
+   "entities": [
+    "Atl\u00e9tico Madrid",
+    "Real Betis"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXLALIGACORNERS-26DEC06ATMRBB-11\", \"a\"]]",
+   "lane": "corners_fav_fade",
+   "logged": "2026-12-06T18:29:14+00:00",
+   "matched": [
+    "Atl\u00e9tico Madrid",
+    "Real Betis"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXLALIGACORNERS-26DEC06ATMRBB-11\", \"a\"]]",
+   "price": 0.43,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
    "status": "open"
   }
  ],
