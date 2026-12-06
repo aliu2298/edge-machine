@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""S&P 500 opening sweep · 20c bid, cancel at 60 s (2026-12-06). Sandbox PAPER only: no order, no change to the live sweep, the bot or the server.
+"""S&P 500 opening sweep · 20c bid, cancel at 60 s (2026-12-06). Sandbox PAPER only: no order, and the live sweep is untouched.
 
 A NEW VERSION of "S&P 500 opening sweep, 10c sell 3x" (sw15c2, live in Production from Nov 18).
 PRE-REGISTERED 2026-12-06, before it logged anything:
