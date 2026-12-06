@@ -6796,9 +6796,9 @@
   ]
  },
  "lane": "arg_goalless_dip",
- "last_run": "2026-12-05T19:33:08.114658+00:00",
+ "last_run": "2026-12-06T01:17:13.704630+00:00",
  "observations": {
-  "at": "2026-12-05T19:33:08.114658+00:00",
+  "at": "2026-12-06T01:17:13.704630+00:00",
   "errors": [],
   "new": 0,
   "skipped": 0,
@@ -6817,6 +6817,17 @@
   "KXARGPREMDIVTOTAL-26OCT31RIECAT": "pregame ask unverified: 0 contracts traded at or through the ask within 60 minutes (under 10)",
   "KXARGPREMDIVTOTAL-26OCT31VELSLA": "pregame ask unverified: 9.09 contracts traded at or through the ask within 60 minutes (under 10)"
  },
- "upcoming": [],
+ "upcoming": [
+  {
+   "event": "KXARGPREMDIVTOTAL-26DEC06RIVCAI",
+   "kickoff": 1796594400,
+   "title": "River Plate vs Independiente Avellaneda: Total Goals"
+  },
+  {
+   "event": "KXARGPREMDIVTOTAL-26DEC06CARCBOC",
+   "kickoff": 1796605200,
+   "title": "Rosario vs Boca Juniors: Total Goals"
+  }
+ ],
  "version": "argdip-v1"
 }
