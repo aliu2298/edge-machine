@@ -1,46 +1,11 @@
 {
- "board_built_at": "2026-12-06T04:30:58+00:00",
+ "board_built_at": "2026-12-06T05:00:55+00:00",
  "collector_error": null,
  "collector_healthy": true,
  "corners_selections": {},
  "first_publish_min": 45,
  "late_publication_skipped": 0,
  "leads": {
-  "2026-11-29|KXDIESELD-26NOV29-T5.655|Above $5.655 at the close \u00b7 Near-certain \u00b7 last hour \u00b7 YES": {
-   "away": null,
-   "bet": {
-    "kind": "ladder",
-    "side": "yes"
-   },
-   "date": "2026-11-29",
-   "edge_at_log": null,
-   "first_seen": "2026-11-29",
-   "headline": "Above $5.655 at the close",
-   "home": null,
-   "id": "2026-11-29|KXDIESELD-26NOV29-T5.655|Above $5.655 at the close \u00b7 Near-certain \u00b7 last hour \u00b7 YES",
-   "kickoff": "2026-11-29T04:59Z",
-   "lane": "production",
-   "league": "Econ Daily",
-   "match": "Diesel price (daily)",
-   "pair": "econ_nc_yes|econ_daily",
-   "price_at_log": 0.96,
-   "published_at": "2026-11-29T19:22:23+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "Above $5.655 at the close",
-    "event": "KXDIESELD-26NOV29",
-    "market": "KXDIESELD-26NOV29-T5.655",
-    "outcome": "Above $5.655",
-    "outcome_side": "yes",
-    "price_at_log": 0.96,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "econ_nc_yes:KXDIESELD-26NOV29-T5.655",
-   "source": "econ_nc_yes",
-   "sport": "econ_daily",
-   "status": "hit"
-  },
   "2026-11-30|KXAAAGASD-26NOV30-3.5050|Above 3.5050 at the close \u00b7 Near-certain \u00b7 last hour \u00b7 YES": {
    "away": null,
    "bet": {
@@ -435,9 +400,9 @@
    "ready_at": "2026-10-20T05:00:00+00:00",
    "route": "moved by hand on 2026-10-20",
    "routing": {
-    "leads": 7,
+    "leads": 6,
     "problem": null,
-    "routed": 7,
+    "routed": 6,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -483,5 +448,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-06T04:30:58+00:00"
+ "updated_at": "2026-12-06T05:00:55+00:00"
 }
