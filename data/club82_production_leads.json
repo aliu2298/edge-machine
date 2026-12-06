@@ -1,0 +1,233 @@
+{
+ "bands": {
+  "club82_v2_tt15_value|soccer_team2": [
+   0.03,
+   0.97
+  ]
+ },
+ "board_built_at": "2026-12-06T07:00:31+00:00",
+ "collector_error": null,
+ "collector_healthy": {
+  "club82_v2_tt15_value": false
+ },
+ "corners_selections": {},
+ "first_publish_min": 45,
+ "lane": "club82_v2_tt15_value",
+ "late_publication_skipped": 0,
+ "leads": {
+  "2026-12-04|Bologna|AS Roma|AS Roma to score 2+ \u00b7 club82_v2_tt15_value": {
+   "away": "AS Roma",
+   "bet": {
+    "kind": "team_gte",
+    "n": 2,
+    "team": "AS Roma"
+   },
+   "date": "2026-12-04",
+   "edge_at_log": null,
+   "first_seen": "2026-12-04",
+   "headline": "AS Roma to score 2+",
+   "home": "Bologna",
+   "id": "2026-12-04|Bologna|AS Roma|AS Roma to score 2+ \u00b7 club82_v2_tt15_value",
+   "kickoff": "2026-12-04T19:45Z",
+   "lane": "production",
+   "league": "Serie A",
+   "match": "Bologna v AS Roma",
+   "pair": "club82_v2_tt15_value|soccer_team2",
+   "price_at_log": 0.53,
+   "published_at": "2026-12-06T07:00:31+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": null,
+   "route": {
+    "claim": "AS Roma to score 2+",
+    "event": "KXSERIEATEAMTOTAL-26DEC04BFCROM",
+    "market": "KXSERIEATEAMTOTAL-26DEC04BFCROM-ROM2",
+    "outcome": "AS Roma over 1.5 goals",
+    "outcome_side": "yes",
+    "price_at_log": 0.53,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "club82_v2_tt15_value:KXSERIEATEAMTOTAL-26DEC04BFCROM-ROM2",
+   "source": "club82_v2_tt15_value",
+   "sport": "soccer_team2",
+   "status": "miss"
+  },
+  "2026-12-04|Toulouse|Paris Saint-Germain|Paris Saint-Germain to score 2+ \u00b7 club82_v2_tt15_value": {
+   "away": "Paris Saint-Germain",
+   "bet": {
+    "kind": "team_gte",
+    "n": 2,
+    "team": "Paris Saint-Germain"
+   },
+   "date": "2026-12-04",
+   "edge_at_log": null,
+   "first_seen": "2026-12-04",
+   "headline": "Paris Saint-Germain to score 2+",
+   "home": "Toulouse",
+   "id": "2026-12-04|Toulouse|Paris Saint-Germain|Paris Saint-Germain to score 2+ \u00b7 club82_v2_tt15_value",
+   "kickoff": "2026-12-04T19:45Z",
+   "lane": "production",
+   "league": "Ligue 1",
+   "match": "Toulouse v Paris Saint-Germain",
+   "pair": "club82_v2_tt15_value|soccer_team2",
+   "price_at_log": 0.74,
+   "published_at": "2026-12-06T07:00:31+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": null,
+   "route": {
+    "claim": "Paris Saint-Germain to score 2+",
+    "event": "KXLIGUE1TEAMTOTAL-26DEC04TFCPSG",
+    "market": "KXLIGUE1TEAMTOTAL-26DEC04TFCPSG-PSG2",
+    "outcome": "Paris Saint-Germain over 1.5 goals",
+    "outcome_side": "yes",
+    "price_at_log": 0.74,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "club82_v2_tt15_value:KXLIGUE1TEAMTOTAL-26DEC04TFCPSG-PSG2",
+   "source": "club82_v2_tt15_value",
+   "sport": "soccer_team2",
+   "status": "hit"
+  },
+  "2026-12-05|Barcelona|Celta Vigo|Barcelona to score 2+ \u00b7 club82_v2_tt15_value": {
+   "away": "Celta Vigo",
+   "bet": {
+    "kind": "team_gte",
+    "n": 2,
+    "team": "Barcelona"
+   },
+   "date": "2026-12-05",
+   "edge_at_log": null,
+   "first_seen": "2026-12-05",
+   "headline": "Barcelona to score 2+",
+   "home": "Barcelona",
+   "id": "2026-12-05|Barcelona|Celta Vigo|Barcelona to score 2+ \u00b7 club82_v2_tt15_value",
+   "kickoff": "2026-12-05T20:00Z",
+   "lane": "production",
+   "league": "La Liga",
+   "match": "Barcelona v Celta Vigo",
+   "pair": "club82_v2_tt15_value|soccer_team2",
+   "price_at_log": 0.82,
+   "published_at": "2026-12-06T07:00:31+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": null,
+   "route": {
+    "claim": "Barcelona to score 2+",
+    "event": "KXLALIGATEAMTOTAL-26DEC05BARRCC",
+    "market": "KXLALIGATEAMTOTAL-26DEC05BARRCC-BAR2",
+    "outcome": "Barcelona over 1.5 goals",
+    "outcome_side": "yes",
+    "price_at_log": 0.82,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "club82_v2_tt15_value:KXLALIGATEAMTOTAL-26DEC05BARRCC-BAR2",
+   "source": "club82_v2_tt15_value",
+   "sport": "soccer_team2",
+   "status": "hit"
+  },
+  "2026-12-05|Bayer Leverkusen|Borussia M\u00f6nchengladbach|Bayer Leverkusen to score 2+ \u00b7 club82_v2_tt15_value": {
+   "away": "Borussia M\u00f6nchengladbach",
+   "bet": {
+    "kind": "team_gte",
+    "n": 2,
+    "team": "Bayer Leverkusen"
+   },
+   "date": "2026-12-05",
+   "edge_at_log": null,
+   "first_seen": "2026-12-05",
+   "headline": "Bayer Leverkusen to score 2+",
+   "home": "Bayer Leverkusen",
+   "id": "2026-12-05|Bayer Leverkusen|Borussia M\u00f6nchengladbach|Bayer Leverkusen to score 2+ \u00b7 club82_v2_tt15_value",
+   "kickoff": "2026-12-05T14:30Z",
+   "lane": "production",
+   "league": "Bundesliga",
+   "match": "Bayer Leverkusen v Borussia M\u00f6nchengladbach",
+   "pair": "club82_v2_tt15_value|soccer_team2",
+   "price_at_log": 0.79,
+   "published_at": "2026-12-06T07:00:31+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": null,
+   "route": {
+    "claim": "Bayer Leverkusen to score 2+",
+    "event": "KXBUNDESLIGATEAMTOTAL-26DEC05LEVBMG",
+    "market": "KXBUNDESLIGATEAMTOTAL-26DEC05LEVBMG-LEV2",
+    "outcome": "Bayer Leverkusen over 1.5 goals",
+    "outcome_side": "yes",
+    "price_at_log": 0.79,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "club82_v2_tt15_value:KXBUNDESLIGATEAMTOTAL-26DEC05LEVBMG-LEV2",
+   "source": "club82_v2_tt15_value",
+   "sport": "soccer_team2",
+   "status": "hit"
+  },
+  "2026-12-05|FC Augsburg|FC Cologne|FC Augsburg to score 2+ \u00b7 club82_v2_tt15_value": {
+   "away": "FC Cologne",
+   "bet": {
+    "kind": "team_gte",
+    "n": 2,
+    "team": "FC Augsburg"
+   },
+   "date": "2026-12-05",
+   "edge_at_log": null,
+   "first_seen": "2026-12-05",
+   "headline": "FC Augsburg to score 2+",
+   "home": "FC Augsburg",
+   "id": "2026-12-05|FC Augsburg|FC Cologne|FC Augsburg to score 2+ \u00b7 club82_v2_tt15_value",
+   "kickoff": "2026-12-05T14:30Z",
+   "lane": "production",
+   "league": "Bundesliga",
+   "match": "FC Augsburg v FC Cologne",
+   "pair": "club82_v2_tt15_value|soccer_team2",
+   "price_at_log": 0.59,
+   "published_at": "2026-12-06T07:00:31+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": null,
+   "route": {
+    "claim": "FC Augsburg to score 2+",
+    "event": "KXBUNDESLIGATEAMTOTAL-26DEC05FCAKOE",
+    "market": "KXBUNDESLIGATEAMTOTAL-26DEC05FCAKOE-FCA2",
+    "outcome": "FC Augsburg over 1.5 goals",
+    "outcome_side": "yes",
+    "price_at_log": 0.59,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "club82_v2_tt15_value:KXBUNDESLIGATEAMTOTAL-26DEC05FCAKOE-FCA2",
+   "source": "club82_v2_tt15_value",
+   "sport": "soccer_team2",
+   "status": "hit"
+  }
+ },
+ "name": "Club 82 \u00b7 Team 2+ \u00b7 v2 value \u00b7 Nov 25 rules",
+ "pairs": {
+  "club82_v2_tt15_value|soccer_team2": {
+   "by_hand": "2026-12-03",
+   "entered_at": "2026-12-03T00:00:00+00:00",
+   "promoted_at": "2026-12-03T00:00:00+00:00",
+   "ready_at": "2026-12-03T00:00:00+00:00",
+   "route": "moved by hand on 2026-12-03",
+   "routing": {
+    "leads": 5,
+    "problem": null,
+    "routed": 5,
+    "unlisted": 0,
+    "unrouted": 0,
+    "unverified": 0,
+    "why": []
+   },
+   "sandbox_clv": null,
+   "sandbox_n": 5,
+   "sandbox_roi": 0.0853,
+   "sandbox_roi_fee": 0.0853,
+   "timing": {
+    "late": [],
+    "timed": 0,
+    "under_target": 0
+   }
+  }
+ },
+ "publication_withheld": {},
+ "stage": "production",
+ "unlisted_skipped": 0,
+ "unverified_kickoff_skipped": 0,
+ "updated_at": "2026-12-06T07:00:31+00:00",
+ "version": "club82-v1"
+}
