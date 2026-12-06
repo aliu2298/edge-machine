@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-12-06T13:17:36+00:00",
+ "board_built_at": "2026-12-06T13:30:33+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -14,76 +14,6 @@
  "first_publish_min": 45,
  "late_publication_skipped": 1,
  "leads": {
-  "2026-11-29|Leo Raquillet|Mark Whitehouse|Leo Raquillet to win \u00b7 Challenger underdog who has won here": {
-   "away": "Mark Whitehouse",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-29",
-   "edge_at_log": null,
-   "first_seen": "2026-11-29",
-   "headline": "Leo Raquillet to win",
-   "home": "Leo Raquillet",
-   "id": "2026-11-29|Leo Raquillet|Mark Whitehouse|Leo Raquillet to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-29T13:20Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Leo Raquillet v Mark Whitehouse",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 1.0,
-   "published_at": "2026-11-29T10:27:29+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 172,
-   "route": {
-    "claim": "Leo Raquillet to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV29RAQWHI",
-    "market": "KXATPCHALLENGERMATCH-26NOV29RAQWHI-RAQ",
-    "outcome": "Leo Raquillet",
-    "outcome_side": "yes",
-    "price_at_log": 1.0,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV29RAQWHI-RAQ",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "hit"
-  },
-  "2026-11-29|Miles Jones|Ander Tarrio Ponte|Miles Jones to win \u00b7 Challenger underdog who has won here": {
-   "away": "Ander Tarrio Ponte",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-29",
-   "edge_at_log": null,
-   "first_seen": "2026-11-29",
-   "headline": "Miles Jones to win",
-   "home": "Miles Jones",
-   "id": "2026-11-29|Miles Jones|Ander Tarrio Ponte|Miles Jones to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-29T13:20Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Miles Jones v Ander Tarrio Ponte",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 1.0,
-   "published_at": "2026-11-29T10:27:29+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 172,
-   "route": {
-    "claim": "Miles Jones to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV29JONTAR",
-    "market": "KXATPCHALLENGERMATCH-26NOV29JONTAR-JON",
-    "outcome": "Miles Jones",
-    "outcome_side": "yes",
-    "price_at_log": 1.0,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV29JONTAR-JON",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "hit"
-  },
   "2026-11-30|Alexander Bernard|Lorenzo Claverie|Alexander Bernard to win \u00b7 Challenger underdog who has won here": {
    "away": "Lorenzo Claverie",
    "bet": {
@@ -1248,9 +1178,9 @@
    "ready_at": "2026-11-21T00:00:00+00:00",
    "route": "moved by hand on 2026-11-20",
    "routing": {
-    "leads": 35,
+    "leads": 33,
     "problem": null,
-    "routed": 35,
+    "routed": 33,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -1262,7 +1192,7 @@
    "sandbox_roi_fee": -0.4116,
    "timing": {
     "late": [],
-    "timed": 28,
+    "timed": 26,
     "under_target": 1
    }
   }
@@ -1281,5 +1211,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-06T13:17:36+00:00"
+ "updated_at": "2026-12-06T13:30:33+00:00"
 }
