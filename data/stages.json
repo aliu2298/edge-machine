@@ -2154,6 +2154,12 @@
    "pair": "team2_form_l10|soccer_team2_intl",
    "reason": "taken off the Production list by hand, record kept",
    "to": "sandbox"
+  },
+  {
+   "at": "2026-12-03T00:00:00+00:00",
+   "pair": "crypto_fav_band_below|crypto_fav",
+   "reason": "taken off the Production list by hand, record kept",
+   "to": "sandbox"
   }
  ],
  "pairs": {
@@ -2203,24 +2209,9 @@
    "stage": "sandbox"
   },
   "crypto_fav_band_below|crypto_fav": {
-   "by_hand": "2026-10-20",
-   "entry": {
-    "base_roi": 0.211,
-    "clv": 0.075,
-    "clv_n": 3,
-    "n": 3,
-    "own_roi": 0.3258,
-    "roi": 0.3258,
-    "roi_fee": 0.3034,
-    "span_days": 2.0,
-    "weeks": 0,
-    "z": 0.9904
-   },
-   "entry_since": null,
-   "promoted_at": "2026-10-21T00:47:16+00:00",
-   "ready_at": "2026-10-21T00:47:16+00:00",
-   "ready_since": "2026-10-21T00:47:16+00:00",
-   "stage": "production"
+   "demoted_at": "2026-12-03T00:00:00+00:00",
+   "since": null,
+   "stage": "sandbox"
   },
   "crypto_fav_band|crypto_fav": {
    "demoted_at": "2026-10-21T00:47:16+00:00",
@@ -2497,5 +2488,5 @@
    "stage": "production"
   }
  },
- "updated": "2026-12-06T06:04:38+00:00"
+ "updated": "2026-12-06T06:13:14+00:00"
 }
