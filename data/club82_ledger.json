@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-06",
- "last_run": "2026-12-06T15:00:33.315157+00:00",
+ "last_run": "2026-12-06T15:30:31.649986+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -8422,6 +8422,162 @@
      "team": "Real Madrid",
      "team_side": "away",
      "ticker": "KXLALIGATEAMTOTAL-26DEC06ATHRMA-RMA2"
+    },
+    {
+     "ask": 0.28,
+     "bid": 0.27,
+     "event": "KXEPLTEAMTOTAL-26DEC06TOTARS",
+     "id": "club82_tt15_blind:KXEPLTEAMTOTAL-26DEC06TOTARS:home",
+     "kind": "tt15",
+     "lead_min": 59.5,
+     "league": "Premier League",
+     "line": 1.5,
+     "logged": "2026-12-06T15:30:31.649986+00:00",
+     "match": "Tottenham Hotspur v Arsenal",
+     "opponent": "Arsenal",
+     "price": 0.28,
+     "qualifying": false,
+     "rates": {
+      "away": "10/18",
+      "home": "6/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T16:30Z",
+     "status": "open",
+     "team": "Tottenham Hotspur",
+     "team_side": "home",
+     "ticker": "KXEPLTEAMTOTAL-26DEC06TOTARS-TOT2"
+    },
+    {
+     "ask": 0.51,
+     "bid": 0.5,
+     "event": "KXEPLTEAMTOTAL-26DEC06TOTARS",
+     "id": "club82_tt15_blind:KXEPLTEAMTOTAL-26DEC06TOTARS:away",
+     "kind": "tt15",
+     "lead_min": 59.5,
+     "league": "Premier League",
+     "line": 1.5,
+     "logged": "2026-12-06T15:30:31.649986+00:00",
+     "match": "Tottenham Hotspur v Arsenal",
+     "opponent": "Tottenham Hotspur",
+     "price": 0.51,
+     "qualifying": false,
+     "rates": {
+      "away": "10/18",
+      "home": "6/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T16:30Z",
+     "status": "open",
+     "team": "Arsenal",
+     "team_side": "away",
+     "ticker": "KXEPLTEAMTOTAL-26DEC06TOTARS-ARS2"
+    },
+    {
+     "ask": 0.46,
+     "bid": 0.44,
+     "event": "KXBUNDESLIGATEAMTOTAL-26DEC06SVEVFB",
+     "id": "club82_tt15_blind:KXBUNDESLIGATEAMTOTAL-26DEC06SVEVFB:home",
+     "kind": "tt15",
+     "lead_min": 59.5,
+     "league": "Bundesliga",
+     "line": 1.5,
+     "logged": "2026-12-06T15:30:31.649986+00:00",
+     "match": "SV Elversberg v VfB Stuttgart",
+     "opponent": "VfB Stuttgart",
+     "price": 0.46,
+     "qualifying": false,
+     "rates": {
+      "away": "7/16",
+      "home": "4/11"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T16:30Z",
+     "status": "open",
+     "team": "SV Elversberg",
+     "team_side": "home",
+     "ticker": "KXBUNDESLIGATEAMTOTAL-26DEC06SVEVFB-SVE2"
+    },
+    {
+     "ask": 0.6,
+     "bid": 0.58,
+     "event": "KXBUNDESLIGATEAMTOTAL-26DEC06SVEVFB",
+     "id": "club82_tt15_blind:KXBUNDESLIGATEAMTOTAL-26DEC06SVEVFB:away",
+     "kind": "tt15",
+     "lead_min": 59.5,
+     "league": "Bundesliga",
+     "line": 1.5,
+     "logged": "2026-12-06T15:30:31.649986+00:00",
+     "match": "SV Elversberg v VfB Stuttgart",
+     "opponent": "SV Elversberg",
+     "price": 0.6,
+     "qualifying": false,
+     "rates": {
+      "away": "7/16",
+      "home": "4/11"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T16:30Z",
+     "status": "open",
+     "team": "VfB Stuttgart",
+     "team_side": "away",
+     "ticker": "KXBUNDESLIGATEAMTOTAL-26DEC06SVEVFB-VFB2"
+    },
+    {
+     "ask": 0.55,
+     "bid": 0.54,
+     "event": "KXLIGUE1TEAMTOTAL-26DEC06RENSTB",
+     "id": "club82_tt15_blind:KXLIGUE1TEAMTOTAL-26DEC06RENSTB:home",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Ligue 1",
+     "line": 1.5,
+     "logged": "2026-12-06T15:30:31.649986+00:00",
+     "match": "Stade Rennais v Brest",
+     "opponent": "Brest",
+     "price": 0.55,
+     "qualifying": false,
+     "rates": {
+      "away": "6/12",
+      "home": "8/12"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T16:15Z",
+     "status": "open",
+     "team": "Stade Rennais",
+     "team_side": "home",
+     "ticker": "KXLIGUE1TEAMTOTAL-26DEC06RENSTB-REN2"
+    },
+    {
+     "ask": 0.38,
+     "bid": 0.37,
+     "event": "KXLIGUE1TEAMTOTAL-26DEC06RENSTB",
+     "id": "club82_tt15_blind:KXLIGUE1TEAMTOTAL-26DEC06RENSTB:away",
+     "kind": "tt15",
+     "lead_min": 44.5,
+     "league": "Ligue 1",
+     "line": 1.5,
+     "logged": "2026-12-06T15:30:31.649986+00:00",
+     "match": "Stade Rennais v Brest",
+     "opponent": "Stade Rennais",
+     "price": 0.38,
+     "qualifying": false,
+     "rates": {
+      "away": "6/12",
+      "home": "8/12"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-06T16:15Z",
+     "status": "open",
+     "team": "Brest",
+     "team_side": "away",
+     "ticker": "KXLIGUE1TEAMTOTAL-26DEC06RENSTB-STB2"
     }
    ]
   },
@@ -12902,11 +13058,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-03T19:15:37.443307+00:00",
-   "due": 1,
-   "new": 6
-  },
-  {
    "at": "2026-12-03T20:00:42.267287+00:00",
    "due": 0,
    "new": 0
@@ -13155,10 +13306,14 @@
    "at": "2026-12-06T15:00:33.315157+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-06T15:30:31.649986+00:00",
+   "due": 3,
+   "new": 6
   }
  ],
  "schedule": [
-  "2026-12-06T15:15Z",
   "2026-12-06T16:15Z",
   "2026-12-06T16:30Z",
   "2026-12-06T17:00Z",
