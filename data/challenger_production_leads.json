@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-12-07T11:02:58+00:00",
+ "board_built_at": "2026-12-07T11:33:00+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -255,41 +255,6 @@
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30HENTSI-HEN",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "hit"
-  },
-  "2026-11-30|Rares Teodor Pieleanu|Joshua Charlton|Rares Teodor Pieleanu to win \u00b7 Challenger underdog who has won here": {
-   "away": "Joshua Charlton",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-30",
-   "edge_at_log": null,
-   "first_seen": "2026-11-30",
-   "headline": "Rares Teodor Pieleanu to win",
-   "home": "Rares Teodor Pieleanu",
-   "id": "2026-11-30|Rares Teodor Pieleanu|Joshua Charlton|Rares Teodor Pieleanu to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-30T11:30Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Rares Teodor Pieleanu v Joshua Charlton",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.55,
-   "published_at": "2026-11-30T09:57:06+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 92,
-   "route": {
-    "claim": "Rares Teodor Pieleanu to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV30PIECHA",
-    "market": "KXATPCHALLENGERMATCH-26NOV30PIECHA-PIE",
-    "outcome": "Rares Teodor Pieleanu",
-    "outcome_side": "yes",
-    "price_at_log": 0.55,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30PIECHA-PIE",
    "source": "challenger_won_here",
    "sport": "tennis",
    "status": "hit"
@@ -1178,9 +1143,9 @@
    "ready_at": "2026-11-21T00:00:00+00:00",
    "route": "moved by hand on 2026-11-20",
    "routing": {
-    "leads": 33,
+    "leads": 32,
     "problem": null,
-    "routed": 33,
+    "routed": 32,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -1192,7 +1157,7 @@
    "sandbox_roi_fee": -0.4116,
    "timing": {
     "late": [],
-    "timed": 26,
+    "timed": 25,
     "under_target": 1
    }
   }
@@ -1211,5 +1176,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-07T11:02:58+00:00"
+ "updated_at": "2026-12-07T11:33:00+00:00"
 }
