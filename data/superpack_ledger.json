@@ -1863,6 +1863,10 @@
    "at": "2026-12-06T19:22:25.143587+00:00",
    "pool": "entered"
   },
+  "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXSOLD-26DEC0717-T60.9999\", \"b\"]]": {
+   "at": "2026-12-07T18:48:49.541553+00:00",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXSOLD-26NOV0517-T89.9999\", \"b\"]]": {
    "at": "2026-11-05T18:35:00.864249+00:00",
    "pool": "entered"
@@ -10866,7 +10870,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-07T18:39:00.845410+00:00",
+ "last_run": "2026-12-07T18:48:49.541553+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -31728,6 +31732,29 @@
    ],
    "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-26DEC0717-T1479.99\", \"b\"]]",
    "price": 0.7,
+   "profit": null,
+   "scope": "crypto_fav",
+   "settled": null,
+   "side": "b",
+   "snapshot": null,
+   "sport": "Crypto",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXSOLD-26DEC0717-T60.9999",
+   "entered_at": "2026-12-07T18:48:49.541553+00:00",
+   "entities": [
+    "Solana"
+   ],
+   "id": "superpack:[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXSOLD-26DEC0717-T60.9999\", \"b\"]]",
+   "lane": "crypto_fav_band_below",
+   "logged": "2026-12-07T18:48:25+00:00",
+   "matched": [
+    "Solana"
+   ],
+   "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXSOLD-26DEC0717-T60.9999\", \"b\"]]",
+   "price": 0.78,
    "profit": null,
    "scope": "crypto_fav",
    "settled": null,
