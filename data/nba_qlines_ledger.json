@@ -8,9 +8,9 @@
  },
  "error": null,
  "games_through": "2026-12-06",
- "last_live_read": "2026-12-07T01:30:38.907035+00:00",
- "last_run": "2026-12-07T23:03:01.421307+00:00",
- "last_settle": "2026-12-07T23:03:01.421307+00:00",
+ "last_live_read": "2026-12-07T23:30:32.456998+00:00",
+ "last_run": "2026-12-07T23:30:32.456998+00:00",
+ "last_settle": "2026-12-07T23:30:32.456998+00:00",
  "looks": {
   "401909314": {
    "at": "2026-11-24T23:30:33.063986+00:00",
@@ -2186,6 +2186,36 @@
    "skipped": {
     "4Q over: wide": 1
    }
+  },
+  "401937103": {
+   "at": "2026-12-07T23:30:32.456998+00:00",
+   "entered": {
+    "1H over": 1,
+    "1H over blind": 1,
+    "1H under blind": 1,
+    "1H under cheap": 1,
+    "1Q over": 1,
+    "1Q over blind": 1,
+    "1Q under blind": 1,
+    "1Q under cheap": 1,
+    "2H over": 1,
+    "2H over blind": 1,
+    "2H under blind": 1,
+    "2Q over": 1,
+    "2Q over blind": 1,
+    "2Q under blind": 1,
+    "2Q under cheap": 1,
+    "3Q over blind": 1,
+    "3Q under blind": 1,
+    "4Q over": 1,
+    "4Q over blind": 1,
+    "4Q under blind": 1
+   },
+   "game": "MIA @ IND",
+   "lead_min": 29.5,
+   "night": "2026-12-07",
+   "priced": 12,
+   "skipped": {}
   }
  },
  "registered": "2026-11-23",
@@ -3891,6 +3921,34 @@
      "ticker": "KXNBA2HTOTAL-26DEC06ORLCLE-102",
      "v1_line": 100.5,
      "value": 0.1944
+    },
+    {
+     "ask": 0.89,
+     "bid": 0.84,
+     "direction": "over",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "games": 22,
+     "id": "nba_qlines_v2_2H_over_cushion:KXNBA2HTOTAL-26DEC07MIAIND-101",
+     "kind": "cushion",
+     "lead_min": 29.5,
+     "line": 100.5,
+     "night": "2026-12-07",
+     "no_ask": 0.16,
+     "offset": 0.0,
+     "price": 0.89,
+     "rate": 0.9091,
+     "rule": "nba_qlines_v2_2H_over_cushion",
+     "rung": 100.5,
+     "section": "2H",
+     "side": "yes",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "team": "IND",
+     "ticker": "KXNBA2HTOTAL-26DEC07MIAIND-101",
+     "v1_line": 100.5,
+     "value": 0.0122
     }
    ]
   },
@@ -5683,6 +5741,34 @@
      "ticker": "KXNBA4QTOTAL-26DEC06PHXHOU-49",
      "v1_line": 48.5,
      "value": 0.2431
+    },
+    {
+     "ask": 0.8,
+     "bid": 0.78,
+     "direction": "over",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "games": 21,
+     "id": "nba_qlines_v2_4Q_over_cushion:KXNBA4QTOTAL-26DEC07MIAIND-49",
+     "kind": "cushion",
+     "lead_min": 29.5,
+     "line": 48.5,
+     "night": "2026-12-07",
+     "no_ask": 0.22,
+     "offset": 0.0,
+     "price": 0.8,
+     "rate": 0.9048,
+     "rule": "nba_qlines_v2_4Q_over_cushion",
+     "rung": 48.5,
+     "section": "4Q",
+     "side": "yes",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "team": "MIA",
+     "ticker": "KXNBA4QTOTAL-26DEC07MIAIND-49",
+     "v1_line": 48.5,
+     "value": 0.0936
     }
    ]
   },
@@ -5994,6 +6080,34 @@
      "ticker": "KXNBA4QTOTAL-26DEC06PHXHOU-47",
      "v1_line": 48.5,
      "value": 0.2465
+    },
+    {
+     "ask": 0.8,
+     "bid": 0.78,
+     "direction": "over",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "games": 21,
+     "id": "nba_qlines_v2_4Q_over_value:KXNBA4QTOTAL-26DEC07MIAIND-49",
+     "kind": "value",
+     "lead_min": 29.5,
+     "line": 48.5,
+     "night": "2026-12-07",
+     "no_ask": 0.22,
+     "offset": 0.0,
+     "price": 0.8,
+     "rate": 0.9048,
+     "rule": "nba_qlines_v2_4Q_over_value",
+     "rung": 48.5,
+     "section": "4Q",
+     "side": "yes",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "team": "MIA",
+     "ticker": "KXNBA4QTOTAL-26DEC07MIAIND-49",
+     "v1_line": 48.5,
+     "value": 0.0936
     }
    ]
   },
@@ -10315,6 +10429,32 @@
       "SAC": "19/21"
      },
      "ticker": "KXNBA1HTOTAL-26DEC06SACDEN-106"
+    },
+    {
+     "ask": 0.92,
+     "bid": 0.9,
+     "direction": "over",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_1H_over_blind:KXNBA1HTOTAL-26DEC07MIAIND-105",
+     "lead_min": 29.5,
+     "line": 104.5,
+     "night": "2026-12-07",
+     "no_ask": 0.1,
+     "offset": 0,
+     "price": 0.92,
+     "rule": "qlines_1H_over_blind",
+     "rung": 104.5,
+     "section": "1H",
+     "side": "yes",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "20/22",
+      "MIA": "20/21"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC07MIAIND-105"
     }
    ]
   },
@@ -13213,11 +13353,65 @@
       "SAC": "12/21"
      },
      "ticker": "KXNBA1HTOTAL-26DEC06SACDEN-120"
+    },
+    {
+     "ask": 0.54,
+     "bid": 0.53,
+     "direction": "under",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC07MIAIND-119",
+     "lead_min": 29.5,
+     "line": 119.5,
+     "night": "2026-12-07",
+     "no_ask": 0.47,
+     "offset": 1,
+     "price": 0.47,
+     "rule": "qlines_1H_under_blind",
+     "rung": 118.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "14/22",
+      "MIA": "12/21"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC07MIAIND-119"
     }
    ]
   },
   "qlines_1H_under_cheap": {
-   "picks": []
+   "picks": [
+    {
+     "ask": 0.54,
+     "bid": 0.53,
+     "direction": "under",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_1H_under_cheap:KXNBA1HTOTAL-26DEC07MIAIND-119",
+     "lead_min": 29.5,
+     "line": 119.5,
+     "matches": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC07MIAIND-119",
+     "night": "2026-12-07",
+     "no_ask": 0.47,
+     "offset": 1,
+     "price": 0.47,
+     "rule": "qlines_1H_under_cheap",
+     "rung": 118.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "14/22",
+      "MIA": "12/21"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC07MIAIND-119"
+    }
+   ]
   },
   "qlines_1Q_over": {
    "picks": [
@@ -16042,6 +16236,32 @@
       "SAC": "17/21"
      },
      "ticker": "KXNBA1QTOTAL-26DEC06SACDEN-53"
+    },
+    {
+     "ask": 0.87,
+     "bid": 0.85,
+     "direction": "over",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC07MIAIND-52",
+     "lead_min": 29.5,
+     "line": 51.5,
+     "night": "2026-12-07",
+     "no_ask": 0.15,
+     "offset": 0,
+     "price": 0.87,
+     "rule": "qlines_1Q_over_blind",
+     "rung": 51.5,
+     "section": "1Q",
+     "side": "yes",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "16/22",
+      "MIA": "19/21"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC07MIAIND-52"
     }
    ]
   },
@@ -18942,6 +19162,32 @@
       "SAC": "13/21"
      },
      "ticker": "KXNBA1QTOTAL-26DEC06SACDEN-59"
+    },
+    {
+     "ask": 0.55,
+     "bid": 0.54,
+     "direction": "under",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_1Q_under_blind:KXNBA1QTOTAL-26DEC07MIAIND-60",
+     "lead_min": 29.5,
+     "line": 59.5,
+     "night": "2026-12-07",
+     "no_ask": 0.46,
+     "offset": 0,
+     "price": 0.46,
+     "rule": "qlines_1Q_under_blind",
+     "rung": 59.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "14/22",
+      "MIA": "11/21"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC07MIAIND-60"
     }
    ]
   },
@@ -19138,6 +19384,33 @@
       "SAC": "13/21"
      },
      "ticker": "KXNBA1QTOTAL-26DEC06SACDEN-59"
+    },
+    {
+     "ask": 0.55,
+     "bid": 0.54,
+     "direction": "under",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_1Q_under_cheap:KXNBA1QTOTAL-26DEC07MIAIND-60",
+     "lead_min": 29.5,
+     "line": 59.5,
+     "matches": "qlines_1Q_under_blind:KXNBA1QTOTAL-26DEC07MIAIND-60",
+     "night": "2026-12-07",
+     "no_ask": 0.46,
+     "offset": 0,
+     "price": 0.46,
+     "rule": "qlines_1Q_under_cheap",
+     "rung": 59.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "14/22",
+      "MIA": "11/21"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC07MIAIND-60"
     }
    ]
   },
@@ -19441,6 +19714,36 @@
       "ORL": "15/20"
      },
      "ticker": "KXNBA2HTOTAL-26DEC06ORLCLE-102"
+    },
+    {
+     "ask": 0.89,
+     "bid": 0.84,
+     "direction": "over",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_2H_over:KXNBA2HTOTAL-26DEC07MIAIND-101",
+     "lead_min": 29.5,
+     "line": 100.5,
+     "matches": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC07MIAIND-101",
+     "night": "2026-12-07",
+     "no_ask": 0.16,
+     "offset": 0,
+     "price": 0.89,
+     "qualifying": [
+      "IND"
+     ],
+     "rule": "qlines_2H_over",
+     "rung": 100.5,
+     "section": "2H",
+     "side": "yes",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "20/22",
+      "MIA": "18/21"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC07MIAIND-101"
     }
    ]
   },
@@ -20304,6 +20607,32 @@
       "SAC": "16/21"
      },
      "ticker": "KXNBA2HTOTAL-26DEC06SACDEN-102"
+    },
+    {
+     "ask": 0.89,
+     "bid": 0.84,
+     "direction": "over",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC07MIAIND-101",
+     "lead_min": 29.5,
+     "line": 100.5,
+     "night": "2026-12-07",
+     "no_ask": 0.16,
+     "offset": 0,
+     "price": 0.89,
+     "rule": "qlines_2H_over_blind",
+     "rung": 100.5,
+     "section": "2H",
+     "side": "yes",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "20/22",
+      "MIA": "18/21"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC07MIAIND-101"
     }
    ]
   },
@@ -21583,6 +21912,32 @@
       "SAC": "15/21"
      },
      "ticker": "KXNBA2HTOTAL-26DEC06SACDEN-116"
+    },
+    {
+     "ask": 0.49,
+     "bid": 0.45,
+     "direction": "under",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_2H_under_blind:KXNBA2HTOTAL-26DEC07MIAIND-115",
+     "lead_min": 29.5,
+     "line": 115.5,
+     "night": "2026-12-07",
+     "no_ask": 0.55,
+     "offset": 1,
+     "price": 0.55,
+     "rule": "qlines_2H_under_blind",
+     "rung": 114.5,
+     "section": "2H",
+     "side": "no",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "14/22",
+      "MIA": "11/21"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC07MIAIND-115"
     }
    ]
   },
@@ -24200,6 +24555,32 @@
       "SAC": "17/21"
      },
      "ticker": "KXNBA2QTOTAL-26DEC06SACDEN-52"
+    },
+    {
+     "ask": 0.86,
+     "bid": 0.83,
+     "direction": "over",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_2Q_over_blind:KXNBA2QTOTAL-26DEC07MIAIND-51",
+     "lead_min": 29.5,
+     "line": 50.5,
+     "night": "2026-12-07",
+     "no_ask": 0.17,
+     "offset": 0,
+     "price": 0.86,
+     "rule": "qlines_2Q_over_blind",
+     "rung": 50.5,
+     "section": "2Q",
+     "side": "yes",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "17/22",
+      "MIA": "20/21"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC07MIAIND-51"
     }
    ]
   },
@@ -27072,6 +27453,32 @@
       "SAC": "14/21"
      },
      "ticker": "KXNBA2QTOTAL-26DEC06SACDEN-64"
+    },
+    {
+     "ask": 0.35,
+     "bid": 0.33,
+     "direction": "under",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_2Q_under_blind:KXNBA2QTOTAL-26DEC07MIAIND-63",
+     "lead_min": 29.5,
+     "line": 63.5,
+     "night": "2026-12-07",
+     "no_ask": 0.67,
+     "offset": 1,
+     "price": 0.67,
+     "rule": "qlines_2Q_under_blind",
+     "rung": 62.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "17/22",
+      "MIA": "16/21"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC07MIAIND-63"
     }
    ]
   },
@@ -27204,6 +27611,33 @@
       "OKC": "20/22"
      },
      "ticker": "KXNBA2QTOTAL-26DEC06LALOKC-64"
+    },
+    {
+     "ask": 0.35,
+     "bid": 0.33,
+     "direction": "under",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_2Q_under_cheap:KXNBA2QTOTAL-26DEC07MIAIND-63",
+     "lead_min": 29.5,
+     "line": 63.5,
+     "matches": "qlines_2Q_under_blind:KXNBA2QTOTAL-26DEC07MIAIND-63",
+     "night": "2026-12-07",
+     "no_ask": 0.67,
+     "offset": 1,
+     "price": 0.67,
+     "rule": "qlines_2Q_under_cheap",
+     "rung": 62.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "17/22",
+      "MIA": "16/21"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC07MIAIND-63"
     }
    ]
   },
@@ -29578,6 +30012,32 @@
       "SAC": "11/21"
      },
      "ticker": "KXNBA3QTOTAL-26DEC06SACDEN-54"
+    },
+    {
+     "ask": 0.64,
+     "bid": 0.62,
+     "direction": "over",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC07MIAIND-55",
+     "lead_min": 29.5,
+     "line": 53.5,
+     "night": "2026-12-07",
+     "no_ask": 0.38,
+     "offset": 1,
+     "price": 0.64,
+     "rule": "qlines_3Q_over_blind",
+     "rung": 54.5,
+     "section": "3Q",
+     "side": "yes",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "17/22",
+      "MIA": "13/21"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC07MIAIND-55"
     }
    ]
   },
@@ -32035,6 +32495,32 @@
       "SAC": "17/21"
      },
      "ticker": "KXNBA3QTOTAL-26DEC06SACDEN-64"
+    },
+    {
+     "ask": 0.22,
+     "bid": 0.18,
+     "direction": "under",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_3Q_under_blind:KXNBA3QTOTAL-26DEC07MIAIND-65",
+     "lead_min": 29.5,
+     "line": 64.5,
+     "night": "2026-12-07",
+     "no_ask": 0.82,
+     "offset": 0,
+     "price": 0.82,
+     "rule": "qlines_3Q_under_blind",
+     "rung": 64.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "17/22",
+      "MIA": "17/21"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC07MIAIND-65"
     }
    ]
   },
@@ -34388,6 +34874,32 @@
       "OKC": "17/22"
      },
      "ticker": "KXNBA4QTOTAL-26DEC06LALOKC-50"
+    },
+    {
+     "ask": 0.8,
+     "bid": 0.78,
+     "direction": "over",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC07MIAIND-49",
+     "lead_min": 29.5,
+     "line": 48.5,
+     "night": "2026-12-07",
+     "no_ask": 0.22,
+     "offset": 0,
+     "price": 0.8,
+     "rule": "qlines_4Q_over_blind",
+     "rung": 48.5,
+     "section": "4Q",
+     "side": "yes",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "16/22",
+      "MIA": "19/21"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC07MIAIND-49"
     }
    ]
   },
@@ -37291,6 +37803,32 @@
       "SAC": "19/21"
      },
      "ticker": "KXNBA4QTOTAL-26DEC06SACDEN-63"
+    },
+    {
+     "ask": 0.22,
+     "bid": 0.21,
+     "direction": "under",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_4Q_under_blind:KXNBA4QTOTAL-26DEC07MIAIND-63",
+     "lead_min": 29.5,
+     "line": 62.5,
+     "night": "2026-12-07",
+     "no_ask": 0.79,
+     "offset": 0,
+     "price": 0.79,
+     "rule": "qlines_4Q_under_blind",
+     "rung": 62.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "17/22",
+      "MIA": "14/21"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC07MIAIND-63"
     }
    ]
   },
@@ -37397,6 +37935,35 @@
      "ticker": "KXNBA1HTOTAL-26DEC06SACDEN-106",
      "v1_line": 104.5,
      "value": 0.132
+    },
+    {
+     "ask": 0.92,
+     "bid": 0.9,
+     "direction": "over",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "faded_from": "nba_qlines_v2_1H_over_cushion",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "games": 22,
+     "id": "qlines_fade_nba_qlines_v2_1H_over_cushion:KXNBA1HTOTAL-26DEC07MIAIND-105",
+     "kind": "cushion",
+     "lead_min": 29.5,
+     "line": 104.5,
+     "night": "2026-12-07",
+     "no_ask": 0.1,
+     "offset": 0.0,
+     "price": 0.1,
+     "rate": 0.9091,
+     "rule": "qlines_fade_nba_qlines_v2_1H_over_cushion",
+     "rung": 104.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "team": "IND",
+     "ticker": "KXNBA1HTOTAL-26DEC07MIAIND-105",
+     "v1_line": 104.5,
+     "value": -0.0161
     }
    ]
   },
@@ -37609,6 +38176,35 @@
      "ticker": "KXNBA1QTOTAL-26DEC04PHIATL-52",
      "v1_line": 51.5,
      "value": 0.0936
+    },
+    {
+     "ask": 0.87,
+     "bid": 0.85,
+     "direction": "over",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "faded_from": "nba_qlines_v2_1Q_over_cushion",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "games": 21,
+     "id": "qlines_fade_nba_qlines_v2_1Q_over_cushion:KXNBA1QTOTAL-26DEC07MIAIND-52",
+     "kind": "cushion",
+     "lead_min": 29.5,
+     "line": 51.5,
+     "night": "2026-12-07",
+     "no_ask": 0.15,
+     "offset": 0.0,
+     "price": 0.15,
+     "rate": 0.9048,
+     "rule": "qlines_fade_nba_qlines_v2_1Q_over_cushion",
+     "rung": 51.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "team": "MIA",
+     "ticker": "KXNBA1QTOTAL-26DEC07MIAIND-52",
+     "v1_line": 51.5,
+     "value": 0.0268
     }
    ]
   },
@@ -37651,10 +38247,70 @@
    ]
   },
   "qlines_fade_nba_qlines_v2_2Q_over_cushion": {
-   "picks": []
+   "picks": [
+    {
+     "ask": 0.86,
+     "bid": 0.83,
+     "direction": "over",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "faded_from": "nba_qlines_v2_2Q_over_cushion",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "games": 21,
+     "id": "qlines_fade_nba_qlines_v2_2Q_over_cushion:KXNBA2QTOTAL-26DEC07MIAIND-51",
+     "kind": "cushion",
+     "lead_min": 29.5,
+     "line": 50.5,
+     "night": "2026-12-07",
+     "no_ask": 0.17,
+     "offset": 0.0,
+     "price": 0.17,
+     "rate": 0.9524,
+     "rule": "qlines_fade_nba_qlines_v2_2Q_over_cushion",
+     "rung": 50.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "team": "MIA",
+     "ticker": "KXNBA2QTOTAL-26DEC07MIAIND-51",
+     "v1_line": 50.5,
+     "value": 0.0839
+    }
+   ]
   },
   "qlines_fade_nba_qlines_v2_2Q_over_value": {
-   "picks": []
+   "picks": [
+    {
+     "ask": 0.86,
+     "bid": 0.83,
+     "direction": "over",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "faded_from": "nba_qlines_v2_2Q_over_value",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "games": 21,
+     "id": "qlines_fade_nba_qlines_v2_2Q_over_value:KXNBA2QTOTAL-26DEC07MIAIND-51",
+     "kind": "value",
+     "lead_min": 29.5,
+     "line": 50.5,
+     "night": "2026-12-07",
+     "no_ask": 0.17,
+     "offset": 0.0,
+     "price": 0.17,
+     "rate": 0.9524,
+     "rule": "qlines_fade_nba_qlines_v2_2Q_over_value",
+     "rung": 50.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "team": "MIA",
+     "ticker": "KXNBA2QTOTAL-26DEC07MIAIND-51",
+     "v1_line": 50.5,
+     "value": 0.0839
+    }
+   ]
   },
   "qlines_fade_nba_qlines_v2_3Q_over_cushion": {
    "picks": []
@@ -37844,6 +38500,38 @@
       "SAC": "19/21"
      },
      "ticker": "KXNBA1HTOTAL-26DEC06SACDEN-106"
+    },
+    {
+     "ask": 0.92,
+     "bid": 0.9,
+     "direction": "over",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "faded_from": "qlines_1H_over",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_fade_qlines_1H_over:KXNBA1HTOTAL-26DEC07MIAIND-105",
+     "lead_min": 29.5,
+     "line": 104.5,
+     "matches": "qlines_1H_over_blind:KXNBA1HTOTAL-26DEC07MIAIND-105",
+     "night": "2026-12-07",
+     "no_ask": 0.1,
+     "offset": 0,
+     "price": 0.1,
+     "qualifying": [
+      "IND",
+      "MIA"
+     ],
+     "rule": "qlines_fade_qlines_1H_over",
+     "rung": 104.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "20/22",
+      "MIA": "20/21"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC07MIAIND-105"
     }
    ]
   },
@@ -38296,6 +38984,33 @@
       "SAC": "19/21"
      },
      "ticker": "KXNBA1HTOTAL-26DEC06SACDEN-106"
+    },
+    {
+     "ask": 0.92,
+     "bid": 0.9,
+     "direction": "over",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "faded_from": "qlines_1H_over_blind",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_fade_qlines_1H_over_blind:KXNBA1HTOTAL-26DEC07MIAIND-105",
+     "lead_min": 29.5,
+     "line": 104.5,
+     "night": "2026-12-07",
+     "no_ask": 0.1,
+     "offset": 0,
+     "price": 0.1,
+     "rule": "qlines_fade_qlines_1H_over_blind",
+     "rung": 104.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "20/22",
+      "MIA": "20/21"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC07MIAIND-105"
     }
    ]
   },
@@ -38372,6 +39087,37 @@
       "PHI": "19/23"
      },
      "ticker": "KXNBA1QTOTAL-26DEC04PHIATL-52"
+    },
+    {
+     "ask": 0.87,
+     "bid": 0.85,
+     "direction": "over",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "faded_from": "qlines_1Q_over",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_fade_qlines_1Q_over:KXNBA1QTOTAL-26DEC07MIAIND-52",
+     "lead_min": 29.5,
+     "line": 51.5,
+     "matches": "qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC07MIAIND-52",
+     "night": "2026-12-07",
+     "no_ask": 0.15,
+     "offset": 0,
+     "price": 0.15,
+     "qualifying": [
+      "MIA"
+     ],
+     "rule": "qlines_fade_qlines_1Q_over",
+     "rung": 51.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "16/22",
+      "MIA": "19/21"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC07MIAIND-52"
     }
    ]
   },
@@ -38824,11 +39570,70 @@
       "SAC": "17/21"
      },
      "ticker": "KXNBA1QTOTAL-26DEC06SACDEN-53"
+    },
+    {
+     "ask": 0.87,
+     "bid": 0.85,
+     "direction": "over",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "faded_from": "qlines_1Q_over_blind",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_fade_qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC07MIAIND-52",
+     "lead_min": 29.5,
+     "line": 51.5,
+     "night": "2026-12-07",
+     "no_ask": 0.15,
+     "offset": 0,
+     "price": 0.15,
+     "rule": "qlines_fade_qlines_1Q_over_blind",
+     "rung": 51.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "16/22",
+      "MIA": "19/21"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC07MIAIND-52"
     }
    ]
   },
   "qlines_fade_qlines_2Q_over": {
-   "picks": []
+   "picks": [
+    {
+     "ask": 0.86,
+     "bid": 0.83,
+     "direction": "over",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "faded_from": "qlines_2Q_over",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_fade_qlines_2Q_over:KXNBA2QTOTAL-26DEC07MIAIND-51",
+     "lead_min": 29.5,
+     "line": 50.5,
+     "matches": "qlines_2Q_over_blind:KXNBA2QTOTAL-26DEC07MIAIND-51",
+     "night": "2026-12-07",
+     "no_ask": 0.17,
+     "offset": 0,
+     "price": 0.17,
+     "qualifying": [
+      "MIA"
+     ],
+     "rule": "qlines_fade_qlines_2Q_over",
+     "rung": 50.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "17/22",
+      "MIA": "20/21"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC07MIAIND-51"
+    }
+   ]
   },
   "qlines_fade_qlines_2Q_over_blind": {
    "picks": [
@@ -39247,6 +40052,33 @@
       "SAC": "17/21"
      },
      "ticker": "KXNBA2QTOTAL-26DEC06SACDEN-52"
+    },
+    {
+     "ask": 0.86,
+     "bid": 0.83,
+     "direction": "over",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "faded_from": "qlines_2Q_over_blind",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_fade_qlines_2Q_over_blind:KXNBA2QTOTAL-26DEC07MIAIND-51",
+     "lead_min": 29.5,
+     "line": 50.5,
+     "night": "2026-12-07",
+     "no_ask": 0.17,
+     "offset": 0,
+     "price": 0.17,
+     "rule": "qlines_fade_qlines_2Q_over_blind",
+     "rung": 50.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "17/22",
+      "MIA": "20/21"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC07MIAIND-51"
     }
    ]
   },
@@ -39638,6 +40470,33 @@
       "SAC": "11/21"
      },
      "ticker": "KXNBA3QTOTAL-26DEC06SACDEN-54"
+    },
+    {
+     "ask": 0.64,
+     "bid": 0.62,
+     "direction": "over",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "faded_from": "qlines_3Q_over_blind",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_fade_qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC07MIAIND-55",
+     "lead_min": 29.5,
+     "line": 53.5,
+     "night": "2026-12-07",
+     "no_ask": 0.38,
+     "offset": 1,
+     "price": 0.38,
+     "rule": "qlines_fade_qlines_3Q_over_blind",
+     "rung": 54.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "17/22",
+      "MIA": "13/21"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC07MIAIND-55"
     }
    ]
   },
@@ -39678,6 +40537,37 @@
       "PHX": "15/21"
      },
      "ticker": "KXNBA4QTOTAL-26DEC06PHXHOU-49"
+    },
+    {
+     "ask": 0.8,
+     "bid": 0.78,
+     "direction": "over",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "faded_from": "qlines_4Q_over",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_fade_qlines_4Q_over:KXNBA4QTOTAL-26DEC07MIAIND-49",
+     "lead_min": 29.5,
+     "line": 48.5,
+     "matches": "qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC07MIAIND-49",
+     "night": "2026-12-07",
+     "no_ask": 0.22,
+     "offset": 0,
+     "price": 0.22,
+     "qualifying": [
+      "MIA"
+     ],
+     "rule": "qlines_fade_qlines_4Q_over",
+     "rung": 48.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "16/22",
+      "MIA": "19/21"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC07MIAIND-49"
     }
    ]
   },
@@ -40002,6 +40892,33 @@
       "OKC": "17/22"
      },
      "ticker": "KXNBA4QTOTAL-26DEC06LALOKC-50"
+    },
+    {
+     "ask": 0.8,
+     "bid": 0.78,
+     "direction": "over",
+     "entered": "2026-12-07T23:30:32.456998+00:00",
+     "faded_from": "qlines_4Q_over_blind",
+     "game": "MIA @ IND",
+     "game_id": "401937103",
+     "id": "qlines_fade_qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC07MIAIND-49",
+     "lead_min": 29.5,
+     "line": 48.5,
+     "night": "2026-12-07",
+     "no_ask": 0.22,
+     "offset": 0,
+     "price": 0.22,
+     "rule": "qlines_fade_qlines_4Q_over_blind",
+     "rung": 48.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2026-12-08T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "16/22",
+      "MIA": "19/21"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC07MIAIND-49"
     }
    ]
   },
@@ -40192,12 +41109,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-04T03:00:31.758866+00:00",
-   "due": 0,
-   "games": 0,
-   "new": 0
-  },
   {
    "at": "2026-12-04T04:00:35.447916+00:00",
    "due": 0,
@@ -40497,6 +41408,12 @@
    "due": 0,
    "games": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-07T23:30:32.456998+00:00",
+   "due": 1,
+   "games": 0,
+   "new": 32
   }
  ],
  "schedule": [
