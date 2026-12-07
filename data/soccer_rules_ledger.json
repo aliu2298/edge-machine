@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-07T18:17:02.146445+00:00",
+ "last_run": "2026-12-07T18:32:10.044586+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -7548,6 +7548,29 @@
      "ticker": "KXLALIGATOTAL-26DEC06ATMRBB-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Atl\u00e9tico Madrid v Real Betis \u00b7 Over 2.5 YES 0.60"
+    },
+    {
+     "ask": 0.56,
+     "bid": 0.55,
+     "event": "KXLALIGATOTAL-26DEC07SEVMCF",
+     "group": "B",
+     "id": "X-LaLiga-2.5-yes:KXLALIGATOTAL-26DEC07SEVMCF",
+     "labels": {
+      "away": "O-D+",
+      "home": "O+D+"
+     },
+     "league": "La Liga",
+     "line": 2.5,
+     "logged": "2026-12-07T18:32:10.044586+00:00",
+     "match": "Sevilla v M\u00e1laga",
+     "price": 0.56,
+     "rule": "X-LaLiga-2.5-yes",
+     "side": "yes",
+     "start": "2026-12-07T20:00Z",
+     "status": "open",
+     "ticker": "KXLALIGATOTAL-26DEC07SEVMCF-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Sevilla v M\u00e1laga \u00b7 Over 2.5 YES 0.56"
     }
    ]
   },
@@ -7760,6 +7783,29 @@
      "ticker": "KXLALIGATOTAL-26DEC06ATMRBB-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Atl\u00e9tico Madrid v Real Betis \u00b7 Under 3.5 NO 0.64"
+    },
+    {
+     "ask": 0.33,
+     "bid": 0.32,
+     "event": "KXLALIGATOTAL-26DEC07SEVMCF",
+     "group": "B",
+     "id": "X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC07SEVMCF",
+     "labels": {
+      "away": "O-D+",
+      "home": "O+D+"
+     },
+     "league": "La Liga",
+     "line": 3.5,
+     "logged": "2026-12-07T18:32:10.044586+00:00",
+     "match": "Sevilla v M\u00e1laga",
+     "price": 0.68,
+     "rule": "X-LaLiga-3.5-no",
+     "side": "no",
+     "start": "2026-12-07T20:00Z",
+     "status": "open",
+     "ticker": "KXLALIGATOTAL-26DEC07SEVMCF-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Sevilla v M\u00e1laga \u00b7 Under 3.5 NO 0.68"
     }
    ]
   },
@@ -7972,6 +8018,29 @@
      "ticker": "KXLALIGATOTAL-26DEC06ATMRBB-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Atl\u00e9tico Madrid v Real Betis \u00b7 Over 3.5 YES 0.37"
+    },
+    {
+     "ask": 0.33,
+     "bid": 0.32,
+     "event": "KXLALIGATOTAL-26DEC07SEVMCF",
+     "group": "B",
+     "id": "X-LaLiga-3.5-yes:KXLALIGATOTAL-26DEC07SEVMCF",
+     "labels": {
+      "away": "O-D+",
+      "home": "O+D+"
+     },
+     "league": "La Liga",
+     "line": 3.5,
+     "logged": "2026-12-07T18:32:10.044586+00:00",
+     "match": "Sevilla v M\u00e1laga",
+     "price": 0.33,
+     "rule": "X-LaLiga-3.5-yes",
+     "side": "yes",
+     "start": "2026-12-07T20:00Z",
+     "status": "open",
+     "ticker": "KXLALIGATOTAL-26DEC07SEVMCF-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Sevilla v M\u00e1laga \u00b7 Over 3.5 YES 0.33"
     }
    ]
   },
@@ -8616,6 +8685,29 @@
      "ticker": "KXSCOTTISHPREMTOTAL-26DEC05MIRHOM-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "St Mirren v Heart of Midlothian \u00b7 Under 3.5 NO 0.63"
+    },
+    {
+     "ask": 0.36,
+     "bid": 0.35,
+     "event": "KXSCOTTISHPREMTOTAL-26DEC07HIBRFC",
+     "group": "B",
+     "id": "X-ScottishPremiership-3.5-no:KXSCOTTISHPREMTOTAL-26DEC07HIBRFC",
+     "labels": {
+      "away": "O+D-",
+      "home": "O-D+"
+     },
+     "league": "Scottish Premiership",
+     "line": 3.5,
+     "logged": "2026-12-07T18:32:10.044586+00:00",
+     "match": "Hibernian v Rangers",
+     "price": 0.65,
+     "rule": "X-ScottishPremiership-3.5-no",
+     "side": "no",
+     "start": "2026-12-07T20:00Z",
+     "status": "open",
+     "ticker": "KXSCOTTISHPREMTOTAL-26DEC07HIBRFC-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Hibernian v Rangers \u00b7 Under 3.5 NO 0.65"
     }
    ]
   },
@@ -8859,14 +8951,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-06T14:16:39.975176+00:00",
-   "candidates": 2,
-   "due": 4,
-   "labelled": 4,
-   "matched": 2,
-   "new": 1
-  },
   {
    "at": "2026-12-06T14:31:59.206969+00:00",
    "candidates": 2,
@@ -9266,6 +9350,14 @@
    "labelled": 1,
    "matched": 1,
    "new": 1
+  },
+  {
+   "at": "2026-12-07T18:32:10.044586+00:00",
+   "candidates": 3,
+   "due": 3,
+   "labelled": 3,
+   "matched": 3,
+   "new": 4
   }
  ],
  "version": "soccer-rules-v1"
