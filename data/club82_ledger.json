@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-06",
- "last_run": "2026-12-07T18:00:43.636242+00:00",
+ "last_run": "2026-12-07T19:00:40.059349+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -8974,6 +8974,110 @@
      "team": "Sassuolo",
      "team_side": "away",
      "ticker": "KXSERIEATEAMTOTAL-26DEC07VENSAS-SAS2"
+    },
+    {
+     "ask": 0.63,
+     "bid": 0.61,
+     "event": "KXLALIGATEAMTOTAL-26DEC07SEVMCF",
+     "id": "club82_tt15_blind:KXLALIGATEAMTOTAL-26DEC07SEVMCF:home",
+     "kind": "tt15",
+     "lead_min": 59.3,
+     "league": "La Liga",
+     "line": 1.5,
+     "logged": "2026-12-07T19:00:40.059349+00:00",
+     "match": "Sevilla v M\u00e1laga",
+     "opponent": "M\u00e1laga",
+     "price": 0.63,
+     "qualifying": false,
+     "rates": {
+      "away": "2/14",
+      "home": "5/14"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-07T20:00Z",
+     "status": "open",
+     "team": "Sevilla",
+     "team_side": "home",
+     "ticker": "KXLALIGATEAMTOTAL-26DEC07SEVMCF-SEV2"
+    },
+    {
+     "ask": 0.19,
+     "bid": 0.17,
+     "event": "KXLALIGATEAMTOTAL-26DEC07SEVMCF",
+     "id": "club82_tt15_blind:KXLALIGATEAMTOTAL-26DEC07SEVMCF:away",
+     "kind": "tt15",
+     "lead_min": 59.3,
+     "league": "La Liga",
+     "line": 1.5,
+     "logged": "2026-12-07T19:00:40.059349+00:00",
+     "match": "Sevilla v M\u00e1laga",
+     "opponent": "Sevilla",
+     "price": 0.19,
+     "qualifying": false,
+     "rates": {
+      "away": "2/14",
+      "home": "5/14"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-07T20:00Z",
+     "status": "open",
+     "team": "M\u00e1laga",
+     "team_side": "away",
+     "ticker": "KXLALIGATEAMTOTAL-26DEC07SEVMCF-MCF2"
+    },
+    {
+     "ask": 0.55,
+     "bid": 0.54,
+     "event": "KXSERIEATEAMTOTAL-26DEC07FIOCAG",
+     "id": "club82_tt15_blind:KXSERIEATEAMTOTAL-26DEC07FIOCAG:home",
+     "kind": "tt15",
+     "lead_min": 44.3,
+     "league": "Serie A",
+     "line": 1.5,
+     "logged": "2026-12-07T19:00:40.059349+00:00",
+     "match": "Fiorentina v Cagliari",
+     "opponent": "Cagliari",
+     "price": 0.55,
+     "qualifying": false,
+     "rates": {
+      "away": "2/13",
+      "home": "4/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-07T19:45Z",
+     "status": "open",
+     "team": "Fiorentina",
+     "team_side": "home",
+     "ticker": "KXSERIEATEAMTOTAL-26DEC07FIOCAG-FIO2"
+    },
+    {
+     "ask": 0.25,
+     "bid": 0.24,
+     "event": "KXSERIEATEAMTOTAL-26DEC07FIOCAG",
+     "id": "club82_tt15_blind:KXSERIEATEAMTOTAL-26DEC07FIOCAG:away",
+     "kind": "tt15",
+     "lead_min": 44.3,
+     "league": "Serie A",
+     "line": 1.5,
+     "logged": "2026-12-07T19:00:40.059349+00:00",
+     "match": "Fiorentina v Cagliari",
+     "opponent": "Fiorentina",
+     "price": 0.25,
+     "qualifying": false,
+     "rates": {
+      "away": "2/13",
+      "home": "4/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-07T19:45Z",
+     "status": "open",
+     "team": "Cagliari",
+     "team_side": "away",
+     "ticker": "KXSERIEATEAMTOTAL-26DEC07FIOCAG-CAG2"
     }
    ]
   },
@@ -13454,11 +13558,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-05T13:45:29.913813+00:00",
-   "due": 5,
-   "new": 15
-  },
-  {
    "at": "2026-12-05T14:00:31.966300+00:00",
    "due": 0,
    "new": 0
@@ -13707,6 +13806,11 @@
    "at": "2026-12-07T18:00:43.636242+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-07T19:00:40.059349+00:00",
+   "due": 2,
+   "new": 4
   }
  ],
  "schedule": [
