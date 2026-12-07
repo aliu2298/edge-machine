@@ -61,7 +61,7 @@
     "offered": 0,
     "picked": 0
    },
-   "kalshi_venue": 80,
+   "kalshi_venue": 91,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -108,14 +108,14 @@
   },
   "soccer_ftts": {
    "ftts_lineup_lag": {
-    "offered": 24,
+    "offered": 6,
     "picked": 0
    },
    "ftts_market": {
-    "offered": 24,
-    "picked": 24
+    "offered": 6,
+    "picked": 6
    },
-   "kalshi_venue": 24
+   "kalshi_venue": 6
   },
   "soccer_o05": {
    "kalshi_venue": 0,
@@ -308,61 +308,61 @@
    }
   },
   "tennis": {
-   "kalshi_venue": 40,
+   "kalshi_venue": 39,
    "polymarket_us": 40,
-   "polymarket_us_listed": 427,
-   "polymarket_us_priced": 298
+   "polymarket_us_listed": 409,
+   "polymarket_us_priced": 281
   },
   "tennis_combo": {
    "combo": 0,
    "legs": 0
   },
   "tennis_pmcombo": {
-   "combo": 4,
-   "legs": 5
+   "combo": 6,
+   "legs": 6
   }
  },
  "feed_status": {},
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-07T08:51:40+00:00",
-   "commodities": "2026-12-07T08:51:40+00:00",
-   "commodities_fav": "2026-12-07T08:51:40+00:00",
-   "cricket": "2026-12-07T08:51:40+00:00",
-   "crypto": "2026-12-07T08:51:40+00:00",
-   "crypto_fav": "2026-12-07T08:51:40+00:00",
-   "economics": "2026-12-07T08:51:40+00:00",
-   "finance": "2026-12-07T08:51:40+00:00",
+   "boxing": "2026-12-07T08:59:47+00:00",
+   "commodities": "2026-12-07T08:59:47+00:00",
+   "commodities_fav": "2026-12-07T08:59:47+00:00",
+   "cricket": "2026-12-07T08:59:47+00:00",
+   "crypto": "2026-12-07T08:59:47+00:00",
+   "crypto_fav": "2026-12-07T08:59:47+00:00",
+   "economics": "2026-12-07T08:59:47+00:00",
+   "finance": "2026-12-07T08:59:47+00:00",
    "mma": "2026-12-05T20:12:54+00:00",
-   "nfl": "2026-12-07T08:51:40+00:00",
-   "nhl_pl": "2026-12-07T08:51:40+00:00",
-   "nhl_rest": "2026-12-07T08:51:40+00:00",
-   "soccer": "2026-12-07T08:51:40+00:00",
-   "soccer_btts": "2026-12-07T08:51:40+00:00",
-   "soccer_btts_cup": "2026-12-07T08:51:40+00:00",
-   "soccer_btts_intl": "2026-12-07T08:51:40+00:00",
-   "soccer_corners": "2026-12-07T08:51:40+00:00",
-   "soccer_ftts": "2026-12-07T08:51:40+00:00",
-   "soccer_o15": "2026-12-07T08:51:40+00:00",
-   "soccer_o15_cup": "2026-12-07T08:51:40+00:00",
-   "soccer_o15_intl": "2026-12-07T08:51:40+00:00",
-   "soccer_o25": "2026-12-07T08:51:40+00:00",
-   "soccer_o25_cup": "2026-12-07T08:51:40+00:00",
-   "soccer_o25_intl": "2026-12-07T08:51:40+00:00",
-   "soccer_p05": "2026-12-07T08:51:40+00:00",
-   "soccer_p05_cup": "2026-12-07T08:51:40+00:00",
-   "soccer_p05_intl": "2026-12-07T08:51:40+00:00",
-   "soccer_team1": "2026-12-07T08:51:40+00:00",
-   "soccer_team1_cup": "2026-12-07T08:51:40+00:00",
+   "nfl": "2026-12-07T08:59:47+00:00",
+   "nhl_pl": "2026-12-07T08:59:47+00:00",
+   "nhl_rest": "2026-12-07T08:59:47+00:00",
+   "soccer": "2026-12-07T08:59:47+00:00",
+   "soccer_btts": "2026-12-07T08:59:47+00:00",
+   "soccer_btts_cup": "2026-12-07T08:59:47+00:00",
+   "soccer_btts_intl": "2026-12-07T08:59:47+00:00",
+   "soccer_corners": "2026-12-07T08:59:47+00:00",
+   "soccer_ftts": "2026-12-07T08:59:47+00:00",
+   "soccer_o15": "2026-12-07T08:59:47+00:00",
+   "soccer_o15_cup": "2026-12-07T08:59:47+00:00",
+   "soccer_o15_intl": "2026-12-07T08:59:47+00:00",
+   "soccer_o25": "2026-12-07T08:59:47+00:00",
+   "soccer_o25_cup": "2026-12-07T08:59:47+00:00",
+   "soccer_o25_intl": "2026-12-07T08:59:47+00:00",
+   "soccer_p05": "2026-12-07T08:59:47+00:00",
+   "soccer_p05_cup": "2026-12-07T08:59:47+00:00",
+   "soccer_p05_intl": "2026-12-07T08:59:47+00:00",
+   "soccer_team1": "2026-12-07T08:59:47+00:00",
+   "soccer_team1_cup": "2026-12-07T08:59:47+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-07T08:51:40+00:00",
-   "soccer_team2_cup": "2026-12-07T08:51:40+00:00",
+   "soccer_team2": "2026-12-07T08:59:47+00:00",
+   "soccer_team2_cup": "2026-12-07T08:59:47+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-07T08:51:40+00:00",
-   "soccer_u35_cup": "2026-12-07T08:51:40+00:00",
-   "soccer_u35_intl": "2026-12-07T08:51:40+00:00",
-   "tennis": "2026-12-07T08:51:40+00:00",
+   "soccer_u35": "2026-12-07T08:59:47+00:00",
+   "soccer_u35_cup": "2026-12-07T08:59:47+00:00",
+   "soccer_u35_intl": "2026-12-07T08:59:47+00:00",
+   "tennis": "2026-12-07T08:59:47+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1025,7 +1025,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-07T08:51:40+00:00",
+   "at": "2026-12-07T08:59:47+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1046,7 +1046,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 4056,
+  "runs": 4057,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1058,7 +1058,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-07T08:52:00+00:00"
+  "updated": "2026-12-07T09:00:07+00:00"
  },
  "quotes": [
   {
@@ -431699,6 +431699,73 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/utr-malszy-wisdaw-2026-12-07",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-07",
+   "edge": -0.005,
+   "id": "polymarket_us:aec-utr-kisraf-szajas-2026-12-07",
+   "label": "Kis Balazs, Rafael vs Szajrych, Jasza",
+   "liquidity": null,
+   "logged": "2026-12-07T08:59:47+00:00",
+   "market_id": "aec-utr-kisraf-szajas-2026-12-07",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.28,
+   "price_b": 0.73,
+   "price_draw": null,
+   "prob_a": 0.275,
+   "result": null,
+   "settled": null,
+   "side_a": "Kis Balazs, Rafael",
+   "side_b": "Szajrych, Jasza",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.01,
+   "stake": 0.0,
+   "start": "2026-12-07T09:10:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "utr",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/utr-kisraf-szajas-2026-12-07",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-07",
+   "edge": -0.005,
+   "id": "polymarket_us:aec-atp-janfek-mickra-2026-12-07",
+   "label": "Janos Fekete vs Michal Krajci",
+   "liquidity": null,
+   "logged": "2026-12-07T08:59:47+00:00",
+   "market_id": "aec-atp-janfek-mickra-2026-12-07",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.18,
+   "price_b": 0.83,
+   "price_draw": null,
+   "prob_a": 0.175,
+   "result": null,
+   "settled": null,
+   "side_a": "Janos Fekete",
+   "side_b": "Michal Krajci",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.01,
+   "stake": 0.0,
+   "start": "2026-12-07T10:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/atp-janfek-mickra-2026-12-07",
    "venue": "polymarket_us",
    "venue_start": null
   }
