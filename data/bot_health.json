@@ -6,8 +6,8 @@
   "rule": "LOW under the threshold set on the server"
  },
  "engine": {
-  "beat_age_s": 313,
-  "cycle": 211,
+  "beat_age_s": 275,
+  "cycle": 217,
   "last_error": null,
   "mode": "LIVE",
   "service_active": true,
@@ -22,35 +22,35 @@
  "feeds": {
   "production": {
    "actionable": 0,
-   "age_min": 10,
+   "age_min": 14,
    "leads": 4,
    "problems": 0,
    "status": "HTTP 200"
   },
   "production_econ": {
    "actionable": 1,
-   "age_min": 29,
+   "age_min": 38,
    "leads": 10,
    "problems": 0,
    "status": "HTTP 304 (cached)"
   },
   "production_gas_week": {
    "actionable": 0,
-   "age_min": 14,
+   "age_min": 20,
    "leads": 1,
    "problems": 0,
-   "status": "HTTP 200"
+   "status": "HTTP 304 (cached)"
   },
   "production_nba_qlines": {
    "actionable": 0,
-   "age_min": 29,
+   "age_min": 38,
    "leads": 0,
    "problems": 0,
    "status": "HTTP 304 (cached)"
   },
   "production_nba_value": {
    "actionable": 0,
-   "age_min": 29,
+   "age_min": 38,
    "leads": 0,
    "problems": 0,
    "status": "HTTP 304 (cached)"
@@ -58,13 +58,13 @@
   "production_soccer_rules": {
    "actionable": 0,
    "age_min": 21,
-   "leads": 5,
+   "leads": 4,
    "problems": 0,
    "status": "HTTP 304 (cached)"
   },
   "production_soccer_team_rules": {
    "actionable": 0,
-   "age_min": 21,
+   "age_min": 38,
    "leads": 0,
    "problems": 0,
    "status": "HTTP 304 (cached)"
@@ -81,7 +81,7 @@
   "today": "up",
   "yesterday": "down"
  },
- "published_at": "2026-12-07T19:23:02+00:00",
+ "published_at": "2026-12-07T20:23:03+00:00",
  "schema": 1,
  "security": {
   "checked_age_min": 3,
@@ -89,8 +89,8 @@
   "status": "green"
  },
  "server": {
-  "backup_age_h": 12.9,
-  "disk_pct": 39,
+  "backup_age_h": 13.9,
+  "disk_pct": 38,
   "jobs": {
    "bot-backup": {
     "last": "ok",
@@ -105,6 +105,6 @@
     "timer": "active"
    }
   },
-  "mem_free_mb": 495
+  "mem_free_mb": 499
  }
 }
