@@ -6,8 +6,8 @@
   "rule": "LOW under the threshold set on the server"
  },
  "engine": {
-  "beat_age_s": 546,
-  "cycle": 175,
+  "beat_age_s": 512,
+  "cycle": 181,
   "last_error": null,
   "mode": "LIVE",
   "service_active": true,
@@ -22,49 +22,49 @@
  "feeds": {
   "production": {
    "actionable": 0,
-   "age_min": 18,
+   "age_min": 15,
    "leads": 4,
    "problems": 0,
    "status": "HTTP 200"
   },
   "production_econ": {
    "actionable": 0,
-   "age_min": 38,
+   "age_min": 12,
    "leads": 9,
    "problems": 0,
-   "status": "HTTP 304 (cached)"
+   "status": "HTTP 200"
   },
   "production_gas_week": {
+   "actionable": 0,
+   "age_min": 12,
+   "leads": 0,
+   "problems": 0,
+   "status": "HTTP 200"
+  },
+  "production_nba_qlines": {
    "actionable": 0,
    "age_min": 22,
    "leads": 0,
    "problems": 0,
    "status": "HTTP 304 (cached)"
   },
-  "production_nba_qlines": {
-   "actionable": 0,
-   "age_min": 38,
-   "leads": 0,
-   "problems": 0,
-   "status": "HTTP 304 (cached)"
-  },
   "production_nba_value": {
    "actionable": 0,
-   "age_min": 38,
+   "age_min": 22,
    "leads": 0,
    "problems": 0,
    "status": "HTTP 304 (cached)"
   },
   "production_soccer_rules": {
    "actionable": 0,
-   "age_min": 36,
+   "age_min": 21,
    "leads": 5,
    "problems": 0,
    "status": "HTTP 304 (cached)"
   },
   "production_soccer_team_rules": {
    "actionable": 0,
-   "age_min": 38,
+   "age_min": 22,
    "leads": 0,
    "problems": 0,
    "status": "HTTP 304 (cached)"
@@ -79,7 +79,7 @@
   "today": "flat",
   "yesterday": "down"
  },
- "published_at": "2026-12-07T13:23:02+00:00",
+ "published_at": "2026-12-07T14:23:02+00:00",
  "schema": 1,
  "security": {
   "checked_age_min": 3,
@@ -87,7 +87,7 @@
   "status": "green"
  },
  "server": {
-  "backup_age_h": 6.9,
+  "backup_age_h": 7.9,
   "disk_pct": 38,
   "jobs": {
    "bot-backup": {
@@ -95,7 +95,7 @@
     "timer": "active"
    },
    "edge-closes": {
-    "last": "ok",
+    "last": "not run yet",
     "timer": "active"
    },
    "edge-kick": {
@@ -103,6 +103,6 @@
     "timer": "active"
    }
   },
-  "mem_free_mb": 509
+  "mem_free_mb": 512
  }
 }
