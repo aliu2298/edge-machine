@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-06",
- "last_run": "2026-12-07T15:30:09.782894+00:00",
+ "last_run": "2026-12-07T16:45:34.413376+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -8922,6 +8922,58 @@
      "team": "Nice",
      "team_side": "away",
      "ticker": "KXLIGUE1TEAMTOTAL-26DEC06OLMNIC-NIC2"
+    },
+    {
+     "ask": 0.45,
+     "bid": 0.44,
+     "event": "KXSERIEATEAMTOTAL-26DEC07VENSAS",
+     "id": "club82_tt15_blind:KXSERIEATEAMTOTAL-26DEC07VENSAS:home",
+     "kind": "tt15",
+     "lead_min": 44.4,
+     "league": "Serie A",
+     "line": 1.5,
+     "logged": "2026-12-07T16:45:34.413376+00:00",
+     "match": "Venezia v Sassuolo",
+     "opponent": "Sassuolo",
+     "price": 0.45,
+     "qualifying": false,
+     "rates": {
+      "away": "6/13",
+      "home": "3/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-07T17:30Z",
+     "status": "open",
+     "team": "Venezia",
+     "team_side": "home",
+     "ticker": "KXSERIEATEAMTOTAL-26DEC07VENSAS-VEN2"
+    },
+    {
+     "ask": 0.36,
+     "bid": 0.35,
+     "event": "KXSERIEATEAMTOTAL-26DEC07VENSAS",
+     "id": "club82_tt15_blind:KXSERIEATEAMTOTAL-26DEC07VENSAS:away",
+     "kind": "tt15",
+     "lead_min": 44.4,
+     "league": "Serie A",
+     "line": 1.5,
+     "logged": "2026-12-07T16:45:34.413376+00:00",
+     "match": "Venezia v Sassuolo",
+     "opponent": "Venezia",
+     "price": 0.36,
+     "qualifying": false,
+     "rates": {
+      "away": "6/13",
+      "home": "3/13"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-07T17:30Z",
+     "status": "open",
+     "team": "Sassuolo",
+     "team_side": "away",
+     "ticker": "KXSERIEATEAMTOTAL-26DEC07VENSAS-SAS2"
     }
    ]
   },
@@ -13402,11 +13454,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-05T12:30:30.737205+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-05T13:00:30.261232+00:00",
    "due": 0,
    "new": 0
@@ -13655,6 +13702,11 @@
    "at": "2026-12-07T15:30:09.782894+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-07T16:45:34.413376+00:00",
+   "due": 1,
+   "new": 2
   }
  ],
  "schedule": [
