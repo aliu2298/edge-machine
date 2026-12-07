@@ -395,9 +395,9 @@
    },
    {
     "median": -0.5,
-    "n": 13,
+    "n": 14,
     "name": "Cagliari",
-    "rate": 0.1538,
+    "rate": 0.1429,
     "safe": null
    },
    {
@@ -472,9 +472,9 @@
    },
    {
     "median": -0.5,
-    "n": 13,
+    "n": 14,
     "name": "Fiorentina",
-    "rate": 0.3077,
+    "rate": 0.3571,
     "safe": null
    },
    {
@@ -570,9 +570,9 @@
    },
    {
     "median": -0.5,
-    "n": 14,
+    "n": 15,
     "name": "M\u00e1laga",
-    "rate": 0.1429,
+    "rate": 0.1333,
     "safe": null
    },
    {
@@ -633,9 +633,9 @@
    },
    {
     "median": -0.5,
-    "n": 14,
+    "n": 15,
     "name": "Sevilla",
-    "rate": 0.3571,
+    "rate": 0.4,
     "safe": 0.5
    },
    {
@@ -838,10 +838,10 @@
    },
    {
     "median": 1.5,
-    "n": 13,
+    "n": 14,
     "name": "Cagliari",
-    "rate": 0.8462,
-    "safe": 3.5
+    "rate": 0.7857,
+    "safe": 4.5
    },
    {
     "median": 1.5,
@@ -943,10 +943,10 @@
    },
    {
     "median": 1.5,
-    "n": 14,
+    "n": 15,
     "name": "M\u00e1laga",
-    "rate": 0.7143,
-    "safe": 4.5
+    "rate": 0.6667,
+    "safe": 7.5
    },
    {
     "median": 1.5,
@@ -1160,13 +1160,6 @@
    },
    {
     "median": 0.5,
-    "n": 13,
-    "name": "Fiorentina",
-    "rate": 0.5385,
-    "safe": 4.5
-   },
-   {
-    "median": 0.5,
     "n": 14,
     "name": "Frosinone",
     "rate": 0.5714,
@@ -1349,15 +1342,15 @@
    },
    {
     "median": 0.0,
-    "n": 12,
-    "name": "Hamburg SV",
+    "n": 14,
+    "name": "Fiorentina",
     "rate": 0.5,
-    "safe": 5.5
+    "safe": 4.5
    },
    {
     "median": 0.0,
-    "n": 14,
-    "name": "Sevilla",
+    "n": 12,
+    "name": "Hamburg SV",
     "rate": 0.5,
     "safe": 5.5
    },
@@ -1496,6 +1489,13 @@
    },
    {
     "median": -0.5,
+    "n": 15,
+    "name": "Sevilla",
+    "rate": 0.4667,
+    "safe": 6.5
+   },
+   {
+    "median": -0.5,
     "n": 5,
     "name": "Slovan Bratislava",
     "rate": 0.4,
@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-07",
- "last_run": "2026-12-07T21:00:37.713733+00:00",
+ "last_run": "2026-12-07T22:00:39.170328+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -8993,16 +8993,19 @@
      "logged": "2026-12-07T19:00:40.059349+00:00",
      "match": "Sevilla v M\u00e1laga",
      "opponent": "M\u00e1laga",
+     "payout": 1.0,
      "price": 0.63,
+     "profit": 54.72,
      "qualifying": false,
      "rates": {
       "away": "2/14",
       "home": "5/14"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-07T22:00:39.170328+00:00",
      "side": "yes",
      "start": "2026-12-07T20:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Sevilla",
      "team_side": "home",
      "ticker": "KXLALIGATEAMTOTAL-26DEC07SEVMCF-SEV2"
@@ -9019,16 +9022,19 @@
      "logged": "2026-12-07T19:00:40.059349+00:00",
      "match": "Sevilla v M\u00e1laga",
      "opponent": "Sevilla",
+     "payout": 0.0,
      "price": 0.19,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "2/14",
       "home": "5/14"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-07T22:00:39.170328+00:00",
      "side": "yes",
      "start": "2026-12-07T20:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "M\u00e1laga",
      "team_side": "away",
      "ticker": "KXLALIGATEAMTOTAL-26DEC07SEVMCF-MCF2"
@@ -9045,16 +9051,19 @@
      "logged": "2026-12-07T19:00:40.059349+00:00",
      "match": "Fiorentina v Cagliari",
      "opponent": "Cagliari",
+     "payout": 1.0,
      "price": 0.55,
+     "profit": 76.27,
      "qualifying": false,
      "rates": {
       "away": "2/13",
       "home": "4/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-07T22:00:39.170328+00:00",
      "side": "yes",
      "start": "2026-12-07T19:45Z",
-     "status": "open",
+     "status": "won",
      "team": "Fiorentina",
      "team_side": "home",
      "ticker": "KXSERIEATEAMTOTAL-26DEC07FIOCAG-FIO2"
@@ -9071,16 +9080,19 @@
      "logged": "2026-12-07T19:00:40.059349+00:00",
      "match": "Fiorentina v Cagliari",
      "opponent": "Fiorentina",
+     "payout": 0.0,
      "price": 0.25,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "2/13",
       "home": "4/13"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-07T22:00:39.170328+00:00",
      "side": "yes",
      "start": "2026-12-07T19:45Z",
-     "status": "open",
+     "status": "lost",
      "team": "Cagliari",
      "team_side": "away",
      "ticker": "KXSERIEATEAMTOTAL-26DEC07FIOCAG-CAG2"
@@ -13564,11 +13576,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-05T14:30:30.348908+00:00",
-   "due": 1,
-   "new": 0
-  },
-  {
    "at": "2026-12-05T15:00:34.345419+00:00",
    "due": 0,
    "new": 0
@@ -13817,6 +13824,11 @@
    "at": "2026-12-07T21:00:37.713733+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-07T22:00:39.170328+00:00",
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
@@ -13854,11 +13866,11 @@
     "since": null
    },
    {
-    "hits": 5,
-    "n": 14,
+    "hits": 6,
+    "n": 15,
     "name": "Sevilla",
     "qualifies": false,
-    "rate": 0.35714285714285715,
+    "rate": 0.4,
     "since": null
    },
    {
@@ -13927,10 +13939,10 @@
    },
    {
     "hits": 2,
-    "n": 14,
+    "n": 15,
     "name": "M\u00e1laga",
     "qualifies": false,
-    "rate": 0.14285714285714285,
+    "rate": 0.13333333333333333,
     "since": null
    },
    {
@@ -14191,10 +14203,10 @@
    },
    {
     "hits": 2,
-    "n": 13,
+    "n": 14,
     "name": "Cagliari",
     "qualifies": false,
-    "rate": 0.15384615384615385,
+    "rate": 0.14285714285714285,
     "since": null
    },
    {
@@ -14438,11 +14450,11 @@
     "since": "2026-10-24"
    },
    {
-    "hits": 4,
-    "n": 13,
+    "hits": 5,
+    "n": 14,
     "name": "Fiorentina",
     "qualifies": false,
-    "rate": 0.3076923076923077,
+    "rate": 0.35714285714285715,
     "since": null
    },
    {
@@ -14745,10 +14757,10 @@
    },
    {
     "hits": 7,
-    "n": 14,
+    "n": 15,
     "name": "Sevilla",
     "qualifies": false,
-    "rate": 0.5,
+    "rate": 0.4666666666666667,
     "since": null
    },
    {
@@ -14817,10 +14829,10 @@
    },
    {
     "hits": 10,
-    "n": 14,
+    "n": 15,
     "name": "M\u00e1laga",
     "qualifies": false,
-    "rate": 0.7142857142857143,
+    "rate": 0.6666666666666666,
     "since": null
    },
    {
@@ -15081,11 +15093,11 @@
    },
    {
     "hits": 11,
-    "n": 13,
+    "n": 14,
     "name": "Cagliari",
-    "qualifies": true,
-    "rate": 0.8461538461538461,
-    "since": "2026-11-07"
+    "qualifies": false,
+    "rate": 0.7857142857142857,
+    "since": null
    },
    {
     "hits": 7,
@@ -15329,10 +15341,10 @@
    },
    {
     "hits": 7,
-    "n": 13,
+    "n": 14,
     "name": "Fiorentina",
     "qualifies": false,
-    "rate": 0.5384615384615384,
+    "rate": 0.5,
     "since": null
    },
    {
