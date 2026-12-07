@@ -8,19 +8,19 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 310,
-    "picked": 310
+    "offered": 360,
+    "picked": 360
    },
-   "kalshi_venue": 310
+   "kalshi_venue": 360
   },
   "commodities_fav": {
-   "kalshi_venue": 460
+   "kalshi_venue": 550
   },
   "cricket": {
    "kalshi_venue": 3,
    "polymarket_us": 9,
    "polymarket_us_listed": 9,
-   "polymarket_us_priced": 2
+   "polymarket_us_priced": 3
   },
   "crypto": {
    "kalshi_venue": 80
@@ -36,7 +36,7 @@
    "kalshi_venue": 34
   },
   "finance": {
-   "kalshi_venue": 42
+   "kalshi_venue": 31
   },
   "mma": {
    "kalshi_venue": 0,
@@ -61,7 +61,7 @@
     "offered": 0,
     "picked": 0
    },
-   "kalshi_venue": 99,
+   "kalshi_venue": 85,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -108,14 +108,14 @@
   },
   "soccer_ftts": {
    "ftts_lineup_lag": {
-    "offered": 24,
+    "offered": 6,
     "picked": 0
    },
    "ftts_market": {
-    "offered": 24,
-    "picked": 24
+    "offered": 6,
+    "picked": 6
    },
-   "kalshi_venue": 24
+   "kalshi_venue": 6
   },
   "soccer_o05": {
    "kalshi_venue": 0,
@@ -310,59 +310,59 @@
   "tennis": {
    "kalshi_venue": 25,
    "polymarket_us": 40,
-   "polymarket_us_listed": 410,
-   "polymarket_us_priced": 271
+   "polymarket_us_listed": 401,
+   "polymarket_us_priced": 259
   },
   "tennis_combo": {
    "combo": 0,
    "legs": 0
   },
   "tennis_pmcombo": {
-   "combo": 2,
-   "legs": 3
+   "combo": 1,
+   "legs": 2
   }
  },
  "feed_status": {},
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-07T11:12:44+00:00",
-   "commodities": "2026-12-07T11:12:44+00:00",
-   "commodities_fav": "2026-12-07T11:12:44+00:00",
-   "cricket": "2026-12-07T11:12:44+00:00",
-   "crypto": "2026-12-07T11:12:44+00:00",
-   "crypto_fav": "2026-12-07T11:12:44+00:00",
-   "economics": "2026-12-07T11:12:44+00:00",
-   "finance": "2026-12-07T11:12:44+00:00",
+   "boxing": "2026-12-07T11:27:31+00:00",
+   "commodities": "2026-12-07T11:27:31+00:00",
+   "commodities_fav": "2026-12-07T11:27:31+00:00",
+   "cricket": "2026-12-07T11:27:31+00:00",
+   "crypto": "2026-12-07T11:27:31+00:00",
+   "crypto_fav": "2026-12-07T11:27:31+00:00",
+   "economics": "2026-12-07T11:27:31+00:00",
+   "finance": "2026-12-07T11:27:31+00:00",
    "mma": "2026-12-05T20:12:54+00:00",
-   "nfl": "2026-12-07T11:12:44+00:00",
-   "nhl_pl": "2026-12-07T11:12:44+00:00",
-   "nhl_rest": "2026-12-07T11:12:44+00:00",
-   "soccer": "2026-12-07T11:12:44+00:00",
-   "soccer_btts": "2026-12-07T11:12:44+00:00",
-   "soccer_btts_cup": "2026-12-07T11:12:44+00:00",
-   "soccer_btts_intl": "2026-12-07T11:12:44+00:00",
-   "soccer_corners": "2026-12-07T11:12:44+00:00",
-   "soccer_ftts": "2026-12-07T11:12:44+00:00",
-   "soccer_o15": "2026-12-07T11:12:44+00:00",
-   "soccer_o15_cup": "2026-12-07T11:12:44+00:00",
-   "soccer_o15_intl": "2026-12-07T11:12:44+00:00",
-   "soccer_o25": "2026-12-07T11:12:44+00:00",
-   "soccer_o25_cup": "2026-12-07T11:12:44+00:00",
-   "soccer_o25_intl": "2026-12-07T11:12:44+00:00",
-   "soccer_p05": "2026-12-07T11:12:44+00:00",
-   "soccer_p05_cup": "2026-12-07T11:12:44+00:00",
-   "soccer_p05_intl": "2026-12-07T11:12:44+00:00",
-   "soccer_team1": "2026-12-07T11:12:44+00:00",
-   "soccer_team1_cup": "2026-12-07T11:12:44+00:00",
+   "nfl": "2026-12-07T11:27:31+00:00",
+   "nhl_pl": "2026-12-07T11:27:31+00:00",
+   "nhl_rest": "2026-12-07T11:27:31+00:00",
+   "soccer": "2026-12-07T11:27:31+00:00",
+   "soccer_btts": "2026-12-07T11:27:31+00:00",
+   "soccer_btts_cup": "2026-12-07T11:27:31+00:00",
+   "soccer_btts_intl": "2026-12-07T11:27:31+00:00",
+   "soccer_corners": "2026-12-07T11:27:31+00:00",
+   "soccer_ftts": "2026-12-07T11:27:31+00:00",
+   "soccer_o15": "2026-12-07T11:27:31+00:00",
+   "soccer_o15_cup": "2026-12-07T11:27:31+00:00",
+   "soccer_o15_intl": "2026-12-07T11:27:31+00:00",
+   "soccer_o25": "2026-12-07T11:27:31+00:00",
+   "soccer_o25_cup": "2026-12-07T11:27:31+00:00",
+   "soccer_o25_intl": "2026-12-07T11:27:31+00:00",
+   "soccer_p05": "2026-12-07T11:27:31+00:00",
+   "soccer_p05_cup": "2026-12-07T11:27:31+00:00",
+   "soccer_p05_intl": "2026-12-07T11:27:31+00:00",
+   "soccer_team1": "2026-12-07T11:27:31+00:00",
+   "soccer_team1_cup": "2026-12-07T11:27:31+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-07T11:12:44+00:00",
-   "soccer_team2_cup": "2026-12-07T11:12:44+00:00",
+   "soccer_team2": "2026-12-07T11:27:31+00:00",
+   "soccer_team2_cup": "2026-12-07T11:27:31+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-07T11:12:44+00:00",
-   "soccer_u35_cup": "2026-12-07T11:12:44+00:00",
-   "soccer_u35_intl": "2026-12-07T11:12:44+00:00",
-   "tennis": "2026-12-07T11:12:44+00:00",
+   "soccer_u35": "2026-12-07T11:27:31+00:00",
+   "soccer_u35_cup": "2026-12-07T11:27:31+00:00",
+   "soccer_u35_intl": "2026-12-07T11:27:31+00:00",
+   "tennis": "2026-12-07T11:27:31+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1025,7 +1025,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-07T11:12:44+00:00",
+   "at": "2026-12-07T11:27:31+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1046,7 +1046,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 4065,
+  "runs": 4066,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1058,7 +1058,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-07T11:13:36+00:00"
+  "updated": "2026-12-07T11:28:15+00:00"
  },
  "quotes": [
   {
@@ -169502,46 +169502,6 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/utr-mcehar-domjos-2026-10-19",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "ask_size": 0.42,
-   "bet": true,
-   "book_at": "2026-10-21T07:31:58.569136+00:00",
-   "close_at": "2026-10-21T07:57:10+00:00",
-   "close_price": 0.71,
-   "cost": 0.722354,
-   "date": "2026-10-21",
-   "edge": null,
-   "id": "tennis_utr_shortlist_v1:aec-utr-muhtay-mardio-2026-10-19",
-   "label": "Muhammad, Taymur vs Marques, Diogo",
-   "liquidity": null,
-   "logged": "2026-10-21T07:32:26+00:00",
-   "market_id": "aec-utr-muhtay-mardio-2026-10-19",
-   "pick": "b",
-   "pnl": -29.58,
-   "price": 0.71,
-   "price_a": 0.3,
-   "price_b": 0.71,
-   "price_draw": null,
-   "prob_a": null,
-   "result": "price",
-   "settle_px": 0.5,
-   "settled": "2026-10-23T11:14:41+00:00",
-   "side_a": "Muhammad, Taymur",
-   "side_b": "Marques, Diogo",
-   "source": "tennis_utr_shortlist_v1",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 100.0,
-   "start": "2026-10-21T08:00:00+00:00",
-   "start_source": null,
-   "status": "settled",
-   "tier": "utr",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/utr-muhtay-mardio-2026-10-19",
    "venue": "polymarket_us",
    "venue_start": null
   },
@@ -425753,8 +425713,8 @@
    "price_b": 0.79,
    "price_draw": null,
    "prob_a": 0.215,
-   "result": null,
-   "settled": null,
+   "result": "b",
+   "settled": "2026-12-07T11:27:37+00:00",
    "side_a": "Darrshan Suresh",
    "side_b": "Niels Villard",
    "source": "polymarket_us",
@@ -425763,7 +425723,7 @@
    "stake": 0.0,
    "start": "2026-12-07T05:30:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "itfme",
    "uncovered": null,
    "untraded": false,
@@ -426406,8 +426366,8 @@
    "price_b": 0.69,
    "price_draw": null,
    "prob_a": 0.315,
-   "result": null,
-   "settled": null,
+   "result": "b",
+   "settled": "2026-12-07T11:27:37+00:00",
    "side_a": "Ahmet Atabay",
    "side_b": "Adam Bajurko",
    "source": "polymarket_us",
@@ -426416,7 +426376,7 @@
    "stake": 0.0,
    "start": "2026-12-07T06:30:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "itfme",
    "uncovered": null,
    "untraded": false,
@@ -426440,8 +426400,8 @@
    "price_b": 0.09,
    "price_draw": null,
    "prob_a": 0.92,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-07T11:27:37+00:00",
    "side_a": "Abhishek Bastola",
    "side_b": "Muhammad Huzaifa Khan",
    "source": "polymarket_us",
@@ -426450,7 +426410,7 @@
    "stake": 0.0,
    "start": "2026-12-07T06:30:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "itfme",
    "uncovered": null,
    "untraded": false,
@@ -426474,8 +426434,8 @@
    "price_b": 0.58,
    "price_draw": null,
    "prob_a": 0.425,
-   "result": null,
-   "settled": null,
+   "result": "b",
+   "settled": "2026-12-07T11:27:37+00:00",
    "side_a": "Ali Alshati",
    "side_b": "Issah Ali",
    "source": "polymarket_us",
@@ -426484,7 +426444,7 @@
    "stake": 0.0,
    "start": "2026-12-07T06:30:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "itfme",
    "uncovered": null,
    "untraded": false,
@@ -426508,8 +426468,8 @@
    "price_b": 0.09,
    "price_draw": null,
    "prob_a": 0.915,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-07T11:27:37+00:00",
    "side_a": "Samuel Nicholson",
    "side_b": "Shao Zhang",
    "source": "polymarket_us",
@@ -426518,7 +426478,7 @@
    "stake": 0.0,
    "start": "2026-12-07T06:30:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "itfme",
    "uncovered": null,
    "untraded": false,
@@ -427112,8 +427072,8 @@
    "price_b": 0.17,
    "price_draw": null,
    "prob_a": 0.835,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-07T11:27:37+00:00",
    "side_a": "Mohammad Alkotop",
    "side_b": "Barney Fitzpatrick",
    "source": "polymarket_us",
@@ -427122,7 +427082,7 @@
    "stake": 0.0,
    "start": "2026-12-07T06:30:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "itfme",
    "uncovered": null,
    "untraded": false,
@@ -429025,8 +428985,8 @@
    "price_b": 0.77,
    "price_draw": null,
    "prob_a": 0.235,
-   "result": null,
-   "settled": null,
+   "result": "b",
+   "settled": "2026-12-07T11:28:02+00:00",
    "side_a": "Coman, Mihai Alexandru",
    "side_b": "Curras Abasolo, Tomas",
    "source": "polymarket_us",
@@ -429035,7 +428995,7 @@
    "stake": 0.0,
    "start": "2026-12-07T09:00:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "utr",
    "uncovered": null,
    "untraded": false,
@@ -429059,8 +429019,8 @@
    "price_b": 0.43,
    "price_draw": null,
    "prob_a": 0.575,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-07T11:28:02+00:00",
    "side_a": "Romanova, Leticia",
    "side_b": "Borodulina, Victoria",
    "source": "polymarket_us",
@@ -429069,7 +429029,7 @@
    "stake": 0.0,
    "start": "2026-12-07T09:00:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "utr",
    "uncovered": null,
    "untraded": false,
@@ -429227,8 +429187,8 @@
    "price_b": 0.3,
    "price_draw": null,
    "prob_a": 0.705,
-   "result": null,
-   "settled": null,
+   "result": "b",
+   "settled": "2026-12-07T11:28:03+00:00",
    "side_a": "Bogdan Seleznev",
    "side_b": "Nadir Mirza",
    "source": "polymarket_us",
@@ -429237,7 +429197,7 @@
    "stake": 0.0,
    "start": "2026-12-07T09:03:04+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "itfme",
    "uncovered": null,
    "untraded": false,
@@ -431952,13 +431912,13 @@
    "won": 0
   },
   "tennis_utr_shortlist_v1": {
-   "bets": 12,
+   "bets": 13,
    "brier_n": 0,
    "brier_sum": 0.0,
-   "pnl": -19.920000000000016,
-   "quotes": 12,
+   "pnl": -49.500000000000014,
+   "quotes": 13,
    "settled": 9,
-   "staked": 1200.0,
+   "staked": 1300.0,
    "won": 7
   },
   "turkey_btts_dog": {
