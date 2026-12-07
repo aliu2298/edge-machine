@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T14:07Z",
+ "generated": "2026-12-07T15:07Z",
  "lane_note": "own-state lanes: each entry as a trade after fees (the lane's own fill, the sells it logged, the unsold remainder at the market's settled result); a bet is flat when exited at cost (within +-2% before or after fees), won above +2% after fees, else lost. Entries with a tip before 2026-11-06 18:07Z are reconstructed from the exchange order list; later ones use the sell fills the follower logged",
  "lanes": {
   "arg_dip": [
@@ -28,7 +28,73 @@
     "w": 1.0
    }
   ],
-  "momentum_k5": [],
+  "momentum_k5": [
+   {
+    "at": "2026-12-07",
+    "g": null,
+    "hold_r": null,
+    "id": "KXCOSTPERP",
+    "ko": "2026-12-07T14:31",
+    "legs": "",
+    "r": null,
+    "side": "yes",
+    "src": "fills",
+    "st": "open",
+    "w": 1.0
+   },
+   {
+    "at": "2026-12-07",
+    "g": null,
+    "hold_r": null,
+    "id": "KXCRWDPERP",
+    "ko": "2026-12-07T14:31",
+    "legs": "",
+    "r": null,
+    "side": "yes",
+    "src": "fills",
+    "st": "open",
+    "w": 0.54
+   },
+   {
+    "at": "2026-12-07",
+    "g": null,
+    "hold_r": null,
+    "id": "KXDISPERP",
+    "ko": "2026-12-07T14:31",
+    "legs": "",
+    "r": null,
+    "side": "yes",
+    "src": "fills",
+    "st": "open",
+    "w": 1.02
+   },
+   {
+    "at": "2026-12-07",
+    "g": null,
+    "hold_r": null,
+    "id": "KXLLYPERP",
+    "ko": "2026-12-07T14:31",
+    "legs": "",
+    "r": null,
+    "side": "yes",
+    "src": "fills",
+    "st": "open",
+    "w": 1.0
+   },
+   {
+    "at": "2026-12-07",
+    "g": null,
+    "hold_r": null,
+    "id": "KXPANWPERP",
+    "ko": "2026-12-07T14:31",
+    "legs": "",
+    "r": null,
+    "side": "yes",
+    "src": "fills",
+    "st": "open",
+    "w": 1.01
+   }
+  ],
   "nba_wm_nofade": [
    {
     "g": 0.3333,
@@ -7049,8 +7115,7 @@
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30CLABER-BER": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30FARVOE-VOE": "outside the price band",
     "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30FLOALV-ALV": "back in the Sandbox (refused by name)",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30HENTSI-HEN": "price above the cap",
-    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30PALMOL-PAL": "price above the cap"
+    "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30HENTSI-HEN": "price above the cap"
    }
   },
   "econ_nc_yes|econ_daily": {
@@ -7387,9 +7452,9 @@
      "at": "2026-12-04",
      "id": "gas_week_cheap_no:KXAAAGASW-26DEC07-3.4700",
      "ko": "2026-12-04T21:01",
-     "r": null,
+     "r": -1.0,
      "side": "no",
-     "st": "open",
+     "st": "lost",
      "w": 0.97
     }
    ],
