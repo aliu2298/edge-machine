@@ -126,7 +126,7 @@
    "time": "after-hours"
   }
  ],
- "calendar_at": "2026-12-07T20:00:35Z",
+ "calendar_at": "2026-12-07T21:00:39Z",
  "kpi_reads": [
   {
    "at": "2026-11-07T03:49:31Z",
@@ -9601,9 +9601,19 @@
     "width": 738888.8888888955
    },
    "sym": "COST"
+  },
+  {
+   "at": "2026-12-07T21:01:23Z",
+   "event": "KXCOST-26DECCARDS",
+   "read": {
+    "median": 151400000.0,
+    "rungs": 10,
+    "width": 738888.8888888955
+   },
+   "sym": "COST"
   }
  ],
- "last_run": "2026-12-07T20:01:31Z",
+ "last_run": "2026-12-07T21:01:27Z",
  "predictions": [
   {
    "call": {
@@ -10637,6 +10647,9 @@
    "sym": "WMT"
   },
   {
+   "call": {
+    "status": "pending"
+   },
    "entry_due": "2026-12-07T21:00:00Z",
    "exit_due": "2026-12-14T21:00:00Z",
    "family": "runup",
@@ -10648,6 +10661,7 @@
    "report": "2026-12-14",
    "report_time": "after-hours",
    "side": 1,
+   "status": "pending",
    "sym": "ORCL"
   },
   {
