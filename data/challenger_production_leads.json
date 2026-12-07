@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-12-07T14:02:33+00:00",
+ "board_built_at": "2026-12-07T14:11:28+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -118,41 +118,6 @@
    "source": "challenger_won_here",
    "sport": "tennis",
    "status": "miss"
-  },
-  "2026-11-30|Oskari Paldanius|Denys Molchanov|Oskari Paldanius to win \u00b7 Challenger underdog who has won here": {
-   "away": "Denys Molchanov",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-11-30",
-   "edge_at_log": null,
-   "first_seen": "2026-11-30",
-   "headline": "Oskari Paldanius to win",
-   "home": "Oskari Paldanius",
-   "id": "2026-11-30|Oskari Paldanius|Denys Molchanov|Oskari Paldanius to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-11-30T14:10Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Oskari Paldanius v Denys Molchanov",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.96,
-   "published_at": "2026-11-30T11:37:05+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 152,
-   "route": {
-    "claim": "Oskari Paldanius to win",
-    "event": "KXATPCHALLENGERMATCH-26NOV30PALMOL",
-    "market": "KXATPCHALLENGERMATCH-26NOV30PALMOL-PAL",
-    "outcome": "Oskari Paldanius",
-    "outcome_side": "yes",
-    "price_at_log": 0.96,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26NOV30PALMOL-PAL",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "hit"
   },
   "2026-11-30|Patricio Alvarado|Jesse Flores|Patricio Alvarado to win \u00b7 Challenger underdog who has won here": {
    "away": "Jesse Flores",
@@ -1108,9 +1073,9 @@
    "ready_at": "2026-11-21T00:00:00+00:00",
    "route": "moved by hand on 2026-11-20",
    "routing": {
-    "leads": 31,
+    "leads": 30,
     "problem": null,
-    "routed": 31,
+    "routed": 30,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -1122,7 +1087,7 @@
    "sandbox_roi_fee": -0.4116,
    "timing": {
     "late": [],
-    "timed": 24,
+    "timed": 23,
     "under_target": 1
    }
   }
@@ -1141,5 +1106,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-07T14:02:33+00:00"
+ "updated_at": "2026-12-07T14:11:28+00:00"
 }
