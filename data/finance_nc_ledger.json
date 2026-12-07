@@ -2291,20 +2291,79 @@
       "status": "open",
       "title": "NO \u00b7 7,255 or above",
       "yes_bid": 0.08
+    },
+    {
+      "bid": 0.89,
+      "close": "2026-12-07T21:00:00Z",
+      "event": "KXINXU-26DEC07H1600",
+      "id": "KXINXU-26DEC07H1600-T7239.9999",
+      "logged": "2026-12-07T18:01:28.537692+00:00",
+      "name": "S&P 500 above/below",
+      "price": 0.9,
+      "series": "KXINXU",
+      "side": "no",
+      "size": 284.0,
+      "status": "open",
+      "title": "NO \u00b7 7,240 or above",
+      "yes_bid": 0.1
+    },
+    {
+      "bid": 0.92,
+      "close": "2026-12-07T21:00:00Z",
+      "event": "KXINXU-26DEC07H1600",
+      "id": "KXINXU-26DEC07H1600-T7244.9999",
+      "logged": "2026-12-07T18:01:28.537692+00:00",
+      "name": "S&P 500 above/below",
+      "price": 0.94,
+      "series": "KXINXU",
+      "side": "no",
+      "size": 100088.0,
+      "status": "open",
+      "title": "NO \u00b7 7,245 or above",
+      "yes_bid": 0.06
+    },
+    {
+      "bid": 0.97,
+      "close": "2026-12-07T21:00:00Z",
+      "event": "KXINXU-26DEC07H1600",
+      "id": "KXINXU-26DEC07H1600-T7274.9999",
+      "logged": "2026-12-07T18:01:28.537692+00:00",
+      "name": "S&P 500 above/below",
+      "price": 0.98,
+      "series": "KXINXU",
+      "side": "no",
+      "size": 2000.0,
+      "status": "open",
+      "title": "NO \u00b7 7,275 or above",
+      "yes_bid": 0.02
+    },
+    {
+      "bid": 0.92,
+      "close": "2026-12-07T21:00:00Z",
+      "event": "KXINXU-26DEC07H1600",
+      "id": "KXINXU-26DEC07H1600-T7249.9999",
+      "logged": "2026-12-07T18:01:28.537692+00:00",
+      "name": "S&P 500 above/below",
+      "price": 0.95,
+      "series": "KXINXU",
+      "side": "no",
+      "size": 126.0,
+      "status": "open",
+      "title": "NO \u00b7 7,250 or above",
+      "yes_bid": 0.05
     }
   ],
   "error": null,
   "key": "finance_spx_nc_no",
-  "last_run": "2026-12-07T17:31:18.020299+00:00",
-  "last_success": "2026-12-07T17:31:18.020299+00:00",
+  "last_run": "2026-12-07T18:01:28.537692+00:00",
+  "last_success": "2026-12-07T18:01:28.537692+00:00",
   "observation": {
-    "at": "2026-12-07T17:31:18.020299+00:00",
-    "eligible": 4,
-    "listed": 360,
+    "at": "2026-12-07T18:01:28.537692+00:00",
+    "eligible": 6,
+    "listed": 270,
     "reasons": {
-      "Not the 16:00 ET event": 270,
-      "Order-book price, spread, depth or two-sided gate": 1,
-      "Price or spread gate": 85
+      "Not the 16:00 ET event": 180,
+      "Price or spread gate": 84
     }
   },
   "picks": [
