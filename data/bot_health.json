@@ -6,8 +6,8 @@
   "rule": "LOW under the threshold set on the server"
  },
  "engine": {
-  "beat_age_s": 218,
-  "cycle": 324,
+  "beat_age_s": 184,
+  "cycle": 330,
   "last_error": null,
   "mode": "LIVE",
   "service_active": true,
@@ -22,7 +22,7 @@
  "feeds": {
   "production": {
    "actionable": 0,
-   "age_min": 10,
+   "age_min": 9,
    "leads": 4,
    "problems": 0,
    "status": "HTTP 200"
@@ -36,10 +36,10 @@
   },
   "production_gas_week": {
    "actionable": 0,
-   "age_min": 21,
+   "age_min": 8,
    "leads": 1,
    "problems": 0,
-   "status": "HTTP 304 (cached)"
+   "status": "HTTP 200"
   },
   "production_nba_qlines": {
    "actionable": 0,
@@ -57,7 +57,7 @@
   },
   "production_soccer_rules": {
    "actionable": 0,
-   "age_min": 22,
+   "age_min": 21,
    "leads": 4,
    "problems": 0,
    "status": "HTTP 304 (cached)"
@@ -81,7 +81,7 @@
   "today": "up",
   "yesterday": "up"
  },
- "published_at": "2026-12-08T14:23:02+00:00",
+ "published_at": "2026-12-08T15:23:02+00:00",
  "schema": 1,
  "security": {
   "checked_age_min": 3,
@@ -89,8 +89,8 @@
   "status": "green"
  },
  "server": {
-  "backup_age_h": 7.9,
-  "disk_pct": 39,
+  "backup_age_h": 8.9,
+  "disk_pct": 38,
   "jobs": {
    "bot-backup": {
     "last": "ok",
