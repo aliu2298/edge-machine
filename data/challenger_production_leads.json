@@ -5,7 +5,7 @@
    0.3
   ]
  },
- "board_built_at": "2026-12-08T17:47:09+00:00",
+ "board_built_at": "2026-12-08T18:00:41+00:00",
  "collector_error": null,
  "collector_healthy": {
   "challenger_won_here": true
@@ -84,41 +84,6 @@
    "sport": "tennis",
    "status": "hit"
   },
-  "2026-12-01|Diego Fernandez Flores|Victor Braga|Diego Fernandez Flores to win \u00b7 Challenger underdog who has won here": {
-   "away": "Victor Braga",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-12-01",
-   "edge_at_log": null,
-   "first_seen": "2026-12-01",
-   "headline": "Diego Fernandez Flores to win",
-   "home": "Diego Fernandez Flores",
-   "id": "2026-12-01|Diego Fernandez Flores|Victor Braga|Diego Fernandez Flores to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-12-01T18:00Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Diego Fernandez Flores v Victor Braga",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 1.0,
-   "published_at": "2026-12-01T15:10:42+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 169,
-   "route": {
-    "claim": "Diego Fernandez Flores to win",
-    "event": "KXATPCHALLENGERMATCH-26DEC01FERBRA",
-    "market": "KXATPCHALLENGERMATCH-26DEC01FERBRA-FER",
-    "outcome": "Diego Fernandez Flores",
-    "outcome_side": "yes",
-    "price_at_log": 1.0,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01FERBRA-FER",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "hit"
-  },
   "2026-12-01|Federico Aguilar Cardozo|Gonzalo Villanueva|Federico Aguilar Cardozo to win \u00b7 Challenger underdog who has won here": {
    "away": "Gonzalo Villanueva",
    "bet": {
@@ -150,41 +115,6 @@
     "venue": "kalshi"
    },
    "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01VILAGU-AGU",
-   "source": "challenger_won_here",
-   "sport": "tennis",
-   "status": "miss"
-  },
-  "2026-12-01|Fermin Tenti|Murkel Dellien|Fermin Tenti to win \u00b7 Challenger underdog who has won here": {
-   "away": "Murkel Dellien",
-   "bet": {
-    "kind": "match_result",
-    "side": "home"
-   },
-   "date": "2026-12-01",
-   "edge_at_log": null,
-   "first_seen": "2026-12-01",
-   "headline": "Fermin Tenti to win",
-   "home": "Fermin Tenti",
-   "id": "2026-12-01|Fermin Tenti|Murkel Dellien|Fermin Tenti to win \u00b7 Challenger underdog who has won here",
-   "kickoff": "2026-12-01T18:00Z",
-   "lane": "production",
-   "league": "Tennis",
-   "match": "Fermin Tenti v Murkel Dellien",
-   "pair": "challenger_won_here|tennis",
-   "price_at_log": 0.01,
-   "published_at": "2026-12-01T15:10:42+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 169,
-   "route": {
-    "claim": "Fermin Tenti to win",
-    "event": "KXATPCHALLENGERMATCH-26DEC01TENDEV",
-    "market": "KXATPCHALLENGERMATCH-26DEC01TENDEV-TEN",
-    "outcome": "Fermin Tenti",
-    "outcome_side": "yes",
-    "price_at_log": 0.01,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01TENDEV-TEN",
    "source": "challenger_won_here",
    "sport": "tennis",
    "status": "miss"
@@ -478,9 +408,9 @@
    "ready_at": "2026-11-21T00:00:00+00:00",
    "route": "moved by hand on 2026-11-20",
    "routing": {
-    "leads": 13,
+    "leads": 11,
     "problem": null,
-    "routed": 13,
+    "routed": 11,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -492,7 +422,7 @@
    "sandbox_roi_fee": -0.4116,
    "timing": {
     "late": [],
-    "timed": 9,
+    "timed": 7,
     "under_target": 0
    }
   }
@@ -501,5 +431,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-08T17:47:09+00:00"
+ "updated_at": "2026-12-08T18:00:41+00:00"
 }
