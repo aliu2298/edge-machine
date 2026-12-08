@@ -6,8 +6,8 @@
   "rule": "LOW under the threshold set on the server"
  },
  "engine": {
-  "beat_age_s": 548,
-  "cycle": 270,
+  "beat_age_s": 511,
+  "cycle": 276,
   "last_error": null,
   "mode": "LIVE",
   "service_active": true,
@@ -36,10 +36,10 @@
   },
   "production_gas_week": {
    "actionable": 0,
-   "age_min": 15,
+   "age_min": 21,
    "leads": 1,
    "problems": 0,
-   "status": "HTTP 200"
+   "status": "HTTP 304 (cached)"
   },
   "production_nba_qlines": {
    "actionable": 0,
@@ -81,7 +81,7 @@
   "today": "down",
   "yesterday": "up"
  },
- "published_at": "2026-12-08T05:23:02+00:00",
+ "published_at": "2026-12-08T06:23:02+00:00",
  "schema": 1,
  "security": {
   "checked_age_min": 3,
@@ -89,8 +89,8 @@
   "status": "green"
  },
  "server": {
-  "backup_age_h": 22.9,
-  "disk_pct": 38,
+  "backup_age_h": 23.9,
+  "disk_pct": 39,
   "jobs": {
    "bot-backup": {
     "last": "ok",
@@ -105,6 +105,6 @@
     "timer": "active"
    }
   },
-  "mem_free_mb": 527
+  "mem_free_mb": 512
  }
 }
