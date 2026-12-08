@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-08",
- "last_run": "2026-12-08T20:00:39.530430+00:00",
+ "last_run": "2026-12-08T21:00:35.753870+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -9546,16 +9546,19 @@
      "logged": "2026-12-08T19:15:47.742477+00:00",
      "match": "Bayern Munich v Slavia Prague",
      "opponent": "Bayern Munich",
+     "payout": 1.0,
      "price": 0.2,
+     "profit": 373.48,
      "qualifying": false,
      "rates": {
       "away": "2/5",
       "home": "12/17"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-08T21:00:35.753870+00:00",
      "side": "yes",
      "start": "2026-12-08T20:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Slavia Prague",
      "team_side": "away",
      "ticker": "KXUCLTEAMTOTAL-26DEC08BMUSLA-SLA2"
@@ -14329,11 +14332,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-05T19:15:29.864683+00:00",
-   "due": 2,
-   "new": 0
-  },
-  {
    "at": "2026-12-05T19:30:29.648724+00:00",
    "due": 0,
    "new": 0
@@ -14582,10 +14580,14 @@
    "at": "2026-12-08T20:00:39.530430+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-08T21:00:35.753870+00:00",
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
-  "2026-12-08T20:00Z",
   "2026-12-09T17:45Z",
   "2026-12-09T19:00Z",
   "2026-12-09T20:00Z"
