@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T22:07Z",
+ "generated": "2026-12-08T23:07Z",
  "lane_note": "own-state lanes: each entry as a trade after fees (the lane's own fill, the sells it logged, the unsold remainder at the market's settled result); a bet is flat when exited at cost (within +-2% before or after fees), won above +2% after fees, else lost. Entries with a tip before 2026-11-06 18:07Z are reconstructed from the exchange order list; later ones use the sell fills the follower logged",
  "lanes": {
   "arg_dip": [
@@ -7090,7 +7090,6 @@
     }
    ],
    "refused": {
-    "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01GANAGA-GAN": "back in the Sandbox (refused by name)",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC01SAKHER-HER": "back in the Sandbox (refused by name)",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC02ANGCIZ-CIZ": "back in the Sandbox (refused by name)",
     "challenger_won_here:KXATPCHALLENGERMATCH-26DEC02RAQOLI-RAQ": "outside the price band"
@@ -7480,7 +7479,7 @@
      "at": "2026-10-02",
      "id": "",
      "ko": "2026-10-03T18:00",
-     "r": 0.3442,
+     "r": 0.3443,
      "side": null,
      "st": "won",
      "w": 0.42
@@ -11334,7 +11333,7 @@
     "at": "2026-10-02",
     "id": "",
     "ko": "2026-10-02T16:00",
-    "r": 1.5883,
+    "r": 1.5887,
     "side": null,
     "st": "won"
    },
