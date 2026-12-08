@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-08T21:00:47.380426+00:00",
+ "last_run": "2026-12-08T22:00:47.716484+00:00",
  "matches": [
   {
    "day": "2026-11-19",
@@ -10887,6 +10887,296 @@
    "logged": "2026-12-08T20:00:43.312431+00:00",
    "timed": 4,
    "title": "Villarreal v Sabah FK",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-08",
+   "entries": [
+    {
+     "ask": 0.53,
+     "bid": 0.52,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.53,
+      "filled": true,
+      "roi": 0.8868
+     },
+     "mom": "pre",
+     "name": "PSG",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.55,
+      "depth": 720351.75,
+      "filled": true,
+      "roi": 0.8182
+     },
+     "team": "away",
+     "ticker": "KXUCLGAME-26DEC08AVLPSG-PSG",
+     "ts": 1796756400,
+     "v2": true,
+     "won": true
+    },
+    {
+     "ask": 0.82,
+     "bid": 0.81,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.82,
+      "filled": true,
+      "roi": 0.2195
+     },
+     "mom": "m75",
+     "name": "Over 2.5 goals scored",
+     "score": "1-0",
+     "side": "no",
+     "strike": 2.5,
+     "taker": {
+      "cost": 0.84,
+      "depth": 13.06,
+      "filled": false,
+      "roi": 0.1905
+     },
+     "team": null,
+     "ticker": "KXUCLTOTAL-26DEC08AVLPSG-3",
+     "ts": 1796765671,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401915286",
+   "event": "KXUCLGAME-26DEC08AVLPSG",
+   "goals": 2,
+   "ht": 1796762971,
+   "ko": 1796760000,
+   "labels": {
+    "away": "O+D-",
+    "home": "O-D+"
+   },
+   "league": "UCL",
+   "logged": "2026-12-08T22:00:47.716484+00:00",
+   "timed": 2,
+   "title": "Aston Villa v Paris Saint-Germain",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-08",
+   "entries": [
+    {
+     "ask": 0.52,
+     "bid": 0.51,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.52,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Barcelona",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.54,
+      "depth": 16507.77,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": "home",
+     "ticker": "KXUCLGAME-26DEC08BARMCI-BAR",
+     "ts": 1796756400,
+     "v2": true,
+     "won": false
+    }
+   ],
+   "espn_id": "401915285",
+   "event": "KXUCLGAME-26DEC08BARMCI",
+   "goals": 3,
+   "ht": 1796762972,
+   "ko": 1796760000,
+   "labels": {
+    "away": "O-D-",
+    "home": "O+D-"
+   },
+   "league": "UCL",
+   "logged": "2026-12-08T22:00:47.716484+00:00",
+   "timed": 2,
+   "title": "Barcelona v Manchester City",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-08",
+   "entries": [],
+   "espn_id": "401915284",
+   "event": "KXUCLGAME-26DEC08BMUSLA",
+   "goals": 8,
+   "ht": 1796762972,
+   "ko": 1796760000,
+   "labels": {
+    "away": null,
+    "home": null
+   },
+   "league": "UCL",
+   "logged": "2026-12-08T22:00:47.716484+00:00",
+   "timed": 7,
+   "title": "Bayern Munich v Slavia Prague",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-08",
+   "entries": [
+    {
+     "ask": 0.52,
+     "bid": 0.51,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.52,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Manchester United",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.54,
+      "depth": 4420.3,
+      "filled": true,
+      "roi": 0.8519
+     },
+     "team": "home",
+     "ticker": "KXUCLGAME-26DEC08MUNRBL-MUN",
+     "ts": 1796756400,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401915371",
+   "event": "KXUCLGAME-26DEC08MUNRBL",
+   "goals": 2,
+   "ht": 1796762973,
+   "ko": 1796760000,
+   "labels": {
+    "away": "O+D-",
+    "home": "O-D+"
+   },
+   "league": "UCL",
+   "logged": "2026-12-08T22:00:47.716484+00:00",
+   "timed": 2,
+   "title": "Manchester United v RB Leipzig",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-08",
+   "entries": [
+    {
+     "ask": 0.48,
+     "bid": 0.47,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.475,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Napoli",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.5,
+      "depth": 127.44,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": "home",
+     "ticker": "KXUCLGAME-26DEC08NAPBRU-NAP",
+     "ts": 1796756400,
+     "v2": true,
+     "won": false
+    },
+    {
+     "ask": 0.55,
+     "bid": 0.54,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.55,
+      "filled": true,
+      "roi": 0.8182
+     },
+     "mom": "m75",
+     "name": "Over 2.5 goals scored",
+     "score": "1-1",
+     "side": "yes",
+     "strike": 2.5,
+     "taker": {
+      "cost": 0.57,
+      "depth": 456.7,
+      "filled": true,
+      "roi": 0.7544
+     },
+     "team": null,
+     "ticker": "KXUCLTOTAL-26DEC08NAPBRU-3",
+     "ts": 1796765674,
+     "v2": true,
+     "won": true
+    },
+    {
+     "ask": 0.84,
+     "bid": 0.83,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.84,
+      "filled": true,
+      "roi": 0.1905
+     },
+     "mom": "m75",
+     "name": "Over 3.5 goals scored",
+     "score": "1-1",
+     "side": "no",
+     "strike": 3.5,
+     "taker": {
+      "cost": 0.85,
+      "depth": 446.13,
+      "filled": true,
+      "roi": 0.1765
+     },
+     "team": null,
+     "ticker": "KXUCLTOTAL-26DEC08NAPBRU-4",
+     "ts": 1796765674,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401915287",
+   "event": "KXUCLGAME-26DEC08NAPBRU",
+   "goals": 3,
+   "ht": 1796762974,
+   "ko": 1796760000,
+   "labels": {
+    "away": "O+D-",
+    "home": "O-D-"
+   },
+   "league": "UCL",
+   "logged": "2026-12-08T22:00:47.716484+00:00",
+   "timed": 3,
+   "title": "Napoli v Club Brugge",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-08",
+   "entries": [],
+   "espn_id": "401915288",
+   "event": "KXUCLGAME-26DEC08ROMSPO",
+   "goals": 0,
+   "ht": 1796763620,
+   "ko": 1796760000,
+   "labels": {
+    "away": null,
+    "home": null
+   },
+   "league": "UCL",
+   "logged": "2026-12-08T22:00:47.716484+00:00",
+   "timed": 0,
+   "title": "AS Roma v Sporting CP",
    "version": "soccerp4-v1"
   }
  ],
