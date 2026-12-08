@@ -126,7 +126,7 @@
    "time": "after-hours"
   }
  ],
- "calendar_at": "2026-12-08T16:00:43Z",
+ "calendar_at": "2026-12-08T17:00:39Z",
  "kpi_reads": [
   {
    "at": "2026-11-07T03:49:31Z",
@@ -9821,9 +9821,19 @@
     "width": 738888.8888888955
    },
    "sym": "COST"
+  },
+  {
+   "at": "2026-12-08T17:01:31Z",
+   "event": "KXCOST-26DECCARDS",
+   "read": {
+    "median": 151400000.0,
+    "rungs": 10,
+    "width": 738888.8888888955
+   },
+   "sym": "COST"
   }
  ],
- "last_run": "2026-12-08T16:01:35Z",
+ "last_run": "2026-12-08T17:01:32Z",
  "predictions": [
   {
    "call": {
