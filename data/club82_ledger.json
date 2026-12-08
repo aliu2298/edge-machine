@@ -283,6 +283,13 @@
    },
    {
     "median": 0.0,
+    "n": 6,
+    "name": "Galatasaray",
+    "rate": 0.5,
+    "safe": null
+   },
+   {
+    "median": 0.0,
     "n": 14,
     "name": "Hull City",
     "rate": 0.5,
@@ -346,9 +353,9 @@
    },
    {
     "median": -0.5,
-    "n": 5,
+    "n": 6,
     "name": "AEK Athens",
-    "rate": 0.2,
+    "rate": 0.3333,
     "safe": null
    },
    {
@@ -497,13 +504,6 @@
     "name": "Fulham",
     "rate": 0.2143,
     "safe": 0.5
-   },
-   {
-    "median": -0.5,
-    "n": 5,
-    "name": "Galatasaray",
-    "rate": 0.4,
-    "safe": null
    },
    {
     "median": -0.5,
@@ -1363,13 +1363,6 @@
    },
    {
     "median": -0.5,
-    "n": 5,
-    "name": "AEK Athens",
-    "rate": 0.4,
-    "safe": null
-   },
-   {
-    "median": -0.5,
     "n": 20,
     "name": "AS Roma",
     "rate": 0.4,
@@ -1422,13 +1415,6 @@
     "n": 6,
     "name": "Feyenoord Rotterdam",
     "rate": 0.5,
-    "safe": null
-   },
-   {
-    "median": -0.5,
-    "n": 5,
-    "name": "Galatasaray",
-    "rate": 0.4,
     "safe": null
    },
    {
@@ -1524,10 +1510,24 @@
    },
    {
     "median": -1.0,
+    "n": 6,
+    "name": "AEK Athens",
+    "rate": 0.3333,
+    "safe": null
+   },
+   {
+    "median": -1.0,
     "n": 14,
     "name": "Crystal Palace",
     "rate": 0.3571,
     "safe": 5.5
+   },
+   {
+    "median": -1.0,
+    "n": 6,
+    "name": "Galatasaray",
+    "rate": 0.3333,
+    "safe": null
    },
    {
     "median": -1.0,
@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-08",
- "last_run": "2026-12-08T22:00:36.927117+00:00",
+ "last_run": "2026-12-08T23:00:38.652817+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -2059,7 +2059,9 @@
      "match": "AS Roma v Sporting CP",
      "matches": "club82_tt15_blind:KXUCLTEAMTOTAL-26DEC08ROMSPO:home",
      "opponent": "Sporting CP",
+     "payout": 0.0,
      "price": 0.71,
+     "profit": -100.0,
      "qualifying_teams": [
       "AS Roma"
      ],
@@ -2068,9 +2070,10 @@
       "home": "16/19"
      },
      "rule": "club82_tt15",
+     "settled": "2026-12-08T23:00:38.652817+00:00",
      "side": "yes",
      "start": "2026-12-08T20:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "AS Roma",
      "team_side": "home",
      "ticker": "KXUCLTEAMTOTAL-26DEC08ROMSPO-ROM2"
@@ -9318,16 +9321,19 @@
      "logged": "2026-12-08T19:15:47.742477+00:00",
      "match": "AEK Athens v Galatasaray",
      "opponent": "Galatasaray",
+     "payout": 1.0,
      "price": 0.45,
+     "profit": 113.98,
      "qualifying": false,
      "rates": {
       "away": "2/5",
       "home": "1/5"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-08T23:00:38.652817+00:00",
      "side": "yes",
      "start": "2026-12-08T20:00Z",
-     "status": "open",
+     "status": "won",
      "team": "AEK Athens",
      "team_side": "home",
      "ticker": "KXUCLTEAMTOTAL-26DEC08AEKGAL-AEK2"
@@ -9373,16 +9379,19 @@
      "logged": "2026-12-08T19:15:47.742477+00:00",
      "match": "AS Roma v Sporting CP",
      "opponent": "Sporting CP",
+     "payout": 0.0,
      "price": 0.71,
+     "profit": -100.0,
      "qualifying": true,
      "rates": {
       "away": "4/5",
       "home": "16/19"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-08T23:00:38.652817+00:00",
      "side": "yes",
      "start": "2026-12-08T20:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "AS Roma",
      "team_side": "home",
      "ticker": "KXUCLTEAMTOTAL-26DEC08ROMSPO-ROM2"
@@ -9399,16 +9408,19 @@
      "logged": "2026-12-08T19:15:47.742477+00:00",
      "match": "AS Roma v Sporting CP",
      "opponent": "AS Roma",
+     "payout": 0.0,
      "price": 0.31,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "4/5",
       "home": "16/19"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-08T23:00:38.652817+00:00",
      "side": "yes",
      "start": "2026-12-08T20:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Sporting CP",
      "team_side": "away",
      "ticker": "KXUCLTEAMTOTAL-26DEC08ROMSPO-SPO2"
@@ -9657,16 +9669,19 @@
      "logged": "2026-12-08T19:15:47.742477+00:00",
      "match": "Napoli v Club Brugge",
      "opponent": "Club Brugge",
+     "payout": 1.0,
      "price": 0.68,
+     "profit": 43.84,
      "qualifying": false,
      "rates": {
       "away": "4/5",
       "home": "7/19"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-08T23:00:38.652817+00:00",
      "side": "yes",
      "start": "2026-12-08T20:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Napoli",
      "team_side": "home",
      "ticker": "KXUCLTEAMTOTAL-26DEC08NAPBRU-NAP2"
@@ -9683,16 +9698,19 @@
      "logged": "2026-12-08T19:15:47.742477+00:00",
      "match": "Napoli v Club Brugge",
      "opponent": "Napoli",
+     "payout": 0.0,
      "price": 0.46,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "4/5",
       "home": "7/19"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-08T23:00:38.652817+00:00",
      "side": "yes",
      "start": "2026-12-08T20:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Club Brugge",
      "team_side": "away",
      "ticker": "KXUCLTEAMTOTAL-26DEC08NAPBRU-BRU2"
@@ -12709,7 +12727,9 @@
      "logged": "2026-12-08T19:15:47.742477+00:00",
      "match": "AS Roma v Sporting CP",
      "opponent": "Sporting CP",
+     "payout": 0.0,
      "price": 0.71,
+     "profit": -100.0,
      "qualifying_teams": [
       "AS Roma"
      ],
@@ -12717,9 +12737,10 @@
      "rated_team": "AS Roma",
      "rule": "club82_v2_tt15_cushion",
      "rung": 1.5,
+     "settled": "2026-12-08T23:00:38.652817+00:00",
      "side": "yes",
      "start": "2026-12-08T20:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "AS Roma",
      "team_side": "home",
      "ticker": "KXUCLTEAMTOTAL-26DEC08ROMSPO-ROM2",
@@ -13152,7 +13173,9 @@
      "logged": "2026-12-08T19:15:47.742477+00:00",
      "match": "AS Roma v Sporting CP",
      "opponent": "Sporting CP",
+     "payout": 0.0,
      "price": 0.71,
+     "profit": -100.0,
      "qualifying_teams": [
       "AS Roma"
      ],
@@ -13160,9 +13183,10 @@
      "rated_team": "AS Roma",
      "rule": "club82_v2_tt15_value",
      "rung": 1.5,
+     "settled": "2026-12-08T23:00:38.652817+00:00",
      "side": "yes",
      "start": "2026-12-08T20:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "AS Roma",
      "team_side": "home",
      "ticker": "KXUCLTEAMTOTAL-26DEC08ROMSPO-ROM2",
@@ -14374,11 +14398,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-05T20:00:29.974807+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-05T21:00:32.909427+00:00",
    "due": 0,
    "new": 0
@@ -14625,6 +14644,11 @@
   },
   {
    "at": "2026-12-08T22:00:36.927117+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-08T23:00:38.652817+00:00",
    "due": 0,
    "new": 0
   }
@@ -15417,11 +15441,11 @@
     "since": null
    },
    {
-    "hits": 1,
-    "n": 5,
+    "hits": 2,
+    "n": 6,
     "name": "AEK Athens",
     "qualifies": false,
-    "rate": 0.2,
+    "rate": 0.3333333333333333,
     "since": null
    },
    {
@@ -15481,11 +15505,11 @@
     "since": null
    },
    {
-    "hits": 2,
-    "n": 5,
+    "hits": 3,
+    "n": 6,
     "name": "Galatasaray",
     "qualifies": false,
-    "rate": 0.4,
+    "rate": 0.5,
     "since": null
    },
    {
@@ -16308,10 +16332,10 @@
    },
    {
     "hits": 2,
-    "n": 5,
+    "n": 6,
     "name": "AEK Athens",
     "qualifies": false,
-    "rate": 0.4,
+    "rate": 0.3333333333333333,
     "since": null
    },
    {
@@ -16372,10 +16396,10 @@
    },
    {
     "hits": 2,
-    "n": 5,
+    "n": 6,
     "name": "Galatasaray",
     "qualifies": false,
-    "rate": 0.4,
+    "rate": 0.3333333333333333,
     "since": null
    },
    {
