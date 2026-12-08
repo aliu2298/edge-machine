@@ -3,16 +3,9 @@
   "tt15": [
    {
     "median": 2.5,
-    "n": 21,
+    "n": 22,
     "name": "Barcelona",
-    "rate": 0.9524,
-    "safe": 1.5
-   },
-   {
-    "median": 1.5,
-    "n": 19,
-    "name": "AS Roma",
-    "rate": 0.8421,
+    "rate": 0.9545,
     "safe": 1.5
    },
    {
@@ -34,6 +27,13 @@
     "n": 21,
     "name": "Real Madrid",
     "rate": 0.7619,
+    "safe": 0.5
+   },
+   {
+    "median": 1.0,
+    "n": 20,
+    "name": "AS Roma",
+    "rate": 0.8,
     "safe": 0.5
    },
    {
@@ -66,13 +66,6 @@
    },
    {
     "median": 0.5,
-    "n": 19,
-    "name": "Aston Villa",
-    "rate": 0.5263,
-    "safe": null
-   },
-   {
-    "median": 0.5,
     "n": 14,
     "name": "Atalanta",
     "rate": 0.5714,
@@ -94,9 +87,9 @@
    },
    {
     "median": 0.5,
-    "n": 17,
+    "n": 18,
     "name": "Bayern Munich",
-    "rate": 0.7059,
+    "rate": 0.7222,
     "safe": 0.5
    },
    {
@@ -122,9 +115,9 @@
    },
    {
     "median": 0.5,
-    "n": 5,
+    "n": 6,
     "name": "Club Brugge",
-    "rate": 0.8,
+    "rate": 0.6667,
     "safe": null
    },
    {
@@ -171,9 +164,9 @@
    },
    {
     "median": 0.5,
-    "n": 19,
+    "n": 20,
     "name": "Manchester City",
-    "rate": 0.6316,
+    "rate": 0.6,
     "safe": 0.5
    },
    {
@@ -192,16 +185,16 @@
    },
    {
     "median": 0.5,
-    "n": 18,
+    "n": 19,
     "name": "Paris Saint-Germain",
-    "rate": 0.8333,
-    "safe": 1.5
+    "rate": 0.7895,
+    "safe": 0.5
    },
    {
     "median": 0.5,
-    "n": 17,
+    "n": 18,
     "name": "RB Leipzig",
-    "rate": 0.5882,
+    "rate": 0.5556,
     "safe": 0.5
    },
    {
@@ -220,9 +213,9 @@
    },
    {
     "median": 0.5,
-    "n": 5,
+    "n": 6,
     "name": "Sporting CP",
-    "rate": 0.8,
+    "rate": 0.6667,
     "safe": null
    },
    {
@@ -266,6 +259,13 @@
     "name": "Werder Bremen",
     "rate": 0.6667,
     "safe": 0.5
+   },
+   {
+    "median": 0.0,
+    "n": 20,
+    "name": "Aston Villa",
+    "rate": 0.5,
+    "safe": null
    },
    {
     "median": 0.0,
@@ -327,6 +327,13 @@
     "median": 0.0,
     "n": 16,
     "name": "Real Sociedad",
+    "rate": 0.5,
+    "safe": null
+   },
+   {
+    "median": 0.0,
+    "n": 6,
+    "name": "Slavia Prague",
     "rate": 0.5,
     "safe": null
    },
@@ -570,9 +577,9 @@
    },
    {
     "median": -0.5,
-    "n": 19,
+    "n": 20,
     "name": "Manchester United",
-    "rate": 0.3684,
+    "rate": 0.35,
     "safe": null
    },
    {
@@ -584,9 +591,9 @@
    },
    {
     "median": -0.5,
-    "n": 19,
+    "n": 20,
     "name": "Napoli",
-    "rate": 0.3684,
+    "rate": 0.4,
     "safe": null
    },
    {
@@ -644,13 +651,6 @@
     "name": "Sevilla",
     "rate": 0.4,
     "safe": 0.5
-   },
-   {
-    "median": -0.5,
-    "n": 5,
-    "name": "Slavia Prague",
-    "rate": 0.4,
-    "safe": null
    },
    {
     "median": -0.5,
@@ -950,13 +950,6 @@
    },
    {
     "median": 1.5,
-    "n": 19,
-    "name": "Napoli",
-    "rate": 0.6316,
-    "safe": 5.5
-   },
-   {
-    "median": 1.5,
     "n": 14,
     "name": "Nottingham Forest",
     "rate": 0.7143,
@@ -1048,6 +1041,13 @@
    },
    {
     "median": 1.0,
+    "n": 20,
+    "name": "Napoli",
+    "rate": 0.65,
+    "safe": 5.5
+   },
+   {
+    "median": 1.0,
     "n": 14,
     "name": "Newcastle United",
     "rate": 0.6429,
@@ -1097,9 +1097,9 @@
    },
    {
     "median": 0.5,
-    "n": 19,
+    "n": 20,
     "name": "Aston Villa",
-    "rate": 0.5263,
+    "rate": 0.55,
     "safe": 5.5
    },
    {
@@ -1139,9 +1139,9 @@
    },
    {
     "median": 0.5,
-    "n": 5,
+    "n": 6,
     "name": "Club Brugge",
-    "rate": 0.6,
+    "rate": 0.6667,
     "safe": null
    },
    {
@@ -1216,9 +1216,9 @@
    },
    {
     "median": 0.5,
-    "n": 19,
+    "n": 20,
     "name": "Manchester City",
-    "rate": 0.5263,
+    "rate": 0.55,
     "safe": 5.5
    },
    {
@@ -1279,9 +1279,9 @@
    },
    {
     "median": 0.5,
-    "n": 5,
-    "name": "Slavia Prague",
-    "rate": 0.6,
+    "n": 6,
+    "name": "Sporting CP",
+    "rate": 0.5,
     "safe": null
    },
    {
@@ -1348,6 +1348,20 @@
     "safe": 5.5
    },
    {
+    "median": 0.0,
+    "n": 20,
+    "name": "Manchester United",
+    "rate": 0.5,
+    "safe": 5.5
+   },
+   {
+    "median": 0.0,
+    "n": 6,
+    "name": "Slavia Prague",
+    "rate": 0.5,
+    "safe": null
+   },
+   {
     "median": -0.5,
     "n": 5,
     "name": "AEK Athens",
@@ -1356,9 +1370,9 @@
    },
    {
     "median": -0.5,
-    "n": 19,
+    "n": 20,
     "name": "AS Roma",
-    "rate": 0.3684,
+    "rate": 0.4,
     "safe": 6.5
    },
    {
@@ -1370,9 +1384,9 @@
    },
    {
     "median": -0.5,
-    "n": 17,
+    "n": 18,
     "name": "Bayern Munich",
-    "rate": 0.4706,
+    "rate": 0.4444,
     "safe": 6.5
    },
    {
@@ -1440,13 +1454,6 @@
    },
    {
     "median": -0.5,
-    "n": 19,
-    "name": "Manchester United",
-    "rate": 0.4737,
-    "safe": 5.5
-   },
-   {
-    "median": -0.5,
     "n": 14,
     "name": "Monza",
     "rate": 0.4286,
@@ -1454,16 +1461,16 @@
    },
    {
     "median": -0.5,
-    "n": 18,
+    "n": 19,
     "name": "Paris Saint-Germain",
-    "rate": 0.3889,
+    "rate": 0.4211,
     "safe": 6.5
    },
    {
     "median": -0.5,
-    "n": 17,
+    "n": 18,
     "name": "RB Leipzig",
-    "rate": 0.2353,
+    "rate": 0.2778,
     "safe": 6.5
    },
    {
@@ -1491,13 +1498,6 @@
     "median": -0.5,
     "n": 5,
     "name": "Slovan Bratislava",
-    "rate": 0.4,
-    "safe": null
-   },
-   {
-    "median": -0.5,
-    "n": 5,
-    "name": "Sporting CP",
     "rate": 0.4,
     "safe": null
    },
@@ -1552,16 +1552,16 @@
    },
    {
     "median": -1.5,
-    "n": 21,
+    "n": 22,
     "name": "Barcelona",
-    "rate": 0.2857,
-    "safe": 7.5
+    "rate": 0.3182,
+    "safe": 6.5
    }
   ]
  },
  "error": null,
  "games_through": "2026-12-08",
- "last_run": "2026-12-08T21:00:35.753870+00:00",
+ "last_run": "2026-12-08T22:00:36.927117+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -2088,7 +2088,9 @@
      "match": "Aston Villa v Paris Saint-Germain",
      "matches": "club82_tt15_blind:KXUCLTEAMTOTAL-26DEC08AVLPSG:away",
      "opponent": "Aston Villa",
+     "payout": 0.0,
      "price": 0.61,
+     "profit": -100.0,
      "qualifying_teams": [
       "Paris Saint-Germain"
      ],
@@ -2097,9 +2099,10 @@
       "home": "10/19"
      },
      "rule": "club82_tt15",
+     "settled": "2026-12-08T22:00:36.927117+00:00",
      "side": "yes",
      "start": "2026-12-08T20:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Paris Saint-Germain",
      "team_side": "away",
      "ticker": "KXUCLTEAMTOTAL-26DEC08AVLPSG-PSG2"
@@ -2117,7 +2120,9 @@
      "match": "Barcelona v Manchester City",
      "matches": "club82_tt15_blind:KXUCLTEAMTOTAL-26DEC08BARMCI:home",
      "opponent": "Manchester City",
+     "payout": 1.0,
      "price": 0.64,
+     "profit": 52.41,
      "qualifying_teams": [
       "Barcelona"
      ],
@@ -2126,9 +2131,10 @@
       "home": "20/21"
      },
      "rule": "club82_tt15",
+     "settled": "2026-12-08T22:00:36.927117+00:00",
      "side": "yes",
      "start": "2026-12-08T20:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Barcelona",
      "team_side": "home",
      "ticker": "KXUCLTEAMTOTAL-26DEC08BARMCI-BAR2"
@@ -9338,16 +9344,19 @@
      "logged": "2026-12-08T19:15:47.742477+00:00",
      "match": "AEK Athens v Galatasaray",
      "opponent": "AEK Athens",
+     "payout": 1.0,
      "price": 0.43,
+     "profit": 123.64,
      "qualifying": false,
      "rates": {
       "away": "2/5",
       "home": "1/5"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-08T22:00:36.927117+00:00",
      "side": "yes",
      "start": "2026-12-08T20:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Galatasaray",
      "team_side": "away",
      "ticker": "KXUCLTEAMTOTAL-26DEC08AEKGAL-GAL2"
@@ -9416,16 +9425,19 @@
      "logged": "2026-12-08T19:15:47.742477+00:00",
      "match": "Aston Villa v Paris Saint-Germain",
      "opponent": "Paris Saint-Germain",
+     "payout": 0.0,
      "price": 0.44,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "15/18",
       "home": "10/19"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-08T22:00:36.927117+00:00",
      "side": "yes",
      "start": "2026-12-08T20:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Aston Villa",
      "team_side": "home",
      "ticker": "KXUCLTEAMTOTAL-26DEC08AVLPSG-AVL2"
@@ -9442,16 +9454,19 @@
      "logged": "2026-12-08T19:15:47.742477+00:00",
      "match": "Aston Villa v Paris Saint-Germain",
      "opponent": "Aston Villa",
+     "payout": 0.0,
      "price": 0.61,
+     "profit": -100.0,
      "qualifying": true,
      "rates": {
       "away": "15/18",
       "home": "10/19"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-08T22:00:36.927117+00:00",
      "side": "yes",
      "start": "2026-12-08T20:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Paris Saint-Germain",
      "team_side": "away",
      "ticker": "KXUCLTEAMTOTAL-26DEC08AVLPSG-PSG2"
@@ -9468,16 +9483,19 @@
      "logged": "2026-12-08T19:15:47.742477+00:00",
      "match": "Barcelona v Manchester City",
      "opponent": "Manchester City",
+     "payout": 1.0,
      "price": 0.64,
+     "profit": 52.41,
      "qualifying": true,
      "rates": {
       "away": "12/19",
       "home": "20/21"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-08T22:00:36.927117+00:00",
      "side": "yes",
      "start": "2026-12-08T20:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Barcelona",
      "team_side": "home",
      "ticker": "KXUCLTEAMTOTAL-26DEC08BARMCI-BAR2"
@@ -9494,16 +9512,19 @@
      "logged": "2026-12-08T19:15:47.742477+00:00",
      "match": "Barcelona v Manchester City",
      "opponent": "Barcelona",
+     "payout": 0.0,
      "price": 0.51,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "12/19",
       "home": "20/21"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-08T22:00:36.927117+00:00",
      "side": "yes",
      "start": "2026-12-08T20:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Manchester City",
      "team_side": "away",
      "ticker": "KXUCLTEAMTOTAL-26DEC08BARMCI-MCI2"
@@ -9520,16 +9541,19 @@
      "logged": "2026-12-08T19:15:47.742477+00:00",
      "match": "Bayern Munich v Slavia Prague",
      "opponent": "Slavia Prague",
+     "payout": 1.0,
      "price": 0.86,
+     "profit": 15.15,
      "qualifying": false,
      "rates": {
       "away": "2/5",
       "home": "12/17"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-08T22:00:36.927117+00:00",
      "side": "yes",
      "start": "2026-12-08T20:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Bayern Munich",
      "team_side": "home",
      "ticker": "KXUCLTEAMTOTAL-26DEC08BMUSLA-BMU2"
@@ -9575,16 +9599,19 @@
      "logged": "2026-12-08T19:15:47.742477+00:00",
      "match": "Manchester United v RB Leipzig",
      "opponent": "RB Leipzig",
+     "payout": 0.0,
      "price": 0.65,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "10/17",
       "home": "7/19"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-08T22:00:36.927117+00:00",
      "side": "yes",
      "start": "2026-12-08T20:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Manchester United",
      "team_side": "home",
      "ticker": "KXUCLTEAMTOTAL-26DEC08MUNRBL-MUN2"
@@ -9601,16 +9628,19 @@
      "logged": "2026-12-08T19:15:47.742477+00:00",
      "match": "Manchester United v RB Leipzig",
      "opponent": "Manchester United",
+     "payout": 0.0,
      "price": 0.52,
+     "profit": -100.0,
      "qualifying": false,
      "rates": {
       "away": "10/17",
       "home": "7/19"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-08T22:00:36.927117+00:00",
      "side": "yes",
      "start": "2026-12-08T20:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "RB Leipzig",
      "team_side": "away",
      "ticker": "KXUCLTEAMTOTAL-26DEC08MUNRBL-RBL2"
@@ -12710,7 +12740,9 @@
      "logged": "2026-12-08T19:15:47.742477+00:00",
      "match": "Aston Villa v Paris Saint-Germain",
      "opponent": "Aston Villa",
+     "payout": 0.0,
      "price": 0.61,
+     "profit": -100.0,
      "qualifying_teams": [
       "Paris Saint-Germain"
      ],
@@ -12718,9 +12750,10 @@
      "rated_team": "Paris Saint-Germain",
      "rule": "club82_v2_tt15_cushion",
      "rung": 1.5,
+     "settled": "2026-12-08T22:00:36.927117+00:00",
      "side": "yes",
      "start": "2026-12-08T20:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Paris Saint-Germain",
      "team_side": "away",
      "ticker": "KXUCLTEAMTOTAL-26DEC08AVLPSG-PSG2",
@@ -12741,7 +12774,9 @@
      "logged": "2026-12-08T19:15:47.742477+00:00",
      "match": "Barcelona v Manchester City",
      "opponent": "Manchester City",
+     "payout": 1.0,
      "price": 0.64,
+     "profit": 52.41,
      "qualifying_teams": [
       "Barcelona"
      ],
@@ -12749,9 +12784,10 @@
      "rated_team": "Barcelona",
      "rule": "club82_v2_tt15_cushion",
      "rung": 1.5,
+     "settled": "2026-12-08T22:00:36.927117+00:00",
      "side": "yes",
      "start": "2026-12-08T20:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Barcelona",
      "team_side": "home",
      "ticker": "KXUCLTEAMTOTAL-26DEC08BARMCI-BAR2",
@@ -13147,7 +13183,9 @@
      "logged": "2026-12-08T19:15:47.742477+00:00",
      "match": "Aston Villa v Paris Saint-Germain",
      "opponent": "Aston Villa",
+     "payout": 0.0,
      "price": 0.61,
+     "profit": -100.0,
      "qualifying_teams": [
       "Paris Saint-Germain"
      ],
@@ -13155,9 +13193,10 @@
      "rated_team": "Paris Saint-Germain",
      "rule": "club82_v2_tt15_value",
      "rung": 1.5,
+     "settled": "2026-12-08T22:00:36.927117+00:00",
      "side": "yes",
      "start": "2026-12-08T20:00Z",
-     "status": "open",
+     "status": "lost",
      "team": "Paris Saint-Germain",
      "team_side": "away",
      "ticker": "KXUCLTEAMTOTAL-26DEC08AVLPSG-PSG2",
@@ -13178,7 +13217,9 @@
      "logged": "2026-12-08T19:15:47.742477+00:00",
      "match": "Barcelona v Manchester City",
      "opponent": "Manchester City",
+     "payout": 1.0,
      "price": 0.64,
+     "profit": 52.41,
      "qualifying_teams": [
       "Barcelona"
      ],
@@ -13186,9 +13227,10 @@
      "rated_team": "Barcelona",
      "rule": "club82_v2_tt15_value",
      "rung": 1.5,
+     "settled": "2026-12-08T22:00:36.927117+00:00",
      "side": "yes",
      "start": "2026-12-08T20:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Barcelona",
      "team_side": "home",
      "ticker": "KXUCLTEAMTOTAL-26DEC08BARMCI-BAR2",
@@ -14332,11 +14374,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-05T19:30:29.648724+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-05T20:00:29.974807+00:00",
    "due": 0,
    "new": 0
@@ -14585,6 +14622,11 @@
    "at": "2026-12-08T21:00:35.753870+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-08T22:00:36.927117+00:00",
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
@@ -14760,10 +14802,10 @@
    },
    {
     "hits": 7,
-    "n": 19,
+    "n": 20,
     "name": "Manchester United",
     "qualifies": false,
-    "rate": 0.3684210526315789,
+    "rate": 0.35,
     "since": null
    },
    {
@@ -14911,11 +14953,11 @@
     "since": null
    },
    {
-    "hits": 7,
-    "n": 19,
+    "hits": 8,
+    "n": 20,
     "name": "Napoli",
     "qualifies": false,
-    "rate": 0.3684210526315789,
+    "rate": 0.4,
     "since": null
    },
    {
@@ -15032,18 +15074,18 @@
    },
    {
     "hits": 10,
-    "n": 19,
+    "n": 20,
     "name": "Aston Villa",
     "qualifies": false,
-    "rate": 0.5263157894736842,
+    "rate": 0.5,
     "since": null
    },
    {
     "hits": 12,
-    "n": 19,
+    "n": 20,
     "name": "Manchester City",
     "qualifies": false,
-    "rate": 0.631578947368421,
+    "rate": 0.6,
     "since": null
    },
    {
@@ -15144,11 +15186,11 @@
    },
    {
     "hits": 15,
-    "n": 18,
+    "n": 19,
     "name": "Paris Saint-Germain",
-    "qualifies": true,
-    "rate": 0.8333333333333334,
-    "since": "2026-11-28"
+    "qualifies": false,
+    "rate": 0.7894736842105263,
+    "since": null
    },
    {
     "hits": 5,
@@ -15167,11 +15209,11 @@
     "since": null
    },
    {
-    "hits": 20,
-    "n": 21,
+    "hits": 21,
+    "n": 22,
     "name": "Barcelona",
     "qualifies": true,
-    "rate": 0.9523809523809523,
+    "rate": 0.9545454545454546,
     "since": "2026-09-19"
    },
    {
@@ -15200,11 +15242,11 @@
    },
    {
     "hits": 16,
-    "n": 19,
+    "n": 20,
     "name": "AS Roma",
-    "qualifies": true,
-    "rate": 0.8421052631578947,
-    "since": "2026-10-24"
+    "qualifies": false,
+    "rate": 0.8,
+    "since": null
    },
    {
     "hits": 5,
@@ -15231,11 +15273,11 @@
     "since": null
    },
    {
-    "hits": 12,
-    "n": 17,
+    "hits": 13,
+    "n": 18,
     "name": "Bayern Munich",
     "qualifies": false,
-    "rate": 0.7058823529411765,
+    "rate": 0.7222222222222222,
     "since": null
    },
    {
@@ -15296,10 +15338,10 @@
    },
    {
     "hits": 10,
-    "n": 17,
+    "n": 18,
     "name": "RB Leipzig",
     "qualifies": false,
-    "rate": 0.5882352941176471,
+    "rate": 0.5555555555555556,
     "since": null
    },
    {
@@ -15392,10 +15434,10 @@
    },
    {
     "hits": 4,
-    "n": 5,
+    "n": 6,
     "name": "Club Brugge",
     "qualifies": false,
-    "rate": 0.8,
+    "rate": 0.6666666666666666,
     "since": null
    },
    {
@@ -15432,10 +15474,10 @@
    },
    {
     "hits": 4,
-    "n": 5,
+    "n": 6,
     "name": "Sporting CP",
     "qualifies": false,
-    "rate": 0.8,
+    "rate": 0.6666666666666666,
     "since": null
    },
    {
@@ -15487,11 +15529,11 @@
     "since": null
    },
    {
-    "hits": 2,
-    "n": 5,
+    "hits": 3,
+    "n": 6,
     "name": "Slavia Prague",
     "qualifies": false,
-    "rate": 0.4,
+    "rate": 0.5,
     "since": null
    }
   ],
@@ -15649,11 +15691,11 @@
     "since": null
    },
    {
-    "hits": 9,
-    "n": 19,
+    "hits": 10,
+    "n": 20,
     "name": "Manchester United",
     "qualifies": false,
-    "rate": 0.47368421052631576,
+    "rate": 0.5,
     "since": null
    },
    {
@@ -15801,11 +15843,11 @@
     "since": null
    },
    {
-    "hits": 12,
-    "n": 19,
+    "hits": 13,
+    "n": 20,
     "name": "Napoli",
     "qualifies": false,
-    "rate": 0.631578947368421,
+    "rate": 0.65,
     "since": null
    },
    {
@@ -15921,19 +15963,19 @@
     "since": null
    },
    {
-    "hits": 10,
-    "n": 19,
+    "hits": 11,
+    "n": 20,
     "name": "Aston Villa",
     "qualifies": false,
-    "rate": 0.5263157894736842,
+    "rate": 0.55,
     "since": null
    },
    {
-    "hits": 10,
-    "n": 19,
+    "hits": 11,
+    "n": 20,
     "name": "Manchester City",
     "qualifies": false,
-    "rate": 0.5263157894736842,
+    "rate": 0.55,
     "since": null
    },
    {
@@ -16033,11 +16075,11 @@
     "since": null
    },
    {
-    "hits": 7,
-    "n": 18,
+    "hits": 8,
+    "n": 19,
     "name": "Paris Saint-Germain",
     "qualifies": false,
-    "rate": 0.3888888888888889,
+    "rate": 0.42105263157894735,
     "since": null
    },
    {
@@ -16057,11 +16099,11 @@
     "since": null
    },
    {
-    "hits": 6,
-    "n": 21,
+    "hits": 7,
+    "n": 22,
     "name": "Barcelona",
     "qualifies": false,
-    "rate": 0.2857142857142857,
+    "rate": 0.3181818181818182,
     "since": null
    },
    {
@@ -16089,11 +16131,11 @@
     "since": null
    },
    {
-    "hits": 7,
-    "n": 19,
+    "hits": 8,
+    "n": 20,
     "name": "AS Roma",
     "qualifies": false,
-    "rate": 0.3684210526315789,
+    "rate": 0.4,
     "since": null
    },
    {
@@ -16122,10 +16164,10 @@
    },
    {
     "hits": 8,
-    "n": 17,
+    "n": 18,
     "name": "Bayern Munich",
     "qualifies": false,
-    "rate": 0.47058823529411764,
+    "rate": 0.4444444444444444,
     "since": null
    },
    {
@@ -16185,11 +16227,11 @@
     "since": null
    },
    {
-    "hits": 4,
-    "n": 17,
+    "hits": 5,
+    "n": 18,
     "name": "RB Leipzig",
     "qualifies": false,
-    "rate": 0.23529411764705882,
+    "rate": 0.2777777777777778,
     "since": null
    },
    {
@@ -16281,11 +16323,11 @@
     "since": null
    },
    {
-    "hits": 3,
-    "n": 5,
+    "hits": 4,
+    "n": 6,
     "name": "Club Brugge",
     "qualifies": false,
-    "rate": 0.6,
+    "rate": 0.6666666666666666,
     "since": null
    },
    {
@@ -16321,11 +16363,11 @@
     "since": null
    },
    {
-    "hits": 2,
-    "n": 5,
+    "hits": 3,
+    "n": 6,
     "name": "Sporting CP",
     "qualifies": false,
-    "rate": 0.4,
+    "rate": 0.5,
     "since": null
    },
    {
@@ -16378,10 +16420,10 @@
    },
    {
     "hits": 3,
-    "n": 5,
+    "n": 6,
     "name": "Slavia Prague",
     "qualifies": false,
-    "rate": 0.6,
+    "rate": 0.5,
     "since": null
    }
   ]
