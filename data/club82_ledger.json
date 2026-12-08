@@ -248,9 +248,16 @@
    },
    {
     "median": 0.5,
-    "n": 20,
+    "n": 6,
+    "name": "Viking FK",
+    "rate": 0.5,
+    "safe": null
+   },
+   {
+    "median": 0.5,
+    "n": 21,
     "name": "Villarreal",
-    "rate": 0.65,
+    "rate": 0.6667,
     "safe": null
    },
    {
@@ -619,9 +626,9 @@
    },
    {
     "median": -0.5,
-    "n": 5,
+    "n": 6,
     "name": "Sabah FK",
-    "rate": 0.2,
+    "rate": 0.3333,
     "safe": null
    },
    {
@@ -702,10 +709,10 @@
     "safe": null
    },
    {
-    "median": -0.5,
-    "n": 5,
-    "name": "Viking FK",
-    "rate": 0.4,
+    "median": -1.0,
+    "n": 6,
+    "name": "Feyenoord Rotterdam",
+    "rate": 0.3333,
     "safe": null
    },
    {
@@ -727,13 +734,6 @@
     "n": 14,
     "name": "Parma",
     "rate": 0.1429,
-    "safe": null
-   },
-   {
-    "median": -1.5,
-    "n": 5,
-    "name": "Feyenoord Rotterdam",
-    "rate": 0.2,
     "safe": null
    },
    {
@@ -1153,13 +1153,6 @@
    },
    {
     "median": 0.5,
-    "n": 5,
-    "name": "Feyenoord Rotterdam",
-    "rate": 0.6,
-    "safe": null
-   },
-   {
-    "median": 0.5,
     "n": 14,
     "name": "Frosinone",
     "rate": 0.5714,
@@ -1412,6 +1405,13 @@
    },
    {
     "median": -0.5,
+    "n": 6,
+    "name": "Feyenoord Rotterdam",
+    "rate": 0.5,
+    "safe": null
+   },
+   {
+    "median": -0.5,
     "n": 5,
     "name": "Galatasaray",
     "rate": 0.4,
@@ -1482,13 +1482,6 @@
    },
    {
     "median": -0.5,
-    "n": 5,
-    "name": "Sabah FK",
-    "rate": 0.4,
-    "safe": null
-   },
-   {
-    "median": -0.5,
     "n": 15,
     "name": "Sevilla",
     "rate": 0.4667,
@@ -1517,16 +1510,9 @@
    },
    {
     "median": -0.5,
-    "n": 5,
-    "name": "Viking FK",
-    "rate": 0.2,
-    "safe": null
-   },
-   {
-    "median": -0.5,
-    "n": 20,
+    "n": 21,
     "name": "Villarreal",
-    "rate": 0.45,
+    "rate": 0.4286,
     "safe": 5.5
    },
    {
@@ -1551,6 +1537,20 @@
     "safe": 7.5
    },
    {
+    "median": -1.0,
+    "n": 6,
+    "name": "Sabah FK",
+    "rate": 0.3333,
+    "safe": null
+   },
+   {
+    "median": -1.0,
+    "n": 6,
+    "name": "Viking FK",
+    "rate": 0.1667,
+    "safe": null
+   },
+   {
     "median": -1.5,
     "n": 21,
     "name": "Barcelona",
@@ -1560,8 +1560,8 @@
   ]
  },
  "error": null,
- "games_through": "2026-12-07",
- "last_run": "2026-12-08T19:15:47.742477+00:00",
+ "games_through": "2026-12-08",
+ "last_run": "2026-12-08T20:00:39.530430+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -9196,16 +9196,19 @@
      "logged": "2026-12-08T16:48:20.038061+00:00",
      "match": "Viking FK v Feyenoord Rotterdam",
      "opponent": "Feyenoord Rotterdam",
+     "payout": 1.0,
      "price": 0.61,
+     "profit": 59.58,
      "qualifying": false,
      "rates": {
       "away": "1/5",
       "home": "2/5"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-08T20:00:39.530430+00:00",
      "side": "yes",
      "start": "2026-12-08T17:45Z",
-     "status": "open",
+     "status": "won",
      "team": "Viking FK",
      "team_side": "home",
      "ticker": "KXUCLTEAMTOTAL-26DEC08VIKFEY-VIK2"
@@ -9222,16 +9225,19 @@
      "logged": "2026-12-08T16:48:20.038061+00:00",
      "match": "Viking FK v Feyenoord Rotterdam",
      "opponent": "Viking FK",
+     "payout": 1.0,
      "price": 0.51,
+     "profit": 89.58,
      "qualifying": false,
      "rates": {
       "away": "1/5",
       "home": "2/5"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-08T20:00:39.530430+00:00",
      "side": "yes",
      "start": "2026-12-08T17:45Z",
-     "status": "open",
+     "status": "won",
      "team": "Feyenoord Rotterdam",
      "team_side": "away",
      "ticker": "KXUCLTEAMTOTAL-26DEC08VIKFEY-FEY2"
@@ -9248,16 +9254,19 @@
      "logged": "2026-12-08T16:48:20.038061+00:00",
      "match": "Villarreal v Sabah FK",
      "opponent": "Sabah FK",
+     "payout": 1.0,
      "price": 0.85,
+     "profit": 16.42,
      "qualifying": false,
      "rates": {
       "away": "1/5",
       "home": "13/20"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-08T20:00:39.530430+00:00",
      "side": "yes",
      "start": "2026-12-08T17:45Z",
-     "status": "open",
+     "status": "won",
      "team": "Villarreal",
      "team_side": "home",
      "ticker": "KXUCLTEAMTOTAL-26DEC08VILSBH-VIL2"
@@ -9274,16 +9283,19 @@
      "logged": "2026-12-08T16:48:20.038061+00:00",
      "match": "Villarreal v Sabah FK",
      "opponent": "Villarreal",
+     "payout": 1.0,
      "price": 0.24,
+     "profit": 295.62,
      "qualifying": false,
      "rates": {
       "away": "1/5",
       "home": "13/20"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-08T20:00:39.530430+00:00",
      "side": "yes",
      "start": "2026-12-08T17:45Z",
-     "status": "open",
+     "status": "won",
      "team": "Sabah FK",
      "team_side": "away",
      "ticker": "KXUCLTEAMTOTAL-26DEC08VILSBH-SBH2"
@@ -14317,11 +14329,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-05T19:00:31.432332+00:00",
-   "due": 7,
-   "new": 17
-  },
-  {
    "at": "2026-12-05T19:15:29.864683+00:00",
    "due": 2,
    "new": 0
@@ -14570,6 +14577,11 @@
    "at": "2026-12-08T19:15:47.742477+00:00",
    "due": 7,
    "new": 23
+  },
+  {
+   "at": "2026-12-08T20:00:39.530430+00:00",
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
@@ -14633,11 +14645,11 @@
     "since": null
    },
    {
-    "hits": 13,
-    "n": 20,
+    "hits": 14,
+    "n": 21,
     "name": "Villarreal",
     "qualifies": false,
-    "rate": 0.65,
+    "rate": 0.6666666666666666,
     "since": null
    },
    {
@@ -15393,19 +15405,19 @@
     "since": null
    },
    {
-    "hits": 1,
-    "n": 5,
+    "hits": 2,
+    "n": 6,
     "name": "Feyenoord Rotterdam",
     "qualifies": false,
-    "rate": 0.2,
+    "rate": 0.3333333333333333,
     "since": null
    },
    {
-    "hits": 2,
-    "n": 5,
+    "hits": 3,
+    "n": 6,
     "name": "Viking FK",
     "qualifies": false,
-    "rate": 0.4,
+    "rate": 0.5,
     "since": null
    },
    {
@@ -15465,11 +15477,11 @@
     "since": null
    },
    {
-    "hits": 1,
-    "n": 5,
+    "hits": 2,
+    "n": 6,
     "name": "Sabah FK",
     "qualifies": false,
-    "rate": 0.2,
+    "rate": 0.3333333333333333,
     "since": null
    },
    {
@@ -15524,10 +15536,10 @@
    },
    {
     "hits": 9,
-    "n": 20,
+    "n": 21,
     "name": "Villarreal",
     "qualifies": false,
-    "rate": 0.45,
+    "rate": 0.42857142857142855,
     "since": null
    },
    {
@@ -16284,18 +16296,18 @@
    },
    {
     "hits": 3,
-    "n": 5,
+    "n": 6,
     "name": "Feyenoord Rotterdam",
     "qualifies": false,
-    "rate": 0.6,
+    "rate": 0.5,
     "since": null
    },
    {
     "hits": 1,
-    "n": 5,
+    "n": 6,
     "name": "Viking FK",
     "qualifies": false,
-    "rate": 0.2,
+    "rate": 0.16666666666666666,
     "since": null
    },
    {
@@ -16356,10 +16368,10 @@
    },
    {
     "hits": 2,
-    "n": 5,
+    "n": 6,
     "name": "Sabah FK",
     "qualifies": false,
-    "rate": 0.4,
+    "rate": 0.3333333333333333,
     "since": null
    },
    {
