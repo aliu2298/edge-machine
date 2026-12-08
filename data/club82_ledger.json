@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-07",
- "last_run": "2026-12-08T05:06:00.464601+00:00",
+ "last_run": "2026-12-08T16:48:20.038061+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -9096,6 +9096,110 @@
      "team": "Cagliari",
      "team_side": "away",
      "ticker": "KXSERIEATEAMTOTAL-26DEC07FIOCAG-CAG2"
+    },
+    {
+     "ask": 0.61,
+     "bid": 0.6,
+     "event": "KXUCLTEAMTOTAL-26DEC08VIKFEY",
+     "id": "club82_tt15_blind:KXUCLTEAMTOTAL-26DEC08VIKFEY:home",
+     "kind": "tt15",
+     "lead_min": 56.7,
+     "league": "Champions League",
+     "line": 1.5,
+     "logged": "2026-12-08T16:48:20.038061+00:00",
+     "match": "Viking FK v Feyenoord Rotterdam",
+     "opponent": "Feyenoord Rotterdam",
+     "price": 0.61,
+     "qualifying": false,
+     "rates": {
+      "away": "1/5",
+      "home": "2/5"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-08T17:45Z",
+     "status": "open",
+     "team": "Viking FK",
+     "team_side": "home",
+     "ticker": "KXUCLTEAMTOTAL-26DEC08VIKFEY-VIK2"
+    },
+    {
+     "ask": 0.51,
+     "bid": 0.5,
+     "event": "KXUCLTEAMTOTAL-26DEC08VIKFEY",
+     "id": "club82_tt15_blind:KXUCLTEAMTOTAL-26DEC08VIKFEY:away",
+     "kind": "tt15",
+     "lead_min": 56.7,
+     "league": "Champions League",
+     "line": 1.5,
+     "logged": "2026-12-08T16:48:20.038061+00:00",
+     "match": "Viking FK v Feyenoord Rotterdam",
+     "opponent": "Viking FK",
+     "price": 0.51,
+     "qualifying": false,
+     "rates": {
+      "away": "1/5",
+      "home": "2/5"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-08T17:45Z",
+     "status": "open",
+     "team": "Feyenoord Rotterdam",
+     "team_side": "away",
+     "ticker": "KXUCLTEAMTOTAL-26DEC08VIKFEY-FEY2"
+    },
+    {
+     "ask": 0.85,
+     "bid": 0.83,
+     "event": "KXUCLTEAMTOTAL-26DEC08VILSBH",
+     "id": "club82_tt15_blind:KXUCLTEAMTOTAL-26DEC08VILSBH:home",
+     "kind": "tt15",
+     "lead_min": 56.7,
+     "league": "Champions League",
+     "line": 1.5,
+     "logged": "2026-12-08T16:48:20.038061+00:00",
+     "match": "Villarreal v Sabah FK",
+     "opponent": "Sabah FK",
+     "price": 0.85,
+     "qualifying": false,
+     "rates": {
+      "away": "1/5",
+      "home": "13/20"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-08T17:45Z",
+     "status": "open",
+     "team": "Villarreal",
+     "team_side": "home",
+     "ticker": "KXUCLTEAMTOTAL-26DEC08VILSBH-VIL2"
+    },
+    {
+     "ask": 0.24,
+     "bid": 0.23,
+     "event": "KXUCLTEAMTOTAL-26DEC08VILSBH",
+     "id": "club82_tt15_blind:KXUCLTEAMTOTAL-26DEC08VILSBH:away",
+     "kind": "tt15",
+     "lead_min": 56.7,
+     "league": "Champions League",
+     "line": 1.5,
+     "logged": "2026-12-08T16:48:20.038061+00:00",
+     "match": "Villarreal v Sabah FK",
+     "opponent": "Villarreal",
+     "price": 0.24,
+     "qualifying": false,
+     "rates": {
+      "away": "1/5",
+      "home": "13/20"
+     },
+     "rule": "club82_tt15_blind",
+     "side": "yes",
+     "start": "2026-12-08T17:45Z",
+     "status": "open",
+     "team": "Sabah FK",
+     "team_side": "away",
+     "ticker": "KXUCLTEAMTOTAL-26DEC08VILSBH-SBH2"
     }
    ]
   },
@@ -13576,11 +13680,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-05T15:30:32.933773+00:00",
-   "due": 1,
-   "new": 2
-  },
-  {
    "at": "2026-12-05T16:00:33.673917+00:00",
    "due": 0,
    "new": 0
@@ -13829,11 +13928,18 @@
    "at": "2026-12-08T05:06:00.464601+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-08T16:48:20.038061+00:00",
+   "due": 2,
+   "new": 4
   }
  ],
  "schedule": [
   "2026-12-08T17:45Z",
-  "2026-12-08T20:00Z"
+  "2026-12-08T20:00Z",
+  "2026-12-09T17:45Z",
+  "2026-12-09T19:00Z"
  ],
  "skips": {
   "tt15:2026-12-05T14:30Z:RB Leipzig v Mainz:away": {
