@@ -1450,6 +1450,14 @@
    "at": "2026-12-08T16:04:13.460852+00:00",
    "pool": "duplicate"
   },
+  "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXUCLCORNERS-26DEC09RBBCOM-11\", \"a\"]]": {
+   "at": "2026-12-09T13:52:13.880930+00:00",
+   "pool": "entered"
+  },
+  "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXUCLCORNERS-26DEC09SLOSHA-11\", \"a\"]]": {
+   "at": "2026-12-09T13:52:13.880930+00:00",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"corners_fav_no\", [\"corners_fav_no:KXEPLCORNERS-26DEC02LFCSUN-12\", \"b\"]]": {
    "at": "2026-12-02T15:36:08.389552+00:00",
    "mirror": "entered",
@@ -1606,6 +1614,10 @@
   },
   "[\"sandbox\", \"corners_total_under\", [\"corners_total_under:KXLALIGACORNERS-26NOV22BARVIL-11\", \"b\"]]": {
    "at": "2026-11-22T09:04:26.236000+00:00",
+   "pool": "entered"
+  },
+  "[\"sandbox\", \"corners_ucl_fade\", [\"corners_ucl_fade:KXUCLCORNERS-26DEC09SLOSHA-8\", \"a\"]]": {
+   "at": "2026-12-09T13:52:13.880930+00:00",
    "pool": "entered"
   },
   "[\"sandbox\", \"corners_ucl_fade\", [\"corners_ucl_fade:KXUCLCORNERS-26NOV24RMAPSV-10\", \"a\"]]": {
@@ -10931,7 +10943,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-09T13:10:44.800304+00:00",
+ "last_run": "2026-12-09T13:52:13.880930+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -32225,6 +32237,81 @@
    "sport": "Crypto",
    "src": "sandbox",
    "status": "won"
+  },
+  {
+   "contract": "KXUCLCORNERS-26DEC09RBBCOM-11",
+   "entered_at": "2026-12-09T13:52:13.880930+00:00",
+   "entities": [
+    "Real Betis",
+    "Como"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXUCLCORNERS-26DEC09RBBCOM-11\", \"a\"]]",
+   "lane": "corners_fav_fade_all",
+   "logged": "2026-12-09T13:50:55+00:00",
+   "matched": [
+    "Como",
+    "Real Betis"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXUCLCORNERS-26DEC09RBBCOM-11\", \"a\"]]",
+   "price": 0.31,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXUCLCORNERS-26DEC09SLOSHA-11",
+   "entered_at": "2026-12-09T13:52:13.880930+00:00",
+   "entities": [
+    "Slovan Bratislava",
+    "Shakhtar Donetsk"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXUCLCORNERS-26DEC09SLOSHA-11\", \"a\"]]",
+   "lane": "corners_fav_fade_all",
+   "logged": "2026-12-09T13:50:55+00:00",
+   "matched": [
+    "Shakhtar Donetsk",
+    "Slovan Bratislava"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXUCLCORNERS-26DEC09SLOSHA-11\", \"a\"]]",
+   "price": 0.38,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXUCLCORNERS-26DEC09SLOSHA-8",
+   "entered_at": "2026-12-09T13:52:13.880930+00:00",
+   "entities": [
+    "Slovan Bratislava",
+    "Shakhtar Donetsk"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_ucl_fade\", [\"corners_ucl_fade:KXUCLCORNERS-26DEC09SLOSHA-8\", \"a\"]]",
+   "lane": "corners_ucl_fade",
+   "logged": "2026-12-09T13:50:55+00:00",
+   "matched": [
+    "Shakhtar Donetsk",
+    "Slovan Bratislava"
+   ],
+   "pid": "[\"sandbox\", \"corners_ucl_fade\", [\"corners_ucl_fade:KXUCLCORNERS-26DEC09SLOSHA-8\", \"a\"]]",
+   "price": 0.74,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
   }
  ],
  "registered": "2026-11-05",
