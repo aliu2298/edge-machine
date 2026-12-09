@@ -381,9 +381,9 @@
    },
    {
     "median": -0.5,
-    "n": 14,
+    "n": 15,
     "name": "Athletic Club",
-    "rate": 0.3571,
+    "rate": 0.4,
     "safe": null
    },
    {
@@ -612,9 +612,9 @@
    },
    {
     "median": -0.5,
-    "n": 14,
+    "n": 15,
     "name": "Rayo Vallecano",
-    "rate": 0.3571,
+    "rate": 0.3333,
     "safe": null
    },
    {
@@ -817,9 +817,9 @@
    },
    {
     "median": 1.5,
-    "n": 14,
+    "n": 15,
     "name": "Athletic Club",
-    "rate": 0.7143,
+    "rate": 0.6667,
     "safe": 4.5
    },
    {
@@ -1251,9 +1251,9 @@
    },
    {
     "median": 0.5,
-    "n": 14,
+    "n": 15,
     "name": "Rayo Vallecano",
-    "rate": 0.7857,
+    "rate": 0.7333,
     "safe": 5.5
    },
    {
@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-09",
- "last_run": "2026-12-09T20:00:55.534425+00:00",
+ "last_run": "2026-12-09T21:00:34.773705+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -9869,16 +9869,19 @@
      "logged": "2026-12-09T19:15:47.670790+00:00",
      "match": "Arsenal v Real Madrid",
      "opponent": "Arsenal",
+     "payout": 1.0,
      "price": 0.4,
+     "profit": 139.92,
      "qualifying": false,
      "rates": {
       "away": "16/21",
       "home": "10/19"
      },
      "rule": "club82_tt15_blind",
+     "settled": "2026-12-09T21:00:34.773705+00:00",
      "side": "yes",
      "start": "2026-12-09T20:00Z",
-     "status": "open",
+     "status": "won",
      "team": "Real Madrid",
      "team_side": "away",
      "ticker": "KXUCLTEAMTOTAL-26DEC09ARSRMA-RMA2"
@@ -14878,11 +14881,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-06T13:15:32.507583+00:00",
-   "due": 4,
-   "new": 8
-  },
-  {
    "at": "2026-12-06T13:36:01.491007+00:00",
    "due": 1,
    "new": 2
@@ -15131,11 +15129,14 @@
    "at": "2026-12-09T20:00:55.534425+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-09T21:00:34.773705+00:00",
+   "due": 0,
+   "new": 0
   }
  ],
- "schedule": [
-  "2026-12-09T20:00Z"
- ],
+ "schedule": [],
  "skips": {
   "tt15:2026-12-05T14:30Z:RB Leipzig v Mainz:away": {
    "at": "2026-12-05T13:45:29.913813+00:00",
@@ -15176,10 +15177,10 @@
    },
    {
     "hits": 5,
-    "n": 14,
+    "n": 15,
     "name": "Rayo Vallecano",
     "qualifies": false,
-    "rate": 0.35714285714285715,
+    "rate": 0.3333333333333333,
     "since": null
    },
    {
@@ -15359,11 +15360,11 @@
     "since": null
    },
    {
-    "hits": 5,
-    "n": 14,
+    "hits": 6,
+    "n": 15,
     "name": "Athletic Club",
     "qualifies": false,
-    "rate": 0.35714285714285715,
+    "rate": 0.4,
     "since": null
    },
    {
@@ -16066,10 +16067,10 @@
    },
    {
     "hits": 11,
-    "n": 14,
+    "n": 15,
     "name": "Rayo Vallecano",
     "qualifies": false,
-    "rate": 0.7857142857142857,
+    "rate": 0.7333333333333333,
     "since": null
    },
    {
@@ -16250,10 +16251,10 @@
    },
    {
     "hits": 10,
-    "n": 14,
+    "n": 15,
     "name": "Athletic Club",
     "qualifies": false,
-    "rate": 0.7142857142857143,
+    "rate": 0.6666666666666666,
     "since": null
    },
    {
