@@ -7,10 +7,10 @@
   "source": "candles@tip-30"
  },
  "error": null,
- "games_through": "2026-12-07",
+ "games_through": "2026-12-08",
  "last_live_read": "2026-12-09T02:00:36.610954+00:00",
- "last_run": "2026-12-09T02:15:33.061192+00:00",
- "last_settle": "2026-12-09T02:15:33.061192+00:00",
+ "last_run": "2026-12-09T03:00:33.928768+00:00",
+ "last_settle": "2026-12-09T03:00:33.928768+00:00",
  "looks": {
   "401909314": {
    "at": "2026-11-24T23:30:33.063986+00:00",
@@ -6019,8 +6019,10 @@
      "value": 0.0363
     },
     {
+     "actual": 65,
      "ask": 0.11,
      "bid": 0.08,
+     "cleared": -0.5,
      "direction": "under",
      "entered": "2026-12-08T23:30:32.838002+00:00",
      "fee_in": 0.0052,
@@ -22153,6 +22155,7 @@
      "bid": 0.67,
      "direction": "over",
      "entered": "2026-12-08T23:30:32.838002+00:00",
+     "fee_in": 0.015,
      "game": "BOS @ ATL",
      "game_id": "401937079",
      "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC08BOSATL-101",
@@ -22161,13 +22164,17 @@
      "night": "2026-12-08",
      "no_ask": 0.33,
      "offset": 0,
+     "payout": 1.0,
      "price": 0.69,
+     "profit": 0.295,
+     "ret": 0.4184,
      "rule": "qlines_2H_over_blind",
      "rung": 100.5,
      "section": "2H",
+     "settled": "2026-12-09T03:00:33.928768+00:00",
      "side": "yes",
      "start": "2026-12-09T00:00:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "ATL": "15/22",
       "BOS": "15/23"
@@ -23645,6 +23652,7 @@
      "bid": 0.25,
      "direction": "under",
      "entered": "2026-12-08T23:30:32.838002+00:00",
+     "fee_in": 0.0132,
      "game": "BOS @ ATL",
      "game_id": "401937079",
      "id": "qlines_2H_under_blind:KXNBA2HTOTAL-26DEC08BOSATL-115",
@@ -23653,13 +23661,17 @@
      "night": "2026-12-08",
      "no_ask": 0.75,
      "offset": 1,
+     "payout": 1.0,
      "price": 0.75,
+     "profit": 0.2368,
+     "ret": 0.3103,
      "rule": "qlines_2H_under_blind",
      "rung": 114.5,
      "section": "2H",
+     "settled": "2026-12-09T03:00:33.928768+00:00",
      "side": "no",
      "start": "2026-12-09T00:00:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "ATL": "14/22",
       "BOS": "17/23"
@@ -32738,8 +32750,10 @@
      "ticker": "KXNBA3QTOTAL-26DEC07BKNCHI-65"
     },
     {
+     "actual": 65,
      "ask": 0.11,
      "bid": 0.08,
+     "cleared": -0.5,
      "direction": "under",
      "entered": "2026-12-08T23:30:32.838002+00:00",
      "fee_in": 0.0052,
@@ -37599,6 +37613,7 @@
      "bid": 0.59,
      "direction": "over",
      "entered": "2026-12-08T23:30:32.838002+00:00",
+     "fee_in": 0.0168,
      "game": "BOS @ ATL",
      "game_id": "401937079",
      "id": "qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC08BOSATL-50",
@@ -37607,13 +37622,17 @@
      "night": "2026-12-08",
      "no_ask": 0.41,
      "offset": 1,
+     "payout": 0.0,
      "price": 0.6,
+     "profit": -0.6168,
+     "ret": -1.0,
      "rule": "qlines_4Q_over_blind",
      "rung": 49.5,
      "section": "4Q",
+     "settled": "2026-12-09T03:00:33.928768+00:00",
      "side": "yes",
      "start": "2026-12-09T00:00:00+00:00",
-     "status": "open",
+     "status": "lost",
      "teams": {
       "ATL": "16/22",
       "BOS": "16/23"
@@ -40647,6 +40666,7 @@
      "bid": 0.11,
      "direction": "under",
      "entered": "2026-12-08T23:30:32.838002+00:00",
+     "fee_in": 0.0069,
      "game": "BOS @ ATL",
      "game_id": "401937079",
      "id": "qlines_4Q_under_blind:KXNBA4QTOTAL-26DEC08BOSATL-62",
@@ -40655,13 +40675,17 @@
      "night": "2026-12-08",
      "no_ask": 0.89,
      "offset": 1,
+     "payout": 1.0,
      "price": 0.89,
+     "profit": 0.1031,
+     "ret": 0.115,
      "rule": "qlines_4Q_under_blind",
      "rung": 61.5,
      "section": "4Q",
+     "settled": "2026-12-09T03:00:33.928768+00:00",
      "side": "no",
      "start": "2026-12-09T00:00:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "ATL": "19/22",
       "BOS": "19/23"
@@ -44747,6 +44771,7 @@
      "direction": "over",
      "entered": "2026-12-08T23:30:32.838002+00:00",
      "faded_from": "qlines_4Q_over_blind",
+     "fee_in": 0.017,
      "game": "BOS @ ATL",
      "game_id": "401937079",
      "id": "qlines_fade_qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC08BOSATL-50",
@@ -44755,13 +44780,17 @@
      "night": "2026-12-08",
      "no_ask": 0.41,
      "offset": 1,
+     "payout": 1.0,
      "price": 0.41,
+     "profit": 0.573,
+     "ret": 1.3419,
      "rule": "qlines_fade_qlines_4Q_over_blind",
      "rung": 49.5,
      "section": "4Q",
+     "settled": "2026-12-09T03:00:33.928768+00:00",
      "side": "no",
      "start": "2026-12-09T00:00:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "ATL": "16/22",
       "BOS": "16/23"
@@ -45015,12 +45044,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-05T06:00:30.043515+00:00",
-   "due": 0,
-   "games": 1,
-   "new": 0
-  },
   {
    "at": "2026-12-05T12:37:35.507971+00:00",
    "due": 0,
@@ -45320,10 +45343,14 @@
    "due": 0,
    "games": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-09T03:00:33.928768+00:00",
+   "due": 0,
+   "games": 1,
+   "new": 0
   }
  ],
- "schedule": [
-  "2026-12-09T02:30:00+00:00"
- ],
+ "schedule": [],
  "version": "nba-qlines-v1"
 }
