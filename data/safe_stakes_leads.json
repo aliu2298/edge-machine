@@ -1,5 +1,42 @@
 {
  "lane": "safe_stakes",
- "updated_at": "2026-12-09T00:17:40Z",
- "leads": []
+ "updated_at": "2026-12-09T19:56:33Z",
+ "leads": [
+  {
+   "id": "DgukUTBIIA4",
+   "type": "multi",
+   "posted_utc": "2026-12-09T12:23Z",
+   "first_kickoff_utc": "2026-12-09T20:00Z",
+   "quoted_odds": 2.09,
+   "legs": [
+    {
+     "league": "Champions League",
+     "home": "Liverpool",
+     "away": "FC Porto",
+     "kickoff": "2026-12-09T20:00Z",
+     "kind": "match_result",
+     "team": "Liverpool",
+     "text": "Liverpool win v FC Porto"
+    },
+    {
+     "league": "Champions League",
+     "home": "Arsenal",
+     "away": "Real Madrid",
+     "kickoff": "2026-12-09T20:00Z",
+     "kind": "total_gte",
+     "n": 2,
+     "text": "Arsenal v Real Madrid over 1.5 goals"
+    },
+    {
+     "league": "Champions League",
+     "home": "Borussia Dortmund",
+     "away": "Internazionale",
+     "kickoff": "2026-12-09T20:00Z",
+     "kind": "total_gte",
+     "n": 2,
+     "text": "Borussia Dortmund v Inter Milan over 1.5 goals"
+    }
+   ]
+  }
+ ]
 }
