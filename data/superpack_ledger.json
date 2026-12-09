@@ -11349,7 +11349,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-09T19:34:57.173787+00:00",
+ "last_run": "2026-12-09T20:06:20.419486+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -32924,14 +32924,14 @@
    ],
    "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXUCLCORNERS-26DEC09RBBCOM-11\", \"a\"]]",
    "price": 0.31,
-   "profit": null,
+   "profit": 2.2258,
    "scope": "soccer_corners",
-   "settled": null,
+   "settled": "2026-12-09T20:05:44+00:00",
    "side": "a",
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXUCLCORNERS-26DEC09SLOSHA-11",
@@ -32949,14 +32949,14 @@
    ],
    "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXUCLCORNERS-26DEC09SLOSHA-11\", \"a\"]]",
    "price": 0.38,
-   "profit": null,
+   "profit": -1.0,
    "scope": "soccer_corners",
-   "settled": null,
+   "settled": "2026-12-09T20:05:44+00:00",
    "side": "a",
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXUCLCORNERS-26DEC09SLOSHA-8",
@@ -32974,14 +32974,14 @@
    ],
    "pid": "[\"sandbox\", \"corners_ucl_fade\", [\"corners_ucl_fade:KXUCLCORNERS-26DEC09SLOSHA-8\", \"a\"]]",
    "price": 0.74,
-   "profit": null,
+   "profit": -1.0,
    "scope": "soccer_corners",
-   "settled": null,
+   "settled": "2026-12-09T20:05:44+00:00",
    "side": "a",
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXUCLCORNERS-26DEC09LFCFCP-11",
