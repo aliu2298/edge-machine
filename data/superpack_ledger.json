@@ -1831,6 +1831,11 @@
    "entries": "entered",
    "pool": "entered"
   },
+  "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-26DEC0917-T1519.99\", \"b\"]]": {
+   "at": "2026-12-09T18:49:49.148986+00:00",
+   "entries": "entered",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-26NOV0517-T2259.99\", \"b\"]]": {
    "at": "2026-11-05T19:09:22.391845+00:00",
    "pool": "entered"
@@ -11253,11 +11258,98 @@
    "sport": "Soccer",
    "src": "sandbox",
    "status": "open"
+  },
+  {
+   "contract": "KXETHD-26DEC0917-T1519.99",
+   "entered_at": "2026-12-09T18:49:49.148986+00:00",
+   "entities": [
+    "Ethereum"
+   ],
+   "id": "superpack:[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-26DEC0917-T1519.99\", \"b\"]]",
+   "lane": "crypto_fav_band_below",
+   "logged": "2026-12-09T18:48:41+00:00",
+   "matched": [
+    "Ethereum"
+   ],
+   "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-26DEC0917-T1519.99\", \"b\"]]",
+   "price": 0.73,
+   "profit": null,
+   "scope": "crypto_fav",
+   "settled": null,
+   "side": "b",
+   "snapshot": {
+    "as_of": "2026-12-09T18:48:41+00:00",
+    "names": [
+     {
+      "bets": 8,
+      "name": "Hull City",
+      "profit": 9.2772,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 65,
+      "name": "AAA gas",
+      "profit": 8.6082,
+      "sport": "Commodities"
+     },
+     {
+      "bets": 7,
+      "name": "Tottenham Hotspur",
+      "profit": 5.049,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 5,
+      "name": "AFC Bournemouth",
+      "profit": 4.7279,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 15,
+      "name": "Ethereum",
+      "profit": 3.7821,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 5,
+      "name": "Arsenal",
+      "profit": 3.545,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Atl\u00e9tico Madrid",
+      "profit": 3.2147,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Athletic Club",
+      "profit": 2.8661,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Real Sociedad",
+      "profit": 2.7679,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Lazio",
+      "profit": 2.745,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Crypto",
+   "src": "sandbox",
+   "status": "open"
   }
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-09T18:34:53.932060+00:00",
+ "last_run": "2026-12-09T18:49:49.148986+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -33126,6 +33218,29 @@
    ],
    "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXSOLD-26DEC0917-T62.9999\", \"b\"]]",
    "price": 0.8,
+   "profit": null,
+   "scope": "crypto_fav",
+   "settled": null,
+   "side": "b",
+   "snapshot": null,
+   "sport": "Crypto",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXETHD-26DEC0917-T1519.99",
+   "entered_at": "2026-12-09T18:49:49.148986+00:00",
+   "entities": [
+    "Ethereum"
+   ],
+   "id": "superpack:[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-26DEC0917-T1519.99\", \"b\"]]",
+   "lane": "crypto_fav_band_below",
+   "logged": "2026-12-09T18:48:41+00:00",
+   "matched": [
+    "Ethereum"
+   ],
+   "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-26DEC0917-T1519.99\", \"b\"]]",
+   "price": 0.73,
    "profit": null,
    "scope": "crypto_fav",
    "settled": null,
