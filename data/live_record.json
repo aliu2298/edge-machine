@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T17:07Z",
+ "generated": "2026-12-09T18:07Z",
  "lane_note": "own-state lanes: each entry as a trade after fees (the lane's own fill, the sells it logged, the unsold remainder at the market's settled result); a bet is flat when exited at cost (within +-2% before or after fees), won above +2% after fees, else lost. Entries with a tip before 2026-11-06 18:07Z are reconstructed from the exchange order list; later ones use the sell fills the follower logged",
  "lanes": {
   "arg_dip": [
@@ -7329,7 +7329,7 @@
      "r": 0.1269,
      "side": "no",
      "st": "won",
-     "w": 0.9
+     "w": 0.1
     },
     {
      "at": "2026-11-11",
@@ -7338,7 +7338,7 @@
      "r": 0.1034,
      "side": "no",
      "st": "won",
-     "w": 0.92
+     "w": 0.1
     },
     {
      "at": "2026-11-12",
@@ -7347,7 +7347,7 @@
      "r": 0.07,
      "side": "no",
      "st": "won",
-     "w": 0.95
+     "w": 0.1
     },
     {
      "at": "2026-11-16",
@@ -7356,7 +7356,7 @@
      "r": 0.0808,
      "side": "no",
      "st": "won",
-     "w": 0.94
+     "w": 0.1
     },
     {
      "at": "2026-11-19",
@@ -7365,7 +7365,7 @@
      "r": 0.019,
      "side": "no",
      "st": "won",
-     "w": 1.0
+     "w": 0.11
     },
     {
      "at": "2026-11-20",
@@ -7374,7 +7374,7 @@
      "r": 0.019,
      "side": "no",
      "st": "won",
-     "w": 1.0
+     "w": 0.11
     },
     {
      "at": "2026-11-24",
@@ -7383,7 +7383,7 @@
      "r": 0.0605,
      "side": "no",
      "st": "won",
-     "w": 9.61
+     "w": 1.03
     },
     {
      "at": "2026-12-01",
@@ -7392,7 +7392,7 @@
      "r": 0.0389,
      "side": "no",
      "st": "won",
-     "w": 9.81
+     "w": 1.05
     },
     {
      "at": "2026-12-03",
@@ -7401,7 +7401,7 @@
      "r": 0.0389,
      "side": "no",
      "st": "won",
-     "w": 9.81
+     "w": 1.05
     },
     {
      "at": "2026-12-04",
@@ -7410,7 +7410,7 @@
      "r": 0.081,
      "side": "no",
      "st": "won",
-     "w": 9.43
+     "w": 1.01
     },
     {
      "at": "2026-12-07",
@@ -7419,7 +7419,16 @@
      "r": 0.0594,
      "side": "no",
      "st": "won",
-     "w": 9.62
+     "w": 1.03
+    },
+    {
+     "at": "2026-12-09",
+     "id": "finance_spx_nc_no:KXINXU-26DEC09H1600-T7324.9999",
+     "ko": "2026-12-09T21:00",
+     "r": null,
+     "side": "no",
+     "st": "open",
+     "w": 1.0
     }
    ],
    "refused": {
