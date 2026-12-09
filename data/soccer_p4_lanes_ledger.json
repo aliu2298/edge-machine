@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-09T21:00:41.624302+00:00",
+ "last_run": "2026-12-09T22:00:45.640668+00:00",
  "matches": [
   {
    "day": "2026-11-19",
@@ -11309,6 +11309,374 @@
    "logged": "2026-12-09T20:00:48.112838+00:00",
    "timed": 3,
    "title": "Slovan Bratislava v Shakhtar Donetsk",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-09",
+   "entries": [
+    {
+     "ask": 0.57,
+     "bid": 0.56,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.57,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Arsenal",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.59,
+      "depth": 5374.82,
+      "filled": true,
+      "roi": 0.6949
+     },
+     "team": "home",
+     "ticker": "KXUCLGAME-26DEC09ARSRMA-ARS",
+     "ts": 1796842800,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401915367",
+   "event": "KXUCLGAME-26DEC09ARSRMA",
+   "goals": 6,
+   "ht": 1796849385,
+   "ko": 1796846400,
+   "labels": {
+    "away": "O+D-",
+    "home": "O-D-"
+   },
+   "league": "UCL",
+   "logged": "2026-12-09T22:00:45.640668+00:00",
+   "timed": 5,
+   "title": "Arsenal v Real Madrid",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-09",
+   "entries": [
+    {
+     "ask": 0.59,
+     "bid": 0.58,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.59,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Fenerbahce",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.61,
+      "depth": 1492.13,
+      "filled": true,
+      "roi": 0.6393
+     },
+     "team": "away",
+     "ticker": "KXUCLGAME-26DEC09ASKFEN-FEN",
+     "ts": 1796842800,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401915281",
+   "event": "KXUCLGAME-26DEC09ASKFEN",
+   "goals": 4,
+   "ht": 1796849386,
+   "ko": 1796846400,
+   "labels": {
+    "away": "O+D-",
+    "home": "O+D-"
+   },
+   "league": "UCL",
+   "logged": "2026-12-09T22:00:45.640668+00:00",
+   "timed": 3,
+   "title": "LASK Linz v Fenerbahce",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-09",
+   "entries": [
+    {
+     "ask": 0.43,
+     "bid": 0.42,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.425,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Liverpool",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.45,
+      "depth": 5375.66,
+      "filled": true,
+      "roi": 1.2222
+     },
+     "team": "home",
+     "ticker": "KXUCLGAME-26DEC09LFCFCP-LFC",
+     "ts": 1796842800,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401915369",
+   "event": "KXUCLGAME-26DEC09LFCFCP",
+   "goals": 3,
+   "ht": 1796849388,
+   "ko": 1796846400,
+   "labels": {
+    "away": "O+D-",
+    "home": "O+D-"
+   },
+   "league": "UCL",
+   "logged": "2026-12-09T22:00:45.640668+00:00",
+   "timed": 3,
+   "title": "Liverpool v FC Porto",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-09",
+   "entries": [
+    {
+     "ask": 0.48,
+     "bid": 0.47,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.475,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Atletico",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.5,
+      "depth": 1216.62,
+      "filled": true,
+      "roi": 1.0
+     },
+     "team": "away",
+     "ticker": "KXUCLGAME-26DEC09PSVATM-ATM",
+     "ts": 1796842800,
+     "v2": true,
+     "won": true
+    },
+    {
+     "ask": 0.52,
+     "bid": 0.51,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.52,
+      "filled": true,
+      "roi": 0.9231
+     },
+     "mom": "m75",
+     "name": "Over 1.5 goals scored",
+     "score": "0-1",
+     "side": "yes",
+     "strike": 1.5,
+     "taker": {
+      "cost": 0.54,
+      "depth": 8720.39,
+      "filled": true,
+      "roi": 0.8519
+     },
+     "team": null,
+     "ticker": "KXUCLTOTAL-26DEC09PSVATM-2",
+     "ts": 1796852088,
+     "v2": true,
+     "won": true
+    },
+    {
+     "ask": 0.85,
+     "bid": 0.84,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.85,
+      "filled": true,
+      "roi": 0.1765
+     },
+     "mom": "m75",
+     "name": "Over 2.5 goals scored",
+     "score": "0-1",
+     "side": "no",
+     "strike": 2.5,
+     "taker": {
+      "cost": 0.86,
+      "depth": 359.46,
+      "filled": true,
+      "roi": 0.1628
+     },
+     "team": null,
+     "ticker": "KXUCLTOTAL-26DEC09PSVATM-3",
+     "ts": 1796852088,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401915366",
+   "event": "KXUCLGAME-26DEC09PSVATM",
+   "goals": 2,
+   "ht": 1796849388,
+   "ko": 1796846400,
+   "labels": {
+    "away": "O+D-",
+    "home": "O+D-"
+   },
+   "league": "UCL",
+   "logged": "2026-12-09T22:00:45.640668+00:00",
+   "timed": 2,
+   "title": "PSV Eindhoven v Atl\u00e9tico Madrid",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-09",
+   "entries": [
+    {
+     "ask": 0.62,
+     "bid": 0.61,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.62,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Lens",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.64,
+      "depth": 119.93,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": "home",
+     "ticker": "KXUCLGAME-26DEC09RCLBOG-RCL",
+     "ts": 1796842800,
+     "v2": true,
+     "won": false
+    }
+   ],
+   "espn_id": "401915370",
+   "event": "KXUCLGAME-26DEC09RCLBOG",
+   "goals": 4,
+   "ht": 1796849389,
+   "ko": 1796846400,
+   "labels": {
+    "away": "O+D-",
+    "home": "O-D+"
+   },
+   "league": "UCL",
+   "logged": "2026-12-09T22:00:45.640668+00:00",
+   "timed": 4,
+   "title": "Lens v Bodo/Glimt",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-09",
+   "entries": [
+    {
+     "ask": 0.54,
+     "bid": 0.53,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.54,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Stuttgart",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.56,
+      "depth": 252.3,
+      "filled": true,
+      "roi": 0.7857
+     },
+     "team": "home",
+     "ticker": "KXUCLGAME-26DEC09VFBLIL-VFB",
+     "ts": 1796842800,
+     "v2": true,
+     "won": true
+    },
+    {
+     "ask": 0.5,
+     "bid": 0.48,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.485,
+      "filled": true,
+      "roi": -1.0
+     },
+     "mom": "m75",
+     "name": "Over 1.5 goals scored",
+     "score": "0-1",
+     "side": "yes",
+     "strike": 1.5,
+     "taker": {
+      "cost": 0.52,
+      "depth": 1938.15,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": null,
+     "ticker": "KXUCLTOTAL-26DEC09VFBLIL-2",
+     "ts": 1796852090,
+     "v2": true,
+     "won": false
+    },
+    {
+     "ask": 0.87,
+     "bid": 0.86,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.87,
+      "filled": true,
+      "roi": 0.1494
+     },
+     "mom": "m75",
+     "name": "Over 2.5 goals scored",
+     "score": "0-1",
+     "side": "no",
+     "strike": 2.5,
+     "taker": {
+      "cost": 0.88,
+      "depth": 91.59,
+      "filled": true,
+      "roi": 0.1364
+     },
+     "team": null,
+     "ticker": "KXUCLTOTAL-26DEC09VFBLIL-3",
+     "ts": 1796852090,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401915365",
+   "event": "KXUCLGAME-26DEC09VFBLIL",
+   "goals": 1,
+   "ht": 1796849390,
+   "ko": 1796846400,
+   "labels": {
+    "away": "O-D-",
+    "home": "O-D-"
+   },
+   "league": "UCL",
+   "logged": "2026-12-09T22:00:45.640668+00:00",
+   "timed": 1,
+   "title": "VfB Stuttgart v Lille",
    "version": "soccerp4-v1"
   }
  ],
