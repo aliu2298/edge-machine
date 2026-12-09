@@ -521,6 +521,52 @@
     }
    ],
    "result": "W"
+  },
+  {
+   "id": "Dgr9Khyx85C",
+   "type": "multi",
+   "posted_utc": "2026-12-08T12:01Z",
+   "first_kickoff_utc": "2026-12-08T20:00Z",
+   "quoted_odds": 2.0,
+   "legs": [
+    {
+     "league": "Champions League",
+     "home": "Barcelona",
+     "away": "Manchester City",
+     "kickoff": "2026-12-08T20:00Z",
+     "kind": "btts",
+     "text": "Barcelona v Man City both teams to score"
+    },
+    {
+     "league": "Champions League",
+     "home": "Barcelona",
+     "away": "Manchester City",
+     "kickoff": "2026-12-08T20:00Z",
+     "kind": "total_gte",
+     "n": 3,
+     "text": "Barcelona v Man City over 2 goals"
+    },
+    {
+     "league": "Champions League",
+     "home": "Bayern Munich",
+     "away": "Slavia Prague",
+     "kickoff": "2026-12-08T20:00Z",
+     "kind": "match_result",
+     "team": "Bayern Munich",
+     "text": "Bayern Munich win v Slavia Prague"
+    },
+    {
+     "league": "Champions League",
+     "home": "Aston Villa",
+     "away": "Paris Saint-Germain",
+     "kickoff": "2026-12-08T20:00Z",
+     "kind": "team_gte",
+     "team": "Paris Saint-Germain",
+     "n": 1,
+     "text": "PSG over 0.5 team goals at Aston Villa"
+    }
+   ],
+   "result": "L"
   }
  ]
 }
