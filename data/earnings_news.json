@@ -126,7 +126,7 @@
    "time": "after-hours"
   }
  ],
- "calendar_at": "2026-12-09T20:01:12Z",
+ "calendar_at": "2026-12-09T21:00:35Z",
  "kpi_reads": [
   {
    "at": "2026-11-07T03:49:31Z",
@@ -10121,9 +10121,19 @@
     "width": 735333.3333333433
    },
    "sym": "COST"
+  },
+  {
+   "at": "2026-12-09T21:01:22Z",
+   "event": "KXCOST-26DECCARDS",
+   "read": {
+    "median": 151453333.33333334,
+    "rungs": 10,
+    "width": 689610.3896103799
+   },
+   "sym": "COST"
   }
  ],
- "last_run": "2026-12-09T20:02:07Z",
+ "last_run": "2026-12-09T21:01:24Z",
  "predictions": [
   {
    "call": {
@@ -11528,6 +11538,9 @@
    "sym": "UNH"
   },
   {
+   "call": {
+    "status": "pending"
+   },
    "entry_due": "2026-12-09T21:00:00Z",
    "exit_due": "2026-12-16T21:00:00Z",
    "family": "runup",
@@ -11539,6 +11552,7 @@
    "report": "2026-12-17",
    "report_time": "pre-market",
    "side": 1,
+   "status": "pending",
    "sym": "ACN"
   },
   {
