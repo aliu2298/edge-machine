@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-09T19:01:35.281828+00:00",
+ "last_run": "2026-12-10T11:01:29.079567+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -8563,6 +8563,29 @@
      "ticker": "KXSAUDIPLTOTAL-26DEC07ABHAKH-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Abha v Al Kholood \u00b7 Over 2.5 YES 0.50"
+    },
+    {
+     "ask": 0.44,
+     "bid": 0.43,
+     "event": "KXSAUDIPLTOTAL-26DEC10ABHRIY",
+     "group": "B",
+     "id": "X-SaudiProLeague-2.5-yes:KXSAUDIPLTOTAL-26DEC10ABHRIY",
+     "labels": {
+      "away": "O-D+",
+      "home": "O-D-"
+     },
+     "league": "Saudi Pro League",
+     "line": 2.5,
+     "logged": "2026-12-10T11:01:29.079567+00:00",
+     "match": "Abha v Al Riyadh",
+     "price": 0.44,
+     "rule": "X-SaudiProLeague-2.5-yes",
+     "side": "yes",
+     "start": "2026-12-10T12:30Z",
+     "status": "open",
+     "ticker": "KXSAUDIPLTOTAL-26DEC10ABHRIY-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Abha v Al Riyadh \u00b7 Over 2.5 YES 0.44"
     }
    ]
   },
@@ -8973,14 +8996,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-07T08:02:10.787701+00:00",
-   "candidates": 0,
-   "due": 0,
-   "labelled": 0,
-   "matched": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-07T09:01:47.182903+00:00",
    "candidates": 0,
    "due": 0,
@@ -9379,6 +9394,14 @@
    "labelled": 7,
    "matched": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-10T11:01:29.079567+00:00",
+   "candidates": 1,
+   "due": 1,
+   "labelled": 1,
+   "matched": 1,
+   "new": 1
   }
  ],
  "version": "soccer-rules-v1"
