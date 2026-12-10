@@ -45,7 +45,7 @@ for prefix, rec in (("Corners total · favourite-side NO (v2)", "5–8 −43.0%"
                     ("Over 3.5 when two attacking, tight sides meet Retired", "5–9 −36.1%"),
                     ("Over 3.5 when two attacking, tight sides meet, sold at 1.5x", "5–5 −30.4%"),
                     ("Before-kickoff dump bid · National teams", "9–5 −22.6%"),
-                    ("La Liga BTTS in balanced matches", "5–7 −22.4%"),
+                    ("La Liga BTTS in balanced matches", "5–8 −28.4%"),     # 5–7 when retired; an open bet settled after (Dec 6)
                     ("Favourite to score 2+, ranked, faded · Internationals", "6–6 −17.9%"),
                     ("T1 half-time sell (shadow)", "8–14 −17.8%"),
                     ("Mid NO Mismatch", "6–7 −11.8%"),

@@ -31,7 +31,8 @@ def line_of(prefix):
 
 
 print("the five retired rules sit in the Retired section with their final records")
-for prefix, rec in (("Top-5 soccer · buy the goalless dip (over 1.5)", "37–32"), ("Brazil and Argentina · BTTS YES · every match", "27–24"),
+# Brazil and Argentina BTTS: 27–24 when retired; its open bets settled after (final 28–25, last match Dec 6).
+for prefix, rec in (("Top-5 soccer · buy the goalless dip (over 1.5)", "37–32"), ("Brazil and Argentina · BTTS YES · every match", "28–25"),
                     ("Favourite to score 2+, ranked by margin", "22–22"), ("First to score, NO at 0.70-0.80", "31–11"), ("Brazil · BTTS YES · every match", "20–19")):
     t = line_of(prefix)
     check(f"{prefix}: Retired, {rec}", bool(t) and "Retired" in t and rec in t, True)
