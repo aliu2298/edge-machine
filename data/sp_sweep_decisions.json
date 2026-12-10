@@ -3002,12 +3002,13 @@
   "KXINX15M-26DEC101400-00": {
    "bot_version": "spsweep-live-v1",
    "day": "2026-12-10",
-   "decided_at": "2026-12-10T18:45:00+00:00",
+   "decided_at": "2026-12-10T19:00:26+00:00",
    "lane": "sp_sweep_10c",
    "limit": 0.1,
    "open": "2026-12-10T18:45:00+00:00",
-   "outcome": "entered",
+   "outcome": "no_fill",
    "rest_s": 0.82,
+   "result": "yes",
    "rule_ok": true,
    "target": 0.3,
    "ticker": "KXINX15M-26DEC101400-00",
@@ -3628,6 +3629,6 @@
    "why": null
   }
  },
- "updated_at": "2026-12-10T19:00:00+00:00",
+ "updated_at": "2026-12-10T19:00:26+00:00",
  "version": 1
 }
