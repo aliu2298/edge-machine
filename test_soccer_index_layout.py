@@ -48,7 +48,8 @@ if playwright is not None:
                 out.overflow = document.documentElement.scrollWidth > innerWidth;
                 return out;
             }""")
-            for ident in ("production", "sandbox", "club82"):
+            ok(got["club82"]["n"] == 0, f"{width}px no Club 82 table while no Club 82 lane runs (Team 2+ retired 2026-12-10)")
+            for ident in ("production", "sandbox"):
                 g = got[ident]
                 ok(g["n"] > 0 and g["minRule"] >= 240, f"{width}px {ident}: every Rule cell is at least 240px wide (narrowest {g['minRule']:.0f}px over {g['n']} rows)")
                 ok(g["maxHeight"] <= 260, f"{width}px {ident}: no row is taller than 260px (tallest {g['maxHeight']:.0f}px)")

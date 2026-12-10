@@ -28,15 +28,16 @@ check("every running total-goals label rule has a control (B5X judges A6)", sort
 check("one control per league, line and side", len(SR.XCTRL), len({(SR.RULES[k]["league"], SR.RULES[k]["line"], SR.RULES[k]["side"]) for k in running if k != "A6"}))
 f = dict(league="MLS", home="A", away="B", kickoff="2026-12-06T00:00:00Z")
 before, after = dt.datetime(2026, 12, 4, 20, tzinfo=UTC), dt.datetime(2026, 12, 5, 20, tzinfo=UTC)
-check("no control entry before its start date; MLS controls from Dec 5", (SR.fade_rules(f, None, before), sorted(SR.fade_rules(f, None, after))), ([], ["X-MLS-3.5-no", "X-MLS-3.5-yes"]))
+check("no control entry before its start date; MLS control from Dec 5 (its YES control went with C1, retired 2026-12-10)", (SR.fade_rules(f, None, before), sorted(SR.fade_rules(f, None, after))), ([], ["X-MLS-3.5-no"]))
+fb = dict(league="Bundesliga", home="A", away="B", kickoff="2026-12-06T00:00:00Z")
 ev = dict(event_ticker="EV1", markets=[dict(ticker="T35", floor_strike=3.5, yes_bid_dollars="0.30", yes_ask_dollars="0.34", title="Over 3.5")])
 orig = SR.market_at
 SR.market_at = lambda ev_, line, market="total": ev["markets"][0]
 try:
-    picks = {p["rule"]: p for p in SR.fade_picks(f, None, ev, after, ["X-MLS-3.5-no", "X-MLS-3.5-yes"])}
+    picks = {p["rule"]: p for p in SR.fade_picks(f, None, ev, after, ["X-MLS-3.5-no"]) + SR.fade_picks(fb, None, ev, after, ["X-Bundesliga-3.5-yes"])}
 finally:
     SR.market_at = orig
-check("a YES control buys at the ask, a NO control at one minus the bid, no price band", (picks["X-MLS-3.5-yes"]["price"], picks["X-MLS-3.5-no"]["price"]), (0.34, 0.70))
+check("a YES control buys at the ask, a NO control at one minus the bid, no price band", (picks["X-Bundesliga-3.5-yes"]["price"], picks["X-MLS-3.5-no"]["price"]), (0.34, 0.70))
 check("controls are not rules", [k for k in SR.XCTRL if k in SR.RULES], [])
 
 print("the page")
@@ -53,7 +54,7 @@ check("every running label rule row reads a control, none a dash", sorted(k for 
 check("a new control reads 'from Dec 5' until it has a record",
       sorted(k for k, v in srs.items() if k != "sr_a6" and v != "from Dec 5" and not re.match(r"\d+–\d+", v or "")), [])
 check("the controls are never rows of their own", [k for k in SR.XCTRL if f'data-source="{k}"' in page[:cut]], [])
-check("header counts unchanged", re.search(r"10 Production · 36 Sandbox · 3 Club 82", text) is not None, True)
+check("header counts unchanged", re.search(r"10 Production · 22 Sandbox", text) is not None, True)
 
 if FAILS:
     print(f"{len(FAILS)} FAILED")

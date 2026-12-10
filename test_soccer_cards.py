@@ -130,9 +130,9 @@ def _fixture():
         501, "team2_form_l10", "soccer_team2_cup", "open", 12,
         "Soon Side v Tonight", bet=False))
     # Same shape, kickoff past 48 hours: not shown, there is nothing to watch yet.
-    quotes += _settled("team1_form_l5", "soccer_team1_cup", n=3, won=1, price=0.61)
+    quotes += _settled("team1_form_l5", "soccer_team1_intl", n=3, won=1, price=0.61)
     quotes.append(_quote(
-        502, "team1_form_l5", "soccer_team1_cup", "open", 72,
+        502, "team1_form_l5", "soccer_team1_intl", "open", 72,
         "Far Side v Later", bet=False))
     return {"quotes": quotes}, {"pairs": {}}
 
@@ -330,7 +330,7 @@ ok(all((_roi(by_row[i]), by_row[i]["n"]) >= (_roi(by_row[i + 1]), by_row[i + 1][
    "within each band, the best return comes first and a tie goes to the larger settled count")
 
 prod_st = {"pairs": {"o15_ranked|soccer_o15_intl": {"stage": "production", "by_hand": "2026-09-20", "promoted_at": "2026-09-20T00:00:00+00:00"},
-                     "team1_form_l5|soccer_team1_cup": {"stage": "production", "by_hand": "2026-09-20", "promoted_at": "2026-09-20T00:00:00+00:00"}}}
+                     "team1_form_l5|soccer_team1_intl": {"stage": "production", "by_hand": "2026-09-20", "promoted_at": "2026-09-20T00:00:00+00:00"}}}
 prod_html = soccer_build.build(d, prod_st, NOW, own_lanes=False)
 prod_rules = _section(prod_html, "rules")
 prod_list = prod_rules.split('data-list="production"', 1)[1].split('id="sandbox"', 1)[0]
@@ -338,7 +338,7 @@ prows = rule_rows(prod_list)
 eq(len(prows), 2, "a Production rule is a row in the Production list")
 eq(len(rule_rows(prod_rules.split('id="sandbox"', 1)[1])), len(rows) - 2, "and leaves the Sandbox list")
 ok(all(r["stage"] == "production" for r in prows), "its rows carry the Production stage for the chips")
-ok(any(r["full_name"].startswith("Team scores 1+ form rule · Cups") for r in prows), "a scoped twin carries its scope in its full name (then the day its record began, 2026-11-30)")
+ok(any(r["full_name"].startswith("Team scores 1+ form rule · Internationals") for r in prows), "a scoped twin carries its scope in its full name (then the day its record began, 2026-11-30)")
 # The fixture's picks are No sides, so the market reads for that side (2026-10-19, B.side_words).
 ok("Team 1+ · No" in [r["cells"]["Market"] for r in prows], "a row names the market the rule trades, on the side it bets")
 empty_rules = _section(empty_html, "rules")

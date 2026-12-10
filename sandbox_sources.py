@@ -167,6 +167,11 @@ RETIRED_TAIL_2026_12_04 = (" No new entries from 2026-12-04; its rows stay on fi
                            "still settle.")
 TEAM2_RANKED_FADE_INTL_RETIRED_WHY = ("Retired 2026-12-04: negative after more than 10 settled: 6\u20136, \u221217.9% after fees on 12." + RETIRED_TAIL_2026_12_04)
 LIGA_BTTS_EVEN_RETIRED_WHY = ("Retired 2026-12-04: negative after more than 10 settled: 5\u20137, \u221222.4% after fees on 12." + RETIRED_TAIL_2026_12_04)
+RETIRED_TAIL_2026_12_10 = (" No new entries from 2026-12-10; its rows stay on file and its open bets "
+                           "still settle into the final record.")
+LIGA_U15_DOG_24H_RETIRED_WHY = ("Retired 2026-12-10 (Olu): retired early on review at 7 settled, negative after fees: 0\u20137, \u2212100% after fees on 7." + RETIRED_TAIL_2026_12_10)
+TEAM1_CUP_RETIRED_WHY = ("Retired 2026-12-10 (Olu): retired early on review at 5 settled, negative after fees: 2\u20133, \u221254.2% after fees on 5." + RETIRED_TAIL_2026_12_10)
+CORNERS_UCL_FADE_RETIRED_WHY = ("Retired 2026-12-10 (Olu): decided at 11 settled, negative after fees: 6\u20135, \u221218.4% after fees on 11." + RETIRED_TAIL_2026_12_10)
 CORNERS_FAV_NO_RETIRED_WHY = ("Retired 2026-12-04: negative after more than 10 settled: 5\u20138, \u221243.0% after fees on 13 (the maker entry, its headline)." + RETIRED_TAIL_2026_12_04)
 FTTS_NO_70_80_RETIRED_WHY = ("Retired 2026-12-03: negative after more than 30 settled: 31\u201311, \u22122.0% after fees on 42." + RETIRED_TAIL_2026_12_03)
 ESPN_FPI_NFL_RETIRED_WHY = ("Retired 2026-11-02 by Olu: no edge at 35 settled — 14 won v 17.8 priced, −26.4% after fees."
@@ -813,8 +818,9 @@ SOURCES = {
              "something its over price does not already hold."),
     "team1_form_l5": dict(
         label="Team scores 1+ form rule (5/5 scored, opponent 5/5 conceded)", kind="Rule",
-        connected=True, site="edge-machine", sports=["soccer_team1_cup", "soccer_team1_intl"], baseline="population",
+        connected=True, site="edge-machine", sports=["soccer_team1_intl"], baseline="population",
         retired_sports={
+            "soccer_team1_cup": TEAM1_CUP_RETIRED_WHY,
             "soccer_team1": "Retired 2026-10-14 by Olu, and out of Production: 21 won, 4 lost on 25 "
                             "settled, -1.5% after fees (-6.0% on 21 since it entered Production), "
                             "and the other side of the same bets lost too (-27.4% after fees per "
@@ -1184,7 +1190,7 @@ SOURCES = {
              "figures above: if the reversal is real, this lane should lose."),
     "liga_u15_dog_24h": dict(
         label="La Liga under 1.5 in heavy mismatches v2 (inside 24h)", kind="Rule",
-        connected=True, site="edge-machine", sports=["soccer_o15"], baseline="population",
+        connected=True, site="edge-machine", sports=[], retired_sports={"soccer_o15": LIGA_U15_DOG_24H_RETIRED_WHY}, baseline="population",
         note="Pre-registered 2026-11-12 (docs/prereg_liga_u15_dog_v2_2026-11-12.md), a fresh record "
              "from that day; liga_u15_dog (v1) is retired and keeps its own record. The selection "
              "is v1's, unchanged: back UNDER 1.5 GOALS — the No side of Kalshi's over-1.5 — on a "
@@ -1460,7 +1466,7 @@ SOURCES = {
              "bet is never entered again. Read at 30 settled."),
     "corners_ucl_fade": dict(
         label="Corners total fade, Champions League (Yes where the under model fires)", kind="Rule",
-        connected=True, site="edge-machine", sports=["soccer_corners"], baseline="population",
+        connected=True, site="edge-machine", sports=[], retired_sports={"soccer_corners": CORNERS_UCL_FADE_RETIRED_WHY}, baseline="population",
         one_per_corners_fixture=True, day_cap=5,
         note="REGISTERED 2026-10-15 by Olu, before it logged anything. The REVERSE of "
              "corners_total_under, on Champions League matches only: on the same rung that lane's "
