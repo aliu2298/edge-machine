@@ -6,8 +6,8 @@
   "rule": "LOW under the threshold set on the server"
  },
  "engine": {
-  "beat_age_s": 53,
-  "cycle": 112,
+  "beat_age_s": 15,
+  "cycle": 118,
   "last_error": null,
   "mode": "LIVE",
   "service_active": true,
@@ -22,7 +22,7 @@
  "feeds": {
   "production": {
    "actionable": 0,
-   "age_min": 9,
+   "age_min": 11,
    "leads": 2,
    "problems": 0,
    "status": "HTTP 200"
@@ -30,13 +30,13 @@
   "production_econ": {
    "actionable": 0,
    "age_min": 22,
-   "leads": 6,
+   "leads": 7,
    "problems": 0,
    "status": "HTTP 304 (cached)"
   },
   "production_gas_week": {
    "actionable": 0,
-   "age_min": 22,
+   "age_min": 21,
    "leads": 1,
    "problems": 0,
    "status": "HTTP 304 (cached)"
@@ -81,7 +81,7 @@
   "today": "flat",
   "yesterday": "up"
  },
- "published_at": "2026-12-10T01:23:02+00:00",
+ "published_at": "2026-12-10T02:23:02+00:00",
  "schema": 1,
  "security": {
   "checked_age_min": 3,
@@ -89,7 +89,7 @@
   "status": "green"
  },
  "server": {
-  "backup_age_h": 18.9,
+  "backup_age_h": 19.9,
   "disk_pct": 39,
   "jobs": {
    "bot-backup": {
