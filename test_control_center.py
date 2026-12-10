@@ -459,7 +459,8 @@ import sandbox_build as _B
 _tt = _B.trading_totals(NOW)
 _ta = CC._trading_area({"page_totals": _tt}, NOW)
 eq((_ta["open"], _ta["settled"]), (_tt["open"], _tt["settled"]), "the Trading card shows the Trading page's own open and settled counts")
-ok(f"{_tt['rules']} rule" in _ta["coverage"] and "running" in _ta["coverage"], "and says how many rules are running, not how many sit in the retired ledger")
+ok((f"{_tt['rules']} rule" in _ta["coverage"] if _tt["rules"] else _ta["coverage"] == "no rule running") and "running" in _ta["coverage"],
+   "and says how many rules are running, not how many sit in the retired ledger")      # 0 before momentum starts once F2b retired (2026-12-10)
 
 print(f"\n{len(FAILS)} FAILED" if FAILS else "\nall passed")
 sys.exit(1 if FAILS else 0)

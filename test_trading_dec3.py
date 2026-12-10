@@ -22,12 +22,12 @@ def check(label, got, want):
 
 
 check("F1 and F4 retired 2026-12-03 (F3 since Nov 11)", sorted((k, v[0]) for k, v in E.RETIRED_FAMILIES.items()),
-      [("kpi_drift", "2026-12-03"), ("news", "2026-11-11"), ("sentiment", "2026-12-03")])
+      [("kpi_drift", "2026-12-03"), ("news", "2026-11-11"), ("post_drift", "2026-12-10"), ("sentiment", "2026-12-03")])     # F2b retired 2026-12-10
 page = SB.trading_page(dt.datetime(2026, 12, 3, 18, 0, tzinfo=UTC))
 tiles = dict((t[1], t[0]) for t in re.findall(r'<div class="tile"><b>([^<]*)</b><span>([^<]*)</span>', page))
-check("tiles: 1 rule running, 3 scheduled before the momentum start", (tiles.get("rules running"), tiles.get("scheduled · from the 2026-12-04 close")), ("1", "3"))
+check("tiles: 1 rule running, 3 scheduled before the momentum start", (tiles.get("rules running"), tiles.get("scheduled · from the 2026-12-04 close")), ("0", "3"))     # F2b retired 2026-12-10
 summ = re.search(r'<h3>Retired rules</h3><span class="sm mut">([^<]*)</span>', page).group(1)
-check("the Retired summary counts the earnings and news families", "3 earnings and news families" in summ, True)
+check("the Retired summary counts the earnings and news families", "4 earnings and news families" in summ, True)
 ret = page[page.find('<section id="retired"'):]
 check("both new retirements are in the Retired block with their reasons", ('earnings_news_kpi_drift' in ret, 'earnings_news_sentiment' in ret,
       "cannot reach 10 settled" in ret), (True, True, True))

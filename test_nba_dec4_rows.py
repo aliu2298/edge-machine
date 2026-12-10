@@ -48,8 +48,8 @@ check("2Q under (task 12, 2026-12-04): its own 80c cap from Dec 5, line 63.5; 80
        Q.cheap_row(dict(b, price=0.75), "2026-12-05"), Q.LINES["2Q"]["under"], "under 80c" in ch["qlines_2Q_under_cheap"]["market"],
        "21–3 at 73c" in ch["qlines_2Q_under_cheap"]["detail_html"] and "t +0.13" in ch["qlines_2Q_under_cheap"]["detail_html"]),
       ("qlines_2Q_under_cheap", None, None, None, 63.5, True, True))
-check("the 2Q under filtered rules are untouched and keep running", [Q.lane("2Q", "under") in Q.RETIRED] + [Q.lane_v2("2Q", "under", k) in Q.RETIRED for k in ("cushion", "value")],
-      [False, False, False])
+check("the 2Q under filtered, cushion and value rules all retired 2026-12-10 (negative after fees)",
+      [Q.lane("2Q", "under") in Q.RETIRED] + [Q.lane_v2("2Q", "under", k) in Q.RETIRED for k in ("cushion", "value")], [True, True, True])
 
 print("\nmarket by market")
 rows = NI.rows(st) + NI.fade_rows(st) + cr + list(ch.values())
@@ -57,8 +57,8 @@ g = dict(S.grouped([r for r in rows if not r.get("gone")]))
 check("the period groups in order, then win margin, then player props", list(S.GROUPS), ["1st quarter", "2nd quarter", "3rd quarter", "4th quarter",
                                                                                           "1st half", "2nd half", "Win margin", "Player props"])
 check("1st half: unders (filtered, control, under 60c), then overs, then fades", [r["label"] for r in g["1st half"]],
-      ["1H under · filtered", "1H under · filtered · cushion", "1H under · filtered · value", "1H under · control", "1H under · every game · under 60c",
-       "1H over · control", "Fade · 1H over · filtered", "Fade · 1H over · filtered · cushion", "Fade · 1H over · filtered · value", "Fade · 1H over · control"])
+      ["1H under · filtered · value", "1H under · control", "1H under · every game · under 60c",       # 1H under filtered and cushion retired 2026-12-10
+       "1H over · control", "Fade · 1H over · filtered", "Fade · 1H over · filtered · cushion", "Fade · 1H over · filtered · value"])      # Fade · 1H over · control retired 2026-12-10
 check("a Spotter board reads '110 / 200'; a retired row shows its count alone", (S.settled(110, 200), S.settled(7), S.settled(12)), ("110 / 200", "7 / 10", "12 / 30"))
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")

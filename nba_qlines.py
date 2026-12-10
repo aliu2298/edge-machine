@@ -92,13 +92,38 @@ UNDER4Q_FADE_FROM = "2026-12-05"
 UNDER4Q_RETIRED = {lane("4Q", "under"), lane_v2("4Q", "under", "cushion"), lane_v2("4Q", "under", "value")}
 UNDER4Q_RETIRED_WHY = ("Retired 2026-12-04: the 90% filter picks worse than every game (the every-game control is about break-even) and misses "
                        "the 90% hit bar. Its games are now faded (YES on the same contract) on a fresh record.")
-RETIRED = OVER_RETIRED | UNDER4Q_RETIRED
-RETIRED_ON = {**{x: FADE_FROM for x in OVER_RETIRED}, **{x: UNDER4Q_RETIRED_ON for x in UNDER4Q_RETIRED}}
+# 2026-12-10 (Olu via the coordinator: "retire the ones with over 10 entries and are negative"): two 2Q under filtered rules and three every-game
+# fades, each 10+ settled and below zero after fees when re-checked on Dec 10. Then (Olu, same day: "Proceed to retire") eight more below zero
+# after fees under 10 settled, retired early on review. None logs an entry from DEC10_RETIRED_ON; open picks still settle. The plain every-game
+# controls keep running.
+DEC10_RETIRED_ON = "2026-12-10"
+DEC10_DECIDED_AT = {lane("2Q", "under"): 18, lane_v2("2Q", "under", "cushion"): 15, f"qlines_fade_{lane('2Q', 'over', True)}": 19,
+                    f"qlines_fade_{lane('4Q', 'over', True)}": 15, f"qlines_fade_{lane('1H', 'over', True)}": 20}     # settled when decided
+DEC10_EARLY_AT = {lane("3Q", "under"): 9, lane_v2("2Q", "under", "value"): 8, lane("2H", "over"): 8, "qlines_2Q_under_cheap": 7,
+                  lane("1H", "under"): 7, lane_v2("3Q", "under", "cushion"): 6, f"qlines_fade_{lane('4Q', 'under')}": 6,
+                  lane_v2("1H", "under", "cushion"): 5}                                                               # retired early on review
+DEC10_AT = {**DEC10_DECIDED_AT, **DEC10_EARLY_AT}
+DEC10_RULES = {x for x in DEC10_AT if x in ALL_LANES or x in V2_LANES}          # the filtered rules among them
+FADE_RETIRED = {x for x in DEC10_AT if x.startswith("qlines_fade_")}
+UNDER2Q_RETIRED = DEC10_RULES                                                       # (name kept from the first five)
+
+
+def dec10_why(ln):
+    if ln in DEC10_EARLY_AT:
+        return f"Retired 2026-12-10 at {DEC10_EARLY_AT[ln]} settled, negative after fees, retired early on review. Its record is kept; no new entries."
+    return f"Retired 2026-12-10, decided at {DEC10_DECIDED_AT[ln]} settled, negative after fees. Its record is kept; no new entries."
+
+
+RETIRED = OVER_RETIRED | UNDER4Q_RETIRED | DEC10_RULES
+RETIRED_ON = {**{x: FADE_FROM for x in OVER_RETIRED}, **{x: UNDER4Q_RETIRED_ON for x in UNDER4Q_RETIRED},
+              **{x: DEC10_RETIRED_ON for x in DEC10_AT}}
 FADE_CONTROL_SECTIONS = ("1H", "1Q", "2Q", "3Q", "4Q")          # the every-game over controls that are faded (2H over is live in Production: not faded)
 
 
 def retired_why(ln):
     """The retired reason of a lane, or None while it runs."""
+    if ln in DEC10_AT:
+        return dec10_why(ln)
     return UNDER4Q_RETIRED_WHY if ln in UNDER4Q_RETIRED else RETIRED_WHY if ln in OVER_RETIRED else None
 
 
@@ -134,6 +159,8 @@ def cheap_row(blind, night):
     """The cheap lane's copy of an every-game control row, or None (another section, before the lane's start night, or the price at its cap or more)."""
     ln = CHEAP.get((blind["section"], blind["direction"]))
     if not ln or night < CHEAP_START[ln] or blind["price"] >= CHEAP_CAP[ln] - 1e-9:
+        return None
+    if ln in DEC10_AT and night >= DEC10_RETIRED_ON:            # 2026-12-10: the 2Q under 80c lane retired early on review
         return None
     return dict(blind, id=f"{ln}:{blind['ticker']}", rule=ln, status="open", matches=blind["id"])
 
@@ -391,7 +418,7 @@ def _place(state, row, night, new):
         new.append(row["id"])
     if (retired or src.endswith("_blind")) and src in FADE_SOURCES:
         f = fade_row(row, night)
-        if f:
+        if f and not (f["rule"] in FADE_RETIRED and night >= DEC10_RETIRED_ON):      # 2026-12-10: three every-game fades retired
             state["rules"][f["rule"]]["picks"].append(f)
             new.append(f["id"])
 

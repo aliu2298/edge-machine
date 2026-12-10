@@ -194,6 +194,7 @@ sp = {"calendar": st["calendar"], "kpi_reads": [], "predictions": [
 s = E.summary(sp)["sentiment"]
 check("12 settled is a review, not a decision", (s["settled"], s["verdict"]), (12, "review due"))
 check("the fade pays the costs again", round(s["fade_avg_net"], 6), round(-s["avg_net"] - 4 * E.TAKER, 6))
+_F2B = E.RETIRED_FAMILIES.pop("post_drift")                    # the running-family render, as it was until F2b retired 2026-12-10
 h, n, settled, open_ = EB.section_and_counts(sp)
 check("the live section (2026-12-03): only F2b runs, below the Too early divider; F1, F3 and F4 are in the Retired block; no comparison row",
       (re.findall(r'data-source="earnings_news_([a-z_]+)"', h), "Too early (under 10 settled)" in h), (["post_drift"], True))
@@ -202,6 +203,10 @@ check("the run is over: no 'judged after 12/01'; F2b is read at 10 settled; the 
        "The Nov 12 – Dec 1 earnings run is over." in h, f"read at {E.REVIEW_AT} settled" in h, E.ADDENDUM in h), (False, True, 0, True, True, True))
 check("the caveat fold leads", h.index("a headline is not an edge") < h.index('class="sp-rule"'), True)
 check("counts: 1 running family (F2b); the retired families' settled calls are not counted", (n, settled), (1, 0))
+E.RETIRED_FAMILIES["post_drift"] = _F2B
+h0, n0, _s0, _o0 = EB.section_and_counts(sp)
+check("2026-12-10: F2b retired too; the section reads as one plain line, no empty table, nothing running",
+      (n0, 'data-list="earnings-news"' in h0, "No earnings or news rule is running" in h0, "post_drift" in EB.retired_html(sp)), (0, False, True, True))
 rh = EB.retired_html(sp)
 check("the Retired block: F3 with 0 calls and the reason", ('data-source="earnings_news_news"' in rh, "retired 2026-11-11" in rh,
       "no automated news reader" in rh), (True, True, True))
@@ -234,7 +239,7 @@ check("more than 2 hours old: the warning colour and the age", ("en-stale" in st
       (True, True))
 check("never run: a warning, not a blank", "en-stale" in EB.last_run_line({}, now=N), True)
 check("the section shows it first", EB.section_and_counts(dict(sp, last_run="2026-11-10T00:50:00Z"), now=N)[0].index("Last run")
-      < EB.section_and_counts(dict(sp, last_run="2026-11-10T00:50:00Z"), now=N)[0].index("a headline is not an edge"), True)
+      < EB.section_and_counts(dict(sp, last_run="2026-11-10T00:50:00Z"), now=N)[0].index("No earnings or news rule is running"), True)     # every family retired 2026-12-10
 check("the run writes last_run", 'state["last_run"] = iso(now_utc())' in open(E.__file__).read(), True)
 check("a no-fill call is shown as no fill, with why, never left blank",
       ("no fill · no trade at the quote in 30 min" in EB._result({"side": 1, "status": "no_fill"}),

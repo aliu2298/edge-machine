@@ -55,7 +55,9 @@ check("one plain name per rule, unique, dated", (len(set(names)) == len(names), 
 check("the momentum names", (MB.NAMES["momentum_rot_30"], MB.NAMES["momentum_rot_90"]), ("Momentum 30-day · Dec 4 rules", "Momentum 90-day · Dec 4 rules"))
 check("the names render; the old codes are not the row names", all(n in before for n in (EB.NAMES["post_drift"], MB.NAMES["momentum_rot_30"])) and
       "F2b · Post-earnings drift</b>" not in before, True)
+_F2B = E.RETIRED_FAMILIES.pop("post_drift")                    # the running-family render, as it was until F2b retired 2026-12-10
 h = EB.section_and_counts()[0]
+E.RETIRED_FAMILIES["post_drift"] = _F2B
 check("the family code stays in the details", ("F2b · Post-earnings drift · post_drift" in h, "rule id momentum_rot_30" in before.lower()), (True, True))     # "Rule id" once the record has results (Dec 4 close)
 check("each record carries its date span", ("Span" in h, EB.span([]), EB.span([dict(logged_at="2026-11-13T20:00:00Z"), dict(logged_at="2026-11-25T20:00:00Z")])),
       (True, "no calls yet", "Nov 13 to Nov 25"))
