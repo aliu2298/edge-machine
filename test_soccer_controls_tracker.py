@@ -36,9 +36,9 @@ try:
 finally:
     SP.rule_row = orig
 plain = lambda h: re.sub(r"<[^>]+>", "", h)      # noqa: E731
-want = ["u35_low_scoring|soccer_u35_intl", "u35_low_scoring|soccer_u35_cup", "team1_form_l5|soccer_team1_intl", "team1_form_l5|soccer_team1_cup", "team2_form_l10|soccer_team2_intl",
+want = ["u35_low_scoring|soccer_u35_intl", "u35_low_scoring|soccer_u35_cup", "team1_form_l5|soccer_team1_intl", "team2_form_l10|soccer_team2_intl",
         "team2_form_l10|soccer_team2_cup", "btts_form_l10|soccer_btts_intl", "o15_ranked|soccer_o15_intl", "ere_o15|soccer_o15", "mls_fade_home|soccer_p05",
-        "liga_u15_dog_24h|soccer_o15", "corners_ucl_fade|soccer_corners", "ere_draw_home|soccer"]
+        "ere_draw_home|soccer"]      # team1 Cups, La Liga under 1.5 v2 and UCL corners were retired 2026-12-10
 print("tracker rules have a control")
 for k in want:
     n, sp = k.split("|")
