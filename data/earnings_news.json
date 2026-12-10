@@ -66,12 +66,7 @@
    "date": "2026-12-10",
    "eps_forecast": "$4.92",
    "fiscal_q": "Nov/2026",
-   "kpi": [
-    {
-     "event": "KXCOST-26DECCARDS",
-     "title": "Costco total cardholders in Q1"
-    }
-   ],
+   "kpi": [],
    "mentions": [
     "KXEARNINGSMENTIONCOST-26DEC10"
    ],
@@ -122,7 +117,7 @@
    "time": "after-hours"
   }
  ],
- "calendar_at": "2026-12-10T21:00:39Z",
+ "calendar_at": "2026-12-10T22:00:38Z",
  "kpi_reads": [
   {
    "at": "2026-11-07T03:49:31Z",
@@ -10381,7 +10376,7 @@
    "sym": "COST"
   }
  ],
- "last_run": "2026-12-10T21:01:35Z",
+ "last_run": "2026-12-10T22:01:36Z",
  "predictions": [
   {
    "call": {
@@ -11295,23 +11290,54 @@
    "sym": "LLY"
   },
   {
+   "baselines": {
+    "random": {
+     "entry": 21.905,
+     "entry_ts": 1796331600,
+     "exit": 21.3082,
+     "exit_ts": 1796937300,
+     "net": 0.024845,
+     "status": "settled"
+    },
+    "spy": {
+     "entry": 14.787,
+     "entry_ts": 1796331600,
+     "exit": 14.0718,
+     "exit_ts": 1796936400,
+     "net": -0.050767,
+     "status": "settled"
+    },
+    "up": {
+     "entry": 21.9189,
+     "entry_ts": 1796331600,
+     "exit": 21.3183,
+     "exit_ts": 1796936400,
+     "net": -0.029801,
+     "status": "settled"
+    }
+   },
    "call": {
     "entry": 21.9189,
     "entry_ts": 1796331600,
-    "status": "open"
+    "exit": 21.3183,
+    "exit_ts": 1796936400,
+    "net": -0.029801,
+    "status": "settled"
    },
    "entry_due": "2026-12-03T21:00:00Z",
    "exit_due": "2026-12-10T21:00:00Z",
    "family": "runup",
+   "graded_at": "2026-12-10T22:01:27Z",
    "id": "runup:COST:2026-12-10",
    "logged_at": "2026-11-19T05:01:33Z",
+   "net": -0.029801,
    "perp": "KXCOSTPERP",
    "random_side": -1,
    "reason": "Up into the 2026-12-10 report (after-hours).",
    "report": "2026-12-10",
    "report_time": "after-hours",
    "side": 1,
-   "status": "open",
+   "status": "settled",
    "sym": "COST"
   },
   {
@@ -11838,7 +11864,9 @@
   },
   {
    "call": {
-    "status": "pending"
+    "entry": 14.2289,
+    "entry_ts": 1796936400,
+    "status": "open"
    },
    "entry_due": "2026-12-10T21:00:00Z",
    "exit_due": "2026-12-17T21:00:00Z",
@@ -11851,7 +11879,7 @@
    "report": "2026-12-17",
    "report_time": "after-hours",
    "side": 1,
-   "status": "pending",
+   "status": "open",
    "sym": "MU"
   },
   {
@@ -12039,16 +12067,47 @@
    "sym": "MRVL"
   },
   {
+   "baselines": {
+    "random": {
+     "entry": 3.6245,
+     "entry_ts": 1796328120,
+     "exit": 3.3805,
+     "exit_ts": 1796936700,
+     "net": -0.06972,
+     "status": "settled"
+    },
+    "spy": {
+     "entry": 14.7636,
+     "entry_ts": 1796328120,
+     "exit": 14.0718,
+     "exit_ts": 1796936400,
+     "net": -0.049258,
+     "status": "settled"
+    },
+    "up": {
+     "entry": 3.6245,
+     "entry_ts": 1796328120,
+     "exit": 3.3805,
+     "exit_ts": 1796936700,
+     "net": -0.06972,
+     "status": "settled"
+    }
+   },
    "call": {
     "entry": 3.6214,
     "entry_ts": 1796328120,
-    "status": "open"
+    "exit": 3.3905,
+    "exit_ts": 1796936400,
+    "net": 0.06136,
+    "status": "settled"
    },
    "entry_due": "2026-12-03T20:01:30Z",
    "exit_due": "2026-12-10T21:00:00Z",
    "family": "post_drift",
+   "graded_at": "2026-12-10T22:01:27Z",
    "id": "post_drift:CRM:2026-12-02",
    "logged_at": "2026-12-03T20:01:30Z",
+   "net": 0.06136,
    "perp": "KXCRMPERP",
    "random_side": 1,
    "reaction": -0.06786,
@@ -12056,7 +12115,7 @@
    "report": "2026-12-02",
    "report_time": "after-hours",
    "side": -1,
-   "status": "open",
+   "status": "settled",
    "sym": "CRM"
   }
  ],
