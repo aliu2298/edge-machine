@@ -95,7 +95,13 @@
     },
     {
      "ask_check": {
-      "status": "checking"
+      "book": null,
+      "first_quotes": false,
+      "how": "print",
+      "last_trade": 0.63,
+      "printed": 74.0,
+      "source": "replayed",
+      "status": "verified"
      },
      "at": "2026-12-10T12:11:00+00:00",
      "event": "KXJOBLESSCLAIMS-26DEC10",
@@ -223,7 +229,7 @@
   }
  },
  "lane": "jobless_no_70_85",
- "last_run": "2026-12-10T12:33:35.061568+00:00",
+ "last_run": "2026-12-10T13:34:17.460443+00:00",
  "registered": "2026-11-11",
  "since": "2026-11-12",
  "version": "jobless-v1"
