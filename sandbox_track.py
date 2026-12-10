@@ -3895,6 +3895,28 @@ def event_clustered_var(rows):
     return var + sum(sum(w - p for p, w in rs) ** 2 for rs in events.values())
 
 
+LEAGUE_CONTROL = {"ere_o15": None, "mls_fade_home": None, "liga_u15_dog_24h": None, "ere_draw_home": None, "corners_ucl_fade": "KXUCLCORNERS"}      # rules made for one league or competition: their control reads that league only (None: the series their own bets sit in)
+
+
+def _series_scope(name, bets, strike):
+    """(series, strike) a one-league rule's own bets sit in (Kalshi's market id: SERIES-DATEMATCH-STRIKE), or (None, None) for a rule that spans leagues (the cups and internationals
+    scopes, the form rules): its control then reads the whole sport scope."""
+    if name in LEAGUE_CONTROL and LEAGUE_CONTROL[name]:
+        return LEAGUE_CONTROL[name], None
+    ser = {str(q["market_id"]).split("-")[0] for q in bets}
+    if name not in LEAGUE_CONTROL or len(ser) != 1:
+        return None, None
+    tail = {str(q["market_id"]).rsplit("-", 1)[-1] for q in bets} if strike else set()
+    return next(iter(ser)), (next(iter(tail)) if len(tail) == 1 else None)
+
+
+def _in_scope(q, ser, tail):
+    if ser is None:
+        return True
+    mid = str(q["market_id"])
+    return mid.split("-")[0] == ser and (tail is None or mid.rsplit("-", 1)[-1] == tail)
+
+
 def assess(d, name, sport=None, since=None, venues=None, until=None):
     """Judge one source (optionally in one sport) against APPROVAL.
 
@@ -4016,6 +4038,7 @@ def assess(d, name, sport=None, since=None, venues=None, until=None):
     # Against each blind rule on the contests where that rule has a bet, the source's own
     # ROI on exactly those contests. The hardest of them is the one reported.
     blind = []
+    pop = None            # 2026-12-05 (Olu: a control on every dash): the population a rule is judged against, as a record (n, won, ROI before fees), for the "v control" cell
     for kind in BLIND_KINDS:
         pairs = [(q, blind_pnl(q, kind)) for q in bets]
         pairs = [(q, b) for q, b in pairs if b is not None]
@@ -4036,14 +4059,20 @@ def assess(d, name, sport=None, since=None, venues=None, until=None):
         pop = [q for q in all_bets(d) if q["source"] == pop_source and q["sport"] in {b["sport"] for b in bets}
                and q.get("result") in ("a", "b") and (since is None or q["logged"] >= since)
                and (venues is None or (q.get("venue") or "polymarket") in venues)]
-        pnls = []
+        pnls, pnls_own = [], []
+        ser, tail = _series_scope(name, bets, strike=True)
         for q in pop:
             for side in sides:
                 price = q.get("price_a") if side == "a" else q.get("price_b")
                 lo, hi = price_band(q.get("sport"))
                 if price is not None and lo <= price <= hi:
-                    pnls.append(STAKE * (1.0 / price - 1.0) if q["result"] == side else -STAKE)
+                    x = STAKE * (1.0 / price - 1.0) if q["result"] == side else -STAKE
+                    pnls.append(x)
+                    if _in_scope(q, ser, tail):
+                        pnls_own.append(x)
         own = sum(q["pnl"] for q in bets) / (len(bets) * STAKE)
+        if pnls_own:             # the control reads the rule's own league and line when it is a one-league rule; the verdict's blind set above is unchanged
+            pop = dict(n=len(pnls_own), won=sum(1 for x in pnls_own if x > 0), roi=sum(pnls_own) / (len(pnls_own) * STAKE), scoped=bool(ser))
         blind = ([(f"{'Yes' if sides == {'a'} else 'the same side'} on every match", own,
                    sum(pnls) / (len(pnls) * STAKE))] if pnls else [])
     # A PRICE-BAND rule (back whoever the market prices 0.75-0.90) is "back the favourite" on
@@ -4086,7 +4115,8 @@ def assess(d, name, sport=None, since=None, venues=None, until=None):
     # soccer, not just the rule's own competition — a harder test than the league-only one,
     # and the only one with enough contests to read.
     if (S.SOURCES.get(name) or {}).get("baseline") == "draw_population" and bets:
-        seen_c, drawn = set(), []
+        seen_c, drawn, drawn_own = set(), [], []
+        ser, tail = _series_scope(name, bets, strike=False)
         for q in sorted(all_bets(d), key=_logged_id):
             if (q["sport"] not in {b["sport"] for b in bets}
                     or q.get("result") not in ("a", "b", "draw")
@@ -4098,7 +4128,11 @@ def assess(d, name, sport=None, since=None, venues=None, until=None):
             if pnl_d is not None:
                 seen_c.add(q["market_id"])
                 drawn.append(pnl_d)
+                if _in_scope(q, ser, tail):
+                    drawn_own.append(pnl_d)
         own = sum(q["pnl"] for q in bets) / (len(bets) * STAKE)
+        if drawn_own:
+            pop = dict(n=len(drawn_own), won=sum(1 for x in drawn_own if x > 0), roi=sum(drawn_own) / (len(drawn_own) * STAKE), scoped=bool(ser))
         blind = [("the draw on every match", own, sum(drawn) / (len(drawn) * STAKE))] if drawn else []
     beats_all = bool(blind) and all(own > base for _k, own, base in blind)
     hardest = max(blind, key=lambda t: t[2] - t[1]) if blind else None
@@ -4165,7 +4199,7 @@ def assess(d, name, sport=None, since=None, venues=None, until=None):
                                      "market-day" if sport in S.DAY_CLUSTERED or day_collapsed else
                                      "bet"),
                 z=z, weeks=weeks, span_days=span_days, n_eff=n_eff, z_dropped=z_dropped,
-                base_roi=base_roi, own_roi=own_roi, expected=expected,
+                base_roi=base_roi, own_roi=own_roi, pop=pop, expected=expected,
                 roi_fee=(pnl_fee / money_stake) if money_stake else None,
                 clv=(sum(clv) / len(clv)) if clv else None, clv_n=len(clv),
                 clv_sd=clv_sd, clv_t=clv_t, clv_read=clv_read(len(clv), clv_t),
