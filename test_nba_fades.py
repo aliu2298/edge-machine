@@ -69,8 +69,9 @@ ins = B.in_sample_fade(past)
 check("in-sample: the rule's settled live picks before FADE_FROM, NO at 1 minus the bid", (ins["n"], ins["won"], round(ins["roi"], 4)),
       (2, 1, round((1 - 2 * Q.cost(0.4)) / (2 * Q.cost(0.4)), 4)))
 fr = {r["name"]: r for r in NI.fade_rows(Q.load())}
-check("each filtered fade carries the every-game fade of the same line as its control; the every-game fades have none",
-      (fr[Q.fade_lane(Q.lane("1H", "over"))]["control"]["label"], fr[Q.fade_lane(Q.lane("1H", "over", True))]["control"]), ("every game fade", None))
+check("each filtered fade carries the every-game fade of the same line as its control (frozen where that fade retired 2026-12-10); the every-game fades have none",
+      (fr[Q.fade_lane(Q.lane("1Q", "over"))]["control"]["label"], fr[Q.fade_lane(Q.lane("1H", "over"))]["control"]["label"],
+       fr[Q.fade_lane(Q.lane("1H", "over", True))]["control"]), ("every game fade", "every game fade · frozen at its 2026-12-10 retirement", None))
 check("the market says plainly what is bought", fr[Q.fade_lane(Q.lane("2Q", "over"))]["market"], "NO on 2nd quarter over 50.5")
 check("the in-sample figure is in the details, labelled, not the headline", all("In-sample (not the record)" in r["detail_html"] and r["since"] == ("2026-12-05" if r["name"] == Q.fade_lane(Q.lane("4Q", "under")) else "2026-12-03")
                                                                               for r in fr.values()), True)

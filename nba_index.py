@@ -216,14 +216,18 @@ def fade_rows(state):
             c = B.live_stats([p for p in B._picks(state, Q.lane(sec, "over", True)) if p.get("night", "") >= start])
             ctl = dict(n=c["n"], won=c["won"], ret=c["roi"], label=f"every game {sec} over")
         elif kind != "control":
-            c = B.live_stats(B._picks(state, Q.fade_lane(Q.lane(sec, d, True))))
-            ctl = dict(n=c["n"], won=c["won"], ret=c["roi"], label="every game fade")
+            cl = Q.fade_lane(Q.lane(sec, d, True))
+            c = B.live_stats(B._picks(state, cl))
+            frozen = cl in Q.FADE_RETIRED                          # 2026-12-10: that fade retired; its record is frozen, not computed on
+            ctl = dict(n=c["n"], won=c["won"], ret=c["roi"],
+                       label=f"every game fade · frozen at its {Q.DEC10_RETIRED_ON} retirement" if frozen else "every game fade")
         line = Q.LINES[sec][d]
         name = B.fade_name(state, src)
         a = dict(n=s["n"], won=s["won"], n_price=0, roi_fee=s["roi"], expected=None, unit="bet")
         market = f"YES on {Q.NAMES[sec]} over {line:g}" if d == "under" else f"NO on {Q.NAMES[sec]} over {line:g}"
+        gone = Q.retired_why(fl)                                   # 2026-12-10: three every-game fades retired, final records kept
         out.append(dict(name=fl, sport="nba_qlines", meta=dict(label=name, kind="Rule"), a=a, prod=False, open=s["open"], since=start,
-                        v=verdict(s["n"], s["roi"]), label=name, market=market, stage_text="Sandbox · paper",
+                        v="retired" if gone else verdict(s["n"], s["roi"]), gone=gone, label=name, market=market, stage_text="Sandbox · paper",
                         control=ctl, read=f'{read_text(s["n"])} · from {B.day(start)}',
                         detail_html=fade_detail(state, src, picks)))
     return out

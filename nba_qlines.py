@@ -92,13 +92,30 @@ UNDER4Q_FADE_FROM = "2026-12-05"
 UNDER4Q_RETIRED = {lane("4Q", "under"), lane_v2("4Q", "under", "cushion"), lane_v2("4Q", "under", "value")}
 UNDER4Q_RETIRED_WHY = ("Retired 2026-12-04: the 90% filter picks worse than every game (the every-game control is about break-even) and misses "
                        "the 90% hit bar. Its games are now faded (YES on the same contract) on a fresh record.")
-RETIRED = OVER_RETIRED | UNDER4Q_RETIRED
-RETIRED_ON = {**{x: FADE_FROM for x in OVER_RETIRED}, **{x: UNDER4Q_RETIRED_ON for x in UNDER4Q_RETIRED}}
+# 2026-12-10 (Olu via the coordinator: "retire the ones with over 10 entries and are negative"): two 2Q under filtered rules and three every-game
+# fades, each 10+ settled and below zero after fees when re-checked on Dec 10. They log no entry from DEC10_RETIRED_ON; open picks still settle.
+# The 2Q under every-game control, 2Q under filtered · value (under 10 settled) and the 2Q under 80c lane keep running.
+DEC10_RETIRED_ON = "2026-12-10"
+UNDER2Q_RETIRED = {lane("2Q", "under"), lane_v2("2Q", "under", "cushion")}
+FADE_RETIRED = {f"qlines_fade_{lane(s, 'over', True)}" for s in ("2Q", "4Q", "1H")}
+DEC10_DECIDED_AT = {lane("2Q", "under"): 18, lane_v2("2Q", "under", "cushion"): 15, f"qlines_fade_{lane('2Q', 'over', True)}": 19,
+                    f"qlines_fade_{lane('4Q', 'over', True)}": 15, f"qlines_fade_{lane('1H', 'over', True)}": 20}     # settled when decided
+
+
+def dec10_why(n):
+    return f"Retired 2026-12-10, decided at {n} settled, negative after fees. Its record is kept; no new entries."
+
+
+RETIRED = OVER_RETIRED | UNDER4Q_RETIRED | UNDER2Q_RETIRED
+RETIRED_ON = {**{x: FADE_FROM for x in OVER_RETIRED}, **{x: UNDER4Q_RETIRED_ON for x in UNDER4Q_RETIRED},
+              **{x: DEC10_RETIRED_ON for x in UNDER2Q_RETIRED | FADE_RETIRED}}
 FADE_CONTROL_SECTIONS = ("1H", "1Q", "2Q", "3Q", "4Q")          # the every-game over controls that are faded (2H over is live in Production: not faded)
 
 
 def retired_why(ln):
     """The retired reason of a lane, or None while it runs."""
+    if ln in UNDER2Q_RETIRED or ln in FADE_RETIRED:
+        return dec10_why(DEC10_DECIDED_AT[ln])
     return UNDER4Q_RETIRED_WHY if ln in UNDER4Q_RETIRED else RETIRED_WHY if ln in OVER_RETIRED else None
 
 
@@ -391,7 +408,7 @@ def _place(state, row, night, new):
         new.append(row["id"])
     if (retired or src.endswith("_blind")) and src in FADE_SOURCES:
         f = fade_row(row, night)
-        if f:
+        if f and not (f["rule"] in FADE_RETIRED and night >= DEC10_RETIRED_ON):      # 2026-12-10: three every-game fades retired
             state["rules"][f["rule"]]["picks"].append(f)
             new.append(f["id"])
 
