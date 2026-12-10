@@ -318,9 +318,37 @@ def settle(state, now, fetch):
     return SR.settle(state, now, fetch)
 
 
+# 2026-12-10 (Olu, a control on every dash): the every-team control of T7, the same rung and side (the NO on the team's over 2.5) on EVERY team of T7's leagues, the same
+# entry window and the same read, no label test. It lives in the ledger beside the rules (state["rules"][key]) but is not a rule: never a row of its own, never counted. No stored
+# quote exists for the teams a rule did not fire on, so it starts on XCTRL_FROM and the page says "from Dec 11". Same Kalshi events T7 reads: no new data pull.
+XCTRL_FROM = "2026-12-11"
+XCTRL = {"X-T7": dict(rule="T7", since=XCTRL_FROM, parents=["T7"], name="NO on a team's over 2.5, every team in MLS, La Liga, Bundesliga and the Premier League")}
+
+
+def control_picks(f, ev, now):
+    """The every-team control entries for one fixture: both teams of a match in a control's leagues, at the rule's rung and side, from the control's start date."""
+    out = []
+    for ck, cx in XCTRL.items():
+        r = RULES[cx["rule"]]
+        if f["league"] not in r["leagues"] or now.date().isoformat() < cx["since"]:
+            continue
+        for team in ("home", "away"):
+            m = market_for(ev, team, r["line"])
+            q = SR.quote(m) if m else None
+            if not q:
+                continue
+            b, a = q
+            px = a if r["side"] == "yes" else round(1 - b, 4)
+            if PRICE_LO - 1e-9 <= px <= PRICE_HI + 1e-9:
+                p = entry(cx["rule"], f, ev, m, team, px, b, a, ("", ""), now)
+                p.update(id=f"{ck}:{ev['event_ticker']}:{team}", rule=ck, group="X", labels=dict(own="", opp=""))
+                out.append(p)
+    return out
+
+
 def run(state, fixtures, now=None, fetch=D.get):
     now = now or dt.datetime.now(dt.timezone.utc)
-    for k in LANES:
+    for k in list(LANES) + list(XCTRL):
         state["rules"].setdefault(k, {"picks": []})
     seen = {p["id"] for lane in state["rules"].values() for p in lane["picks"]}
     log, errs, cache = [], [], {}
@@ -366,6 +394,21 @@ def run(state, fixtures, now=None, fetch=D.get):
                 (state["rules"][p["rule"]].get("skips") or {}).pop(f"{f['home']} v {f['away']} · {f['kickoff']}", None)
         except Exception as e:                                  # noqa: BLE001
             errs.append(f"{f['home']} v {f['away']}: {str(e)[:80]}")
+    for f in due(fixtures, now):                                  # the every-team controls: no label test, so a match the labels skipped is read too
+        try:
+            if not any(f["league"] in RULES[cx["rule"]]["leagues"] and now.date().isoformat() >= cx["since"] for cx in XCTRL.values()):
+                continue
+            series = SERIES[f["league"]]
+            if series not in cache:
+                cache[series] = SR.series_events(series, fetch)
+            ev = SR.find_event(f, cache[series])
+            for p in (control_picks(f, ev, now) if ev else []):
+                if p["id"] not in seen:
+                    state["rules"][p["rule"]]["picks"].append(p)
+                    seen.add(p["id"])
+                    log.append(p["id"])
+        except Exception as e:                                  # noqa: BLE001
+            errs.append(f"control {f['home']} v {f['away']}: {str(e)[:80]}")
     errs += settle(state, now, fetch)
     state["last_run"] = now.isoformat()
     state["error"] = "; ".join(errs)[:1000] or None
