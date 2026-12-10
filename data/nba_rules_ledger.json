@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-10T10:48:24.868557+00:00",
+ "last_run": "2026-12-10T22:30:43.535318+00:00",
  "rules": {
   "R1": {
    "picks": [
@@ -2840,6 +2840,50 @@
      "ticker": "KXNBATEAMTOTAL-26DEC08BOSATL-BOS105",
      "title": "Boston over 104.5 points",
      "why": "BOS O-D- v ATL O-D- \u00b7 cheapest NO 0.30 at 104.5"
+    },
+    {
+     "game": "401938680",
+     "id": "R4:KXNBATEAMTOTAL-26DEC10DETPHI-PHI103",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-10T22:30:43.535318+00:00",
+     "match": "DET @ PHI",
+     "price": 0.28,
+     "rule": "R4",
+     "side": "no",
+     "start": "2026-12-11T00:00Z",
+     "status": "open",
+     "strike": 102.5,
+     "team": "PHI",
+     "ticker": "KXNBATEAMTOTAL-26DEC10DETPHI-PHI103",
+     "title": "Philadelphia over 102.5 points",
+     "why": "PHI O-D- v DET O-D- \u00b7 cheapest NO 0.28 at 102.5"
+    },
+    {
+     "game": "401938680",
+     "id": "R4:KXNBATEAMTOTAL-26DEC10DETPHI-DET100",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-10T22:30:43.535318+00:00",
+     "match": "DET @ PHI",
+     "price": 0.33,
+     "rule": "R4",
+     "side": "no",
+     "start": "2026-12-11T00:00Z",
+     "status": "open",
+     "strike": 99.5,
+     "team": "DET",
+     "ticker": "KXNBATEAMTOTAL-26DEC10DETPHI-DET100",
+     "title": "Detroit over 99.5 points",
+     "why": "DET O-D- v PHI O-D- \u00b7 cheapest NO 0.33 at 99.5"
     }
    ]
   },
@@ -6952,16 +6996,33 @@
      "ticker": "KXNBATEAMTOTAL-26DEC08BOSATL-BOS109",
      "title": "Boston over 108.5 points",
      "why": "BOS O-D- v ATL O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.41"
+    },
+    {
+     "game": "401938680",
+     "id": "R7:KXNBATEAMTOTAL-26DEC10DETPHI-PHI109",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-10T22:30:43.535318+00:00",
+     "match": "DET @ PHI",
+     "price": 0.49,
+     "rule": "R7",
+     "side": "no",
+     "start": "2026-12-11T00:00Z",
+     "status": "open",
+     "strike": 108.5,
+     "team": "PHI",
+     "ticker": "KXNBATEAMTOTAL-26DEC10DETPHI-PHI109",
+     "title": "Philadelphia over 108.5 points",
+     "why": "PHI O-D- v DET O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.49"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-12-05T00:22:58.267833+00:00",
-   "due": 0,
-   "new": 0
-  },
   {
    "at": "2026-12-05T01:00:31.526630+00:00",
    "due": 1,
@@ -7211,6 +7272,11 @@
    "at": "2026-12-10T10:48:24.868557+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-10T22:30:43.535318+00:00",
+   "due": 4,
+   "new": 3
   }
  ],
  "version": "nba-rules-v1"
