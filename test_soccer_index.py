@@ -54,12 +54,13 @@ def pct(text):
 page = soccer_build.build()
 
 # the top tile and the Rules list count the same running set (2026-12-01): retired rows out, Club 82 in
-_tile = re.search(r'<div class="tile"><b>(\d+)</b><span>rules · (\d+) Production · (\d+) Sandbox · (\d+) Club 82</span>', page)
-_head = re.search(r'<h2>Rules</h2><span class="sm mut">(\d+) Production · (\d+) Sandbox · (\d+) Club 82', page)
-check("the rules tile is there with a Club 82 count", bool(_tile and _head), True)
+_tile = re.search(r'<div class="tile"><b>(\d+)</b><span>rules · (\d+) Production · (\d+) Sandbox(?: · (\d+) Club 82)?</span>', page)       # no Club 82 part while no Club 82 lane runs (Team 2+ retired 2026-12-10)
+_head = re.search(r'<h2>Rules</h2><span class="sm mut">(\d+) Production · (\d+) Sandbox(?: · (\d+) Club 82)?', page)
+check("the rules tile and the Rules header are there", bool(_tile and _head), True)
 if _tile and _head:
-    check("tile Production/Sandbox/Club 82 equal the Rules list's", tuple(map(int, _tile.groups()[1:])), tuple(map(int, _head.groups())))
-    check("tile total is the sum of the list's three tables", int(_tile.group(1)), sum(map(int, _head.groups())))
+    _n = lambda m, i: tuple(int(x or 0) for x in m.groups()[i:])      # noqa: E731
+    check("tile Production/Sandbox/Club 82 equal the Rules list's", _n(_tile, 1), _n(_head, 0))
+    check("tile total is the sum of the list's tables", int(_tile.group(1)), sum(_n(_head, 0)))
 
 print("no money amount on a public page")
 check("the Soccer page has no $ amount", MONEY.findall(page), [])
@@ -69,8 +70,9 @@ check("and no person is named on it", "Olu" in page, False)
 check("a pick's result is a percentage of its stake", (SI.pct_of_stake(105.15), SI.pct_of_stake(-100)), ("+105.2%", "−100.0%"))
 
 print("\none open ranked table a stage")
-for ident in ("production", "sandbox", "club82"):
+for ident in ("production", "sandbox"):
     check(f"{ident}: an open table", f'id="{ident}" open>' in page, True)
+check("no empty Club 82 table while no Club 82 lane runs", 'id="club82"' in page, False)
 check("the Retired fold stays folded", '<details class="fold sp-retired"><summary>' in page and 'id="retired" open' not in page, True)
 check("the eight columns of the NBA index", re.findall(r'<span class="sp-cell[^"]*">([^<]*)</span>', re.search(r'sp-head-line.*?</div>', page, re.S).group(0)),
       ["Rule", "Market", "Stage", "Record", "ROI after fees", "v control", "Settled · read", "Verdict"])
@@ -91,7 +93,7 @@ for ident in ("production", "sandbox"):
 
 print("\none basis a row, no conflicting labels")
 check("no 'Early · N bets' badge (it counted another basis than the row's record)", "Early ·" in page, False)
-for ident in ("production", "sandbox", "club82"):
+for ident in ("production", "sandbox"):
     rows, _seg = table_rows(page, ident)
     bad = []
     for name, c in rows:
@@ -108,16 +110,12 @@ for ident in ("production", "sandbox", "club82"):
 prod_rows, _s = table_rows(page, "production")
 check("a Production row says which record it reads", all(c["Stage"] in ("Production · live", "Production · no live bet yet") or c["Stage"].startswith("Production · fresh live record from") for n_, c in prod_rows if n_ != "--divider--"), True)
 
-print("\nClub 82 is a ranked table in the index")
-club, _s = table_rows(page, "club82")
-names = [n for n, _ in club if n != "--divider--"]
-check("v1, v2 cushion and v2 value for Team 2+ (the every-match control is inside each; Under 3.5 retired 2026-12-04)", sorted(names), sorted(f"Club 82 · {m} · {v} · {d} rules" for m in ("Team 2+",) for v, d in (("v1", "Nov 23"), ("v2 cushion", "Nov 25"), ("v2 value", "Nov 25"))))
-check("each Club 82 row shows its control beside it", all("·" in c["v control"] for n, c in club if n != "--divider--"), True)
+print("\nClub 82 (Team 2+ retired 2026-12-10: no running lane, no table)")
 check("no Club 82 block ahead of the tiles any more", '<section id="club82"' in page, False)
 
 print("\na control is never its own row (2026-11-29)")
 import lane_controls as LC
-for ident in ("production", "sandbox", "club82"):
+for ident in ("production", "sandbox"):
     rows_, _s = table_rows(page, ident)
     check(f"{ident}: no active ranked row's name or stage is a control, baseline or blind set",
           [(n, c["Stage"]) for n, c in rows_ if n != "--divider--" and LC.looks_like_control(n, c["Stage"])], [])

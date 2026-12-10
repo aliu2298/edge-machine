@@ -20,7 +20,7 @@ def check(label, got, want):
 
 
 page = soccer_build.build()
-tile = re.search(r'<div class="tile"><b>(\d+)</b><span>rules · (\d+) Production · (\d+) Sandbox · (\d+) Club 82</span>', page)
+tile = re.search(r'<div class="tile"><b>(\d+)</b><span>rules · (\d+) Production · (\d+) Sandbox(?: · (\d+) Club 82)?</span>', page)
 check("the Soccer page prints its rules tile", bool(tile), True)
 now = datetime.datetime.now(datetime.timezone.utc)
 card = CC._lane_area("soccer", "Soccer", [], [], {}, now)["coverage"]

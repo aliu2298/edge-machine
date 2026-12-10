@@ -188,6 +188,9 @@ def due(fixtures, now):
     return [f for f in SR.due(fixtures, now) if f.get("league") in PREFIX]
 
 
+STOP_FROM = "2026-12-10"      # Favourite 1-0 and Quiet First Half retired 2026-12-10 (Olu): no entry from this day (UTC) on, the ledgers stay, open bets settle, their shadows stop with them
+
+
 def run(states, fixtures, now=None, fetch=D.get):
     """`states` = {lane key: ledger state}. One read of the source rules' selection feeds both lanes."""
     now = now or dt.datetime.now(dt.timezone.utc)
@@ -203,7 +206,7 @@ def run(states, fixtures, now=None, fetch=D.get):
             cache[series] = SR.series_events(series, fetch)
         return cache[series]
 
-    for f in due(fixtures, now):
+    for f in ([] if now.date().isoformat() >= STOP_FROM else due(fixtures, now)):
         stats["due"] += 1
         labs = SR.labels(fixtures, f)
         if not all(labs):

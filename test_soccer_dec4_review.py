@@ -45,7 +45,7 @@ for prefix, rec in (("Corners total · favourite-side NO (v2)", "5–8 −43.0%"
                     ("Over 3.5 when two attacking, tight sides meet Retired", "5–9 −36.1%"),
                     ("Over 3.5 when two attacking, tight sides meet, sold at 1.5x", "5–5 −30.4%"),
                     ("Before-kickoff dump bid · National teams", "9–5 −22.6%"),
-                    ("La Liga BTTS in balanced matches", "5–8 −28.4%"),     # 5–7 when retired; an open bet settled after (Dec 6)
+                    ("La Liga BTTS in balanced matches", "5–8 −28.4%"),
                     ("Favourite to score 2+, ranked, faded · Internationals", "6–6 −17.9%"),
                     ("T1 half-time sell (shadow)", "8–14 −17.8%"),
                     ("Mid NO Mismatch", "6–7 −11.8%"),
@@ -153,10 +153,11 @@ print("\nClub 82 Under 3.5: three rules retired behind their control; Team 2+ ke
 for label, rec in (("v1 · Nov 23 rules", "13–7 −4.7%"), ("v2 value · Nov 25 rules", "12–6 −7.8%"), ("v2 cushion · Nov 25 rules", "11–7 −12.2%")):
     t = line_of(f"Club 82 · Under 3.5 · {label}")
     check(f"Club 82 · Under 3.5 · {label}: Retired, {rec}, control 47-31 −3.1%", bool(t) and "Retired" in t and rec in t and "47-31 · −3.1%" in t, True)
+for label, rec in (("v1 · Nov 23 rules", "12–6 −5.4%"), ("v2 value · Nov 25 rules", "9–4 −0.3%"), ("v2 cushion · Nov 25 rules", "9–5 −8.9%")):      # Team 2+ retired 2026-12-10 (test_soccer_retire_dec10.py)
     t2 = line_of(f"Club 82 · Team 2+ · {label}")
-    check(f"Club 82 · Team 2+ · {label}: still running", bool(t2) and "Retired" not in t2 and "Sandbox · paper" in t2, True)
-check("the Rules header counts three running Club 82 rules", "· 3 Club 82 ·" in page, True)
-check("Under 3.5 stops being read from 2026-12-04, Team 2+ does not", (club82.kind_ended("u35", d_now), club82.kind_ended("u35", d_before), club82.kind_ended("tt15", d_now)), (True, False, False))
+    check(f"Club 82 · Team 2+ · {label}: Retired 2026-12-10, {rec}", bool(t2) and "Retired" in t2 and rec in t2, True)
+check("the Rules header has no Club 82 count while none runs", "Club 82 ·" in re.search(r'<h2>Rules</h2><span class="sm mut">[^<]*', page).group(0), False)
+check("Under 3.5 stops being read from 2026-12-04, Team 2+ does not (it ended 2026-12-10)", (club82.kind_ended("u35", d_now), club82.kind_ended("u35", d_before), club82.kind_ended("tt15", d_now)), (True, False, False))
 
 print("\nthe Premier League over 2.5 fade: a fresh lane with its control inside the row")
 fade9 = line_of("Fade · Premier League · Over 2.5 · two attacking tight sides")

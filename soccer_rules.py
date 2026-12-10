@@ -179,6 +179,15 @@ RETIRED = {
     "A7": dict(on="2026-12-04", reason="12 won, 13 lost on 25, +4.1% after fees (won 12 v 11.4 priced); flat at its read"),
     # 2026-12-04 (Olu, the Soccer review): B5 (Premier League over 2.5), 0 won of 7 at 57c; the NO side runs as a fresh lane (FADES below).
     "B5": dict(on="2026-12-04", reason="0 won, 7 lost on 7 at an average 57c (priced to win 4.0), \u2212100% after fees"),
+    # 2026-12-10 (Olu): negative under 10 settled, retired early on review.
+    "A1": dict(on="2026-12-10", reason="retired early on review at 9 settled, negative after fees: 5\u20134, \u221217.0% after fees on 9"),
+    "C2": dict(on="2026-12-10", reason="retired early on review at 8 settled, negative after fees: 4\u20134, \u221210.0% after fees on 8"),
+    "C1": dict(on="2026-12-10", reason="retired early on review at 8 settled, negative after fees: 3\u20135, \u221221.4% after fees on 8"),
+    "B4": dict(on="2026-12-10", reason="retired early on review at 8 settled, negative after fees: 4\u20134, \u221228.2% after fees on 8"),
+    "B2": dict(on="2026-12-10", reason="retired early on review at 6 settled, negative after fees: 1\u20135, \u221245.2% after fees on 6"),
+    "B6": dict(on="2026-12-10", reason="retired early on review at 6 settled, negative after fees: 2\u20134, \u221247.4% after fees on 6"),
+    # 2026-12-10 (Olu): B3 (Eredivisie over 3.5), decided at 11 settled, negative after fees.
+    "B3": dict(on="2026-12-10", reason="decided at 11 settled, negative after fees: 3\u20138, \u221247.3% after fees on 11"),
     "D3": dict(on="2026-11-01", reason="23 won of 38, +1.6% after fees past the 30-bet decision; flat, and it lost its Production week"),
 }
 

@@ -42,9 +42,9 @@ c = T.assess({"meta": {}, "quotes": mixed, "coverage": {}}, "crypto_fav_band", "
 ok(c["unit"] == "market-day" and abs(c["z"]) < 2, f"the crypto lanes take the same market-day path (z {c['z']:+.2f})")
 
 print("\n2. a Production pair that has not bet yet is still listed, so the counts agree")
-st = {"pairs": {"corners_ucl_fade|soccer_corners": {"stage": "production", "by_hand": "2026-10-15"}}}
+st = {"pairs": {"mls_fade_home|soccer_p05": {"stage": "production", "by_hand": "2026-10-15"}}}
 listed = [r for r in B.pair_list({"meta": {}, "quotes": []}, st) if r["prod"]]
-ok([(r["name"], r["v"]) for r in listed] == [("corners_ucl_fade", "nobets")], "corners_ucl_fade is listed, Too early")
+ok([(r["name"], r["v"]) for r in listed] == [("mls_fade_home", "nobets")], "mls_fade_home is listed, Too early")
 entries = CC.scorecard_rows(listed)
 html = CC._scorecard_html(entries, ["Econ Daily favourite band"])
 ok("Production 1 lists the sports pairs; Econ Daily favourite band is also in Production through its own feed, "

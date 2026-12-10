@@ -48,7 +48,8 @@ V2_LANES = tuple(f"club82_v2_{k}_{v}" for k in KINDS for v in V2_KINDS)
 
 # Under 3.5 retired 2026-12-04 (Olu, the Soccer review): all three rules (v1, v2 value, v2 cushion) were behind the every-match control, and that control had no
 # other use, so it stops with them. No new read for the kind from that day (UTC) on; every row stays on file and its open bets settle. Team 2+ is unchanged.
-ENDED_KINDS = {"u35": "2026-12-04"}
+# Team 2+ retired 2026-12-10 (Olu): all three versions negative after fees at 13 to 18 settled; its every-match control stops with them. Same rule: no read for the kind from that day (UTC).
+ENDED_KINDS = {"u35": "2026-12-04", "tt15": "2026-12-10"}
 
 
 def kind_ended(kind, now):

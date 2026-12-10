@@ -4787,8 +4787,8 @@ eq((S.SOURCES["u35_low_scoring"]["sports"], sorted(S.SOURCES["u35_low_scoring"][
 eq((S.SOURCES["o15_form_l10"]["sports"], list(S.SOURCES["o15_form_l10"]["retired_sports"])),
    ([], ["soccer_o15", "soccer_o15_cup", "soccer_o15_intl"]), "o15_form_l10 is retired on all three scopes")
 # Retired scopes (2026-10-11 and 2026-10-14): the twins that remain keep running.
-eq(S.SOURCES["team1_form_l5"]["sports"], ["soccer_team1_cup", "soccer_team1_intl"],
-   "team1_form_l5 runs Cups and Internationals; Clubs retired 2026-10-14")
+eq(S.SOURCES["team1_form_l5"]["sports"], ["soccer_team1_intl"],
+   "team1_form_l5 runs Internationals; Clubs retired 2026-10-14, Cups 2026-12-10")
 eq((S.SOURCES["p05_unbeaten"]["sports"], sorted(S.SOURCES["p05_unbeaten"]["retired_sports"])),
    ([], ["soccer_p05", "soccer_p05_cup", "soccer_p05_intl"]),
    "p05_unbeaten is retired on all three scopes: Clubs and Internationals 2026-10-14, Cups 2026-11-04")
