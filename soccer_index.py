@@ -286,6 +286,11 @@ def display(row, name, spans):
         r["stage_text"] = "Retired"
     r["pooled"] = is_pooled(row, name)
     r["_paper"] = row["a"]
+    pop = a.get("pop") or {}
+    if pop.get("n") and not r.get("controls") and not row.get("gone"):       # 2026-12-05: the population the tracker already judges this rule against, as its control (a separate cell, never in the live record)
+        r["controls"] = [dict(name="population", since=None, a=dict(n=pop["n"], won=pop["won"], roi_fee=pop["roi"]),
+                              label=("the same side on every Kalshi match " + ("in this rule's league and line" if pop.get("scoped") else "of this market in the same scope")
+                                     + ", same dates, rebuilt from the stored market midpoints, before fees: a control, never part of the live record"))]
     return r
 
 
