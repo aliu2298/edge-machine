@@ -128,6 +128,12 @@ def template_row(state, lane):
               panel(state, lane), anchor=lane.replace("_", "-"), kind="Pre-match" if cfg["mom"] == "pre" else "In-play",
               note="Watch forward test. Record: taker fills with 50+ contracts of depth, held to settlement, after fees.")
     r["span_days"] = L.span_of(x.get("day") for x in rows)
+    base = P.BASELINE.get(lane)
+    if base:               # 2026-12-10: the lane's own baseline (every match, same minute, same band, same ledger) is its control
+        bs = P.summary(P.rows_for(state, base))
+        if bs["n"]:
+            r["controls"] = [dict(name=base, since=None, a=dict(n=bs["n"], won=bs["won"], roi_fee=bs["roi"]),
+                                  label="every match at the same minute and in the same price band, logged in the same ledger on the same dates (the lane's baseline, not a lane)")]
     r["pin"] = True        # near the top of the Sandbox list (Olu, 2026-11-08), not sunk with the too-early rows
     return r
 
