@@ -44,9 +44,9 @@ import soccer_build
 sp_html = soccer_build.build()
 rules = sp_html[sp_html.find('<section id="rules"'):sp_html.find('<section id="events"')]
 retired = sp_html[sp_html.find('<section id="retired"'):sp_html.find('<section id="qlines-teams"')]
-check("Club 82 is a ranked table inside the Rules section, not a block ahead of the tiles", ('<section id="club82"' in sp_html, 'id="club82" open' in rules), (False, True))
-check("the Rules section is Production, Sandbox, then Club 82, each table open",
-      [x for x in ('id="production" open', 'id="sandbox" open', 'id="club82" open') if x in rules] == ['id="production" open', 'id="sandbox" open', 'id="club82" open'], True)
+check("no Club 82 table while no Club 82 lane runs (Team 2+ retired 2026-12-10), and no block ahead of the tiles", ('<section id="club82"' in sp_html, 'id="club82"' in rules), (False, False))
+check("the Rules section is Production, then Sandbox, each table open",
+      [x for x in ('id="production" open', 'id="sandbox" open', 'id="club82" open') if x in rules] == ['id="production" open', 'id="sandbox" open'], True)
 src = lambda h: re.findall(r'<details class="sp-rule[^"]*"[^>]*data-source="([^"]+)" data-sport="([^"]*)"', h)       # noqa: E731
 r_rows, t_rows = src(rules), src(retired)
 check("no lane is listed twice (Rules and Retired together)", len(r_rows + t_rows) == len(set(r_rows + t_rows)), True)

@@ -38,7 +38,7 @@ check("the Argentina dip row no longer carries its in-sample research", "arg-dip
 check("the Eredivisie maker row no longer carries the replayed matches", "Earlier matches, replayed once" in page, False)
 
 print("running lanes are untouched")
-check("header counts", re.search(r"10 Production · 36 Sandbox · 3 Club 82", text(running)) is not None, True)
+check("header counts", re.search(r"10 Production · 22 Sandbox", text(running)) is not None, True)
 check("Production rows keep their live record and controls", len(re.findall(r'data-stage="production"', running)) >= 10, True)
 
 if FAILS:

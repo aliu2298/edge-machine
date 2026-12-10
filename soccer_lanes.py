@@ -1129,6 +1129,17 @@ RETIRED_DEC4 = {
 
 
 # Retired with a reason of its own (Olu, Dec 4): the whole-window read, not a count of settled bets.
+# Retired by hand, 2026-12-10 (Olu): decided at 10+ settled, negative after fees. Its entry writer stops (flipped_unders.STOP_FROM); its rows stay on file and its open bets settle.
+RETIRED_DEC10 = {
+    "flipped_unders": "5\u20137, \u221227.2% after fees on 12",
+    "p4_late_under": "6\u20131, \u22122.5% after fees on 7",
+    "quiet_first_half": "4\u20133, \u221230.5% after fees on 7",
+    "fav_one_nil": "0\u20137, \u2212100% after fees on 7",
+}
+RETIRED_DEC10_EARLY = ("p4_late_under", "quiet_first_half", "fav_one_nil")       # under 10 settled: "retired early on review", not "decided at"
+RETIRED_DEC10_TAIL = " No new entries from 2026-12-10; its rows stay on file and its open bets still settle into the final record."
+
+
 RETIRED_DEC4_WHY = {
     "arg_dip_live_run": "0\u20132 on 2: the live run ended on 2026-12-03 and has made no bet since, so there is nothing left to read.",
     "shadow_a7_2h_btts": "1\u20133, \u221240.0% after fees on 4; it reads its source rule A7's picks and A7 is retired, so it ends with it.",
@@ -1143,6 +1154,13 @@ def retire_dec4(live):
     """(still running, newly retired): the rows named in RETIRED_DEC4 get their retirement line and the retired verdict."""
     keep, out = [], []
     for r in live:
+        rec10 = RETIRED_DEC10.get(r.get("name"))
+        if rec10 and not r.get("gone"):
+            how = "retired early on review at" if r.get("name") in RETIRED_DEC10_EARLY else "decided at"
+            r["gone"] = f"Retired 2026-12-10 (Olu): {how} {rec10.split(' on ')[-1]} settled, negative after fees: {rec10}." + RETIRED_DEC10_TAIL
+            r["v"] = "retired"
+            out.append(r)
+            continue
         why = RETIRED_DEC4_WHY.get(r.get("name"))
         if why and not r.get("gone"):
             r["gone"] = f"Retired 2026-12-04: {why}" + RETIRED_DEC4_TAIL

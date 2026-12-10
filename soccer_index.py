@@ -172,6 +172,9 @@ def _picks(state, ln):
 CLUB82_RETIRED = {
     "u35": {"v1": "13\u20137, \u22124.7% after fees on 20", "value": "12\u20136, \u22127.8% after fees on 18", "cushion": "11\u20137, \u221212.2% after fees on 18",
             "control": "47\u201331, \u22123.1% after fees on 78"},
+    # Team 2+ retired 2026-12-10 (Olu): decided at 13 to 18 settled, each negative after fees ("why" replaces the behind-the-control wording).
+    "tt15": {"v1": "12\u20136, \u22125.4% after fees on 18", "value": "9\u20134, \u22120.3% after fees on 13", "cushion": "9\u20135, \u22128.9% after fees on 14",
+             "control": "127\u2013152, \u22124.6% after fees on 279", "why": True},
 }
 
 
@@ -199,8 +202,12 @@ def club82_rows(state, now=None):
             days = [_day(p.get("start")) for p in picks if p.get("status") in ("won", "lost")]
             a = dict(n=s["n"], won=s["won"], n_price=0, roi_fee=s["ret"], expected=None, unit="bet")
             ended = C.kind_ended(k, now) and CLUB82_RETIRED.get(k)
-            gone = (f"Retired {C.ENDED_KINDS[k]}: behind its every-match control ({CLUB82_RETIRED[k]['control']}): {CLUB82_RETIRED[k][kind]}. "
-                    "No new entries from that day; the control stops with it, its rows stay on file and open bets still settle.") if ended else None
+            if ended and CLUB82_RETIRED[k].get("why"):
+                gone = (f"Retired {C.ENDED_KINDS[k]}: decided at {CLUB82_RETIRED[k][kind].split(' on ')[-1]} settled, negative after fees: {CLUB82_RETIRED[k][kind]}. "
+                        f"No new entries from that day; the every-match control ({CLUB82_RETIRED[k]['control']}) stops with it, its rows stay on file and open bets still settle into the final record.")
+            else:
+                gone = (f"Retired {C.ENDED_KINDS[k]}: behind its every-match control ({CLUB82_RETIRED[k]['control']}): {CLUB82_RETIRED[k][kind]}. "
+                        "No new entries from that day; the control stops with it, its rows stay on file and open bets still settle.") if ended else None
             out.append(dict(gone=gone,
                 name=ids[kind], sport="soccer_club82", meta=dict(label=title, kind="Rule"), a=a, prod=False, open=s["open"], since=C.REGISTERED,
                 v="retired" if gone else NI.verdict(s["n"], s["ret"]), label=title, market=KIND_MARKET[k], stage_text="Retired" if gone else "Sandbox · paper",
