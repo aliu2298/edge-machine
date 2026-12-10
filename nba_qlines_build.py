@@ -168,7 +168,7 @@ FILTER_LABEL, CONTROL_LABEL = f"with {Q.THRESHOLD * 100:.0f}% filter", "every ga
 def control_picks(state, sec, d, kind):
     """The control's entries on the rule's nights: the blind lane from the night the rule started."""
     rid = rule_id(sec, d, kind)
-    end = Q.DEC10_RETIRED_ON if rid in Q.UNDER2Q_RETIRED else "9999"   # 2026-12-10 retirees: the control stops on the same night as the rule
+    end = Q.DEC10_RETIRED_ON if rid in Q.DEC10_AT else "9999"   # 2026-12-10 retirees: the control stops on the same night as the rule
     return [p for p in _picks(state, rule_id(sec, d, "control")) if RULE_START[kind] <= p.get("night", "") < end]
 
 

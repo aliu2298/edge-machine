@@ -265,14 +265,22 @@ def section_and_counts(state=None, now=None):
     caveat = (f'<details class="fold"><summary>Read this first: a headline is not an edge</summary>'
               f'<p class="sm">{esc(CAVEAT)}</p></details>')
     judged = (f'<p class="sm en-judged">The Nov 12 – Dec 1 earnings run is over. KPI ladder drift (no call in the whole run) and Trader sentiment '
-              f'extremes (losing, most calls unfilled) were retired on Dec 3; Post-earnings drift keeps running and is read at {E.REVIEW_AT} settled.</p>'
+              f'extremes (losing, most calls unfilled) were retired on Dec 3; Post-earnings drift is read at {E.REVIEW_AT} settled.</p>'
               f'<p class="sm en-judged">Each earnings family is read beside '
               f'every reporting stock (comparison): every stock with a report coming up, bought with no selection, the baseline it '
               f'must beat. (Changes of 2026-11-11: '
               f'{esc(E.ADDENDUM)}.)</p>')
-    inner = (last_run_line(state, now) + judged + caveat
-             + f'<div class="sp-rules-list" data-list="earnings-news">{_head_line()}{"".join(rows)}</div>'
-             + _calendar_fold(state) + _method_fold())
+    if running:
+        inner = (last_run_line(state, now) + judged + caveat
+                 + f'<div class="sp-rules-list" data-list="earnings-news">{_head_line()}{"".join(rows)}</div>'
+                 + _calendar_fold(state) + _method_fold())
+    else:                                                       # 2026-12-10: every judged family retired; no empty table
+        cmp_txt = (f' Every reporting stock (comparison): {comp.get("settled", 0)} settled, avg net {_pct(comp.get("avg_net"))}.'
+                   if comp else "")
+        inner = (last_run_line(state, now)
+                 + f'<p class="sm en-judged">No earnings or news rule is running. Post-earnings drift was retired on 2026-12-10, '
+                   f'negative after fees at 8 settled; KPI ladder drift and Trader sentiment extremes were retired on 2026-12-03. '
+                   f'Their records are in Retired rules below.{esc(cmp_txt)}</p>')
     count = f"{len(running)} running · paper · 1x"
     html = (f'<section id="{SECTION_ID}"><div class="sp-section-head"><h2>{esc(TITLE)}</h2>'
             f'<span class="sm mut">{esc(count)}</span></div>{inner}</section>')

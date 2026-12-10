@@ -83,7 +83,9 @@ check("the Rules section is ONE open table, no fold: Club 90's 36 rules, the mar
       # too (the 2H over one is the Production row once listed): 50 or 51; + the 85% NO lane + three Spotter rows (hold, threes, fade rebounds)
       # + the two under-60c lanes (1H, 1Q) + the 2Q under 80c lane (task 12): 53 or 54 nba_qlines rows, 58 in all
       # 2026-12-10: 2Q under filtered + cushion and the 1H, 2Q, 4Q every-game fades retired (10+ settled, negative): 48 or 49, 53 in all
-      (True, 0, 48 if PROD_LIVE else 49, True, 53, PROD_LIVE, PROD_LIVE))
+      # then eight more below zero after fees, retired early on review (3Q under, 2Q under value, 2H over, 2Q under 80c, 1H under,
+      # 3Q under cushion, Fade · 4Q under, 1H under cushion): 40 or 41, 45 in all
+      (True, 0, 40 if PROD_LIVE else 41, True, 45, PROD_LIVE, PROD_LIVE))
 v3 = V3.load()
 _v4p = V4P.load()
 cur = _v4p if _v4p.get("since") else v3     # the record the page headlines: version 4 once it has a first night, else version 3

@@ -194,7 +194,7 @@ check("the Sandbox index links each running filtered rule to the NBA Rules list 
 bad = [m.group(0) for m in sandbox_audit.COPY_RE.finditer(html + idx)]
 check("public copy passes the guard", bad, [])
 check("no inline style or SVG", ("style=" in html or "<svg" in html), False)
-check("display names: each fold and index row is Club 90 · <section> · <role>, lane ids unchanged; a retired rule leaves the index", (all(f"<h3>Club 90 · {x}</h3>" in html for x in Q.SECTIONS), "Club 90 · 3Q under · filtered" in B.index_html(st), "qlines_3Q_under" in B.index_html(st), "qlines_3Q_over\"" in B.index_html(st)), (True, True, True, False))   # 3Q over retired 2026-12-03
+check("display names: each fold and index row is Club 90 · <section> · <role>, lane ids unchanged; a retired rule leaves the index", (all(f"<h3>Club 90 · {x}</h3>" in html for x in Q.SECTIONS), "Club 90 · 1Q under · filtered" in B.index_html(st), "qlines_1Q_under" in B.index_html(st), "qlines_3Q_over\"" in B.index_html(st)), (True, True, True, False))   # 3Q over retired 2026-12-03
 check("an empty ledger still renders", "<h2>Club 90 · quarter &amp; half lines</h2>" in B.section(Q.empty(), {"games": []}), True)
 
 # ---- the one-off backfill of the first slate (2026-11-23)

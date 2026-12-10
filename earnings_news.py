@@ -72,7 +72,9 @@ RETIRED_FAMILIES = {"news": ("2026-11-11", "Never ran: there is no automated new
                                            "late is not an edge."),
                     # 2026-12-03 (Olu, Trading review): no new calls; the records already on file stay.
                     "kpi_drift": ("2026-12-03", "No call in the whole Nov 12 – Dec 1 earnings run: it cannot reach 10 settled."),
-                    "sentiment": ("2026-12-03", "Losing and mostly unfilled: most of its calls never filled at the honest quote.")}
+                    "sentiment": ("2026-12-03", "Losing and mostly unfilled: most of its calls never filled at the honest quote."),
+                    # 2026-12-10 (Olu via the coordinator: "Proceed to retire"): no new calls; the open call settles into the final record.
+                    "post_drift": ("2026-12-10", "Retired 2026-12-10 at 8 settled, negative after fees, retired early on review.")}
 COMPARISON = ("runup",)
 JUDGE_AFTER = "2026-12-01"
 FAMILIES = {
@@ -535,7 +537,8 @@ def log_rules(state, now=None, get=_get, perps=None):
             logged.append(the_id)
         # F2b post_drift: the first run at or after 15:00 ET on D.
         the_id = pid("post_drift", sym, c["date"])
-        if loc.date() == D and loc.hour >= LOG_HOUR_ET and not any(q["id"] == the_id for q in state["predictions"]):
+        if "post_drift" not in RETIRED_FAMILIES and loc.date() == D and loc.hour >= LOG_HOUR_ET \
+                and not any(q["id"] == the_id for q in state["predictions"]):                           # retired 2026-12-10
             m0, m1 = mid_at(perp, P, get=get), mid_at(perp, now, get=get)
             if m0 and m1:
                 R = m1 / m0 - 1

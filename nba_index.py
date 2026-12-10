@@ -170,16 +170,18 @@ def cheap_rows(state):
         cents = f"{cap * 100:.0f}c"
         picks = B.live(B._picks(state, ln))
         s = B.live_stats(picks)
-        c = B.live_stats([p for p in B.live(B._picks(state, Q.lane(sec, d, True))) if p.get("night", "") >= start])
+        end = Q.DEC10_RETIRED_ON if ln in Q.DEC10_AT else "9999"          # 2026-12-10: a retired lane's control stops on its retired night
+        c = B.live_stats([p for p in B.live(B._picks(state, Q.lane(sec, d, True))) if start <= p.get("night", "") < end])
         line = Q.LINES[sec][d]
         name = CHEAP_NAMES[ln]
+        gone = Q.retired_why(ln)
         rows_ = [dict(p, line=p.get("line", line)) for p in picks]
         bets = P.bets_block(rows_, lambda p, cents=cents: B.game_name(p["game"]), lambda p, cents=cents: f"under {cents} · {p['section']} {p['direction']} {p['rung']:g}",
                             lambda p: p.get("ret"), limit=20)
         if sec == "2Q":
             why = (f'a look back at the 2Q under control\'s live record Nov 24 to Dec 4 (50 bets): under 80c was 21–3 at 73c on average, +17.1%; 80c or '
                    f'more was 19–7, −16.9%. The 80c cut was chosen after seeing those results and is not steady by night (t +0.13), so some fall-back is '
-                   f'expected. The 2Q under filtered, filtered · cushion and filtered · value rules keep running to 30 as the comparison.')
+                   f'expected. The 2Q under filtered, filtered · cushion and filtered · value rules were the comparison; all retired 2026-12-10.')
         else:
             why = (f'a look back at the controls\' live records Nov 24 to Dec 3 (nine nights): {esc(CHEAP_WHY[sec])}. The 1H and 1Q lanes share the same '
                    f'games and are one finding; the Nov 27 slate went 11–0 on both, and the Nov 23 registration measured every-game baselines at −8.4% '
@@ -191,8 +193,8 @@ def cheap_rows(state):
                        f'{B.day(start)}, no backfill; read at 10 settled, decide at 30: kept only if above zero after fees and ahead of its '
                        f'control per contract.</p><p class="sm mut"><b>Why it exists (in-sample, not its record):</b> {why}</p>{bets}')
         out.append(dict(name=ln, sport="nba_qlines", meta=dict(label=name, kind="Rule"), a=dict(n=s["n"], won=s["won"], n_price=0, roi_fee=s["roi"],
-                        expected=None, unit="bet"), prod=False, open=s["open"], since=start, v=verdict(s["n"], s["roi"]), label=name,
-                        market=f"{Q.NAMES[sec].capitalize()} total under {line:g} · every game · under {cents}", stage_text="Sandbox · paper",
+                        expected=None, unit="bet"), prod=False, open=s["open"], since=start, v="retired" if gone else verdict(s["n"], s["roi"]),
+                        gone=gone, label=name, market=f"{Q.NAMES[sec].capitalize()} total under {line:g} · every game · under {cents}", stage_text="Sandbox · paper",
                         control=dict(n=c["n"], won=c["won"], ret=c["roi"], label=f"{sec} under · every game"),
                         read=f'{read_text(s["n"])} · from {B.day(start)}', detail_html=detail_html))
     return out
@@ -213,7 +215,8 @@ def fade_rows(state):
         s = B.live_stats(picks)
         ctl = None
         if d == "under":
-            c = B.live_stats([p for p in B._picks(state, Q.lane(sec, "over", True)) if p.get("night", "") >= start])
+            end = Q.DEC10_RETIRED_ON if fl in Q.DEC10_AT else "9999"      # 2026-12-10: a retired fade's control stops on its retired night
+            c = B.live_stats([p for p in B._picks(state, Q.lane(sec, "over", True)) if start <= p.get("night", "") < end])
             ctl = dict(n=c["n"], won=c["won"], ret=c["roi"], label=f"every game {sec} over")
         elif kind != "control":
             cl = Q.fade_lane(Q.lane(sec, d, True))
