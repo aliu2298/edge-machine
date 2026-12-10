@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-10T19:01:42.030284+00:00",
+ "last_run": "2026-12-10T19:46:38.852852+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -8630,11 +8630,14 @@
      "line": 2.5,
      "logged": "2026-12-10T16:01:44.758848+00:00",
      "match": "Al Diriyah v Al Fayha",
+     "payout": 0.0,
      "price": 0.5,
+     "profit": -100.0,
      "rule": "X-SaudiProLeague-2.5-yes",
+     "settled": "2026-12-10T19:46:38.852852+00:00",
      "side": "yes",
      "start": "2026-12-10T17:30Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXSAUDIPLTOTAL-26DEC10DIRFAY-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Al Diriyah v Al Fayha \u00b7 Over 2.5 YES 0.50"
@@ -9048,14 +9051,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-07T18:46:47.100196+00:00",
-   "candidates": 3,
-   "due": 4,
-   "labelled": 4,
-   "matched": 3,
-   "new": 0
-  },
-  {
    "at": "2026-12-07T19:02:16.363433+00:00",
    "candidates": 3,
    "due": 4,
@@ -9452,6 +9447,14 @@
    "candidates": 0,
    "due": 9,
    "labelled": 5,
+   "matched": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-10T19:46:38.852852+00:00",
+   "candidates": 0,
+   "due": 0,
+   "labelled": 0,
    "matched": 0,
    "new": 0
   }
