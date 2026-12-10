@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-10T13:01:31.947520+00:00",
+ "last_run": "2026-12-10T13:16:37.496289+00:00",
  "registered": "2026-11-21",
  "rules": {
   "FU": {
@@ -352,18 +352,37 @@
      "title": "Will over 2.5 goals be scored?",
      "under_no": 0.3,
      "why": "C7 would pick Besiktas O+D- v Samsunspor O-D+ (under NO 0.30) \u00b7 flipped: over 2.5 YES 0.72"
+    },
+    {
+     "ask": 0.58,
+     "bid": 0.57,
+     "event": "KXSAUDIPLTOTAL-26DEC10FAIKHA",
+     "id": "FU:KXSAUDIPLTOTAL-26DEC10FAIKHA:2.5",
+     "labels": {
+      "away": "O-D+",
+      "home": "O-D+"
+     },
+     "league": "Saudi Pro League",
+     "line": 2.5,
+     "logged": "2026-12-10T13:16:37.496289+00:00",
+     "match": "Al Faisaly v Al Khaleej",
+     "price": 0.58,
+     "rule": "FU",
+     "side": "yes",
+     "sources": [
+      "C5"
+     ],
+     "start": "2026-12-10T14:45Z",
+     "status": "open",
+     "ticker": "KXSAUDIPLTOTAL-26DEC10FAIKHA-3",
+     "title": "Will over 2.5 goals be scored?",
+     "under_no": 0.43,
+     "why": "C5 would pick Al Faisaly O-D+ v Al Khaleej O-D+ (under NO 0.43) \u00b7 flipped: over 2.5 YES 0.58"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-12-07T12:02:22.375894+00:00",
-   "due": 0,
-   "matched": 0,
-   "new": 0,
-   "selected": 0
-  },
   {
    "at": "2026-12-07T12:16:38.933345+00:00",
    "due": 1,
@@ -713,6 +732,13 @@
    "matched": 0,
    "new": 0,
    "selected": 0
+  },
+  {
+   "at": "2026-12-10T13:16:37.496289+00:00",
+   "due": 1,
+   "matched": 1,
+   "new": 1,
+   "selected": 1
   }
  ],
  "version": "flipped-unders-v1"
