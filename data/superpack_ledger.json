@@ -11493,7 +11493,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-11T17:04:56.693069+00:00",
+ "last_run": "2026-12-11T17:23:17.999517+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -33621,14 +33621,14 @@
    ],
    "pid": "[\"daily\", \"econ_nc_yes\", [\"KXDIESELD-26DEC11-T5.335\", \"yes\"]]",
    "price": 0.98,
-   "profit": null,
+   "profit": 0.019,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-11T17:01:15.899929+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Commodities",
    "src": "daily",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXSAUDIPLTOTAL-26DEC11QADFAT-3",
