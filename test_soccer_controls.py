@@ -54,7 +54,7 @@ check("every running label rule row reads a control, none a dash", sorted(k for 
 check("a new control reads 'from Dec 5' until it has a record",
       sorted(k for k, v in srs.items() if k != "sr_a6" and v != "from Dec 5" and not re.match(r"\d+–\d+", v or "")), [])
 check("the controls are never rows of their own", [k for k in SR.XCTRL if f'data-source="{k}"' in page[:cut]], [])
-check("header counts unchanged", re.search(r"10 Production · 22 Sandbox", text) is not None, True)
+check("header counts unchanged", re.search(r"10 Production · 23 Sandbox", text) is not None, True)     # 23 once First to score, lineup lag took its first pick (Dec 10)
 
 if FAILS:
     print(f"{len(FAILS)} FAILED")
