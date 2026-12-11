@@ -2901,15 +2901,15 @@
   ],
   "error": null,
   "key": "finance_spx_nc_no",
-  "last_run": "2026-12-10T22:58:57.533011+00:00",
-  "last_success": "2026-12-10T22:58:57.533011+00:00",
+  "last_run": "2026-12-11T01:31:27.777498+00:00",
+  "last_success": "2026-12-11T01:31:27.777498+00:00",
   "observation": {
-    "at": "2026-12-10T22:58:57.533011+00:00",
+    "at": "2026-12-11T01:31:27.777498+00:00",
     "eligible": 0,
-    "listed": 580,
+    "listed": 700,
     "reasons": {
-      "Not the 16:00 ET event": 490,
-      "Outside entry window": 90
+      "Not the 16:00 ET event": 600,
+      "Outside entry window": 100
     }
   },
   "picks": [
