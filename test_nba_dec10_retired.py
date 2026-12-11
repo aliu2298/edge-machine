@@ -60,6 +60,23 @@ for night in ("2026-12-09", "2026-12-10"):
     Q._place(st3, dict(base, id=f"u4{night}", rule=Q.lane("4Q", "under"), section="4Q", night=night), night, [])
 check("the 4Q under fade logs Dec 9, not Dec 10", len(st3["rules"][Q.fade_lane(Q.lane("4Q", "under"))]["picks"]), 1)
 
+print("\nthen three more on 2026-12-11 (10+ settled, negative after fees)")
+d11 = [Q.fade_lane(Q.lane("1H", "over")), Q.fade_lane(Q.lane_v2("1H", "over", "value")), Q.lane_v2("2H", "over", "cushion")]
+check("retired with the dated reason, names unchanged", [(rows[x]["v"], rows[x]["label"], f"Retired 2026-12-11, decided at {Q.DEC11_DECIDED_AT[x]} settled"
+      in rows[x]["gone"]) for x in d11], [("retired", "Fade · 1H over · filtered", True), ("retired", "Fade · 1H over · filtered · value", True),
+      ("retired", "2H over · filtered · cushion", True)])
+check("the two fades keep their every-game fade frozen at its Dec 10 retirement", [rows[x]["control"]["label"] for x in d11[:2]],
+      ["every game fade · frozen at its 2026-12-10 retirement"] * 2)
+check("Fade · 1H over · filtered · cushion and 2H over · filtered · value keep running",
+      [rows[x]["v"] != "retired" for x in (Q.fade_lane(Q.lane_v2("1H", "over", "cushion")), Q.lane_v2("2H", "over", "value"))], [True, True])
+st4 = {"rules": {k: {"picks": []} for k in Q.ALL_LANES + Q.V2_LANES + Q.FADE_LANES + Q.CHEAP_LANES}}
+for night in ("2026-12-10", "2026-12-11"):
+    Q._place(st4, dict(base, id=f"h{night}", rule=Q.lane("1H", "over"), section="1H", direction="over", night=night), night, [])
+    Q._place(st4, dict(base, id=f"c{night}", rule=Q.lane_v2("2H", "over", "cushion"), section="2H", direction="over", night=night), night, [])
+check("no new entries from Dec 11", (len(st4["rules"][d11[0]]["picks"]), len(st4["rules"][d11[2]]["picks"])), (1, 1))
+check("the 2H over cushion control stops on Dec 11", all(p.get("night", "") < "2026-12-11" for p in
+      __import__("nba_qlines_build").control_picks(st, "2H", "over", "cushion")), True)
+
 print("\nwhat stays")
 ctl = [Q.lane(s, d, True) for s in Q.SECTIONS for d in Q.DIRS if Q.lane(s, d, True) in rows]
 check("the plain every-game baselines still run", [rows[x]["v"] != "retired" for x in ctl], [True] * len(ctl))

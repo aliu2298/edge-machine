@@ -58,7 +58,7 @@ check("the period groups in order, then win margin, then player props", list(S.G
                                                                                           "1st half", "2nd half", "Win margin", "Player props"])
 check("1st half: unders (filtered, control, under 60c), then overs, then fades", [r["label"] for r in g["1st half"]],
       ["1H under · filtered · value", "1H under · control", "1H under · every game · under 60c",       # 1H under filtered and cushion retired 2026-12-10
-       "1H over · control", "Fade · 1H over · filtered", "Fade · 1H over · filtered · cushion", "Fade · 1H over · filtered · value"])      # Fade · 1H over · control retired 2026-12-10
+       "1H over · control", "Fade · 1H over · filtered · cushion"])      # Fade · 1H over · filtered and · value retired 2026-12-11      # Fade · 1H over · control retired 2026-12-10
 check("a Spotter board reads '110 / 200'; a retired row shows its count alone", (S.settled(110, 200), S.settled(7), S.settled(12)), ("110 / 200", "7 / 10", "12 / 30"))
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")

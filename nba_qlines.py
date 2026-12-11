@@ -103,12 +103,19 @@ DEC10_EARLY_AT = {lane("3Q", "under"): 9, lane_v2("2Q", "under", "value"): 8, la
                   lane("1H", "under"): 7, lane_v2("3Q", "under", "cushion"): 6, f"qlines_fade_{lane('4Q', 'under')}": 6,
                   lane_v2("1H", "under", "cushion"): 5}                                                               # retired early on review
 DEC10_AT = {**DEC10_DECIDED_AT, **DEC10_EARLY_AT}
-DEC10_RULES = {x for x in DEC10_AT if x in ALL_LANES or x in V2_LANES}          # the filtered rules among them
-FADE_RETIRED = {x for x in DEC10_AT if x.startswith("qlines_fade_")}
+# 2026-12-11 (Olu, Dec 10 late: "yes retire those three"): three more at 10+ settled and below zero after fees. No entry from DEC11_RETIRED_ON.
+DEC11_RETIRED_ON = "2026-12-11"
+DEC11_DECIDED_AT = {f"qlines_fade_{lane('1H', 'over')}": 11, f"qlines_fade_{lane_v2('1H', 'over', 'value')}": 10,
+                    lane_v2("2H", "over", "cushion"): 11}                                                           # settled when decided
+LATE_ON = {**{x: DEC10_RETIRED_ON for x in DEC10_AT}, **{x: DEC11_RETIRED_ON for x in DEC11_DECIDED_AT}}    # lane -> first night with no entry
+DEC10_RULES = {x for x in LATE_ON if x in ALL_LANES or x in V2_LANES}          # the filtered rules among the Dec 10 and Dec 11 retirements
+FADE_RETIRED = {x for x in LATE_ON if x.startswith("qlines_fade_")}
 UNDER2Q_RETIRED = DEC10_RULES                                                       # (name kept from the first five)
 
 
 def dec10_why(ln):
+    if ln in DEC11_DECIDED_AT:
+        return f"Retired 2026-12-11, decided at {DEC11_DECIDED_AT[ln]} settled, negative after fees. Its record is kept; no new entries."
     if ln in DEC10_EARLY_AT:
         return f"Retired 2026-12-10 at {DEC10_EARLY_AT[ln]} settled, negative after fees, retired early on review. Its record is kept; no new entries."
     return f"Retired 2026-12-10, decided at {DEC10_DECIDED_AT[ln]} settled, negative after fees. Its record is kept; no new entries."
@@ -116,13 +123,13 @@ def dec10_why(ln):
 
 RETIRED = OVER_RETIRED | UNDER4Q_RETIRED | DEC10_RULES
 RETIRED_ON = {**{x: FADE_FROM for x in OVER_RETIRED}, **{x: UNDER4Q_RETIRED_ON for x in UNDER4Q_RETIRED},
-              **{x: DEC10_RETIRED_ON for x in DEC10_AT}}
+              **LATE_ON}
 FADE_CONTROL_SECTIONS = ("1H", "1Q", "2Q", "3Q", "4Q")          # the every-game over controls that are faded (2H over is live in Production: not faded)
 
 
 def retired_why(ln):
     """The retired reason of a lane, or None while it runs."""
-    if ln in DEC10_AT:
+    if ln in LATE_ON:
         return dec10_why(ln)
     return UNDER4Q_RETIRED_WHY if ln in UNDER4Q_RETIRED else RETIRED_WHY if ln in OVER_RETIRED else None
 
@@ -160,7 +167,7 @@ def cheap_row(blind, night):
     ln = CHEAP.get((blind["section"], blind["direction"]))
     if not ln or night < CHEAP_START[ln] or blind["price"] >= CHEAP_CAP[ln] - 1e-9:
         return None
-    if ln in DEC10_AT and night >= DEC10_RETIRED_ON:            # 2026-12-10: the 2Q under 80c lane retired early on review
+    if ln in LATE_ON and night >= LATE_ON[ln]:            # 2026-12-10: the 2Q under 80c lane retired early on review
         return None
     return dict(blind, id=f"{ln}:{blind['ticker']}", rule=ln, status="open", matches=blind["id"])
 
@@ -418,7 +425,7 @@ def _place(state, row, night, new):
         new.append(row["id"])
     if (retired or src.endswith("_blind")) and src in FADE_SOURCES:
         f = fade_row(row, night)
-        if f and not (f["rule"] in FADE_RETIRED and night >= DEC10_RETIRED_ON):      # 2026-12-10: three every-game fades retired
+        if f and not (f["rule"] in FADE_RETIRED and night >= LATE_ON[f["rule"]]):    # 2026-12-10 / 12-11: retired fades log nothing
             state["rules"][f["rule"]]["picks"].append(f)
             new.append(f["id"])
 
