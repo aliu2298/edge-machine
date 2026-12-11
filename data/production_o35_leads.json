@@ -74,6 +74,20 @@
   },
   {
    "bid": 0.1,
+   "event": "KXSUPERLIGTOTAL-26DEC12ERZKAS",
+   "id": "o35_cheap_no_wave:KXSUPERLIGTOTAL-26DEC12ERZKAS-4",
+   "kickoff": "2026-12-12T10:30:00+00:00",
+   "lane": "o35_cheap_no_wave",
+   "league": "Turkish Super Lig",
+   "sell": 0.4,
+   "side": "no",
+   "stake_usd": 1.0,
+   "ticker": "KXSUPERLIGTOTAL-26DEC12ERZKAS-4",
+   "title": "Erzurum vs Kasimpasa: Total Goals",
+   "version": "o35-v4"
+  },
+  {
+   "bid": 0.1,
    "event": "KXLALIGATOTAL-26DEC12LEVALA",
    "id": "o35_cheap_no_wave:KXLALIGATOTAL-26DEC12LEVALA-4",
    "kickoff": "2026-12-12T13:00:00+00:00",
@@ -267,6 +281,76 @@
    "ticker": "KXEREDIVISIETOTAL-26DEC12FCUFOR-4",
    "title": "Utrecht vs Sittard: Total Goals",
    "version": "o35-v4"
+  },
+  {
+   "bid": 0.1,
+   "event": "KXSERIEATOTAL-26DEC12LECSAS",
+   "id": "o35_cheap_no_wave:KXSERIEATOTAL-26DEC12LECSAS-4",
+   "kickoff": "2026-12-12T17:00:00+00:00",
+   "lane": "o35_cheap_no_wave",
+   "league": "Serie A",
+   "sell": 0.4,
+   "side": "no",
+   "stake_usd": 1.0,
+   "ticker": "KXSERIEATOTAL-26DEC12LECSAS-4",
+   "title": "Lecce vs Sassuolo: Total Goals",
+   "version": "o35-v4"
+  },
+  {
+   "bid": 0.1,
+   "event": "KXEPLTOTAL-26DEC12MCICFC",
+   "id": "o35_cheap_no_wave:KXEPLTOTAL-26DEC12MCICFC-4",
+   "kickoff": "2026-12-12T17:30:00+00:00",
+   "lane": "o35_cheap_no_wave",
+   "league": "Premier League",
+   "sell": 0.4,
+   "side": "no",
+   "stake_usd": 1.0,
+   "ticker": "KXEPLTOTAL-26DEC12MCICFC-4",
+   "title": "Manchester City vs Chelsea: Total Goals",
+   "version": "o35-v4"
+  },
+  {
+   "bid": 0.1,
+   "event": "KXLALIGATOTAL-26DEC12MCFBAR",
+   "id": "o35_cheap_no_wave:KXLALIGATOTAL-26DEC12MCFBAR-4",
+   "kickoff": "2026-12-12T17:30:00+00:00",
+   "lane": "o35_cheap_no_wave",
+   "league": "La Liga",
+   "sell": 0.4,
+   "side": "no",
+   "stake_usd": 1.0,
+   "ticker": "KXLALIGATOTAL-26DEC12MCFBAR-4",
+   "title": "Malaga vs Barcelona: Total Goals",
+   "version": "o35-v4"
+  },
+  {
+   "bid": 0.1,
+   "event": "KXBUNDESLIGATOTAL-26DEC12BMGSGE",
+   "id": "o35_cheap_no_wave:KXBUNDESLIGATOTAL-26DEC12BMGSGE-4",
+   "kickoff": "2026-12-12T17:30:00+00:00",
+   "lane": "o35_cheap_no_wave",
+   "league": "Bundesliga",
+   "sell": 0.4,
+   "side": "no",
+   "stake_usd": 1.0,
+   "ticker": "KXBUNDESLIGATOTAL-26DEC12BMGSGE-4",
+   "title": "M\u00b4gladbach vs Frankfurt: Total Goals",
+   "version": "o35-v4"
+  },
+  {
+   "bid": 0.1,
+   "event": "KXEREDIVISIETOTAL-26DEC12HEEGAE",
+   "id": "o35_cheap_no_wave:KXEREDIVISIETOTAL-26DEC12HEEGAE-4",
+   "kickoff": "2026-12-12T17:45:00+00:00",
+   "lane": "o35_cheap_no_wave",
+   "league": "Eredivisie",
+   "sell": 0.4,
+   "side": "no",
+   "stake_usd": 1.0,
+   "ticker": "KXEREDIVISIETOTAL-26DEC12HEEGAE-4",
+   "title": "Heerenveen vs GA Eagles: Total Goals",
+   "version": "o35-v4"
   }
  ],
  "moved_on": "2026-11-01",
@@ -292,6 +376,6 @@
   "side": "no",
   "stake_usd": 1.0
  },
- "updated_at": "2026-12-11T10:45:31+00:00",
+ "updated_at": "2026-12-11T11:45:32+00:00",
  "version": "o35-v4"
 }
