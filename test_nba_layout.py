@@ -85,7 +85,8 @@ check("the Rules section is ONE open table, no fold: Club 90's 36 rules, the mar
       # 2026-12-10: 2Q under filtered + cushion and the 1H, 2Q, 4Q every-game fades retired (10+ settled, negative): 48 or 49, 53 in all
       # then eight more below zero after fees, retired early on review (3Q under, 2Q under value, 2H over, 2Q under 80c, 1H under,
       # 3Q under cushion, Fade · 4Q under, 1H under cushion): 40 or 41, 45 in all
-      (True, 0, 40 if PROD_LIVE else 41, True, 45, PROD_LIVE, PROD_LIVE))
+      # 2026-12-11: Fade · 1H over · filtered and · value, 2H over · filtered · cushion (10+ settled, negative): 37 or 38, 42 in all
+      (True, 0, 37 if PROD_LIVE else 38, True, 42, PROD_LIVE, PROD_LIVE))
 v3 = V3.load()
 _v4p = V4P.load()
 cur = _v4p if _v4p.get("since") else v3     # the record the page headlines: version 4 once it has a first night, else version 3
@@ -99,9 +100,8 @@ for _a in ("wm-yes", "wm-no"):
 import nba_wm_nofade as N
 nf = N.load()
 latest = P.latest_read(C.load(), nf or {}, v3)
-if P.stale_tag(nf.get("last_run"), latest):
-    check("a table read well before the newest read on the page carries a stale tag with its read time",
-          f'stale · last read {str(nf["last_run"])[:16].replace("T", " ")}Z' in r, True)
+# The stale tag lived on the retired win margin rows' sub-folds, which left the page on 2026-12-04 (lean retired rows): none is drawn now.
+check("no stale-tagged fold is left on the page (the retired rows carry no sub-folds since 2026-12-04)", "stale · last read" in r, False)
 check("stale_tag: none inside the window, one past it",
       (P.stale_tag("2026-11-05T10:00:00+00:00", "2026-11-05T20:00:00+00:00"), bool(P.stale_tag("2026-11-04T22:15:00+00:00", "2026-11-05T23:52:00+00:00"))),
       ("", True))

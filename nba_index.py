@@ -170,7 +170,7 @@ def cheap_rows(state):
         cents = f"{cap * 100:.0f}c"
         picks = B.live(B._picks(state, ln))
         s = B.live_stats(picks)
-        end = Q.DEC10_RETIRED_ON if ln in Q.DEC10_AT else "9999"          # 2026-12-10: a retired lane's control stops on its retired night
+        end = Q.LATE_ON.get(ln, "9999")                                   # 2026-12-10: a retired lane's control stops on its retired night
         c = B.live_stats([p for p in B.live(B._picks(state, Q.lane(sec, d, True))) if start <= p.get("night", "") < end])
         line = Q.LINES[sec][d]
         name = CHEAP_NAMES[ln]
@@ -215,7 +215,7 @@ def fade_rows(state):
         s = B.live_stats(picks)
         ctl = None
         if d == "under":
-            end = Q.DEC10_RETIRED_ON if fl in Q.DEC10_AT else "9999"      # 2026-12-10: a retired fade's control stops on its retired night
+            end = Q.LATE_ON.get(fl, "9999")                               # 2026-12-10: a retired fade's control stops on its retired night
             c = B.live_stats([p for p in B._picks(state, Q.lane(sec, "over", True)) if start <= p.get("night", "") < end])
             ctl = dict(n=c["n"], won=c["won"], ret=c["roi"], label=f"every game {sec} over")
         elif kind != "control":
@@ -223,7 +223,7 @@ def fade_rows(state):
             c = B.live_stats(B._picks(state, cl))
             frozen = cl in Q.FADE_RETIRED                          # 2026-12-10: that fade retired; its record is frozen, not computed on
             ctl = dict(n=c["n"], won=c["won"], ret=c["roi"],
-                       label=f"every game fade · frozen at its {Q.DEC10_RETIRED_ON} retirement" if frozen else "every game fade")
+                       label=f"every game fade · frozen at its {Q.LATE_ON[cl]} retirement" if frozen else "every game fade")
         line = Q.LINES[sec][d]
         name = B.fade_name(state, src)
         a = dict(n=s["n"], won=s["won"], n_price=0, roi_fee=s["roi"], expected=None, unit="bet")
