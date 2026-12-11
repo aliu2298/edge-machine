@@ -1,9 +1,9 @@
 {
  "coverage": {
   "boxing": {
-   "kalshi_venue": 12,
-   "polymarket_us": 23,
-   "polymarket_us_listed": 23,
+   "kalshi_venue": 13,
+   "polymarket_us": 22,
+   "polymarket_us_listed": 22,
    "polymarket_us_priced": 14
   },
   "commodities": {
@@ -18,8 +18,8 @@
   },
   "cricket": {
    "kalshi_venue": 15,
-   "polymarket_us": 14,
-   "polymarket_us_listed": 14,
+   "polymarket_us": 13,
+   "polymarket_us_listed": 13,
    "polymarket_us_priced": 8
   },
   "crypto": {
@@ -33,10 +33,10 @@
    "kalshi_venue": 275
   },
   "economics": {
-   "kalshi_venue": 32
+   "kalshi_venue": 36
   },
   "finance": {
-   "kalshi_venue": 15
+   "kalshi_venue": 30
   },
   "mma": {
    "kalshi_venue": 14,
@@ -61,7 +61,7 @@
     "offered": 8,
     "picked": 2
    },
-   "kalshi_venue": 184,
+   "kalshi_venue": 165,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -298,8 +298,8 @@
   "tennis": {
    "kalshi_venue": 0,
    "polymarket_us": 40,
-   "polymarket_us_listed": 157,
-   "polymarket_us_priced": 55
+   "polymarket_us_listed": 156,
+   "polymarket_us_priced": 53
   },
   "tennis_combo": {
    "combo": 0,
@@ -314,43 +314,43 @@
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-11T21:33:20+00:00",
-   "commodities": "2026-12-11T21:33:20+00:00",
-   "commodities_fav": "2026-12-11T21:33:20+00:00",
-   "cricket": "2026-12-11T21:33:20+00:00",
-   "crypto": "2026-12-11T21:33:20+00:00",
-   "crypto_fav": "2026-12-11T21:33:20+00:00",
-   "economics": "2026-12-11T21:33:20+00:00",
-   "finance": "2026-12-11T21:33:20+00:00",
-   "mma": "2026-12-11T21:33:20+00:00",
-   "nfl": "2026-12-11T21:33:20+00:00",
-   "nhl_pl": "2026-12-11T21:33:20+00:00",
-   "nhl_rest": "2026-12-11T21:33:20+00:00",
-   "soccer": "2026-12-11T21:33:20+00:00",
-   "soccer_btts": "2026-12-11T21:33:20+00:00",
-   "soccer_btts_cup": "2026-12-11T21:33:20+00:00",
+   "boxing": "2026-12-11T21:42:22+00:00",
+   "commodities": "2026-12-11T21:42:22+00:00",
+   "commodities_fav": "2026-12-11T21:42:22+00:00",
+   "cricket": "2026-12-11T21:42:22+00:00",
+   "crypto": "2026-12-11T21:42:22+00:00",
+   "crypto_fav": "2026-12-11T21:42:22+00:00",
+   "economics": "2026-12-11T21:42:22+00:00",
+   "finance": "2026-12-11T21:42:22+00:00",
+   "mma": "2026-12-11T21:42:22+00:00",
+   "nfl": "2026-12-11T21:42:22+00:00",
+   "nhl_pl": "2026-12-11T21:42:22+00:00",
+   "nhl_rest": "2026-12-11T21:42:22+00:00",
+   "soccer": "2026-12-11T21:42:22+00:00",
+   "soccer_btts": "2026-12-11T21:42:22+00:00",
+   "soccer_btts_cup": "2026-12-11T21:42:22+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-11T21:33:20+00:00",
-   "soccer_ftts": "2026-12-11T21:33:20+00:00",
-   "soccer_o15": "2026-12-11T21:33:20+00:00",
-   "soccer_o15_cup": "2026-12-11T21:33:20+00:00",
+   "soccer_corners": "2026-12-11T21:42:22+00:00",
+   "soccer_ftts": "2026-12-11T21:42:22+00:00",
+   "soccer_o15": "2026-12-11T21:42:22+00:00",
+   "soccer_o15_cup": "2026-12-11T21:42:22+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-11T21:33:20+00:00",
-   "soccer_o25_cup": "2026-12-11T21:33:20+00:00",
+   "soccer_o25": "2026-12-11T21:42:22+00:00",
+   "soccer_o25_cup": "2026-12-11T21:42:22+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-11T21:33:20+00:00",
-   "soccer_p05_cup": "2026-12-11T21:33:20+00:00",
+   "soccer_p05": "2026-12-11T21:42:22+00:00",
+   "soccer_p05_cup": "2026-12-11T21:42:22+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2026-12-11T21:33:20+00:00",
+   "soccer_team1": "2026-12-11T21:42:22+00:00",
    "soccer_team1_cup": "2026-12-10T19:59:52+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-11T21:33:20+00:00",
+   "soccer_team2": "2026-12-11T21:42:22+00:00",
    "soccer_team2_cup": "2026-12-10T19:59:52+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-11T21:33:20+00:00",
-   "soccer_u35_cup": "2026-12-11T21:33:20+00:00",
+   "soccer_u35": "2026-12-11T21:42:22+00:00",
+   "soccer_u35_cup": "2026-12-11T21:42:22+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-11T21:33:20+00:00",
+   "tennis": "2026-12-11T21:42:22+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1167,7 +1167,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-11T21:33:20+00:00",
+   "at": "2026-12-11T21:42:22+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1188,7 +1188,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 4422,
+  "runs": 4423,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1200,7 +1200,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-11T21:33:54+00:00"
+  "updated": "2026-12-11T21:42:57+00:00"
  },
  "quotes": [
   {
@@ -363813,8 +363813,8 @@
    "price_b": 0.07,
    "price_draw": null,
    "prob_a": 0.955,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-11T21:42:33+00:00",
    "side_a": "Reito Tsutsumi",
    "side_b": "Muheeb Fazeldin",
    "source": "polymarket_us",
@@ -363823,7 +363823,7 @@
    "stake": 0.0,
    "start": "2026-12-11T16:30:00+00:00",
    "start_source": "pinnacle",
-   "status": "open",
+   "status": "graded",
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/boxing-reitsu-muhfaz-2026-12-11",
@@ -437862,8 +437862,8 @@
    "price_b": 0.18,
    "price_draw": null,
    "prob_a": 0.84,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-11T21:42:47+00:00",
    "side_a": "Rodriguez - Tran",
    "side_b": "Gibbs - Hayashida",
    "source": "polymarket_us",
@@ -437872,7 +437872,7 @@
    "stake": 0.0,
    "start": "2026-12-11T18:00:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "itfwo",
    "uncovered": null,
    "untraded": false,
@@ -438215,8 +438215,8 @@
    "price_b": 0.19,
    "price_draw": null,
    "prob_a": 0.815,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-11T21:42:48+00:00",
    "side_a": "Ryan Seggerman",
    "side_b": "Joaquim Almeida",
    "source": "polymarket_us",
@@ -438225,7 +438225,7 @@
    "stake": 0.0,
    "start": "2026-12-11T19:00:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "itfme",
    "uncovered": null,
    "untraded": false,
@@ -438484,7 +438484,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-11T21:33:20+00:00",
+   "close_at": "2026-12-11T21:42:22+00:00",
    "close_price": 0.23,
    "date": "2026-12-12",
    "edge": null,
@@ -439861,8 +439861,8 @@
    "price_b": 0.56,
    "price_draw": null,
    "prob_a": 0.465,
-   "result": null,
-   "settled": null,
+   "result": "b",
+   "settled": "2026-12-11T21:42:55+00:00",
    "side_a": "Gatica - Pereira",
    "side_b": "Brockmann - Johnson",
    "source": "polymarket_us",
@@ -439871,7 +439871,7 @@
    "stake": 0.0,
    "start": "2026-12-11T18:00:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "itfwo",
    "uncovered": null,
    "untraded": false,
@@ -440429,7 +440429,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-11T21:33:20+00:00",
+   "close_at": "2026-12-11T21:42:22+00:00",
    "close_price": 0.22,
    "date": "2026-12-12",
    "edge": null,
@@ -442452,7 +442452,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-11T21:33:20+00:00",
+   "close_at": "2026-12-11T21:42:22+00:00",
    "close_price": 0.79,
    "date": "2026-12-12",
    "edge": null,
@@ -446364,6 +446364,40 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/utr-sahdeb-arysid-2026-12-12",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-12",
+   "edge": -0.005,
+   "id": "polymarket_us:aec-utr-redanu-sinjit-2026-12-12",
+   "label": "Reddy, Julappagari Anurag vs Singh, Aryan Jit",
+   "liquidity": null,
+   "logged": "2026-12-11T21:42:21+00:00",
+   "market_id": "aec-utr-redanu-sinjit-2026-12-12",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.48,
+   "price_b": 0.53,
+   "price_draw": null,
+   "prob_a": 0.475,
+   "result": null,
+   "settled": null,
+   "side_a": "Reddy, Julappagari Anurag",
+   "side_b": "Singh, Aryan Jit",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.01,
+   "stake": 0.0,
+   "start": "2026-12-12T03:30:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "utr",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/utr-redanu-sinjit-2026-12-12",
    "venue": "polymarket_us",
    "venue_start": null
   }
