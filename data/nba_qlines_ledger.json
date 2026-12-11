@@ -8,9 +8,9 @@
  },
  "error": null,
  "games_through": "2026-12-08",
- "last_live_read": "2026-12-11T00:00:37.910738+00:00",
- "last_run": "2026-12-11T00:15:36.968411+00:00",
- "last_settle": "2026-12-11T00:15:36.968411+00:00",
+ "last_live_read": "2026-12-11T00:30:42.664738+00:00",
+ "last_run": "2026-12-11T00:30:42.664738+00:00",
+ "last_settle": "2026-12-11T00:30:42.664738+00:00",
  "looks": {
   "401909314": {
    "at": "2026-11-24T23:30:33.063986+00:00",
@@ -2474,6 +2474,31 @@
     "2H over: wide": 1
    }
   },
+  "401937112": {
+   "at": "2026-12-11T00:30:42.664738+00:00",
+   "entered": {
+    "1H over blind": 1,
+    "1H under blind": 1,
+    "1Q over blind": 1,
+    "1Q under blind": 1,
+    "2H over": 1,
+    "2H over blind": 1,
+    "2H under blind": 1,
+    "2Q over blind": 1,
+    "2Q under": 1,
+    "2Q under blind": 1,
+    "3Q over blind": 1,
+    "3Q under blind": 1,
+    "4Q over blind": 1,
+    "4Q under": 1,
+    "4Q under blind": 1
+   },
+   "game": "TOR @ MIL",
+   "lead_min": 29.3,
+   "night": "2026-12-10",
+   "priced": 12,
+   "skipped": {}
+  },
   "401938680": {
    "at": "2026-12-10T23:30:34.769884+00:00",
    "entered": {
@@ -2493,6 +2518,30 @@
    },
    "game": "DET @ PHI",
    "lead_min": 29.4,
+   "night": "2026-12-10",
+   "priced": 12,
+   "skipped": {}
+  },
+  "401938765": {
+   "at": "2026-12-11T00:30:42.664738+00:00",
+   "entered": {
+    "1H over blind": 1,
+    "1H under blind": 1,
+    "1H under cheap": 1,
+    "1Q over blind": 1,
+    "1Q under blind": 1,
+    "1Q under cheap": 1,
+    "2H over blind": 1,
+    "2H under blind": 1,
+    "2Q over blind": 1,
+    "2Q under blind": 1,
+    "3Q over blind": 1,
+    "3Q under blind": 1,
+    "4Q over blind": 1,
+    "4Q under blind": 1
+   },
+   "game": "POR @ DAL",
+   "lead_min": 29.3,
    "night": "2026-12-10",
    "priced": 12,
    "skipped": {}
@@ -4432,6 +4481,34 @@
      "ticker": "KXNBA2HTOTAL-26DEC10NOPBKN-103",
      "v1_line": 100.5,
      "value": 0.1535
+    },
+    {
+     "ask": 0.77,
+     "bid": 0.76,
+     "direction": "over",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "TOR @ MIL",
+     "game_id": "401937112",
+     "games": 24,
+     "id": "nba_qlines_v2_2H_over_cushion:KXNBA2HTOTAL-26DEC10TORMIL-108",
+     "kind": "cushion",
+     "lead_min": 29.3,
+     "line": 100.5,
+     "night": "2026-12-10",
+     "no_ask": 0.24,
+     "offset": 7.0,
+     "price": 0.77,
+     "rate": 0.9167,
+     "rule": "nba_qlines_v2_2H_over_cushion",
+     "rung": 107.5,
+     "section": "2H",
+     "side": "yes",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "team": "MIL",
+     "ticker": "KXNBA2HTOTAL-26DEC10TORMIL-108",
+     "v1_line": 100.5,
+     "value": 0.1343
     }
    ]
   },
@@ -4769,6 +4846,34 @@
      "ticker": "KXNBA2HTOTAL-26DEC10NOPBKN-103",
      "v1_line": 100.5,
      "value": 0.1535
+    },
+    {
+     "ask": 0.77,
+     "bid": 0.76,
+     "direction": "over",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "TOR @ MIL",
+     "game_id": "401937112",
+     "games": 24,
+     "id": "nba_qlines_v2_2H_over_value:KXNBA2HTOTAL-26DEC10TORMIL-108",
+     "kind": "value",
+     "lead_min": 29.3,
+     "line": 100.5,
+     "night": "2026-12-10",
+     "no_ask": 0.24,
+     "offset": 7.0,
+     "price": 0.77,
+     "rate": 0.9167,
+     "rule": "nba_qlines_v2_2H_over_value",
+     "rung": 107.5,
+     "section": "2H",
+     "side": "yes",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "team": "MIL",
+     "ticker": "KXNBA2HTOTAL-26DEC10TORMIL-108",
+     "v1_line": 100.5,
+     "value": 0.1343
     }
    ]
   },
@@ -11780,6 +11885,58 @@
       "MIA": "21/22"
      },
      "ticker": "KXNBA1HTOTAL-26DEC10CLEMIA-105"
+    },
+    {
+     "ask": 0.68,
+     "bid": 0.67,
+     "direction": "over",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "TOR @ MIL",
+     "game_id": "401937112",
+     "id": "qlines_1H_over_blind:KXNBA1HTOTAL-26DEC10TORMIL-106",
+     "lead_min": 29.3,
+     "line": 104.5,
+     "night": "2026-12-10",
+     "no_ask": 0.33,
+     "offset": 1,
+     "price": 0.68,
+     "rule": "qlines_1H_over_blind",
+     "rung": 105.5,
+     "section": "1H",
+     "side": "yes",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "15/24",
+      "TOR": "14/22"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC10TORMIL-106"
+    },
+    {
+     "ask": 0.86,
+     "bid": 0.84,
+     "direction": "over",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "POR @ DAL",
+     "game_id": "401938765",
+     "id": "qlines_1H_over_blind:KXNBA1HTOTAL-26DEC10PORDAL-105",
+     "lead_min": 29.3,
+     "line": 104.5,
+     "night": "2026-12-10",
+     "no_ask": 0.16,
+     "offset": 0,
+     "price": 0.86,
+     "rule": "qlines_1H_over_blind",
+     "rung": 104.5,
+     "section": "1H",
+     "side": "yes",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "18/22",
+      "POR": "19/23"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC10PORDAL-105"
     }
    ]
   },
@@ -15057,6 +15214,58 @@
       "MIA": "12/22"
      },
      "ticker": "KXNBA1HTOTAL-26DEC10CLEMIA-119"
+    },
+    {
+     "ask": 0.26,
+     "bid": 0.25,
+     "direction": "under",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "TOR @ MIL",
+     "game_id": "401937112",
+     "id": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC10TORMIL-120",
+     "lead_min": 29.3,
+     "line": 119.5,
+     "night": "2026-12-10",
+     "no_ask": 0.75,
+     "offset": 0,
+     "price": 0.75,
+     "rule": "qlines_1H_under_blind",
+     "rung": 119.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "18/24",
+      "TOR": "18/22"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC10TORMIL-120"
+    },
+    {
+     "ask": 0.45,
+     "bid": 0.44,
+     "direction": "under",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "POR @ DAL",
+     "game_id": "401938765",
+     "id": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC10PORDAL-119",
+     "lead_min": 29.3,
+     "line": 119.5,
+     "night": "2026-12-10",
+     "no_ask": 0.56,
+     "offset": 1,
+     "price": 0.56,
+     "rule": "qlines_1H_under_blind",
+     "rung": 118.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "16/22",
+      "POR": "18/23"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC10PORDAL-119"
     }
    ]
   },
@@ -15152,6 +15361,33 @@
       "NO": "14/24"
      },
      "ticker": "KXNBA1HTOTAL-26DEC10NOPBKN-119"
+    },
+    {
+     "ask": 0.45,
+     "bid": 0.44,
+     "direction": "under",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "POR @ DAL",
+     "game_id": "401938765",
+     "id": "qlines_1H_under_cheap:KXNBA1HTOTAL-26DEC10PORDAL-119",
+     "lead_min": 29.3,
+     "line": 119.5,
+     "matches": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC10PORDAL-119",
+     "night": "2026-12-10",
+     "no_ask": 0.56,
+     "offset": 1,
+     "price": 0.56,
+     "rule": "qlines_1H_under_cheap",
+     "rung": 118.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "16/22",
+      "POR": "18/23"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC10PORDAL-119"
     }
    ]
   },
@@ -18320,6 +18556,58 @@
       "MIA": "20/22"
      },
      "ticker": "KXNBA1QTOTAL-26DEC10CLEMIA-53"
+    },
+    {
+     "ask": 0.71,
+     "bid": 0.7,
+     "direction": "over",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "TOR @ MIL",
+     "game_id": "401937112",
+     "id": "qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC10TORMIL-52",
+     "lead_min": 29.3,
+     "line": 51.5,
+     "night": "2026-12-10",
+     "no_ask": 0.3,
+     "offset": 0,
+     "price": 0.71,
+     "rule": "qlines_1Q_over_blind",
+     "rung": 51.5,
+     "section": "1Q",
+     "side": "yes",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "15/24",
+      "TOR": "18/22"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC10TORMIL-52"
+    },
+    {
+     "ask": 0.77,
+     "bid": 0.76,
+     "direction": "over",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "POR @ DAL",
+     "game_id": "401938765",
+     "id": "qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC10PORDAL-53",
+     "lead_min": 29.3,
+     "line": 51.5,
+     "night": "2026-12-10",
+     "no_ask": 0.24,
+     "offset": 1,
+     "price": 0.77,
+     "rule": "qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "yes",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "15/22",
+      "POR": "11/23"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC10PORDAL-53"
     }
    ]
   },
@@ -21562,6 +21850,58 @@
       "MIA": "11/22"
      },
      "ticker": "KXNBA1QTOTAL-26DEC10CLEMIA-59"
+    },
+    {
+     "ask": 0.36,
+     "bid": 0.35,
+     "direction": "under",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "TOR @ MIL",
+     "game_id": "401937112",
+     "id": "qlines_1Q_under_blind:KXNBA1QTOTAL-26DEC10TORMIL-60",
+     "lead_min": 29.3,
+     "line": 59.5,
+     "night": "2026-12-10",
+     "no_ask": 0.65,
+     "offset": 0,
+     "price": 0.65,
+     "rule": "qlines_1Q_under_blind",
+     "rung": 59.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "20/24",
+      "TOR": "18/22"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC10TORMIL-60"
+    },
+    {
+     "ask": 0.5,
+     "bid": 0.49,
+     "direction": "under",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "POR @ DAL",
+     "game_id": "401938765",
+     "id": "qlines_1Q_under_blind:KXNBA1QTOTAL-26DEC10PORDAL-59",
+     "lead_min": 29.3,
+     "line": 59.5,
+     "night": "2026-12-10",
+     "no_ask": 0.51,
+     "offset": 1,
+     "price": 0.51,
+     "rule": "qlines_1Q_under_blind",
+     "rung": 58.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "14/22",
+      "POR": "16/23"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC10PORDAL-59"
     }
    ]
   },
@@ -21908,6 +22248,33 @@
       "MIA": "11/22"
      },
      "ticker": "KXNBA1QTOTAL-26DEC10CLEMIA-59"
+    },
+    {
+     "ask": 0.5,
+     "bid": 0.49,
+     "direction": "under",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "POR @ DAL",
+     "game_id": "401938765",
+     "id": "qlines_1Q_under_cheap:KXNBA1QTOTAL-26DEC10PORDAL-59",
+     "lead_min": 29.3,
+     "line": 59.5,
+     "matches": "qlines_1Q_under_blind:KXNBA1QTOTAL-26DEC10PORDAL-59",
+     "night": "2026-12-10",
+     "no_ask": 0.51,
+     "offset": 1,
+     "price": 0.51,
+     "rule": "qlines_1Q_under_cheap",
+     "rung": 58.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "14/22",
+      "POR": "16/23"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC10PORDAL-59"
     }
    ]
   },
@@ -23470,6 +23837,58 @@
       "NO": "22/24"
      },
      "ticker": "KXNBA2HTOTAL-26DEC10NOPBKN-101"
+    },
+    {
+     "ask": 0.9,
+     "bid": 0.87,
+     "direction": "over",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "TOR @ MIL",
+     "game_id": "401937112",
+     "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC10TORMIL-102",
+     "lead_min": 29.3,
+     "line": 100.5,
+     "night": "2026-12-10",
+     "no_ask": 0.13,
+     "offset": 1,
+     "price": 0.9,
+     "rule": "qlines_2H_over_blind",
+     "rung": 101.5,
+     "section": "2H",
+     "side": "yes",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "24/24",
+      "TOR": "21/22"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC10TORMIL-102"
+    },
+    {
+     "ask": 0.81,
+     "bid": 0.78,
+     "direction": "over",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "POR @ DAL",
+     "game_id": "401938765",
+     "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC10PORDAL-101",
+     "lead_min": 29.3,
+     "line": 100.5,
+     "night": "2026-12-10",
+     "no_ask": 0.22,
+     "offset": 0,
+     "price": 0.81,
+     "rule": "qlines_2H_over_blind",
+     "rung": 100.5,
+     "section": "2H",
+     "side": "yes",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "17/22",
+      "POR": "17/23"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC10PORDAL-101"
     }
    ]
   },
@@ -25158,6 +25577,58 @@
       "MIA": "12/22"
      },
      "ticker": "KXNBA2HTOTAL-26DEC10CLEMIA-116"
+    },
+    {
+     "ask": 0.55,
+     "bid": 0.54,
+     "direction": "under",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "TOR @ MIL",
+     "game_id": "401937112",
+     "id": "qlines_2H_under_blind:KXNBA2HTOTAL-26DEC10TORMIL-116",
+     "lead_min": 29.3,
+     "line": 115.5,
+     "night": "2026-12-10",
+     "no_ask": 0.46,
+     "offset": 0,
+     "price": 0.46,
+     "rule": "qlines_2H_under_blind",
+     "rung": 115.5,
+     "section": "2H",
+     "side": "no",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "9/24",
+      "TOR": "14/22"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC10TORMIL-116"
+    },
+    {
+     "ask": 0.39,
+     "bid": 0.36,
+     "direction": "under",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "POR @ DAL",
+     "game_id": "401938765",
+     "id": "qlines_2H_under_blind:KXNBA2HTOTAL-26DEC10PORDAL-115",
+     "lead_min": 29.3,
+     "line": 115.5,
+     "night": "2026-12-10",
+     "no_ask": 0.64,
+     "offset": 1,
+     "price": 0.64,
+     "rule": "qlines_2H_under_blind",
+     "rung": 114.5,
+     "section": "2H",
+     "side": "no",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "13/22",
+      "POR": "15/23"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC10PORDAL-115"
     }
    ]
   },
@@ -28117,6 +28588,58 @@
       "MIA": "21/22"
      },
      "ticker": "KXNBA2QTOTAL-26DEC10CLEMIA-51"
+    },
+    {
+     "ask": 0.68,
+     "bid": 0.67,
+     "direction": "over",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "TOR @ MIL",
+     "game_id": "401937112",
+     "id": "qlines_2Q_over_blind:KXNBA2QTOTAL-26DEC10TORMIL-52",
+     "lead_min": 29.3,
+     "line": 50.5,
+     "night": "2026-12-10",
+     "no_ask": 0.33,
+     "offset": 1,
+     "price": 0.68,
+     "rule": "qlines_2Q_over_blind",
+     "rung": 51.5,
+     "section": "2Q",
+     "side": "yes",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "17/24",
+      "TOR": "14/22"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC10TORMIL-52"
+    },
+    {
+     "ask": 0.79,
+     "bid": 0.77,
+     "direction": "over",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "POR @ DAL",
+     "game_id": "401938765",
+     "id": "qlines_2Q_over_blind:KXNBA2QTOTAL-26DEC10PORDAL-52",
+     "lead_min": 29.3,
+     "line": 50.5,
+     "night": "2026-12-10",
+     "no_ask": 0.23,
+     "offset": 1,
+     "price": 0.79,
+     "rule": "qlines_2Q_over_blind",
+     "rung": 51.5,
+     "section": "2Q",
+     "side": "yes",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "17/22",
+      "POR": "20/23"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC10PORDAL-52"
     }
    ]
   },
@@ -31406,6 +31929,58 @@
       "MIA": "16/22"
      },
      "ticker": "KXNBA2QTOTAL-26DEC10CLEMIA-63"
+    },
+    {
+     "ask": 0.16,
+     "bid": 0.15,
+     "direction": "under",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "TOR @ MIL",
+     "game_id": "401937112",
+     "id": "qlines_2Q_under_blind:KXNBA2QTOTAL-26DEC10TORMIL-64",
+     "lead_min": 29.3,
+     "line": 63.5,
+     "night": "2026-12-10",
+     "no_ask": 0.85,
+     "offset": 0,
+     "price": 0.85,
+     "rule": "qlines_2Q_under_blind",
+     "rung": 63.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "18/24",
+      "TOR": "20/22"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC10TORMIL-64"
+    },
+    {
+     "ask": 0.26,
+     "bid": 0.24,
+     "direction": "under",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "POR @ DAL",
+     "game_id": "401938765",
+     "id": "qlines_2Q_under_blind:KXNBA2QTOTAL-26DEC10PORDAL-64",
+     "lead_min": 29.3,
+     "line": 63.5,
+     "night": "2026-12-10",
+     "no_ask": 0.76,
+     "offset": 0,
+     "price": 0.76,
+     "rule": "qlines_2Q_under_blind",
+     "rung": 63.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "19/22",
+      "POR": "12/23"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC10PORDAL-64"
     }
    ]
   },
@@ -34350,6 +34925,58 @@
       "MIA": "14/22"
      },
      "ticker": "KXNBA3QTOTAL-26DEC10CLEMIA-54"
+    },
+    {
+     "ask": 0.75,
+     "bid": 0.73,
+     "direction": "over",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "TOR @ MIL",
+     "game_id": "401937112",
+     "id": "qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC10TORMIL-55",
+     "lead_min": 29.3,
+     "line": 53.5,
+     "night": "2026-12-10",
+     "no_ask": 0.27,
+     "offset": 1,
+     "price": 0.75,
+     "rule": "qlines_3Q_over_blind",
+     "rung": 54.5,
+     "section": "3Q",
+     "side": "yes",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "21/24",
+      "TOR": "16/22"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC10TORMIL-55"
+    },
+    {
+     "ask": 0.62,
+     "bid": 0.61,
+     "direction": "over",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "POR @ DAL",
+     "game_id": "401938765",
+     "id": "qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC10PORDAL-54",
+     "lead_min": 29.3,
+     "line": 53.5,
+     "night": "2026-12-10",
+     "no_ask": 0.39,
+     "offset": 0,
+     "price": 0.62,
+     "rule": "qlines_3Q_over_blind",
+     "rung": 53.5,
+     "section": "3Q",
+     "side": "yes",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "13/22",
+      "POR": "16/23"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC10PORDAL-54"
     }
    ]
   },
@@ -37260,6 +37887,58 @@
       "MIA": "18/22"
      },
      "ticker": "KXNBA3QTOTAL-26DEC10CLEMIA-64"
+    },
+    {
+     "ask": 0.28,
+     "bid": 0.27,
+     "direction": "under",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "TOR @ MIL",
+     "game_id": "401937112",
+     "id": "qlines_3Q_under_blind:KXNBA3QTOTAL-26DEC10TORMIL-65",
+     "lead_min": 29.3,
+     "line": 64.5,
+     "night": "2026-12-10",
+     "no_ask": 0.73,
+     "offset": 0,
+     "price": 0.73,
+     "rule": "qlines_3Q_under_blind",
+     "rung": 64.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "13/24",
+      "TOR": "18/22"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC10TORMIL-65"
+    },
+    {
+     "ask": 0.19,
+     "bid": 0.16,
+     "direction": "under",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "POR @ DAL",
+     "game_id": "401938765",
+     "id": "qlines_3Q_under_blind:KXNBA3QTOTAL-26DEC10PORDAL-64",
+     "lead_min": 29.3,
+     "line": 64.5,
+     "night": "2026-12-10",
+     "no_ask": 0.84,
+     "offset": 1,
+     "price": 0.84,
+     "rule": "qlines_3Q_under_blind",
+     "rung": 63.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "17/22",
+      "POR": "19/23"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC10PORDAL-64"
     }
    ]
   },
@@ -39924,6 +40603,58 @@
       "MIA": "19/22"
      },
      "ticker": "KXNBA4QTOTAL-26DEC10CLEMIA-49"
+    },
+    {
+     "ask": 0.84,
+     "bid": 0.81,
+     "direction": "over",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "TOR @ MIL",
+     "game_id": "401937112",
+     "id": "qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC10TORMIL-49",
+     "lead_min": 29.3,
+     "line": 48.5,
+     "night": "2026-12-10",
+     "no_ask": 0.19,
+     "offset": 0,
+     "price": 0.84,
+     "rule": "qlines_4Q_over_blind",
+     "rung": 48.5,
+     "section": "4Q",
+     "side": "yes",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "19/24",
+      "TOR": "19/22"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC10TORMIL-49"
+    },
+    {
+     "ask": 0.7,
+     "bid": 0.67,
+     "direction": "over",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "POR @ DAL",
+     "game_id": "401938765",
+     "id": "qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC10PORDAL-50",
+     "lead_min": 29.3,
+     "line": 48.5,
+     "night": "2026-12-10",
+     "no_ask": 0.33,
+     "offset": 1,
+     "price": 0.7,
+     "rule": "qlines_4Q_over_blind",
+     "rung": 49.5,
+     "section": "4Q",
+     "side": "yes",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "16/22",
+      "POR": "16/23"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC10PORDAL-50"
     }
    ]
   },
@@ -43138,6 +43869,58 @@
       "MIA": "15/22"
      },
      "ticker": "KXNBA4QTOTAL-26DEC10CLEMIA-63"
+    },
+    {
+     "ask": 0.24,
+     "bid": 0.23,
+     "direction": "under",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "TOR @ MIL",
+     "game_id": "401937112",
+     "id": "qlines_4Q_under_blind:KXNBA4QTOTAL-26DEC10TORMIL-63",
+     "lead_min": 29.3,
+     "line": 62.5,
+     "night": "2026-12-10",
+     "no_ask": 0.77,
+     "offset": 0,
+     "price": 0.77,
+     "rule": "qlines_4Q_under_blind",
+     "rung": 62.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "18/24",
+      "TOR": "20/22"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC10TORMIL-63"
+    },
+    {
+     "ask": 0.2,
+     "bid": 0.16,
+     "direction": "under",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "game": "POR @ DAL",
+     "game_id": "401938765",
+     "id": "qlines_4Q_under_blind:KXNBA4QTOTAL-26DEC10PORDAL-62",
+     "lead_min": 29.3,
+     "line": 62.5,
+     "night": "2026-12-10",
+     "no_ask": 0.84,
+     "offset": 1,
+     "price": 0.84,
+     "rule": "qlines_4Q_under_blind",
+     "rung": 61.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "18/22",
+      "POR": "20/23"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC10PORDAL-62"
     }
    ]
   },
@@ -45992,6 +46775,60 @@
       "MIA": "20/22"
      },
      "ticker": "KXNBA1QTOTAL-26DEC10CLEMIA-53"
+    },
+    {
+     "ask": 0.71,
+     "bid": 0.7,
+     "direction": "over",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "faded_from": "qlines_1Q_over_blind",
+     "game": "TOR @ MIL",
+     "game_id": "401937112",
+     "id": "qlines_fade_qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC10TORMIL-52",
+     "lead_min": 29.3,
+     "line": 51.5,
+     "night": "2026-12-10",
+     "no_ask": 0.3,
+     "offset": 0,
+     "price": 0.3,
+     "rule": "qlines_fade_qlines_1Q_over_blind",
+     "rung": 51.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "15/24",
+      "TOR": "18/22"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC10TORMIL-52"
+    },
+    {
+     "ask": 0.77,
+     "bid": 0.76,
+     "direction": "over",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "faded_from": "qlines_1Q_over_blind",
+     "game": "POR @ DAL",
+     "game_id": "401938765",
+     "id": "qlines_fade_qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC10PORDAL-53",
+     "lead_min": 29.3,
+     "line": 51.5,
+     "night": "2026-12-10",
+     "no_ask": 0.24,
+     "offset": 1,
+     "price": 0.24,
+     "rule": "qlines_fade_qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "15/22",
+      "POR": "11/23"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC10PORDAL-53"
     }
    ]
   },
@@ -47420,6 +48257,60 @@
       "MIA": "14/22"
      },
      "ticker": "KXNBA3QTOTAL-26DEC10CLEMIA-54"
+    },
+    {
+     "ask": 0.75,
+     "bid": 0.73,
+     "direction": "over",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "faded_from": "qlines_3Q_over_blind",
+     "game": "TOR @ MIL",
+     "game_id": "401937112",
+     "id": "qlines_fade_qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC10TORMIL-55",
+     "lead_min": 29.3,
+     "line": 53.5,
+     "night": "2026-12-10",
+     "no_ask": 0.27,
+     "offset": 1,
+     "price": 0.27,
+     "rule": "qlines_fade_qlines_3Q_over_blind",
+     "rung": 54.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "MIL": "21/24",
+      "TOR": "16/22"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC10TORMIL-55"
+    },
+    {
+     "ask": 0.62,
+     "bid": 0.61,
+     "direction": "over",
+     "entered": "2026-12-11T00:30:42.664738+00:00",
+     "faded_from": "qlines_3Q_over_blind",
+     "game": "POR @ DAL",
+     "game_id": "401938765",
+     "id": "qlines_fade_qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC10PORDAL-54",
+     "lead_min": 29.3,
+     "line": 53.5,
+     "night": "2026-12-10",
+     "no_ask": 0.39,
+     "offset": 0,
+     "price": 0.39,
+     "rule": "qlines_fade_qlines_3Q_over_blind",
+     "rung": 53.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-11T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "13/22",
+      "POR": "16/23"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC10PORDAL-54"
     }
    ]
   },
@@ -48238,12 +49129,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-06T03:12:15.173539+00:00",
-   "due": 0,
-   "games": 1,
-   "new": 0
-  },
-  {
    "at": "2026-12-06T04:00:30.770029+00:00",
    "due": 0,
    "games": 0,
@@ -48542,6 +49427,12 @@
    "due": 0,
    "games": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-11T00:30:42.664738+00:00",
+   "due": 2,
+   "games": 0,
+   "new": 32
   }
  ],
  "schedule": [
