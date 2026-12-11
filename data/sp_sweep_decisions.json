@@ -3518,7 +3518,8 @@
   "KXINX15M-26DEC111545-45": {
    "bot_version": "spsweep-live-v1",
    "day": "2026-12-11",
-   "decided_at": "2026-12-11T20:31:54+00:00",
+   "decided_at": "2026-12-11T20:45:21+00:00",
+   "exit": "settle",
    "fill_price": 0.1,
    "fill_s": 112.8,
    "fill_side": "no",
@@ -3526,12 +3527,27 @@
    "limit": 0.1,
    "open": "2026-12-11T20:30:00+00:00",
    "outcome": "entered",
-   "qty": 5.0,
+   "qty": 10.0,
    "rest_s": 1.2,
+   "result": "yes",
    "rule_ok": true,
    "sold": 0,
    "target": 0.3,
    "ticker": "KXINX15M-26DEC111545-45",
+   "why": null
+  },
+  "KXINX15M-26DEC111600-00": {
+   "bot_version": "spsweep-live-v1",
+   "day": "2026-12-11",
+   "decided_at": "2026-12-11T20:45:00+00:00",
+   "lane": "sp_sweep_10c",
+   "limit": 0.1,
+   "open": "2026-12-11T20:45:00+00:00",
+   "outcome": "entered",
+   "rest_s": 0.65,
+   "rule_ok": true,
+   "target": 0.3,
+   "ticker": "KXINX15M-26DEC111600-00",
    "why": null
   },
   "KXINX15M-26NOV301000-00": {
@@ -3934,6 +3950,6 @@
    "why": null
   }
  },
- "updated_at": "2026-12-11T20:31:54+00:00",
+ "updated_at": "2026-12-11T20:45:21+00:00",
  "version": 1
 }
