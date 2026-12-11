@@ -5,7 +5,7 @@
    0.97
   ]
  },
- "board_built_at": "2026-12-11T19:39:28+00:00",
+ "board_built_at": "2026-12-11T20:00:38+00:00",
  "collector_error": null,
  "collector_healthy": {
   "club82_v2_tt15_value": true
@@ -15,78 +15,6 @@
  "lane": "club82_v2_tt15_value",
  "late_publication_skipped": 3,
  "leads": {
-  "2026-12-04|Bologna|AS Roma|AS Roma to score 2+ \u00b7 club82_v2_tt15_value": {
-   "away": "AS Roma",
-   "bet": {
-    "kind": "team_gte",
-    "n": 2,
-    "team": "AS Roma"
-   },
-   "date": "2026-12-04",
-   "edge_at_log": null,
-   "first_seen": "2026-12-04",
-   "headline": "AS Roma to score 2+",
-   "home": "Bologna",
-   "id": "2026-12-04|Bologna|AS Roma|AS Roma to score 2+ \u00b7 club82_v2_tt15_value",
-   "kickoff": "2026-12-04T19:45Z",
-   "lane": "production",
-   "league": "Serie A",
-   "match": "Bologna v AS Roma",
-   "pair": "club82_v2_tt15_value|soccer_team2",
-   "price_at_log": 0.53,
-   "published_at": "2026-12-06T07:00:31+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "AS Roma to score 2+",
-    "event": "KXSERIEATEAMTOTAL-26DEC04BFCROM",
-    "market": "KXSERIEATEAMTOTAL-26DEC04BFCROM-ROM2",
-    "outcome": "AS Roma over 1.5 goals",
-    "outcome_side": "yes",
-    "price_at_log": 0.53,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "club82_v2_tt15_value:KXSERIEATEAMTOTAL-26DEC04BFCROM-ROM2",
-   "source": "club82_v2_tt15_value",
-   "sport": "soccer_team2",
-   "status": "miss"
-  },
-  "2026-12-04|Toulouse|Paris Saint-Germain|Paris Saint-Germain to score 2+ \u00b7 club82_v2_tt15_value": {
-   "away": "Paris Saint-Germain",
-   "bet": {
-    "kind": "team_gte",
-    "n": 2,
-    "team": "Paris Saint-Germain"
-   },
-   "date": "2026-12-04",
-   "edge_at_log": null,
-   "first_seen": "2026-12-04",
-   "headline": "Paris Saint-Germain to score 2+",
-   "home": "Toulouse",
-   "id": "2026-12-04|Toulouse|Paris Saint-Germain|Paris Saint-Germain to score 2+ \u00b7 club82_v2_tt15_value",
-   "kickoff": "2026-12-04T19:45Z",
-   "lane": "production",
-   "league": "Ligue 1",
-   "match": "Toulouse v Paris Saint-Germain",
-   "pair": "club82_v2_tt15_value|soccer_team2",
-   "price_at_log": 0.74,
-   "published_at": "2026-12-06T07:00:31+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "Paris Saint-Germain to score 2+",
-    "event": "KXLIGUE1TEAMTOTAL-26DEC04TFCPSG",
-    "market": "KXLIGUE1TEAMTOTAL-26DEC04TFCPSG-PSG2",
-    "outcome": "Paris Saint-Germain over 1.5 goals",
-    "outcome_side": "yes",
-    "price_at_log": 0.74,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "club82_v2_tt15_value:KXLIGUE1TEAMTOTAL-26DEC04TFCPSG-PSG2",
-   "source": "club82_v2_tt15_value",
-   "sport": "soccer_team2",
-   "status": "hit"
-  },
   "2026-12-05|Barcelona|Celta Vigo|Barcelona to score 2+ \u00b7 club82_v2_tt15_value": {
    "away": "Celta Vigo",
    "bet": {
@@ -205,9 +133,9 @@
    "ready_at": "2026-12-03T00:00:00+00:00",
    "route": "moved by hand on 2026-12-03",
    "routing": {
-    "leads": 5,
+    "leads": 3,
     "problem": null,
-    "routed": 5,
+    "routed": 3,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -256,6 +184,6 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-11T19:39:28+00:00",
+ "updated_at": "2026-12-11T20:00:38+00:00",
  "version": "club82-v1"
 }
