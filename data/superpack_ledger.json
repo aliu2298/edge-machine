@@ -11485,7 +11485,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-11T14:04:47.327755+00:00",
+ "last_run": "2026-12-11T14:16:38.830418+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -33638,14 +33638,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-SaudiProLeague-2.5-yes\", [\"X-SaudiProLeague-2.5-yes:KXSAUDIPLTOTAL-26DEC11QADFAT\", \"yes\"]]",
    "price": 0.78,
-   "profit": null,
+   "profit": 0.2626,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-11T14:01:43.234574+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXSAUDIPLTOTAL-26DEC11AKHHIL-3",
