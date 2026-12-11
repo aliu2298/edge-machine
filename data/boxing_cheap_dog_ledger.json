@@ -3360,6 +3360,68 @@
    "status": "settled",
    "traded_to_entry": 67.06,
    "word": "Adam Kolarik"
+  },
+  {
+   "ask_check": {
+    "book": 151220.39,
+    "first_quotes": false,
+    "how": "book",
+    "last_trade": 0.11,
+    "source": "live",
+    "status": "verified"
+   },
+   "bid": 0.11,
+   "book": {
+    "ask_depth": 204143.03,
+    "ask_levels": 53,
+    "ask_size": 143720.39,
+    "at": "2026-12-11T21:00:55.166797+00:00",
+    "at_or_under": 151220.39,
+    "best_ask": 0.01,
+    "best_bid": null,
+    "bid_depth": 0,
+    "bid_levels": 0,
+    "bid_size": null
+   },
+   "book_at": "2026-12-11T21:00:55.166797+00:00",
+   "book_size": 151220.39,
+   "entry_at": "2026-12-11T20:25:00+00:00",
+   "event": "KXBOXING-26DEC11NANGARICHAR",
+   "fight_start": "2026-12-11T21:20:00+00:00",
+   "id": "KXBOXING-26DEC11NANGARICHAR-RICHAR",
+   "last_trade": 0.11,
+   "last_trade_at": "2026-12-11T20:25:00+00:00",
+   "legs": [
+    {
+     "fill_px": 0.26,
+     "fill_volume": 1268.88,
+     "filled_at": "2026-12-11T20:26:00+00:00",
+     "multiple": 2.0,
+     "share": 0.5,
+     "target": 0.26
+    },
+    {
+     "fill_px": 0.39,
+     "fill_volume": 2645.38,
+     "filled_at": "2026-12-11T20:27:00+00:00",
+     "multiple": 3.0,
+     "share": 0.5,
+     "target": 0.39
+    }
+   ],
+   "logged": "2026-12-11T21:00:55.166797+00:00",
+   "minutes_to_start": 55.0,
+   "payout": null,
+   "pnl": 0.1833,
+   "price": 0.13,
+   "roi": 1.3292,
+   "roi_2x": 0.8608,
+   "side": "yes",
+   "spread": 0.02,
+   "spread_cost": 0.02,
+   "status": "filled",
+   "traded_to_entry": 5064.96,
+   "word": "Lerrone Richards"
   }
  ],
  "error": null,
@@ -3449,6 +3511,8 @@
   "KXBOXING-26DEC10WILLIASANCHE": "2026-12-11T03:00:47.648375+00:00",
   "KXBOXING-26DEC11FURYKOLARI": "2026-12-11T18:01:01.032321+00:00",
   "KXBOXING-26DEC11KAMARAMATEJC": "2026-12-11T20:00:54.378167+00:00",
+  "KXBOXING-26DEC11NANGARICHAR": "2026-12-11T21:00:55.166797+00:00",
+  "KXBOXING-26DEC11TALLONBRUCE": "2026-12-11T21:00:55.166797+00:00",
   "KXBOXING-26NOV06AOKUSOKHAHRA": "2026-11-06T08:00:17.982079+00:00",
   "KXBOXING-26NOV06FADELKUMAR": "2026-11-06T06:00:20.435378+00:00",
   "KXBOXING-26NOV06GALLENASOFAS": "2026-11-06T09:31:52.370870+00:00",
@@ -3571,16 +3635,16 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-11T20:00:54.378167+00:00",
+ "last_success": "2026-12-11T21:00:55.166797+00:00",
  "observations": {
-  "at": "2026-12-11T20:00:54.378167+00:00",
-  "entered": 0,
+  "at": "2026-12-11T21:00:55.166797+00:00",
+  "entered": 1,
   "events": 5,
-  "filled": 0,
+  "filled": 2,
   "no_start": 0,
-  "skipped": 2,
+  "skipped": 3,
   "unverified": 2,
-  "waiting": 38
+  "waiting": 36
  },
  "skips": {
   "KXBOXING-26DEC04ALIATKINS-ALI": {
@@ -4476,6 +4540,24 @@
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
    "start": "2026-12-11T20:20:00+00:00",
    "word": "Patrik Matejcek"
+  },
+  "KXBOXING-26DEC11NANGARICHAR-NANGA": {
+   "event": "KXBOXING-26DEC11NANGARICHAR",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-11T21:20:00+00:00",
+   "word": "Constantino Nanga"
+  },
+  "KXBOXING-26DEC11TALLONBRUCE-BRUCE": {
+   "event": "KXBOXING-26DEC11TALLONBRUCE",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-11T21:00:00+00:00",
+   "word": "Sean Bruce"
+  },
+  "KXBOXING-26DEC11TALLONBRUCE-TALLON": {
+   "event": "KXBOXING-26DEC11TALLONBRUCE",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-11T21:00:00+00:00",
+   "word": "Mikie Tallon"
   },
   "KXBOXING-26NOV06AOKUSOKHAHRA-AOKUSO": {
    "event": "KXBOXING-26NOV06AOKUSOKHAHRA",
