@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-10T23:00:44.937423+00:00",
+ "last_run": "2026-12-11T00:00:42.142617+00:00",
  "rules": {
   "BTTS": {
    "picks": [
@@ -5679,15 +5679,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-09T00:00:44.289539+00:00",
-   "due": 0,
-   "events": 44,
-   "matched": 44,
-   "new": 0,
-   "settled": 0,
-   "skipped": 0
-  },
-  {
    "at": "2026-12-09T01:00:42.067919+00:00",
    "due": 0,
    "events": 44,
@@ -6136,6 +6127,15 @@
    "new": 0,
    "settled": 0,
    "skipped": 0
+  },
+  {
+   "at": "2026-12-11T00:00:42.142617+00:00",
+   "due": 0,
+   "events": 44,
+   "matched": 0,
+   "new": 0,
+   "settled": 0,
+   "skipped": 0
   }
  ],
  "skips": {
@@ -6180,6 +6180,47 @@
    "why": "no two-sided hourly quote at the entry"
   }
  },
- "unmatched": [],
+ "unmatched": [
+  "Niger vs Morocco: Total Goals",
+  "Rwanda vs Mali: Total Goals",
+  "Mauritania vs Burkina Faso: Total Goals",
+  "Liberia vs Cape Verde: Total Goals",
+  "Congo Republic vs Comoros: Total Goals",
+  "Botswana vs Uganda: Total Goals",
+  "Togo vs Algeria: Total Goals",
+  "Sierra Leone vs Congo DR: Total Goals",
+  "Libya vs Tunisia: Total Goals",
+  "Kenya vs South Africa: Total Goals",
+  "Guinea-Bissau vs Madagascar: Total Goals",
+  "Gambia vs Ivory Coast: Total Goals",
+  "Tanzania vs Nigeria: Total Goals",
+  "South Sudan vs Angola: Total Goals",
+  "Malawi vs Egypt: Total Goals",
+  "Lesotho vs Gabon: Total Goals",
+  "Ethiopia vs Mozambique: Total Goals",
+  "Burundi vs Zambia: Total Goals",
+  "Eritrea vs Guinea: Total Goals",
+  "Central African Republic vs Benin: Total Goals",
+  "Algeria vs Togo: Total Goals",
+  "Angola vs South Sudan: Total Goals",
+  "Uganda vs Botswana: Total Goals",
+  "Morocco vs Niger: Total Goals",
+  "Egypt vs Malawi: Total Goals",
+  "Mali vs Rwanda: Total Goals",
+  "Tunisia vs Libya: Total Goals",
+  "South Africa vs Kenya: Total Goals",
+  "Nigeria vs Tanzania: Total Goals",
+  "Gabon vs Lesotho: Total Goals",
+  "Cape Verde vs Liberia: Total Goals",
+  "Burkina Faso vs Mauritania: Total Goals",
+  "Zambia vs Burundi: Total Goals",
+  "Mozambique vs Ethiopia: Total Goals",
+  "Comoros vs Congo Republic: Total Goals",
+  "Senegal vs Sudan: Total Goals",
+  "Cameroon vs Namibia: Total Goals",
+  "Ivory Coast vs Gambia: Total Goals",
+  "Benin vs Central African Republic: Total Goals",
+  "Guinea vs Eritrea: Total Goals"
+ ],
  "version": "africa-goals-v1"
 }
