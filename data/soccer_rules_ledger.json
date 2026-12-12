@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-12T18:46:25.402079+00:00",
+ "last_run": "2026-12-12T19:01:40.722402+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -9718,11 +9718,14 @@
      "line": 2.5,
      "logged": "2026-12-12T15:31:33.540217+00:00",
      "match": "Lecce v Sassuolo",
+     "payout": 0.0,
      "price": 0.52,
+     "profit": -100.0,
      "rule": "X-SerieA-2.5-yes",
+     "settled": "2026-12-12T19:01:40.722402+00:00",
      "side": "yes",
      "start": "2026-12-12T17:00Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXSERIEATOTAL-26DEC12LECSAS-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Lecce v Sassuolo \u00b7 Over 2.5 YES 0.52"
@@ -9760,14 +9763,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-10T18:31:30.158173+00:00",
-   "candidates": 0,
-   "due": 9,
-   "labelled": 5,
-   "matched": 0,
-   "new": 0
-  },
   {
    "at": "2026-12-10T19:01:42.030284+00:00",
    "candidates": 0,
@@ -10165,6 +10160,14 @@
    "candidates": 2,
    "due": 7,
    "labelled": 7,
+   "matched": 2,
+   "new": 0
+  },
+  {
+   "at": "2026-12-12T19:01:40.722402+00:00",
+   "candidates": 2,
+   "due": 8,
+   "labelled": 8,
    "matched": 2,
    "new": 0
   }
