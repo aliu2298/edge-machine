@@ -292,7 +292,7 @@ def prod_rows(live, now=None, listing=None):
     import production_live as PL
     key = QB.prod_pair("2H", "over", "v1", now, listing)
     if not key:
-        return []
+        return one_h_rows(live, now, listing)
     import nba_qlines_production as QP
     r = PL.record(((live or {}).get("pairs") or {}).get(key, {}).get("orders") or [])
     a = dict(n=r["n"], won=r["won"], n_price=0, roi_fee=r["roi"], expected=None, unit="bet")
@@ -304,6 +304,33 @@ def prod_rows(live, now=None, listing=None):
                  read=f'{r["n"]} settled live since {since}' if since else f'{r["n"]} settled live',
                  detail_html=(f'<p class="sm">{esc(QP.NOTE)}. Traded live from {esc(since or "its first slate")}; the record is the follower\'s own fills '
                               'after fees. Its paper record and the 90% filter beside it are the 2H over rows below and on the Production page.</p>'))]
+
+
+import nba_qlines_1h_production as _N1H
+ONE_H_DISCLOSURE = _N1H.DISCLOSURE
+
+
+def one_h_rows(live, now=None, listing=None):
+    """The NBA 1H under in Production (2026-12-12): the under 119.5 line in every game, once nba_qlines_1h_production lists its pair. Its paper twin
+    stays on this page as its own row ("1H under · control"). The row is the follower's live record, fresh from its first live bet."""
+    import nba_qlines_build as QB
+    import production_live as PL
+    key = QB.prod_pair("1H", "under", "v1", now, listing)
+    if not key:
+        return []
+    import nba_qlines_1h_production as QP
+    r = PL.record(((live or {}).get("pairs") or {}).get(key, {}).get("orders") or [])
+    a = dict(n=r["n"], won=r["won"], n_price=0, roi_fee=r["roi"], expected=None, unit="bet")
+    since = str(QP.GO_LIVE or "")[:10]
+    name = QP.NAME
+    return [dict(name=key.split("|")[0], sport=key.split("|")[1], paper_twin=True, meta=dict(label=name, kind="Rule"), a=a, prod=True, open=r["open"],
+                 since=since, v="early" if r["n"] < 10 else "promising" if (r["roi"] or 0) > 0 else "behind", anchor="qlines-1h-prod", label=name,
+                 market="1st half total under 119.5 · every game", stage_text="Production · small trial stake", control=None,
+                 read=f'{r["n"]} settled live since the first live bet' if r["n"] else "waiting for the first live bet",
+                 detail_html=(f'<p class="sm">{esc(QP.NOTE)}. Under 119.5 first-half points in every game (the nearest harder rung 1 to 3 points away when '
+                              'it is not listed), from the ask read about 30 minutes before the tip, held to settlement. A small trial stake. The record is '
+                              'the follower\'s own fills after fees and starts fresh at its first live bet. Its paper twin is the 1H under · control row.</p>'
+                              f'<p class="sm"><b>Read this first.</b> {esc(ONE_H_DISCLOSURE)}</p>'))]
 
 
 def no85_rows(nofade):
@@ -623,8 +650,8 @@ def running_rows(now=None):
     rules_section the page renders, so the Sandbox index counts exactly what this page counts."""
     _head, _rules, rows_ = rules_section(now=now, moved_out=[])
     live = load_all()[3]
-    seen = {r["name"] for r in rows_}
-    return [r for r in prod_rows(live, now) if r["name"] not in seen] + [r for r in rows_ if r.get("v") != "retired"]
+    seen = {(r["name"], r.get("sport")) for r in rows_}
+    return [r for r in prod_rows(live, now) if (r["name"], r.get("sport")) not in seen] + [r for r in rows_ if r.get("v") != "retired"]
 
 
 # ------------------------------------------------------------------ the section
@@ -721,7 +748,7 @@ def rules_section(chaos=None, nofade=None, v3=None, live=None, now=None, v4=None
             _st = _Q.load()
             rows_ = rows_ + NI.rows(_st) + NI.fade_rows(_st)          # 2026-12-03: the fades of the retired over rules and their every-game controls
             # 2026-12-04: the every-game controls are rows too; the 2H over one is already the Production row once listed
-            _prod = {r["name"] for r in prod_rows(live, now)}
+            _prod = {r["name"] for r in prod_rows(live, now) if not r.get("paper_twin")}   # the 1H under keeps its paper twin as its own row
             rows_ = rows_ + NI.control_rows(_st, skip=_prod) + NI.cheap_rows(_st)        # + the two under-60c lanes (2026-12-04)
         except Exception:                                       # noqa: BLE001
             pass
