@@ -24,7 +24,7 @@ PAIR = f"{LANE}|{SPORT}"
 # One place to rename the lane or change what it is called: LANE (the ledger rule id), NAME (the display name) and NOTE (what the page says it is).
 # Olu, 2026-12-12: the rebound fade goes to Production at the default small trial stake. The lead id is date|market|headline · label and the follower keys orders on it, so ID_LABEL is FROZEN at the name
 # the lane goes live under: renaming NAME must never change an id, or an order already placed would be issued again.
-NAME = "NBA Spotter · fade · rebounds"
+NAME = "NBA Spotter · fade · rebounds · from Dec 13"
 ID_LABEL = "NBA Spotter · fade · rebounds · Dec 13 rules"
 REGISTERED = "2026-12-12"
 GO_LIVE = "2026-12-13T12:00:00+00:00"        # the go-live minute: before the first slate of Dec 13; rows entered before it are history, not Production record
