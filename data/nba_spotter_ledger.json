@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-12",
  "error": null,
- "last_run": "2026-12-12T22:30:33.472281+00:00",
+ "last_run": "2026-12-12T22:45:34.028622+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -2222,6 +2222,25 @@
    "spread": -8.5,
    "usable": 177
   },
+  "401910091": {
+   "at": "2026-12-12T22:45:34.028622+00:00",
+   "batch": 1,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 2,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "CHA @ WSH",
+   "night": "2026-12-12",
+   "out": 54,
+   "skipped": {
+    "outside 5-60c": 91
+   },
+   "spread": 1.5,
+   "usable": 144
+  },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
    "batch": 2,
@@ -4068,8 +4087,17 @@
     "players": []
    },
    "spotter_fade_reb": {
-    "n": 0,
-    "players": []
+    "n": 2,
+    "players": [
+     [
+      "3135045",
+      "reb"
+     ],
+     [
+      "4066218",
+      "reb"
+     ]
+    ]
    },
    "spotter_hold": {
     "n": 4,
@@ -11688,6 +11716,56 @@
      "unit": "rebounds",
      "why": "minutes up on last season",
      "yes_ask": 0.24
+    },
+    {
+     "bid": 0.46,
+     "edge": 0.0662,
+     "entered": "2026-12-12T22:45:34.028622+00:00",
+     "game": "CHA @ WSH",
+     "game_id": "401910091",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC12CHAWAS-CHAGALLEN8-4",
+     "lead_min": 74.4,
+     "night": "2026-12-12",
+     "p": 0.5962,
+     "pid": "3135045",
+     "player": "Grayson Allen",
+     "price": 0.54,
+     "rule": "spotter_fade_reb",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-13T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "CHA",
+     "ticker": "KXNBAREB-26DEC12CHAWAS-CHAGALLEN8-4",
+     "unit": "rebounds",
+     "why": "fewer shots than last season",
+     "yes_ask": 0.47
+    },
+    {
+     "bid": 0.44,
+     "edge": 0.06,
+     "entered": "2026-12-12T22:45:34.028622+00:00",
+     "game": "CHA @ WSH",
+     "game_id": "401910091",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC12CHAWAS-CHAGWILLIAMS2-4",
+     "lead_min": 74.4,
+     "night": "2026-12-12",
+     "p": 0.61,
+     "pid": "4066218",
+     "player": "Grant Williams",
+     "price": 0.56,
+     "rule": "spotter_fade_reb",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-13T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "CHA",
+     "ticker": "KXNBAREB-26DEC12CHAWAS-CHAGWILLIAMS2-4",
+     "unit": "rebounds",
+     "why": "came off the bench last game",
+     "yes_ask": 0.45
     }
    ]
   },
@@ -11850,6 +11928,56 @@
      "unit": "rebounds",
      "why": "drawn at random from this game's rungs at about the pick's price, NO side",
      "yes_ask": 0.24
+    },
+    {
+     "bid": 0.44,
+     "entered": "2026-12-12T22:45:34.028622+00:00",
+     "game": "CHA @ WSH",
+     "game_id": "401910091",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC12CHAWAS-WASASARR20-6",
+     "lead_min": 74.4,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC12CHAWAS-CHAGALLEN8-4",
+     "night": "2026-12-12",
+     "p": null,
+     "pid": "5160992",
+     "player": "Alex Sarr",
+     "price": 0.56,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 6,
+     "side": "no",
+     "start": "2026-12-13T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "WSH",
+     "ticker": "KXNBAREB-26DEC12CHAWAS-WASASARR20-6",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.45
+    },
+    {
+     "bid": 0.43,
+     "entered": "2026-12-12T22:45:34.028622+00:00",
+     "game": "CHA @ WSH",
+     "game_id": "401910091",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC12CHAWAS-WASBCOULIBALY0-4",
+     "lead_min": 74.4,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC12CHAWAS-CHAGWILLIAMS2-4",
+     "night": "2026-12-12",
+     "p": null,
+     "pid": "5104155",
+     "player": "Bilal Coulibaly",
+     "price": 0.57,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-13T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "WSH",
+     "ticker": "KXNBAREB-26DEC12CHAWAS-WASBCOULIBALY0-4",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.44
     }
    ]
   },
@@ -27873,12 +28001,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-04T01:30:31.993179+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-04T01:45:31.845408+00:00",
    "box": 0,
    "due": 1,
@@ -28177,6 +28299,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-12T22:45:34.028622+00:00",
+   "box": 0,
+   "due": 1,
+   "new": 4
   }
  ],
  "schedule": [
