@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T13:07Z",
+ "generated": "2026-12-12T14:07Z",
  "lane_note": "own-state lanes: each entry as a trade after fees (the lane's own fill, the sells it logged, the unsold remainder at the market's settled result); a bet is flat when exited at cost (within +-2% before or after fees), won above +2% after fees, else lost. Entries with a tip before 2026-11-06 18:07Z are reconstructed from the exchange order list; later ones use the sell fills the follower logged",
  "lanes": {
   "arg_dip": [
@@ -7640,7 +7640,7 @@
      "r": 1.0947,
      "side": "no",
      "st": "won",
-     "w": 0.98
+     "w": 0.1
     },
     {
      "at": "2026-10-24",
@@ -7649,7 +7649,7 @@
      "r": 1.4588,
      "side": "no",
      "st": "won",
-     "w": 0.83
+     "w": 0.09
     },
     {
      "at": "2026-10-25",
@@ -7658,7 +7658,7 @@
      "r": 1.2361,
      "side": "no",
      "st": "won",
-     "w": 0.92
+     "w": 0.09
     },
     {
      "at": "2026-10-31",
@@ -7667,7 +7667,7 @@
      "r": 1.2361,
      "side": "no",
      "st": "won",
-     "w": 0.92
+     "w": 0.09
     },
     {
      "at": "2026-10-31",
@@ -7676,7 +7676,7 @@
      "r": -1.0,
      "side": "no",
      "st": "lost",
-     "w": 0.53
+     "w": 0.05
     },
     {
      "at": "2026-10-31",
@@ -7685,7 +7685,7 @@
      "r": 1.0517,
      "side": "no",
      "st": "won",
-     "w": 1.0
+     "w": 0.1
     },
     {
      "at": "2026-11-06",
@@ -7694,7 +7694,7 @@
      "r": -1.0,
      "side": "no",
      "st": "lost",
-     "w": 0.96
+     "w": 0.1
     },
     {
      "at": "2026-11-07",
@@ -7703,7 +7703,7 @@
      "r": 1.6589,
      "side": "no",
      "st": "won",
-     "w": 0.77
+     "w": 0.08
     },
     {
      "at": "2026-11-21",
@@ -7712,7 +7712,7 @@
      "r": 1.5227,
      "side": "no",
      "st": "won",
-     "w": 10.17
+     "w": 1.04
     },
     {
      "at": "2026-11-22",
@@ -7721,7 +7721,7 @@
      "r": 1.0517,
      "side": "no",
      "st": "won",
-     "w": 10.0
+     "w": 1.03
     },
     {
      "at": "2026-11-23",
@@ -7730,7 +7730,7 @@
      "r": -1.0,
      "side": "no",
      "st": "lost",
-     "w": 9.89
+     "w": 1.02
     },
     {
      "at": "2026-11-29",
@@ -7739,7 +7739,7 @@
      "r": 1.2883,
      "side": "no",
      "st": "won",
-     "w": 9.86
+     "w": 1.01
     },
     {
      "at": "2026-11-29",
@@ -7748,7 +7748,7 @@
      "r": -1.0,
      "side": "no",
      "st": "lost",
-     "w": 10.21
+     "w": 1.05
     },
     {
      "at": "2026-12-02",
@@ -7757,7 +7757,7 @@
      "r": -1.0,
      "side": "no",
      "st": "lost",
-     "w": 9.85
+     "w": 1.01
     },
     {
      "at": "2026-12-03",
@@ -7766,7 +7766,25 @@
      "r": 0.8961,
      "side": "no",
      "st": "won",
-     "w": 9.74
+     "w": 1.0
+    },
+    {
+     "at": "2026-12-12",
+     "id": "sr_a6:KXEPLTOTAL-26DEC12FULBRE-3",
+     "ko": "2026-12-12T15:00",
+     "r": null,
+     "side": "no",
+     "st": "open",
+     "w": 1.03
+    },
+    {
+     "at": "2026-12-12",
+     "id": "sr_a6:KXEPLTOTAL-26DEC12LFCLEE-3",
+     "ko": "2026-12-12T15:00",
+     "r": null,
+     "side": "no",
+     "st": "open",
+     "w": 1.01
     }
    ],
    "refused": {}
