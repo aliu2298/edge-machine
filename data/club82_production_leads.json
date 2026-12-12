@@ -5,7 +5,7 @@
    0.97
   ]
  },
- "board_built_at": "2026-12-12T14:15:31+00:00",
+ "board_built_at": "2026-12-12T14:30:34+00:00",
  "collector_error": null,
  "collector_healthy": {
   "club82_v2_tt15_value": true
@@ -50,78 +50,6 @@
    "source": "club82_v2_tt15_value",
    "sport": "soccer_team2",
    "status": "hit"
-  },
-  "2026-12-05|Bayer Leverkusen|Borussia M\u00f6nchengladbach|Bayer Leverkusen to score 2+ \u00b7 club82_v2_tt15_value": {
-   "away": "Borussia M\u00f6nchengladbach",
-   "bet": {
-    "kind": "team_gte",
-    "n": 2,
-    "team": "Bayer Leverkusen"
-   },
-   "date": "2026-12-05",
-   "edge_at_log": null,
-   "first_seen": "2026-12-05",
-   "headline": "Bayer Leverkusen to score 2+",
-   "home": "Bayer Leverkusen",
-   "id": "2026-12-05|Bayer Leverkusen|Borussia M\u00f6nchengladbach|Bayer Leverkusen to score 2+ \u00b7 club82_v2_tt15_value",
-   "kickoff": "2026-12-05T14:30Z",
-   "lane": "production",
-   "league": "Bundesliga",
-   "match": "Bayer Leverkusen v Borussia M\u00f6nchengladbach",
-   "pair": "club82_v2_tt15_value|soccer_team2",
-   "price_at_log": 0.79,
-   "published_at": "2026-12-06T07:00:31+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "Bayer Leverkusen to score 2+",
-    "event": "KXBUNDESLIGATEAMTOTAL-26DEC05LEVBMG",
-    "market": "KXBUNDESLIGATEAMTOTAL-26DEC05LEVBMG-LEV2",
-    "outcome": "Bayer Leverkusen over 1.5 goals",
-    "outcome_side": "yes",
-    "price_at_log": 0.79,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "club82_v2_tt15_value:KXBUNDESLIGATEAMTOTAL-26DEC05LEVBMG-LEV2",
-   "source": "club82_v2_tt15_value",
-   "sport": "soccer_team2",
-   "status": "hit"
-  },
-  "2026-12-05|FC Augsburg|FC Cologne|FC Augsburg to score 2+ \u00b7 club82_v2_tt15_value": {
-   "away": "FC Cologne",
-   "bet": {
-    "kind": "team_gte",
-    "n": 2,
-    "team": "FC Augsburg"
-   },
-   "date": "2026-12-05",
-   "edge_at_log": null,
-   "first_seen": "2026-12-05",
-   "headline": "FC Augsburg to score 2+",
-   "home": "FC Augsburg",
-   "id": "2026-12-05|FC Augsburg|FC Cologne|FC Augsburg to score 2+ \u00b7 club82_v2_tt15_value",
-   "kickoff": "2026-12-05T14:30Z",
-   "lane": "production",
-   "league": "Bundesliga",
-   "match": "FC Augsburg v FC Cologne",
-   "pair": "club82_v2_tt15_value|soccer_team2",
-   "price_at_log": 0.59,
-   "published_at": "2026-12-06T07:00:31+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "FC Augsburg to score 2+",
-    "event": "KXBUNDESLIGATEAMTOTAL-26DEC05FCAKOE",
-    "market": "KXBUNDESLIGATEAMTOTAL-26DEC05FCAKOE-FCA2",
-    "outcome": "FC Augsburg over 1.5 goals",
-    "outcome_side": "yes",
-    "price_at_log": 0.59,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "club82_v2_tt15_value:KXBUNDESLIGATEAMTOTAL-26DEC05FCAKOE-FCA2",
-   "source": "club82_v2_tt15_value",
-   "sport": "soccer_team2",
-   "status": "hit"
   }
  },
  "name": "Club 82 \u00b7 Team 2+ \u00b7 v2 value \u00b7 Nov 25 rules",
@@ -133,9 +61,9 @@
    "ready_at": "2026-12-03T00:00:00+00:00",
    "route": "moved by hand on 2026-12-03",
    "routing": {
-    "leads": 3,
+    "leads": 1,
     "problem": null,
-    "routed": 3,
+    "routed": 1,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -184,6 +112,6 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-12T14:15:31+00:00",
+ "updated_at": "2026-12-12T14:30:34+00:00",
  "version": "club82-v1"
 }
