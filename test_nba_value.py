@@ -172,20 +172,23 @@ for lead_h, want in ((17.9, False), (18, True), (24, True), (26, True), (26.1, F
 check("lane_windows copies the 1h window", W.NBA_VALUE_1H, tuple(reversed(V.WINDOW_MIN[V.TT_1H])))
 check("lane_windows copies the 24h window", W.NBA_VALUE_24H, tuple(reversed(V.WINDOW_MIN[V.TT_24H])))
 ws = W.nba_value_windows(TIP, [TIP])
-check("two windows per tip", len(ws), 2)
+# 2026-12-12: the value lanes are retired, so only the 1h window is asked; its stamp is what starts the NBA Spotter's pre-game read
+# (nba-spotter.yml listens to data/nba_value_window/**), fed from the NBA pace file's tips. The value workflow itself stays manual only.
+check("one window per tip while the value lanes are retired (the Spotter's read)", (len(ws), ws[0]["label"].startswith("NBA Spotter read")), (1, True))
 reads = [k for m in range(0, 40, 5) for w, k in W.due(TIP - dt.timedelta(minutes=90) + dt.timedelta(minutes=m), nba_value=[TIP])
          if w["lane"] == "nba_value" and not w.get("early")]
 check("the 1h window is asked twice (K-90, K-75)", sorted(set(reads)), [1, 2])
-early = sorted({k for m in range(0, 8 * 60 + 1, 15) for w, k in W.due(TIP - dt.timedelta(hours=26) + dt.timedelta(minutes=m), nba_value=[TIP])
-                if w.get("early")})
-check("the 24h window is asked hourly, up to 8 reads", early, list(range(1, 9)))
-lines = W.stamp_lines(TIP - dt.timedelta(hours=25, minutes=59), nba_value=[TIP])
+check("no 24h read is asked", sorted({k for m in range(0, 8 * 60 + 1, 15) for w, k in W.due(TIP - dt.timedelta(hours=26) + dt.timedelta(minutes=m),
+      nba_value=[TIP]) if w.get("early")}), [])
+lines = W.stamp_lines(TIP - dt.timedelta(minutes=89), nba_value=[TIP])
 check("the stamp path", "data/nba_value_window/request.txt" in lines, True)
-check("the 24h stamp says so", lines["data/nba_value_window/request.txt"].startswith("nba_value 24h "), True)
 check("the stamp path is allowed on the VPS", "data/nba_value_window/request.txt" in open("scripts/vps_window_requests.sh").read(), True)
 _wf = open(".github/workflows/nba-value.yml").read()
-check("retired 2026-12-04: the workflow is manual only (no cron, no stamp trigger) and the VPS is asked for no NBA value read",
-      ("schedule:" in _wf, "data/nba_value_window/**" in _wf, "workflow_dispatch:" in _wf, W.nba_value_tips(TIP - dt.timedelta(hours=2))), (False, False, True, []))
+_sw = open(".github/workflows/nba-spotter.yml").read()
+_pace = [dict(id="p1", start="2026-10-28T23:30:00Z")]
+check("retired 2026-12-04: the value workflow is manual only (no cron, no stamp trigger); the Spotter listens to the stamp",
+      ("schedule:" in _wf, "data/nba_value_window/**" in _wf, "workflow_dispatch:" in _wf, "data/nba_value_window/**" in _sw), (False, False, True, True))
+check("2026-12-12: while retired, the tips come from the NBA pace file", W.nba_tips(TIP - dt.timedelta(hours=2), _pace), [TIP])
 games = {"9001": GAME, "9002": dict(GAME, id="9002", start="2026-10-30T00:00Z")}
 check("schedule: unplayed tips in the next 3 days", V.schedule(games, TIP - dt.timedelta(hours=30)),
       ["2026-10-28T23:30:00+00:00", "2026-10-30T00:00:00+00:00"])

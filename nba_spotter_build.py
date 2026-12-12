@@ -74,7 +74,7 @@ def board_detail(state, board, now=None):
     mine = _picks(state, board)
     todo = "".join(_row(p, now) for p in sorted((p for p in mine if p["status"] == "open"), key=lambda p: p["start"]))
     done = "".join(_row(p, now) for p in sorted((p for p in mine if p["status"] != "open"), key=lambda p: p["start"], reverse=True)[:20])
-    gone = f'<p class="sm retired-reason"><b>{esc(S.retired_line(state, board))}</b></p>' if not S.running(board) else ""
+    gone = f'<p class="sm retired-reason"><b>{esc(S.retired_line(state, board))}</b></p>' if not S.running(board) else GAP_NOTE
     return (f'{gone}<p class="sm">{esc(MARKET[board])}. Up to 8 a night, 4 a game, one rung a player-stat. Its blind control: a random rung in '
             f'the same game at about the same price with the same exit{" (on the NO side)" if board.startswith("spotter_fade") else ""}.</p>'
             f'<p class="sm mut">{a["n"]} graded · {hit} hit · average price {"—" if a["price"] is None else f"{a['price'] * 100:.0f}c"} · '
@@ -86,6 +86,12 @@ def board_detail(state, board, now=None):
             + (THREES_NOTE if board == "spotter_hold_threes" else REB_NOTE if board == "spotter_fade_reb" else
                f'<p class="sm mut">Model fitted once on Oct 20 to Nov 6 2026 and frozen, registered {esc(S.REGISTERED)}. Read once at {S.READ_AT} graded '
                'picks: kept only if above zero after fees, t 2 or better by night, and 2+ points a contract over the blind control.</p>'))
+
+
+# 2026-12-12: the pre-game read was not started Dec 7 to 12 (the stamp that starts it was retired with the value lanes on Dec 4; restored
+# Dec 12). Those nights were never read and are not backfilled into any record.
+GAP_NOTE = ('<p class="sm mut gap-note"><b>Not read Dec 7 to Dec 12 2026:</b> the pre-game read was not started on those nights (a scheduling '
+            'fault, fixed Dec 12). No pick was logged for them and none is backfilled; the record resumes from the next read.</p>')
 
 
 REB_NOTE = ('<p class="sm mut">A new lane from Dec 5 (fresh record, no backfill), pre-registered before its first pick: the fade board\'s exact rule '
@@ -115,7 +121,7 @@ def rule_rows(state=None, now=None):
         out.append(dict(name=board, sport="nba_spotter", label=LABEL[board], meta=dict(label=LABEL[board], kind="Rule"),
                         a=dict(n=a["n"], won=a["won"], n_price=0, roi_fee=a["ret"], expected=None, unit="pick"), prod=False, open=a["open"],
                         control=dict(n=b["n"], won=b["won"], ret=b["ret"], label="blind control"), market=MARKET[board],
-                        stage_text="Sandbox · paper", read=S.read_text(state, board),
+                        stage_text="Sandbox · paper", read=S.read_text(state, board) + (" · not read Dec 7–12" if S.running(board) else ""),
                         read_at=None if board in S.NEW_LANES else S.READ_AT,
                         since=S.FADE_FROM if board == "spotter_fade" else S.NEW_LANES.get(board, S.REGISTERED),
                         v="retired" if gone else ("early" if board not in S.NEW_LANES and a["n"] < S.READ_AT else NI.verdict(a["n"], a["ret"])), gone=gone, detail_html=board_detail(state, board, now)))
