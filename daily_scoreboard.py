@@ -193,9 +193,10 @@ def pool(rows):
     settled count; a section whose only settled rule is weekly counts its weeks. None when nothing has settled."""
     day = dict(won=0, lost=0, rows=0, num=0.0, den=0)
     wk = dict(won=0, lost=0, rows=0, num=0.0, den=0)
+    import finance_no_bands as FB
     for r in rows:
         r = paper_of(r)
-        if r["retired"] or not r["n"]:
+        if r["retired"] or not r["n"] or r["source"] in FB.LANES:      # the four S&P No paper lanes share days with the live rule: not pooled into the tile
             continue
         t = wk if r["weeks"] else day
         t["won"] += r["won"]

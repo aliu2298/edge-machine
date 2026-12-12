@@ -375,6 +375,16 @@ def _drop_v1(html):
     return html if a < 0 else html[:a] + html[_close(html, a, "details"):]
 
 
+def finance_bands_html():
+    """The four S&P No 3h paper lanes (finance_bands_build.py, 2026-12-03) at the end of the Finance section. Never breaks the page."""
+    try:
+        import finance_bands_build
+        return "\n" + finance_bands_build.section()
+    except Exception as exc:                                    # noqa: BLE001
+        return (f'\n<section id="finance-bands"><h3>S&amp;P No 3h paper lanes</h3>'
+                f'<p class="sm mut">This block could not be built ({esc(type(exc).__name__)}).</p></section>')
+
+
 def body_html(parts):
     import daily_scoreboard as SB
     import production_live as PL
@@ -433,6 +443,8 @@ def build(now=None, builders=None):
             parts[g] = scoped_body(builders[g](now), g)
             if g == "econ":
                 parts[g] += econ_weekly_html()
+            if g == "finance":
+                parts[g] += finance_bands_html()
         except Exception as exc:                                # noqa: BLE001  one group never takes the page down
             parts[g] = (f'<h2 class="dm-title">{esc(label)}</h2>'
                         f'<p class="sm mut">This section could not be built ({esc(type(exc).__name__)}).</p>')

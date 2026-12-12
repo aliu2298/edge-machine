@@ -28,6 +28,7 @@ jobs:
         run: |
           python3 test_daily_research.py
           python3 test_finance_nc.py
+          python3 test_finance_no_bands.py
           python3 test_mentions_split.py
           python3 test_gas_daily_retired.py
           python3 test_gas_week_hold.py
@@ -40,6 +41,10 @@ jobs:
       - name: S&P near-certain NO paper lane
         if: ${{ !cancelled() && (steps.collect.outcome == 'success' || steps.collect.outcome == 'failure') }}
         run: python3 finance_nc.py
+      # The four S&P No 3h paper lanes (2026-12-03): 80c and 60c, control and filtered, their own ledger, the same read window. Paper only.
+      - name: S&P No 3h paper lanes (80c and 60c, control and filtered)
+        if: ${{ !cancelled() && (steps.collect.outcome == 'success' || steps.collect.outcome == 'failure') }}
+        run: python3 finance_no_bands.py
       # Cheap side + resting take-profit on the commodity ladders (2026-10-27): wti_cheap_yes and
       # gas_cheap_no, the culture split engine (mentions_split.py), their own ledgers. Entries are
       # replayed from minute candles, so the hourly read needs no window stamp.
@@ -57,5 +62,5 @@ jobs:
           git config user.email "77032228+aliu2298@users.noreply.github.com"
           python3 save_records.py --message "Daily paper research observations" \
             --add data/daily_ledger.json \
-            --optional data/finance_nc_ledger.json data/wti_cheap_yes_ledger.json data/gas_cheap_no_ledger.json data/gas_week_cheap_no_ledger.json \
+            --optional data/finance_nc_ledger.json data/finance_no_bands_ledger.json data/wti_cheap_yes_ledger.json data/gas_cheap_no_ledger.json data/gas_week_cheap_no_ledger.json \
             --derived data/econ_production_leads.json "python3 daily_production.py"

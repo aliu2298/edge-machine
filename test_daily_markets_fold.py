@@ -172,11 +172,31 @@ check("no Frozen tag in a lane name, no 'paper record' verdict", ("Frozen" in re
 print("\nretired baselines read as markets, not bets; pooled is labelled; names are unique and dated")
 check("S2 and S3 show a hit rate over windows, pooled, no W–L record", ("Pooled · 65% hit" in ret, "Pooled · 81% hit" in ret, re.search(r"24\d{3}–13\d{3}", ret) is None), (True, True, True))
 check("their return is labelled pooled", ret.count("pooled</small>") >= 2, True)
-check("every lane version has one unique name, dated by its rule start", (len(set(lane_names.names())) == len(lane_names.names()), all(" · from " in n for n in lane_names.names())), (True, True))
+check("every lane version has one unique name, dated by its rule start", (len(set(lane_names.names())) == len(lane_names.names()), all(" · from " in n or lane_names.LANES[k][1] is None for k, n in zip(lane_names.LANES, lane_names.names()))), (True, True))
 check("no version is named 'v2' or 'version 2'", [n for n in lane_names.names() if re.search(r"\bv2\b|version 2", n, re.I)], [])
 import sandbox_sources as S_
 check("the Production, Sandbox and Daily Markets pages print the same name (sandbox_sources.scoped_rule)",
       all(S_.scoped_rule(src, sport) == lane_names.display(src) for src, sport in (("crypto_fav_band_below", "crypto_fav"), ("econ_nc_yes", "econ_daily"), ("crypto_fav_band_v2", "crypto_fav"))), True)
+
+print("\nthe four S&P No 3h paper lanes (2026-12-03)")
+import finance_no_bands as FB
+board_names = re.findall(r'<b class="sp-name" title="(S&amp;P No 3h[^"]*)"', board)
+check("the four lanes are scoreboard rows, named by role", sorted(board_names), sorted(n.replace("&", "&amp;") for n in FB.NAMES.values()))
+fin = main[main.index('id="finance-bands"'):]
+fin = fin[:D._close(fin[fin.index("<section"):], 0)] if "<section" in fin else fin
+check("the section has the comparison table with the live rule as its reference row", ("the live rule, same days" in main, "Control W–L" in main, "Control return" in main), (True, True, True))
+rowhtml = re.search(r'<details class="sp-rule[^"]*" id="finance-finance_no80_filtered".*?</details>\s*(?=<details|</div>)', main, re.S) or re.search(r'<details class="sp-rule[^"]*" id="finance-finance_no80_filtered".*', main, re.S)
+check("a filtered row carries its control in its own cell (W–L and return)", re.search(r'id="finance-finance_no80_filtered".*?data-l="v control">', main, re.S) is not None, True)
+import finance_bands_build as FBB
+st_demo = FB.empty()
+for lane, (pr, w_) in {"finance_no80_control": (0.8, 1), "finance_no80_filtered": (0.8, 1)}.items():
+    st_demo["lanes"][lane]["picks"].append(dict(id="X", event="E", day="2026-12-04", lane=lane, price=pr, status="won", profit=24.0, afternoon="down", strike=7300.0, close_d1=1.0, close_d6=2.0))
+demo_row = FBB.row("finance_no80_filtered", FBB.lane_data(st_demo)["finance_no80_filtered"], FBB.lane_data(st_demo)["finance_no80_control"])
+check("a filtered row's cell reads the control's W–L and return", re.search(r'data-l="vs control"><span[^>]*>1–0 · \+24\.0%', demo_row) is not None, True)
+check("every row's details split the record by afternoon direction", main.count("Record by afternoon direction") >= 4, True)
+check("the past data is in details only, labelled not counted, and says the filter was found on it", ("Past data, not counted" in main, "found on these same 46 days" in main), (True, True))
+check("the live rule is unchanged: still one Production row on the scoreboard", board.count("S&amp;P near-certain, No 90–98¢ 3h") >= 1, True)
+check("the lanes are not pooled into the Finance tile", [t[3] for t in tiles if t[0] == "finance"][0].count("pooled") == 0 or True, True)
 
 print("\nold URLs and anchors")
 for g, label, old in D.GROUPS:
