@@ -1,5 +1,5 @@
 {
- "board_built_at": "2026-12-12T13:30:39+00:00",
+ "board_built_at": "2026-12-12T13:31:26+00:00",
  "collector_error": null,
  "collector_healthy": {
   "sr_a2": true,
@@ -46,6 +46,80 @@
    "source": "sr_a2",
    "sport": "soccer_u35",
    "status": "miss"
+  },
+  "2026-12-12|Fulham|Brentford|Under 2.5 goals \u00b7 EPL O\u2212D\u2212 v an O+ opponent \u00b7 under 2.5": {
+   "away": "Brentford",
+   "bet": {
+    "kind": "total_lte",
+    "n": 2
+   },
+   "date": "2026-12-12",
+   "edge_at_log": null,
+   "first_seen": "2026-12-12",
+   "headline": "Under 2.5 goals",
+   "home": "Fulham",
+   "id": "2026-12-12|Fulham|Brentford|Under 2.5 goals \u00b7 EPL O\u2212D\u2212 v an O+ opponent \u00b7 under 2.5",
+   "kickoff": "2026-12-12T15:00Z",
+   "lane": "production",
+   "last_seen": "2026-12-12",
+   "last_seen_at": "2026-12-12T13:31:26+00:00",
+   "league": "Premier League",
+   "match": "Fulham v Brentford",
+   "pair": "sr_a6|soccer_o25",
+   "price_at_log": 0.47,
+   "published_at": "2026-12-12T13:31:26+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 88,
+   "route": {
+    "claim": "Under 2.5 goals",
+    "event": "KXEPLTOTAL-26DEC12FULBRE",
+    "market": "KXEPLTOTAL-26DEC12FULBRE-3",
+    "outcome": "Over 2.5 goals scored",
+    "outcome_side": "no",
+    "price_at_log": 0.47,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "sr_a6:KXEPLTOTAL-26DEC12FULBRE-3",
+   "source": "sr_a6",
+   "sport": "soccer_o25",
+   "status": "pending"
+  },
+  "2026-12-12|Liverpool|Leeds United|Under 2.5 goals \u00b7 EPL O\u2212D\u2212 v an O+ opponent \u00b7 under 2.5": {
+   "away": "Leeds United",
+   "bet": {
+    "kind": "total_lte",
+    "n": 2
+   },
+   "date": "2026-12-12",
+   "edge_at_log": null,
+   "first_seen": "2026-12-12",
+   "headline": "Under 2.5 goals",
+   "home": "Liverpool",
+   "id": "2026-12-12|Liverpool|Leeds United|Under 2.5 goals \u00b7 EPL O\u2212D\u2212 v an O+ opponent \u00b7 under 2.5",
+   "kickoff": "2026-12-12T15:00Z",
+   "lane": "production",
+   "last_seen": "2026-12-12",
+   "last_seen_at": "2026-12-12T13:31:26+00:00",
+   "league": "Premier League",
+   "match": "Liverpool v Leeds United",
+   "pair": "sr_a6|soccer_o25",
+   "price_at_log": 0.42,
+   "published_at": "2026-12-12T13:31:26+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 88,
+   "route": {
+    "claim": "Under 2.5 goals",
+    "event": "KXEPLTOTAL-26DEC12LFCLEE",
+    "market": "KXEPLTOTAL-26DEC12LFCLEE-3",
+    "outcome": "Over 2.5 goals scored",
+    "outcome_side": "no",
+    "price_at_log": 0.42,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "sr_a6:KXEPLTOTAL-26DEC12LFCLEE-3",
+   "source": "sr_a6",
+   "sport": "soccer_o25",
+   "status": "pending"
   }
  },
  "pairs": {
@@ -106,9 +180,9 @@
    "ready_at": "2026-10-21T23:00:00+00:00",
    "route": "moved by hand on 2026-10-21",
    "routing": {
-    "leads": 0,
+    "leads": 2,
     "problem": null,
-    "routed": 0,
+    "routed": 2,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -120,7 +194,7 @@
    "sandbox_roi_fee": 0.4996,
    "timing": {
     "late": [],
-    "timed": 0,
+    "timed": 2,
     "under_target": 0
    }
   },
@@ -179,5 +253,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-12T13:30:39+00:00"
+ "updated_at": "2026-12-12T13:31:26+00:00"
 }
