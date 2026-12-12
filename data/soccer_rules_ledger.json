@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-12T15:46:33.895023+00:00",
+ "last_run": "2026-12-12T16:01:34.261185+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -3677,6 +3677,29 @@
      "ticker": "KXEPLTOTAL-26DEC12LFCLEE-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Liverpool v Leeds United \u00b7 Under 2.5 NO 0.42"
+    },
+    {
+     "ask": 0.64,
+     "bid": 0.63,
+     "event": "KXEPLTOTAL-26DEC12MCICFC",
+     "group": "B",
+     "id": "B5X:KXEPLTOTAL-26DEC12MCICFC",
+     "labels": {
+      "away": "O+D+",
+      "home": "O+D+"
+     },
+     "league": "Premier League",
+     "line": 2.5,
+     "logged": "2026-12-12T16:01:34.261185+00:00",
+     "match": "Manchester City v Chelsea",
+     "price": 0.37,
+     "rule": "B5X",
+     "side": "no",
+     "start": "2026-12-12T17:30Z",
+     "status": "open",
+     "ticker": "KXEPLTOTAL-26DEC12MCICFC-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Manchester City v Chelsea \u00b7 Under 2.5 NO 0.37"
     }
    ]
   },
@@ -7383,6 +7406,29 @@
      "ticker": "KXBUNDESLIGATOTAL-26DEC12VFBUNI-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "VfB Stuttgart v 1. FC Union Berlin \u00b7 Over 3.5 YES 0.51"
+    },
+    {
+     "ask": 0.54,
+     "bid": 0.53,
+     "event": "KXBUNDESLIGATOTAL-26DEC12BMGSGE",
+     "group": "B",
+     "id": "X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC12BMGSGE",
+     "labels": {
+      "away": "O+D-",
+      "home": "O-D+"
+     },
+     "league": "Bundesliga",
+     "line": 3.5,
+     "logged": "2026-12-12T16:01:34.261185+00:00",
+     "match": "Borussia M\u00f6nchengladbach v Eintracht Frankfurt",
+     "price": 0.54,
+     "rule": "X-Bundesliga-3.5-yes",
+     "side": "yes",
+     "start": "2026-12-12T17:30Z",
+     "status": "open",
+     "ticker": "KXBUNDESLIGATOTAL-26DEC12BMGSGE-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Borussia M\u00f6nchengladbach v Eintracht Frankfurt \u00b7 Over 3.5 YES 0.54"
     }
    ]
   },
@@ -8146,6 +8192,29 @@
      "ticker": "KXLALIGATOTAL-26DEC12VILRVC-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Villarreal v Rayo Vallecano \u00b7 Under 3.5 NO 0.56"
+    },
+    {
+     "ask": 0.6,
+     "bid": 0.59,
+     "event": "KXLALIGATOTAL-26DEC12MCFBAR",
+     "group": "B",
+     "id": "X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC12MCFBAR",
+     "labels": {
+      "away": "O+D-",
+      "home": "O-D+"
+     },
+     "league": "La Liga",
+     "line": 3.5,
+     "logged": "2026-12-12T16:01:34.261185+00:00",
+     "match": "M\u00e1laga v Barcelona",
+     "price": 0.41,
+     "rule": "X-LaLiga-3.5-no",
+     "side": "no",
+     "start": "2026-12-12T17:30Z",
+     "status": "open",
+     "ticker": "KXLALIGATOTAL-26DEC12MCFBAR-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "M\u00e1laga v Barcelona \u00b7 Under 3.5 NO 0.41"
     }
    ]
   },
@@ -9561,11 +9630,14 @@
      "line": 2.5,
      "logged": "2026-12-12T12:31:28.809502+00:00",
      "match": "Cagliari v Venezia",
+     "payout": 0.0,
      "price": 0.46,
+     "profit": -100.0,
      "rule": "X-SerieA-2.5-yes",
+     "settled": "2026-12-12T16:01:34.261185+00:00",
      "side": "yes",
      "start": "2026-12-12T14:00Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXSERIEATOTAL-26DEC12CAGVEN-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Cagliari v Venezia \u00b7 Over 2.5 YES 0.46"
@@ -9603,14 +9675,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-10T13:46:34.316096+00:00",
-   "candidates": 1,
-   "due": 1,
-   "labelled": 1,
-   "matched": 1,
-   "new": 0
-  },
   {
    "at": "2026-12-10T14:31:40.859257+00:00",
    "candidates": 0,
@@ -10010,6 +10074,14 @@
    "labelled": 2,
    "matched": 1,
    "new": 0
+  },
+  {
+   "at": "2026-12-12T16:01:34.261185+00:00",
+   "candidates": 4,
+   "due": 4,
+   "labelled": 4,
+   "matched": 4,
+   "new": 3
   }
  ],
  "version": "soccer-rules-v1"
