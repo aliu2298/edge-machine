@@ -1844,6 +1844,8 @@ def _index_entries(rows, prod_lanes=None):
         sec = _prod_section(key, lane)
         if key in seen or not sec or sec in from_page:
             continue
+        if key == "qlines_2H_under|nba_2hu":                    # 2026-12-12: its NBA row is the filtered rule's own paper row, already counted
+            continue
         lv = lane.get("live") or {}
         out.setdefault(sec, []).append(dict(key=key, name=lane["name"], n=lv.get("n") or 0, roi=lv.get("roi"), prod=True, live=True))
     # Combo: closed 2026-12-03 (Olu, Combo page review) and archived: no line is running, so it has no row here (its records are in the Archives).
