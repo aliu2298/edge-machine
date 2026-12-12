@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-12T16:16:25.813551+00:00",
+ "last_run": "2026-12-12T16:31:36.360335+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -7329,11 +7329,14 @@
      "line": 3.5,
      "logged": "2026-12-12T13:01:30.136394+00:00",
      "match": "Borussia Dortmund v FC Augsburg",
+     "payout": 1.0,
      "price": 0.49,
+     "profit": 97.05,
      "rule": "X-Bundesliga-3.5-yes",
+     "settled": "2026-12-12T16:31:36.360335+00:00",
      "side": "yes",
      "start": "2026-12-12T14:30Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXBUNDESLIGATOTAL-26DEC12BVBFCA-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Borussia Dortmund v FC Augsburg \u00b7 Over 3.5 YES 0.49"
@@ -7352,11 +7355,14 @@
      "line": 3.5,
      "logged": "2026-12-12T13:01:30.136394+00:00",
      "match": "FC Cologne v RB Leipzig",
+     "payout": 1.0,
      "price": 0.51,
+     "profit": 89.58,
      "rule": "X-Bundesliga-3.5-yes",
+     "settled": "2026-12-12T16:31:36.360335+00:00",
      "side": "yes",
      "start": "2026-12-12T14:30Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXBUNDESLIGATOTAL-26DEC12KOERBL-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "FC Cologne v RB Leipzig \u00b7 Over 3.5 YES 0.51"
@@ -7398,11 +7404,14 @@
      "line": 3.5,
      "logged": "2026-12-12T13:01:30.136394+00:00",
      "match": "VfB Stuttgart v 1. FC Union Berlin",
+     "payout": 0.0,
      "price": 0.51,
+     "profit": -100.0,
      "rule": "X-Bundesliga-3.5-yes",
+     "settled": "2026-12-12T16:31:36.360335+00:00",
      "side": "yes",
      "start": "2026-12-12T14:30Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXBUNDESLIGATOTAL-26DEC12VFBUNI-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "VfB Stuttgart v 1. FC Union Berlin \u00b7 Over 3.5 YES 0.51"
@@ -9676,14 +9685,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-10T15:01:46.765312+00:00",
-   "candidates": 0,
-   "due": 0,
-   "labelled": 0,
-   "matched": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-10T16:01:44.758848+00:00",
    "candidates": 1,
    "due": 1,
@@ -10080,6 +10081,14 @@
    "candidates": 4,
    "due": 5,
    "labelled": 5,
+   "matched": 4,
+   "new": 0
+  },
+  {
+   "at": "2026-12-12T16:31:36.360335+00:00",
+   "candidates": 4,
+   "due": 6,
+   "labelled": 6,
    "matched": 4,
    "new": 0
   }
