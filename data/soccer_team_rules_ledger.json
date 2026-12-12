@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-12T15:46:44.332971+00:00",
+ "last_run": "2026-12-12T16:01:52.708704+00:00",
  "rules": {
   "T1": {
    "picks": [
@@ -6706,6 +6706,60 @@
      "ticker": "KXLALIGATEAMTOTAL-26DEC05VILRSO-RSO3",
      "title": "Will Real Sociedad score over 2.5 goals?",
      "why": "Real Sociedad O+D+ v Villarreal O+D+ \u00b7 3+ NO 0.82"
+    },
+    {
+     "ask": 0.34,
+     "bid": 0.33,
+     "event": "KXEPLTEAMTOTAL-26DEC12MCICFC",
+     "group": "C",
+     "id": "T7:KXEPLTEAMTOTAL-26DEC12MCICFC:home",
+     "labels": {
+      "opp": "O+D+",
+      "own": "O+D+"
+     },
+     "league": "Premier League",
+     "line": 2.5,
+     "logged": "2026-12-12T16:01:52.708704+00:00",
+     "match": "Manchester City v Chelsea",
+     "opponent": "Chelsea",
+     "price": 0.67,
+     "rule": "T7",
+     "side": "no",
+     "start": "2026-12-12T17:30Z",
+     "status": "open",
+     "sub": "Manchester City over 2.5 goals",
+     "team": "Manchester City",
+     "team_side": "home",
+     "ticker": "KXEPLTEAMTOTAL-26DEC12MCICFC-MCI3",
+     "title": "Will Manchester City score over 2.5 goals?",
+     "why": "Manchester City O+D+ v Chelsea O+D+ \u00b7 3+ NO 0.67"
+    },
+    {
+     "ask": 0.12,
+     "bid": 0.11,
+     "event": "KXEPLTEAMTOTAL-26DEC12MCICFC",
+     "group": "C",
+     "id": "T7:KXEPLTEAMTOTAL-26DEC12MCICFC:away",
+     "labels": {
+      "opp": "O+D+",
+      "own": "O+D+"
+     },
+     "league": "Premier League",
+     "line": 2.5,
+     "logged": "2026-12-12T16:01:52.708704+00:00",
+     "match": "Manchester City v Chelsea",
+     "opponent": "Manchester City",
+     "price": 0.89,
+     "rule": "T7",
+     "side": "no",
+     "start": "2026-12-12T17:30Z",
+     "status": "open",
+     "sub": "Chelsea over 2.5 goals",
+     "team": "Chelsea",
+     "team_side": "away",
+     "ticker": "KXEPLTEAMTOTAL-26DEC12MCICFC-CFC3",
+     "title": "Will Chelsea score over 2.5 goals?",
+     "why": "Chelsea O+D+ v Manchester City O+D+ \u00b7 3+ NO 0.89"
     }
    ]
   },
@@ -7099,14 +7153,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-06T15:01:58.583621+00:00",
-   "candidates": 2,
-   "due": 3,
-   "labelled": 3,
-   "matched": 2,
-   "new": 0
-  },
   {
    "at": "2026-12-06T15:16:52.439912+00:00",
    "candidates": 2,
@@ -7506,6 +7552,14 @@
    "labelled": 2,
    "matched": 1,
    "new": 0
+  },
+  {
+   "at": "2026-12-12T16:01:52.708704+00:00",
+   "candidates": 2,
+   "due": 4,
+   "labelled": 4,
+   "matched": 2,
+   "new": 2
   }
  ],
  "version": "soccer-team-rules-v1"
