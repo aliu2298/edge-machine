@@ -3430,6 +3430,10 @@
    "at": "2026-12-11T18:49:49.099898+00:00",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-no\", [\"X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC12LEVALA\", \"no\"]]": {
+   "at": "2026-12-12T11:36:04.986494+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-yes\", [\"X-LaLiga-3.5-yes:KXLALIGATOTAL-26DEC05BARRCC\", \"yes\"]]": {
    "at": "2026-12-05T18:49:48.541267+00:00",
    "pool": "opposite"
@@ -3565,6 +3569,10 @@
   },
   "[\"soccer_rules_ledger.json\", \"X-SaudiProLeague-2.5-yes\", [\"X-SaudiProLeague-2.5-yes:KXSAUDIPLTOTAL-26DEC11QADFAT\", \"yes\"]]": {
    "at": "2026-12-11T10:20:58.084102+00:00",
+   "pool": "entered"
+  },
+  "[\"soccer_rules_ledger.json\", \"X-SaudiProLeague-2.5-yes\", [\"X-SaudiProLeague-2.5-yes:KXSAUDIPLTOTAL-26DEC12NEOALT\", \"yes\"]]": {
+   "at": "2026-12-12T11:36:04.986494+00:00",
    "pool": "entered"
   },
   "[\"soccer_rules_ledger.json\", \"X-ScottishPremiership-3.5-no\", [\"X-ScottishPremiership-3.5-no:KXSCOTTISHPREMTOTAL-26DEC05ABEDUU\", \"no\"]]": {
@@ -11545,7 +11553,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-12T11:22:57.505597+00:00",
+ "last_run": "2026-12-12T11:36:04.986494+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -34095,6 +34103,56 @@
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXLALIGATOTAL-26DEC12LEVALA-4",
+   "entered_at": "2026-12-12T11:36:04.986494+00:00",
+   "entities": [
+    "Levante",
+    "Alav\u00e9s"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-no\", [\"X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC12LEVALA\", \"no\"]]",
+   "lane": "X-LaLiga-3.5-no",
+   "logged": "2026-12-12T11:31:33.453021+00:00",
+   "matched": [
+    "Alav\u00e9s",
+    "Levante"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-no\", [\"X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC12LEVALA\", \"no\"]]",
+   "price": 0.69,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXSAUDIPLTOTAL-26DEC12NEOALT-3",
+   "entered_at": "2026-12-12T11:36:04.986494+00:00",
+   "entities": [
+    "Neom SC",
+    "Al Taawoun"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"X-SaudiProLeague-2.5-yes\", [\"X-SaudiProLeague-2.5-yes:KXSAUDIPLTOTAL-26DEC12NEOALT\", \"yes\"]]",
+   "lane": "X-SaudiProLeague-2.5-yes",
+   "logged": "2026-12-12T11:31:33.453021+00:00",
+   "matched": [
+    "Al Taawoun",
+    "Neom SC"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"X-SaudiProLeague-2.5-yes\", [\"X-SaudiProLeague-2.5-yes:KXSAUDIPLTOTAL-26DEC12NEOALT\", \"yes\"]]",
+   "price": 0.53,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
    "status": "open"
   }
  ],
