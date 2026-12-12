@@ -4,20 +4,6 @@
  "leads": [
   {
    "bid": 0.1,
-   "event": "KXSUPERLIGTOTAL-26DEC12ERZKAS",
-   "id": "o35_cheap_no_wave:KXSUPERLIGTOTAL-26DEC12ERZKAS-4",
-   "kickoff": "2026-12-12T10:30:00+00:00",
-   "lane": "o35_cheap_no_wave",
-   "league": "Turkish Super Lig",
-   "sell": 0.4,
-   "side": "no",
-   "stake_usd": 1.0,
-   "ticker": "KXSUPERLIGTOTAL-26DEC12ERZKAS-4",
-   "title": "Erzurum vs Kasimpasa: Total Goals",
-   "version": "o35-v4"
-  },
-  {
-   "bid": 0.1,
    "event": "KXLALIGATOTAL-26DEC12LEVALA",
    "id": "o35_cheap_no_wave:KXLALIGATOTAL-26DEC12LEVALA-4",
    "kickoff": "2026-12-12T13:00:00+00:00",
@@ -743,6 +729,20 @@
    "ticker": "KXLALIGATOTAL-26DEC13RSOGET-4",
    "title": "Real Sociedad vs Getafe: Total Goals",
    "version": "o35-v4"
+  },
+  {
+   "bid": 0.1,
+   "event": "KXBUNDESLIGATOTAL-26DEC13SVWLEV",
+   "id": "o35_cheap_no_wave:KXBUNDESLIGATOTAL-26DEC13SVWLEV-4",
+   "kickoff": "2026-12-13T18:30:00+00:00",
+   "lane": "o35_cheap_no_wave",
+   "league": "Bundesliga",
+   "sell": 0.4,
+   "side": "no",
+   "stake_usd": 1.0,
+   "ticker": "KXBUNDESLIGATOTAL-26DEC13SVWLEV-4",
+   "title": "Bremen vs Leverkusen: Total Goals",
+   "version": "o35-v4"
   }
  ],
  "moved_on": "2026-11-01",
@@ -768,6 +768,6 @@
   "side": "no",
   "stake_usd": 1.0
  },
- "updated_at": "2026-12-12T11:58:53+00:00",
+ "updated_at": "2026-12-12T12:30:34+00:00",
  "version": "o35-v4"
 }
