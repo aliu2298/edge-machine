@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T19:07Z",
+ "generated": "2026-12-12T20:07Z",
  "lane_note": "own-state lanes: each entry as a trade after fees (the lane's own fill, the sells it logged, the unsold remainder at the market's settled result); a bet is flat when exited at cost (within +-2% before or after fees), won above +2% after fees, else lost. Entries with a tip before 2026-11-06 18:07Z are reconstructed from the exchange order list; later ones use the sell fills the follower logged",
  "lanes": {
   "arg_dip": [
@@ -7580,6 +7580,16 @@
      "w": 0.97
     }
    ],
+   "refused": {}
+  },
+  "qlines_1H_under_blind|nba_1h": {
+   "entered": "2026-12-13T12:00:00+00:00",
+   "orders": [],
+   "refused": {}
+  },
+  "qlines_2H_under|nba_2hu": {
+   "entered": "2026-12-13T12:00:00+00:00",
+   "orders": [],
    "refused": {}
   },
   "sr_a2|soccer_u35": {
