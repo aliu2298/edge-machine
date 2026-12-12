@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-12",
  "error": null,
- "last_run": "2026-12-12T23:00:34.310372+00:00",
+ "last_run": "2026-12-12T23:15:31.207881+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -2241,6 +2241,25 @@
    "spread": 1.5,
    "usable": 144
   },
+  "401910092": {
+   "at": "2026-12-12T23:15:31.207881+00:00",
+   "batch": 1,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 3,
+    "spotter_hold": 4,
+    "spotter_hold_threes": 1,
+    "spotter_spike": 0
+   },
+   "game": "ORL @ PHI",
+   "night": "2026-12-12",
+   "out": 55,
+   "skipped": {
+    "outside 5-60c": 94
+   },
+   "spread": -1.5,
+   "usable": 160
+  },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
    "batch": 2,
@@ -4087,7 +4106,7 @@
     "players": []
    },
    "spotter_fade_reb": {
-    "n": 2,
+    "n": 5,
     "players": [
      [
       "3135045",
@@ -4096,11 +4115,23 @@
      [
       "4066218",
       "reb"
+     ],
+     [
+      "4712849",
+      "reb"
+     ],
+     [
+      "4702382",
+      "reb"
+     ],
+     [
+      "4348700",
+      "reb"
      ]
     ]
    },
    "spotter_hold": {
-    "n": 4,
+    "n": 8,
     "players": [
      [
       "4600663",
@@ -4117,14 +4148,34 @@
      [
       "4903027",
       "reb"
+     ],
+     [
+      "4870562",
+      "reb"
+     ],
+     [
+      "5124612",
+      "reb"
+     ],
+     [
+      "4870562",
+      "pts"
+     ],
+     [
+      "4870562",
+      "m3"
      ]
     ]
    },
    "spotter_hold_threes": {
-    "n": 1,
+    "n": 2,
     "players": [
      [
       "4594326",
+      "m3"
+     ],
+     [
+      "4870562",
       "m3"
      ]
     ]
@@ -11766,6 +11817,81 @@
      "unit": "rebounds",
      "why": "came off the bench last game",
      "yes_ask": 0.45
+    },
+    {
+     "bid": 0.5,
+     "edge": 0.0645,
+     "entered": "2026-12-12T23:15:31.207881+00:00",
+     "game": "ORL @ PHI",
+     "game_id": "401910092",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC12ORLPHI-ORLABLACK0-4",
+     "lead_min": 74.5,
+     "night": "2026-12-12",
+     "p": 0.5545,
+     "pid": "4712849",
+     "player": "Anthony Black",
+     "price": 0.5,
+     "rule": "spotter_fade_reb",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-13T00:30:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "ORL",
+     "ticker": "KXNBAREB-26DEC12ORLPHI-ORLABLACK0-4",
+     "unit": "rebounds",
+     "why": "came off the bench last game",
+     "yes_ask": 0.51
+    },
+    {
+     "bid": 0.49,
+     "edge": 0.06,
+     "entered": "2026-12-12T23:15:31.207881+00:00",
+     "game": "ORL @ PHI",
+     "game_id": "401910092",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC12ORLPHI-ORLTDASILVA23-4",
+     "lead_min": 74.5,
+     "night": "2026-12-12",
+     "p": 0.56,
+     "pid": "4702382",
+     "player": "Tristan da Silva",
+     "price": 0.51,
+     "rule": "spotter_fade_reb",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-13T00:30:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "ORL",
+     "ticker": "KXNBAREB-26DEC12ORLPHI-ORLTDASILVA23-4",
+     "unit": "rebounds",
+     "why": "minutes up on last season",
+     "yes_ask": 0.5
+    },
+    {
+     "bid": 0.44,
+     "edge": 0.0513,
+     "entered": "2026-12-12T23:15:31.207881+00:00",
+     "game": "ORL @ PHI",
+     "game_id": "401910092",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC12ORLPHI-ORLGBITADZE35-8",
+     "lead_min": 74.5,
+     "night": "2026-12-12",
+     "p": 0.6013,
+     "pid": "4348700",
+     "player": "Goga Bitadze",
+     "price": 0.56,
+     "rule": "spotter_fade_reb",
+     "rung": 8,
+     "side": "no",
+     "start": "2026-12-13T00:30:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "ORL",
+     "ticker": "KXNBAREB-26DEC12ORLPHI-ORLGBITADZE35-8",
+     "unit": "rebounds",
+     "why": "his projection is below the price",
+     "yes_ask": 0.45
     }
    ]
   },
@@ -11975,6 +12101,87 @@
      "status": "open",
      "team": "WSH",
      "ticker": "KXNBAREB-26DEC12CHAWAS-WASBCOULIBALY0-4",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.44
+    },
+    {
+     "bid": 0.48,
+     "entered": "2026-12-12T23:15:31.207881+00:00",
+     "game": "ORL @ PHI",
+     "game_id": "401910092",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC12ORLPHI-PHIASIMONS5-2",
+     "lead_min": 74.5,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC12ORLPHI-ORLABLACK0-4",
+     "night": "2026-12-12",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": null,
+     "pid": "4351851",
+     "player": "Anfernee Simons",
+     "price": 0.52,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 2,
+     "side": "no",
+     "start": "2026-12-13T00:30:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBAREB-26DEC12ORLPHI-PHIASIMONS5-2",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.5
+    },
+    {
+     "bid": 0.51,
+     "entered": "2026-12-12T23:15:31.207881+00:00",
+     "game": "ORL @ PHI",
+     "game_id": "401910092",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC12ORLPHI-ORLDBANE3-4",
+     "lead_min": 74.5,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC12ORLPHI-ORLTDASILVA23-4",
+     "night": "2026-12-12",
+     "p": null,
+     "pid": "4066320",
+     "player": "Desmond Bane",
+     "price": 0.49,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-13T00:30:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "ORL",
+     "ticker": "KXNBAREB-26DEC12ORLPHI-ORLDBANE3-4",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.52
+    },
+    {
+     "bid": 0.43,
+     "entered": "2026-12-12T23:15:31.207881+00:00",
+     "game": "ORL @ PHI",
+     "game_id": "401910092",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC12ORLPHI-PHITMAXEY0-4",
+     "lead_min": 74.5,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC12ORLPHI-ORLGBITADZE35-8",
+     "night": "2026-12-12",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": null,
+     "pid": "4431678",
+     "player": "Tyrese Maxey",
+     "price": 0.57,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-13T00:30:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBAREB-26DEC12ORLPHI-PHITMAXEY0-4",
      "unit": "rebounds",
      "why": "drawn at random from this game's rungs at about the pick's price, NO side",
      "yes_ask": 0.44
@@ -15855,6 +16062,110 @@
      "ticker": "KXNBAREB-26DEC12MILMEM-MEMCCOWARD23-8",
      "unit": "rebounds",
      "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.44,
+     "edge": 0.1004,
+     "entered": "2026-12-12T23:15:31.207881+00:00",
+     "game": "ORL @ PHI",
+     "game_id": "401910092",
+     "id": "spotter_hold:KXNBAREB-26DEC12ORLPHI-PHIDBARLOW25-6",
+     "lead_min": 74.5,
+     "night": "2026-12-12",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": 0.5504,
+     "pid": "4870562",
+     "player": "Dominick Barlow",
+     "price": 0.45,
+     "rule": "spotter_hold",
+     "rung": 6,
+     "start": "2026-12-13T00:30:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBAREB-26DEC12ORLPHI-PHIDBARLOW25-6",
+     "unit": "rebounds",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.43,
+     "edge": 0.0735,
+     "entered": "2026-12-12T23:15:31.207881+00:00",
+     "game": "ORL @ PHI",
+     "game_id": "401910092",
+     "id": "spotter_hold:KXNBAREB-26DEC12ORLPHI-PHIVEDGECOMBE77-6",
+     "lead_min": 74.5,
+     "night": "2026-12-12",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": 0.5135,
+     "pid": "5124612",
+     "player": "VJ Edgecombe",
+     "price": 0.44,
+     "rule": "spotter_hold",
+     "rung": 6,
+     "start": "2026-12-13T00:30:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBAREB-26DEC12ORLPHI-PHIVEDGECOMBE77-6",
+     "unit": "rebounds",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.37,
+     "edge": 0.0733,
+     "entered": "2026-12-12T23:15:31.207881+00:00",
+     "game": "ORL @ PHI",
+     "game_id": "401910092",
+     "id": "spotter_hold:KXNBAPTS-26DEC12ORLPHI-PHIDBARLOW25-10",
+     "lead_min": 74.5,
+     "night": "2026-12-12",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": 0.4533,
+     "pid": "4870562",
+     "player": "Dominick Barlow",
+     "price": 0.38,
+     "rule": "spotter_hold",
+     "rung": 10,
+     "start": "2026-12-13T00:30:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBAPTS-26DEC12ORLPHI-PHIDBARLOW25-10",
+     "unit": "points",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.21,
+     "edge": 0.0639,
+     "entered": "2026-12-12T23:15:31.207881+00:00",
+     "game": "ORL @ PHI",
+     "game_id": "401910092",
+     "id": "spotter_hold:KXNBA3PT-26DEC12ORLPHI-PHIDBARLOW25-1",
+     "lead_min": 74.5,
+     "night": "2026-12-12",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": 0.2839,
+     "pid": "4870562",
+     "player": "Dominick Barlow",
+     "price": 0.22,
+     "rule": "spotter_hold",
+     "rung": 1,
+     "start": "2026-12-13T00:30:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBA3PT-26DEC12ORLPHI-PHIDBARLOW25-1",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
     }
    ]
   },
@@ -19616,6 +19927,104 @@
      "ticker": "KXNBA3PT-26DEC12MILMEM-MILTHERRO11-3",
      "unit": "threes",
      "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.45,
+     "entered": "2026-12-12T23:15:31.207881+00:00",
+     "game": "ORL @ PHI",
+     "game_id": "401910092",
+     "id": "spotter_hold_blind:KXNBAAST-26DEC12ORLPHI-ORLABLACK0-4",
+     "lead_min": 74.5,
+     "matches": "spotter_hold:KXNBAREB-26DEC12ORLPHI-PHIDBARLOW25-6",
+     "night": "2026-12-12",
+     "p": null,
+     "pid": "4712849",
+     "player": "Anthony Black",
+     "price": 0.46,
+     "rule": "spotter_hold_blind",
+     "rung": 4,
+     "start": "2026-12-13T00:30:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "ORL",
+     "ticker": "KXNBAAST-26DEC12ORLPHI-ORLABLACK0-4",
+     "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.41,
+     "entered": "2026-12-12T23:15:31.207881+00:00",
+     "game": "ORL @ PHI",
+     "game_id": "401910092",
+     "id": "spotter_hold_blind:KXNBA3PT-26DEC12ORLPHI-PHITMAXEY0-3",
+     "lead_min": 74.5,
+     "matches": "spotter_hold:KXNBAREB-26DEC12ORLPHI-PHIVEDGECOMBE77-6",
+     "night": "2026-12-12",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": null,
+     "pid": "4431678",
+     "player": "Tyrese Maxey",
+     "price": 0.42,
+     "rule": "spotter_hold_blind",
+     "rung": 3,
+     "start": "2026-12-13T00:30:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBA3PT-26DEC12ORLPHI-PHITMAXEY0-3",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.39,
+     "entered": "2026-12-12T23:15:31.207881+00:00",
+     "game": "ORL @ PHI",
+     "game_id": "401910092",
+     "id": "spotter_hold_blind:KXNBAAST-26DEC12ORLPHI-PHIKCALDWELLPOPE1-2",
+     "lead_min": 74.5,
+     "matches": "spotter_hold:KXNBAPTS-26DEC12ORLPHI-PHIDBARLOW25-10",
+     "night": "2026-12-12",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": null,
+     "pid": "2581018",
+     "player": "Kentavious Caldwell-Pope",
+     "price": 0.4,
+     "rule": "spotter_hold_blind",
+     "rung": 2,
+     "start": "2026-12-13T00:30:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBAAST-26DEC12ORLPHI-PHIKCALDWELLPOPE1-2",
+     "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.23,
+     "entered": "2026-12-12T23:15:31.207881+00:00",
+     "game": "ORL @ PHI",
+     "game_id": "401910092",
+     "id": "spotter_hold_blind:KXNBAREB-26DEC12ORLPHI-ORLJSUGGS4-6",
+     "lead_min": 74.5,
+     "matches": "spotter_hold:KXNBA3PT-26DEC12ORLPHI-PHIDBARLOW25-1",
+     "night": "2026-12-12",
+     "p": null,
+     "pid": "4432165",
+     "player": "Jalen Suggs",
+     "price": 0.25,
+     "rule": "spotter_hold_blind",
+     "rung": 6,
+     "start": "2026-12-13T00:30:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "ORL",
+     "ticker": "KXNBAREB-26DEC12ORLPHI-ORLJSUGGS4-6",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price"
     }
    ]
   },
@@ -19679,6 +20088,32 @@
      "ticker": "KXNBA3PT-26DEC12MILMEM-MEMKMURRAY24-1",
      "unit": "threes",
      "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.21,
+     "edge": 0.0639,
+     "entered": "2026-12-12T23:15:31.207881+00:00",
+     "game": "ORL @ PHI",
+     "game_id": "401910092",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC12ORLPHI-PHIDBARLOW25-1",
+     "lead_min": 74.5,
+     "night": "2026-12-12",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": 0.2839,
+     "pid": "4870562",
+     "player": "Dominick Barlow",
+     "price": 0.22,
+     "rule": "spotter_hold_threes",
+     "rung": 1,
+     "start": "2026-12-13T00:30:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBA3PT-26DEC12ORLPHI-PHIDBARLOW25-1",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
     }
    ]
   },
@@ -19737,6 +20172,32 @@
      "status": "open",
      "team": "MEM",
      "ticker": "KXNBA3PT-26DEC12MILMEM-MEMJWELLS0-2",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.2,
+     "entered": "2026-12-12T23:15:31.207881+00:00",
+     "game": "ORL @ PHI",
+     "game_id": "401910092",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC12ORLPHI-PHITMAXEY0-4",
+     "lead_min": 74.5,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC12ORLPHI-PHIDBARLOW25-1",
+     "night": "2026-12-12",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": null,
+     "pid": "4431678",
+     "player": "Tyrese Maxey",
+     "price": 0.22,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 4,
+     "start": "2026-12-13T00:30:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBA3PT-26DEC12ORLPHI-PHITMAXEY0-4",
      "unit": "threes",
      "why": "drawn at random from this game's rungs at about the pick's price"
     }
@@ -28001,12 +28462,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-04T02:00:46.671035+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-04T02:30:33.121836+00:00",
    "box": 0,
    "due": 0,
@@ -28305,6 +28760,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-12T23:15:31.207881+00:00",
+   "box": 0,
+   "due": 1,
+   "new": 16
   }
  ],
  "schedule": [
