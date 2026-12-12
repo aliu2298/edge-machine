@@ -6,6 +6,7 @@ import sys
 
 import nba_index as NI
 import nba_qlines as Q
+import nba_qlines_build as B2
 
 FAILS = []
 
@@ -76,6 +77,18 @@ for night in ("2026-12-10", "2026-12-11"):
 check("no new entries from Dec 11", (len(st4["rules"][d11[0]]["picks"]), len(st4["rules"][d11[2]]["picks"])), (1, 1))
 check("the 2H over cushion control stops on Dec 11", all(p.get("night", "") < "2026-12-11" for p in
       __import__("nba_qlines_build").control_picks(st, "2H", "over", "cushion")), True)
+
+print("\nthen the 1Q under 60c lane on 2026-12-12 (13 settled, negative after fees)")
+cr = {r["name"]: r for r in NI.cheap_rows(st)}
+c1 = cr["qlines_1Q_under_cheap"]
+check("retired with the dated reason, name unchanged", (c1["v"], c1["label"], "Retired 2026-12-12, decided at 13 settled, negative after fees" in c1["gone"]),
+      ("retired", "1Q under · every game · under 60c", True))
+b1 = dict(base, id="b1q", rule=Q.lane("1Q", "under", True), section="1Q", price=0.50)
+check("no row from Dec 12; the 1H under 60c lane still takes one", (bool(Q.cheap_row(b1, "2026-12-11")), Q.cheap_row(b1, "2026-12-12"),
+      bool(Q.cheap_row(dict(b1, section="1H", rule=Q.lane("1H", "under", True)), "2026-12-12"))), (True, None, True))
+check("its control stops on Dec 12; the 1H under 60c lane and 1Q under · control keep running",
+      (c1["control"]["n"] == B2.live_stats([p for p in B2.live(B2._picks(st, Q.lane("1Q", "under", True))) if "2026-12-05" <= p.get("night", "") < "2026-12-12"])["n"],
+       cr["qlines_1H_under_cheap"]["v"] != "retired", rows[Q.lane("1Q", "under", True)]["v"] != "retired"), (True, True, True))
 
 print("\nwhat stays")
 ctl = [Q.lane(s, d, True) for s in Q.SECTIONS for d in Q.DIRS if Q.lane(s, d, True) in rows]

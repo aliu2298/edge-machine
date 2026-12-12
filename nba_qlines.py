@@ -107,13 +107,19 @@ DEC10_AT = {**DEC10_DECIDED_AT, **DEC10_EARLY_AT}
 DEC11_RETIRED_ON = "2026-12-11"
 DEC11_DECIDED_AT = {f"qlines_fade_{lane('1H', 'over')}": 11, f"qlines_fade_{lane_v2('1H', 'over', 'value')}": 10,
                     lane_v2("2H", "over", "cushion"): 11}                                                           # settled when decided
-LATE_ON = {**{x: DEC10_RETIRED_ON for x in DEC10_AT}, **{x: DEC11_RETIRED_ON for x in DEC11_DECIDED_AT}}    # lane -> first night with no entry
+# 2026-12-12 (Olu: "yes retire it"): the 1Q under 60c lane at 13 settled, below zero after fees. No entry from DEC12_RETIRED_ON.
+DEC12_RETIRED_ON = "2026-12-12"
+DEC12_DECIDED_AT = {"qlines_1Q_under_cheap": 13}
+LATE_ON = {**{x: DEC10_RETIRED_ON for x in DEC10_AT}, **{x: DEC11_RETIRED_ON for x in DEC11_DECIDED_AT},
+           **{x: DEC12_RETIRED_ON for x in DEC12_DECIDED_AT}}    # lane -> first night with no entry
 DEC10_RULES = {x for x in LATE_ON if x in ALL_LANES or x in V2_LANES}          # the filtered rules among the Dec 10 and Dec 11 retirements
 FADE_RETIRED = {x for x in LATE_ON if x.startswith("qlines_fade_")}
 UNDER2Q_RETIRED = DEC10_RULES                                                       # (name kept from the first five)
 
 
 def dec10_why(ln):
+    if ln in DEC12_DECIDED_AT:
+        return f"Retired 2026-12-12, decided at {DEC12_DECIDED_AT[ln]} settled, negative after fees. Its record is kept; no new entries."
     if ln in DEC11_DECIDED_AT:
         return f"Retired 2026-12-11, decided at {DEC11_DECIDED_AT[ln]} settled, negative after fees. Its record is kept; no new entries."
     if ln in DEC10_EARLY_AT:
