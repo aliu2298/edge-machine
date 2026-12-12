@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-12T22:00:39.531456+00:00",
+ "last_run": "2026-12-12T23:00:37.440118+00:00",
  "matches": [
   {
    "day": "2026-11-19",
@@ -13546,6 +13546,50 @@
    "logged": "2026-12-12T22:00:39.531456+00:00",
    "timed": 2,
    "title": "Real Betis v Racing Santander",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-12",
+   "entries": [
+    {
+     "ask": 0.46,
+     "bid": 0.45,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.455,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Sporting CP",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.48,
+      "depth": 43.23,
+      "filled": false,
+      "roi": -1.0
+     },
+     "team": "away",
+     "ticker": "KXLIGAPORTUGALGAME-26DEC12GILSPO-SPO",
+     "ts": 1797103800,
+     "v2": true,
+     "won": false
+    }
+   ],
+   "espn_id": "401885372",
+   "event": "KXLIGAPORTUGALGAME-26DEC12GILSPO",
+   "goals": 4,
+   "ht": 1797110670,
+   "ko": 1797107400,
+   "labels": {
+    "away": "O+D-",
+    "home": "O-D-"
+   },
+   "league": "LIGAPORTUGAL",
+   "logged": "2026-12-12T23:00:37.440118+00:00",
+   "timed": 4,
+   "title": "Gil Vicente v Sporting CP",
    "version": "soccerp4-v1"
   }
  ],
