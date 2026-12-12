@@ -5121,11 +5121,13 @@ OWN_LEDGER_LABELS = {
 }
 import nba_qlines_production as _NQP  # the lane id and name live there, once
 OWN_LEDGER_LABELS[_NQP.LANE] = _NQP.NAME
-ID_LABELS = {_NQP.LANE: _NQP.ID_LABEL}     # the label inside a lead's id where it differs from the display name (the follower keys orders on the id)
+import nba_qlines_1h_production as _N1H
+OWN_LEDGER_LABELS[_N1H.LANE] = _N1H.NAME
+ID_LABELS = {_NQP.LANE: _NQP.ID_LABEL, _N1H.LANE: _N1H.ID_LABEL}     # the label inside a lead's id where it differs from the display name (the follower keys orders on the id)
 
 
 # The sport word a Production pair on its own ledger shows where S.SPORTS has no domain for it.
-OWN_LEDGER_SPORTS = {"nba_tt": "NBA team totals", "nba_wm": "NBA win margin", "nba_2h": "NBA 2nd half total"}
+OWN_LEDGER_SPORTS = {"nba_tt": "NBA team totals", "nba_wm": "NBA win margin", "nba_2h": "NBA 2nd half total", "nba_1h": "NBA 1st half total"}
 
 
 def feed_binary_leagues():

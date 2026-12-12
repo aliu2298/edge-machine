@@ -50,6 +50,9 @@ check("Club 90 team reference (2026-12-04): the last fold, labelled reference, o
 # 2026-12-01: the 2H over line in every game is live from nba_qlines_production.GO_LIVE; once its pair is listed it takes the live tile.
 import nba_qlines_production as QP
 PROD_LIVE = QP.PAIR in (QP.pairs() or {})
+import nba_qlines_1h_production as Q1H
+PROD_1H = Q1H.PAIR in (Q1H.pairs() or {})         # 2026-12-12: the 1H under every game is the Production row; its paper twin stays a Sandbox row
+PROD_ANY = PROD_LIVE or PROD_1H
 check("three tiles: open bets, rules running, the live record (the 2H over line once it is listed, else the retired win margin history)",
       [re.sub(r"<[^>]+>", "", t) for t in re.findall(r'<div class="tile"><b[^>]*>.*?</b><span>(.*?)</span>', main)][:4],
       ["open bets", "rules running", "NBA 2H over · control · live" if PROD_LIVE else "win margin, retired · W–F–L"])
@@ -66,7 +69,7 @@ r = r_prod + ret_block          # 2026-11-28: the version 3, 75% and version 5 p
 rule_rows = re.findall(r'<details class="sp-rule[^"]*" id="([^"]+)" data-source="([^"]+)"[^>]*data-stage="(\w+)"', r)
 check("the only Production row is the 2H over line in every game, once listed (the win margin lanes went back to the Sandbox 2026-11-28; their rows keep #wm-yes and #wm-no)",
       (sorted(x for x in rule_rows if x[2] == "production"), sorted(x[0] for x in rule_rows if x[0] in ("wm-yes", "wm-no"))),
-      ([("qlines-2h-prod", "qlines_2H_over_blind", "production")] if PROD_LIVE else [], ["wm-no", "wm-yes"]))
+      ([("qlines-2h-prod", "qlines_2H_over_blind", "production")] if PROD_LIVE else [("qlines-1h-prod", "qlines_1H_under_blind", "production")] if PROD_1H else [], ["wm-no", "wm-yes"]))
 check("the four paper comparison rows (version 3 YES, 75% NO bid, version 5 YES and NO) are in the Retired block, not the Rules section",
       (sorted((x[1], x[2]) for x in rule_rows if x[2] == "sandbox" and x[1] in ("nba_wm_nofade_75", "nba_wm_nofade_v5", "nba_wm_yes_v3", "nba_wm_yes_v5")), 'id="wm-comparisons"' in ret_block,
        any(x in r_prod for x in ("wm-yes-v3-paper-row", "wm-no-75-row", "wm-no-v5-row", "wm-yes-v5-row"))),
@@ -76,8 +79,8 @@ check("columns (2026-11-30, Olu: simple reads): rule, live W–L, live ROI, cont
       ["Rule", "W–L", "ROI", "Control W–L", "Control ROI", "Settled"])
 check("the Rules section is ONE open table, no fold: Club 90's 36 rules, the margin paper lanes, and the 2H over Production row on top once listed",
       ('data-list="rules"' in r_prod, r_prod[:r_prod.find('data-list="rules"')].count('<details'), len(re.findall(r'data-sport="nba_qlines"', r_prod)),
-       f"{1 if PROD_LIVE else 0} in Production" in r_prod, len(re.findall(r'class="sp-rule nba-simple', r_prod)),
-       re.search(r'class="sp-rule nba-simple[^"]*"(?: id="([^"]+)")?', r_prod).group(1) == "qlines-2h-prod", 'class="badge stage">Live · Production' in r_prod),
+       f"{1 if PROD_ANY else 0} in Production" in r_prod, len(re.findall(r'class="sp-rule nba-simple', r_prod)),
+       re.search(r'class="sp-rule nba-simple[^"]*"(?: id="([^"]+)")?', r_prod).group(1) == ("qlines-2h-prod" if PROD_LIVE else "qlines-1h-prod"), 'class="badge stage">Live · Production' in r_prod),
       # 2026-12-03: 13 losing over rules and YES 6-10 retired, 18 fades added: 23 kept Club 90 rules + 18 fades = 41 nba_qlines rows; + the 85% NO lane
       # 2026-12-04: the three 4Q under filtered rules retired, one fade added: 20 kept + 19 fades = 39; the twelve every-game controls are rows
       # too (the 2H over one is the Production row once listed): 50 or 51; + the 85% NO lane + three Spotter rows (hold, threes, fade rebounds)
@@ -87,7 +90,7 @@ check("the Rules section is ONE open table, no fold: Club 90's 36 rules, the mar
       # 3Q under cushion, Fade · 4Q under, 1H under cushion): 40 or 41, 45 in all
       # 2026-12-11: Fade · 1H over · filtered and · value, 2H over · filtered · cushion (10+ settled, negative): 37 or 38, 42 in all
       # 2026-12-12: 1Q under · every game · under 60c (13 settled, negative): 36 or 37, 41 in all
-      (True, 0, 36 if PROD_LIVE else 37, True, 41, PROD_LIVE, PROD_LIVE))
+      (True, 0, 36 if PROD_LIVE else 37, True, 41 + (1 if PROD_1H and not PROD_LIVE else 0), PROD_ANY, PROD_ANY))
 v3 = V3.load()
 _v4p = V4P.load()
 cur = _v4p if _v4p.get("since") else v3     # the record the page headlines: version 4 once it has a first night, else version 3

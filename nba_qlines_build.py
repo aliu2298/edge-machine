@@ -139,7 +139,8 @@ RULE_START = {"v1": Q.REGISTERED, "cushion": V2_RULES_DAY, "value": V2_RULES_DAY
 # A control chosen for Production (2026-11-29, Olu): the 2H over line in every game. The 90% filter stays Sandbox paper. The page says "in
 # Production" only once nba_qlines_production.pairs() lists the pair (own-feed lanes are never in data/stages.json; it lists it from GO_LIVE).
 import nba_qlines_production as _NQP
-PROD_CONTROL = {("2H", "over", "v1"): _NQP.NAME}      # one name (2026-12-03): the line number and the date are in the row's details
+import nba_qlines_1h_production as _N1H
+PROD_CONTROL = {("2H", "over", "v1"): _NQP.NAME, ("1H", "under", "v1"): _N1H.NAME}      # one name (2026-12-03): the line number and the date are in the row's details
 
 
 def prod_pair(sec, d, kind, now=None, listing=None):
@@ -149,6 +150,9 @@ def prod_pair(sec, d, kind, now=None, listing=None):
         return None
     try:
         import nba_qlines_production as QP
+        import nba_qlines_1h_production as Q1
+        if (sec, d, kind) == ("1H", "under", "v1"):
+            QP = Q1                                             # the 1H under, every game (2026-12-12): its own feed and pair
         ps = listing if listing is not None else QP.pairs(now)
         return QP.PAIR if QP.PAIR in (ps or {}) else None
     except Exception:                                           # noqa: BLE001
