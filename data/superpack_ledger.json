@@ -3224,6 +3224,10 @@
    "at": "2026-12-12T13:48:38.512081+00:00",
    "pool": "duplicate"
   },
+  "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC12MCICFC\", \"no\"]]": {
+   "at": "2026-12-12T16:10:42.815444+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_rules_ledger.json\", \"B6\", [\"B6:KXLIGUE1TOTAL-26DEC04TFCPSG\", \"yes\"]]": {
    "at": "2026-12-04T18:20:58.789195+00:00",
    "pool": "entered"
@@ -3362,6 +3366,10 @@
    "at": "2026-12-11T18:13:51.295328+00:00",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"X-Bundesliga-3.5-yes\", [\"X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC12BMGSGE\", \"yes\"]]": {
+   "at": "2026-12-12T16:10:42.815444+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_rules_ledger.json\", \"X-Bundesliga-3.5-yes\", [\"X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC12BVBFCA\", \"yes\"]]": {
    "at": "2026-12-12T13:12:21.053214+00:00",
    "pool": "entered"
@@ -3490,6 +3498,11 @@
   },
   "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-no\", [\"X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC12LEVALA\", \"no\"]]": {
    "at": "2026-12-12T11:36:04.986494+00:00",
+   "pool": "entered"
+  },
+  "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-no\", [\"X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC12MCFBAR\", \"no\"]]": {
+   "at": "2026-12-12T16:10:42.815444+00:00",
+   "mirror": "entered",
    "pool": "entered"
   },
   "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-no\", [\"X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC12VILRVC\", \"no\"]]": {
@@ -3995,6 +4008,14 @@
   },
   "[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXEPLTEAMTOTAL-26DEC01COVIPS:home\", \"no\"]]": {
    "at": "2026-12-01T18:50:02.341339+00:00",
+   "pool": "entered"
+  },
+  "[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXEPLTEAMTOTAL-26DEC12MCICFC:away\", \"no\"]]": {
+   "at": "2026-12-12T16:10:42.815444+00:00",
+   "pool": "entered"
+  },
+  "[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXEPLTEAMTOTAL-26DEC12MCICFC:home\", \"no\"]]": {
+   "at": "2026-12-12T16:10:42.815444+00:00",
    "pool": "entered"
   },
   "[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXEPLTEAMTOTAL-26NOV28LEECOV:away\", \"no\"]]": {
@@ -11631,7 +11652,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-12T16:04:01.832186+00:00",
+ "last_run": "2026-12-12T16:10:42.815444+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -16273,6 +16294,94 @@
    },
    "sport": "Soccer",
    "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXLALIGATOTAL-26DEC12MCFBAR-4",
+   "entered_at": "2026-12-12T16:10:42.815444+00:00",
+   "entities": [
+    "M\u00e1laga",
+    "Barcelona"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-no\", [\"X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC12MCFBAR\", \"no\"]]",
+   "lane": "X-LaLiga-3.5-no",
+   "logged": "2026-12-12T16:01:34.261185+00:00",
+   "matched": [
+    "Barcelona"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-no\", [\"X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC12MCFBAR\", \"no\"]]",
+   "price": 0.41,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": {
+    "as_of": "2026-12-12T16:01:34.261185+00:00",
+    "names": [
+     {
+      "bets": 7,
+      "name": "Barcelona",
+      "profit": -2.789,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 5,
+      "name": "Napoli",
+      "profit": -2.5706,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Celta Vigo",
+      "profit": -1.5122,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Sevilla",
+      "profit": -1.0579,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Cruzeiro",
+      "profit": -1.0486,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Kazakhstan",
+      "profit": -0.8571,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 5,
+      "name": "St. Louis CITY SC",
+      "profit": -0.7757,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 18,
+      "name": "HYPE",
+      "profit": -0.7722,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 6,
+      "name": "Boca Juniors",
+      "profit": -0.7357,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Palmeiras",
+      "profit": -0.66,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
    "status": "open"
   }
  ],
@@ -34337,14 +34446,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC12CAGVEN\", \"yes\"]]",
    "price": 0.46,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-12T16:01:34.261185+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXBUNDESLIGATOTAL-26DEC12BVBFCA-4",
@@ -34669,6 +34778,127 @@
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLTOTAL-26DEC12MCICFC-3",
+   "entered_at": "2026-12-12T16:10:42.815444+00:00",
+   "entities": [
+    "Manchester City",
+    "Chelsea"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC12MCICFC\", \"no\"]]",
+   "lane": "B5X",
+   "logged": "2026-12-12T16:01:34.261185+00:00",
+   "matched": [
+    "Chelsea",
+    "Manchester City"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC12MCICFC\", \"no\"]]",
+   "price": 0.37,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXBUNDESLIGATOTAL-26DEC12BMGSGE-4",
+   "entered_at": "2026-12-12T16:10:42.815444+00:00",
+   "entities": [
+    "Borussia M\u00f6nchengladbach",
+    "Eintracht Frankfurt"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"X-Bundesliga-3.5-yes\", [\"X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC12BMGSGE\", \"yes\"]]",
+   "lane": "X-Bundesliga-3.5-yes",
+   "logged": "2026-12-12T16:01:34.261185+00:00",
+   "matched": [
+    "Borussia M\u00f6nchengladbach",
+    "Eintracht Frankfurt"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"X-Bundesliga-3.5-yes\", [\"X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC12BMGSGE\", \"yes\"]]",
+   "price": 0.54,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXLALIGATOTAL-26DEC12MCFBAR-4",
+   "entered_at": "2026-12-12T16:10:42.815444+00:00",
+   "entities": [
+    "M\u00e1laga",
+    "Barcelona"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-no\", [\"X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC12MCFBAR\", \"no\"]]",
+   "lane": "X-LaLiga-3.5-no",
+   "logged": "2026-12-12T16:01:34.261185+00:00",
+   "matched": [
+    "Barcelona",
+    "M\u00e1laga"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-no\", [\"X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC12MCFBAR\", \"no\"]]",
+   "price": 0.41,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLTEAMTOTAL-26DEC12MCICFC-CFC3",
+   "entered_at": "2026-12-12T16:10:42.815444+00:00",
+   "entities": [
+    "Chelsea"
+   ],
+   "id": "superpack:[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXEPLTEAMTOTAL-26DEC12MCICFC:away\", \"no\"]]",
+   "lane": "T7",
+   "logged": "2026-12-12T16:01:52.708704+00:00",
+   "matched": [
+    "Chelsea"
+   ],
+   "pid": "[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXEPLTEAMTOTAL-26DEC12MCICFC:away\", \"no\"]]",
+   "price": 0.89,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_team_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLTEAMTOTAL-26DEC12MCICFC-MCI3",
+   "entered_at": "2026-12-12T16:10:42.815444+00:00",
+   "entities": [
+    "Manchester City"
+   ],
+   "id": "superpack:[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXEPLTEAMTOTAL-26DEC12MCICFC:home\", \"no\"]]",
+   "lane": "T7",
+   "logged": "2026-12-12T16:01:52.708704+00:00",
+   "matched": [
+    "Manchester City"
+   ],
+   "pid": "[\"soccer_team_rules_ledger.json\", \"T7\", [\"T7:KXEPLTEAMTOTAL-26DEC12MCICFC:home\", \"no\"]]",
+   "price": 0.67,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_team_rules_ledger.json",
    "status": "open"
   }
  ],
