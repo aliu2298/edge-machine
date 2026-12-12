@@ -4,23 +4,23 @@
    "kalshi_venue": 10,
    "polymarket_us": 16,
    "polymarket_us_listed": 16,
-   "polymarket_us_priced": 14
+   "polymarket_us_priced": 13
   },
   "commodities": {
    "cmd_market": {
-    "offered": 190,
-    "picked": 190
+    "offered": 380,
+    "picked": 380
    },
-   "kalshi_venue": 190
+   "kalshi_venue": 380
   },
   "commodities_fav": {
-   "kalshi_venue": 150
+   "kalshi_venue": 370
   },
   "cricket": {
    "kalshi_venue": 17,
-   "polymarket_us": 16,
-   "polymarket_us_listed": 16,
-   "polymarket_us_priced": 6
+   "polymarket_us": 15,
+   "polymarket_us_listed": 15,
+   "polymarket_us_priced": 5
   },
   "crypto": {
    "kalshi_venue": 80
@@ -33,7 +33,7 @@
    "kalshi_venue": 275
   },
   "economics": {
-   "kalshi_venue": 28
+   "kalshi_venue": 9
   },
   "finance": {
    "kalshi_venue": 30
@@ -61,7 +61,7 @@
     "offered": 8,
     "picked": 2
    },
-   "kalshi_venue": 187,
+   "kalshi_venue": 196,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -296,10 +296,10 @@
    }
   },
   "tennis": {
-   "kalshi_venue": 6,
+   "kalshi_venue": 5,
    "polymarket_us": 40,
-   "polymarket_us_listed": 167,
-   "polymarket_us_priced": 61
+   "polymarket_us_listed": 168,
+   "polymarket_us_priced": 58
   },
   "tennis_combo": {
    "combo": 0,
@@ -307,50 +307,50 @@
   },
   "tennis_pmcombo": {
    "combo": 10,
-   "legs": 10
+   "legs": 11
   }
  },
  "feed_status": {},
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-12T09:09:48+00:00",
-   "commodities": "2026-12-12T09:09:48+00:00",
-   "commodities_fav": "2026-12-12T09:09:48+00:00",
-   "cricket": "2026-12-12T09:09:48+00:00",
-   "crypto": "2026-12-12T09:09:48+00:00",
-   "crypto_fav": "2026-12-12T09:09:48+00:00",
-   "economics": "2026-12-12T09:09:48+00:00",
-   "finance": "2026-12-12T09:09:48+00:00",
-   "mma": "2026-12-12T09:09:48+00:00",
-   "nfl": "2026-12-12T09:09:48+00:00",
-   "nhl_pl": "2026-12-12T09:09:48+00:00",
-   "nhl_rest": "2026-12-12T09:09:48+00:00",
-   "soccer": "2026-12-12T09:09:48+00:00",
-   "soccer_btts": "2026-12-12T09:09:48+00:00",
-   "soccer_btts_cup": "2026-12-12T09:09:48+00:00",
+   "boxing": "2026-12-12T09:31:40+00:00",
+   "commodities": "2026-12-12T09:31:40+00:00",
+   "commodities_fav": "2026-12-12T09:31:40+00:00",
+   "cricket": "2026-12-12T09:31:40+00:00",
+   "crypto": "2026-12-12T09:31:40+00:00",
+   "crypto_fav": "2026-12-12T09:31:40+00:00",
+   "economics": "2026-12-12T09:31:40+00:00",
+   "finance": "2026-12-12T09:31:40+00:00",
+   "mma": "2026-12-12T09:31:40+00:00",
+   "nfl": "2026-12-12T09:31:40+00:00",
+   "nhl_pl": "2026-12-12T09:31:40+00:00",
+   "nhl_rest": "2026-12-12T09:31:40+00:00",
+   "soccer": "2026-12-12T09:31:40+00:00",
+   "soccer_btts": "2026-12-12T09:31:40+00:00",
+   "soccer_btts_cup": "2026-12-12T09:31:40+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-12T09:09:48+00:00",
-   "soccer_ftts": "2026-12-12T09:09:48+00:00",
-   "soccer_o15": "2026-12-12T09:09:48+00:00",
-   "soccer_o15_cup": "2026-12-12T09:09:48+00:00",
+   "soccer_corners": "2026-12-12T09:31:40+00:00",
+   "soccer_ftts": "2026-12-12T09:31:40+00:00",
+   "soccer_o15": "2026-12-12T09:31:40+00:00",
+   "soccer_o15_cup": "2026-12-12T09:31:40+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-12T09:09:48+00:00",
-   "soccer_o25_cup": "2026-12-12T09:09:48+00:00",
+   "soccer_o25": "2026-12-12T09:31:40+00:00",
+   "soccer_o25_cup": "2026-12-12T09:31:40+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-12T09:09:48+00:00",
-   "soccer_p05_cup": "2026-12-12T09:09:48+00:00",
+   "soccer_p05": "2026-12-12T09:31:40+00:00",
+   "soccer_p05_cup": "2026-12-12T09:31:40+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2026-12-12T09:09:48+00:00",
+   "soccer_team1": "2026-12-12T09:31:40+00:00",
    "soccer_team1_cup": "2026-12-10T19:59:52+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-12T09:09:48+00:00",
+   "soccer_team2": "2026-12-12T09:31:40+00:00",
    "soccer_team2_cup": "2026-12-10T19:59:52+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-12T09:09:48+00:00",
-   "soccer_u35_cup": "2026-12-12T09:09:48+00:00",
+   "soccer_u35": "2026-12-12T09:31:40+00:00",
+   "soccer_u35_cup": "2026-12-12T09:31:40+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-12T09:09:48+00:00",
+   "tennis": "2026-12-12T09:31:40+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -580,7 +580,7 @@
      "start": "2026-12-11T20:00:00+00:00"
     },
     "kalshi:26DEC12LEVALA": {
-     "at": "2026-12-12T09:09:48.288496+00:00",
+     "at": "2026-12-12T09:31:39.765719+00:00",
      "label": "Levante v Alav\u00e9s",
      "league": "La Liga",
      "reason": "no clear favourite: 0.38 de-vigged, under 0.55",
@@ -1174,7 +1174,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-12T09:09:48+00:00",
+   "at": "2026-12-12T09:31:40+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1195,7 +1195,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 4461,
+  "runs": 4462,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1207,7 +1207,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-12T09:09:53+00:00"
+  "updated": "2026-12-12T09:31:48+00:00"
  },
  "quotes": [
   {
@@ -433564,7 +433564,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-12T09:09:48+00:00",
+   "close_at": "2026-12-12T09:31:40+00:00",
    "close_price": 0.23,
    "date": "2026-12-12",
    "edge": null,
@@ -435509,7 +435509,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-12T09:09:48+00:00",
+   "close_at": "2026-12-12T09:31:40+00:00",
    "close_price": 0.21,
    "date": "2026-12-12",
    "edge": null,
@@ -437533,7 +437533,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-12T09:09:48+00:00",
+   "close_at": "2026-12-12T09:31:40+00:00",
    "close_price": 0.78,
    "date": "2026-12-12",
    "edge": null,
@@ -444691,8 +444691,8 @@
    "price_b": 0.37,
    "price_draw": null,
    "prob_a": 0.635,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-12T09:31:46+00:00",
    "side_a": "Vagner, Dominik",
    "side_b": "Paroulek, Filip",
    "source": "polymarket_us",
@@ -444701,7 +444701,7 @@
    "stake": 0.0,
    "start": "2026-12-12T07:30:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "utr",
    "uncovered": null,
    "untraded": false,
@@ -444895,8 +444895,8 @@
    "price_b": 0.62,
    "price_draw": null,
    "prob_a": 0.385,
-   "result": null,
-   "settled": null,
+   "result": "b",
+   "settled": "2026-12-12T09:31:46+00:00",
    "side_a": "Malis, Simon",
    "side_b": "Mruzek, Stepan",
    "source": "polymarket_us",
@@ -444905,7 +444905,7 @@
    "stake": 0.0,
    "start": "2026-12-12T07:30:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "utr",
    "uncovered": null,
    "untraded": false,
@@ -448358,7 +448358,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-12T09:09:48+00:00",
+   "close_at": "2026-12-12T09:31:40+00:00",
    "close_price": 0.39,
    "date": "2026-12-12",
    "edge": null,
@@ -448530,6 +448530,75 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/itfme-ivadre-rodalu-2026-12-12",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-12",
+   "edge": -0.005,
+   "id": "polymarket_us:aec-itfme-rocval-yanale-2026-12-12",
+   "label": "Rocco Valente vs Yannick Theodor Alexandrescou",
+   "liquidity": null,
+   "logged": "2026-12-12T09:31:39+00:00",
+   "market_id": "aec-itfme-rocval-yanale-2026-12-12",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.19,
+   "price_b": 0.82,
+   "price_draw": null,
+   "prob_a": 0.185,
+   "result": null,
+   "settled": null,
+   "side_a": "Rocco Valente",
+   "side_b": "Yannick Theodor Alexandrescou",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.01,
+   "stake": 0.0,
+   "start": "2026-12-12T14:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "itfme",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/itfme-rocval-yanale-2026-12-12",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-12",
+   "edge": -0.005,
+   "id": "polymarket_us:aec-atp-gonvil-fedgom-2026-12-12",
+   "label": "Gonzalo Villanueva vs Federico Agustin Gomez",
+   "liquidity": null,
+   "logged": "2026-12-12T09:31:39+00:00",
+   "market_id": "aec-atp-gonvil-fedgom-2026-12-12",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.45,
+   "price_b": 0.56,
+   "price_draw": null,
+   "prob_a": 0.445,
+   "result": null,
+   "settled": null,
+   "side_a": "Gonzalo Villanueva",
+   "side_b": "Federico Agustin Gomez",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.01,
+   "stake": 0.0,
+   "start": "2026-12-12T14:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "atpch",
+   "tour": "atpch",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/atp-gonvil-fedgom-2026-12-12",
    "venue": "polymarket_us",
    "venue_start": null
   }
