@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-12T12:31:28.809502+00:00",
+ "last_run": "2026-12-12T13:01:30.136394+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -7153,6 +7153,98 @@
      "ticker": "KXBUNDESLIGATOTAL-26DEC11HSVSCH-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Hamburg SV v Schalke 04 \u00b7 Over 3.5 YES 0.35"
+    },
+    {
+     "ask": 0.49,
+     "bid": 0.48,
+     "event": "KXBUNDESLIGATOTAL-26DEC12BVBFCA",
+     "group": "B",
+     "id": "X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC12BVBFCA",
+     "labels": {
+      "away": "O+D+",
+      "home": "O-D-"
+     },
+     "league": "Bundesliga",
+     "line": 3.5,
+     "logged": "2026-12-12T13:01:30.136394+00:00",
+     "match": "Borussia Dortmund v FC Augsburg",
+     "price": 0.49,
+     "rule": "X-Bundesliga-3.5-yes",
+     "side": "yes",
+     "start": "2026-12-12T14:30Z",
+     "status": "open",
+     "ticker": "KXBUNDESLIGATOTAL-26DEC12BVBFCA-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Borussia Dortmund v FC Augsburg \u00b7 Over 3.5 YES 0.49"
+    },
+    {
+     "ask": 0.51,
+     "bid": 0.5,
+     "event": "KXBUNDESLIGATOTAL-26DEC12KOERBL",
+     "group": "B",
+     "id": "X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC12KOERBL",
+     "labels": {
+      "away": "O+D-",
+      "home": "O-D-"
+     },
+     "league": "Bundesliga",
+     "line": 3.5,
+     "logged": "2026-12-12T13:01:30.136394+00:00",
+     "match": "FC Cologne v RB Leipzig",
+     "price": 0.51,
+     "rule": "X-Bundesliga-3.5-yes",
+     "side": "yes",
+     "start": "2026-12-12T14:30Z",
+     "status": "open",
+     "ticker": "KXBUNDESLIGATOTAL-26DEC12KOERBL-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "FC Cologne v RB Leipzig \u00b7 Over 3.5 YES 0.51"
+    },
+    {
+     "ask": 0.45,
+     "bid": 0.44,
+     "event": "KXBUNDESLIGATOTAL-26DEC12PADSVE",
+     "group": "B",
+     "id": "X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC12PADSVE",
+     "labels": {
+      "away": "O-D+",
+      "home": "O-D-"
+     },
+     "league": "Bundesliga",
+     "line": 3.5,
+     "logged": "2026-12-12T13:01:30.136394+00:00",
+     "match": "SC Paderborn 07 v SV Elversberg",
+     "price": 0.45,
+     "rule": "X-Bundesliga-3.5-yes",
+     "side": "yes",
+     "start": "2026-12-12T14:30Z",
+     "status": "open",
+     "ticker": "KXBUNDESLIGATOTAL-26DEC12PADSVE-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "SC Paderborn 07 v SV Elversberg \u00b7 Over 3.5 YES 0.45"
+    },
+    {
+     "ask": 0.51,
+     "bid": 0.5,
+     "event": "KXBUNDESLIGATOTAL-26DEC12VFBUNI",
+     "group": "B",
+     "id": "X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC12VFBUNI",
+     "labels": {
+      "away": "O-D+",
+      "home": "O-D-"
+     },
+     "league": "Bundesliga",
+     "line": 3.5,
+     "logged": "2026-12-12T13:01:30.136394+00:00",
+     "match": "VfB Stuttgart v 1. FC Union Berlin",
+     "price": 0.51,
+     "rule": "X-Bundesliga-3.5-yes",
+     "side": "yes",
+     "start": "2026-12-12T14:30Z",
+     "status": "open",
+     "ticker": "KXBUNDESLIGATOTAL-26DEC12VFBUNI-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "VfB Stuttgart v 1. FC Union Berlin \u00b7 Over 3.5 YES 0.51"
     }
    ]
   },
@@ -8817,6 +8909,29 @@
      "ticker": "KXSAUDIPLTOTAL-26DEC12NEOALT-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Neom SC v Al Taawoun \u00b7 Over 2.5 YES 0.53"
+    },
+    {
+     "ask": 0.55,
+     "bid": 0.54,
+     "event": "KXSAUDIPLTOTAL-26DEC12ITTHAZ",
+     "group": "B",
+     "id": "X-SaudiProLeague-2.5-yes:KXSAUDIPLTOTAL-26DEC12ITTHAZ",
+     "labels": {
+      "away": "O+D+",
+      "home": "O-D-"
+     },
+     "league": "Saudi Pro League",
+     "line": 2.5,
+     "logged": "2026-12-12T13:01:30.136394+00:00",
+     "match": "Al Ettifaq v Al Hazem",
+     "price": 0.55,
+     "rule": "X-SaudiProLeague-2.5-yes",
+     "side": "yes",
+     "start": "2026-12-12T14:25Z",
+     "status": "open",
+     "ticker": "KXSAUDIPLTOTAL-26DEC12ITTHAZ-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Al Ettifaq v Al Hazem \u00b7 Over 2.5 YES 0.55"
     }
    ]
   },
@@ -9276,14 +9391,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-09T16:16:34.629865+00:00",
-   "candidates": 0,
-   "due": 2,
-   "labelled": 1,
-   "matched": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-09T16:46:35.856244+00:00",
    "candidates": 0,
    "due": 2,
@@ -9682,6 +9789,14 @@
    "labelled": 3,
    "matched": 2,
    "new": 1
+  },
+  {
+   "at": "2026-12-12T13:01:30.136394+00:00",
+   "candidates": 6,
+   "due": 6,
+   "labelled": 6,
+   "matched": 6,
+   "new": 5
   }
  ],
  "version": "soccer-rules-v1"
