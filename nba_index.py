@@ -91,6 +91,11 @@ def detail(state, sec, d, kind, pr, games=None):
     if prod:
         ctl += (f" The every-game record is {'the one in Production' if B.prod_pair(sec, d, kind) else 'chosen for Production (not live yet)'}, as {prod}; "
                 f"the {Q.THRESHOLD * 100:.0f}% filter stays Sandbox paper.")
+    if (sec, d, kind) == ("2H", "under", "v1"):          # 2026-12-12: this rule is the Production pair "2H under · filtered"; the row stays its paper record
+        import nba_qlines_2h_under_production as _N2U
+        if _N2U.pairs():
+            ctl += (f" This rule is in Production at a small trial stake, as {_N2U.NAME}, waiting for its first live bet; the live record starts fresh "
+                    f"and this row stays its paper record. {_N2U.DISCLOSURE}")
     picks = B._picks(state, B.rule_id(sec, d, kind))
     rows_ = [dict(p, line=p.get("line", line)) for p in picks]
     bets = P.bets_block(rows_, lambda p: B.game_name(p["game"]), lambda p: f"{B.version_of(p)} · {p['section']} {p['direction']} {p['rung']:g}",

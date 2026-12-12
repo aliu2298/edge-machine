@@ -903,6 +903,44 @@
     "why": "trial in Production at the default small stake on a fresh live record (Olu, typed in the Production Moves session, 2026-11-30); the control buys every game with a spread of 5c or less and has no team filter, so it breaks the no-blind-selection rule on his choice; the paper record counts toward nothing here and the live record starts at the first live bet"
    }
   },
+  "qlines_2H_under|nba_2hu": {
+   "label": "2H under \u00b7 filtered",
+   "rules": "honest-v1",
+   "checked_at": "2026-12-12T18:40:28+00:00",
+   "exit": "hold",
+   "honest": {
+    "n": 5,
+    "outcomes": 5,
+    "roi": 0.1516,
+    "t": 0.87,
+    "halves": null,
+    "without_best": null,
+    "confirmed": 0
+   },
+   "page": {
+    "n": 5,
+    "roi": 0.1517
+   },
+   "note_touch": {
+    "n": 5,
+    "roi": 0.1516
+   },
+   "honest_positive": true,
+   "checks": {
+    "30+ bets": false,
+    "10+ outcomes": false,
+    "both halves up": false,
+    "up without its best outcome": false,
+    "t of 2+": false
+   },
+   "evidence": false,
+   "waiver": {
+    "by": "Olu",
+    "on": "2026-12-12",
+    "waives": "evidence test (30+ bets, 10+ outcomes, both halves up, score of 2 or better). Honest return is positive: +15.2% on 5 (0 confirmed by prints, 5 outcomes, t 0.87). Buy-and-hold at the ask, so the honest figure is the page figure.",
+    "why": "small trial in Production at the default small stake, under the 10-settled floor, on a fresh live record (Olu, 2026-12-12: move to production, keep 2H under filtered; confirmed by Olu in the Production Moves session). Thin evidence: 5 bets, all Charlotte games; the paper record counts toward nothing and the live record starts at the first live bet"
+   }
+  },
   "sr_a2|soccer_u35": {
    "checked_at": "2026-11-12T06:43:20+00:00",
    "checks": {

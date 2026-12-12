@@ -55,7 +55,7 @@ AF = ("afq_dog_score|soccer_team1_intl", "afq_btts|soccer_btts_intl",   # Africa
       "challenger_won_here|tennis",                                      # the Challenger underdog who has won here, 2026-11-20, record and waiver
       "o15_ranked|soccer_o15_intl", "ere_o15|soccer_o15",                # the Internationals over 1.5 and the Eredivisie over 1.5, 2026-11-22, each with its record and waiver
       "gas_week_cheap_no|gas_week",                                      # AAA gas weekly cheap NO, 2026-11-22, record and waiver
-      "qlines_2H_over_blind|nba_2h", "qlines_1H_under_blind|nba_1h")                                     # the NBA 2H over control, 2026-11-30, record and waiver
+      "qlines_2H_over_blind|nba_2h", "qlines_1H_under_blind|nba_1h", "qlines_2H_under|nba_2hu")                                     # the NBA 2H over control, 2026-11-30, record and waiver
 blob = dict(lanes={CB: rec(), TD: rec(), **{k: rec() for k in AF}})
 new = dict(live, **{"new_rule|soccer_o25": "a new lane"})
 got = PG.verify(blob, new, feeds=[])
