@@ -614,9 +614,14 @@ def nba_value_tips(now, path=None):
 
     The lane's hourly run refreshes the schedule from ESPN, so the VPS reads the committed ledger
     and makes no request of its own. Only main() calls this, so windows() and the tests never read
-    the file. Retired 2026-12-04 with the ladder tracker (nba-value.yml is manual only): no tip, so no stamp is asked for."""
+    the file. Retired 2026-12-04 with the ladder tracker (nba-value.yml is manual only).
+
+    2026-12-12: the same stamp (data/nba_value_window/request.txt) is also what starts the NBA Spotter's pre-game read (nba-spotter.yml
+    listens to that path); retiring the value tips on Dec 4 stopped the stamp and the Spotter read no game Dec 7-12. While the value
+    lanes are retired, the tips come from the NBA pace file (nba_pace.json, still refreshed for Club 90), so the stamp keeps the Spotter
+    reading. Plumbing only: no rule, model or record change."""
     if NBA_VALUE_RETIRED and path is None:
-        return []
+        return nba_tips(now)
     try:
         with open(path or os.path.join(ROOT, "data", "nba_value_ledger.json")) as f:
             starts = json.load(f).get("schedule") or []
@@ -636,9 +641,11 @@ def nba_value_windows(now, tips=None):
     out = []
     for t in tips or ():
         a, b = NBA_VALUE_1H
-        out.append(dict(lane="nba_value", label=f"NBA value 1h {t:%H:%M}Z tip", series=(), close=t,
+        out.append(dict(lane="nba_value", label=f"NBA {'Spotter read' if NBA_VALUE_RETIRED else 'value 1h'} {t:%H:%M}Z tip", series=(), close=t,
                         start=t - dt.timedelta(minutes=a), end=t - dt.timedelta(minutes=b),
                         every=NBA_VALUE_1H_EVERY, last_ask=NBA_VALUE_1H_LAST_ASK))
+        if NBA_VALUE_RETIRED:                    # 2026-12-12: only the 1h stamp (the Spotter's K-75 read); the value lanes' 24h read is retired
+            continue
         a, b = NBA_VALUE_24H
         out.append(dict(lane="nba_value", label=f"NBA value 24h {t:%H:%M}Z tip", series=(), close=t,
                         start=t - dt.timedelta(minutes=a), end=t - dt.timedelta(minutes=b),
