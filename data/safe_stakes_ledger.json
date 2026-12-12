@@ -604,6 +604,51 @@
     }
    ],
    "result": "L"
+  },
+  {
+   "id": "Dg2CLgqsFfj",
+   "type": "multi",
+   "posted_utc": "2026-12-12T09:58Z",
+   "first_kickoff_utc": "2026-12-12T17:30Z",
+   "quoted_odds": 2.01,
+   "legs": [
+    {
+     "league": "Premier League",
+     "home": "Manchester City",
+     "away": "Chelsea",
+     "kickoff": "2026-12-12T17:30Z",
+     "kind": "total_gte",
+     "n": 3,
+     "text": "Man City v Chelsea over 2.5 goals"
+    },
+    {
+     "league": "Premier League",
+     "home": "Manchester City",
+     "away": "Chelsea",
+     "kickoff": "2026-12-12T17:30Z",
+     "kind": "btts",
+     "text": "Man City v Chelsea both teams to score"
+    },
+    {
+     "league": "La Liga",
+     "home": "M\u00e1laga",
+     "away": "Barcelona",
+     "kickoff": "2026-12-12T17:30Z",
+     "kind": "match_result",
+     "team": "Barcelona",
+     "text": "Barcelona win at Malaga"
+    },
+    {
+     "league": "La Liga",
+     "home": "M\u00e1laga",
+     "away": "Barcelona",
+     "kickoff": "2026-12-12T17:30Z",
+     "kind": "total_gte",
+     "n": 2,
+     "text": "Malaga v Barcelona over 1.5 goals"
+    }
+   ],
+   "result": "W"
   }
  ]
 }
