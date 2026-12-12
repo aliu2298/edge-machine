@@ -1416,6 +1416,18 @@
    "at": "2026-12-06T12:34:34.042133+00:00",
    "pool": "entered"
   },
+  "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC12FULBRE-12\", \"a\"]]": {
+   "at": "2026-12-12T11:04:19.506412+00:00",
+   "pool": "entered"
+  },
+  "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC12IPSNEW-11\", \"a\"]]": {
+   "at": "2026-12-12T11:04:19.506412+00:00",
+   "pool": "entered"
+  },
+  "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC12LFCLEE-12\", \"a\"]]": {
+   "at": "2026-12-12T11:04:19.506412+00:00",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC05BARRCC-11\", \"a\"]]": {
    "at": "2026-12-05T16:03:57.930676+00:00",
    "pool": "duplicate"
@@ -11533,7 +11545,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-12T10:12:13.766150+00:00",
+ "last_run": "2026-12-12T11:04:19.506412+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -34001,6 +34013,81 @@
    ],
    "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC12LEVALA-11\", \"a\"]]",
    "price": 0.39,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLCORNERS-26DEC12FULBRE-12",
+   "entered_at": "2026-12-12T11:04:19.506412+00:00",
+   "entities": [
+    "Fulham",
+    "Brentford"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC12FULBRE-12\", \"a\"]]",
+   "lane": "corners_fav_fade_all",
+   "logged": "2026-12-12T11:03:58+00:00",
+   "matched": [
+    "Brentford",
+    "Fulham"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC12FULBRE-12\", \"a\"]]",
+   "price": 0.35,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLCORNERS-26DEC12IPSNEW-11",
+   "entered_at": "2026-12-12T11:04:19.506412+00:00",
+   "entities": [
+    "Ipswich Town",
+    "Newcastle United"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC12IPSNEW-11\", \"a\"]]",
+   "lane": "corners_fav_fade_all",
+   "logged": "2026-12-12T11:03:58+00:00",
+   "matched": [
+    "Ipswich Town",
+    "Newcastle United"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC12IPSNEW-11\", \"a\"]]",
+   "price": 0.4,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLCORNERS-26DEC12LFCLEE-12",
+   "entered_at": "2026-12-12T11:04:19.506412+00:00",
+   "entities": [
+    "Liverpool",
+    "Leeds United"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC12LFCLEE-12\", \"a\"]]",
+   "lane": "corners_fav_fade_all",
+   "logged": "2026-12-12T11:03:58+00:00",
+   "matched": [
+    "Leeds United",
+    "Liverpool"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC12LFCLEE-12\", \"a\"]]",
+   "price": 0.33,
    "profit": null,
    "scope": "soccer_corners",
    "settled": null,
