@@ -83,13 +83,22 @@ def board_detail(state, board, now=None):
             f'{esc(S.read_text(state, board))}.</p>'
             + (f'<h4 class="sp-details-sub">Open picks</h4>{HEAD.format(todo)}' if todo else "")
             + f'<h4 class="sp-details-sub">Latest graded picks</h4>{HEAD.format(done or "<tr><td colspan=8 class=mut>No graded picks yet.</td></tr>")}'
-            + (THREES_NOTE if board == "spotter_hold_threes" else REB_NOTE if board == "spotter_fade_reb" else
+            + (THREES_NOTE if board == "spotter_hold_threes" else REB_NOTE + _reb_prod_note() if board == "spotter_fade_reb" else
                f'<p class="sm mut">Model fitted once on Oct 20 to Nov 6 2026 and frozen, registered {esc(S.REGISTERED)}. Read once at {S.READ_AT} graded '
                'picks: kept only if above zero after fees, t 2 or better by night, and 2+ points a contract over the blind control.</p>'))
 
 
 # 2026-12-12: the pre-game read was not started Dec 7 to 12 (the stamp that starts it was retired with the value lanes on Dec 4; restored
 # Dec 12). Those nights were never read and are not backfilled into any record.
+def _reb_prod_note():
+    """2026-12-12: once the rebound fade is listed in Production this row says so; the row stays the lane's paper record."""
+    import nba_spotter_reb_production as _R
+    if not _R.pairs():
+        return ""
+    return (f'<p class="sm">This lane is in Production at a small trial stake, as {esc(_R.NAME)}, waiting for its first live bet; the live record '
+            f'starts fresh and this row stays its paper record. {esc(_R.DISCLOSURE)}</p>')
+
+
 GAP_NOTE = ('<p class="sm mut gap-note"><b>Not read Dec 7 to Dec 12 2026:</b> the pre-game read was not started on those nights (a scheduling '
             'fault, fixed Dec 12). No pick was logged for them and none is backfilled; the record resumes from the next read.</p>')
 

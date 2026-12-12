@@ -1844,7 +1844,7 @@ def _index_entries(rows, prod_lanes=None):
         sec = _prod_section(key, lane)
         if key in seen or not sec or sec in from_page:
             continue
-        if key == "qlines_2H_under|nba_2hu":                    # 2026-12-12: its NBA row is the filtered rule's own paper row, already counted
+        if key in ("qlines_2H_under|nba_2hu", "spotter_fade_reb|nba_reb"):                    # 2026-12-12: its NBA row is the filtered rule's own paper row, already counted
             continue
         lv = lane.get("live") or {}
         out.setdefault(sec, []).append(dict(key=key, name=lane["name"], n=lv.get("n") or 0, roi=lv.get("roi"), prod=True, live=True))

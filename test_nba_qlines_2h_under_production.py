@@ -43,7 +43,7 @@ old = row("CHA ORL", "2026-12-12T23:00:00+00:00", 115.5, 0.8, entered="2026-12-1
 st = state([old, new])
 check("own pair, apart from the 2H over and 1H under pairs", (N.PAIR, len({N.PAIR, N1.PAIR, N2.PAIR})), ("qlines_2H_under|nba_2hu", 3))
 check("the 2H over pair is still ended", N2.ENDED_ON, "2026-12-06")
-check("name is the Sandbox rule's own", (N.NAME, S.OWN_LEDGER_LABELS[N.LANE]), ("2H under · filtered",) * 2)
+check("name is the Sandbox rule's own plus the go-live day, as the Production page dates its lanes", (N.NAME, S.OWN_LEDGER_LABELS[N.LANE]), ("2H under · filtered · from Dec 13",) * 2)
 check("listed, tile names it", (list(N.pairs()), N.names(NOW)), ([N.PAIR], [N.NAME]))
 qs = N.quotes(st)
 check("fresh record: the earlier row is history", [q["label"] for q in qs], ["CHA NY"])

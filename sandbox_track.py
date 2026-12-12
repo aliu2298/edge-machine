@@ -3520,6 +3520,8 @@ NBA_2H_SPORTS = ("nba_2h",)
 NBA_1H_SPORTS = ("nba_1h",)
 # 2026-12-12: the 2H under · filtered lane (qlines_2H_under, nba_qlines_2h_under_production.py): the NO that the 2nd half goes UNDER the rung (pick "b").
 NBA_2HU_SPORTS = ("nba_2hu",)
+# 2026-12-12: NBA Spotter · fade · rebounds (spotter_fade_reb, nba_spotter_reb_production.py): the NO on a player's rebound rung (pick "b").
+NBA_REB_SPORTS = ("nba_reb",)
 # A Kalshi NBA win margin bucket (2026-11-03, with nba_winmargin_live and nba_wm_nofade, published by nba_wm_production.py): YES that a
 # team wins by the bucket (the split lane), or its NO (the fade). The lead names the exact contract (KXNBAWINMARGIN-26NOV02OKCCLE-OKC1TO5).
 NBA_WM_SPORTS = ("nba_wm",)
@@ -3715,6 +3717,11 @@ def placeable(q):
     if q.get("sport") in NBA_1H_SPORTS:
         return (q.get("pick") == "b" and q.get("venue") == "kalshi_binary"
                 and str(q.get("market_id") or "").startswith("KXNBA1HTOTAL-")
+                and bool(q.get("kalshi_title")) and q.get("line") is not None
+                and q.get("price") is not None and 0 < float(q["price"]) < 1)
+    if q.get("sport") in NBA_REB_SPORTS:
+        return (q.get("pick") == "b" and q.get("venue") == "kalshi_binary"
+                and str(q.get("market_id") or "").startswith("KXNBAREB-")
                 and bool(q.get("kalshi_title")) and q.get("line") is not None
                 and q.get("price") is not None and 0 < float(q["price"]) < 1)
     if q.get("sport") in NBA_2HU_SPORTS:

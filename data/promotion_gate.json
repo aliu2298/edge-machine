@@ -904,7 +904,7 @@
    }
   },
   "qlines_2H_under|nba_2hu": {
-   "label": "2H under \u00b7 filtered",
+   "label": "2H under \u00b7 filtered \u00b7 from Dec 13",
    "rules": "honest-v1",
    "checked_at": "2026-12-12T18:40:28+00:00",
    "exit": "hold",
@@ -939,6 +939,44 @@
     "on": "2026-12-12",
     "waives": "evidence test (30+ bets, 10+ outcomes, both halves up, score of 2 or better). Honest return is positive: +15.2% on 5 (0 confirmed by prints, 5 outcomes, t 0.87). Buy-and-hold at the ask, so the honest figure is the page figure.",
     "why": "small trial in Production at the default small stake, under the 10-settled floor, on a fresh live record (Olu, 2026-12-12: move to production, keep 2H under filtered; confirmed by Olu in the Production Moves session). Thin evidence: 5 bets, all Charlotte games; the paper record counts toward nothing and the live record starts at the first live bet"
+   }
+  },
+  "spotter_fade_reb|nba_reb": {
+   "label": "NBA Spotter \u00b7 fade \u00b7 rebounds \u00b7 from Dec 13",
+   "rules": "honest-v1",
+   "checked_at": "2026-12-12T22:02:31+00:00",
+   "exit": "hold",
+   "honest": {
+    "n": 5,
+    "outcomes": 1,
+    "roi": 0.3651,
+    "t": 0.97,
+    "halves": null,
+    "without_best": null,
+    "confirmed": 2
+   },
+   "page": {
+    "n": 5,
+    "roi": 0.3651
+   },
+   "note_touch": {
+    "n": 5,
+    "roi": 0.3651
+   },
+   "honest_positive": true,
+   "checks": {
+    "30+ bets": false,
+    "10+ outcomes": false,
+    "both halves up": false,
+    "up without its best outcome": false,
+    "t of 2+": false
+   },
+   "evidence": false,
+   "waiver": {
+    "by": "Olu",
+    "on": "2026-12-12",
+    "waives": "evidence test (30+ bets, 10+ outcomes, both halves up, score of 2 or better). Honest return is positive: +36.5% on 5 (2 confirmed by prints, 1 outcome, t 0.97). Buy-and-hold at the ask, so the honest figure is the page figure.",
+    "why": "small trial in Production at the default small stake, under the 10-settled floor, on a fresh live record (Olu, 2026-12-12: move to production; waiver confirmed by Olu in the Production Moves session). Thin evidence: 5 bets on 2 nights, one outcome cluster, 2 of 5 prices confirmed by prints; no games were read Dec 7 to Dec 12; the paper record counts toward nothing and the live record starts at the first live bet"
    }
   },
   "sr_a2|soccer_u35": {

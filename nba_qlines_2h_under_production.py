@@ -25,7 +25,7 @@ PAIR = f"{LANE}|{SPORT}"
 # Olu, 2026-12-12: the every-game 1st-half under goes to Production at the default small trial stake. It is a lane now, not a control: the name says
 # what it does and when it starts. The lead id is date|market|headline · label and the follower keys orders on it, so ID_LABEL is FROZEN at the name
 # the lane goes live under: renaming NAME must never change an id, or an order already placed would be issued again.
-NAME = "2H under · filtered"
+NAME = "2H under · filtered · from Dec 13"
 ID_LABEL = "2H under · filtered · Dec 13 rules"
 REGISTERED = "2026-12-12"
 GO_LIVE = "2026-12-13T12:00:00+00:00"        # the go-live minute: before the first slate of Dec 13; rows entered before it are history, not Production record

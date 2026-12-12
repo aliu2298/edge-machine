@@ -5125,11 +5125,13 @@ import nba_qlines_1h_production as _N1H
 OWN_LEDGER_LABELS[_N1H.LANE] = _N1H.NAME
 import nba_qlines_2h_under_production as _N2U
 OWN_LEDGER_LABELS[_N2U.LANE] = _N2U.NAME
-ID_LABELS = {_NQP.LANE: _NQP.ID_LABEL, _N1H.LANE: _N1H.ID_LABEL, _N2U.LANE: _N2U.ID_LABEL}     # the label inside a lead's id where it differs from the display name (the follower keys orders on the id)
+import nba_spotter_reb_production as _NSR
+OWN_LEDGER_LABELS[_NSR.LANE] = _NSR.NAME
+ID_LABELS = {_NQP.LANE: _NQP.ID_LABEL, _N1H.LANE: _N1H.ID_LABEL, _N2U.LANE: _N2U.ID_LABEL, _NSR.LANE: _NSR.ID_LABEL}     # the label inside a lead's id where it differs from the display name (the follower keys orders on the id)
 
 
 # The sport word a Production pair on its own ledger shows where S.SPORTS has no domain for it.
-OWN_LEDGER_SPORTS = {"nba_tt": "NBA team totals", "nba_wm": "NBA win margin", "nba_2h": "NBA 2nd half total", "nba_1h": "NBA 1st half total", "nba_2hu": "NBA 2nd half total"}
+OWN_LEDGER_SPORTS = {"nba_tt": "NBA team totals", "nba_wm": "NBA win margin", "nba_2h": "NBA 2nd half total", "nba_1h": "NBA 1st half total", "nba_2hu": "NBA 2nd half total", "nba_reb": "NBA player rebounds"}
 
 
 def feed_binary_leagues():
