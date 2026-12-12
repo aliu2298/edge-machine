@@ -8,6 +8,10 @@
    "at": "2026-12-06T20:40:09.867103+00:00",
    "pool": "opposite"
   },
+  "[\"btts_sa_ledger.json\", \"NO\", [\"NO:KXARGPREMDIVBTTS-26DEC12CARCRIV\", \"no\"]]": {
+   "at": "2026-12-12T20:48:53.285667+00:00",
+   "pool": "opposite"
+  },
   "[\"btts_sa_ledger.json\", \"NO\", [\"NO:KXARGPREMDIVBTTS-26NOV20VELCAB\", \"no\"]]": {
    "at": "2026-11-20T21:37:27.429116+00:00",
    "pool": "opposite"
@@ -218,6 +222,10 @@
   },
   "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXARGPREMDIVBTTS-26DEC06RIVCAI\", \"yes\"]]": {
    "at": "2026-12-06T20:40:09.867103+00:00",
+   "pool": "opposite"
+  },
+  "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXARGPREMDIVBTTS-26DEC12CARCRIV\", \"yes\"]]": {
+   "at": "2026-12-12T20:48:53.285667+00:00",
    "pool": "opposite"
   },
   "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXARGPREMDIVBTTS-26NOV20VELCAB\", \"yes\"]]": {
@@ -11749,7 +11757,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-12T20:34:15.433195+00:00",
+ "last_run": "2026-12-12T20:48:53.285667+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -36902,6 +36910,24 @@
    "list": "pool",
    "logged": "2026-12-07T18:32:10.044586+00:00",
    "pid": "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-yes\", [\"X-LaLiga-3.5-yes:KXLALIGATOTAL-26DEC07SEVMCF\", \"yes\"]]",
+   "side": "yes",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-12-12T20:48:53.285667+00:00",
+   "contract": "KXARGPREMDIVBTTS-26DEC12CARCRIV-BTTS",
+   "list": "pool",
+   "logged": "2026-12-12T20:31:27.821160+00:00",
+   "pid": "[\"btts_sa_ledger.json\", \"NO\", [\"NO:KXARGPREMDIVBTTS-26DEC12CARCRIV\", \"no\"]]",
+   "side": "no",
+   "why": "active lanes are on both sides of this contract"
+  },
+  {
+   "at": "2026-12-12T20:48:53.285667+00:00",
+   "contract": "KXARGPREMDIVBTTS-26DEC12CARCRIV-BTTS",
+   "list": "pool",
+   "logged": "2026-12-12T20:31:27.821160+00:00",
+   "pid": "[\"btts_sa_ledger.json\", \"YES\", [\"YES:KXARGPREMDIVBTTS-26DEC12CARCRIV\", \"yes\"]]",
    "side": "yes",
    "why": "active lanes are on both sides of this contract"
   }
