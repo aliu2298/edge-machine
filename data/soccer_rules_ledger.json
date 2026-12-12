@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-12T18:01:27.443996+00:00",
+ "last_run": "2026-12-12T18:16:28.229383+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -550,11 +550,14 @@
      "line": 2.5,
      "logged": "2026-12-12T14:31:32.371519+00:00",
      "match": "Al Nassr v Al Shabab",
+     "payout": 1.0,
      "price": 0.71,
+     "profit": 38.04,
      "rule": "A4",
+     "settled": "2026-12-12T18:16:28.229383+00:00",
      "side": "yes",
      "start": "2026-12-12T16:00Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXSAUDIPLTOTAL-26DEC12ALNSHA-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Al Nassr O+D- v Al Shabab O+D- \u00b7 Over 2.5 YES 0.71"
@@ -9216,11 +9219,14 @@
      "line": 2.5,
      "logged": "2026-12-12T14:31:32.371519+00:00",
      "match": "Al Nassr v Al Shabab",
+     "payout": 1.0,
      "price": 0.71,
+     "profit": 38.04,
      "rule": "X-SaudiProLeague-2.5-yes",
+     "settled": "2026-12-12T18:16:28.229383+00:00",
      "side": "yes",
      "start": "2026-12-12T16:00Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXSAUDIPLTOTAL-26DEC12ALNSHA-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Al Nassr v Al Shabab \u00b7 Over 2.5 YES 0.71"
@@ -9697,6 +9703,29 @@
      "ticker": "KXSERIEATOTAL-26DEC12LECSAS-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Lecce v Sassuolo \u00b7 Over 2.5 YES 0.52"
+    },
+    {
+     "ask": 0.54,
+     "bid": 0.53,
+     "event": "KXSERIEATOTAL-26DEC12COMBFC",
+     "group": "B",
+     "id": "X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC12COMBFC",
+     "labels": {
+      "away": "O+D-",
+      "home": "O+D-"
+     },
+     "league": "Serie A",
+     "line": 2.5,
+     "logged": "2026-12-12T18:16:28.229383+00:00",
+     "match": "Como v Bologna",
+     "price": 0.54,
+     "rule": "X-SerieA-2.5-yes",
+     "side": "yes",
+     "start": "2026-12-12T19:45Z",
+     "status": "open",
+     "ticker": "KXSERIEATOTAL-26DEC12COMBFC-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Como v Bologna \u00b7 Over 2.5 YES 0.54"
     }
    ]
   },
@@ -9708,14 +9737,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-10T17:01:43.923261+00:00",
-   "candidates": 1,
-   "due": 10,
-   "labelled": 4,
-   "matched": 1,
-   "new": 0
-  },
   {
    "at": "2026-12-10T17:31:41.284757+00:00",
    "candidates": 0,
@@ -10115,6 +10136,14 @@
    "labelled": 0,
    "matched": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-12T18:16:28.229383+00:00",
+   "candidates": 1,
+   "due": 5,
+   "labelled": 5,
+   "matched": 1,
+   "new": 1
   }
  ],
  "version": "soccer-rules-v1"
