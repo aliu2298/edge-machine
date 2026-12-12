@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-12T21:00:39.860777+00:00",
+ "last_run": "2026-12-12T22:00:39.531456+00:00",
  "matches": [
   {
    "day": "2026-11-19",
@@ -13186,6 +13186,366 @@
    "logged": "2026-12-12T20:00:39.288327+00:00",
    "timed": 3,
    "title": "Maritimo v Rio Ave",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-12",
+   "entries": [
+    {
+     "ask": 0.52,
+     "bid": 0.51,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.52,
+      "filled": true,
+      "roi": 0.9231
+     },
+     "mom": "pre",
+     "name": "Strasbourg Alsace",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.54,
+      "depth": 0,
+      "filled": false,
+      "roi": 0.8519
+     },
+     "team": "away",
+     "ticker": "KXLIGUE1GAME-26DEC12ANGRCS-RCS",
+     "ts": 1797101100,
+     "v2": true,
+     "won": true
+    },
+    {
+     "ask": 0.49,
+     "bid": 0.48,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.485,
+      "filled": true,
+      "roi": -1.0
+     },
+     "mom": "m75",
+     "name": "Over 1.5 goals scored",
+     "score": "1-0",
+     "side": "yes",
+     "strike": 1.5,
+     "taker": {
+      "cost": 0.51,
+      "depth": 5182.89,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": null,
+     "ticker": "KXLIGUE1TOTAL-26DEC12ANGRCS-2",
+     "ts": 1797110690,
+     "v2": true,
+     "won": false
+    },
+    {
+     "ask": 0.87,
+     "bid": 0.86,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.87,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "m75",
+     "name": "Over 2.5 goals scored",
+     "score": "1-0",
+     "side": "no",
+     "strike": 2.5,
+     "taker": {
+      "cost": 0.88,
+      "depth": 0,
+      "filled": false,
+      "roi": 0.1364
+     },
+     "team": null,
+     "ticker": "KXLIGUE1TOTAL-26DEC12ANGRCS-3",
+     "ts": 1797110690,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401876376",
+   "event": "KXLIGUE1GAME-26DEC12ANGRCS",
+   "goals": 1,
+   "ht": 1797107990,
+   "ko": 1797104700,
+   "labels": {
+    "away": "O-D+",
+    "home": "O-D+"
+   },
+   "league": "LIGUE1",
+   "logged": "2026-12-12T22:00:39.531456+00:00",
+   "timed": 1,
+   "title": "Angers v Strasbourg",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-12",
+   "entries": [
+    {
+     "ask": 0.64,
+     "bid": 0.63,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.64,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Le Mans",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.66,
+      "depth": 12.94,
+      "filled": false,
+      "roi": 0.5152
+     },
+     "team": "away",
+     "ticker": "KXLIGUE1GAME-26DEC12HACMAN-MAN",
+     "ts": 1797101100,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401876373",
+   "event": "KXLIGUE1GAME-26DEC12HACMAN",
+   "goals": 2,
+   "ht": 1797107991,
+   "ko": 1797104700,
+   "labels": {
+    "away": "O-D+",
+    "home": "O-D+"
+   },
+   "league": "LIGUE1",
+   "logged": "2026-12-12T22:00:39.531456+00:00",
+   "timed": 2,
+   "title": "Le Havre AC v Le Mans",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-12",
+   "entries": [
+    {
+     "ask": 0.6,
+     "bid": 0.59,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.6,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Nice",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.62,
+      "depth": 86.22,
+      "filled": true,
+      "roi": 0.6129
+     },
+     "team": "home",
+     "ticker": "KXLIGUE1GAME-26DEC12NICRCL-NIC",
+     "ts": 1797101100,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401876371",
+   "event": "KXLIGUE1GAME-26DEC12NICRCL",
+   "goals": 3,
+   "ht": 1797107427,
+   "ko": 1797104700,
+   "labels": {
+    "away": "O+D+",
+    "home": "O+D-"
+   },
+   "league": "LIGUE1",
+   "logged": "2026-12-12T22:00:39.531456+00:00",
+   "timed": 3,
+   "title": "Nice v Lens",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-12",
+   "entries": [
+    {
+     "ask": 0.45,
+     "bid": 0.44,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.445,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Stade Brest 29",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.47,
+      "depth": 16.0,
+      "filled": false,
+      "roi": 1.1277
+     },
+     "team": "home",
+     "ticker": "KXLIGUE1GAME-26DEC12STBEST-STB",
+     "ts": 1797101100,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401876374",
+   "event": "KXLIGUE1GAME-26DEC12STBEST",
+   "goals": 1,
+   "ht": 1797107992,
+   "ko": 1797104700,
+   "labels": {
+    "away": "O-D+",
+    "home": "O+D-"
+   },
+   "league": "LIGUE1",
+   "logged": "2026-12-12T22:00:39.531456+00:00",
+   "timed": 1,
+   "title": "Brest v Troyes",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-12",
+   "entries": [
+    {
+     "ask": 0.39,
+     "bid": 0.38,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.385,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Como",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.41,
+      "depth": 501.16,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": "home",
+     "ticker": "KXSERIEAGAME-26DEC12COMBFC-COM",
+     "ts": 1797101100,
+     "v2": true,
+     "won": false
+    }
+   ],
+   "espn_id": "401874821",
+   "event": "KXSERIEAGAME-26DEC12COMBFC",
+   "goals": 3,
+   "ht": 1797107993,
+   "ko": 1797104700,
+   "labels": {
+    "away": "O+D-",
+    "home": "O+D-"
+   },
+   "league": "SERIEA",
+   "logged": "2026-12-12T22:00:39.531456+00:00",
+   "timed": 3,
+   "title": "Como v Bologna",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-12",
+   "entries": [
+    {
+     "ask": 0.61,
+     "bid": 0.6,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.61,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Zwolle",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.63,
+      "depth": 0,
+      "filled": false,
+      "roi": 0.5873
+     },
+     "team": "home",
+     "ticker": "KXEREDIVISIEGAME-26DEC12ZWOEXC-ZWO",
+     "ts": 1797102000,
+     "v2": true,
+     "won": true
+    },
+    {
+     "ask": 0.82,
+     "bid": 0.81,
+     "kind": "TOTAL",
+     "maker": {
+      "cost": 0.82,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "m75",
+     "name": "Over 3.5 goals scored",
+     "score": "0-2",
+     "side": "no",
+     "strike": 3.5,
+     "taker": {
+      "cost": 0.84,
+      "depth": 0,
+      "filled": false,
+      "roi": 0.1905
+     },
+     "team": null,
+     "ticker": "KXEREDIVISIETOTAL-26DEC12ZWOEXC-4",
+     "ts": 1797111277,
+     "v2": true,
+     "won": true
+    }
+   ],
+   "espn_id": "401875515",
+   "event": "KXEREDIVISIEGAME-26DEC12ZWOEXC",
+   "goals": 2,
+   "ht": 1797108577,
+   "ko": 1797105600,
+   "labels": {
+    "away": "O-D+",
+    "home": "O-D-"
+   },
+   "league": "EREDIVISIE",
+   "logged": "2026-12-12T22:00:39.531456+00:00",
+   "timed": 2,
+   "title": "PEC Zwolle v Excelsior",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-12",
+   "entries": [],
+   "espn_id": "401882775",
+   "event": "KXLALIGAGAME-26DEC12RBBSAN",
+   "goals": 2,
+   "ht": 1797108575,
+   "ko": 1797105600,
+   "labels": {
+    "away": null,
+    "home": null
+   },
+   "league": "LALIGA",
+   "logged": "2026-12-12T22:00:39.531456+00:00",
+   "timed": 2,
+   "title": "Real Betis v Racing Santander",
    "version": "soccerp4-v1"
   }
  ],
