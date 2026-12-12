@@ -212,6 +212,34 @@ check("the real reason stays after later window vetoes", _got["qa"], "price abov
 check("a lead refused only for the window still says so", _got["qb"], "outside the entry window")
 check("the last real reason still wins over an earlier one", (_got["qc"], _got["qd"]), ("outside the price band", "outside the price band"))
 
+print("\na pulled pair's orders keep their stake multiple (2026-12-06)")
+_GONE = "sr_a7|soccer_u35"                                   # pulled 2026-11-25: no Production feed names it
+_src = tempfile.mkdtemp(prefix="live-record-test-")
+_mks = ["KXUCLTOTAL-26NOV03AAABBB-4", "KXUCLTOTAL-26NOV04CCCDDD-4", "KXUCLTOTAL-26NOV05EEEFFF-4", "KXUCLTOTAL-26NOV06GGGHHH-4"]
+_orders = {"p1": order(_mks[0], "Yes", 0.50, 2, quote="sr_a7:one", ko="2026-11-03T20:00:00+00:00"),       # stake 1.00, won
+           "p2": order(_mks[1], "Yes", 0.50, 2, quote="sr_a7:two", ko="2026-11-04T20:00:00+00:00"),       # stake 1.00, won
+           "p3": order(_mks[2], "Yes", 0.50, 20, quote="sr_a7:three", ko="2026-11-05T20:00:00+00:00"),    # stake 10.00 (raised), lost
+           "p4": order(_mks[3], "Yes", 0.50, 0, quote="sr_a7:four", ko="2026-11-06T20:00:00+00:00", state="ORDER_STATE_EXPIRED")}
+with open(os.path.join(_src, "orders_placed.json"), "w") as f:
+    json.dump(_orders, f)
+_settled = {_mks[0]: "yes", _mks[1]: "yes", _mks[2]: "no"}
+_blob = X.build(src_dir=_src, fetch=_settled.get, cache_path="", fills={})
+_rows = _blob["pulled"].get(_GONE) or []
+check("the pair is in the pulled section, not the running pairs", (_GONE in _blob["pairs"], len(_rows)), (False, 4))
+check("each order carries its stake over the pair's typical stake; an unfilled order carries none",
+      [(r["st"], r.get("w")) for r in _rows], [("won", 1.0), ("won", 1.0), ("lost", 10.0), ("unfilled", None)])
+check("the pulled section still passes its whitelist", X.check_pulled(_blob), None)
+_tw = [r for r in _rows if r.get("w") and r.get("r") is not None]
+check("so the raised, lost bet weighs ten times a trial bet: the record reads a loss, not a gain",
+      (round(sum(r["w"] * r["r"] for r in _tw) / sum(r["w"] for r in _tw), 3), round(sum(r["r"] for r in _tw) / len(_tw), 3)), (-0.667, 0.333))
+_bad = dict(pulled={_GONE: [dict(id="a", ko="k", st="won", w=5000, r=0.1, side="yes")]})
+try:
+    X.check_pulled(_bad)
+    _refused = False
+except X.Refused:
+    _refused = True
+check("a pulled order with a stake multiple out of range is refused", _refused, True)
+
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)
 

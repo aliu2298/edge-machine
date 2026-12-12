@@ -388,11 +388,21 @@ def build(src_dir=SRC_DIR, fetch=None, cache_path=None, fills=None):
     # under 3.5 orders next to the Internationals pair, which has none).
     gone = {k: o for k, o in orders.items() if (o.get("lead") or {}).get("pair") and o["lead"]["pair"] not in entered and "|" in o["lead"]["pair"]}
     gone_res = results_for({o.get("market") for o in gone.values() if str(o.get("market") or "").startswith("KX")}, fetch, cache_path)
-    pulled = {}
+    # 2026-12-06: a pulled pair's orders keep their stake multiple, worked out the same way as a running pair's (the order's stake over the pair's
+    # own typical stake). Before, the multiple was dropped here, so a pair whose stake was raised and then pulled read as if every bet were the
+    # same size (the crypto favourite band first read +5.4% on its Retired line instead of -2.4%). A ratio only: no stake, no amount.
+    got_gone = {}
     for key, o in gone.items():
-        row, _stake = order_row(key, o, res, gone_res, fills)
-        pulled.setdefault(o["lead"]["pair"], []).append(row)
-    pulled = {p: sorted(rows, key=lambda r: (r["ko"], str(r["id"]))) for p, rows in sorted(pulled.items())}
+        got_gone.setdefault(o["lead"]["pair"], []).append(order_row(key, o, res, gone_res, fills))
+    pulled = {}
+    for pair, got in sorted(got_gone.items()):
+        paid = sorted(st for _r, st in got if st)
+        typical = paid[len(paid) // 2] if paid else None
+        rows = []
+        for row, stake in got:
+            row["w"] = round(stake / typical, 2) if stake and typical else None
+            rows.append(row)
+        pulled[pair] = sorted(rows, key=lambda r: (r["ko"], str(r["id"])))
     return dict(generated=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), pairs=out, pulled=pulled,
                 lanes=lane_rows(src_dir, fetch, cache_path),
                 lane_note=("own-state lanes: each entry as a trade after fees (the lane's own fill, the sells it logged, the unsold remainder at the market's settled "
@@ -424,6 +434,8 @@ def check_pulled(blob):
         for r in rows:
             if set(r) - FIELDS or r["st"] not in STATES or any(isinstance(v, str) and (BAD.search(v) or KEYLIKE.search(v)) for v in r.values()):
                 raise Refused(f"{pair}: a pulled-pair order carries a field, state or value outside the whitelist")
+            if r.get("w") is not None and not 0 < r["w"] < 1000:
+                raise Refused(f"{pair}: stake multiple {r['w']} is out of range")
 
 
 def check_lanes(blob):
