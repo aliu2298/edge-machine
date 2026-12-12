@@ -9,7 +9,7 @@ Pair `qlines_1H_under_blind|nba_1h`, name **"NBA 1H under · every game · from 
 - **Exit:** held to settlement. No resting sell.
 - **Stake:** the $1 trial, the default small stake. No larger size without a new decision after the review below.
 
-**Start.** The feed is listed from the first slate on or after 2026-12-13 12:00 UTC (`GO_LIVE`). The follower switch is Olu's own click, set through the Bot fix session. The live record starts fresh at the first live bet; paper entries before it are history on the NBA page, never Production record.
+**Start.** The feed is listed from the first slate on or after 2026-12-13 12:00 UTC (`GO_LIVE`). The follower switch is Olu's own click, set through the server-side session. The live record starts fresh at the first live bet; paper entries before it are history on the NBA page, never Production record.
 
 **Gate (promotion_gate.py, honest-v1, buy and hold).** Honest return +14.8% on 106 bets over 17 nights; halves +18.3% and +10.1%; +12.1% without its best night; t 2.32. All five evidence checks true. 2 of the 108 paper entries are refused by trade prints. No waiver. Recorded in `data/promotion_gate.json`.
 

@@ -1,7 +1,7 @@
 """Publish the NBA 1st-half under-119.5 lane (nba_qlines, rule qlines_1H_under_blind) as a Production pair, from its own ledger.
 
 Olu, 2026-12-12 (Coordinator relay): "send it for a production build at $1", after the honest-fill result (the honest-fill gate record). Pre-registration: docs/prereg_nba_1h_under_production_2026-12-12.md. The site side only: the follower must be told to
-accept the pair and its switch is Olu's own click, both through the Bot fix session; until then the feed is a list the follower does not act on.
+accept the pair and its switch is Olu's own click, both through the server-side session; until then the feed is a list the follower does not act on.
 
 The lane: every game, buy the NO that the 1st half goes UNDER 119.5 points on Kalshi (or the nearest harder rung 1 to 3 points away when 119.5 is not
 listed), from the ask read about 30 minutes before the tip, a spread of 5 cents or less, held to settlement. No team filter: the every-game
