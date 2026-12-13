@@ -1400,6 +1400,10 @@
    "mirror": "entered",
    "pool": "entered"
   },
+  "[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXLALIGACORNERS-26DEC13ATMVCF-12\", \"a\"]]": {
+   "at": "2026-12-13T09:04:29.863211+00:00",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXUCLCORNERS-26DEC08BMUSLA-11\", \"a\"]]": {
    "at": "2026-12-08T16:04:13.460852+00:00",
    "pool": "entered"
@@ -1493,6 +1497,10 @@
   "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC12MCFBAR-12\", \"a\"]]": {
    "at": "2026-12-12T13:33:55.366971+00:00",
    "mirror": "duplicate",
+   "pool": "duplicate"
+  },
+  "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC13ATMVCF-12\", \"a\"]]": {
+   "at": "2026-12-13T09:04:29.863211+00:00",
    "pool": "duplicate"
   },
   "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXUCLCORNERS-26DEC08AEKGAL-10\", \"a\"]]": {
@@ -11766,7 +11774,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-13T08:48:43.060054+00:00",
+ "last_run": "2026-12-13T09:04:29.863211+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -35202,6 +35210,31 @@
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
    "status": "won"
+  },
+  {
+   "contract": "KXLALIGACORNERS-26DEC13ATMVCF-12",
+   "entered_at": "2026-12-13T09:04:29.863211+00:00",
+   "entities": [
+    "Atl\u00e9tico Madrid",
+    "Valencia"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXLALIGACORNERS-26DEC13ATMVCF-12\", \"a\"]]",
+   "lane": "corners_fav_fade",
+   "logged": "2026-12-13T09:04:14+00:00",
+   "matched": [
+    "Atl\u00e9tico Madrid",
+    "Valencia"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXLALIGACORNERS-26DEC13ATMVCF-12\", \"a\"]]",
+   "price": 0.31,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
   }
  ],
  "registered": "2026-11-05",
