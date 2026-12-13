@@ -1,5 +1,5 @@
 {
- "board_built_at": "2026-12-13T18:16:38+00:00",
+ "board_built_at": "2026-12-13T18:31:31+00:00",
  "collector_error": null,
  "collector_healthy": {
   "sr_a2": true,
@@ -82,41 +82,41 @@
    "sport": "soccer_o25",
    "status": "hit"
   },
-  "2026-12-13|Werder Bremen|Bayer Leverkusen|Over 3.5 goals \u00b7 Bundesliga O+D\u2212 v O+D\u2212 \u00b7 over 3.5": {
-   "away": "Bayer Leverkusen",
+  "2026-12-13|Napoli|AC Milan|Over 2.5 goals \u00b7 Serie A O\u2212D\u2212 v O+D\u2212 \u00b7 over 2.5": {
+   "away": "AC Milan",
    "bet": {
     "kind": "total_gte",
-    "n": 4
+    "n": 3
    },
    "date": "2026-12-13",
    "edge_at_log": null,
    "first_seen": "2026-12-13",
-   "headline": "Over 3.5 goals",
-   "home": "Werder Bremen",
-   "id": "2026-12-13|Werder Bremen|Bayer Leverkusen|Over 3.5 goals \u00b7 Bundesliga O+D\u2212 v O+D\u2212 \u00b7 over 3.5",
-   "kickoff": "2026-12-13T18:30Z",
+   "headline": "Over 2.5 goals",
+   "home": "Napoli",
+   "id": "2026-12-13|Napoli|AC Milan|Over 2.5 goals \u00b7 Serie A O\u2212D\u2212 v O+D\u2212 \u00b7 over 2.5",
+   "kickoff": "2026-12-13T19:45Z",
    "lane": "production",
    "last_seen": "2026-12-13",
-   "last_seen_at": "2026-12-13T18:16:38+00:00",
-   "league": "Bundesliga",
-   "match": "Werder Bremen v Bayer Leverkusen",
-   "pair": "sr_a2|soccer_u35",
-   "price_at_log": 0.51,
-   "published_at": "2026-12-13T17:01:31+00:00",
+   "last_seen_at": "2026-12-13T18:31:31+00:00",
+   "league": "Serie A",
+   "match": "Napoli v AC Milan",
+   "pair": "sr_c4|soccer_o25",
+   "price_at_log": 0.55,
+   "published_at": "2026-12-13T18:31:31+00:00",
    "published_late": false,
-   "published_min_before_kickoff": 88,
+   "published_min_before_kickoff": 73,
    "route": {
-    "claim": "Over 3.5 goals",
-    "event": "KXBUNDESLIGATOTAL-26DEC13SVWLEV",
-    "market": "KXBUNDESLIGATOTAL-26DEC13SVWLEV-4",
-    "outcome": "Over 3.5 goals scored",
+    "claim": "Over 2.5 goals",
+    "event": "KXSERIEATOTAL-26DEC13NAPACM",
+    "market": "KXSERIEATOTAL-26DEC13NAPACM-3",
+    "outcome": "Over 2.5 goals scored",
     "outcome_side": "yes",
-    "price_at_log": 0.51,
+    "price_at_log": 0.55,
     "venue": "kalshi"
    },
-   "sandbox_quote": "sr_a2:KXBUNDESLIGATOTAL-26DEC13SVWLEV-4",
-   "source": "sr_a2",
-   "sport": "soccer_u35",
+   "sandbox_quote": "sr_c4:KXSERIEATOTAL-26DEC13NAPACM-3",
+   "source": "sr_c4",
+   "sport": "soccer_o25",
    "status": "pending"
   }
  },
@@ -128,9 +128,9 @@
    "ready_at": "2026-11-06T15:00:00+00:00",
    "route": "moved by hand on 2026-11-06",
    "routing": {
-    "leads": 1,
+    "leads": 0,
     "problem": null,
-    "routed": 1,
+    "routed": 0,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -142,7 +142,7 @@
    "sandbox_roi_fee": -0.1762,
    "timing": {
     "late": [],
-    "timed": 1,
+    "timed": 0,
     "under_target": 0
    }
   },
@@ -228,9 +228,9 @@
    "ready_at": "2026-10-29T00:59:00+00:00",
    "route": "moved by hand on 2026-10-28",
    "routing": {
-    "leads": 0,
+    "leads": 1,
     "problem": null,
-    "routed": 0,
+    "routed": 1,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -242,7 +242,7 @@
    "sandbox_roi_fee": 0.4774,
    "timing": {
     "late": [],
-    "timed": 0,
+    "timed": 1,
     "under_target": 0
    }
   }
@@ -251,5 +251,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-13T18:16:38+00:00"
+ "updated_at": "2026-12-13T18:31:31+00:00"
 }
