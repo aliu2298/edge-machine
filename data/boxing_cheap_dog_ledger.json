@@ -3848,15 +3848,17 @@
    ],
    "logged": "2026-12-13T02:00:54.219027+00:00",
    "minutes_to_start": 59.0,
-   "payout": null,
+   "payout": 0.0,
    "pnl": 0.169,
    "price": 0.12,
    "roi": 1.3266,
    "roi_2x": 0.8589,
+   "roi_held": -1.0,
+   "settled": "2026-12-13T05:00:52.632808+00:00",
    "side": "yes",
    "spread": 0.05,
    "spread_cost": null,
-   "status": "filled",
+   "status": "settled",
    "traded_to_entry": 0.0,
    "word": "Sanderson Diaz"
   },
@@ -3880,23 +3882,30 @@
    "legs": [
     {
      "multiple": 2.0,
+     "settled_px": 0.0,
      "share": 0.5,
      "target": 0.3
     },
     {
      "multiple": 3.0,
+     "settled_px": 0.0,
      "share": 0.5,
      "target": 0.45
     }
    ],
    "logged": "2026-12-13T03:00:52.257106+00:00",
    "minutes_to_start": 59.0,
-   "payout": null,
+   "payout": 0.0,
+   "pnl": -0.1589,
    "price": 0.15,
+   "roi": -1.0,
+   "roi_2x": -1.0,
+   "roi_held": -1.0,
+   "settled": "2026-12-13T05:00:52.632808+00:00",
    "side": "yes",
    "spread": 0.05,
    "spread_cost": 0.01,
-   "status": "open",
+   "status": "settled",
    "traded_to_entry": 190.3,
    "word": "Brock Jarvis"
   },
@@ -4134,6 +4143,7 @@
   "KXBOXING-26DEC12SOUSAGONZAL": "2026-12-13T02:00:54.219027+00:00",
   "KXBOXING-26DEC12TUKOVBASTID": "2026-12-13T03:00:52.257106+00:00",
   "KXBOXING-26DEC12VALLESAYA": "2026-12-13T03:00:52.257106+00:00",
+  "KXBOXING-26DEC13LARATSZYU": "2026-12-13T05:00:52.632808+00:00",
   "KXBOXING-26NOV06AOKUSOKHAHRA": "2026-11-06T08:00:17.982079+00:00",
   "KXBOXING-26NOV06FADELKUMAR": "2026-11-06T06:00:20.435378+00:00",
   "KXBOXING-26NOV06GALLENASOFAS": "2026-11-06T09:31:52.370870+00:00",
@@ -4256,16 +4266,16 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-13T04:00:48.404651+00:00",
+ "last_success": "2026-12-13T05:00:52.632808+00:00",
  "observations": {
-  "at": "2026-12-13T04:00:48.404651+00:00",
+  "at": "2026-12-13T05:00:52.632808+00:00",
   "entered": 0,
-  "events": 18,
-  "filled": 1,
+  "events": 9,
+  "filled": 0,
   "no_start": 0,
-  "skipped": 14,
+  "skipped": 2,
   "unverified": 2,
-  "waiting": 9
+  "waiting": 8
  },
  "skips": {
   "KXBOXING-26DEC04ALIATKINS-ALI": {
@@ -5521,6 +5531,18 @@
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
    "start": "2026-12-13T03:30:00+00:00",
    "word": "Dominic Valle"
+  },
+  "KXBOXING-26DEC13LARATSZYU-LARA": {
+   "event": "KXBOXING-26DEC13LARATSZYU",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-13T05:00:00+00:00",
+   "word": "Erislandy Lara"
+  },
+  "KXBOXING-26DEC13LARATSZYU-TSZYU": {
+   "event": "KXBOXING-26DEC13LARATSZYU",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-13T05:00:00+00:00",
+   "word": "Tim Tszyu"
   },
   "KXBOXING-26NOV06AOKUSOKHAHRA-AOKUSO": {
    "event": "KXBOXING-26NOV06AOKUSOKHAHRA",
