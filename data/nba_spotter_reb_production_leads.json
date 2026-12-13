@@ -1,50 +1,11 @@
 {
- "board_built_at": "2026-12-13T22:30:58+00:00",
+ "board_built_at": "2026-12-13T23:00:55+00:00",
  "collector_error": null,
  "collector_healthy": true,
  "corners_selections": {},
  "first_publish_min": 45,
  "late_publication_skipped": 0,
- "leads": {
-  "2026-12-13|KXNBAREB-26DEC13HOUCHI-HOUTEASON17-6|Tari Eason under 6 rebounds \u00b7 NBA Spotter \u00b7 fade \u00b7 rebounds \u00b7 Dec 13 rules": {
-   "away": null,
-   "bet": {
-    "kind": "nba_reb_no",
-    "n": 6.0,
-    "player": "Tari Eason"
-   },
-   "date": "2026-12-13",
-   "edge_at_log": null,
-   "first_seen": "2026-12-13",
-   "headline": "Tari Eason under 6 rebounds",
-   "home": null,
-   "id": "2026-12-13|KXNBAREB-26DEC13HOUCHI-HOUTEASON17-6|Tari Eason under 6 rebounds \u00b7 NBA Spotter \u00b7 fade \u00b7 rebounds \u00b7 Dec 13 rules",
-   "kickoff": "2026-12-13T23:00Z",
-   "lane": "production",
-   "last_seen": "2026-12-13",
-   "last_seen_at": "2026-12-13T22:30:58+00:00",
-   "league": "NBA",
-   "match": "HOU @ CHI",
-   "pair": "spotter_fade_reb|nba_reb",
-   "price_at_log": 0.55,
-   "published_at": "2026-12-13T22:01:01+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 58,
-   "route": {
-    "claim": "Tari Eason under 6 rebounds",
-    "event": "401910101",
-    "market": "KXNBAREB-26DEC13HOUCHI-HOUTEASON17-6",
-    "outcome": "Tari Eason: 6+ rebounds",
-    "outcome_side": "no",
-    "price_at_log": 0.55,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "spotter_fade_reb:KXNBAREB-26DEC13HOUCHI-HOUTEASON17-6",
-   "source": "spotter_fade_reb",
-   "sport": "nba_reb",
-   "status": "pending"
-  }
- },
+ "leads": {},
  "pairs": {
   "spotter_fade_reb|nba_reb": {
    "by_hand": "2026-12-13",
@@ -53,9 +14,9 @@
    "ready_at": "2026-12-13T12:00:00+00:00",
    "route": "moved by hand on 2026-12-13",
    "routing": {
-    "leads": 1,
+    "leads": 0,
     "problem": null,
-    "routed": 1,
+    "routed": 0,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -67,8 +28,8 @@
    "sandbox_roi_fee": null,
    "timing": {
     "late": [],
-    "timed": 1,
-    "under_target": 1
+    "timed": 0,
+    "under_target": 0
    }
   }
  },
@@ -76,5 +37,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-13T22:30:58+00:00"
+ "updated_at": "2026-12-13T23:00:55+00:00"
 }
