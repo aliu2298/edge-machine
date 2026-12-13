@@ -3644,9 +3644,11 @@
    "ask_check": {
     "book": 0.01,
     "first_quotes": false,
+    "how": "print",
     "last_trade": 0.06,
+    "printed": 5936.06,
     "source": "live",
-    "status": "checking"
+    "status": "verified"
    },
    "bid": 0.02,
    "book": {
@@ -3671,11 +3673,17 @@
    "last_trade_at": null,
    "legs": [
     {
+     "fill_px": 0.12,
+     "fill_volume": 246.16,
+     "filled_at": "2026-12-13T00:44:00+00:00",
      "multiple": 2.0,
      "share": 0.5,
      "target": 0.12
     },
     {
+     "fill_px": 0.18,
+     "fill_volume": 731.89,
+     "filled_at": "2026-12-13T00:46:00+00:00",
      "multiple": 3.0,
      "share": 0.5,
      "target": 0.18
@@ -3684,11 +3692,14 @@
    "logged": "2026-12-13T00:00:56.805931+00:00",
    "minutes_to_start": 59.0,
    "payout": null,
+   "pnl": 0.0838,
    "price": 0.06,
+   "roi": 1.311,
+   "roi_2x": 0.8476,
    "side": "yes",
    "spread": 0.04,
    "spread_cost": null,
-   "status": "open",
+   "status": "filled",
    "traded_to_entry": 0.0,
    "word": "Winston Mark Hill"
   },
@@ -3967,14 +3978,14 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-13T00:00:56.805931+00:00",
+ "last_success": "2026-12-13T01:00:55.991749+00:00",
  "observations": {
-  "at": "2026-12-13T00:00:56.805931+00:00",
-  "entered": 4,
-  "events": 9,
-  "filled": 0,
+  "at": "2026-12-13T01:00:55.991749+00:00",
+  "entered": 0,
+  "events": 6,
+  "filled": 2,
   "no_start": 0,
-  "skipped": 8,
+  "skipped": 0,
   "unverified": 2,
   "waiting": 24
  },
@@ -6346,11 +6357,11 @@
   "KXBOXING-26DEC11WILDERBAKOLE": "2026-12-11T23:40:00+00:00",
   "KXBOXING-26DEC12ATANGPENHA": "2026-12-12T18:00:00+00:00",
   "KXBOXING-26DEC12BIVOLSMITH": "2026-12-12T17:30:00+00:00",
-  "KXBOXING-26DEC12CHARLOJARVIS": "2026-12-13T03:30:00+00:00",
+  "KXBOXING-26DEC12CHARLOJARVIS": "2026-12-13T03:00:00+00:00",
   "KXBOXING-26DEC12DAVISBOSTON": "2026-12-13T03:30:00+00:00",
   "KXBOXING-26DEC12GARCIASAYA": "2026-12-13T02:00:00+00:00",
   "KXBOXING-26DEC12HAMDANALLAN": "2026-12-13T00:20:00+00:00",
-  "KXBOXING-26DEC12LARATSZYU": "2026-12-13T03:30:00+00:00",
+  "KXBOXING-26DEC12LARATSZYU": "2026-12-13T04:00:00+00:00",
   "KXBOXING-26DEC12LOPEZGARCIA": "2026-12-13T03:30:00+00:00",
   "KXBOXING-26DEC12MAZOUDMORRIS": "2026-12-13T00:00:00+00:00",
   "KXBOXING-26DEC12MCKEANKURUN": "2026-12-13T00:40:00+00:00",
