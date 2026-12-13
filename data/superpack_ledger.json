@@ -2318,6 +2318,10 @@
    "at": "2026-12-11T18:56:51.401874+00:00",
    "pool": "entered"
   },
+  "[\"sandbox\", \"ere_o15\", [\"ere_o15:KXEREDIVISIETOTAL-26DEC13WILADO-2\", \"a\"]]": {
+   "at": "2026-12-13T13:03:39.864966+00:00",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"ere_o15\", [\"ere_o15:KXEREDIVISIETOTAL-26NOV06WILZWO-2\", \"a\"]]": {
    "at": "2026-11-06T08:57:55.916333+00:00",
    "pool": "entered"
@@ -3209,6 +3213,11 @@
    "at": "2026-12-06T15:13:45.491326+00:00",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"B5F\", [\"B5F:KXEPLTOTAL-26DEC13ARSBOU\", \"no\"]]": {
+   "at": "2026-12-13T13:03:39.864966+00:00",
+   "entries": "entered",
+   "pool": "entered"
+  },
   "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC05AVLCRY\", \"no\"]]": {
    "at": "2026-12-05T13:48:35.671981+00:00",
    "pool": "entered"
@@ -3264,6 +3273,19 @@
   },
   "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC12MCICFC\", \"no\"]]": {
    "at": "2026-12-12T16:10:42.815444+00:00",
+   "pool": "entered"
+  },
+  "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC13ARSBOU\", \"no\"]]": {
+   "at": "2026-12-13T13:03:39.864966+00:00",
+   "entries": "duplicate",
+   "pool": "duplicate"
+  },
+  "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC13BRIEVE\", \"no\"]]": {
+   "at": "2026-12-13T13:03:39.864966+00:00",
+   "pool": "entered"
+  },
+  "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC13SUNNFO\", \"no\"]]": {
+   "at": "2026-12-13T13:03:39.864966+00:00",
    "pool": "entered"
   },
   "[\"soccer_rules_ledger.json\", \"B6\", [\"B6:KXLIGUE1TOTAL-26DEC04TFCPSG\", \"yes\"]]": {
@@ -3789,6 +3811,10 @@
   },
   "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC12LECSAS\", \"yes\"]]": {
    "at": "2026-12-12T15:35:19.615853+00:00",
+   "pool": "entered"
+  },
+  "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC13INTTOR\", \"yes\"]]": {
+   "at": "2026-12-13T13:03:39.864966+00:00",
    "pool": "entered"
   },
   "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC13LAZROM\", \"yes\"]]": {
@@ -11889,11 +11915,100 @@
    "sport": "Soccer",
    "src": "sandbox",
    "status": "open"
+  },
+  {
+   "contract": "KXEPLTOTAL-26DEC13ARSBOU-3",
+   "entered_at": "2026-12-13T13:03:39.864966+00:00",
+   "entities": [
+    "Arsenal",
+    "AFC Bournemouth"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"B5F\", [\"B5F:KXEPLTOTAL-26DEC13ARSBOU\", \"no\"]]",
+   "lane": "B5F",
+   "logged": "2026-12-13T12:31:41.877494+00:00",
+   "matched": [
+    "AFC Bournemouth",
+    "Arsenal"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"B5F\", [\"B5F:KXEPLTOTAL-26DEC13ARSBOU\", \"no\"]]",
+   "price": 0.46,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": {
+    "as_of": "2026-12-13T12:31:41.877494+00:00",
+    "names": [
+     {
+      "bets": 8,
+      "name": "Hull City",
+      "profit": 9.2772,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 65,
+      "name": "AAA gas",
+      "profit": 8.6082,
+      "sport": "Commodities"
+     },
+     {
+      "bets": 7,
+      "name": "Real Betis",
+      "profit": 7.2738,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Liverpool",
+      "profit": 6.44,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Tottenham Hotspur",
+      "profit": 5.049,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Arsenal",
+      "profit": 4.984,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 5,
+      "name": "AFC Bournemouth",
+      "profit": 4.7279,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Real Madrid",
+      "profit": 4.4495,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 16,
+      "name": "Ethereum",
+      "profit": 4.1678,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 7,
+      "name": "Brentford",
+      "profit": 4.0979,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
   }
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-13T12:33:41.653608+00:00",
+ "last_run": "2026-12-13T13:03:39.864966+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -35498,6 +35613,131 @@
    "price": 0.36,
    "profit": null,
    "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLTOTAL-26DEC13ARSBOU-3",
+   "entered_at": "2026-12-13T13:03:39.864966+00:00",
+   "entities": [
+    "Arsenal",
+    "AFC Bournemouth"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"B5F\", [\"B5F:KXEPLTOTAL-26DEC13ARSBOU\", \"no\"]]",
+   "lane": "B5F",
+   "logged": "2026-12-13T12:31:41.877494+00:00",
+   "matched": [
+    "AFC Bournemouth",
+    "Arsenal"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"B5F\", [\"B5F:KXEPLTOTAL-26DEC13ARSBOU\", \"no\"]]",
+   "price": 0.46,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLTOTAL-26DEC13BRIEVE-3",
+   "entered_at": "2026-12-13T13:03:39.864966+00:00",
+   "entities": [
+    "Brighton & Hove Albion",
+    "Everton"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC13BRIEVE\", \"no\"]]",
+   "lane": "B5X",
+   "logged": "2026-12-13T12:31:41.877494+00:00",
+   "matched": [
+    "Brighton & Hove Albion",
+    "Everton"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC13BRIEVE\", \"no\"]]",
+   "price": 0.47,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLTOTAL-26DEC13SUNNFO-3",
+   "entered_at": "2026-12-13T13:03:39.864966+00:00",
+   "entities": [
+    "Sunderland",
+    "Nottingham Forest"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC13SUNNFO\", \"no\"]]",
+   "lane": "B5X",
+   "logged": "2026-12-13T12:31:41.877494+00:00",
+   "matched": [
+    "Nottingham Forest",
+    "Sunderland"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC13SUNNFO\", \"no\"]]",
+   "price": 0.62,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXSERIEATOTAL-26DEC13INTTOR-3",
+   "entered_at": "2026-12-13T13:03:39.864966+00:00",
+   "entities": [
+    "Internazionale",
+    "Torino"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC13INTTOR\", \"yes\"]]",
+   "lane": "X-SerieA-2.5-yes",
+   "logged": "2026-12-13T12:31:41.877494+00:00",
+   "matched": [
+    "Internazionale",
+    "Torino"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC13INTTOR\", \"yes\"]]",
+   "price": 0.67,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXEREDIVISIETOTAL-26DEC13WILADO-2",
+   "entered_at": "2026-12-13T13:03:39.864966+00:00",
+   "entities": [
+    "Willem II",
+    "ADO Den Haag"
+   ],
+   "id": "superpack:[\"sandbox\", \"ere_o15\", [\"ere_o15:KXEREDIVISIETOTAL-26DEC13WILADO-2\", \"a\"]]",
+   "lane": "ere_o15",
+   "logged": "2026-12-13T13:03:21+00:00",
+   "matched": [
+    "ADO Den Haag",
+    "Willem II"
+   ],
+   "pid": "[\"sandbox\", \"ere_o15\", [\"ere_o15:KXEREDIVISIETOTAL-26DEC13WILADO-2\", \"a\"]]",
+   "price": 0.81,
+   "profit": null,
+   "scope": "soccer_o15",
    "settled": null,
    "side": "a",
    "snapshot": null,
