@@ -1,12 +1,12 @@
 {
- "board_built_at": "2026-12-13T19:30:46+00:00",
+ "board_built_at": "2026-12-13T20:00:46+00:00",
  "collector_error": null,
  "collector_healthy": true,
  "corners_selections": {},
  "first_publish_min": 45,
  "late_publication_skipped": 0,
  "leads": {
-  "2026-12-13|KXNBA1HTOTAL-26DEC13BOSBKN-119|1st half under 118.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules": {
+  "2026-12-13|KXNBA1HTOTAL-26DEC13TOROKC-119|1st half under 118.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules": {
    "away": null,
    "bet": {
     "kind": "nba_1h_under",
@@ -17,28 +17,28 @@
    "first_seen": "2026-12-13",
    "headline": "1st half under 118.5 points",
    "home": null,
-   "id": "2026-12-13|KXNBA1HTOTAL-26DEC13BOSBKN-119|1st half under 118.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules",
-   "kickoff": "2026-12-13T20:00Z",
+   "id": "2026-12-13|KXNBA1HTOTAL-26DEC13TOROKC-119|1st half under 118.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules",
+   "kickoff": "2026-12-13T20:30Z",
    "lane": "production",
    "last_seen": "2026-12-13",
-   "last_seen_at": "2026-12-13T19:30:46+00:00",
+   "last_seen_at": "2026-12-13T20:00:46+00:00",
    "league": "NBA",
-   "match": "BOS @ BKN",
+   "match": "TOR @ OKC",
    "pair": "qlines_1H_under_blind|nba_1h",
-   "price_at_log": 0.78,
-   "published_at": "2026-12-13T19:30:46+00:00",
+   "price_at_log": 0.79,
+   "published_at": "2026-12-13T20:00:46+00:00",
    "published_late": false,
    "published_min_before_kickoff": 29,
    "route": {
     "claim": "1st half under 118.5 points",
-    "event": "401910098",
-    "market": "KXNBA1HTOTAL-26DEC13BOSBKN-119",
+    "event": "401910099",
+    "market": "KXNBA1HTOTAL-26DEC13TOROKC-119",
     "outcome": "1st half over 118.5 points",
     "outcome_side": "no",
-    "price_at_log": 0.78,
+    "price_at_log": 0.79,
     "venue": "kalshi"
    },
-   "sandbox_quote": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC13BOSBKN-119",
+   "sandbox_quote": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC13TOROKC-119",
    "source": "qlines_1H_under_blind",
    "sport": "nba_1h",
    "status": "pending"
@@ -75,5 +75,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-13T19:30:46+00:00"
+ "updated_at": "2026-12-13T20:00:46+00:00"
 }
