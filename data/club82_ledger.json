@@ -227,9 +227,9 @@
    },
    {
     "median": 0.5,
-    "n": 13,
+    "n": 14,
     "name": "Stade Rennais",
-    "rate": 0.6923,
+    "rate": 0.7143,
     "safe": 0.5
    },
    {
@@ -258,6 +258,13 @@
     "n": 12,
     "name": "Werder Bremen",
     "rate": 0.6667,
+    "safe": 0.5
+   },
+   {
+    "median": 0.0,
+    "n": 14,
+    "name": "AS Monaco",
+    "rate": 0.5,
     "safe": 0.5
    },
    {
@@ -356,13 +363,6 @@
     "n": 14,
     "name": "AJ Auxerre",
     "rate": 0.2143,
-    "safe": 0.5
-   },
-   {
-    "median": -0.5,
-    "n": 13,
-    "name": "AS Monaco",
-    "rate": 0.4615,
     "safe": 0.5
    },
    {
@@ -789,13 +789,6 @@
    },
    {
     "median": 1.5,
-    "n": 13,
-    "name": "AS Monaco",
-    "rate": 0.7692,
-    "safe": 4.5
-   },
-   {
-    "median": 1.5,
     "n": 16,
     "name": "Athletic Club",
     "rate": 0.6875,
@@ -989,6 +982,13 @@
     "name": "AJ Auxerre",
     "rate": 0.5714,
     "safe": 5.5
+   },
+   {
+    "median": 1.0,
+    "n": 14,
+    "name": "AS Monaco",
+    "rate": 0.7143,
+    "safe": 4.5
    },
    {
     "median": 1.0,
@@ -1489,13 +1489,6 @@
    },
    {
     "median": -0.5,
-    "n": 13,
-    "name": "Stade Rennais",
-    "rate": 0.3846,
-    "safe": 7.5
-   },
-   {
-    "median": -0.5,
     "n": 22,
     "name": "Villarreal",
     "rate": 0.4545,
@@ -1538,6 +1531,13 @@
    },
    {
     "median": -1.0,
+    "n": 14,
+    "name": "Stade Rennais",
+    "rate": 0.3571,
+    "safe": 7.5
+   },
+   {
+    "median": -1.0,
     "n": 6,
     "name": "Viking FK",
     "rate": 0.1667,
@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-13",
- "last_run": "2026-12-13T17:45:35.891427+00:00",
+ "last_run": "2026-12-13T18:15:33.373647+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -14920,11 +14920,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-08T16:48:20.038061+00:00",
-   "due": 2,
-   "new": 4
-  },
-  {
    "at": "2026-12-08T17:00:44.953132+00:00",
    "due": 2,
    "new": 0
@@ -15171,6 +15166,11 @@
   },
   {
    "at": "2026-12-13T17:45:35.891427+00:00",
+   "due": 1,
+   "new": 0
+  },
+  {
+   "at": "2026-12-13T18:15:33.373647+00:00",
    "due": 1,
    "new": 0
   }
@@ -15655,11 +15655,11 @@
     "since": null
    },
    {
-    "hits": 6,
-    "n": 13,
+    "hits": 7,
+    "n": 14,
     "name": "AS Monaco",
     "qualifies": false,
-    "rate": 0.46153846153846156,
+    "rate": 0.5,
     "since": null
    },
    {
@@ -15727,11 +15727,11 @@
     "since": null
    },
    {
-    "hits": 9,
-    "n": 13,
+    "hits": 10,
+    "n": 14,
     "name": "Stade Rennais",
     "qualifies": false,
-    "rate": 0.6923076923076923,
+    "rate": 0.7142857142857143,
     "since": null
    },
    {
@@ -16546,10 +16546,10 @@
    },
    {
     "hits": 10,
-    "n": 13,
+    "n": 14,
     "name": "AS Monaco",
     "qualifies": false,
-    "rate": 0.7692307692307693,
+    "rate": 0.7142857142857143,
     "since": null
    },
    {
@@ -16618,10 +16618,10 @@
    },
    {
     "hits": 5,
-    "n": 13,
+    "n": 14,
     "name": "Stade Rennais",
     "qualifies": false,
-    "rate": 0.38461538461538464,
+    "rate": 0.35714285714285715,
     "since": null
    },
    {
