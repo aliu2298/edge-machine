@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-13T15:31:34.058059+00:00",
+ "last_run": "2026-12-13T15:46:31.231103+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -10113,14 +10113,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-12T14:46:33.573449+00:00",
-   "candidates": 2,
-   "due": 6,
-   "labelled": 6,
-   "matched": 2,
-   "new": 0
-  },
-  {
    "at": "2026-12-12T15:01:26.075342+00:00",
    "candidates": 1,
    "due": 5,
@@ -10519,6 +10511,14 @@
    "labelled": 5,
    "matched": 3,
    "new": 1
+  },
+  {
+   "at": "2026-12-13T15:46:31.231103+00:00",
+   "candidates": 3,
+   "due": 4,
+   "labelled": 4,
+   "matched": 3,
+   "new": 0
   }
  ],
  "version": "soccer-rules-v1"
