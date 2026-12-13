@@ -3566,6 +3566,9 @@
    "last_trade_at": "2026-12-12T23:45:00+00:00",
    "legs": [
     {
+     "fill_px": 0.28,
+     "fill_volume": 129.4,
+     "filled_at": "2026-12-13T01:36:00+00:00",
      "multiple": 2.0,
      "share": 0.5,
      "target": 0.28
@@ -3619,6 +3622,9 @@
    "last_trade_at": null,
    "legs": [
     {
+     "fill_px": 0.16,
+     "fill_volume": 23.06,
+     "filled_at": "2026-12-13T01:17:00+00:00",
      "multiple": 2.0,
      "share": 0.5,
      "target": 0.16
@@ -3749,6 +3755,82 @@
    "status": "settled",
    "traded_to_entry": 382.96,
    "word": "Callum Smith"
+  },
+  {
+   "ask_check": {
+    "book": null,
+    "first_quotes": false,
+    "last_trade": 0.21,
+    "source": "replayed",
+    "status": "checking"
+   },
+   "bid": 0.11,
+   "entry_at": "2026-12-13T01:04:00+00:00",
+   "event": "KXBOXING-26DEC12SOUSAGONZAL",
+   "fight_start": "2026-12-13T02:00:00+00:00",
+   "id": "KXBOXING-26DEC12SOUSAGONZAL-GONZAL",
+   "last_trade": null,
+   "last_trade_at": null,
+   "legs": [
+    {
+     "multiple": 2.0,
+     "share": 0.5,
+     "target": 0.3
+    },
+    {
+     "multiple": 3.0,
+     "share": 0.5,
+     "target": 0.45
+    }
+   ],
+   "logged": "2026-12-13T02:00:54.219027+00:00",
+   "minutes_to_start": 56.0,
+   "payout": null,
+   "price": 0.15,
+   "side": "yes",
+   "spread": 0.04,
+   "spread_cost": null,
+   "status": "open",
+   "traded_to_entry": 0.0,
+   "word": "Isaias Lucero Gonzalez"
+  },
+  {
+   "ask_check": {
+    "book": null,
+    "first_quotes": false,
+    "last_trade": 0.12,
+    "source": "replayed",
+    "status": "checking"
+   },
+   "bid": 0.07,
+   "entry_at": "2026-12-13T01:01:00+00:00",
+   "event": "KXBOXING-26DEC12RUSTONDIAZ",
+   "fight_start": "2026-12-13T02:00:00+00:00",
+   "id": "KXBOXING-26DEC12RUSTONDIAZ-DIAZ",
+   "last_trade": null,
+   "last_trade_at": null,
+   "legs": [
+    {
+     "multiple": 2.0,
+     "share": 0.5,
+     "target": 0.24
+    },
+    {
+     "multiple": 3.0,
+     "share": 0.5,
+     "target": 0.36
+    }
+   ],
+   "logged": "2026-12-13T02:00:54.219027+00:00",
+   "minutes_to_start": 59.0,
+   "payout": null,
+   "price": 0.12,
+   "side": "yes",
+   "spread": 0.05,
+   "spread_cost": null,
+   "status": "open",
+   "traded_to_entry": 0.0,
+   "word": "Sanderson Diaz"
   }
  ],
  "error": null,
@@ -3850,12 +3932,17 @@
   "KXBOXING-26DEC11WILDERBAKOLE": "2026-12-11T23:00:49.912936+00:00",
   "KXBOXING-26DEC12ATANGPENHA": "2026-12-12T18:00:44.190950+00:00",
   "KXBOXING-26DEC12BIVOLSMITH": "2026-12-13T00:00:56.805931+00:00",
+  "KXBOXING-26DEC12GARCIASAYA": "2026-12-13T02:00:54.219027+00:00",
   "KXBOXING-26DEC12HAMDANALLAN": "2026-12-13T00:00:56.805931+00:00",
   "KXBOXING-26DEC12MAZOUDMORRIS": "2026-12-13T00:00:56.805931+00:00",
   "KXBOXING-26DEC12MCKEANKURUN": "2026-12-13T00:00:56.805931+00:00",
   "KXBOXING-26DEC12MCKEANPARWAN": "2026-12-13T00:00:56.805931+00:00",
+  "KXBOXING-26DEC12MENDEZGARCIA": "2026-12-13T02:00:54.219027+00:00",
   "KXBOXING-26DEC12MOSQUEXU": "2026-12-12T18:00:44.190950+00:00",
   "KXBOXING-26DEC12PETERSHILL": "2026-12-13T00:00:56.805931+00:00",
+  "KXBOXING-26DEC12RUSTONDIAZ": "2026-12-13T02:00:54.219027+00:00",
+  "KXBOXING-26DEC12SAMEDOWILSON": "2026-12-13T02:00:54.219027+00:00",
+  "KXBOXING-26DEC12SOUSAGONZAL": "2026-12-13T02:00:54.219027+00:00",
   "KXBOXING-26NOV06AOKUSOKHAHRA": "2026-11-06T08:00:17.982079+00:00",
   "KXBOXING-26NOV06FADELKUMAR": "2026-11-06T06:00:20.435378+00:00",
   "KXBOXING-26NOV06GALLENASOFAS": "2026-11-06T09:31:52.370870+00:00",
@@ -3978,16 +4065,16 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-13T01:00:55.991749+00:00",
+ "last_success": "2026-12-13T02:00:54.219027+00:00",
  "observations": {
-  "at": "2026-12-13T01:00:55.991749+00:00",
-  "entered": 0,
-  "events": 6,
+  "at": "2026-12-13T02:00:54.219027+00:00",
+  "entered": 2,
+  "events": 11,
   "filled": 2,
   "no_start": 0,
-  "skipped": 0,
+  "skipped": 8,
   "unverified": 2,
-  "waiting": 24
+  "waiting": 19
  },
  "skips": {
   "KXBOXING-26DEC04ALIATKINS-ALI": {
@@ -5010,6 +5097,18 @@
    "start": "2026-12-12T17:30:00+00:00",
    "word": "Dmitry Bivol"
   },
+  "KXBOXING-26DEC12GARCIASAYA-GARCIA": {
+   "event": "KXBOXING-26DEC12GARCIASAYA",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-13T02:00:00+00:00",
+   "word": "Angel Daniel Garcia"
+  },
+  "KXBOXING-26DEC12GARCIASAYA-SAYA": {
+   "event": "KXBOXING-26DEC12GARCIASAYA",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-13T02:00:00+00:00",
+   "word": "Frency Fortunato Saya"
+  },
   "KXBOXING-26DEC12HAMDANALLAN-ALLAN": {
    "event": "KXBOXING-26DEC12HAMDANALLAN",
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
@@ -5046,6 +5145,18 @@
    "start": "2026-12-13T00:40:00+00:00",
    "word": "Demsey Mckean"
   },
+  "KXBOXING-26DEC12MENDEZGARCIA-GARCIA": {
+   "event": "KXBOXING-26DEC12MENDEZGARCIA",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-13T02:00:00+00:00",
+   "word": "Moises Abraham Zenteno Garcia"
+  },
+  "KXBOXING-26DEC12MENDEZGARCIA-MENDEZ": {
+   "event": "KXBOXING-26DEC12MENDEZGARCIA",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-13T02:00:00+00:00",
+   "word": "Hugo Amador Mendez"
+  },
   "KXBOXING-26DEC12MOSQUEXU-MOSQUE": {
    "event": "KXBOXING-26DEC12MOSQUEXU",
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
@@ -5057,6 +5168,30 @@
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
    "start": "2026-12-13T00:40:00+00:00",
    "word": "Callum Peters"
+  },
+  "KXBOXING-26DEC12RUSTONDIAZ-RUSTON": {
+   "event": "KXBOXING-26DEC12RUSTONDIAZ",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-13T02:00:00+00:00",
+   "word": "Kirra Ruston"
+  },
+  "KXBOXING-26DEC12SAMEDOWILSON-SAMEDO": {
+   "event": "KXBOXING-26DEC12SAMEDOWILSON",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-13T02:30:00+00:00",
+   "word": "Elnur Samedov"
+  },
+  "KXBOXING-26DEC12SAMEDOWILSON-WILSON": {
+   "event": "KXBOXING-26DEC12SAMEDOWILSON",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-13T02:30:00+00:00",
+   "word": "Liam Wilson"
+  },
+  "KXBOXING-26DEC12SOUSAGONZAL-SOUSA": {
+   "event": "KXBOXING-26DEC12SOUSAGONZAL",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-13T02:00:00+00:00",
+   "word": "Hebert Conceicao Sousa"
   },
   "KXBOXING-26NOV06AOKUSOKHAHRA-AOKUSO": {
    "event": "KXBOXING-26NOV06AOKUSOKHAHRA",
