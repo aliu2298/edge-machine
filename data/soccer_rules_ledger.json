@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-13T16:31:35.064187+00:00",
+ "last_run": "2026-12-13T17:01:29.941497+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -371,6 +371,29 @@
      "ticker": "KXBUNDESLIGATOTAL-26DEC05SGESVW-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Eintracht Frankfurt O+D- v Werder Bremen O+D- \u00b7 Over 3.5 YES 0.45"
+    },
+    {
+     "ask": 0.51,
+     "bid": 0.5,
+     "event": "KXBUNDESLIGATOTAL-26DEC13SVWLEV",
+     "group": "A",
+     "id": "A2:KXBUNDESLIGATOTAL-26DEC13SVWLEV",
+     "labels": {
+      "away": "O+D-",
+      "home": "O+D-"
+     },
+     "league": "Bundesliga",
+     "line": 3.5,
+     "logged": "2026-12-13T17:01:29.941497+00:00",
+     "match": "Werder Bremen v Bayer Leverkusen",
+     "price": 0.51,
+     "rule": "A2",
+     "side": "yes",
+     "start": "2026-12-13T18:30Z",
+     "status": "open",
+     "ticker": "KXBUNDESLIGATOTAL-26DEC13SVWLEV-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Werder Bremen O+D- v Bayer Leverkusen O+D- \u00b7 Over 3.5 YES 0.51"
     }
    ]
   },
@@ -7664,6 +7687,29 @@
      "ticker": "KXBUNDESLIGATOTAL-26DEC13TSGBMU-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "TSG Hoffenheim v Bayern Munich \u00b7 Over 3.5 YES 0.56"
+    },
+    {
+     "ask": 0.51,
+     "bid": 0.5,
+     "event": "KXBUNDESLIGATOTAL-26DEC13SVWLEV",
+     "group": "B",
+     "id": "X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC13SVWLEV",
+     "labels": {
+      "away": "O+D-",
+      "home": "O+D-"
+     },
+     "league": "Bundesliga",
+     "line": 3.5,
+     "logged": "2026-12-13T17:01:29.941497+00:00",
+     "match": "Werder Bremen v Bayer Leverkusen",
+     "price": 0.51,
+     "rule": "X-Bundesliga-3.5-yes",
+     "side": "yes",
+     "start": "2026-12-13T18:30Z",
+     "status": "open",
+     "ticker": "KXBUNDESLIGATOTAL-26DEC13SVWLEV-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Werder Bremen v Bayer Leverkusen \u00b7 Over 3.5 YES 0.51"
     }
    ]
   },
@@ -10177,14 +10223,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-12T15:31:33.540217+00:00",
-   "candidates": 2,
-   "due": 4,
-   "labelled": 4,
-   "matched": 2,
-   "new": 1
-  },
-  {
    "at": "2026-12-12T15:46:33.895023+00:00",
    "candidates": 1,
    "due": 2,
@@ -10583,6 +10621,14 @@
    "labelled": 3,
    "matched": 2,
    "new": 0
+  },
+  {
+   "at": "2026-12-13T17:01:29.941497+00:00",
+   "candidates": 2,
+   "due": 3,
+   "labelled": 3,
+   "matched": 2,
+   "new": 2
   }
  ],
  "version": "soccer-rules-v1"
