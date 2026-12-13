@@ -3446,6 +3446,10 @@
    "at": "2026-12-12T13:12:21.053214+00:00",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"X-Bundesliga-3.5-yes\", [\"X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC13M05SCF\", \"yes\"]]": {
+   "at": "2026-12-13T13:11:13.109094+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_rules_ledger.json\", \"X-Eredivisie-3.5-yes\", [\"X-Eredivisie-3.5-yes:KXEREDIVISIETOTAL-26DEC05AZAPSV\", \"yes\"]]": {
    "at": "2026-12-05T18:04:50.088874+00:00",
    "pool": "duplicate"
@@ -12008,7 +12012,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-13T13:03:39.864966+00:00",
+ "last_run": "2026-12-13T13:11:13.109094+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -35743,6 +35747,31 @@
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXBUNDESLIGATOTAL-26DEC13M05SCF-4",
+   "entered_at": "2026-12-13T13:11:13.109094+00:00",
+   "entities": [
+    "Mainz",
+    "SC Freiburg"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"X-Bundesliga-3.5-yes\", [\"X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC13M05SCF\", \"yes\"]]",
+   "lane": "X-Bundesliga-3.5-yes",
+   "logged": "2026-12-13T13:01:23.406581+00:00",
+   "matched": [
+    "Mainz",
+    "SC Freiburg"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"X-Bundesliga-3.5-yes\", [\"X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC13M05SCF\", \"yes\"]]",
+   "price": 0.28,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
    "status": "open"
   }
  ],
