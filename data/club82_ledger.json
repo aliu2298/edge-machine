@@ -17,16 +17,16 @@
    },
    {
     "median": 1.5,
-    "n": 22,
-    "name": "Real Madrid",
-    "rate": 0.7727,
+    "n": 21,
+    "name": "Internazionale",
+    "rate": 0.7619,
     "safe": 0.5
    },
    {
-    "median": 1.0,
-    "n": 20,
-    "name": "Internazionale",
-    "rate": 0.75,
+    "median": 1.5,
+    "n": 22,
+    "name": "Real Madrid",
+    "rate": 0.7727,
     "safe": 0.5
    },
    {
@@ -45,9 +45,9 @@
    },
    {
     "median": 0.5,
-    "n": 14,
+    "n": 15,
     "name": "AFC Bournemouth",
-    "rate": 0.5714,
+    "rate": 0.5333,
     "safe": null
    },
    {
@@ -59,9 +59,9 @@
    },
    {
     "median": 0.5,
-    "n": 20,
+    "n": 21,
     "name": "Arsenal",
-    "rate": 0.55,
+    "rate": 0.5714,
     "safe": 0.5
    },
    {
@@ -105,6 +105,13 @@
     "name": "Brentford",
     "rate": 0.5333,
     "safe": 0.5
+   },
+   {
+    "median": 0.5,
+    "n": 15,
+    "name": "Brighton & Hove Albion",
+    "rate": 0.5333,
+    "safe": null
    },
    {
     "median": 0.5,
@@ -266,13 +273,6 @@
     "name": "Brest",
     "rate": 0.5,
     "safe": 0.5
-   },
-   {
-    "median": 0.0,
-    "n": 14,
-    "name": "Brighton & Hove Albion",
-    "rate": 0.5,
-    "safe": null
    },
    {
     "median": 0.0,
@@ -458,9 +458,9 @@
    },
    {
     "median": -0.5,
-    "n": 14,
+    "n": 15,
     "name": "Everton",
-    "rate": 0.3571,
+    "rate": 0.3333,
     "safe": null
    },
    {
@@ -549,16 +549,16 @@
    },
    {
     "median": -0.5,
-    "n": 19,
+    "n": 20,
     "name": "Lille",
-    "rate": 0.3684,
-    "safe": 0.5
+    "rate": 0.35,
+    "safe": null
    },
    {
     "median": -0.5,
-    "n": 13,
+    "n": 14,
     "name": "Lorient",
-    "rate": 0.2308,
+    "rate": 0.2857,
     "safe": null
    },
    {
@@ -587,6 +587,13 @@
     "n": 20,
     "name": "Napoli",
     "rate": 0.4,
+    "safe": null
+   },
+   {
+    "median": -0.5,
+    "n": 15,
+    "name": "Nottingham Forest",
+    "rate": 0.3333,
     "safe": null
    },
    {
@@ -661,16 +668,16 @@
    },
    {
     "median": -0.5,
-    "n": 14,
+    "n": 15,
     "name": "Sunderland",
-    "rate": 0.0714,
+    "rate": 0.1333,
     "safe": null
    },
    {
     "median": -0.5,
-    "n": 14,
+    "n": 15,
     "name": "Torino",
-    "rate": 0.3571,
+    "rate": 0.4,
     "safe": null
    },
    {
@@ -720,13 +727,6 @@
     "n": 6,
     "name": "Feyenoord Rotterdam",
     "rate": 0.3333,
-    "safe": null
-   },
-   {
-    "median": -1.0,
-    "n": 14,
-    "name": "Nottingham Forest",
-    "rate": 0.2857,
     "safe": null
    },
    {
@@ -817,9 +817,9 @@
    },
    {
     "median": 1.5,
-    "n": 14,
+    "n": 15,
     "name": "Brighton & Hove Albion",
-    "rate": 0.7143,
+    "rate": 0.7333,
     "safe": 5.5
    },
    {
@@ -859,9 +859,9 @@
    },
    {
     "median": 1.5,
-    "n": 14,
+    "n": 15,
     "name": "Everton",
-    "rate": 0.6429,
+    "rate": 0.6667,
     "safe": 4.5
    },
    {
@@ -901,16 +901,16 @@
    },
    {
     "median": 1.5,
-    "n": 19,
+    "n": 20,
     "name": "Lille",
-    "rate": 0.8421,
+    "rate": 0.85,
     "safe": 3.5
    },
    {
     "median": 1.5,
-    "n": 13,
+    "n": 14,
     "name": "Lorient",
-    "rate": 0.9231,
+    "rate": 0.9286,
     "safe": 3.5
    },
    {
@@ -922,9 +922,9 @@
    },
    {
     "median": 1.5,
-    "n": 14,
+    "n": 15,
     "name": "Nottingham Forest",
-    "rate": 0.7143,
+    "rate": 0.6667,
     "safe": 4.5
    },
    {
@@ -957,10 +957,10 @@
    },
    {
     "median": 1.5,
-    "n": 14,
+    "n": 15,
     "name": "Sunderland",
-    "rate": 0.8571,
-    "safe": 3.5
+    "rate": 0.8,
+    "safe": 4.5
    },
    {
     "median": 1.5,
@@ -986,13 +986,6 @@
    {
     "median": 1.0,
     "n": 14,
-    "name": "AFC Bournemouth",
-    "rate": 0.7857,
-    "safe": 4.5
-   },
-   {
-    "median": 1.0,
-    "n": 14,
     "name": "AJ Auxerre",
     "rate": 0.5714,
     "safe": 5.5
@@ -1003,13 +996,6 @@
     "name": "Angers",
     "rate": 0.6429,
     "safe": 6.5
-   },
-   {
-    "median": 1.0,
-    "n": 20,
-    "name": "Arsenal",
-    "rate": 0.8,
-    "safe": 4.5
    },
    {
     "median": 1.0,
@@ -1097,10 +1083,24 @@
    },
    {
     "median": 0.5,
+    "n": 15,
+    "name": "AFC Bournemouth",
+    "rate": 0.7333,
+    "safe": 4.5
+   },
+   {
+    "median": 0.5,
     "n": 16,
     "name": "Alav\u00e9s",
     "rate": 0.6875,
     "safe": 6.5
+   },
+   {
+    "median": 0.5,
+    "n": 21,
+    "name": "Arsenal",
+    "rate": 0.7619,
+    "safe": 4.5
    },
    {
     "median": 0.5,
@@ -1300,9 +1300,9 @@
    },
    {
     "median": 0.5,
-    "n": 14,
+    "n": 15,
     "name": "Torino",
-    "rate": 0.7857,
+    "rate": 0.7333,
     "safe": 4.5
    },
    {
@@ -1332,13 +1332,6 @@
     "name": "Fiorentina",
     "rate": 0.5,
     "safe": 4.5
-   },
-   {
-    "median": 0.0,
-    "n": 20,
-    "name": "Internazionale",
-    "rate": 0.5,
-    "safe": 7.5
    },
    {
     "median": 0.0,
@@ -1444,6 +1437,13 @@
     "name": "Hamburg SV",
     "rate": 0.4615,
     "safe": 5.5
+   },
+   {
+    "median": -0.5,
+    "n": 21,
+    "name": "Internazionale",
+    "rate": 0.4762,
+    "safe": 7.5
    },
    {
     "median": -0.5,
@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-13",
- "last_run": "2026-12-13T15:45:37.994545+00:00",
+ "last_run": "2026-12-13T16:15:31.066392+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -14920,11 +14920,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-07T21:00:37.713733+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-07T22:00:39.170328+00:00",
    "due": 0,
    "new": 0
@@ -15173,6 +15168,11 @@
    "at": "2026-12-13T15:45:37.994545+00:00",
    "due": 2,
    "new": 0
+  },
+  {
+   "at": "2026-12-13T16:15:31.066392+00:00",
+   "due": 1,
+   "new": 0
   }
  ],
  "schedule": [
@@ -15313,11 +15313,11 @@
     "since": null
    },
    {
-    "hits": 11,
-    "n": 20,
+    "hits": 12,
+    "n": 21,
     "name": "Arsenal",
     "qualifies": false,
-    "rate": 0.55,
+    "rate": 0.5714285714285714,
     "since": null
    },
    {
@@ -15362,10 +15362,10 @@
    },
    {
     "hits": 5,
-    "n": 14,
+    "n": 15,
     "name": "Everton",
     "qualifies": false,
-    "rate": 0.35714285714285715,
+    "rate": 0.3333333333333333,
     "since": null
    },
    {
@@ -15385,19 +15385,19 @@
     "since": null
    },
    {
-    "hits": 1,
-    "n": 14,
+    "hits": 2,
+    "n": 15,
     "name": "Sunderland",
     "qualifies": false,
-    "rate": 0.07142857142857142,
+    "rate": 0.13333333333333333,
     "since": null
    },
    {
-    "hits": 4,
-    "n": 14,
+    "hits": 5,
+    "n": 15,
     "name": "Nottingham Forest",
     "qualifies": false,
-    "rate": 0.2857142857142857,
+    "rate": 0.3333333333333333,
     "since": null
    },
    {
@@ -15449,11 +15449,11 @@
     "since": null
    },
    {
-    "hits": 15,
-    "n": 20,
+    "hits": 16,
+    "n": 21,
     "name": "Internazionale",
     "qualifies": false,
-    "rate": 0.75,
+    "rate": 0.7619047619047619,
     "since": null
    },
    {
@@ -15537,11 +15537,11 @@
     "since": null
    },
    {
-    "hits": 3,
-    "n": 13,
+    "hits": 4,
+    "n": 14,
     "name": "Lorient",
     "qualifies": false,
-    "rate": 0.23076923076923078,
+    "rate": 0.2857142857142857,
     "since": null
    },
    {
@@ -15610,18 +15610,18 @@
    },
    {
     "hits": 7,
-    "n": 19,
+    "n": 20,
     "name": "Lille",
     "qualifies": false,
-    "rate": 0.3684210526315789,
+    "rate": 0.35,
     "since": null
    },
    {
-    "hits": 7,
-    "n": 14,
+    "hits": 8,
+    "n": 15,
     "name": "Brighton & Hove Albion",
     "qualifies": false,
-    "rate": 0.5,
+    "rate": 0.5333333333333333,
     "since": null
    },
    {
@@ -15642,10 +15642,10 @@
    },
    {
     "hits": 8,
-    "n": 14,
+    "n": 15,
     "name": "AFC Bournemouth",
     "qualifies": false,
-    "rate": 0.5714285714285714,
+    "rate": 0.5333333333333333,
     "since": null
    },
    {
@@ -15745,11 +15745,11 @@
     "since": null
    },
    {
-    "hits": 5,
-    "n": 14,
+    "hits": 6,
+    "n": 15,
     "name": "Torino",
     "qualifies": false,
-    "rate": 0.35714285714285715,
+    "rate": 0.4,
     "since": null
    },
    {
@@ -16204,10 +16204,10 @@
    },
    {
     "hits": 16,
-    "n": 20,
+    "n": 21,
     "name": "Arsenal",
     "qualifies": false,
-    "rate": 0.8,
+    "rate": 0.7619047619047619,
     "since": null
    },
    {
@@ -16251,11 +16251,11 @@
     "since": null
    },
    {
-    "hits": 9,
-    "n": 14,
+    "hits": 10,
+    "n": 15,
     "name": "Everton",
     "qualifies": false,
-    "rate": 0.6428571428571429,
+    "rate": 0.6666666666666666,
     "since": null
    },
    {
@@ -16276,18 +16276,18 @@
    },
    {
     "hits": 12,
-    "n": 14,
+    "n": 15,
     "name": "Sunderland",
-    "qualifies": true,
-    "rate": 0.8571428571428571,
-    "since": "2026-11-21"
+    "qualifies": false,
+    "rate": 0.8,
+    "since": null
    },
    {
     "hits": 10,
-    "n": 14,
+    "n": 15,
     "name": "Nottingham Forest",
     "qualifies": false,
-    "rate": 0.7142857142857143,
+    "rate": 0.6666666666666666,
     "since": null
    },
    {
@@ -16340,10 +16340,10 @@
    },
    {
     "hits": 10,
-    "n": 20,
+    "n": 21,
     "name": "Internazionale",
     "qualifies": false,
-    "rate": 0.5,
+    "rate": 0.47619047619047616,
     "since": null
    },
    {
@@ -16427,11 +16427,11 @@
     "since": null
    },
    {
-    "hits": 12,
-    "n": 13,
+    "hits": 13,
+    "n": 14,
     "name": "Lorient",
     "qualifies": true,
-    "rate": 0.9230769230769231,
+    "rate": 0.9285714285714286,
     "since": "2026-10-25"
    },
    {
@@ -16499,19 +16499,19 @@
     "since": null
    },
    {
-    "hits": 16,
-    "n": 19,
+    "hits": 17,
+    "n": 20,
     "name": "Lille",
     "qualifies": true,
-    "rate": 0.8421052631578947,
+    "rate": 0.85,
     "since": "2026-11-28"
    },
    {
-    "hits": 10,
-    "n": 14,
+    "hits": 11,
+    "n": 15,
     "name": "Brighton & Hove Albion",
     "qualifies": false,
-    "rate": 0.7142857142857143,
+    "rate": 0.7333333333333333,
     "since": null
    },
    {
@@ -16532,10 +16532,10 @@
    },
    {
     "hits": 11,
-    "n": 14,
+    "n": 15,
     "name": "AFC Bournemouth",
     "qualifies": false,
-    "rate": 0.7857142857142857,
+    "rate": 0.7333333333333333,
     "since": null
    },
    {
@@ -16636,10 +16636,10 @@
    },
    {
     "hits": 11,
-    "n": 14,
+    "n": 15,
     "name": "Torino",
     "qualifies": false,
-    "rate": 0.7857142857142857,
+    "rate": 0.7333333333333333,
     "since": null
    },
    {
