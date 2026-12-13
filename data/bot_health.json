@@ -6,8 +6,8 @@
   "rule": "LOW under the threshold set on the server"
  },
  "engine": {
-  "beat_age_s": 269,
-  "cycle": 20,
+  "beat_age_s": 224,
+  "cycle": 26,
   "last_error": null,
   "mode": "LIVE",
   "service_active": true,
@@ -22,7 +22,7 @@
  "feeds": {
   "production": {
    "actionable": 0,
-   "age_min": 13,
+   "age_min": 11,
    "leads": 1,
    "problems": 0,
    "status": "HTTP 200"
@@ -50,10 +50,10 @@
   },
   "production_nba_value": {
    "actionable": 0,
-   "age_min": 22,
+   "age_min": 7,
    "leads": 0,
    "problems": 0,
-   "status": "HTTP 304 (cached)"
+   "status": "HTTP 200"
   },
   "production_soccer_rules": {
    "actionable": 0,
@@ -64,7 +64,7 @@
   },
   "production_soccer_team_rules": {
    "actionable": 0,
-   "age_min": 21,
+   "age_min": 22,
    "leads": 0,
    "problems": 0,
    "status": "HTTP 304 (cached)"
@@ -81,7 +81,7 @@
   "today": "flat",
   "yesterday": "up"
  },
- "published_at": "2026-12-13T01:23:03+00:00",
+ "published_at": "2026-12-13T02:23:04+00:00",
  "schema": 1,
  "security": {
   "checked_age_min": 3,
@@ -91,7 +91,7 @@
   "status": "red"
  },
  "server": {
-  "backup_age_h": 18.9,
+  "backup_age_h": 19.9,
   "disk_pct": 40,
   "jobs": {
    "bot-backup": {
@@ -107,6 +107,6 @@
     "timer": "active"
    }
   },
-  "mem_free_mb": 539
+  "mem_free_mb": 545
  }
 }
