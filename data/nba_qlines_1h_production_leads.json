@@ -1,12 +1,12 @@
 {
- "board_built_at": "2026-12-13T21:30:52+00:00",
+ "board_built_at": "2026-12-13T22:01:01+00:00",
  "collector_error": null,
  "collector_healthy": true,
  "corners_selections": {},
  "first_publish_min": 45,
  "late_publication_skipped": 0,
  "leads": {
-  "2026-12-13|KXNBA1HTOTAL-26DEC13DETIND-119|1st half under 118.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules": {
+  "2026-12-13|KXNBA1HTOTAL-26DEC13BOSBKN-119|1st half under 118.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules": {
    "away": null,
    "bet": {
     "kind": "nba_1h_under",
@@ -17,31 +17,29 @@
    "first_seen": "2026-12-13",
    "headline": "1st half under 118.5 points",
    "home": null,
-   "id": "2026-12-13|KXNBA1HTOTAL-26DEC13DETIND-119|1st half under 118.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules",
-   "kickoff": "2026-12-13T22:00Z",
+   "id": "2026-12-13|KXNBA1HTOTAL-26DEC13BOSBKN-119|1st half under 118.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules",
+   "kickoff": "2026-12-13T20:00Z",
    "lane": "production",
-   "last_seen": "2026-12-13",
-   "last_seen_at": "2026-12-13T21:30:52+00:00",
    "league": "NBA",
-   "match": "DET @ IND",
+   "match": "BOS @ BKN",
    "pair": "qlines_1H_under_blind|nba_1h",
-   "price_at_log": 0.75,
-   "published_at": "2026-12-13T21:30:52+00:00",
+   "price_at_log": 0.78,
+   "published_at": "2026-12-13T22:01:01+00:00",
    "published_late": false,
-   "published_min_before_kickoff": 29,
+   "published_min_before_kickoff": null,
    "route": {
     "claim": "1st half under 118.5 points",
-    "event": "401910100",
-    "market": "KXNBA1HTOTAL-26DEC13DETIND-119",
+    "event": "401910098",
+    "market": "KXNBA1HTOTAL-26DEC13BOSBKN-119",
     "outcome": "1st half over 118.5 points",
     "outcome_side": "no",
-    "price_at_log": 0.75,
+    "price_at_log": 0.78,
     "venue": "kalshi"
    },
-   "sandbox_quote": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC13DETIND-119",
+   "sandbox_quote": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC13BOSBKN-119",
    "source": "qlines_1H_under_blind",
    "sport": "nba_1h",
-   "status": "pending"
+   "status": "hit"
   }
  },
  "pairs": {
@@ -61,13 +59,13 @@
     "why": []
    },
    "sandbox_clv": null,
-   "sandbox_n": 0,
-   "sandbox_roi": null,
-   "sandbox_roi_fee": null,
+   "sandbox_n": 1,
+   "sandbox_roi": 0.2625,
+   "sandbox_roi_fee": 0.2626,
    "timing": {
     "late": [],
-    "timed": 1,
-    "under_target": 1
+    "timed": 0,
+    "under_target": 0
    }
   }
  },
@@ -75,5 +73,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-13T21:30:52+00:00"
+ "updated_at": "2026-12-13T22:01:01+00:00"
 }
