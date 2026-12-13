@@ -25,13 +25,6 @@
    {
     "median": 1.0,
     "n": 20,
-    "name": "AS Roma",
-    "rate": 0.8,
-    "safe": 0.5
-   },
-   {
-    "median": 1.0,
-    "n": 20,
     "name": "Internazionale",
     "rate": 0.75,
     "safe": 0.5
@@ -56,6 +49,13 @@
     "name": "AFC Bournemouth",
     "rate": 0.5714,
     "safe": null
+   },
+   {
+    "median": 0.5,
+    "n": 21,
+    "name": "AS Roma",
+    "rate": 0.7619,
+    "safe": 0.5
    },
    {
     "median": 0.5,
@@ -150,9 +150,9 @@
    },
    {
     "median": 0.5,
-    "n": 14,
+    "n": 15,
     "name": "Lazio",
-    "rate": 0.7857,
+    "rate": 0.8,
     "safe": 0.5
    },
    {
@@ -1174,9 +1174,9 @@
    },
    {
     "median": 0.5,
-    "n": 14,
+    "n": 15,
     "name": "Lazio",
-    "rate": 0.7143,
+    "rate": 0.7333,
     "safe": 4.5
    },
    {
@@ -1384,9 +1384,9 @@
    },
    {
     "median": -0.5,
-    "n": 20,
+    "n": 21,
     "name": "AS Roma",
-    "rate": 0.4,
+    "rate": 0.4286,
     "safe": 6.5
    },
    {
@@ -1560,8 +1560,8 @@
   ]
  },
  "error": null,
- "games_through": "2026-12-12",
- "last_run": "2026-12-13T13:15:31.430108+00:00",
+ "games_through": "2026-12-13",
+ "last_run": "2026-12-13T13:36:45.995027+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -14920,11 +14920,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-07T17:30:34.267004+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-07T18:00:43.636242+00:00",
    "due": 0,
    "new": 0
@@ -15172,6 +15167,11 @@
   {
    "at": "2026-12-13T13:15:31.430108+00:00",
    "due": 5,
+   "new": 0
+  },
+  {
+   "at": "2026-12-13T13:36:45.995027+00:00",
+   "due": 1,
    "new": 0
   }
  ],
@@ -15779,11 +15779,11 @@
     "since": null
    },
    {
-    "hits": 11,
-    "n": 14,
+    "hits": 12,
+    "n": 15,
     "name": "Lazio",
     "qualifies": false,
-    "rate": 0.7857142857142857,
+    "rate": 0.8,
     "since": null
    },
    {
@@ -15796,10 +15796,10 @@
    },
    {
     "hits": 16,
-    "n": 20,
+    "n": 21,
     "name": "AS Roma",
     "qualifies": false,
-    "rate": 0.8,
+    "rate": 0.7619047619047619,
     "since": null
    },
    {
@@ -16669,11 +16669,11 @@
     "since": null
    },
    {
-    "hits": 10,
-    "n": 14,
+    "hits": 11,
+    "n": 15,
     "name": "Lazio",
     "qualifies": false,
-    "rate": 0.7142857142857143,
+    "rate": 0.7333333333333333,
     "since": null
    },
    {
@@ -16685,11 +16685,11 @@
     "since": null
    },
    {
-    "hits": 8,
-    "n": 20,
+    "hits": 9,
+    "n": 21,
     "name": "AS Roma",
     "qualifies": false,
-    "rate": 0.4,
+    "rate": 0.42857142857142855,
     "since": null
    },
    {
