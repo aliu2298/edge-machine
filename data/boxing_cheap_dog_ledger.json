@@ -4003,6 +4003,9 @@
      "target": 0.3
     },
     {
+     "fill_px": 0.45,
+     "fill_volume": 90.59,
+     "filled_at": "2026-12-13T05:44:00+00:00",
      "multiple": 3.0,
      "share": 0.5,
      "target": 0.45
@@ -4011,11 +4014,14 @@
    "logged": "2026-12-13T03:00:52.257106+00:00",
    "minutes_to_start": 55.0,
    "payout": null,
+   "pnl": 0.2121,
    "price": 0.15,
+   "roi": 1.3344,
+   "roi_2x": 0.8646,
    "side": "yes",
    "spread": 0.04,
    "spread_cost": 0.04,
-   "status": "open",
+   "status": "filled",
    "traded_to_entry": 301.0,
    "word": "Saulo Morales Saldivar"
   }
@@ -4266,14 +4272,14 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-13T05:00:52.632808+00:00",
+ "last_success": "2026-12-13T06:00:53.391119+00:00",
  "observations": {
-  "at": "2026-12-13T05:00:52.632808+00:00",
+  "at": "2026-12-13T06:00:53.391119+00:00",
   "entered": 0,
-  "events": 9,
-  "filled": 0,
+  "events": 6,
+  "filled": 1,
   "no_start": 0,
-  "skipped": 2,
+  "skipped": 0,
   "unverified": 2,
   "waiting": 8
  },
