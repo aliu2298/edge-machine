@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-13",
  "error": null,
- "last_run": "2026-12-13T20:30:37.050166+00:00",
+ "last_run": "2026-12-13T20:45:36.831685+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -2397,6 +2397,27 @@
    "spread": -4.5,
    "usable": 147
   },
+  "401910100": {
+   "at": "2026-12-13T20:45:36.831685+00:00",
+   "batch": 1,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 4,
+    "spotter_hold_threes": 4,
+    "spotter_spike": 0
+   },
+   "game": "DET @ IND",
+   "night": "2026-12-13",
+   "out": 62,
+   "skipped": {
+    "no quote": 1,
+    "outside 5-60c": 68,
+    "wide": 3
+   },
+   "spread": 1.5,
+   "usable": 126
+  },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
    "batch": 2,
@@ -4369,12 +4390,46 @@
     ]
    },
    "spotter_hold": {
-    "n": 0,
-    "players": []
+    "n": 4,
+    "players": [
+     [
+      "3157465",
+      "m3"
+     ],
+     [
+      "3908845",
+      "m3"
+     ],
+     [
+      "4395702",
+      "m3"
+     ],
+     [
+      "3908845",
+      "reb"
+     ]
+    ]
    },
    "spotter_hold_threes": {
-    "n": 0,
-    "players": []
+    "n": 4,
+    "players": [
+     [
+      "3157465",
+      "m3"
+     ],
+     [
+      "3908845",
+      "m3"
+     ],
+     [
+      "4395702",
+      "m3"
+     ],
+     [
+      "4395712",
+      "m3"
+     ]
+    ]
    },
    "spotter_spike": {
     "n": 0,
@@ -16632,6 +16687,110 @@
      "ticker": "KXNBA3PT-26DEC12ORLPHI-PHIDBARLOW25-1",
      "unit": "threes",
      "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.38,
+     "edge": 0.0913,
+     "entered": "2026-12-13T20:45:36.831685+00:00",
+     "game": "DET @ IND",
+     "game_id": "401910100",
+     "id": "spotter_hold:KXNBA3PT-26DEC13DETIND-DETDROBINSON55-4",
+     "lead_min": 74.4,
+     "night": "2026-12-13",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": 0.4913,
+     "pid": "3157465",
+     "player": "Duncan Robinson",
+     "price": 0.4,
+     "rule": "spotter_hold",
+     "rung": 4,
+     "start": "2026-12-13T22:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBA3PT-26DEC13DETIND-DETDROBINSON55-4",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.45,
+     "edge": 0.0791,
+     "entered": "2026-12-13T20:45:36.831685+00:00",
+     "game": "DET @ IND",
+     "game_id": "401910100",
+     "id": "spotter_hold:KXNBA3PT-26DEC13DETIND-DETJCOLLINS20-2",
+     "lead_min": 74.4,
+     "night": "2026-12-13",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": 0.5391,
+     "pid": "3908845",
+     "player": "John Collins",
+     "price": 0.46,
+     "rule": "spotter_hold",
+     "rung": 2,
+     "start": "2026-12-13T22:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBA3PT-26DEC13DETIND-DETJCOLLINS20-2",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.47,
+     "edge": 0.0745,
+     "entered": "2026-12-13T20:45:36.831685+00:00",
+     "game": "DET @ IND",
+     "game_id": "401910100",
+     "id": "spotter_hold:KXNBA3PT-26DEC13DETIND-DETIJOESF-4",
+     "lead_min": 74.4,
+     "night": "2026-12-13",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": 0.5545,
+     "pid": "4395702",
+     "player": "Isaiah Joe",
+     "price": 0.48,
+     "rule": "spotter_hold",
+     "rung": 4,
+     "start": "2026-12-13T22:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBA3PT-26DEC13DETIND-DETIJOESF-4",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.53,
+     "edge": 0.0742,
+     "entered": "2026-12-13T20:45:36.831685+00:00",
+     "game": "DET @ IND",
+     "game_id": "401910100",
+     "id": "spotter_hold:KXNBAREB-26DEC13DETIND-DETJCOLLINS20-6",
+     "lead_min": 74.4,
+     "night": "2026-12-13",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": 0.6142,
+     "pid": "3908845",
+     "player": "John Collins",
+     "price": 0.54,
+     "rule": "spotter_hold",
+     "rung": 6,
+     "start": "2026-12-13T22:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBAREB-26DEC13DETIND-DETJCOLLINS20-6",
+     "unit": "rebounds",
+     "why": "a top scorer on his team is out"
     }
    ]
   },
@@ -20539,6 +20698,110 @@
      "ticker": "KXNBAREB-26DEC12ORLPHI-ORLJSUGGS4-6",
      "unit": "rebounds",
      "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.38,
+     "entered": "2026-12-13T20:45:36.831685+00:00",
+     "game": "DET @ IND",
+     "game_id": "401910100",
+     "id": "spotter_hold_blind:KXNBAPTS-26DEC13DETIND-INDANEMBHARD2-15",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBA3PT-26DEC13DETIND-DETDROBINSON55-4",
+     "night": "2026-12-13",
+     "outs": [
+      "Tyrese Haliburton"
+     ],
+     "p": null,
+     "pid": "4395712",
+     "player": "Andrew Nembhard",
+     "price": 0.41,
+     "rule": "spotter_hold_blind",
+     "rung": 15,
+     "start": "2026-12-13T22:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "IND",
+     "ticker": "KXNBAPTS-26DEC13DETIND-INDANEMBHARD2-15",
+     "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.48,
+     "entered": "2026-12-13T20:45:36.831685+00:00",
+     "game": "DET @ IND",
+     "game_id": "401910100",
+     "id": "spotter_hold_blind:KXNBAREB-26DEC13DETIND-DETIJOESF-4",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBA3PT-26DEC13DETIND-DETJCOLLINS20-2",
+     "night": "2026-12-13",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": null,
+     "pid": "4395702",
+     "player": "Isaiah Joe",
+     "price": 0.49,
+     "rule": "spotter_hold_blind",
+     "rung": 4,
+     "start": "2026-12-13T22:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBAREB-26DEC13DETIND-DETIJOESF-4",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.43,
+     "entered": "2026-12-13T20:45:36.831685+00:00",
+     "game": "DET @ IND",
+     "game_id": "401910100",
+     "id": "spotter_hold_blind:KXNBAAST-26DEC13DETIND-DETKHUERTERSF-4",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBA3PT-26DEC13DETIND-DETIJOESF-4",
+     "night": "2026-12-13",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": null,
+     "pid": "4066372",
+     "player": "Kevin Huerter",
+     "price": 0.45,
+     "rule": "spotter_hold_blind",
+     "rung": 4,
+     "start": "2026-12-13T22:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBAAST-26DEC13DETIND-DETKHUERTERSF-4",
+     "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.52,
+     "entered": "2026-12-13T20:45:36.831685+00:00",
+     "game": "DET @ IND",
+     "game_id": "401910100",
+     "id": "spotter_hold_blind:KXNBAPRA-26DEC13DETIND-INDIZUBAC40-25",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBAREB-26DEC13DETIND-DETJCOLLINS20-6",
+     "night": "2026-12-13",
+     "outs": [
+      "Tyrese Haliburton"
+     ],
+     "p": null,
+     "pid": "4017837",
+     "player": "Ivica Zubac",
+     "price": 0.54,
+     "rule": "spotter_hold_blind",
+     "rung": 25,
+     "start": "2026-12-13T22:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "IND",
+     "ticker": "KXNBAPRA-26DEC13DETIND-INDIZUBAC40-25",
+     "unit": "points+rebounds+assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
     }
    ]
   },
@@ -20832,6 +21095,110 @@
      "ticker": "KXNBA3PT-26DEC12ATLPOR-PORDCLINGAN23-2",
      "unit": "threes",
      "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.38,
+     "edge": 0.0913,
+     "entered": "2026-12-13T20:45:36.831685+00:00",
+     "game": "DET @ IND",
+     "game_id": "401910100",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC13DETIND-DETDROBINSON55-4",
+     "lead_min": 74.4,
+     "night": "2026-12-13",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": 0.4913,
+     "pid": "3157465",
+     "player": "Duncan Robinson",
+     "price": 0.4,
+     "rule": "spotter_hold_threes",
+     "rung": 4,
+     "start": "2026-12-13T22:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBA3PT-26DEC13DETIND-DETDROBINSON55-4",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.45,
+     "edge": 0.0791,
+     "entered": "2026-12-13T20:45:36.831685+00:00",
+     "game": "DET @ IND",
+     "game_id": "401910100",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC13DETIND-DETJCOLLINS20-2",
+     "lead_min": 74.4,
+     "night": "2026-12-13",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": 0.5391,
+     "pid": "3908845",
+     "player": "John Collins",
+     "price": 0.46,
+     "rule": "spotter_hold_threes",
+     "rung": 2,
+     "start": "2026-12-13T22:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBA3PT-26DEC13DETIND-DETJCOLLINS20-2",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.47,
+     "edge": 0.0745,
+     "entered": "2026-12-13T20:45:36.831685+00:00",
+     "game": "DET @ IND",
+     "game_id": "401910100",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC13DETIND-DETIJOESF-4",
+     "lead_min": 74.4,
+     "night": "2026-12-13",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": 0.5545,
+     "pid": "4395702",
+     "player": "Isaiah Joe",
+     "price": 0.48,
+     "rule": "spotter_hold_threes",
+     "rung": 4,
+     "start": "2026-12-13T22:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBA3PT-26DEC13DETIND-DETIJOESF-4",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.47,
+     "edge": 0.0637,
+     "entered": "2026-12-13T20:45:36.831685+00:00",
+     "game": "DET @ IND",
+     "game_id": "401910100",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC13DETIND-INDANEMBHARD2-2",
+     "lead_min": 74.4,
+     "night": "2026-12-13",
+     "outs": [
+      "Tyrese Haliburton"
+     ],
+     "p": 0.5537,
+     "pid": "4395712",
+     "player": "Andrew Nembhard",
+     "price": 0.49,
+     "rule": "spotter_hold_threes",
+     "rung": 2,
+     "start": "2026-12-13T22:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "IND",
+     "ticker": "KXNBA3PT-26DEC13DETIND-INDANEMBHARD2-2",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
     }
    ]
   },
@@ -21105,6 +21472,110 @@
      "status": "won",
      "team": "POR",
      "ticker": "KXNBA3PT-26DEC12ATLPOR-PORSHENDERSON00-3",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.4,
+     "entered": "2026-12-13T20:45:36.831685+00:00",
+     "game": "DET @ IND",
+     "game_id": "401910100",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC13DETIND-INDKOUBRE10-2",
+     "lead_min": 74.4,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC13DETIND-DETDROBINSON55-4",
+     "night": "2026-12-13",
+     "outs": [
+      "Tyrese Haliburton"
+     ],
+     "p": null,
+     "pid": "3133603",
+     "player": "Kelly Oubre Jr.",
+     "price": 0.41,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 2,
+     "start": "2026-12-13T22:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "IND",
+     "ticker": "KXNBA3PT-26DEC13DETIND-INDKOUBRE10-2",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.45,
+     "entered": "2026-12-13T20:45:36.831685+00:00",
+     "game": "DET @ IND",
+     "game_id": "401910100",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC13DETIND-DETKHUERTERSF-2",
+     "lead_min": 74.4,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC13DETIND-DETJCOLLINS20-2",
+     "night": "2026-12-13",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": null,
+     "pid": "4066372",
+     "player": "Kevin Huerter",
+     "price": 0.46,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 2,
+     "start": "2026-12-13T22:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBA3PT-26DEC13DETIND-DETKHUERTERSF-2",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.47,
+     "entered": "2026-12-13T20:45:36.831685+00:00",
+     "game": "DET @ IND",
+     "game_id": "401910100",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC13DETIND-INDPSIAKAM43-2",
+     "lead_min": 74.4,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC13DETIND-DETIJOESF-4",
+     "night": "2026-12-13",
+     "outs": [
+      "Tyrese Haliburton"
+     ],
+     "p": null,
+     "pid": "3149673",
+     "player": "Pascal Siakam",
+     "price": 0.49,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 2,
+     "start": "2026-12-13T22:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "IND",
+     "ticker": "KXNBA3PT-26DEC13DETIND-INDPSIAKAM43-2",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.45,
+     "entered": "2026-12-13T20:45:36.831685+00:00",
+     "game": "DET @ IND",
+     "game_id": "401910100",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC13DETIND-DETKHUERTERSF-2",
+     "lead_min": 74.4,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC13DETIND-INDANEMBHARD2-2",
+     "night": "2026-12-13",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": null,
+     "pid": "4066372",
+     "player": "Kevin Huerter",
+     "price": 0.46,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 2,
+     "start": "2026-12-13T22:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBA3PT-26DEC13DETIND-DETKHUERTERSF-2",
      "unit": "threes",
      "why": "drawn at random from this game's rungs at about the pick's price"
     }
@@ -29369,12 +29840,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-05T00:30:30.503721+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-05T01:00:30.569712+00:00",
    "box": 0,
    "due": 0,
@@ -29673,10 +30138,15 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-13T20:45:36.831685+00:00",
+   "box": 0,
+   "due": 1,
+   "new": 16
   }
  ],
  "schedule": [
-  "2026-12-13T20:30:00+00:00",
   "2026-12-13T22:00:00+00:00",
   "2026-12-13T23:00:00+00:00",
   "2026-12-14T00:00:00+00:00",
