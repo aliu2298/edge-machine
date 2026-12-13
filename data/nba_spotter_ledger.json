@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-13",
  "error": null,
- "last_run": "2026-12-13T22:30:33.109300+00:00",
+ "last_run": "2026-12-13T22:45:40.535217+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -2437,6 +2437,26 @@
    },
    "spread": 10.5,
    "usable": 171
+  },
+  "401910102": {
+   "at": "2026-12-13T22:45:40.535217+00:00",
+   "batch": 1,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "LAC @ SA",
+   "night": "2026-12-13",
+   "out": 61,
+   "skipped": {
+    "outside 5-60c": 65,
+    "wide": 1
+   },
+   "spread": -6.5,
+   "usable": 128
   },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
@@ -12693,6 +12713,7 @@
     {
      "bid": 0.42,
      "entered": "2026-12-13T19:15:34.419567+00:00",
+     "fee_in": 0.0171,
      "game": "TOR @ OKC",
      "game_id": "401910099",
      "id": "spotter_fade_reb_blind:KXNBAREB-26DEC13TOROKC-TORSBARNES4-8",
@@ -12700,15 +12721,20 @@
      "matches": "spotter_fade_reb:KXNBAREB-26DEC13TOROKC-TORJWALTER14-4",
      "night": "2026-12-13",
      "p": null,
+     "payout": 0.0,
      "pid": "4433134",
      "player": "Scottie Barnes",
      "price": 0.58,
+     "profit": -0.5971,
+     "ret": -1.0,
      "rule": "spotter_fade_reb_blind",
      "rung": 8,
+     "settled": "2026-12-13T22:45:40.535217+00:00",
      "side": "no",
+     "sold": false,
      "start": "2026-12-13T20:30:00+00:00",
      "stat": "reb",
-     "status": "open",
+     "status": "lost",
      "team": "TOR",
      "ticker": "KXNBAREB-26DEC13TOROKC-TORSBARNES4-8",
      "unit": "rebounds",
@@ -30358,12 +30384,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-05T02:00:30.341287+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-05T02:30:32.054523+00:00",
    "box": 0,
    "due": 0,
@@ -30661,6 +30681,12 @@
    "at": "2026-12-13T22:30:33.109300+00:00",
    "box": 0,
    "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-13T22:45:40.535217+00:00",
+   "box": 1,
+   "due": 1,
    "new": 0
   }
  ],
