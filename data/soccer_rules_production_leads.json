@@ -1,5 +1,5 @@
 {
- "board_built_at": "2026-12-13T17:01:31+00:00",
+ "board_built_at": "2026-12-13T17:30:40+00:00",
  "collector_error": null,
  "collector_healthy": {
   "sr_a2": true,
@@ -82,43 +82,6 @@
    "sport": "soccer_o25",
    "status": "hit"
   },
-  "2026-12-13|Real Sociedad|Getafe|Under 3.5 goals \u00b7 La Liga O\u2212D\u2212 v O\u2212D+ \u00b7 under 3.5": {
-   "away": "Getafe",
-   "bet": {
-    "kind": "total_lte",
-    "n": 3
-   },
-   "date": "2026-12-13",
-   "edge_at_log": null,
-   "first_seen": "2026-12-13",
-   "headline": "Under 3.5 goals",
-   "home": "Real Sociedad",
-   "id": "2026-12-13|Real Sociedad|Getafe|Under 3.5 goals \u00b7 La Liga O\u2212D\u2212 v O\u2212D+ \u00b7 under 3.5",
-   "kickoff": "2026-12-13T17:30Z",
-   "lane": "production",
-   "last_seen": "2026-12-13",
-   "last_seen_at": "2026-12-13T17:01:31+00:00",
-   "league": "La Liga",
-   "match": "Real Sociedad v Getafe",
-   "pair": "sr_a3|soccer_u35",
-   "price_at_log": 0.71,
-   "published_at": "2026-12-13T16:01:34+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 88,
-   "route": {
-    "claim": "Under 3.5 goals",
-    "event": "KXLALIGATOTAL-26DEC13RSOGET",
-    "market": "KXLALIGATOTAL-26DEC13RSOGET-4",
-    "outcome": "Over 3.5 goals scored",
-    "outcome_side": "no",
-    "price_at_log": 0.71,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "sr_a3:KXLALIGATOTAL-26DEC13RSOGET-4",
-   "source": "sr_a3",
-   "sport": "soccer_u35",
-   "status": "pending"
-  },
   "2026-12-13|Werder Bremen|Bayer Leverkusen|Over 3.5 goals \u00b7 Bundesliga O+D\u2212 v O+D\u2212 \u00b7 over 3.5": {
    "away": "Bayer Leverkusen",
    "bet": {
@@ -134,7 +97,7 @@
    "kickoff": "2026-12-13T18:30Z",
    "lane": "production",
    "last_seen": "2026-12-13",
-   "last_seen_at": "2026-12-13T17:01:31+00:00",
+   "last_seen_at": "2026-12-13T17:30:40+00:00",
    "league": "Bundesliga",
    "match": "Werder Bremen v Bayer Leverkusen",
    "pair": "sr_a2|soccer_u35",
@@ -190,9 +153,9 @@
    "ready_at": "2026-11-06T15:00:00+00:00",
    "route": "moved by hand on 2026-11-06",
    "routing": {
-    "leads": 1,
+    "leads": 0,
     "problem": null,
-    "routed": 1,
+    "routed": 0,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -204,7 +167,7 @@
    "sandbox_roi_fee": 0.233,
    "timing": {
     "late": [],
-    "timed": 1,
+    "timed": 0,
     "under_target": 0
    }
   },
@@ -288,5 +251,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-13T17:01:31+00:00"
+ "updated_at": "2026-12-13T17:30:40+00:00"
 }
