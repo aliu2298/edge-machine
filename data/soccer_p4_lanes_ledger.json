@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-13T01:00:37.363640+00:00",
+ "last_run": "2026-12-13T02:00:40.971311+00:00",
  "matches": [
   {
    "day": "2026-11-19",
@@ -13590,6 +13590,50 @@
    "logged": "2026-12-12T23:00:37.440118+00:00",
    "timed": 4,
    "title": "Gil Vicente v Sporting CP",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-12",
+   "entries": [
+    {
+     "ask": 0.54,
+     "bid": 0.53,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.54,
+      "filled": true,
+      "roi": -1.0
+     },
+     "mom": "pre",
+     "name": "New England",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.56,
+      "depth": 736.22,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": "home",
+     "ticker": "KXMLSGAME-26DEC12NECLT-NE",
+     "ts": 1797114600,
+     "v2": true,
+     "won": false
+    }
+   ],
+   "espn_id": "401938766",
+   "event": "KXMLSGAME-26DEC12NECLT",
+   "goals": 2,
+   "ht": 1797122384,
+   "ko": 1797118200,
+   "labels": {
+    "away": "O+D-",
+    "home": "O-D-"
+   },
+   "league": "MLS",
+   "logged": "2026-12-13T02:00:40.971311+00:00",
+   "timed": 2,
+   "title": "New England Revolution v Charlotte FC",
    "version": "soccerp4-v1"
   }
  ],
