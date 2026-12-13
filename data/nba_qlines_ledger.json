@@ -8,9 +8,9 @@
  },
  "error": null,
  "games_through": "2026-12-12",
- "last_live_read": "2026-12-13T02:30:39.546766+00:00",
- "last_run": "2026-12-13T05:50:07.837449+00:00",
- "last_settle": "2026-12-13T05:50:07.837449+00:00",
+ "last_live_read": "2026-12-13T19:30:35.811048+00:00",
+ "last_run": "2026-12-13T19:30:35.811048+00:00",
+ "last_settle": "2026-12-13T19:30:35.811048+00:00",
  "looks": {
   "401909314": {
    "at": "2026-11-24T23:30:33.063986+00:00",
@@ -2221,6 +2221,29 @@
    "game": "ATL @ POR",
    "lead_min": 29.3,
    "night": "2026-12-12",
+   "priced": 12,
+   "skipped": {}
+  },
+  "401910098": {
+   "at": "2026-12-13T19:30:35.811048+00:00",
+   "entered": {
+    "1H over blind": 1,
+    "1H under blind": 1,
+    "1Q over blind": 1,
+    "1Q under blind": 1,
+    "2H over blind": 1,
+    "2H under blind": 1,
+    "2Q over blind": 1,
+    "2Q under blind": 1,
+    "3Q over blind": 1,
+    "3Q under": 1,
+    "3Q under blind": 1,
+    "4Q over blind": 1,
+    "4Q under blind": 1
+   },
+   "game": "BOS @ BKN",
+   "lead_min": 29.4,
+   "night": "2026-12-13",
    "priced": 12,
    "skipped": {}
   },
@@ -13105,6 +13128,32 @@
       "POR": "20/24"
      },
      "ticker": "KXNBA1HTOTAL-26DEC12ATLPOR-105"
+    },
+    {
+     "ask": 0.68,
+     "bid": 0.67,
+     "direction": "over",
+     "entered": "2026-12-13T19:30:35.811048+00:00",
+     "game": "BOS @ BKN",
+     "game_id": "401910098",
+     "id": "qlines_1H_over_blind:KXNBA1HTOTAL-26DEC13BOSBKN-105",
+     "lead_min": 29.4,
+     "line": 104.5,
+     "night": "2026-12-13",
+     "no_ask": 0.33,
+     "offset": 0,
+     "price": 0.68,
+     "rule": "qlines_1H_over_blind",
+     "rung": 104.5,
+     "section": "1H",
+     "side": "yes",
+     "start": "2026-12-13T20:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "19/23",
+      "BOS": "14/25"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC13BOSBKN-105"
     }
    ]
   },
@@ -16908,6 +16957,32 @@
       "POR": "18/24"
      },
      "ticker": "KXNBA1HTOTAL-26DEC12ATLPOR-119"
+    },
+    {
+     "ask": 0.23,
+     "bid": 0.22,
+     "direction": "under",
+     "entered": "2026-12-13T19:30:35.811048+00:00",
+     "game": "BOS @ BKN",
+     "game_id": "401910098",
+     "id": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC13BOSBKN-119",
+     "lead_min": 29.4,
+     "line": 119.5,
+     "night": "2026-12-13",
+     "no_ask": 0.78,
+     "offset": 1,
+     "price": 0.78,
+     "rule": "qlines_1H_under_blind",
+     "rung": 118.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-12-13T20:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "13/23",
+      "BOS": "22/25"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC13BOSBKN-119"
     }
    ]
   },
@@ -20766,6 +20841,32 @@
       "POR": "12/24"
      },
      "ticker": "KXNBA1QTOTAL-26DEC12ATLPOR-53"
+    },
+    {
+     "ask": 0.7,
+     "bid": 0.69,
+     "direction": "over",
+     "entered": "2026-12-13T19:30:35.811048+00:00",
+     "game": "BOS @ BKN",
+     "game_id": "401910098",
+     "id": "qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC13BOSBKN-52",
+     "lead_min": 29.4,
+     "line": 51.5,
+     "night": "2026-12-13",
+     "no_ask": 0.31,
+     "offset": 0,
+     "price": 0.7,
+     "rule": "qlines_1Q_over_blind",
+     "rung": 51.5,
+     "section": "1Q",
+     "side": "yes",
+     "start": "2026-12-13T20:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "17/23",
+      "BOS": "16/25"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC13BOSBKN-52"
     }
    ]
   },
@@ -24534,6 +24635,32 @@
       "POR": "16/24"
      },
      "ticker": "KXNBA1QTOTAL-26DEC12ATLPOR-59"
+    },
+    {
+     "ask": 0.32,
+     "bid": 0.31,
+     "direction": "under",
+     "entered": "2026-12-13T19:30:35.811048+00:00",
+     "game": "BOS @ BKN",
+     "game_id": "401910098",
+     "id": "qlines_1Q_under_blind:KXNBA1QTOTAL-26DEC13BOSBKN-60",
+     "lead_min": 29.4,
+     "line": 59.5,
+     "night": "2026-12-13",
+     "no_ask": 0.69,
+     "offset": 0,
+     "price": 0.69,
+     "rule": "qlines_1Q_under_blind",
+     "rung": 59.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-13T20:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "14/23",
+      "BOS": "21/25"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC13BOSBKN-60"
     }
    ]
   },
@@ -27037,6 +27164,32 @@
       "POR": "17/24"
      },
      "ticker": "KXNBA2HTOTAL-26DEC12ATLPOR-102"
+    },
+    {
+     "ask": 0.61,
+     "bid": 0.57,
+     "direction": "over",
+     "entered": "2026-12-13T19:30:35.811048+00:00",
+     "game": "BOS @ BKN",
+     "game_id": "401910098",
+     "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC13BOSBKN-101",
+     "lead_min": 29.4,
+     "line": 100.5,
+     "night": "2026-12-13",
+     "no_ask": 0.43,
+     "offset": 0,
+     "price": 0.61,
+     "rule": "qlines_2H_over_blind",
+     "rung": 100.5,
+     "section": "2H",
+     "side": "yes",
+     "start": "2026-12-13T20:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "19/23",
+      "BOS": "16/25"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC13BOSBKN-101"
     }
    ]
   },
@@ -29264,6 +29417,32 @@
       "POR": "16/24"
      },
      "ticker": "KXNBA2HTOTAL-26DEC12ATLPOR-116"
+    },
+    {
+     "ask": 0.21,
+     "bid": 0.18,
+     "direction": "under",
+     "entered": "2026-12-13T19:30:35.811048+00:00",
+     "game": "BOS @ BKN",
+     "game_id": "401910098",
+     "id": "qlines_2H_under_blind:KXNBA2HTOTAL-26DEC13BOSBKN-115",
+     "lead_min": 29.4,
+     "line": 115.5,
+     "night": "2026-12-13",
+     "no_ask": 0.82,
+     "offset": 1,
+     "price": 0.82,
+     "rule": "qlines_2H_under_blind",
+     "rung": 114.5,
+     "section": "2H",
+     "side": "no",
+     "start": "2026-12-13T20:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "16/23",
+      "BOS": "19/25"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC13BOSBKN-115"
     }
    ]
   },
@@ -32749,6 +32928,32 @@
       "POR": "20/24"
      },
      "ticker": "KXNBA2QTOTAL-26DEC12ATLPOR-51"
+    },
+    {
+     "ask": 0.65,
+     "bid": 0.64,
+     "direction": "over",
+     "entered": "2026-12-13T19:30:35.811048+00:00",
+     "game": "BOS @ BKN",
+     "game_id": "401910098",
+     "id": "qlines_2Q_over_blind:KXNBA2QTOTAL-26DEC13BOSBKN-52",
+     "lead_min": 29.4,
+     "line": 50.5,
+     "night": "2026-12-13",
+     "no_ask": 0.36,
+     "offset": 1,
+     "price": 0.65,
+     "rule": "qlines_2Q_over_blind",
+     "rung": 51.5,
+     "section": "2Q",
+     "side": "yes",
+     "start": "2026-12-13T20:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "19/23",
+      "BOS": "15/25"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC13BOSBKN-52"
     }
    ]
   },
@@ -36564,6 +36769,32 @@
       "POR": "13/24"
      },
      "ticker": "KXNBA2QTOTAL-26DEC12ATLPOR-63"
+    },
+    {
+     "ask": 0.11,
+     "bid": 0.1,
+     "direction": "under",
+     "entered": "2026-12-13T19:30:35.811048+00:00",
+     "game": "BOS @ BKN",
+     "game_id": "401910098",
+     "id": "qlines_2Q_under_blind:KXNBA2QTOTAL-26DEC13BOSBKN-64",
+     "lead_min": 29.4,
+     "line": 63.5,
+     "night": "2026-12-13",
+     "no_ask": 0.9,
+     "offset": 0,
+     "price": 0.9,
+     "rule": "qlines_2Q_under_blind",
+     "rung": 63.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-12-13T20:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "16/23",
+      "BOS": "22/25"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC13BOSBKN-64"
     }
    ]
   },
@@ -40034,6 +40265,32 @@
       "POR": "17/24"
      },
      "ticker": "KXNBA3QTOTAL-26DEC12ATLPOR-54"
+    },
+    {
+     "ask": 0.45,
+     "bid": 0.43,
+     "direction": "over",
+     "entered": "2026-12-13T19:30:35.811048+00:00",
+     "game": "BOS @ BKN",
+     "game_id": "401910098",
+     "id": "qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC13BOSBKN-54",
+     "lead_min": 29.4,
+     "line": 53.5,
+     "night": "2026-12-13",
+     "no_ask": 0.57,
+     "offset": 0,
+     "price": 0.45,
+     "rule": "qlines_3Q_over_blind",
+     "rung": 53.5,
+     "section": "3Q",
+     "side": "yes",
+     "start": "2026-12-13T20:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "13/23",
+      "BOS": "14/25"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC13BOSBKN-54"
     }
    ]
   },
@@ -43470,6 +43727,32 @@
       "POR": "20/24"
      },
      "ticker": "KXNBA3QTOTAL-26DEC12ATLPOR-64"
+    },
+    {
+     "ask": 0.1,
+     "bid": 0.07,
+     "direction": "under",
+     "entered": "2026-12-13T19:30:35.811048+00:00",
+     "game": "BOS @ BKN",
+     "game_id": "401910098",
+     "id": "qlines_3Q_under_blind:KXNBA3QTOTAL-26DEC13BOSBKN-64",
+     "lead_min": 29.4,
+     "line": 64.5,
+     "night": "2026-12-13",
+     "no_ask": 0.93,
+     "offset": 1,
+     "price": 0.93,
+     "rule": "qlines_3Q_under_blind",
+     "rung": 63.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-13T20:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "21/23",
+      "BOS": "22/25"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC13BOSBKN-64"
     }
    ]
   },
@@ -46660,6 +46943,32 @@
       "POR": "16/24"
      },
      "ticker": "KXNBA4QTOTAL-26DEC12ATLPOR-50"
+    },
+    {
+     "ask": 0.6,
+     "bid": 0.57,
+     "direction": "over",
+     "entered": "2026-12-13T19:30:35.811048+00:00",
+     "game": "BOS @ BKN",
+     "game_id": "401910098",
+     "id": "qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC13BOSBKN-49",
+     "lead_min": 29.4,
+     "line": 48.5,
+     "night": "2026-12-13",
+     "no_ask": 0.43,
+     "offset": 0,
+     "price": 0.6,
+     "rule": "qlines_4Q_over_blind",
+     "rung": 48.5,
+     "section": "4Q",
+     "side": "yes",
+     "start": "2026-12-13T20:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "16/23",
+      "BOS": "16/25"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC13BOSBKN-49"
     }
    ]
   },
@@ -50400,6 +50709,32 @@
       "POR": "21/24"
      },
      "ticker": "KXNBA4QTOTAL-26DEC12ATLPOR-62"
+    },
+    {
+     "ask": 0.1,
+     "bid": 0.06,
+     "direction": "under",
+     "entered": "2026-12-13T19:30:35.811048+00:00",
+     "game": "BOS @ BKN",
+     "game_id": "401910098",
+     "id": "qlines_4Q_under_blind:KXNBA4QTOTAL-26DEC13BOSBKN-63",
+     "lead_min": 29.4,
+     "line": 62.5,
+     "night": "2026-12-13",
+     "no_ask": 0.94,
+     "offset": 0,
+     "price": 0.94,
+     "rule": "qlines_4Q_under_blind",
+     "rung": 62.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2026-12-13T20:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "19/23",
+      "BOS": "21/25"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC13BOSBKN-63"
     }
    ]
   },
@@ -54202,6 +54537,33 @@
       "POR": "12/24"
      },
      "ticker": "KXNBA1QTOTAL-26DEC12ATLPOR-53"
+    },
+    {
+     "ask": 0.7,
+     "bid": 0.69,
+     "direction": "over",
+     "entered": "2026-12-13T19:30:35.811048+00:00",
+     "faded_from": "qlines_1Q_over_blind",
+     "game": "BOS @ BKN",
+     "game_id": "401910098",
+     "id": "qlines_fade_qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC13BOSBKN-52",
+     "lead_min": 29.4,
+     "line": 51.5,
+     "night": "2026-12-13",
+     "no_ask": 0.31,
+     "offset": 0,
+     "price": 0.31,
+     "rule": "qlines_fade_qlines_1Q_over_blind",
+     "rung": 51.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-13T20:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "17/23",
+      "BOS": "16/25"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC13BOSBKN-52"
     }
    ]
   },
@@ -56213,6 +56575,33 @@
       "POR": "17/24"
      },
      "ticker": "KXNBA3QTOTAL-26DEC12ATLPOR-54"
+    },
+    {
+     "ask": 0.45,
+     "bid": 0.43,
+     "direction": "over",
+     "entered": "2026-12-13T19:30:35.811048+00:00",
+     "faded_from": "qlines_3Q_over_blind",
+     "game": "BOS @ BKN",
+     "game_id": "401910098",
+     "id": "qlines_fade_qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC13BOSBKN-54",
+     "lead_min": 29.4,
+     "line": 53.5,
+     "night": "2026-12-13",
+     "no_ask": 0.57,
+     "offset": 0,
+     "price": 0.57,
+     "rule": "qlines_fade_qlines_3Q_over_blind",
+     "rung": 53.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-13T20:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BKN": "13/23",
+      "BOS": "14/25"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC13BOSBKN-54"
     }
    ]
   },
@@ -57072,12 +57461,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-09T01:21:02.187889+00:00",
-   "due": 0,
-   "games": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-09T02:00:36.610954+00:00",
    "due": 1,
    "games": 0,
@@ -57376,6 +57759,12 @@
    "due": 0,
    "games": 1,
    "new": 0
+  },
+  {
+   "at": "2026-12-13T19:30:35.811048+00:00",
+   "due": 1,
+   "games": 0,
+   "new": 14
   }
  ],
  "schedule": [
@@ -57384,7 +57773,18 @@
   "2026-12-13T22:00:00+00:00",
   "2026-12-13T23:00:00+00:00",
   "2026-12-14T00:00:00+00:00",
-  "2026-12-14T02:00:00+00:00"
+  "2026-12-14T02:00:00+00:00",
+  "2026-12-15T00:00:00+00:00",
+  "2026-12-15T00:00:00+00:00",
+  "2026-12-15T00:00:00+00:00",
+  "2026-12-15T00:30:00+00:00",
+  "2026-12-15T01:00:00+00:00",
+  "2026-12-15T01:00:00+00:00",
+  "2026-12-15T01:00:00+00:00",
+  "2026-12-15T01:30:00+00:00",
+  "2026-12-15T02:00:00+00:00",
+  "2026-12-15T02:00:00+00:00",
+  "2026-12-15T03:00:00+00:00"
  ],
  "version": "nba-qlines-v1"
 }
