@@ -12146,7 +12146,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-13T16:33:39.401411+00:00",
+ "last_run": "2026-12-13T16:49:04.187643+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -35799,14 +35799,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC13BRIEVE\", \"no\"]]",
    "price": 0.47,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-13T16:31:35.064187+00:00",
    "side": "no",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXEPLTOTAL-26DEC13SUNNFO-3",
@@ -35824,14 +35824,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC13SUNNFO\", \"no\"]]",
    "price": 0.62,
-   "profit": null,
+   "profit": -1.0,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-13T16:31:35.064187+00:00",
    "side": "no",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXSERIEATOTAL-26DEC13INTTOR-3",
@@ -35899,14 +35899,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-Bundesliga-3.5-yes\", [\"X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC13M05SCF\", \"yes\"]]",
    "price": 0.28,
-   "profit": null,
+   "profit": 2.4001,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-13T16:31:35.064187+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXLALIGACORNERS-26DEC13RSOGET-12",
