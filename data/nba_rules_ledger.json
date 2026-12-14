@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-14T06:35:42.320722+00:00",
+ "last_run": "2026-12-14T22:30:41.335294+00:00",
  "rules": {
   "R1": {
    "picks": [
@@ -2940,6 +2940,50 @@
      "ticker": "KXNBATEAMTOTAL-26DEC12ORLPHI-ORL100",
      "title": "Orlando over 99.5 points",
      "why": "ORL O-D- v PHI O-D- \u00b7 cheapest NO 0.29 at 99.5"
+    },
+    {
+     "game": "401910106",
+     "id": "R4:KXNBATEAMTOTAL-26DEC14PHIORL-ORL99",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D+",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-14T22:30:41.335294+00:00",
+     "match": "PHI @ ORL",
+     "price": 0.29,
+     "rule": "R4",
+     "side": "no",
+     "start": "2026-12-15T00:00Z",
+     "status": "open",
+     "strike": 98.5,
+     "team": "ORL",
+     "ticker": "KXNBATEAMTOTAL-26DEC14PHIORL-ORL99",
+     "title": "Orlando over 98.5 points",
+     "why": "ORL O-D- v PHI O-D- \u00b7 cheapest NO 0.29 at 98.5"
+    },
+    {
+     "game": "401910106",
+     "id": "R4:KXNBATEAMTOTAL-26DEC14PHIORL-PHI100",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D+",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-14T22:30:41.335294+00:00",
+     "match": "PHI @ ORL",
+     "price": 0.28,
+     "rule": "R4",
+     "side": "no",
+     "start": "2026-12-15T00:00Z",
+     "status": "open",
+     "strike": 99.5,
+     "team": "PHI",
+     "ticker": "KXNBATEAMTOTAL-26DEC14PHIORL-PHI100",
+     "title": "Philadelphia over 99.5 points",
+     "why": "PHI O-D- v ORL O-D- \u00b7 cheapest NO 0.28 at 99.5"
     }
    ]
   },
@@ -7252,16 +7296,33 @@
      "ticker": "KXNBATEAMTOTAL-26DEC13LACSAS-LAC109",
      "title": "Los Angeles C over 108.5 points",
      "why": "LAC O-D- v SA O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.55"
+    },
+    {
+     "game": "401910105",
+     "id": "R7:KXNBATEAMTOTAL-26DEC14BKNDET-DET110",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O+D-",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-14T22:30:41.335294+00:00",
+     "match": "BKN @ DET",
+     "price": 0.46,
+     "rule": "R7",
+     "side": "no",
+     "start": "2026-12-15T00:00Z",
+     "status": "open",
+     "strike": 109.5,
+     "team": "DET",
+     "ticker": "KXNBATEAMTOTAL-26DEC14BKNDET-DET110",
+     "title": "Detroit over 109.5 points",
+     "why": "DET O-D- v BKN O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.46"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-12-10T23:00:39.059112+00:00",
-   "due": 6,
-   "new": 0
-  },
   {
    "at": "2026-12-10T23:30:34.205707+00:00",
    "due": 8,
@@ -7511,6 +7572,11 @@
    "at": "2026-12-14T06:35:42.320722+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-14T22:30:41.335294+00:00",
+   "due": 3,
+   "new": 3
   }
  ],
  "version": "nba-rules-v1"
