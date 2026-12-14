@@ -1,5 +1,5 @@
 {
- "board_built_at": "2026-12-14T03:30:40+00:00",
+ "board_built_at": "2026-12-14T04:01:08+00:00",
  "collector_error": null,
  "collector_healthy": true,
  "corners_selections": {},
@@ -180,6 +180,41 @@
    "source": "qlines_1H_under_blind",
    "sport": "nba_1h",
    "status": "hit"
+  },
+  "2026-12-14|KXNBA1HTOTAL-26DEC13NOPSAC-119|1st half under 118.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules": {
+   "away": null,
+   "bet": {
+    "kind": "nba_1h_under",
+    "n": 118.5
+   },
+   "date": "2026-12-14",
+   "edge_at_log": null,
+   "first_seen": "2026-12-14",
+   "headline": "1st half under 118.5 points",
+   "home": null,
+   "id": "2026-12-14|KXNBA1HTOTAL-26DEC13NOPSAC-119|1st half under 118.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules",
+   "kickoff": "2026-12-14T02:00Z",
+   "lane": "production",
+   "league": "NBA",
+   "match": "NO @ SAC",
+   "pair": "qlines_1H_under_blind|nba_1h",
+   "price_at_log": 0.52,
+   "published_at": "2026-12-14T04:01:08+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": null,
+   "route": {
+    "claim": "1st half under 118.5 points",
+    "event": "401910103",
+    "market": "KXNBA1HTOTAL-26DEC13NOPSAC-119",
+    "outcome": "1st half over 118.5 points",
+    "outcome_side": "no",
+    "price_at_log": 0.52,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC13NOPSAC-119",
+   "source": "qlines_1H_under_blind",
+   "sport": "nba_1h",
+   "status": "miss"
   }
  },
  "pairs": {
@@ -190,18 +225,18 @@
    "ready_at": "2026-12-13T12:00:00+00:00",
    "route": "moved by hand on 2026-12-13",
    "routing": {
-    "leads": 5,
+    "leads": 6,
     "problem": null,
-    "routed": 5,
+    "routed": 6,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
     "why": []
    },
    "sandbox_clv": null,
-   "sandbox_n": 5,
-   "sandbox_roi": 0.2506,
-   "sandbox_roi_fee": 0.2507,
+   "sandbox_n": 6,
+   "sandbox_roi": 0.0422,
+   "sandbox_roi_fee": 0.0423,
    "timing": {
     "late": [],
     "timed": 0,
@@ -213,5 +248,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-14T03:30:40+00:00"
+ "updated_at": "2026-12-14T04:01:08+00:00"
 }
