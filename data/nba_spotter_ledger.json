@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-14",
  "error": null,
- "last_run": "2026-12-14T22:30:38.146692+00:00",
+ "last_run": "2026-12-14T22:45:34.114840+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -2478,6 +2478,67 @@
    "spread": 5.5,
    "usable": 130
   },
+  "401910104": {
+   "at": "2026-12-14T22:45:34.114840+00:00",
+   "batch": 3,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 1,
+    "spotter_hold": 4,
+    "spotter_hold_threes": 3,
+    "spotter_spike": 0
+   },
+   "game": "TOR @ CHA",
+   "night": "2026-12-14",
+   "out": 60,
+   "skipped": {
+    "no quote": 3,
+    "outside 5-60c": 83,
+    "wide": 19
+   },
+   "spread": 1.5,
+   "usable": 140
+  },
+  "401910105": {
+   "at": "2026-12-14T22:45:34.114840+00:00",
+   "batch": 3,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 4,
+    "spotter_hold_threes": 4,
+    "spotter_spike": 0
+   },
+   "game": "BKN @ DET",
+   "night": "2026-12-14",
+   "out": 60,
+   "skipped": {
+    "no quote": 1,
+    "outside 5-60c": 89
+   },
+   "spread": -9.5,
+   "usable": 134
+  },
+  "401910106": {
+   "at": "2026-12-14T22:45:34.114840+00:00",
+   "batch": 3,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 1,
+    "spotter_spike": 0
+   },
+   "game": "PHI @ ORL",
+   "night": "2026-12-14",
+   "out": 60,
+   "skipped": {
+    "no quote": 1,
+    "outside 5-60c": 91
+   },
+   "spread": 1.5,
+   "usable": 156
+  },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
    "batch": 2,
@@ -4527,6 +4588,99 @@
      ],
      [
       "4395626",
+      "m3"
+     ]
+    ]
+   },
+   "spotter_spike": {
+    "n": 0,
+    "players": []
+   }
+  },
+  "2026-12-14": {
+   "spotter_fade": {
+    "n": 0,
+    "players": []
+   },
+   "spotter_fade_reb": {
+    "n": 1,
+    "players": [
+     [
+      "3032979",
+      "reb"
+     ]
+    ]
+   },
+   "spotter_hold": {
+    "n": 8,
+    "players": [
+     [
+      "4433134",
+      "reb"
+     ],
+     [
+      "4433134",
+      "pts"
+     ],
+     [
+      "5101761",
+      "m3"
+     ],
+     [
+      "4433134",
+      "ast"
+     ],
+     [
+      "4433134",
+      "m3"
+     ],
+     [
+      "3908845",
+      "reb"
+     ],
+     [
+      "3157465",
+      "m3"
+     ],
+     [
+      "3064514",
+      "m3"
+     ]
+    ]
+   },
+   "spotter_hold_threes": {
+    "n": 8,
+    "players": [
+     [
+      "5101761",
+      "m3"
+     ],
+     [
+      "5175643",
+      "m3"
+     ],
+     [
+      "3908845",
+      "m3"
+     ],
+     [
+      "4395724",
+      "m3"
+     ],
+     [
+      "3157465",
+      "m3"
+     ],
+     [
+      "4684272",
+      "m3"
+     ],
+     [
+      "4433134",
+      "m3"
+     ],
+     [
+      "4277847",
       "m3"
      ]
     ]
@@ -12428,6 +12582,31 @@
      "unit": "rebounds",
      "why": "fewer shots than last season",
      "yes_ask": 0.47
+    },
+    {
+     "bid": 0.55,
+     "edge": 0.0522,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "TOR @ CHA",
+     "game_id": "401910104",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC14TORCHA-CHADSCHRODERPG-2",
+     "lead_min": 74.4,
+     "night": "2026-12-14",
+     "p": 0.4922,
+     "pid": "3032979",
+     "player": "Dennis Schr\u00f6der",
+     "price": 0.45,
+     "rule": "spotter_fade_reb",
+     "rung": 2,
+     "side": "no",
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "CHA",
+     "ticker": "KXNBAREB-26DEC14TORCHA-CHADSCHRODERPG-2",
+     "unit": "rebounds",
+     "why": "came off the bench last game",
+     "yes_ask": 0.56
     }
    ]
   },
@@ -12906,6 +13085,34 @@
      "unit": "rebounds",
      "why": "drawn at random from this game's rungs at about the pick's price, NO side",
      "yes_ask": 0.47
+    },
+    {
+     "bid": 0.52,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "TOR @ CHA",
+     "game_id": "401910104",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC14TORCHA-TORIQUICKLEY5-4",
+     "lead_min": 74.4,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC14TORCHA-CHADSCHRODERPG-2",
+     "night": "2026-12-14",
+     "outs": [
+      "RJ Barrett"
+     ],
+     "p": null,
+     "pid": "4395724",
+     "player": "Immanuel Quickley",
+     "price": 0.48,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "TOR",
+     "ticker": "KXNBAREB-26DEC14TORCHA-TORIQUICKLEY5-4",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.53
     }
    ]
   },
@@ -17195,6 +17402,214 @@
      "ticker": "KXNBAREB-26DEC13HOUCHI-CHIJGIDDEY3-6",
      "unit": "rebounds",
      "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.35,
+     "edge": 0.1633,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "TOR @ CHA",
+     "game_id": "401910104",
+     "id": "spotter_hold:KXNBAREB-26DEC14TORCHA-TORSBARNES4-8",
+     "lead_min": 74.4,
+     "night": "2026-12-14",
+     "outs": [
+      "RJ Barrett"
+     ],
+     "p": 0.5233,
+     "pid": "4433134",
+     "player": "Scottie Barnes",
+     "price": 0.36,
+     "rule": "spotter_hold",
+     "rung": 8,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "TOR",
+     "ticker": "KXNBAREB-26DEC14TORCHA-TORSBARNES4-8",
+     "unit": "rebounds",
+     "why": "shots up on last season"
+    },
+    {
+     "bid": 0.37,
+     "edge": 0.1185,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "TOR @ CHA",
+     "game_id": "401910104",
+     "id": "spotter_hold:KXNBAPTS-26DEC14TORCHA-TORSBARNES4-30",
+     "lead_min": 74.4,
+     "night": "2026-12-14",
+     "outs": [
+      "RJ Barrett"
+     ],
+     "p": 0.4985,
+     "pid": "4433134",
+     "player": "Scottie Barnes",
+     "price": 0.38,
+     "rule": "spotter_hold",
+     "rung": 30,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "TOR",
+     "ticker": "KXNBAPTS-26DEC14TORCHA-TORSBARNES4-30",
+     "unit": "points",
+     "why": "shots up on last season"
+    },
+    {
+     "bid": 0.43,
+     "edge": 0.1153,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "BKN @ DET",
+     "game_id": "401910105",
+     "id": "spotter_hold:KXNBA3PT-26DEC14BKNDET-BKNMBROWN0-3",
+     "lead_min": 74.4,
+     "night": "2026-12-14",
+     "outs": [
+      "Trey Murphy III"
+     ],
+     "p": 0.5553,
+     "pid": "5101761",
+     "player": "Mikel Brown Jr.",
+     "price": 0.44,
+     "rule": "spotter_hold",
+     "rung": 3,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "BKN",
+     "ticker": "KXNBA3PT-26DEC14BKNDET-BKNMBROWN0-3",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.51,
+     "edge": 0.1138,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "TOR @ CHA",
+     "game_id": "401910104",
+     "id": "spotter_hold:KXNBAAST-26DEC14TORCHA-TORSBARNES4-6",
+     "lead_min": 74.4,
+     "night": "2026-12-14",
+     "outs": [
+      "RJ Barrett"
+     ],
+     "p": 0.6338,
+     "pid": "4433134",
+     "player": "Scottie Barnes",
+     "price": 0.52,
+     "rule": "spotter_hold",
+     "rung": 6,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "TOR",
+     "ticker": "KXNBAAST-26DEC14TORCHA-TORSBARNES4-6",
+     "unit": "assists",
+     "why": "shots up on last season"
+    },
+    {
+     "bid": 0.24,
+     "edge": 0.1137,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "TOR @ CHA",
+     "game_id": "401910104",
+     "id": "spotter_hold:KXNBA3PT-26DEC14TORCHA-TORSBARNES4-2",
+     "lead_min": 74.4,
+     "night": "2026-12-14",
+     "outs": [
+      "RJ Barrett"
+     ],
+     "p": 0.3837,
+     "pid": "4433134",
+     "player": "Scottie Barnes",
+     "price": 0.27,
+     "rule": "spotter_hold",
+     "rung": 2,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "TOR",
+     "ticker": "KXNBA3PT-26DEC14TORCHA-TORSBARNES4-2",
+     "unit": "threes",
+     "why": "shots up on last season"
+    },
+    {
+     "bid": 0.51,
+     "edge": 0.1125,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "BKN @ DET",
+     "game_id": "401910105",
+     "id": "spotter_hold:KXNBAREB-26DEC14BKNDET-DETJCOLLINS20-6",
+     "lead_min": 74.4,
+     "night": "2026-12-14",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": 0.6325,
+     "pid": "3908845",
+     "player": "John Collins",
+     "price": 0.52,
+     "rule": "spotter_hold",
+     "rung": 6,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBAREB-26DEC14BKNDET-DETJCOLLINS20-6",
+     "unit": "rebounds",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.4,
+     "edge": 0.1071,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "BKN @ DET",
+     "game_id": "401910105",
+     "id": "spotter_hold:KXNBA3PT-26DEC14BKNDET-DETDROBINSON55-4",
+     "lead_min": 74.4,
+     "night": "2026-12-14",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": 0.5171,
+     "pid": "3157465",
+     "player": "Duncan Robinson",
+     "price": 0.41,
+     "rule": "spotter_hold",
+     "rung": 4,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBA3PT-26DEC14BKNDET-DETDROBINSON55-4",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.46,
+     "edge": 0.1058,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "BKN @ DET",
+     "game_id": "401910105",
+     "id": "spotter_hold:KXNBA3PT-26DEC14BKNDET-BKNJRANDLE30-2",
+     "lead_min": 74.4,
+     "night": "2026-12-14",
+     "outs": [
+      "Trey Murphy III"
+     ],
+     "p": 0.5758,
+     "pid": "3064514",
+     "player": "Julius Randle",
+     "price": 0.47,
+     "rule": "spotter_hold",
+     "rung": 2,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "BKN",
+     "ticker": "KXNBA3PT-26DEC14BKNDET-BKNJRANDLE30-2",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
     }
    ]
   },
@@ -21354,6 +21769,205 @@
      "ticker": "KXNBA3PT-26DEC13HOUCHI-CHIJSMITH25-2",
      "unit": "threes",
      "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.38,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "TOR @ CHA",
+     "game_id": "401910104",
+     "id": "spotter_hold_blind:KXNBAPTS-26DEC14TORCHA-CHAGALLEN8-15",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBAREB-26DEC14TORCHA-TORSBARNES4-8",
+     "night": "2026-12-14",
+     "p": null,
+     "pid": "3135045",
+     "player": "Grayson Allen",
+     "price": 0.39,
+     "rule": "spotter_hold_blind",
+     "rung": 15,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "CHA",
+     "ticker": "KXNBAPTS-26DEC14TORCHA-CHAGALLEN8-15",
+     "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.35,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "TOR @ CHA",
+     "game_id": "401910104",
+     "id": "spotter_hold_blind:KXNBA3PT-26DEC14TORCHA-CHANREID0-3",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBAPTS-26DEC14TORCHA-TORSBARNES4-30",
+     "night": "2026-12-14",
+     "p": null,
+     "pid": "4396971",
+     "player": "Naz Reid",
+     "price": 0.36,
+     "rule": "spotter_hold_blind",
+     "rung": 3,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "CHA",
+     "ticker": "KXNBA3PT-26DEC14TORCHA-CHANREID0-3",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.44,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "BKN @ DET",
+     "game_id": "401910105",
+     "id": "spotter_hold_blind:KXNBA3PT-26DEC14BKNDET-BKNNCLOWNEY21-2",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBA3PT-26DEC14BKNDET-BKNMBROWN0-3",
+     "night": "2026-12-14",
+     "outs": [
+      "Trey Murphy III"
+     ],
+     "p": null,
+     "pid": "4712896",
+     "player": "Noah Clowney",
+     "price": 0.45,
+     "rule": "spotter_hold_blind",
+     "rung": 2,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "BKN",
+     "ticker": "KXNBA3PT-26DEC14BKNDET-BKNNCLOWNEY21-2",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.48,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "TOR @ CHA",
+     "game_id": "401910104",
+     "id": "spotter_hold_blind:KXNBAREB-26DEC14TORCHA-TORJSHEAD1-2",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBAAST-26DEC14TORCHA-TORSBARNES4-6",
+     "night": "2026-12-14",
+     "outs": [
+      "RJ Barrett"
+     ],
+     "p": null,
+     "pid": "4432241",
+     "player": "Jamal Shead",
+     "price": 0.53,
+     "rule": "spotter_hold_blind",
+     "rung": 2,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "TOR",
+     "ticker": "KXNBAREB-26DEC14TORCHA-TORJSHEAD1-2",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.28,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "TOR @ CHA",
+     "game_id": "401910104",
+     "id": "spotter_hold_blind:KXNBAPTS-26DEC14TORCHA-CHACWHITE3-25",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBA3PT-26DEC14TORCHA-TORSBARNES4-2",
+     "night": "2026-12-14",
+     "p": null,
+     "pid": "4395651",
+     "player": "Coby White",
+     "price": 0.3,
+     "rule": "spotter_hold_blind",
+     "rung": 25,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "CHA",
+     "ticker": "KXNBAPTS-26DEC14TORCHA-CHACWHITE3-25",
+     "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.48,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "BKN @ DET",
+     "game_id": "401910105",
+     "id": "spotter_hold_blind:KXNBAPRA-26DEC14BKNDET-DETDROBINSON55-20",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBAREB-26DEC14BKNDET-DETJCOLLINS20-6",
+     "night": "2026-12-14",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": null,
+     "pid": "3157465",
+     "player": "Duncan Robinson",
+     "price": 0.49,
+     "rule": "spotter_hold_blind",
+     "rung": 20,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBAPRA-26DEC14BKNDET-DETDROBINSON55-20",
+     "unit": "points+rebounds+assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.41,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "BKN @ DET",
+     "game_id": "401910105",
+     "id": "spotter_hold_blind:KXNBAPRA-26DEC14BKNDET-BKNJRANDLE30-35",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBA3PT-26DEC14BKNDET-DETDROBINSON55-4",
+     "night": "2026-12-14",
+     "outs": [
+      "Trey Murphy III"
+     ],
+     "p": null,
+     "pid": "3064514",
+     "player": "Julius Randle",
+     "price": 0.42,
+     "rule": "spotter_hold_blind",
+     "rung": 35,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "BKN",
+     "ticker": "KXNBAPRA-26DEC14BKNDET-BKNJRANDLE30-35",
+     "unit": "points+rebounds+assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.46,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "BKN @ DET",
+     "game_id": "401910105",
+     "id": "spotter_hold_blind:KXNBA3PT-26DEC14BKNDET-DETJCOLLINS20-2",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBA3PT-26DEC14BKNDET-BKNJRANDLE30-2",
+     "night": "2026-12-14",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": null,
+     "pid": "3908845",
+     "player": "John Collins",
+     "price": 0.47,
+     "rule": "spotter_hold_blind",
+     "rung": 2,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBA3PT-26DEC14BKNDET-DETJCOLLINS20-2",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
     }
    ]
   },
@@ -21907,6 +22521,214 @@
      "ticker": "KXNBA3PT-26DEC13HOUCHI-CHITJONES30-1",
      "unit": "threes",
      "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.23,
+     "edge": 0.0958,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "BKN @ DET",
+     "game_id": "401910105",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC14BKNDET-BKNMBROWN0-4",
+     "lead_min": 74.4,
+     "night": "2026-12-14",
+     "outs": [
+      "Trey Murphy III"
+     ],
+     "p": 0.3358,
+     "pid": "5101761",
+     "player": "Mikel Brown Jr.",
+     "price": 0.24,
+     "rule": "spotter_hold_threes",
+     "rung": 4,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "BKN",
+     "ticker": "KXNBA3PT-26DEC14BKNDET-BKNMBROWN0-4",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.51,
+     "edge": 0.0938,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "BKN @ DET",
+     "game_id": "401910105",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC14BKNDET-BKNEDEMIN8-2",
+     "lead_min": 74.4,
+     "night": "2026-12-14",
+     "outs": [
+      "Trey Murphy III"
+     ],
+     "p": 0.6138,
+     "pid": "5175643",
+     "player": "Egor D\u00ebmin",
+     "price": 0.52,
+     "rule": "spotter_hold_threes",
+     "rung": 2,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "BKN",
+     "ticker": "KXNBA3PT-26DEC14BKNDET-BKNEDEMIN8-2",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.46,
+     "edge": 0.0886,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "BKN @ DET",
+     "game_id": "401910105",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC14BKNDET-DETJCOLLINS20-2",
+     "lead_min": 74.4,
+     "night": "2026-12-14",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": 0.5586,
+     "pid": "3908845",
+     "player": "John Collins",
+     "price": 0.47,
+     "rule": "spotter_hold_threes",
+     "rung": 2,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBA3PT-26DEC14BKNDET-DETJCOLLINS20-2",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.48,
+     "edge": 0.0884,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "TOR @ CHA",
+     "game_id": "401910104",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC14TORCHA-TORIQUICKLEY5-3",
+     "lead_min": 74.4,
+     "night": "2026-12-14",
+     "outs": [
+      "RJ Barrett"
+     ],
+     "p": 0.5784,
+     "pid": "4395724",
+     "player": "Immanuel Quickley",
+     "price": 0.49,
+     "rule": "spotter_hold_threes",
+     "rung": 3,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "TOR",
+     "ticker": "KXNBA3PT-26DEC14TORCHA-TORIQUICKLEY5-3",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.23,
+     "edge": 0.0865,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "BKN @ DET",
+     "game_id": "401910105",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC14BKNDET-DETDROBINSON55-5",
+     "lead_min": 74.4,
+     "night": "2026-12-14",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": 0.3265,
+     "pid": "3157465",
+     "player": "Duncan Robinson",
+     "price": 0.24,
+     "rule": "spotter_hold_threes",
+     "rung": 5,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBA3PT-26DEC14BKNDET-DETDROBINSON55-5",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.35,
+     "edge": 0.0618,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "TOR @ CHA",
+     "game_id": "401910104",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC14TORCHA-TORJWALTER14-3",
+     "lead_min": 74.4,
+     "night": "2026-12-14",
+     "outs": [
+      "RJ Barrett"
+     ],
+     "p": 0.4218,
+     "pid": "4684272",
+     "player": "Ja'Kobe Walter",
+     "price": 0.36,
+     "rule": "spotter_hold_threes",
+     "rung": 3,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "TOR",
+     "ticker": "KXNBA3PT-26DEC14TORCHA-TORJWALTER14-3",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.09,
+     "edge": 0.0614,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "TOR @ CHA",
+     "game_id": "401910104",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC14TORCHA-TORSBARNES4-3",
+     "lead_min": 74.4,
+     "night": "2026-12-14",
+     "outs": [
+      "RJ Barrett"
+     ],
+     "p": 0.1614,
+     "pid": "4433134",
+     "player": "Scottie Barnes",
+     "price": 0.1,
+     "rule": "spotter_hold_threes",
+     "rung": 3,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "TOR",
+     "ticker": "KXNBA3PT-26DEC14TORCHA-TORSBARNES4-3",
+     "unit": "threes",
+     "why": "shots up on last season"
+    },
+    {
+     "bid": 0.51,
+     "edge": 0.0602,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "PHI @ ORL",
+     "game_id": "401910106",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC14PHIORL-ORLWCARTER34-1",
+     "lead_min": 74.4,
+     "night": "2026-12-14",
+     "outs": [
+      "Franz Wagner"
+     ],
+     "p": 0.5802,
+     "pid": "4277847",
+     "player": "Wendell Carter Jr.",
+     "price": 0.52,
+     "rule": "spotter_hold_threes",
+     "rung": 1,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "ORL",
+     "ticker": "KXNBA3PT-26DEC14PHIORL-ORLWCARTER34-1",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
     }
    ]
   },
@@ -22428,6 +23250,205 @@
      "status": "lost",
      "team": "HOU",
      "ticker": "KXNBA3PT-26DEC13HOUCHI-HOUFVANVLEET5-3",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.25,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "BKN @ DET",
+     "game_id": "401910105",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC14BKNDET-BKNDSHARPE20-1",
+     "lead_min": 74.4,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC14BKNDET-BKNMBROWN0-4",
+     "night": "2026-12-14",
+     "outs": [
+      "Trey Murphy III"
+     ],
+     "p": null,
+     "pid": "4432194",
+     "player": "Day'Ron Sharpe",
+     "price": 0.26,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 1,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "BKN",
+     "ticker": "KXNBA3PT-26DEC14BKNDET-BKNDSHARPE20-1",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.54,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "BKN @ DET",
+     "game_id": "401910105",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC14BKNDET-BKNDWOLF2-2",
+     "lead_min": 74.4,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC14BKNDET-BKNEDEMIN8-2",
+     "night": "2026-12-14",
+     "outs": [
+      "Trey Murphy III"
+     ],
+     "p": null,
+     "pid": "5107173",
+     "player": "Danny Wolf",
+     "price": 0.55,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 2,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "BKN",
+     "ticker": "KXNBA3PT-26DEC14BKNDET-BKNDWOLF2-2",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.45,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "BKN @ DET",
+     "game_id": "401910105",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC14BKNDET-DETKHUERTERSF-2",
+     "lead_min": 74.4,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC14BKNDET-DETJCOLLINS20-2",
+     "night": "2026-12-14",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": null,
+     "pid": "4066372",
+     "player": "Kevin Huerter",
+     "price": 0.46,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 2,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBA3PT-26DEC14BKNDET-DETKHUERTERSF-2",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.51,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "TOR @ CHA",
+     "game_id": "401910104",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC14TORCHA-CHACWHITE3-3",
+     "lead_min": 74.4,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC14TORCHA-TORIQUICKLEY5-3",
+     "night": "2026-12-14",
+     "p": null,
+     "pid": "4395651",
+     "player": "Coby White",
+     "price": 0.52,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 3,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "CHA",
+     "ticker": "KXNBA3PT-26DEC14TORCHA-CHACWHITE3-3",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.25,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "BKN @ DET",
+     "game_id": "401910105",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC14BKNDET-BKNDSHARPE20-1",
+     "lead_min": 74.4,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC14BKNDET-DETDROBINSON55-5",
+     "night": "2026-12-14",
+     "outs": [
+      "Trey Murphy III"
+     ],
+     "p": null,
+     "pid": "4432194",
+     "player": "Day'Ron Sharpe",
+     "price": 0.26,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 1,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "BKN",
+     "ticker": "KXNBA3PT-26DEC14BKNDET-BKNDSHARPE20-1",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.32,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "TOR @ CHA",
+     "game_id": "401910104",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC14TORCHA-CHABMILLER24-4",
+     "lead_min": 74.4,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC14TORCHA-TORJWALTER14-3",
+     "night": "2026-12-14",
+     "p": null,
+     "pid": "4433287",
+     "player": "Brandon Miller",
+     "price": 0.33,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 4,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "CHA",
+     "ticker": "KXNBA3PT-26DEC14TORCHA-CHABMILLER24-4",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.1,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "TOR @ CHA",
+     "game_id": "401910104",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC14TORCHA-CHAGALLEN8-5",
+     "lead_min": 74.4,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC14TORCHA-TORSBARNES4-3",
+     "night": "2026-12-14",
+     "p": null,
+     "pid": "3135045",
+     "player": "Grayson Allen",
+     "price": 0.12,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 5,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "CHA",
+     "ticker": "KXNBA3PT-26DEC14TORCHA-CHAGALLEN8-5",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.47,
+     "entered": "2026-12-14T22:45:34.114840+00:00",
+     "game": "PHI @ ORL",
+     "game_id": "401910106",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC14PHIORL-PHIVEDGECOMBE77-2",
+     "lead_min": 74.4,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC14PHIORL-ORLWCARTER34-1",
+     "night": "2026-12-14",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": null,
+     "pid": "5124612",
+     "player": "VJ Edgecombe",
+     "price": 0.48,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 2,
+     "start": "2026-12-15T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBA3PT-26DEC14PHIORL-PHIVEDGECOMBE77-2",
      "unit": "threes",
      "why": "drawn at random from this game's rungs at about the pick's price"
     }
@@ -30692,12 +31713,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-05T04:30:30.601027+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-05T05:00:31.094202+00:00",
    "box": 0,
    "due": 0,
@@ -30996,6 +32011,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-14T22:45:34.114840+00:00",
+   "box": 0,
+   "due": 3,
+   "new": 34
   }
  ],
  "schedule": [
