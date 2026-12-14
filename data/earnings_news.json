@@ -81,7 +81,7 @@
    "time": "after-hours"
   }
  ],
- "calendar_at": "2026-12-14T21:00:53Z",
+ "calendar_at": "2026-12-14T22:00:42Z",
  "kpi_reads": [
   {
    "at": "2026-11-07T03:49:31Z",
@@ -10340,7 +10340,7 @@
    "sym": "COST"
   }
  ],
- "last_run": "2026-12-14T21:01:42Z",
+ "last_run": "2026-12-14T22:01:28Z",
  "predictions": [
   {
    "call": {
@@ -11436,23 +11436,54 @@
    "sym": "WMT"
   },
   {
+   "baselines": {
+    "random": {
+     "entry": 1.8921,
+     "entry_ts": 1796677500,
+     "exit": 1.9727,
+     "exit_ts": 1797282000,
+     "net": -0.044998,
+     "status": "settled"
+    },
+    "spy": {
+     "entry": 14.4189,
+     "entry_ts": 1796677500,
+     "exit": 13.9469,
+     "exit_ts": 1797282000,
+     "net": -0.035135,
+     "status": "settled"
+    },
+    "up": {
+     "entry": 1.8968,
+     "entry_ts": 1796677200,
+     "exit": 1.9664,
+     "exit_ts": 1797282300,
+     "net": 0.034293,
+     "status": "settled"
+    }
+   },
    "call": {
     "entry": 1.8968,
     "entry_ts": 1796677200,
-    "status": "open"
+    "exit": 1.9664,
+    "exit_ts": 1797282300,
+    "net": 0.034293,
+    "status": "settled"
    },
    "entry_due": "2026-12-07T21:00:00Z",
    "exit_due": "2026-12-14T21:00:00Z",
    "family": "runup",
+   "graded_at": "2026-12-14T22:01:27Z",
    "id": "runup:ORCL:2026-12-14",
    "logged_at": "2026-11-23T05:01:24Z",
+   "net": 0.034293,
    "perp": "KXORCLPERP",
    "random_side": -1,
    "reason": "Up into the 2026-12-14 report (after-hours).",
    "report": "2026-12-14",
    "report_time": "after-hours",
    "side": 1,
-   "status": "open",
+   "status": "settled",
    "sym": "ORCL"
   },
   {
