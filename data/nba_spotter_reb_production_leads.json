@@ -1,5 +1,5 @@
 {
- "board_built_at": "2026-12-14T00:30:51+00:00",
+ "board_built_at": "2026-12-14T01:01:12+00:00",
  "collector_error": null,
  "collector_healthy": true,
  "corners_selections": {},
@@ -77,6 +77,44 @@
    "source": "spotter_fade_reb",
    "sport": "nba_reb",
    "status": "miss"
+  },
+  "2026-12-14|KXNBAREB-26DEC13NOPSAC-NOPJGREEN4-4|Jalen Green under 4 rebounds \u00b7 NBA Spotter \u00b7 fade \u00b7 rebounds \u00b7 Dec 13 rules": {
+   "away": null,
+   "bet": {
+    "kind": "nba_reb_no",
+    "n": 4.0,
+    "player": "Jalen Green"
+   },
+   "date": "2026-12-14",
+   "edge_at_log": null,
+   "first_seen": "2026-12-14",
+   "headline": "Jalen Green under 4 rebounds",
+   "home": null,
+   "id": "2026-12-14|KXNBAREB-26DEC13NOPSAC-NOPJGREEN4-4|Jalen Green under 4 rebounds \u00b7 NBA Spotter \u00b7 fade \u00b7 rebounds \u00b7 Dec 13 rules",
+   "kickoff": "2026-12-14T02:00Z",
+   "lane": "production",
+   "last_seen": "2026-12-14",
+   "last_seen_at": "2026-12-14T01:01:12+00:00",
+   "league": "NBA",
+   "match": "NO @ SAC",
+   "pair": "spotter_fade_reb|nba_reb",
+   "price_at_log": 0.54,
+   "published_at": "2026-12-14T01:01:12+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 58,
+   "route": {
+    "claim": "Jalen Green under 4 rebounds",
+    "event": "401910103",
+    "market": "KXNBAREB-26DEC13NOPSAC-NOPJGREEN4-4",
+    "outcome": "Jalen Green: 4+ rebounds",
+    "outcome_side": "no",
+    "price_at_log": 0.54,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "spotter_fade_reb:KXNBAREB-26DEC13NOPSAC-NOPJGREEN4-4",
+   "source": "spotter_fade_reb",
+   "sport": "nba_reb",
+   "status": "pending"
   }
  },
  "pairs": {
@@ -87,9 +125,9 @@
    "ready_at": "2026-12-13T12:00:00+00:00",
    "route": "moved by hand on 2026-12-13",
    "routing": {
-    "leads": 2,
+    "leads": 3,
     "problem": null,
-    "routed": 2,
+    "routed": 3,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -101,8 +139,8 @@
    "sandbox_roi_fee": -1.0,
    "timing": {
     "late": [],
-    "timed": 0,
-    "under_target": 0
+    "timed": 1,
+    "under_target": 1
    }
   }
  },
@@ -110,5 +148,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-14T00:30:51+00:00"
+ "updated_at": "2026-12-14T01:01:12+00:00"
 }
