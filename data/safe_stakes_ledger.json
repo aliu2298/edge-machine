@@ -649,6 +649,51 @@
     }
    ],
    "result": "W"
+  },
+  {
+   "id": "Dg4f51IR2mZ",
+   "type": "multi",
+   "posted_utc": "2026-12-13T08:56Z",
+   "first_kickoff_utc": "2026-12-13T14:00Z",
+   "quoted_odds": 2.0,
+   "legs": [
+    {
+     "league": "La Liga",
+     "home": "Real Madrid",
+     "away": "Osasuna",
+     "kickoff": "2026-12-13T20:00Z",
+     "kind": "match_result",
+     "team": "Real Madrid",
+     "text": "Real Madrid win v Osasuna"
+    },
+    {
+     "league": "La Liga",
+     "home": "Real Madrid",
+     "away": "Osasuna",
+     "kickoff": "2026-12-13T20:00Z",
+     "kind": "total_gte",
+     "n": 3,
+     "text": "Real Madrid v Osasuna over 2 goals"
+    },
+    {
+     "league": "Serie A",
+     "home": "Internazionale",
+     "away": "Torino",
+     "kickoff": "2026-12-13T14:00Z",
+     "kind": "match_result",
+     "team": "Internazionale",
+     "text": "Inter Milan win v Torino"
+    },
+    {
+     "league": "Premier League",
+     "home": "Arsenal",
+     "away": "AFC Bournemouth",
+     "kickoff": "2026-12-13T14:00Z",
+     "kind": "other",
+     "text": "Arsenal 1-4 team goals v Bournemouth"
+    }
+   ],
+   "result": "L"
   }
  ]
 }
