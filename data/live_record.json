@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T16:07Z",
+ "generated": "2026-12-14T17:07Z",
  "lane_note": "own-state lanes: each entry as a trade after fees (the lane's own fill, the sells it logged, the unsold remainder at the market's settled result); a bet is flat when exited at cost (within +-2% before or after fees), won above +2% after fees, else lost. Entries with a tip before 2026-11-06 18:07Z are reconstructed from the exchange order list; later ones use the sell fills the follower logged",
  "lanes": {
   "arg_dip": [
@@ -7320,7 +7320,9 @@
      "w": 1.0
     }
    ],
-   "refused": {}
+   "refused": {
+    "econ_nc_yes:KXDIESELD-26DEC14-T5.240": "price outside the band at the follower's read"
+   }
   },
   "ere_o15|soccer_o15": {
    "entered": "2026-11-22T19:19:22+00:00",
@@ -7499,7 +7501,7 @@
      "r": -1.0,
      "side": "no",
      "st": "lost",
-     "w": 1.0
+     "w": 1.03
     },
     {
      "at": "2026-12-04",
@@ -7508,10 +7510,22 @@
      "r": -1.0,
      "side": "no",
      "st": "lost",
-     "w": 0.97
+     "w": 1.0
+    },
+    {
+     "at": "2026-12-14",
+     "id": "gas_week_cheap_no:KXAAAGASW-26DEC21-3.3000",
+     "ko": "2026-12-14T21:01",
+     "r": null,
+     "side": "no",
+     "st": "open",
+     "w": 0.87
     }
    ],
-   "refused": {}
+   "refused": {
+    "gas_week_cheap_no:KXAAAGASW-26DEC21-3.2600": "outside the price band",
+    "gas_week_cheap_no:KXAAAGASW-26DEC21-3.2800": "outside the price band"
+   }
   },
   "o15_ranked|soccer_o15_intl": {
    "entered": "2026-11-22T19:19:22+00:00",
