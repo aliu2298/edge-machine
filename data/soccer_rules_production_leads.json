@@ -1,5 +1,5 @@
 {
- "board_built_at": "2026-12-14T18:16:36+00:00",
+ "board_built_at": "2026-12-14T18:31:37+00:00",
  "collector_error": null,
  "collector_healthy": {
   "sr_a2": true,
@@ -187,6 +187,43 @@
    "sport": "soccer_u35",
    "status": "miss"
   },
+  "2026-12-14|Espanyol|Celta Vigo|Under 3.5 goals \u00b7 La Liga O\u2212D\u2212 v O\u2212D+ \u00b7 under 3.5": {
+   "away": "Celta Vigo",
+   "bet": {
+    "kind": "total_lte",
+    "n": 3
+   },
+   "date": "2026-12-14",
+   "edge_at_log": null,
+   "first_seen": "2026-12-14",
+   "headline": "Under 3.5 goals",
+   "home": "Espanyol",
+   "id": "2026-12-14|Espanyol|Celta Vigo|Under 3.5 goals \u00b7 La Liga O\u2212D\u2212 v O\u2212D+ \u00b7 under 3.5",
+   "kickoff": "2026-12-14T20:00Z",
+   "lane": "production",
+   "last_seen": "2026-12-14",
+   "last_seen_at": "2026-12-14T18:31:37+00:00",
+   "league": "La Liga",
+   "match": "Espanyol v Celta Vigo",
+   "pair": "sr_a3|soccer_u35",
+   "price_at_log": 0.76,
+   "published_at": "2026-12-14T18:31:37+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 88,
+   "route": {
+    "claim": "Under 3.5 goals",
+    "event": "KXLALIGATOTAL-26DEC14ESPRCC",
+    "market": "KXLALIGATOTAL-26DEC14ESPRCC-4",
+    "outcome": "Over 3.5 goals scored",
+    "outcome_side": "no",
+    "price_at_log": 0.76,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "sr_a3:KXLALIGATOTAL-26DEC14ESPRCC-4",
+   "source": "sr_a3",
+   "sport": "soccer_u35",
+   "status": "pending"
+  },
   "2026-12-14|Juventus|Monza|Over 2.5 goals \u00b7 Serie A O+D\u2212 v O+D+ \u00b7 over 2.5": {
    "away": "Monza",
    "bet": {
@@ -202,7 +239,7 @@
    "kickoff": "2026-12-14T19:45Z",
    "lane": "production",
    "last_seen": "2026-12-14",
-   "last_seen_at": "2026-12-14T18:16:36+00:00",
+   "last_seen_at": "2026-12-14T18:31:37+00:00",
    "league": "Serie A",
    "match": "Juventus v Monza",
    "pair": "sr_c3|soccer_o25",
@@ -258,9 +295,9 @@
    "ready_at": "2026-11-06T15:00:00+00:00",
    "route": "moved by hand on 2026-11-06",
    "routing": {
-    "leads": 1,
+    "leads": 2,
     "problem": null,
-    "routed": 1,
+    "routed": 2,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -272,7 +309,7 @@
    "sandbox_roi_fee": 0.2821,
    "timing": {
     "late": [],
-    "timed": 0,
+    "timed": 1,
     "under_target": 0
    }
   },
@@ -356,5 +393,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-14T18:16:36+00:00"
+ "updated_at": "2026-12-14T18:31:37+00:00"
 }
