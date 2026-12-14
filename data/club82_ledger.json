@@ -24,9 +24,9 @@
    },
    {
     "median": 1.5,
-    "n": 22,
+    "n": 23,
     "name": "Real Madrid",
-    "rate": 0.7727,
+    "rate": 0.7826,
     "safe": 0.5
    },
    {
@@ -38,9 +38,9 @@
    },
    {
     "median": 0.5,
-    "n": 14,
+    "n": 15,
     "name": "AC Milan",
-    "rate": 0.7143,
+    "rate": 0.6667,
     "safe": 0.5
    },
    {
@@ -87,9 +87,9 @@
    },
    {
     "median": 0.5,
-    "n": 12,
+    "n": 13,
     "name": "Bayer Leverkusen",
-    "rate": 0.9167,
+    "rate": 0.9231,
     "safe": 1.5
    },
    {
@@ -185,9 +185,9 @@
    },
    {
     "median": 0.5,
-    "n": 13,
+    "n": 14,
     "name": "Marseille",
-    "rate": 0.6923,
+    "rate": 0.7143,
     "safe": 0.5
    },
    {
@@ -216,6 +216,13 @@
     "n": 16,
     "name": "Racing Santander",
     "rate": 0.625,
+    "safe": null
+   },
+   {
+    "median": 0.5,
+    "n": 17,
+    "name": "Real Sociedad",
+    "rate": 0.5294,
     "safe": null
    },
    {
@@ -262,9 +269,9 @@
    },
    {
     "median": 0.5,
-    "n": 12,
+    "n": 13,
     "name": "Werder Bremen",
-    "rate": 0.6667,
+    "rate": 0.6154,
     "safe": 0.5
    },
    {
@@ -320,13 +327,6 @@
     "median": 0.0,
     "n": 14,
     "name": "Nice",
-    "rate": 0.5,
-    "safe": null
-   },
-   {
-    "median": 0.0,
-    "n": 16,
-    "name": "Real Sociedad",
     "rate": 0.5,
     "safe": null
    },
@@ -423,9 +423,9 @@
    },
    {
     "median": -0.5,
-    "n": 14,
+    "n": 15,
     "name": "Crystal Palace",
-    "rate": 0.4286,
+    "rate": 0.4667,
     "safe": null
    },
    {
@@ -556,9 +556,9 @@
    },
    {
     "median": -0.5,
-    "n": 13,
+    "n": 14,
     "name": "Lyon",
-    "rate": 0.4615,
+    "rate": 0.4286,
     "safe": null
    },
    {
@@ -570,9 +570,9 @@
    },
    {
     "median": -0.5,
-    "n": 20,
+    "n": 21,
     "name": "Manchester United",
-    "rate": 0.35,
+    "rate": 0.3333,
     "safe": null
    },
    {
@@ -584,9 +584,9 @@
    },
    {
     "median": -0.5,
-    "n": 20,
+    "n": 21,
     "name": "Napoli",
-    "rate": 0.4,
+    "rate": 0.381,
     "safe": null
    },
    {
@@ -598,9 +598,9 @@
    },
    {
     "median": -0.5,
-    "n": 15,
+    "n": 16,
     "name": "Osasuna",
-    "rate": 0.3333,
+    "rate": 0.3125,
     "safe": null
    },
    {
@@ -745,9 +745,9 @@
    },
    {
     "median": -1.5,
-    "n": 15,
+    "n": 16,
     "name": "Getafe",
-    "rate": 0.0667,
+    "rate": 0.0625,
     "safe": null
    },
    {
@@ -866,9 +866,9 @@
    },
    {
     "median": 1.5,
-    "n": 15,
+    "n": 16,
     "name": "Getafe",
-    "rate": 0.8667,
+    "rate": 0.875,
     "safe": 3.5
    },
    {
@@ -908,10 +908,10 @@
    },
    {
     "median": 1.5,
-    "n": 13,
-    "name": "Lyon",
-    "rate": 0.7692,
-    "safe": 4.5
+    "n": 21,
+    "name": "Napoli",
+    "rate": 0.6667,
+    "safe": 5.5
    },
    {
     "median": 1.5,
@@ -922,10 +922,10 @@
    },
    {
     "median": 1.5,
-    "n": 15,
+    "n": 16,
     "name": "Osasuna",
-    "rate": 0.8,
-    "safe": 4.5
+    "rate": 0.75,
+    "safe": 5.5
    },
    {
     "median": 1.5,
@@ -1034,17 +1034,17 @@
    },
    {
     "median": 1.0,
+    "n": 14,
+    "name": "Lyon",
+    "rate": 0.7857,
+    "safe": 4.5
+   },
+   {
+    "median": 1.0,
     "n": 16,
     "name": "M\u00e1laga",
     "rate": 0.625,
     "safe": 7.5
-   },
-   {
-    "median": 1.0,
-    "n": 20,
-    "name": "Napoli",
-    "rate": 0.65,
-    "safe": 5.5
    },
    {
     "median": 1.0,
@@ -1076,9 +1076,9 @@
    },
    {
     "median": 0.5,
-    "n": 14,
+    "n": 15,
     "name": "AC Milan",
-    "rate": 0.6429,
+    "rate": 0.6667,
     "safe": 5.5
    },
    {
@@ -1230,9 +1230,16 @@
    },
    {
     "median": 0.5,
-    "n": 13,
+    "n": 21,
+    "name": "Manchester United",
+    "rate": 0.5238,
+    "safe": 5.5
+   },
+   {
+    "median": 0.5,
+    "n": 14,
     "name": "Marseille",
-    "rate": 0.6154,
+    "rate": 0.6429,
     "safe": 5.5
    },
    {
@@ -1328,22 +1335,8 @@
    },
    {
     "median": 0.0,
-    "n": 20,
-    "name": "Manchester United",
-    "rate": 0.5,
-    "safe": 5.5
-   },
-   {
-    "median": 0.0,
     "n": 16,
     "name": "Racing Santander",
-    "rate": 0.5,
-    "safe": 5.5
-   },
-   {
-    "median": 0.0,
-    "n": 22,
-    "name": "Real Madrid",
     "rate": 0.5,
     "safe": 5.5
    },
@@ -1377,9 +1370,9 @@
    },
    {
     "median": -0.5,
-    "n": 12,
+    "n": 13,
     "name": "Bayer Leverkusen",
-    "rate": 0.4167,
+    "rate": 0.4615,
     "safe": 5.5
    },
    {
@@ -1401,6 +1394,13 @@
     "n": 15,
     "name": "Coventry City",
     "rate": 0.4667,
+    "safe": 5.5
+   },
+   {
+    "median": -0.5,
+    "n": 15,
+    "name": "Crystal Palace",
+    "rate": 0.4,
     "safe": 5.5
    },
    {
@@ -1482,9 +1482,16 @@
    },
    {
     "median": -0.5,
-    "n": 16,
+    "n": 23,
+    "name": "Real Madrid",
+    "rate": 0.4783,
+    "safe": 5.5
+   },
+   {
+    "median": -0.5,
+    "n": 17,
     "name": "Real Sociedad",
-    "rate": 0.4375,
+    "rate": 0.4706,
     "safe": 5.5
    },
    {
@@ -1496,9 +1503,9 @@
    },
    {
     "median": -0.5,
-    "n": 12,
+    "n": 13,
     "name": "Werder Bremen",
-    "rate": 0.3333,
+    "rate": 0.3846,
     "safe": 5.5
    },
    {
@@ -1507,13 +1514,6 @@
     "name": "AEK Athens",
     "rate": 0.3333,
     "safe": null
-   },
-   {
-    "median": -1.0,
-    "n": 14,
-    "name": "Crystal Palace",
-    "rate": 0.3571,
-    "safe": 5.5
    },
    {
     "median": -1.0,
@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-13",
- "last_run": "2026-12-13T19:15:32.148813+00:00",
+ "last_run": "2026-12-14T05:07:43.024407+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -14920,11 +14920,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-08T18:00:38.068756+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-08T19:00:39.148173+00:00",
    "due": 0,
    "new": 0
@@ -15173,11 +15168,14 @@
    "at": "2026-12-13T19:15:32.148813+00:00",
    "due": 1,
    "new": 0
+  },
+  {
+   "at": "2026-12-14T05:07:43.024407+00:00",
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
-  "2026-12-13T19:45Z",
-  "2026-12-13T20:00Z",
   "2026-12-14T17:30Z",
   "2026-12-14T19:45Z",
   "2026-12-14T20:00Z"
@@ -15206,10 +15204,10 @@
    },
    {
     "hits": 1,
-    "n": 15,
+    "n": 16,
     "name": "Getafe",
     "qualifies": false,
-    "rate": 0.06666666666666667,
+    "rate": 0.0625,
     "since": null
    },
    {
@@ -15293,11 +15291,11 @@
     "since": null
    },
    {
-    "hits": 9,
-    "n": 13,
+    "hits": 10,
+    "n": 14,
     "name": "Marseille",
     "qualifies": false,
-    "rate": 0.6923076923076923,
+    "rate": 0.7142857142857143,
     "since": null
    },
    {
@@ -15333,11 +15331,11 @@
     "since": null
    },
    {
-    "hits": 8,
-    "n": 16,
+    "hits": 9,
+    "n": 17,
     "name": "Real Sociedad",
     "qualifies": false,
-    "rate": 0.5,
+    "rate": 0.5294117647058824,
     "since": null
    },
    {
@@ -15350,10 +15348,10 @@
    },
    {
     "hits": 7,
-    "n": 20,
+    "n": 21,
     "name": "Manchester United",
     "qualifies": false,
-    "rate": 0.35,
+    "rate": 0.3333333333333333,
     "since": null
    },
    {
@@ -15365,11 +15363,11 @@
     "since": null
    },
    {
-    "hits": 6,
-    "n": 14,
+    "hits": 7,
+    "n": 15,
     "name": "Crystal Palace",
     "qualifies": false,
-    "rate": 0.42857142857142855,
+    "rate": 0.4666666666666667,
     "since": null
    },
    {
@@ -15502,10 +15500,10 @@
    },
    {
     "hits": 8,
-    "n": 20,
+    "n": 21,
     "name": "Napoli",
     "qualifies": false,
-    "rate": 0.4,
+    "rate": 0.38095238095238093,
     "since": null
    },
    {
@@ -15566,10 +15564,10 @@
    },
    {
     "hits": 6,
-    "n": 13,
+    "n": 14,
     "name": "Lyon",
     "qualifies": false,
-    "rate": 0.46153846153846156,
+    "rate": 0.42857142857142855,
     "since": null
    },
    {
@@ -15589,11 +15587,11 @@
     "since": null
    },
    {
-    "hits": 17,
-    "n": 22,
+    "hits": 18,
+    "n": 23,
     "name": "Real Madrid",
     "qualifies": false,
-    "rate": 0.7727272727272727,
+    "rate": 0.782608695652174,
     "since": null
    },
    {
@@ -15750,10 +15748,10 @@
    },
    {
     "hits": 10,
-    "n": 14,
+    "n": 15,
     "name": "AC Milan",
     "qualifies": false,
-    "rate": 0.7142857142857143,
+    "rate": 0.6666666666666666,
     "since": null
    },
    {
@@ -15782,10 +15780,10 @@
    },
    {
     "hits": 5,
-    "n": 15,
+    "n": 16,
     "name": "Osasuna",
     "qualifies": false,
-    "rate": 0.3333333333333333,
+    "rate": 0.3125,
     "since": null
    },
    {
@@ -15909,11 +15907,11 @@
     "since": null
    },
    {
-    "hits": 11,
-    "n": 12,
+    "hits": 12,
+    "n": 13,
     "name": "Bayer Leverkusen",
     "qualifies": true,
-    "rate": 0.9166666666666666,
+    "rate": 0.9230769230769231,
     "since": "2026-10-31"
    },
    {
@@ -15942,10 +15940,10 @@
    },
    {
     "hits": 8,
-    "n": 12,
+    "n": 13,
     "name": "Werder Bremen",
     "qualifies": false,
-    "rate": 0.6666666666666666,
+    "rate": 0.6153846153846154,
     "since": null
    },
    {
@@ -16095,11 +16093,11 @@
     "since": null
    },
    {
-    "hits": 13,
-    "n": 15,
+    "hits": 14,
+    "n": 16,
     "name": "Getafe",
     "qualifies": true,
-    "rate": 0.8666666666666667,
+    "rate": 0.875,
     "since": "2026-10-10"
    },
    {
@@ -16183,11 +16181,11 @@
     "since": null
    },
    {
-    "hits": 8,
-    "n": 13,
+    "hits": 9,
+    "n": 14,
     "name": "Marseille",
     "qualifies": false,
-    "rate": 0.6153846153846154,
+    "rate": 0.6428571428571429,
     "since": null
    },
    {
@@ -16223,11 +16221,11 @@
     "since": null
    },
    {
-    "hits": 7,
-    "n": 16,
+    "hits": 8,
+    "n": 17,
     "name": "Real Sociedad",
     "qualifies": false,
-    "rate": 0.4375,
+    "rate": 0.47058823529411764,
     "since": null
    },
    {
@@ -16239,11 +16237,11 @@
     "since": null
    },
    {
-    "hits": 10,
-    "n": 20,
+    "hits": 11,
+    "n": 21,
     "name": "Manchester United",
     "qualifies": false,
-    "rate": 0.5,
+    "rate": 0.5238095238095238,
     "since": null
    },
    {
@@ -16255,11 +16253,11 @@
     "since": null
    },
    {
-    "hits": 5,
-    "n": 14,
+    "hits": 6,
+    "n": 15,
     "name": "Crystal Palace",
     "qualifies": false,
-    "rate": 0.35714285714285715,
+    "rate": 0.4,
     "since": null
    },
    {
@@ -16391,11 +16389,11 @@
     "since": null
    },
    {
-    "hits": 13,
-    "n": 20,
+    "hits": 14,
+    "n": 21,
     "name": "Napoli",
     "qualifies": false,
-    "rate": 0.65,
+    "rate": 0.6666666666666666,
     "since": null
    },
    {
@@ -16455,11 +16453,11 @@
     "since": null
    },
    {
-    "hits": 10,
-    "n": 13,
+    "hits": 11,
+    "n": 14,
     "name": "Lyon",
     "qualifies": false,
-    "rate": 0.7692307692307693,
+    "rate": 0.7857142857142857,
     "since": null
    },
    {
@@ -16480,10 +16478,10 @@
    },
    {
     "hits": 11,
-    "n": 22,
+    "n": 23,
     "name": "Real Madrid",
     "qualifies": false,
-    "rate": 0.5,
+    "rate": 0.4782608695652174,
     "since": null
    },
    {
@@ -16639,11 +16637,11 @@
     "since": null
    },
    {
-    "hits": 9,
-    "n": 14,
+    "hits": 10,
+    "n": 15,
     "name": "AC Milan",
     "qualifies": false,
-    "rate": 0.6428571428571429,
+    "rate": 0.6666666666666666,
     "since": null
    },
    {
@@ -16672,10 +16670,10 @@
    },
    {
     "hits": 12,
-    "n": 15,
+    "n": 16,
     "name": "Osasuna",
     "qualifies": false,
-    "rate": 0.8,
+    "rate": 0.75,
     "since": null
    },
    {
@@ -16799,11 +16797,11 @@
     "since": null
    },
    {
-    "hits": 5,
-    "n": 12,
+    "hits": 6,
+    "n": 13,
     "name": "Bayer Leverkusen",
     "qualifies": false,
-    "rate": 0.4166666666666667,
+    "rate": 0.46153846153846156,
     "since": null
    },
    {
@@ -16831,11 +16829,11 @@
     "since": null
    },
    {
-    "hits": 4,
-    "n": 12,
+    "hits": 5,
+    "n": 13,
     "name": "Werder Bremen",
     "qualifies": false,
-    "rate": 0.3333333333333333,
+    "rate": 0.38461538461538464,
     "since": null
    },
    {
