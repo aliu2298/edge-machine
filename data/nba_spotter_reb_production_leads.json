@@ -1,5 +1,5 @@
 {
- "board_built_at": "2026-12-14T22:30:54+00:00",
+ "board_built_at": "2026-12-14T22:45:43+00:00",
  "collector_error": null,
  "collector_healthy": true,
  "corners_selections": {},
@@ -149,6 +149,44 @@
    "source": "spotter_fade_reb",
    "sport": "nba_reb",
    "status": "hit"
+  },
+  "2026-12-15|KXNBAREB-26DEC14TORCHA-CHADSCHRODERPG-2|Dennis Schr\u00f6der under 2 rebounds \u00b7 NBA Spotter \u00b7 fade \u00b7 rebounds \u00b7 Dec 13 rules": {
+   "away": null,
+   "bet": {
+    "kind": "nba_reb_no",
+    "n": 2.0,
+    "player": "Dennis Schr\u00f6der"
+   },
+   "date": "2026-12-15",
+   "edge_at_log": null,
+   "first_seen": "2026-12-14",
+   "headline": "Dennis Schr\u00f6der under 2 rebounds",
+   "home": null,
+   "id": "2026-12-15|KXNBAREB-26DEC14TORCHA-CHADSCHRODERPG-2|Dennis Schr\u00f6der under 2 rebounds \u00b7 NBA Spotter \u00b7 fade \u00b7 rebounds \u00b7 Dec 13 rules",
+   "kickoff": "2026-12-15T00:00Z",
+   "lane": "production",
+   "last_seen": "2026-12-14",
+   "last_seen_at": "2026-12-14T22:45:43+00:00",
+   "league": "NBA",
+   "match": "TOR @ CHA",
+   "pair": "spotter_fade_reb|nba_reb",
+   "price_at_log": 0.45,
+   "published_at": "2026-12-14T22:45:43+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 74,
+   "route": {
+    "claim": "Dennis Schr\u00f6der under 2 rebounds",
+    "event": "401910104",
+    "market": "KXNBAREB-26DEC14TORCHA-CHADSCHRODERPG-2",
+    "outcome": "Dennis Schr\u00f6der: 2+ rebounds",
+    "outcome_side": "no",
+    "price_at_log": 0.45,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "spotter_fade_reb:KXNBAREB-26DEC14TORCHA-CHADSCHRODERPG-2",
+   "source": "spotter_fade_reb",
+   "sport": "nba_reb",
+   "status": "pending"
   }
  },
  "pairs": {
@@ -159,9 +197,9 @@
    "ready_at": "2026-12-13T12:00:00+00:00",
    "route": "moved by hand on 2026-12-13",
    "routing": {
-    "leads": 4,
+    "leads": 5,
     "problem": null,
-    "routed": 4,
+    "routed": 5,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -173,7 +211,7 @@
    "sandbox_roi_fee": -0.1108,
    "timing": {
     "late": [],
-    "timed": 0,
+    "timed": 1,
     "under_target": 0
    }
   }
@@ -182,5 +220,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-14T22:30:54+00:00"
+ "updated_at": "2026-12-14T22:45:43+00:00"
 }
