@@ -1,8 +1,8 @@
 {
- "last_bar": "2026-12-10",
+ "last_bar": "2026-12-14",
  "registered": "2026-11-30",
  "result": {
-  "closed": 0,
+  "closed": 2,
   "equity": {
    "lane": [
     [
@@ -24,6 +24,14 @@
     [
      "2026-12-10",
      0.9421828923360183
+    ],
+    [
+     "2026-12-11",
+     0.9365977765762372
+    ],
+    [
+     "2026-12-14",
+     0.9199199113114399
     ]
    ],
    "random": [
@@ -46,6 +54,14 @@
     [
      "2026-12-10",
      0.9504216129397784
+    ],
+    [
+     "2026-12-11",
+     0.9514866528240884
+    ],
+    [
+     "2026-12-14",
+     0.9375087444927344
     ]
    ],
    "spy": [
@@ -68,6 +84,14 @@
     [
      "2026-12-10",
      0.969561708467842
+    ],
+    [
+     "2026-12-11",
+     0.9720286814005462
+    ],
+    [
+     "2026-12-14",
+     0.9611960516513532
     ]
    ]
   },
@@ -75,37 +99,37 @@
    {
     "entry": "2026-12-07",
     "entry_px": 474.28,
-    "last": 439.12,
-    "ret": -0.07413342329425654,
+    "last": 430.13,
+    "ret": -0.09308847094543304,
     "sym": "PANW"
    },
    {
     "entry": "2026-12-07",
     "entry_px": 268.145,
-    "last": 234.57,
-    "ret": -0.12521210539074001,
+    "last": 227.34,
+    "ret": -0.1521751291278971,
     "sym": "CRWD"
    },
    {
     "entry": "2026-12-07",
-    "entry_px": 1118.0,
-    "last": 1066.32,
-    "ret": -0.04622540250447238,
-    "sym": "COST"
-   },
-   {
-    "entry": "2026-12-07",
-    "entry_px": 1437.0,
-    "last": 1369.98,
-    "ret": -0.04663883089770349,
-    "sym": "LLY"
-   },
-   {
-    "entry": "2026-12-07",
     "entry_px": 131.38,
-    "last": 132.41,
-    "ret": 0.007839853859034962,
+    "last": 132.21,
+    "ret": 0.006317552138834115,
     "sym": "DIS"
+   },
+   {
+    "entry": "2026-12-14",
+    "entry_px": 340.0,
+    "last": 338.4,
+    "ret": -0.004705882352941226,
+    "sym": "GE"
+   },
+   {
+    "entry": "2026-12-14",
+    "entry_px": 687.555,
+    "last": 659.14,
+    "ret": -0.04132760288267845,
+    "sym": "META"
    }
   ],
   "label": "21-day exit, 5 holdings, Kalshi stock perps only",
@@ -113,65 +137,82 @@
   "random_holdings": [
    {
     "entry": "2026-12-07",
-    "entry_px": 110.72,
-    "last": 104.19,
-    "ret": -0.058977601156069426,
-    "sym": "SBUX"
-   },
-   {
-    "entry": "2026-12-07",
     "entry_px": 484.05,
-    "last": 471.67,
-    "ret": -0.025575870261336675,
+    "last": 474.83,
+    "ret": -0.01904761904761909,
     "sym": "AMGN"
    },
    {
     "entry": "2026-12-07",
     "entry_px": 268.145,
-    "last": 234.57,
-    "ret": -0.12521210539074001,
+    "last": 227.34,
+    "ret": -0.1521751291278971,
     "sym": "CRWD"
    },
    {
     "entry": "2026-12-07",
-    "entry_px": 585.785,
-    "last": 563.55,
-    "ret": -0.03795761243459639,
-    "sym": "BRK-B"
+    "entry_px": 333.47,
+    "last": 338.4,
+    "ret": 0.014783938585180012,
+    "sym": "GE"
    },
    {
-    "entry": "2026-12-07",
-    "entry_px": 333.47,
-    "last": 335.0,
-    "ret": 0.0045881188712626475,
-    "sym": "GE"
+    "entry": "2026-12-14",
+    "entry_px": 687.555,
+    "last": 659.14,
+    "ret": -0.04132760288267845,
+    "sym": "META"
+   },
+   {
+    "entry": "2026-12-14",
+    "entry_px": 132.46,
+    "last": 132.21,
+    "ret": -0.001887362222557698,
+    "sym": "DIS"
    }
   ],
-  "random_trades": 0,
+  "random_trades": 2,
   "stats": {
    "lane": {
-    "days": 4,
-    "maxdd": -0.05781710766398174,
-    "ret": -0.05781710766398174,
+    "days": 6,
+    "maxdd": -0.08008008868856009,
+    "ret": -0.08008008868856009,
     "sharpe": null
    },
    "random": {
-    "days": 4,
-    "maxdd": -0.04957838706022155,
-    "ret": -0.04957838706022155,
+    "days": 6,
+    "maxdd": -0.06249125550726564,
+    "ret": -0.06249125550726564,
     "sharpe": null
    },
    "spy": {
-    "days": 4,
-    "maxdd": -0.030438291532158046,
-    "ret": -0.030438291532158046,
+    "days": 6,
+    "maxdd": -0.038803948348646755,
+    "ret": -0.038803948348646755,
     "sharpe": null
    }
   },
-  "trades": [],
+  "trades": [
+   {
+    "entry": "2026-12-07",
+    "entry_px": 1118.0,
+    "exit": "2026-12-14",
+    "exit_px": 1047.5,
+    "ret": -0.0649319789803221,
+    "sym": "COST"
+   },
+   {
+    "entry": "2026-12-07",
+    "entry_px": 1437.0,
+    "exit": "2026-12-14",
+    "exit_px": 1368.95,
+    "ret": -0.0492599381002089,
+    "sym": "LLY"
+   }
+  ],
   "verdict": {
    "due": false,
-   "text": "collecting 0/10 closed trades",
+   "text": "collecting 2/10 closed trades",
    "tone": "n"
   }
  },
@@ -222,6 +263,13 @@
    "symbols": 504,
    "table": "2026-12-04",
    "wrote_table": false
+  },
+  {
+   "at": "2026-12-14T21:13:23+00:00",
+   "last_bar": "2026-12-14",
+   "symbols": 504,
+   "table": "2026-12-11",
+   "wrote_table": true
   }
  ],
  "snapshots": {
@@ -304,6 +352,103 @@
    "SCHW",
    "SNDK",
    "STX",
+   "TJX",
+   "TMO",
+   "TMUS",
+   "TSLA",
+   "TXN",
+   "UBER",
+   "UNH",
+   "UNP",
+   "V",
+   "VZ",
+   "WDC",
+   "WELL",
+   "WFC",
+   "WMT",
+   "XOM"
+  ],
+  "2026-12-11": [
+   "AAPL",
+   "ABBV",
+   "ABT",
+   "ACN",
+   "ADBE",
+   "ADI",
+   "ADP",
+   "AMAT",
+   "AMD",
+   "AMGN",
+   "AMZN",
+   "ANET",
+   "APH",
+   "APP",
+   "AVGO",
+   "AXP",
+   "BA",
+   "BAC",
+   "BKNG",
+   "BLK",
+   "BRK-B",
+   "C",
+   "CAT",
+   "COP",
+   "COST",
+   "CRM",
+   "CRWD",
+   "CSCO",
+   "CVX",
+   "DE",
+   "DELL",
+   "DHR",
+   "DIS",
+   "ETN",
+   "GE",
+   "GEV",
+   "GILD",
+   "GOOGL",
+   "GS",
+   "HD",
+   "IBM",
+   "INTC",
+   "ISRG",
+   "JNJ",
+   "JPM",
+   "KLAC",
+   "KO",
+   "LIN",
+   "LLY",
+   "LMT",
+   "LRCX",
+   "MA",
+   "MAR",
+   "MCD",
+   "META",
+   "MRK",
+   "MRNA",
+   "MRVL",
+   "MS",
+   "MSFT",
+   "MU",
+   "NEE",
+   "NEM",
+   "NFLX",
+   "NVDA",
+   "ORCL",
+   "PANW",
+   "PEP",
+   "PFE",
+   "PG",
+   "PLD",
+   "PLTR",
+   "PM",
+   "QCOM",
+   "RTX",
+   "SBUX",
+   "SCHW",
+   "SNDK",
+   "STX",
+   "T",
    "TJX",
    "TMO",
    "TMUS",
@@ -402,6 +547,103 @@
    "SCHW": "KXSCHWPERP",
    "SNDK": "KXSNDKPERP",
    "STX": "KXSTXPERP",
+   "TJX": "KXTJXPERP",
+   "TMO": "KXTMOPERP",
+   "TMUS": "KXTMUSPERP",
+   "TSLA": "KXTSLAPERP",
+   "TXN": "KXTXNPERP",
+   "UBER": "KXUBERPERP",
+   "UNH": "KXUNHPERP",
+   "UNP": "KXUNPPERP",
+   "V": "KXVPERP",
+   "VZ": "KXVZPERP",
+   "WDC": "KXWDCPERP",
+   "WELL": "KXWELLPERP",
+   "WFC": "KXWFCPERP",
+   "WMT": "KXWMTPERP",
+   "XOM": "KXXOMPERP"
+  },
+  "2026-12-11": {
+   "AAPL": "KXAAPLPERP",
+   "ABBV": "KXABBVPERP",
+   "ABT": "KXABTPERP",
+   "ACN": "KXACNPERP",
+   "ADBE": "KXADBEPERP",
+   "ADI": "KXADIPERP",
+   "ADP": "KXADPPERP",
+   "AMAT": "KXAMATPERP",
+   "AMD": "KXAMDPERP",
+   "AMGN": "KXAMGNPERP",
+   "AMZN": "KXAMZNPERP",
+   "ANET": "KXANETPERP",
+   "APH": "KXAPHPERP",
+   "APP": "KXAPPPERP",
+   "AVGO": "KXAVGOPERP",
+   "AXP": "KXAXPPERP",
+   "BA": "KXBAPERP",
+   "BAC": "KXBACPERP",
+   "BKNG": "KXBKNGPERP",
+   "BLK": "KXBLKPERP",
+   "BRK-B": "KXBRKBPERP",
+   "C": "KXCPERP",
+   "CAT": "KXCATPERP",
+   "COP": "KXCOPPERP",
+   "COST": "KXCOSTPERP",
+   "CRM": "KXCRMPERP",
+   "CRWD": "KXCRWDPERP",
+   "CSCO": "KXCSCOPERP",
+   "CVX": "KXCVXPERP",
+   "DE": "KXDEPERP",
+   "DELL": "KXDELLPERP",
+   "DHR": "KXDHRPERP",
+   "DIS": "KXDISPERP",
+   "ETN": "KXETNPERP",
+   "GE": "KXGEPERP",
+   "GEV": "KXGEVPERP",
+   "GILD": "KXGILDPERP",
+   "GOOGL": "KXGOOGLPERP",
+   "GS": "KXGSPERP",
+   "HD": "KXHDPERP",
+   "IBM": "KXIBMPERP",
+   "INTC": "KXINTCPERP",
+   "ISRG": "KXISRGPERP",
+   "JNJ": "KXJNJPERP",
+   "JPM": "KXJPMPERP",
+   "KLAC": "KXKLACPERP",
+   "KO": "KXKOPERP",
+   "LIN": "KXLINPERP",
+   "LLY": "KXLLYPERP",
+   "LMT": "KXLMTPERP",
+   "LRCX": "KXLRCXPERP",
+   "MA": "KXMAPERP",
+   "MAR": "KXMARPERP",
+   "MCD": "KXMCDPERP",
+   "META": "KXMETAPERP",
+   "MRK": "KXMRKPERP",
+   "MRNA": "KXMRNAPERP",
+   "MRVL": "KXMRVLPERP",
+   "MS": "KXMSPERP",
+   "MSFT": "KXMSFTPERP",
+   "MU": "KXMUPERP",
+   "NEE": "KXNEEPERP",
+   "NEM": "KXNEMPERP",
+   "NFLX": "KXNFLXPERP",
+   "NVDA": "KXNVDAPERP",
+   "ORCL": "KXORCLPERP",
+   "PANW": "KXPANWPERP",
+   "PEP": "KXPEPPERP",
+   "PFE": "KXPFEPERP",
+   "PG": "KXPGPERP",
+   "PLD": "KXPLDPERP",
+   "PLTR": "KXPLTRPERP",
+   "PM": "KXPMPERP",
+   "QCOM": "KXQCOMPERP",
+   "RTX": "KXRTXPERP",
+   "SBUX": "KXSBUXPERP",
+   "SCHW": "KXSCHWPERP",
+   "SNDK": "KXSNDKPERP",
+   "STX": "KXSTXPERP",
+   "T": "KXTPERP",
    "TJX": "KXTJXPERP",
    "TMO": "KXTMOPERP",
    "TMUS": "KXTMUSPERP",
