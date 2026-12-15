@@ -1870,6 +1870,10 @@
    "at": "2026-12-14T18:34:13.576461+00:00",
    "pool": "entered"
   },
+  "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXBTCD-26DEC1517-T45749.99\", \"b\"]]": {
+   "at": "2026-12-15T18:34:45.505574+00:00",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXBTCD-26NOV0517-T76499.99\", \"b\"]]": {
    "at": "2026-11-05T18:35:00.864249+00:00",
    "entries": "entered",
@@ -2079,6 +2083,10 @@
   },
   "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXHYPED-26DEC1117-T58.9999\", \"b\"]]": {
    "at": "2026-12-11T19:21:37.846928+00:00",
+   "pool": "entered"
+  },
+  "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXHYPED-26DEC1517-T64.9999\", \"b\"]]": {
+   "at": "2026-12-15T18:34:45.505574+00:00",
    "pool": "entered"
   },
   "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXHYPED-26NOV0617-T78.9999\", \"b\"]]": {
@@ -12598,7 +12606,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-15T18:23:28.672207+00:00",
+ "last_run": "2026-12-15T18:34:45.505574+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -37080,6 +37088,52 @@
    "snapshot": null,
    "sport": "Finance",
    "src": "finance_nc",
+   "status": "open"
+  },
+  {
+   "contract": "KXBTCD-26DEC1517-T45749.99",
+   "entered_at": "2026-12-15T18:34:45.505574+00:00",
+   "entities": [
+    "Bitcoin"
+   ],
+   "id": "superpack:[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXBTCD-26DEC1517-T45749.99\", \"b\"]]",
+   "lane": "crypto_fav_band_below",
+   "logged": "2026-12-15T18:33:41+00:00",
+   "matched": [
+    "Bitcoin"
+   ],
+   "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXBTCD-26DEC1517-T45749.99\", \"b\"]]",
+   "price": 0.77,
+   "profit": null,
+   "scope": "crypto_fav",
+   "settled": null,
+   "side": "b",
+   "snapshot": null,
+   "sport": "Crypto",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXHYPED-26DEC1517-T64.9999",
+   "entered_at": "2026-12-15T18:34:45.505574+00:00",
+   "entities": [
+    "HYPE"
+   ],
+   "id": "superpack:[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXHYPED-26DEC1517-T64.9999\", \"b\"]]",
+   "lane": "crypto_fav_band_below",
+   "logged": "2026-12-15T18:33:41+00:00",
+   "matched": [
+    "HYPE"
+   ],
+   "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXHYPED-26DEC1517-T64.9999\", \"b\"]]",
+   "price": 0.78,
+   "profit": null,
+   "scope": "crypto_fav",
+   "settled": null,
+   "side": "b",
+   "snapshot": null,
+   "sport": "Crypto",
+   "src": "sandbox",
    "status": "open"
   }
  ],
