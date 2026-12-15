@@ -1,7 +1,7 @@
 {
- "board_built_at": "2026-12-15T14:00:35+00:00",
+ "board_built_at": "2026-12-15T15:01:21+00:00",
  "collector_error": null,
- "collector_healthy": false,
+ "collector_healthy": true,
  "corners_selections": {},
  "first_publish_min": 45,
  "late_publication_skipped": 0,
@@ -149,6 +149,114 @@
    "source": "spotter_fade_reb",
    "sport": "nba_reb",
    "status": "hit"
+  },
+  "2026-12-15|KXNBAREB-26DEC14TORCHA-CHADSCHRODERPG-2|Dennis Schr\u00f6der under 2 rebounds \u00b7 NBA Spotter \u00b7 fade \u00b7 rebounds \u00b7 Dec 13 rules": {
+   "away": null,
+   "bet": {
+    "kind": "nba_reb_no",
+    "n": 2.0,
+    "player": "Dennis Schr\u00f6der"
+   },
+   "date": "2026-12-15",
+   "edge_at_log": null,
+   "first_seen": "2026-12-14",
+   "headline": "Dennis Schr\u00f6der under 2 rebounds",
+   "home": null,
+   "id": "2026-12-15|KXNBAREB-26DEC14TORCHA-CHADSCHRODERPG-2|Dennis Schr\u00f6der under 2 rebounds \u00b7 NBA Spotter \u00b7 fade \u00b7 rebounds \u00b7 Dec 13 rules",
+   "kickoff": "2026-12-15T00:00Z",
+   "lane": "production",
+   "league": "NBA",
+   "match": "TOR @ CHA",
+   "pair": "spotter_fade_reb|nba_reb",
+   "price_at_log": 0.45,
+   "published_at": "2026-12-15T15:01:21+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": null,
+   "route": {
+    "claim": "Dennis Schr\u00f6der under 2 rebounds",
+    "event": "401910104",
+    "market": "KXNBAREB-26DEC14TORCHA-CHADSCHRODERPG-2",
+    "outcome": "Dennis Schr\u00f6der: 2+ rebounds",
+    "outcome_side": "no",
+    "price_at_log": 0.45,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "spotter_fade_reb:KXNBAREB-26DEC14TORCHA-CHADSCHRODERPG-2",
+   "source": "spotter_fade_reb",
+   "sport": "nba_reb",
+   "status": "miss"
+  },
+  "2026-12-15|KXNBAREB-26DEC14WASBOS-WASASARR20-6|Alex Sarr under 6 rebounds \u00b7 NBA Spotter \u00b7 fade \u00b7 rebounds \u00b7 Dec 13 rules": {
+   "away": null,
+   "bet": {
+    "kind": "nba_reb_no",
+    "n": 6.0,
+    "player": "Alex Sarr"
+   },
+   "date": "2026-12-15",
+   "edge_at_log": null,
+   "first_seen": "2026-12-14",
+   "headline": "Alex Sarr under 6 rebounds",
+   "home": null,
+   "id": "2026-12-15|KXNBAREB-26DEC14WASBOS-WASASARR20-6|Alex Sarr under 6 rebounds \u00b7 NBA Spotter \u00b7 fade \u00b7 rebounds \u00b7 Dec 13 rules",
+   "kickoff": "2026-12-15T00:30Z",
+   "lane": "production",
+   "league": "NBA",
+   "match": "WSH @ BOS",
+   "pair": "spotter_fade_reb|nba_reb",
+   "price_at_log": 0.52,
+   "published_at": "2026-12-15T15:01:21+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": null,
+   "route": {
+    "claim": "Alex Sarr under 6 rebounds",
+    "event": "401910107",
+    "market": "KXNBAREB-26DEC14WASBOS-WASASARR20-6",
+    "outcome": "Alex Sarr: 6+ rebounds",
+    "outcome_side": "no",
+    "price_at_log": 0.52,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "spotter_fade_reb:KXNBAREB-26DEC14WASBOS-WASASARR20-6",
+   "source": "spotter_fade_reb",
+   "sport": "nba_reb",
+   "status": "hit"
+  },
+  "2026-12-15|KXNBAREB-26DEC14WASBOS-WASBCOULIBALY0-4|Bilal Coulibaly under 4 rebounds \u00b7 NBA Spotter \u00b7 fade \u00b7 rebounds \u00b7 Dec 13 rules": {
+   "away": null,
+   "bet": {
+    "kind": "nba_reb_no",
+    "n": 4.0,
+    "player": "Bilal Coulibaly"
+   },
+   "date": "2026-12-15",
+   "edge_at_log": null,
+   "first_seen": "2026-12-14",
+   "headline": "Bilal Coulibaly under 4 rebounds",
+   "home": null,
+   "id": "2026-12-15|KXNBAREB-26DEC14WASBOS-WASBCOULIBALY0-4|Bilal Coulibaly under 4 rebounds \u00b7 NBA Spotter \u00b7 fade \u00b7 rebounds \u00b7 Dec 13 rules",
+   "kickoff": "2026-12-15T00:30Z",
+   "lane": "production",
+   "league": "NBA",
+   "match": "WSH @ BOS",
+   "pair": "spotter_fade_reb|nba_reb",
+   "price_at_log": 0.51,
+   "published_at": "2026-12-15T15:01:21+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": null,
+   "route": {
+    "claim": "Bilal Coulibaly under 4 rebounds",
+    "event": "401910107",
+    "market": "KXNBAREB-26DEC14WASBOS-WASBCOULIBALY0-4",
+    "outcome": "Bilal Coulibaly: 4+ rebounds",
+    "outcome_side": "no",
+    "price_at_log": 0.51,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "spotter_fade_reb:KXNBAREB-26DEC14WASBOS-WASBCOULIBALY0-4",
+   "source": "spotter_fade_reb",
+   "sport": "nba_reb",
+   "status": "hit"
   }
  },
  "pairs": {
@@ -159,18 +267,18 @@
    "ready_at": "2026-12-13T12:00:00+00:00",
    "route": "moved by hand on 2026-12-13",
    "routing": {
-    "leads": 4,
+    "leads": 7,
     "problem": null,
-    "routed": 4,
+    "routed": 7,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
     "why": []
    },
    "sandbox_clv": null,
-   "sandbox_n": 4,
-   "sandbox_roi": -0.1109,
-   "sandbox_roi_fee": -0.1108,
+   "sandbox_n": 7,
+   "sandbox_roi": 0.0447,
+   "sandbox_roi_fee": 0.0447,
    "timing": {
     "late": [],
     "timed": 0,
@@ -182,5 +290,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-15T14:00:35+00:00"
+ "updated_at": "2026-12-15T15:01:21+00:00"
 }
