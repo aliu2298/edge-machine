@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-15",
  "error": null,
- "last_run": "2026-12-15T23:30:50.337370+00:00",
+ "last_run": "2026-12-15T23:45:36.515775+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -2706,6 +2706,26 @@
    "spread": -7.5,
    "usable": 158
   },
+  "401910115": {
+   "at": "2026-12-15T23:45:36.515775+00:00",
+   "batch": 1,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 4,
+    "spotter_hold_threes": 4,
+    "spotter_spike": 0
+   },
+   "game": "SA @ CLE",
+   "night": "2026-12-15",
+   "out": 55,
+   "skipped": {
+    "listed out": 12,
+    "outside 5-60c": 92
+   },
+   "spread": 4.5,
+   "usable": 125
+  },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
    "batch": 2,
@@ -4856,6 +4876,62 @@
      ],
      [
       "4277847",
+      "m3"
+     ]
+    ]
+   },
+   "spotter_spike": {
+    "n": 0,
+    "players": []
+   }
+  },
+  "2026-12-15": {
+   "spotter_fade": {
+    "n": 0,
+    "players": []
+   },
+   "spotter_fade_reb": {
+    "n": 0,
+    "players": []
+   },
+   "spotter_hold": {
+    "n": 4,
+    "players": [
+     [
+      "5104157",
+      "reb"
+     ],
+     [
+      "5104157",
+      "m3"
+     ],
+     [
+      "4845367",
+      "m3"
+     ],
+     [
+      "4845367",
+      "reb"
+     ]
+    ]
+   },
+   "spotter_hold_threes": {
+    "n": 4,
+    "players": [
+     [
+      "4592479",
+      "m3"
+     ],
+     [
+      "5104157",
+      "m3"
+     ],
+     [
+      "4395630",
+      "m3"
+     ],
+     [
+      "4845367",
       "m3"
      ]
     ]
@@ -17975,6 +18051,110 @@
      "ticker": "KXNBA3PT-26DEC14BKNDET-BKNJRANDLE30-2",
      "unit": "threes",
      "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.42,
+     "edge": 0.1278,
+     "entered": "2026-12-15T23:45:36.515775+00:00",
+     "game": "SA @ CLE",
+     "game_id": "401910115",
+     "id": "spotter_hold:KXNBAREB-26DEC15SASCLE-SASVWEMBANYAMA1-14",
+     "lead_min": 74.4,
+     "night": "2026-12-15",
+     "outs": [
+      "Dylan Harper"
+     ],
+     "p": 0.5578,
+     "pid": "5104157",
+     "player": "Victor Wembanyama",
+     "price": 0.43,
+     "rule": "spotter_hold",
+     "rung": 14,
+     "start": "2026-12-16T01:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "SA",
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASVWEMBANYAMA1-14",
+     "unit": "rebounds",
+     "why": "teammates out"
+    },
+    {
+     "bid": 0.42,
+     "edge": 0.1165,
+     "entered": "2026-12-15T23:45:36.515775+00:00",
+     "game": "SA @ CLE",
+     "game_id": "401910115",
+     "id": "spotter_hold:KXNBA3PT-26DEC15SASCLE-SASVWEMBANYAMA1-3",
+     "lead_min": 74.4,
+     "night": "2026-12-15",
+     "outs": [
+      "Dylan Harper"
+     ],
+     "p": 0.5465,
+     "pid": "5104157",
+     "player": "Victor Wembanyama",
+     "price": 0.43,
+     "rule": "spotter_hold",
+     "rung": 3,
+     "start": "2026-12-16T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "SA",
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASVWEMBANYAMA1-3",
+     "unit": "threes",
+     "why": "teammates out"
+    },
+    {
+     "bid": 0.35,
+     "edge": 0.1051,
+     "entered": "2026-12-15T23:45:36.515775+00:00",
+     "game": "SA @ CLE",
+     "game_id": "401910115",
+     "id": "spotter_hold:KXNBA3PT-26DEC15SASCLE-SASSCASTLE5-3",
+     "lead_min": 74.4,
+     "night": "2026-12-15",
+     "outs": [
+      "Dylan Harper"
+     ],
+     "p": 0.4651,
+     "pid": "4845367",
+     "player": "Stephon Castle",
+     "price": 0.36,
+     "rule": "spotter_hold",
+     "rung": 3,
+     "start": "2026-12-16T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "SA",
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASSCASTLE5-3",
+     "unit": "threes",
+     "why": "teammates out"
+    },
+    {
+     "bid": 0.5,
+     "edge": 0.1045,
+     "entered": "2026-12-15T23:45:36.515775+00:00",
+     "game": "SA @ CLE",
+     "game_id": "401910115",
+     "id": "spotter_hold:KXNBAREB-26DEC15SASCLE-SASSCASTLE5-6",
+     "lead_min": 74.4,
+     "night": "2026-12-15",
+     "outs": [
+      "Dylan Harper"
+     ],
+     "p": 0.6145,
+     "pid": "4845367",
+     "player": "Stephon Castle",
+     "price": 0.51,
+     "rule": "spotter_hold",
+     "rung": 6,
+     "start": "2026-12-16T01:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "SA",
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASSCASTLE5-6",
+     "unit": "rebounds",
+     "why": "teammates out"
     }
    ]
   },
@@ -22381,6 +22561,101 @@
      "ticker": "KXNBA3PT-26DEC14BKNDET-DETJCOLLINS20-2",
      "unit": "threes",
      "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.41,
+     "entered": "2026-12-15T23:45:36.515775+00:00",
+     "game": "SA @ CLE",
+     "game_id": "401910115",
+     "id": "spotter_hold_blind:KXNBAPRA-26DEC15SASCLE-SASSCASTLE5-35",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBAREB-26DEC15SASCLE-SASVWEMBANYAMA1-14",
+     "night": "2026-12-15",
+     "outs": [
+      "Dylan Harper"
+     ],
+     "p": null,
+     "pid": "4845367",
+     "player": "Stephon Castle",
+     "price": 0.43,
+     "rule": "spotter_hold_blind",
+     "rung": 35,
+     "start": "2026-12-16T01:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "SA",
+     "ticker": "KXNBAPRA-26DEC15SASCLE-SASSCASTLE5-35",
+     "unit": "points+rebounds+assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.41,
+     "entered": "2026-12-15T23:45:36.515775+00:00",
+     "game": "SA @ CLE",
+     "game_id": "401910115",
+     "id": "spotter_hold_blind:KXNBA3PT-26DEC15SASCLE-CLEPWATSON8-2",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBA3PT-26DEC15SASCLE-SASVWEMBANYAMA1-3",
+     "night": "2026-12-15",
+     "p": null,
+     "pid": "4576087",
+     "player": "Peyton Watson",
+     "price": 0.42,
+     "rule": "spotter_hold_blind",
+     "rung": 2,
+     "start": "2026-12-16T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "CLE",
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLEPWATSON8-2",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.31,
+     "entered": "2026-12-15T23:45:36.515775+00:00",
+     "game": "SA @ CLE",
+     "game_id": "401910115",
+     "id": "spotter_hold_blind:KXNBAPTS-26DEC15SASCLE-CLEJALLEN31-15",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBA3PT-26DEC15SASCLE-SASSCASTLE5-3",
+     "night": "2026-12-15",
+     "p": null,
+     "pid": "4066328",
+     "player": "Jarrett Allen",
+     "price": 0.33,
+     "rule": "spotter_hold_blind",
+     "rung": 15,
+     "start": "2026-12-16T01:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "CLE",
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLEJALLEN31-15",
+     "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.52,
+     "entered": "2026-12-15T23:45:36.515775+00:00",
+     "game": "SA @ CLE",
+     "game_id": "401910115",
+     "id": "spotter_hold_blind:KXNBAPTS-26DEC15SASCLE-CLEEMOBLEY4-15",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBAREB-26DEC15SASCLE-SASSCASTLE5-6",
+     "night": "2026-12-15",
+     "p": null,
+     "pid": "4432158",
+     "player": "Evan Mobley",
+     "price": 0.53,
+     "rule": "spotter_hold_blind",
+     "rung": 15,
+     "start": "2026-12-16T01:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "CLE",
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLEEMOBLEY4-15",
+     "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price"
     }
    ]
   },
@@ -23190,6 +23465,110 @@
      "ticker": "KXNBA3PT-26DEC14PHIORL-ORLWCARTER34-1",
      "unit": "threes",
      "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.52,
+     "edge": 0.0964,
+     "entered": "2026-12-15T23:45:36.515775+00:00",
+     "game": "SA @ CLE",
+     "game_id": "401910115",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC15SASCLE-SASJCHAMPAGNIE30-3",
+     "lead_min": 74.4,
+     "night": "2026-12-15",
+     "outs": [
+      "Dylan Harper"
+     ],
+     "p": 0.6264,
+     "pid": "4592479",
+     "player": "Julian Champagnie",
+     "price": 0.53,
+     "rule": "spotter_hold_threes",
+     "rung": 3,
+     "start": "2026-12-16T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "SA",
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASJCHAMPAGNIE30-3",
+     "unit": "threes",
+     "why": "teammates out"
+    },
+    {
+     "bid": 0.21,
+     "edge": 0.0892,
+     "entered": "2026-12-15T23:45:36.515775+00:00",
+     "game": "SA @ CLE",
+     "game_id": "401910115",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC15SASCLE-SASVWEMBANYAMA1-4",
+     "lead_min": 74.4,
+     "night": "2026-12-15",
+     "outs": [
+      "Dylan Harper"
+     ],
+     "p": 0.3192,
+     "pid": "5104157",
+     "player": "Victor Wembanyama",
+     "price": 0.23,
+     "rule": "spotter_hold_threes",
+     "rung": 4,
+     "start": "2026-12-16T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "SA",
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASVWEMBANYAMA1-4",
+     "unit": "threes",
+     "why": "teammates out"
+    },
+    {
+     "bid": 0.38,
+     "edge": 0.0754,
+     "entered": "2026-12-15T23:45:36.515775+00:00",
+     "game": "SA @ CLE",
+     "game_id": "401910115",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC15SASCLE-SASDVASSELL24-3",
+     "lead_min": 74.4,
+     "night": "2026-12-15",
+     "outs": [
+      "Dylan Harper"
+     ],
+     "p": 0.4654,
+     "pid": "4395630",
+     "player": "Devin Vassell",
+     "price": 0.39,
+     "rule": "spotter_hold_threes",
+     "rung": 3,
+     "start": "2026-12-16T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "SA",
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASDVASSELL24-3",
+     "unit": "threes",
+     "why": "teammates out"
+    },
+    {
+     "bid": 0.18,
+     "edge": 0.0754,
+     "entered": "2026-12-15T23:45:36.515775+00:00",
+     "game": "SA @ CLE",
+     "game_id": "401910115",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC15SASCLE-SASSCASTLE5-4",
+     "lead_min": 74.4,
+     "night": "2026-12-15",
+     "outs": [
+      "Dylan Harper"
+     ],
+     "p": 0.2654,
+     "pid": "4845367",
+     "player": "Stephon Castle",
+     "price": 0.19,
+     "rule": "spotter_hold_threes",
+     "rung": 4,
+     "start": "2026-12-16T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "SA",
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASSCASTLE5-4",
+     "unit": "threes",
+     "why": "teammates out"
     }
    ]
   },
@@ -23958,6 +24337,101 @@
      "status": "lost",
      "team": "PHI",
      "ticker": "KXNBA3PT-26DEC14PHIORL-PHIVEDGECOMBE77-2",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.53,
+     "entered": "2026-12-15T23:45:36.515775+00:00",
+     "game": "SA @ CLE",
+     "game_id": "401910115",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC15SASCLE-CLESMERRILL5-2",
+     "lead_min": 74.4,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC15SASCLE-SASJCHAMPAGNIE30-3",
+     "night": "2026-12-15",
+     "p": null,
+     "pid": "4066757",
+     "player": "Sam Merrill",
+     "price": 0.54,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 2,
+     "start": "2026-12-16T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "CLE",
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLESMERRILL5-2",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.22,
+     "entered": "2026-12-15T23:45:36.515775+00:00",
+     "game": "SA @ CLE",
+     "game_id": "401910115",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC15SASCLE-SASTHARRIS23-2",
+     "lead_min": 74.4,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC15SASCLE-SASVWEMBANYAMA1-4",
+     "night": "2026-12-15",
+     "outs": [
+      "Dylan Harper"
+     ],
+     "p": null,
+     "pid": "6440",
+     "player": "Tobias Harris",
+     "price": 0.24,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 2,
+     "start": "2026-12-16T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "SA",
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASTHARRIS23-2",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.41,
+     "entered": "2026-12-15T23:45:36.515775+00:00",
+     "game": "SA @ CLE",
+     "game_id": "401910115",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC15SASCLE-CLEPWATSON8-2",
+     "lead_min": 74.4,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC15SASCLE-SASDVASSELL24-3",
+     "night": "2026-12-15",
+     "p": null,
+     "pid": "4576087",
+     "player": "Peyton Watson",
+     "price": 0.42,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 2,
+     "start": "2026-12-16T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "CLE",
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLEPWATSON8-2",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.19,
+     "entered": "2026-12-15T23:45:36.515775+00:00",
+     "game": "SA @ CLE",
+     "game_id": "401910115",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC15SASCLE-CLEPWATSON8-3",
+     "lead_min": 74.4,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC15SASCLE-SASSCASTLE5-4",
+     "night": "2026-12-15",
+     "p": null,
+     "pid": "4576087",
+     "player": "Peyton Watson",
+     "price": 0.2,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 3,
+     "start": "2026-12-16T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "CLE",
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLEPWATSON8-3",
      "unit": "threes",
      "why": "drawn at random from this game's rungs at about the pick's price"
     }
@@ -32222,12 +32696,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-10T07:06:59.748166+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-11T00:38:19.928105+00:00",
    "box": 0,
    "due": 0,
@@ -32526,6 +32994,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-15T23:45:36.515775+00:00",
+   "box": 0,
+   "due": 1,
+   "new": 16
   }
  ],
  "schedule": [
