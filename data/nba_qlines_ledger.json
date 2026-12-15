@@ -8,9 +8,9 @@
  },
  "error": null,
  "games_through": "2026-12-13",
- "last_live_read": "2026-12-15T00:00:38.141646+00:00",
- "last_run": "2026-12-15T00:15:32.955366+00:00",
- "last_settle": "2026-12-15T00:15:32.955366+00:00",
+ "last_live_read": "2026-12-15T00:30:35.842452+00:00",
+ "last_run": "2026-12-15T00:30:35.842452+00:00",
+ "last_settle": "2026-12-15T00:30:35.842452+00:00",
  "looks": {
   "401909314": {
    "at": "2026-11-24T23:30:33.063986+00:00",
@@ -2465,6 +2465,80 @@
    "priced": 12,
    "skipped": {}
   },
+  "401910108": {
+   "at": "2026-12-15T00:30:35.842452+00:00",
+   "entered": {
+    "1H over": 1,
+    "1H over blind": 1,
+    "1H under blind": 1,
+    "1H under cheap": 1,
+    "1Q over blind": 1,
+    "1Q under blind": 1,
+    "2H under blind": 1,
+    "2Q over": 1,
+    "2Q over blind": 1,
+    "2Q under blind": 1,
+    "3Q over blind": 1,
+    "3Q under blind": 1,
+    "4Q over blind": 1,
+    "4Q under blind": 1
+   },
+   "game": "MIA @ CHI",
+   "lead_min": 29.4,
+   "night": "2026-12-14",
+   "priced": 11,
+   "skipped": {
+    "2H over: wide": 1
+   }
+  },
+  "401910109": {
+   "at": "2026-12-15T00:30:35.842452+00:00",
+   "entered": {
+    "1H over blind": 1,
+    "1H under blind": 1,
+    "1Q over blind": 1,
+    "1Q under blind": 1,
+    "2Q over blind": 1,
+    "2Q under blind": 1,
+    "3Q over blind": 1,
+    "3Q under blind": 1,
+    "4Q over blind": 1,
+    "4Q under blind": 1
+   },
+   "game": "MIL @ DAL",
+   "lead_min": 29.4,
+   "night": "2026-12-14",
+   "priced": 10,
+   "skipped": {
+    "2H over: wide": 1,
+    "2H under: wide": 1
+   }
+  },
+  "401910110": {
+   "at": "2026-12-15T00:30:35.842452+00:00",
+   "entered": {
+    "1H over blind": 1,
+    "1H under": 1,
+    "1H under blind": 1,
+    "1Q over blind": 1,
+    "1Q under blind": 1,
+    "2H over blind": 1,
+    "2H under blind": 1,
+    "2Q over blind": 1,
+    "2Q under": 1,
+    "2Q under blind": 1,
+    "3Q over blind": 1,
+    "3Q under blind": 1,
+    "4Q over blind": 1,
+    "4Q under": 1,
+    "4Q under blind": 1
+   },
+   "game": "GS @ MEM",
+   "lead_min": 29.4,
+   "night": "2026-12-14",
+   "priced": 12,
+   "skipped": {}
+  },
   "401937079": {
    "at": "2026-12-08T23:30:32.838002+00:00",
    "entered": {
@@ -4334,6 +4408,34 @@
      "ticker": "KXNBA1HTOTAL-26DEC12GSWCLE-120",
      "v1_line": 119.5,
      "value": 0.2372
+    },
+    {
+     "ask": 0.24,
+     "bid": 0.22,
+     "direction": "under",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "GS @ MEM",
+     "game_id": "401910110",
+     "games": 24,
+     "id": "nba_qlines_v2_1H_under_value:KXNBA1HTOTAL-26DEC14GSWMEM-119",
+     "kind": "value",
+     "lead_min": 29.4,
+     "line": 119.5,
+     "night": "2026-12-14",
+     "no_ask": 0.78,
+     "offset": 1.0,
+     "price": 0.78,
+     "rate": 0.9167,
+     "rule": "nba_qlines_v2_1H_under_value",
+     "rung": 118.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "team": "GS",
+     "ticker": "KXNBA1HTOTAL-26DEC14GSWMEM-119",
+     "v1_line": 119.5,
+     "value": 0.1246
     }
    ]
   },
@@ -5767,6 +5869,34 @@
      "ticker": "KXNBA2HTOTAL-26DEC14TORCHA-105",
      "v1_line": 100.5,
      "value": 0.2507
+    },
+    {
+     "ask": 0.83,
+     "bid": 0.78,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "MIL @ DAL",
+     "game_id": "401910109",
+     "games": 26,
+     "id": "nba_qlines_v2_2H_over_value:KXNBA2HTOTAL-26DEC14MILDAL-107",
+     "kind": "value",
+     "lead_min": 29.4,
+     "line": 100.5,
+     "night": "2026-12-14",
+     "no_ask": 0.22,
+     "offset": 6.0,
+     "price": 0.83,
+     "rate": 0.9231,
+     "rule": "nba_qlines_v2_2H_over_value",
+     "rung": 106.5,
+     "section": "2H",
+     "side": "yes",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "team": "MIL",
+     "ticker": "KXNBA2HTOTAL-26DEC14MILDAL-107",
+     "v1_line": 100.5,
+     "value": 0.0832
     }
    ]
   },
@@ -13965,6 +14095,84 @@
       "WSH": "20/25"
      },
      "ticker": "KXNBA1HTOTAL-26DEC14WASBOS-106"
+    },
+    {
+     "ask": 0.93,
+     "bid": 0.9,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "MIA @ CHI",
+     "game_id": "401910108",
+     "id": "qlines_1H_over_blind:KXNBA1HTOTAL-26DEC14MIACHI-105",
+     "lead_min": 29.4,
+     "line": 104.5,
+     "night": "2026-12-14",
+     "no_ask": 0.1,
+     "offset": 0,
+     "price": 0.93,
+     "rule": "qlines_1H_over_blind",
+     "rung": 104.5,
+     "section": "1H",
+     "side": "yes",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHI": "22/24",
+      "MIA": "22/24"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC14MIACHI-105"
+    },
+    {
+     "ask": 0.78,
+     "bid": 0.76,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "MIL @ DAL",
+     "game_id": "401910109",
+     "id": "qlines_1H_over_blind:KXNBA1HTOTAL-26DEC14MILDAL-105",
+     "lead_min": 29.4,
+     "line": 104.5,
+     "night": "2026-12-14",
+     "no_ask": 0.24,
+     "offset": 0,
+     "price": 0.78,
+     "rule": "qlines_1H_over_blind",
+     "rung": 104.5,
+     "section": "1H",
+     "side": "yes",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "19/23",
+      "MIL": "17/26"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC14MILDAL-105"
+    },
+    {
+     "ask": 0.67,
+     "bid": 0.66,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "GS @ MEM",
+     "game_id": "401910110",
+     "id": "qlines_1H_over_blind:KXNBA1HTOTAL-26DEC14GSWMEM-105",
+     "lead_min": 29.4,
+     "line": 104.5,
+     "night": "2026-12-14",
+     "no_ask": 0.34,
+     "offset": 0,
+     "price": 0.67,
+     "rule": "qlines_1H_over_blind",
+     "rung": 104.5,
+     "section": "1H",
+     "side": "yes",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "19/24",
+      "MEM": "20/26"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC14GSWMEM-105"
     }
    ]
   },
@@ -18058,6 +18266,84 @@
       "WSH": "17/25"
      },
      "ticker": "KXNBA1HTOTAL-26DEC14WASBOS-120"
+    },
+    {
+     "ask": 0.58,
+     "bid": 0.57,
+     "direction": "under",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "MIA @ CHI",
+     "game_id": "401910108",
+     "id": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC14MIACHI-119",
+     "lead_min": 29.4,
+     "line": 119.5,
+     "night": "2026-12-14",
+     "no_ask": 0.43,
+     "offset": 1,
+     "price": 0.43,
+     "rule": "qlines_1H_under_blind",
+     "rung": 118.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHI": "13/24",
+      "MIA": "14/24"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC14MIACHI-119"
+    },
+    {
+     "ask": 0.35,
+     "bid": 0.34,
+     "direction": "under",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "MIL @ DAL",
+     "game_id": "401910109",
+     "id": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC14MILDAL-119",
+     "lead_min": 29.4,
+     "line": 119.5,
+     "night": "2026-12-14",
+     "no_ask": 0.66,
+     "offset": 1,
+     "price": 0.66,
+     "rule": "qlines_1H_under_blind",
+     "rung": 118.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "16/23",
+      "MIL": "20/26"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC14MILDAL-119"
+    },
+    {
+     "ask": 0.24,
+     "bid": 0.22,
+     "direction": "under",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "GS @ MEM",
+     "game_id": "401910110",
+     "id": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC14GSWMEM-119",
+     "lead_min": 29.4,
+     "line": 119.5,
+     "night": "2026-12-14",
+     "no_ask": 0.78,
+     "offset": 1,
+     "price": 0.78,
+     "rule": "qlines_1H_under_blind",
+     "rung": 118.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "22/24",
+      "MEM": "17/26"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC14GSWMEM-119"
     }
    ]
   },
@@ -18254,6 +18540,33 @@
       "SAC": "14/23"
      },
      "ticker": "KXNBA1HTOTAL-26DEC13NOPSAC-119"
+    },
+    {
+     "ask": 0.58,
+     "bid": 0.57,
+     "direction": "under",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "MIA @ CHI",
+     "game_id": "401910108",
+     "id": "qlines_1H_under_cheap:KXNBA1HTOTAL-26DEC14MIACHI-119",
+     "lead_min": 29.4,
+     "line": 119.5,
+     "matches": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC14MIACHI-119",
+     "night": "2026-12-14",
+     "no_ask": 0.43,
+     "offset": 1,
+     "price": 0.43,
+     "rule": "qlines_1H_under_cheap",
+     "rung": 118.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHI": "13/24",
+      "MIA": "14/24"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC14MIACHI-119"
     }
    ]
   },
@@ -22238,6 +22551,84 @@
       "WSH": "17/25"
      },
      "ticker": "KXNBA1QTOTAL-26DEC14WASBOS-52"
+    },
+    {
+     "ask": 0.88,
+     "bid": 0.87,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "MIA @ CHI",
+     "game_id": "401910108",
+     "id": "qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC14MIACHI-52",
+     "lead_min": 29.4,
+     "line": 51.5,
+     "night": "2026-12-14",
+     "no_ask": 0.13,
+     "offset": 0,
+     "price": 0.88,
+     "rule": "qlines_1Q_over_blind",
+     "rung": 51.5,
+     "section": "1Q",
+     "side": "yes",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHI": "18/24",
+      "MIA": "21/24"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC14MIACHI-52"
+    },
+    {
+     "ask": 0.72,
+     "bid": 0.71,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "MIL @ DAL",
+     "game_id": "401910109",
+     "id": "qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC14MILDAL-53",
+     "lead_min": 29.4,
+     "line": 51.5,
+     "night": "2026-12-14",
+     "no_ask": 0.29,
+     "offset": 1,
+     "price": 0.72,
+     "rule": "qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "yes",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "16/23",
+      "MIL": "16/26"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC14MILDAL-53"
+    },
+    {
+     "ask": 0.65,
+     "bid": 0.64,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "GS @ MEM",
+     "game_id": "401910110",
+     "id": "qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC14GSWMEM-53",
+     "lead_min": 29.4,
+     "line": 51.5,
+     "night": "2026-12-14",
+     "no_ask": 0.36,
+     "offset": 1,
+     "price": 0.65,
+     "rule": "qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "yes",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "17/24",
+      "MEM": "16/26"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC14GSWMEM-53"
     }
    ]
   },
@@ -26296,6 +26687,84 @@
       "WSH": "15/25"
      },
      "ticker": "KXNBA1QTOTAL-26DEC14WASBOS-60"
+    },
+    {
+     "ask": 0.55,
+     "bid": 0.54,
+     "direction": "under",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "MIA @ CHI",
+     "game_id": "401910108",
+     "id": "qlines_1Q_under_blind:KXNBA1QTOTAL-26DEC14MIACHI-60",
+     "lead_min": 29.4,
+     "line": 59.5,
+     "night": "2026-12-14",
+     "no_ask": 0.46,
+     "offset": 0,
+     "price": 0.46,
+     "rule": "qlines_1Q_under_blind",
+     "rung": 59.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHI": "15/24",
+      "MIA": "13/24"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC14MIACHI-60"
+    },
+    {
+     "ask": 0.44,
+     "bid": 0.43,
+     "direction": "under",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "MIL @ DAL",
+     "game_id": "401910109",
+     "id": "qlines_1Q_under_blind:KXNBA1QTOTAL-26DEC14MILDAL-59",
+     "lead_min": 29.4,
+     "line": 59.5,
+     "night": "2026-12-14",
+     "no_ask": 0.57,
+     "offset": 1,
+     "price": 0.57,
+     "rule": "qlines_1Q_under_blind",
+     "rung": 58.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "14/23",
+      "MIL": "22/26"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC14MILDAL-59"
+    },
+    {
+     "ask": 0.35,
+     "bid": 0.34,
+     "direction": "under",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "GS @ MEM",
+     "game_id": "401910110",
+     "id": "qlines_1Q_under_blind:KXNBA1QTOTAL-26DEC14GSWMEM-59",
+     "lead_min": 29.4,
+     "line": 59.5,
+     "night": "2026-12-14",
+     "no_ask": 0.66,
+     "offset": 1,
+     "price": 0.66,
+     "rule": "qlines_1Q_under_blind",
+     "rung": 58.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "17/24",
+      "MEM": "16/26"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC14GSWMEM-59"
     }
    ]
   },
@@ -29089,6 +29558,32 @@
       "WSH": "18/25"
      },
      "ticker": "KXNBA2HTOTAL-26DEC14WASBOS-102"
+    },
+    {
+     "ask": 0.87,
+     "bid": 0.84,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "GS @ MEM",
+     "game_id": "401910110",
+     "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC14GSWMEM-102",
+     "lead_min": 29.4,
+     "line": 100.5,
+     "night": "2026-12-14",
+     "no_ask": 0.16,
+     "offset": 1,
+     "price": 0.87,
+     "rule": "qlines_2H_over_blind",
+     "rung": 101.5,
+     "section": "2H",
+     "side": "yes",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "20/24",
+      "MEM": "21/26"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC14GSWMEM-102"
     }
    ]
   },
@@ -31636,6 +32131,58 @@
       "WSH": "16/25"
      },
      "ticker": "KXNBA2HTOTAL-26DEC14WASBOS-116"
+    },
+    {
+     "ask": 0.44,
+     "bid": 0.4,
+     "direction": "under",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "MIA @ CHI",
+     "game_id": "401910108",
+     "id": "qlines_2H_under_blind:KXNBA2HTOTAL-26DEC14MIACHI-116",
+     "lead_min": 29.4,
+     "line": 115.5,
+     "night": "2026-12-14",
+     "no_ask": 0.6,
+     "offset": 0,
+     "price": 0.6,
+     "rule": "qlines_2H_under_blind",
+     "rung": 115.5,
+     "section": "2H",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHI": "13/24",
+      "MIA": "13/24"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC14MIACHI-116"
+    },
+    {
+     "ask": 0.49,
+     "bid": 0.46,
+     "direction": "under",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "GS @ MEM",
+     "game_id": "401910110",
+     "id": "qlines_2H_under_blind:KXNBA2HTOTAL-26DEC14GSWMEM-116",
+     "lead_min": 29.4,
+     "line": 115.5,
+     "night": "2026-12-14",
+     "no_ask": 0.54,
+     "offset": 0,
+     "price": 0.54,
+     "rule": "qlines_2H_under_blind",
+     "rung": 115.5,
+     "section": "2H",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "13/24",
+      "MEM": "18/26"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC14GSWMEM-116"
     }
    ]
   },
@@ -35411,6 +35958,84 @@
       "WSH": "21/25"
      },
      "ticker": "KXNBA2QTOTAL-26DEC14WASBOS-51"
+    },
+    {
+     "ask": 0.85,
+     "bid": 0.8,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "MIA @ CHI",
+     "game_id": "401910108",
+     "id": "qlines_2Q_over_blind:KXNBA2QTOTAL-26DEC14MIACHI-52",
+     "lead_min": 29.4,
+     "line": 50.5,
+     "night": "2026-12-14",
+     "no_ask": 0.2,
+     "offset": 1,
+     "price": 0.85,
+     "rule": "qlines_2Q_over_blind",
+     "rung": 51.5,
+     "section": "2Q",
+     "side": "yes",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHI": "21/24",
+      "MIA": "23/24"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC14MIACHI-52"
+    },
+    {
+     "ask": 0.72,
+     "bid": 0.7,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "MIL @ DAL",
+     "game_id": "401910109",
+     "id": "qlines_2Q_over_blind:KXNBA2QTOTAL-26DEC14MILDAL-52",
+     "lead_min": 29.4,
+     "line": 50.5,
+     "night": "2026-12-14",
+     "no_ask": 0.3,
+     "offset": 1,
+     "price": 0.72,
+     "rule": "qlines_2Q_over_blind",
+     "rung": 51.5,
+     "section": "2Q",
+     "side": "yes",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "17/23",
+      "MIL": "19/26"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC14MILDAL-52"
+    },
+    {
+     "ask": 0.65,
+     "bid": 0.61,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "GS @ MEM",
+     "game_id": "401910110",
+     "id": "qlines_2Q_over_blind:KXNBA2QTOTAL-26DEC14GSWMEM-52",
+     "lead_min": 29.4,
+     "line": 50.5,
+     "night": "2026-12-14",
+     "no_ask": 0.39,
+     "offset": 1,
+     "price": 0.65,
+     "rule": "qlines_2Q_over_blind",
+     "rung": 51.5,
+     "section": "2Q",
+     "side": "yes",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "19/24",
+      "MEM": "19/26"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC14GSWMEM-52"
     }
    ]
   },
@@ -39516,6 +40141,84 @@
       "WSH": "22/25"
      },
      "ticker": "KXNBA2QTOTAL-26DEC14WASBOS-63"
+    },
+    {
+     "ask": 0.32,
+     "bid": 0.3,
+     "direction": "under",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "MIA @ CHI",
+     "game_id": "401910108",
+     "id": "qlines_2Q_under_blind:KXNBA2QTOTAL-26DEC14MIACHI-64",
+     "lead_min": 29.4,
+     "line": 63.5,
+     "night": "2026-12-14",
+     "no_ask": 0.7,
+     "offset": 0,
+     "price": 0.7,
+     "rule": "qlines_2Q_under_blind",
+     "rung": 63.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHI": "16/24",
+      "MIA": "18/24"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC14MIACHI-64"
+    },
+    {
+     "ask": 0.2,
+     "bid": 0.17,
+     "direction": "under",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "MIL @ DAL",
+     "game_id": "401910109",
+     "id": "qlines_2Q_under_blind:KXNBA2QTOTAL-26DEC14MILDAL-64",
+     "lead_min": 29.4,
+     "line": 63.5,
+     "night": "2026-12-14",
+     "no_ask": 0.83,
+     "offset": 0,
+     "price": 0.83,
+     "rule": "qlines_2Q_under_blind",
+     "rung": 63.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "20/23",
+      "MIL": "20/26"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC14MILDAL-64"
+    },
+    {
+     "ask": 0.15,
+     "bid": 0.13,
+     "direction": "under",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "GS @ MEM",
+     "game_id": "401910110",
+     "id": "qlines_2Q_under_blind:KXNBA2QTOTAL-26DEC14GSWMEM-64",
+     "lead_min": 29.4,
+     "line": 63.5,
+     "night": "2026-12-14",
+     "no_ask": 0.87,
+     "offset": 0,
+     "price": 0.87,
+     "rule": "qlines_2Q_under_blind",
+     "rung": 63.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "22/24",
+      "MEM": "19/26"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC14GSWMEM-64"
     }
    ]
   },
@@ -43276,6 +43979,84 @@
       "WSH": "15/25"
      },
      "ticker": "KXNBA3QTOTAL-26DEC14WASBOS-55"
+    },
+    {
+     "ask": 0.69,
+     "bid": 0.65,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "MIA @ CHI",
+     "game_id": "401910108",
+     "id": "qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC14MIACHI-54",
+     "lead_min": 29.4,
+     "line": 53.5,
+     "night": "2026-12-14",
+     "no_ask": 0.35,
+     "offset": 0,
+     "price": 0.69,
+     "rule": "qlines_3Q_over_blind",
+     "rung": 53.5,
+     "section": "3Q",
+     "side": "yes",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHI": "15/24",
+      "MIA": "15/24"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC14MIACHI-54"
+    },
+    {
+     "ask": 0.75,
+     "bid": 0.73,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "MIL @ DAL",
+     "game_id": "401910109",
+     "id": "qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC14MILDAL-55",
+     "lead_min": 29.4,
+     "line": 53.5,
+     "night": "2026-12-14",
+     "no_ask": 0.27,
+     "offset": 1,
+     "price": 0.75,
+     "rule": "qlines_3Q_over_blind",
+     "rung": 54.5,
+     "section": "3Q",
+     "side": "yes",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "14/23",
+      "MIL": "23/26"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC14MILDAL-55"
+    },
+    {
+     "ask": 0.67,
+     "bid": 0.64,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "GS @ MEM",
+     "game_id": "401910110",
+     "id": "qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC14GSWMEM-55",
+     "lead_min": 29.4,
+     "line": 53.5,
+     "night": "2026-12-14",
+     "no_ask": 0.36,
+     "offset": 1,
+     "price": 0.67,
+     "rule": "qlines_3Q_over_blind",
+     "rung": 54.5,
+     "section": "3Q",
+     "side": "yes",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "21/24",
+      "MEM": "19/26"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC14GSWMEM-55"
     }
    ]
   },
@@ -47002,6 +47783,84 @@
       "WSH": "22/25"
      },
      "ticker": "KXNBA3QTOTAL-26DEC14WASBOS-65"
+    },
+    {
+     "ask": 0.23,
+     "bid": 0.21,
+     "direction": "under",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "MIA @ CHI",
+     "game_id": "401910108",
+     "id": "qlines_3Q_under_blind:KXNBA3QTOTAL-26DEC14MIACHI-64",
+     "lead_min": 29.4,
+     "line": 64.5,
+     "night": "2026-12-14",
+     "no_ask": 0.79,
+     "offset": 1,
+     "price": 0.79,
+     "rule": "qlines_3Q_under_blind",
+     "rung": 63.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHI": "20/24",
+      "MIA": "20/24"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC14MIACHI-64"
+    },
+    {
+     "ask": 0.3,
+     "bid": 0.28,
+     "direction": "under",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "MIL @ DAL",
+     "game_id": "401910109",
+     "id": "qlines_3Q_under_blind:KXNBA3QTOTAL-26DEC14MILDAL-65",
+     "lead_min": 29.4,
+     "line": 64.5,
+     "night": "2026-12-14",
+     "no_ask": 0.72,
+     "offset": 0,
+     "price": 0.72,
+     "rule": "qlines_3Q_under_blind",
+     "rung": 64.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "18/23",
+      "MIL": "13/26"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC14MILDAL-65"
+    },
+    {
+     "ask": 0.24,
+     "bid": 0.2,
+     "direction": "under",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "GS @ MEM",
+     "game_id": "401910110",
+     "id": "qlines_3Q_under_blind:KXNBA3QTOTAL-26DEC14GSWMEM-65",
+     "lead_min": 29.4,
+     "line": 64.5,
+     "night": "2026-12-14",
+     "no_ask": 0.8,
+     "offset": 0,
+     "price": 0.8,
+     "rule": "qlines_3Q_under_blind",
+     "rung": 64.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "18/24",
+      "MEM": "22/26"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC14GSWMEM-65"
     }
    ]
   },
@@ -50482,6 +51341,84 @@
       "WSH": "15/25"
      },
      "ticker": "KXNBA4QTOTAL-26DEC14WASBOS-49"
+    },
+    {
+     "ask": 0.75,
+     "bid": 0.73,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "MIA @ CHI",
+     "game_id": "401910108",
+     "id": "qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC14MIACHI-50",
+     "lead_min": 29.4,
+     "line": 48.5,
+     "night": "2026-12-14",
+     "no_ask": 0.27,
+     "offset": 1,
+     "price": 0.75,
+     "rule": "qlines_4Q_over_blind",
+     "rung": 49.5,
+     "section": "4Q",
+     "side": "yes",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHI": "19/24",
+      "MIA": "21/24"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC14MIACHI-50"
+    },
+    {
+     "ask": 0.83,
+     "bid": 0.78,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "MIL @ DAL",
+     "game_id": "401910109",
+     "id": "qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC14MILDAL-50",
+     "lead_min": 29.4,
+     "line": 48.5,
+     "night": "2026-12-14",
+     "no_ask": 0.22,
+     "offset": 1,
+     "price": 0.83,
+     "rule": "qlines_4Q_over_blind",
+     "rung": 49.5,
+     "section": "4Q",
+     "side": "yes",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "16/23",
+      "MIL": "21/26"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC14MILDAL-50"
+    },
+    {
+     "ask": 0.81,
+     "bid": 0.77,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "GS @ MEM",
+     "game_id": "401910110",
+     "id": "qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC14GSWMEM-49",
+     "lead_min": 29.4,
+     "line": 48.5,
+     "night": "2026-12-14",
+     "no_ask": 0.23,
+     "offset": 0,
+     "price": 0.81,
+     "rule": "qlines_4Q_over_blind",
+     "rung": 48.5,
+     "section": "4Q",
+     "side": "yes",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "16/24",
+      "MEM": "21/26"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC14GSWMEM-49"
     }
    ]
   },
@@ -54512,6 +55449,84 @@
       "WSH": "20/25"
      },
      "ticker": "KXNBA4QTOTAL-26DEC14WASBOS-63"
+    },
+    {
+     "ask": 0.23,
+     "bid": 0.2,
+     "direction": "under",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "MIA @ CHI",
+     "game_id": "401910108",
+     "id": "qlines_4Q_under_blind:KXNBA4QTOTAL-26DEC14MIACHI-62",
+     "lead_min": 29.4,
+     "line": 62.5,
+     "night": "2026-12-14",
+     "no_ask": 0.8,
+     "offset": 1,
+     "price": 0.8,
+     "rule": "qlines_4Q_under_blind",
+     "rung": 61.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHI": "16/24",
+      "MIA": "17/24"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC14MIACHI-62"
+    },
+    {
+     "ask": 0.31,
+     "bid": 0.29,
+     "direction": "under",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "MIL @ DAL",
+     "game_id": "401910109",
+     "id": "qlines_4Q_under_blind:KXNBA4QTOTAL-26DEC14MILDAL-62",
+     "lead_min": 29.4,
+     "line": 62.5,
+     "night": "2026-12-14",
+     "no_ask": 0.71,
+     "offset": 1,
+     "price": 0.71,
+     "rule": "qlines_4Q_under_blind",
+     "rung": 61.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "19/23",
+      "MIL": "20/26"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC14MILDAL-62"
+    },
+    {
+     "ask": 0.21,
+     "bid": 0.2,
+     "direction": "under",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "game": "GS @ MEM",
+     "game_id": "401910110",
+     "id": "qlines_4Q_under_blind:KXNBA4QTOTAL-26DEC14GSWMEM-63",
+     "lead_min": 29.4,
+     "line": 62.5,
+     "night": "2026-12-14",
+     "no_ask": 0.8,
+     "offset": 0,
+     "price": 0.8,
+     "rule": "qlines_4Q_under_blind",
+     "rung": 62.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "20/24",
+      "MEM": "25/26"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC14GSWMEM-63"
     }
    ]
   },
@@ -54856,6 +55871,35 @@
      "ticker": "KXNBA1HTOTAL-26DEC13DETIND-105",
      "v1_line": 104.5,
      "value": 0.202
+    },
+    {
+     "ask": 0.93,
+     "bid": 0.9,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "faded_from": "nba_qlines_v2_1H_over_cushion",
+     "game": "MIA @ CHI",
+     "game_id": "401910108",
+     "games": 24,
+     "id": "qlines_fade_nba_qlines_v2_1H_over_cushion:KXNBA1HTOTAL-26DEC14MIACHI-105",
+     "kind": "cushion",
+     "lead_min": 29.4,
+     "line": 104.5,
+     "night": "2026-12-14",
+     "no_ask": 0.1,
+     "offset": 0.0,
+     "price": 0.1,
+     "rate": 0.9167,
+     "rule": "qlines_fade_nba_qlines_v2_1H_over_cushion",
+     "rung": 104.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "team": "CHI",
+     "ticker": "KXNBA1HTOTAL-26DEC14MIACHI-105",
+     "v1_line": 104.5,
+     "value": -0.0179
     }
    ]
   },
@@ -58648,6 +59692,87 @@
       "WSH": "17/25"
      },
      "ticker": "KXNBA1QTOTAL-26DEC14WASBOS-52"
+    },
+    {
+     "ask": 0.88,
+     "bid": 0.87,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "faded_from": "qlines_1Q_over_blind",
+     "game": "MIA @ CHI",
+     "game_id": "401910108",
+     "id": "qlines_fade_qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC14MIACHI-52",
+     "lead_min": 29.4,
+     "line": 51.5,
+     "night": "2026-12-14",
+     "no_ask": 0.13,
+     "offset": 0,
+     "price": 0.13,
+     "rule": "qlines_fade_qlines_1Q_over_blind",
+     "rung": 51.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHI": "18/24",
+      "MIA": "21/24"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC14MIACHI-52"
+    },
+    {
+     "ask": 0.72,
+     "bid": 0.71,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "faded_from": "qlines_1Q_over_blind",
+     "game": "MIL @ DAL",
+     "game_id": "401910109",
+     "id": "qlines_fade_qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC14MILDAL-53",
+     "lead_min": 29.4,
+     "line": 51.5,
+     "night": "2026-12-14",
+     "no_ask": 0.29,
+     "offset": 1,
+     "price": 0.29,
+     "rule": "qlines_fade_qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "16/23",
+      "MIL": "16/26"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC14MILDAL-53"
+    },
+    {
+     "ask": 0.65,
+     "bid": 0.64,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "faded_from": "qlines_1Q_over_blind",
+     "game": "GS @ MEM",
+     "game_id": "401910110",
+     "id": "qlines_fade_qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC14GSWMEM-53",
+     "lead_min": 29.4,
+     "line": 51.5,
+     "night": "2026-12-14",
+     "no_ask": 0.36,
+     "offset": 1,
+     "price": 0.36,
+     "rule": "qlines_fade_qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "17/24",
+      "MEM": "16/26"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC14GSWMEM-53"
     }
    ]
   },
@@ -58760,6 +59885,37 @@
       "NY": "15/24"
      },
      "ticker": "KXNBA2QTOTAL-26DEC12NYKMIA-51"
+    },
+    {
+     "ask": 0.85,
+     "bid": 0.8,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "faded_from": "qlines_2Q_over",
+     "game": "MIA @ CHI",
+     "game_id": "401910108",
+     "id": "qlines_fade_qlines_2Q_over:KXNBA2QTOTAL-26DEC14MIACHI-52",
+     "lead_min": 29.4,
+     "line": 50.5,
+     "matches": "qlines_2Q_over_blind:KXNBA2QTOTAL-26DEC14MIACHI-52",
+     "night": "2026-12-14",
+     "no_ask": 0.2,
+     "offset": 1,
+     "price": 0.2,
+     "qualifying": [
+      "MIA"
+     ],
+     "rule": "qlines_fade_qlines_2Q_over",
+     "rung": 51.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHI": "21/24",
+      "MIA": "23/24"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC14MIACHI-52"
     }
    ]
   },
@@ -60959,6 +62115,87 @@
       "WSH": "15/25"
      },
      "ticker": "KXNBA3QTOTAL-26DEC14WASBOS-55"
+    },
+    {
+     "ask": 0.69,
+     "bid": 0.65,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "faded_from": "qlines_3Q_over_blind",
+     "game": "MIA @ CHI",
+     "game_id": "401910108",
+     "id": "qlines_fade_qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC14MIACHI-54",
+     "lead_min": 29.4,
+     "line": 53.5,
+     "night": "2026-12-14",
+     "no_ask": 0.35,
+     "offset": 0,
+     "price": 0.35,
+     "rule": "qlines_fade_qlines_3Q_over_blind",
+     "rung": 53.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHI": "15/24",
+      "MIA": "15/24"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC14MIACHI-54"
+    },
+    {
+     "ask": 0.75,
+     "bid": 0.73,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "faded_from": "qlines_3Q_over_blind",
+     "game": "MIL @ DAL",
+     "game_id": "401910109",
+     "id": "qlines_fade_qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC14MILDAL-55",
+     "lead_min": 29.4,
+     "line": 53.5,
+     "night": "2026-12-14",
+     "no_ask": 0.27,
+     "offset": 1,
+     "price": 0.27,
+     "rule": "qlines_fade_qlines_3Q_over_blind",
+     "rung": 54.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DAL": "14/23",
+      "MIL": "23/26"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC14MILDAL-55"
+    },
+    {
+     "ask": 0.67,
+     "bid": 0.64,
+     "direction": "over",
+     "entered": "2026-12-15T00:30:35.842452+00:00",
+     "faded_from": "qlines_3Q_over_blind",
+     "game": "GS @ MEM",
+     "game_id": "401910110",
+     "id": "qlines_fade_qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC14GSWMEM-55",
+     "lead_min": 29.4,
+     "line": 53.5,
+     "night": "2026-12-14",
+     "no_ask": 0.36,
+     "offset": 1,
+     "price": 0.36,
+     "rule": "qlines_fade_qlines_3Q_over_blind",
+     "rung": 54.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-15T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "21/24",
+      "MEM": "19/26"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC14GSWMEM-55"
     }
    ]
   },
@@ -61890,12 +63127,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-11T04:00:33.321674+00:00",
-   "due": 0,
-   "games": 2,
-   "new": 0
-  },
-  {
    "at": "2026-12-11T05:00:35.252773+00:00",
    "due": 0,
    "games": 1,
@@ -62194,6 +63425,12 @@
    "due": 0,
    "games": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-15T00:30:35.842452+00:00",
+   "due": 3,
+   "games": 0,
+   "new": 44
   }
  ],
  "schedule": [
