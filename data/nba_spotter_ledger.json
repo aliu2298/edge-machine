@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-15",
  "error": null,
- "last_run": "2026-12-16T02:30:35.043864+00:00",
+ "last_run": "2026-12-16T02:45:50.952738+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -2726,6 +2726,26 @@
    "spread": 4.5,
    "usable": 125
   },
+  "401910116": {
+   "at": "2026-12-16T02:45:50.952738+00:00",
+   "batch": 1,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 4,
+    "spotter_hold_threes": 2,
+    "spotter_spike": 0
+   },
+   "game": "DEN @ POR",
+   "night": "2026-12-15",
+   "out": 55,
+   "skipped": {
+    "no quote": 1,
+    "outside 5-60c": 93
+   },
+   "spread": 2.5,
+   "usable": 152
+  },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
    "batch": 2,
@@ -4895,7 +4915,7 @@
     "players": []
    },
    "spotter_hold": {
-    "n": 4,
+    "n": 8,
     "players": [
      [
       "5104157",
@@ -4912,11 +4932,27 @@
      [
       "4845367",
       "reb"
+     ],
+     [
+      "4683021",
+      "m3"
+     ],
+     [
+      "4683021",
+      "reb"
+     ],
+     [
+      "5105565",
+      "reb"
+     ],
+     [
+      "5105565",
+      "m3"
      ]
     ]
    },
    "spotter_hold_threes": {
-    "n": 4,
+    "n": 6,
     "players": [
      [
       "4592479",
@@ -4932,6 +4968,14 @@
      ],
      [
       "4845367",
+      "m3"
+     ],
+     [
+      "4683021",
+      "m3"
+     ],
+     [
+      "5105565",
       "m3"
      ]
     ]
@@ -18155,6 +18199,110 @@
      "ticker": "KXNBAREB-26DEC15SASCLE-SASSCASTLE5-6",
      "unit": "rebounds",
      "why": "teammates out"
+    },
+    {
+     "bid": 0.41,
+     "edge": 0.0666,
+     "entered": "2026-12-16T02:45:50.952738+00:00",
+     "game": "DEN @ POR",
+     "game_id": "401910116",
+     "id": "spotter_hold:KXNBA3PT-26DEC15DENPOR-PORDAVDIJA8-3",
+     "lead_min": 74.2,
+     "night": "2026-12-15",
+     "outs": [
+      "Damian Lillard"
+     ],
+     "p": 0.4866,
+     "pid": "4683021",
+     "player": "Deni Avdija",
+     "price": 0.42,
+     "rule": "spotter_hold",
+     "rung": 3,
+     "start": "2026-12-16T04:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "POR",
+     "ticker": "KXNBA3PT-26DEC15DENPOR-PORDAVDIJA8-3",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.46,
+     "edge": 0.0602,
+     "entered": "2026-12-16T02:45:50.952738+00:00",
+     "game": "DEN @ POR",
+     "game_id": "401910116",
+     "id": "spotter_hold:KXNBAREB-26DEC15DENPOR-PORDAVDIJA8-8",
+     "lead_min": 74.2,
+     "night": "2026-12-15",
+     "outs": [
+      "Damian Lillard"
+     ],
+     "p": 0.5402,
+     "pid": "4683021",
+     "player": "Deni Avdija",
+     "price": 0.48,
+     "rule": "spotter_hold",
+     "rung": 8,
+     "start": "2026-12-16T04:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "POR",
+     "ticker": "KXNBAREB-26DEC15DENPOR-PORDAVDIJA8-8",
+     "unit": "rebounds",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.35,
+     "edge": 0.0587,
+     "entered": "2026-12-16T02:45:50.952738+00:00",
+     "game": "DEN @ POR",
+     "game_id": "401910116",
+     "id": "spotter_hold:KXNBAREB-26DEC15DENPOR-PORDCLINGAN23-14",
+     "lead_min": 74.2,
+     "night": "2026-12-15",
+     "outs": [
+      "Damian Lillard"
+     ],
+     "p": 0.4187,
+     "pid": "5105565",
+     "player": "Donovan Clingan",
+     "price": 0.36,
+     "rule": "spotter_hold",
+     "rung": 14,
+     "start": "2026-12-16T04:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "POR",
+     "ticker": "KXNBAREB-26DEC15DENPOR-PORDCLINGAN23-14",
+     "unit": "rebounds",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.28,
+     "edge": 0.0553,
+     "entered": "2026-12-16T02:45:50.952738+00:00",
+     "game": "DEN @ POR",
+     "game_id": "401910116",
+     "id": "spotter_hold:KXNBA3PT-26DEC15DENPOR-PORDCLINGAN23-2",
+     "lead_min": 74.2,
+     "night": "2026-12-15",
+     "outs": [
+      "Damian Lillard"
+     ],
+     "p": 0.3453,
+     "pid": "5105565",
+     "player": "Donovan Clingan",
+     "price": 0.29,
+     "rule": "spotter_hold",
+     "rung": 2,
+     "start": "2026-12-16T04:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "POR",
+     "ticker": "KXNBA3PT-26DEC15DENPOR-PORDCLINGAN23-2",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
     }
    ]
   },
@@ -22656,6 +22804,110 @@
      "ticker": "KXNBAPTS-26DEC15SASCLE-CLEEMOBLEY4-15",
      "unit": "points",
      "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.4,
+     "entered": "2026-12-16T02:45:50.952738+00:00",
+     "game": "DEN @ POR",
+     "game_id": "401910116",
+     "id": "spotter_hold_blind:KXNBAPRA-26DEC15DENPOR-PORDCLINGAN23-30",
+     "lead_min": 74.2,
+     "matches": "spotter_hold:KXNBA3PT-26DEC15DENPOR-PORDAVDIJA8-3",
+     "night": "2026-12-15",
+     "outs": [
+      "Damian Lillard"
+     ],
+     "p": null,
+     "pid": "5105565",
+     "player": "Donovan Clingan",
+     "price": 0.41,
+     "rule": "spotter_hold_blind",
+     "rung": 30,
+     "start": "2026-12-16T04:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "POR",
+     "ticker": "KXNBAPRA-26DEC15DENPOR-PORDCLINGAN23-30",
+     "unit": "points+rebounds+assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.47,
+     "entered": "2026-12-16T02:45:50.952738+00:00",
+     "game": "DEN @ POR",
+     "game_id": "401910116",
+     "id": "spotter_hold_blind:KXNBAREB-26DEC15DENPOR-PORSCISSOKO91-4",
+     "lead_min": 74.2,
+     "matches": "spotter_hold:KXNBAREB-26DEC15DENPOR-PORDAVDIJA8-8",
+     "night": "2026-12-15",
+     "outs": [
+      "Damian Lillard"
+     ],
+     "p": null,
+     "pid": "5081727",
+     "player": "Sidy Cissoko",
+     "price": 0.48,
+     "rule": "spotter_hold_blind",
+     "rung": 4,
+     "start": "2026-12-16T04:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "POR",
+     "ticker": "KXNBAREB-26DEC15DENPOR-PORSCISSOKO91-4",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.33,
+     "entered": "2026-12-16T02:45:50.952738+00:00",
+     "game": "DEN @ POR",
+     "game_id": "401910116",
+     "id": "spotter_hold_blind:KXNBAPRA-26DEC15DENPOR-PORSHENDERSON00-25",
+     "lead_min": 74.2,
+     "matches": "spotter_hold:KXNBAREB-26DEC15DENPOR-PORDCLINGAN23-14",
+     "night": "2026-12-15",
+     "outs": [
+      "Damian Lillard"
+     ],
+     "p": null,
+     "pid": "4683678",
+     "player": "Scoot Henderson",
+     "price": 0.34,
+     "rule": "spotter_hold_blind",
+     "rung": 25,
+     "start": "2026-12-16T04:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "POR",
+     "ticker": "KXNBAPRA-26DEC15DENPOR-PORSHENDERSON00-25",
+     "unit": "points+rebounds+assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.26,
+     "entered": "2026-12-16T02:45:50.952738+00:00",
+     "game": "DEN @ POR",
+     "game_id": "401910116",
+     "id": "spotter_hold_blind:KXNBA3PT-26DEC15DENPOR-PORJMORANT1-3",
+     "lead_min": 74.2,
+     "matches": "spotter_hold:KXNBA3PT-26DEC15DENPOR-PORDCLINGAN23-2",
+     "night": "2026-12-15",
+     "outs": [
+      "Damian Lillard"
+     ],
+     "p": null,
+     "pid": "4279888",
+     "player": "Ja Morant",
+     "price": 0.28,
+     "rule": "spotter_hold_blind",
+     "rung": 3,
+     "start": "2026-12-16T04:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "POR",
+     "ticker": "KXNBA3PT-26DEC15DENPOR-PORJMORANT1-3",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
     }
    ]
   },
@@ -23569,6 +23821,58 @@
      "ticker": "KXNBA3PT-26DEC15SASCLE-SASSCASTLE5-4",
      "unit": "threes",
      "why": "teammates out"
+    },
+    {
+     "bid": 0.41,
+     "edge": 0.0666,
+     "entered": "2026-12-16T02:45:50.952738+00:00",
+     "game": "DEN @ POR",
+     "game_id": "401910116",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC15DENPOR-PORDAVDIJA8-3",
+     "lead_min": 74.2,
+     "night": "2026-12-15",
+     "outs": [
+      "Damian Lillard"
+     ],
+     "p": 0.4866,
+     "pid": "4683021",
+     "player": "Deni Avdija",
+     "price": 0.42,
+     "rule": "spotter_hold_threes",
+     "rung": 3,
+     "start": "2026-12-16T04:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "POR",
+     "ticker": "KXNBA3PT-26DEC15DENPOR-PORDAVDIJA8-3",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.28,
+     "edge": 0.0553,
+     "entered": "2026-12-16T02:45:50.952738+00:00",
+     "game": "DEN @ POR",
+     "game_id": "401910116",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC15DENPOR-PORDCLINGAN23-2",
+     "lead_min": 74.2,
+     "night": "2026-12-15",
+     "outs": [
+      "Damian Lillard"
+     ],
+     "p": 0.3453,
+     "pid": "5105565",
+     "player": "Donovan Clingan",
+     "price": 0.29,
+     "rule": "spotter_hold_threes",
+     "rung": 2,
+     "start": "2026-12-16T04:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "POR",
+     "ticker": "KXNBA3PT-26DEC15DENPOR-PORDCLINGAN23-2",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
     }
    ]
   },
@@ -24432,6 +24736,52 @@
      "status": "open",
      "team": "CLE",
      "ticker": "KXNBA3PT-26DEC15SASCLE-CLEPWATSON8-3",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.38,
+     "entered": "2026-12-16T02:45:50.952738+00:00",
+     "game": "DEN @ POR",
+     "game_id": "401910116",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC15DENPOR-DENCBRAUN0-2",
+     "lead_min": 74.2,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC15DENPOR-PORDAVDIJA8-3",
+     "night": "2026-12-15",
+     "p": null,
+     "pid": "4431767",
+     "player": "Christian Braun",
+     "price": 0.39,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 2,
+     "start": "2026-12-16T04:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DEN",
+     "ticker": "KXNBA3PT-26DEC15DENPOR-DENCBRAUN0-2",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.31,
+     "entered": "2026-12-16T02:45:50.952738+00:00",
+     "game": "DEN @ POR",
+     "game_id": "401910116",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC15DENPOR-DENCJOHNSON23-3",
+     "lead_min": 74.2,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC15DENPOR-PORDCLINGAN23-2",
+     "night": "2026-12-15",
+     "p": null,
+     "pid": "3138196",
+     "player": "Cameron Johnson",
+     "price": 0.32,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 3,
+     "start": "2026-12-16T04:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DEN",
+     "ticker": "KXNBA3PT-26DEC15DENPOR-DENCJOHNSON23-3",
      "unit": "threes",
      "why": "drawn at random from this game's rungs at about the pick's price"
     }
@@ -32696,12 +33046,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-11T15:46:32.551318+00:00",
-   "box": 13,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-12T08:25:58.884157+00:00",
    "box": 1,
    "due": 0,
@@ -33000,6 +33344,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-16T02:45:50.952738+00:00",
+   "box": 0,
+   "due": 1,
+   "new": 12
   }
  ],
  "schedule": [
