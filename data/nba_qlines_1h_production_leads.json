@@ -1,7 +1,7 @@
 {
- "board_built_at": "2026-12-16T23:00:59+00:00",
+ "board_built_at": "2026-12-16T23:30:56+00:00",
  "collector_error": null,
- "collector_healthy": false,
+ "collector_healthy": true,
  "corners_selections": {},
  "first_publish_min": 45,
  "late_publication_skipped": 0,
@@ -670,6 +670,191 @@
    "source": "qlines_1H_under_blind",
    "sport": "nba_1h",
    "status": "miss"
+  },
+  "2026-12-17|KXNBA1HTOTAL-26DEC16CLEORL-120|1st half under 119.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules": {
+   "away": null,
+   "bet": {
+    "kind": "nba_1h_under",
+    "n": 119.5
+   },
+   "date": "2026-12-17",
+   "edge_at_log": null,
+   "first_seen": "2026-12-16",
+   "headline": "1st half under 119.5 points",
+   "home": null,
+   "id": "2026-12-17|KXNBA1HTOTAL-26DEC16CLEORL-120|1st half under 119.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules",
+   "kickoff": "2026-12-17T00:00Z",
+   "lane": "production",
+   "last_seen": "2026-12-16",
+   "last_seen_at": "2026-12-16T23:30:56+00:00",
+   "league": "NBA",
+   "match": "CLE @ ORL",
+   "pair": "qlines_1H_under_blind|nba_1h",
+   "price_at_log": 0.87,
+   "published_at": "2026-12-16T23:30:56+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 29,
+   "route": {
+    "claim": "1st half under 119.5 points",
+    "event": "401910121",
+    "market": "KXNBA1HTOTAL-26DEC16CLEORL-120",
+    "outcome": "1st half over 119.5 points",
+    "outcome_side": "no",
+    "price_at_log": 0.87,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC16CLEORL-120",
+   "source": "qlines_1H_under_blind",
+   "sport": "nba_1h",
+   "status": "pending"
+  },
+  "2026-12-17|KXNBA1HTOTAL-26DEC16GSWIND-119|1st half under 118.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules": {
+   "away": null,
+   "bet": {
+    "kind": "nba_1h_under",
+    "n": 118.5
+   },
+   "date": "2026-12-17",
+   "edge_at_log": null,
+   "first_seen": "2026-12-16",
+   "headline": "1st half under 118.5 points",
+   "home": null,
+   "id": "2026-12-17|KXNBA1HTOTAL-26DEC16GSWIND-119|1st half under 118.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules",
+   "kickoff": "2026-12-17T00:00Z",
+   "lane": "production",
+   "last_seen": "2026-12-16",
+   "last_seen_at": "2026-12-16T23:30:56+00:00",
+   "league": "NBA",
+   "match": "GS @ IND",
+   "pair": "qlines_1H_under_blind|nba_1h",
+   "price_at_log": 0.75,
+   "published_at": "2026-12-16T23:30:56+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 29,
+   "route": {
+    "claim": "1st half under 118.5 points",
+    "event": "401910120",
+    "market": "KXNBA1HTOTAL-26DEC16GSWIND-119",
+    "outcome": "1st half over 118.5 points",
+    "outcome_side": "no",
+    "price_at_log": 0.75,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC16GSWIND-119",
+   "source": "qlines_1H_under_blind",
+   "sport": "nba_1h",
+   "status": "pending"
+  },
+  "2026-12-17|KXNBA1HTOTAL-26DEC16LACCHA-120|1st half under 119.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules": {
+   "away": null,
+   "bet": {
+    "kind": "nba_1h_under",
+    "n": 119.5
+   },
+   "date": "2026-12-17",
+   "edge_at_log": null,
+   "first_seen": "2026-12-16",
+   "headline": "1st half under 119.5 points",
+   "home": null,
+   "id": "2026-12-17|KXNBA1HTOTAL-26DEC16LACCHA-120|1st half under 119.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules",
+   "kickoff": "2026-12-17T00:00Z",
+   "lane": "production",
+   "last_seen": "2026-12-16",
+   "last_seen_at": "2026-12-16T23:30:56+00:00",
+   "league": "NBA",
+   "match": "LAC @ CHA",
+   "pair": "qlines_1H_under_blind|nba_1h",
+   "price_at_log": 0.94,
+   "published_at": "2026-12-16T23:30:56+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 29,
+   "route": {
+    "claim": "1st half under 119.5 points",
+    "event": "401910118",
+    "market": "KXNBA1HTOTAL-26DEC16LACCHA-120",
+    "outcome": "1st half over 119.5 points",
+    "outcome_side": "no",
+    "price_at_log": 0.94,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC16LACCHA-120",
+   "source": "qlines_1H_under_blind",
+   "sport": "nba_1h",
+   "status": "pending"
+  },
+  "2026-12-17|KXNBA1HTOTAL-26DEC16PHXDET-120|1st half under 119.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules": {
+   "away": null,
+   "bet": {
+    "kind": "nba_1h_under",
+    "n": 119.5
+   },
+   "date": "2026-12-17",
+   "edge_at_log": null,
+   "first_seen": "2026-12-16",
+   "headline": "1st half under 119.5 points",
+   "home": null,
+   "id": "2026-12-17|KXNBA1HTOTAL-26DEC16PHXDET-120|1st half under 119.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules",
+   "kickoff": "2026-12-17T00:00Z",
+   "lane": "production",
+   "last_seen": "2026-12-16",
+   "last_seen_at": "2026-12-16T23:30:56+00:00",
+   "league": "NBA",
+   "match": "PHX @ DET",
+   "pair": "qlines_1H_under_blind|nba_1h",
+   "price_at_log": 0.81,
+   "published_at": "2026-12-16T23:30:56+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 29,
+   "route": {
+    "claim": "1st half under 119.5 points",
+    "event": "401910119",
+    "market": "KXNBA1HTOTAL-26DEC16PHXDET-120",
+    "outcome": "1st half over 119.5 points",
+    "outcome_side": "no",
+    "price_at_log": 0.81,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC16PHXDET-120",
+   "source": "qlines_1H_under_blind",
+   "sport": "nba_1h",
+   "status": "pending"
+  },
+  "2026-12-17|KXNBA1HTOTAL-26DEC16WASBOS-119|1st half under 118.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules": {
+   "away": null,
+   "bet": {
+    "kind": "nba_1h_under",
+    "n": 118.5
+   },
+   "date": "2026-12-17",
+   "edge_at_log": null,
+   "first_seen": "2026-12-16",
+   "headline": "1st half under 118.5 points",
+   "home": null,
+   "id": "2026-12-17|KXNBA1HTOTAL-26DEC16WASBOS-119|1st half under 118.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules",
+   "kickoff": "2026-12-17T00:00Z",
+   "lane": "production",
+   "last_seen": "2026-12-16",
+   "last_seen_at": "2026-12-16T23:30:56+00:00",
+   "league": "NBA",
+   "match": "WSH @ BOS",
+   "pair": "qlines_1H_under_blind|nba_1h",
+   "price_at_log": 0.69,
+   "published_at": "2026-12-16T23:30:56+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 29,
+   "route": {
+    "claim": "1st half under 118.5 points",
+    "event": "401910117",
+    "market": "KXNBA1HTOTAL-26DEC16WASBOS-119",
+    "outcome": "1st half over 118.5 points",
+    "outcome_side": "no",
+    "price_at_log": 0.69,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC16WASBOS-119",
+   "source": "qlines_1H_under_blind",
+   "sport": "nba_1h",
+   "status": "pending"
   }
  },
  "pairs": {
@@ -680,9 +865,9 @@
    "ready_at": "2026-12-13T12:00:00+00:00",
    "route": "moved by hand on 2026-12-13",
    "routing": {
-    "leads": 19,
+    "leads": 24,
     "problem": null,
-    "routed": 19,
+    "routed": 24,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -694,8 +879,8 @@
    "sandbox_roi_fee": -0.1128,
    "timing": {
     "late": [],
-    "timed": 0,
-    "under_target": 0
+    "timed": 5,
+    "under_target": 5
    }
   }
  },
@@ -703,5 +888,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-16T23:00:59+00:00"
+ "updated_at": "2026-12-16T23:30:56+00:00"
 }
