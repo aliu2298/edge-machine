@@ -1,5 +1,5 @@
 {
- "board_built_at": "2026-12-16T00:30:54+00:00",
+ "board_built_at": "2026-12-16T01:01:07+00:00",
  "collector_error": null,
  "collector_healthy": true,
  "corners_selections": {},
@@ -600,43 +600,6 @@
    "source": "qlines_1H_under_blind",
    "sport": "nba_1h",
    "status": "hit"
-  },
-  "2026-12-16|KXNBA1HTOTAL-26DEC15SASCLE-119|1st half under 118.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules": {
-   "away": null,
-   "bet": {
-    "kind": "nba_1h_under",
-    "n": 118.5
-   },
-   "date": "2026-12-16",
-   "edge_at_log": null,
-   "first_seen": "2026-12-16",
-   "headline": "1st half under 118.5 points",
-   "home": null,
-   "id": "2026-12-16|KXNBA1HTOTAL-26DEC15SASCLE-119|1st half under 118.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules",
-   "kickoff": "2026-12-16T01:00Z",
-   "lane": "production",
-   "last_seen": "2026-12-16",
-   "last_seen_at": "2026-12-16T00:30:54+00:00",
-   "league": "NBA",
-   "match": "SA @ CLE",
-   "pair": "qlines_1H_under_blind|nba_1h",
-   "price_at_log": 0.66,
-   "published_at": "2026-12-16T00:30:54+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 29,
-   "route": {
-    "claim": "1st half under 118.5 points",
-    "event": "401910115",
-    "market": "KXNBA1HTOTAL-26DEC15SASCLE-119",
-    "outcome": "1st half over 118.5 points",
-    "outcome_side": "no",
-    "price_at_log": 0.66,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC15SASCLE-119",
-   "source": "qlines_1H_under_blind",
-   "sport": "nba_1h",
-   "status": "pending"
   }
  },
  "pairs": {
@@ -647,9 +610,9 @@
    "ready_at": "2026-12-13T12:00:00+00:00",
    "route": "moved by hand on 2026-12-13",
    "routing": {
-    "leads": 18,
+    "leads": 17,
     "problem": null,
-    "routed": 18,
+    "routed": 17,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -661,8 +624,8 @@
    "sandbox_roi_fee": -0.098,
    "timing": {
     "late": [],
-    "timed": 1,
-    "under_target": 1
+    "timed": 0,
+    "under_target": 0
    }
   }
  },
@@ -670,5 +633,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-16T00:30:54+00:00"
+ "updated_at": "2026-12-16T01:01:07+00:00"
 }
