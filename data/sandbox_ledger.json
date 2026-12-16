@@ -4,17 +4,17 @@
    "kalshi_venue": 14,
    "polymarket_us": 10,
    "polymarket_us_listed": 10,
-   "polymarket_us_priced": 9
+   "polymarket_us_priced": 7
   },
   "commodities": {
    "cmd_market": {
-    "offered": 326,
-    "picked": 326
+    "offered": 286,
+    "picked": 286
    },
-   "kalshi_venue": 326
+   "kalshi_venue": 286
   },
   "commodities_fav": {
-   "kalshi_venue": 310
+   "kalshi_venue": 270
   },
   "cricket": {
    "kalshi_venue": 15,
@@ -33,10 +33,10 @@
    "kalshi_venue": 525
   },
   "economics": {
-   "kalshi_venue": 15
+   "kalshi_venue": 19
   },
   "finance": {
-   "kalshi_venue": 52
+   "kalshi_venue": 31
   },
   "mma": {
    "kalshi_venue": 14,
@@ -61,7 +61,7 @@
     "offered": 9,
     "picked": 0
    },
-   "kalshi_venue": 200,
+   "kalshi_venue": 184,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -298,59 +298,59 @@
   "tennis": {
    "kalshi_venue": 7,
    "polymarket_us": 40,
-   "polymarket_us_listed": 289,
-   "polymarket_us_priced": 169
+   "polymarket_us_listed": 295,
+   "polymarket_us_priced": 175
   },
   "tennis_combo": {
    "combo": 0,
    "legs": 0
   },
   "tennis_pmcombo": {
-   "combo": 6,
-   "legs": 6
+   "combo": 4,
+   "legs": 4
   }
  },
  "feed_status": {},
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-16T09:13:28+00:00",
-   "commodities": "2026-12-16T09:13:28+00:00",
-   "commodities_fav": "2026-12-16T09:13:28+00:00",
-   "cricket": "2026-12-16T09:13:28+00:00",
-   "crypto": "2026-12-16T09:13:28+00:00",
-   "crypto_fav": "2026-12-16T09:13:28+00:00",
-   "economics": "2026-12-16T09:13:28+00:00",
-   "finance": "2026-12-16T09:13:28+00:00",
-   "mma": "2026-12-16T09:13:28+00:00",
-   "nfl": "2026-12-16T09:13:28+00:00",
-   "nhl_pl": "2026-12-16T09:13:28+00:00",
-   "nhl_rest": "2026-12-16T09:13:28+00:00",
-   "soccer": "2026-12-16T09:13:28+00:00",
-   "soccer_btts": "2026-12-16T09:13:28+00:00",
-   "soccer_btts_cup": "2026-12-16T09:13:28+00:00",
+   "boxing": "2026-12-16T09:34:43+00:00",
+   "commodities": "2026-12-16T09:34:43+00:00",
+   "commodities_fav": "2026-12-16T09:34:43+00:00",
+   "cricket": "2026-12-16T09:34:43+00:00",
+   "crypto": "2026-12-16T09:34:43+00:00",
+   "crypto_fav": "2026-12-16T09:34:43+00:00",
+   "economics": "2026-12-16T09:34:43+00:00",
+   "finance": "2026-12-16T09:34:43+00:00",
+   "mma": "2026-12-16T09:34:43+00:00",
+   "nfl": "2026-12-16T09:34:43+00:00",
+   "nhl_pl": "2026-12-16T09:34:43+00:00",
+   "nhl_rest": "2026-12-16T09:34:43+00:00",
+   "soccer": "2026-12-16T09:34:43+00:00",
+   "soccer_btts": "2026-12-16T09:34:43+00:00",
+   "soccer_btts_cup": "2026-12-16T09:34:43+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-16T09:13:28+00:00",
+   "soccer_corners": "2026-12-16T09:34:43+00:00",
    "soccer_ftts": "2026-12-14T20:05:07+00:00",
-   "soccer_o15": "2026-12-16T09:13:28+00:00",
-   "soccer_o15_cup": "2026-12-16T09:13:28+00:00",
+   "soccer_o15": "2026-12-16T09:34:43+00:00",
+   "soccer_o15_cup": "2026-12-16T09:34:43+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-16T09:13:28+00:00",
-   "soccer_o25_cup": "2026-12-16T09:13:28+00:00",
+   "soccer_o25": "2026-12-16T09:34:43+00:00",
+   "soccer_o25_cup": "2026-12-16T09:34:43+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-16T09:13:28+00:00",
-   "soccer_p05_cup": "2026-12-16T09:13:28+00:00",
+   "soccer_p05": "2026-12-16T09:34:43+00:00",
+   "soccer_p05_cup": "2026-12-16T09:34:43+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
    "soccer_team1": "2026-12-14T19:33:48+00:00",
-   "soccer_team1_cup": "2026-12-16T09:13:28+00:00",
+   "soccer_team1_cup": "2026-12-16T09:34:43+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
    "soccer_team2": "2026-12-14T19:33:48+00:00",
-   "soccer_team2_cup": "2026-12-16T09:13:28+00:00",
+   "soccer_team2_cup": "2026-12-16T09:34:43+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-16T09:13:28+00:00",
-   "soccer_u35_cup": "2026-12-16T09:13:28+00:00",
+   "soccer_u35": "2026-12-16T09:34:43+00:00",
+   "soccer_u35_cup": "2026-12-16T09:34:43+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-16T09:13:28+00:00",
+   "tennis": "2026-12-16T09:34:43+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1293,7 +1293,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-16T09:13:28+00:00",
+   "at": "2026-12-16T09:34:43+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1314,7 +1314,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 4836,
+  "runs": 4837,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1326,7 +1326,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-16T09:14:16+00:00"
+  "updated": "2026-12-16T09:35:27+00:00"
  },
  "quotes": [
   {
@@ -223935,40 +223935,6 @@
    "bet": false,
    "date": "2026-12-09",
    "edge": -0.005,
-   "id": "polymarket_us:aec-itfwo-jiaqwan-onycho-2026-12-09",
-   "label": "Jiaqi Wang vs Onyu Choi",
-   "liquidity": null,
-   "logged": "2026-12-09T03:44:09+00:00",
-   "market_id": "aec-itfwo-jiaqwan-onycho-2026-12-09",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.93,
-   "price_b": 0.08,
-   "price_draw": null,
-   "prob_a": 0.925,
-   "result": "a",
-   "settled": "2026-12-09T09:35:24+00:00",
-   "side_a": "Jiaqi Wang",
-   "side_b": "Onyu Choi",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-09T06:00:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "itfwo",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/itfwo-jiaqwan-onycho-2026-12-09",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-09",
-   "edge": -0.005,
    "id": "polymarket_us:aec-itfwo-sunha-gyelee-2026-12-09",
    "label": "Sun Min Ha vs Gyeong Seo Lee",
    "liquidity": null,
@@ -409618,8 +409584,8 @@
    "price_b": 0.6,
    "price_draw": null,
    "prob_a": 0.405,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-16T09:35:23+00:00",
    "side_a": "Yuka Matsumoto",
    "side_b": "Zeel Desai",
    "source": "polymarket_us",
@@ -409628,7 +409594,7 @@
    "stake": 0.0,
    "start": "2026-12-16T05:30:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "itfwo",
    "uncovered": null,
    "untraded": false,
@@ -410089,8 +410055,8 @@
    "price_b": 0.12,
    "price_draw": null,
    "prob_a": 0.89,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-16T09:35:27+00:00",
    "side_a": "Petruzelova, Lucie",
    "side_b": "Matouskova, Barbora",
    "source": "polymarket_us",
@@ -410099,7 +410065,7 @@
    "stake": 0.0,
    "start": "2026-12-16T07:30:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "utr",
    "uncovered": null,
    "untraded": false,
@@ -412449,6 +412415,116 @@
    "url": "https://polymarket.us/event/itfwo-rombae-yirche-2026-12-16",
    "venue": "polymarket_us",
    "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-19",
+   "edge": -0.045,
+   "espn_away": "Villarreal",
+   "espn_home": "Osasuna",
+   "event": "KXLALIGACORNERS-26DEC19OSAVIL",
+   "id": "corners_market:KXLALIGACORNERS-26DEC19OSAVIL-9",
+   "kalshi_title": "9+ corners",
+   "label": "Osasuna v Villarreal: 9+ corners",
+   "league": "La Liga",
+   "liquidity": null,
+   "logged": "2026-12-16T09:34:43+00:00",
+   "market_id": "KXLALIGACORNERS-26DEC19OSAVIL-9",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.71,
+   "price_b": 0.38,
+   "price_draw": null,
+   "prob_a": 0.665,
+   "result": null,
+   "settled": null,
+   "side_a": "Yes",
+   "side_b": "No",
+   "source": "corners_market",
+   "sport": "soccer_corners",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2026-12-19T17:30:00+00:00",
+   "start_source": "espn",
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxlaligacorners",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-19",
+   "edge": -0.035,
+   "espn_away": "Villarreal",
+   "espn_home": "Osasuna",
+   "event": "KXLALIGACORNERS-26DEC19OSAVIL",
+   "id": "corners_market:KXLALIGACORNERS-26DEC19OSAVIL-12",
+   "kalshi_title": "12+ corners",
+   "label": "Osasuna v Villarreal: 12+ corners",
+   "league": "La Liga",
+   "liquidity": null,
+   "logged": "2026-12-16T09:34:43+00:00",
+   "market_id": "KXLALIGACORNERS-26DEC19OSAVIL-12",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.36,
+   "price_b": 0.71,
+   "price_draw": null,
+   "prob_a": 0.325,
+   "result": null,
+   "settled": null,
+   "side_a": "Yes",
+   "side_b": "No",
+   "source": "corners_market",
+   "sport": "soccer_corners",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2026-12-19T17:30:00+00:00",
+   "start_source": "espn",
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxlaligacorners",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-16",
+   "edge": -0.005,
+   "id": "polymarket_us:aec-itfme-xavort-dandom-2026-12-16",
+   "label": "Xavi Matas Ortega vs Daniel Domingos",
+   "liquidity": null,
+   "logged": "2026-12-16T09:34:43+00:00",
+   "market_id": "aec-itfme-xavort-dandom-2026-12-16",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.51,
+   "price_b": 0.5,
+   "price_draw": null,
+   "prob_a": 0.505,
+   "result": null,
+   "settled": null,
+   "side_a": "Xavi Matas Ortega",
+   "side_b": "Daniel Domingos",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.01,
+   "stake": 0.0,
+   "start": "2026-12-16T10:41:48+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "itfme",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/itfme-xavort-dandom-2026-12-16",
+   "venue": "polymarket_us",
+   "venue_start": null
   }
  ],
  "retired": {
@@ -412954,10 +413030,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 26570,
-   "brier_sum": 4839.426717919775,
+   "brier_n": 26571,
+   "brier_sum": 4839.432342919775,
    "pnl": 0.0,
-   "quotes": 27245,
+   "quotes": 27246,
    "settled": 0,
    "staked": 0.0,
    "won": 0
