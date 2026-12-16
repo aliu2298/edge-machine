@@ -6,8 +6,8 @@
   "rule": "LOW under the threshold set on the server"
  },
  "engine": {
-  "beat_age_s": 285,
-  "cycle": 165,
+  "beat_age_s": 238,
+  "cycle": 171,
   "last_error": null,
   "mode": "LIVE",
   "service_active": true,
@@ -28,15 +28,15 @@
    "status": "HTTP 200"
   },
   "production_econ": {
-   "actionable": 0,
-   "age_min": 22,
-   "leads": 9,
+   "actionable": 1,
+   "age_min": 7,
+   "leads": 10,
    "problems": 0,
-   "status": "HTTP 304 (cached)"
+   "status": "HTTP 200"
   },
   "production_gas_week": {
    "actionable": 0,
-   "age_min": 7,
+   "age_min": 6,
    "leads": 0,
    "problems": 0,
    "status": "HTTP 200"
@@ -74,22 +74,24 @@
   "blocked": false,
   "state": "ok"
  },
- "orders_24h": {},
+ "orders_24h": {
+  "kalshi": 1
+ },
  "pnl_sign": {
   "today": "up",
   "yesterday": "unknown"
  },
- "published_at": "2026-12-16T03:23:02+00:00",
+ "published_at": "2026-12-16T04:23:02+00:00",
  "schema": 1,
  "security": {
-  "checked_age_min": 3,
+  "checked_age_min": 2,
   "reasons": [
    "new login source"
   ],
   "status": "red"
  },
  "server": {
-  "backup_age_h": 20.9,
+  "backup_age_h": 21.9,
   "disk_pct": 41,
   "jobs": {
    "bot-backup": {
@@ -105,6 +107,6 @@
     "timer": "active"
    }
   },
-  "mem_free_mb": 494
+  "mem_free_mb": 528
  }
 }
