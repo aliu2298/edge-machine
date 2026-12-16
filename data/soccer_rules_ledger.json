@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-16T16:31:33.295088+00:00",
+ "last_run": "2026-12-16T17:16:47.806474+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -9878,11 +9878,14 @@
      "line": 2.5,
      "logged": "2026-12-16T13:01:37.168489+00:00",
      "match": "Al Fateh v Al Kholood",
+     "payout": 1.0,
      "price": 0.58,
+     "profit": 67.49,
      "rule": "X-SaudiProLeague-2.5-yes",
+     "settled": "2026-12-16T17:16:47.806474+00:00",
      "side": "yes",
      "start": "2026-12-16T14:30Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXSAUDIPLTOTAL-26DEC16FATAKH-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Al Fateh v Al Kholood \u00b7 Over 2.5 YES 0.58"
@@ -10582,14 +10585,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-13T10:31:39.404883+00:00",
-   "candidates": 1,
-   "due": 2,
-   "labelled": 2,
-   "matched": 1,
-   "new": 0
-  },
-  {
    "at": "2026-12-13T10:46:24.989069+00:00",
    "candidates": 1,
    "due": 2,
@@ -10983,6 +10978,14 @@
   },
   {
    "at": "2026-12-16T16:31:33.295088+00:00",
+   "candidates": 0,
+   "due": 0,
+   "labelled": 0,
+   "matched": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-16T17:16:47.806474+00:00",
    "candidates": 0,
    "due": 0,
    "labelled": 0,
