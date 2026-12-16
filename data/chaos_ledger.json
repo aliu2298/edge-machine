@@ -308331,6 +308331,7 @@
     "KXNBAWINMARGIN-26DEC14PHIORL": 4,
     "KXNBAWINMARGIN-26DEC14TORCHA": 4,
     "KXNBAWINMARGIN-26DEC14WASBOS": 3,
+    "KXNBAWINMARGIN-26DEC15SASCLE": 4,
     "KXNBAWINMARGIN-26NOV01BKNIND": "before the lane's first night",
     "KXNBAWINMARGIN-26NOV01BOSORL": "before the lane's first night",
     "KXNBAWINMARGIN-26NOV01LACGSW": "before the lane's first night",
@@ -384542,6 +384543,346 @@
      "unreachable": false,
      "variant": "t1h_split",
      "won": false
+    },
+    {
+     "ask": {
+      "book": null,
+      "first_quotes": false,
+      "how": "print",
+      "last_trade": 0.12,
+      "printed": 35.71,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "cost": 0.12739,
+     "entry": 0.12,
+     "entry_i": 130,
+     "entry_ts": 1797379200,
+     "event": "KXNBAWINMARGIN-26DEC15SASCLE",
+     "exit": 0.0,
+     "exit_i": 360,
+     "exit_key": "hold",
+     "exit_ts": 1797393000,
+     "hours": 1,
+     "night": "2026-12-15",
+     "profit": -0.12739,
+     "reason": "settled",
+     "roi": -1.0,
+     "side": "yes",
+     "spread": 0.01,
+     "start_how": "lane source",
+     "start_ts": 1797382800,
+     "stop": null,
+     "target": null,
+     "ticker": "KXNBAWINMARGIN-26DEC15SASCLE-CLE1TO5",
+     "unreachable": false,
+     "variant": "t1h_hold",
+     "won": false
+    },
+    {
+     "ask": {
+      "book": null,
+      "first_quotes": false,
+      "how": "print",
+      "last_trade": 0.12,
+      "printed": 35.71,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "cost": 0.12739,
+     "entry": 0.12,
+     "entry_i": 130,
+     "entry_ts": 1797379200,
+     "event": "KXNBAWINMARGIN-26DEC15SASCLE",
+     "exit": null,
+     "exit_i": null,
+     "exit_key": "split",
+     "exit_ts": 1797392040,
+     "filled_2x": true,
+     "filled_3x": true,
+     "hours": 1,
+     "legs": [
+      {
+       "filled_ts": 1797389280,
+       "multiple": 2.0,
+       "target": 0.24
+      },
+      {
+       "filled_ts": 1797392040,
+       "multiple": 3.0,
+       "target": 0.36
+      }
+     ],
+     "night": "2026-12-15",
+     "profit": 0.169,
+     "reason": "split",
+     "roi": 1.3266,
+     "side": "yes",
+     "side_won": false,
+     "spread": 0.01,
+     "start_how": "lane source",
+     "start_ts": 1797382800,
+     "stop": null,
+     "target": null,
+     "ticker": "KXNBAWINMARGIN-26DEC15SASCLE-CLE1TO5",
+     "unreachable": false,
+     "variant": "t1h_split",
+     "won": true
+    },
+    {
+     "ask": {
+      "book": null,
+      "first_quotes": false,
+      "how": "print",
+      "last_trade": 0.11,
+      "printed": 38.46,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "cost": 0.11685,
+     "entry": 0.11,
+     "entry_i": 130,
+     "entry_ts": 1797379200,
+     "event": "KXNBAWINMARGIN-26DEC15SASCLE",
+     "exit": 0.0,
+     "exit_i": 360,
+     "exit_key": "hold",
+     "exit_ts": 1797393000,
+     "hours": 1,
+     "night": "2026-12-15",
+     "profit": -0.11685,
+     "reason": "settled",
+     "roi": -1.0,
+     "side": "yes",
+     "spread": 0.01,
+     "start_how": "lane source",
+     "start_ts": 1797382800,
+     "stop": null,
+     "target": null,
+     "ticker": "KXNBAWINMARGIN-26DEC15SASCLE-CLE6TO10",
+     "unreachable": false,
+     "variant": "t1h_hold",
+     "won": false
+    },
+    {
+     "ask": {
+      "book": null,
+      "first_quotes": false,
+      "how": "print",
+      "last_trade": 0.11,
+      "printed": 38.46,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "cost": 0.11685,
+     "entry": 0.11,
+     "entry_i": 130,
+     "entry_ts": 1797379200,
+     "event": "KXNBAWINMARGIN-26DEC15SASCLE",
+     "exit": null,
+     "exit_i": null,
+     "exit_key": "split",
+     "exit_ts": 1797393000,
+     "filled_2x": true,
+     "filled_3x": false,
+     "hours": 1,
+     "legs": [
+      {
+       "filled_ts": 1797389940,
+       "multiple": 2.0,
+       "target": 0.22
+      },
+      {
+       "filled_ts": null,
+       "multiple": 3.0,
+       "target": 0.33
+      }
+     ],
+     "night": "2026-12-15",
+     "profit": -0.00835,
+     "reason": "split",
+     "roi": -0.0715,
+     "side": "yes",
+     "side_won": false,
+     "spread": 0.01,
+     "start_how": "lane source",
+     "start_ts": 1797382800,
+     "stop": null,
+     "target": null,
+     "ticker": "KXNBAWINMARGIN-26DEC15SASCLE-CLE6TO10",
+     "unreachable": false,
+     "variant": "t1h_split",
+     "won": false
+    },
+    {
+     "ask": {
+      "book": null,
+      "first_quotes": false,
+      "how": "print",
+      "last_trade": 0.16,
+      "printed": 384.11,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "cost": 0.16941,
+     "entry": 0.16,
+     "entry_i": 129,
+     "entry_ts": 1797379200,
+     "event": "KXNBAWINMARGIN-26DEC15SASCLE",
+     "exit": 1.0,
+     "exit_i": 359,
+     "exit_key": "hold",
+     "exit_ts": 1797393000,
+     "hours": 1,
+     "night": "2026-12-15",
+     "profit": 0.83059,
+     "reason": "settled",
+     "roi": 4.9029,
+     "side": "yes",
+     "spread": 0.01,
+     "start_how": "lane source",
+     "start_ts": 1797382800,
+     "stop": null,
+     "target": null,
+     "ticker": "KXNBAWINMARGIN-26DEC15SASCLE-SAS1TO5",
+     "unreachable": false,
+     "variant": "t1h_hold",
+     "won": true
+    },
+    {
+     "ask": {
+      "book": null,
+      "first_quotes": false,
+      "how": "print",
+      "last_trade": 0.16,
+      "printed": 384.11,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "cost": 0.16941,
+     "entry": 0.16,
+     "entry_i": 129,
+     "entry_ts": 1797379200,
+     "event": "KXNBAWINMARGIN-26DEC15SASCLE",
+     "exit": null,
+     "exit_i": null,
+     "exit_key": "split",
+     "exit_ts": 1797392400,
+     "filled_2x": true,
+     "filled_3x": true,
+     "hours": 1,
+     "legs": [
+      {
+       "filled_ts": 1797391080,
+       "multiple": 2.0,
+       "target": 0.32
+      },
+      {
+       "filled_ts": 1797392400,
+       "multiple": 3.0,
+       "target": 0.48
+      }
+     ],
+     "night": "2026-12-15",
+     "profit": 0.2265,
+     "reason": "split",
+     "roi": 1.337,
+     "side": "yes",
+     "side_won": true,
+     "spread": 0.01,
+     "start_how": "lane source",
+     "start_ts": 1797382800,
+     "stop": null,
+     "target": null,
+     "ticker": "KXNBAWINMARGIN-26DEC15SASCLE-SAS1TO5",
+     "unreachable": false,
+     "variant": "t1h_split",
+     "won": true
+    },
+    {
+     "ask": {
+      "book": null,
+      "first_quotes": false,
+      "how": "print",
+      "last_trade": 0.17,
+      "printed": 1004.75,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "cost": 0.17988,
+     "entry": 0.17,
+     "entry_i": 123,
+     "entry_ts": 1797379200,
+     "event": "KXNBAWINMARGIN-26DEC15SASCLE",
+     "exit": 0.0,
+     "exit_i": 353,
+     "exit_key": "hold",
+     "exit_ts": 1797393000,
+     "hours": 1,
+     "night": "2026-12-15",
+     "profit": -0.17988,
+     "reason": "settled",
+     "roi": -1.0,
+     "side": "yes",
+     "spread": 0.01,
+     "start_how": "lane source",
+     "start_ts": 1797382800,
+     "stop": null,
+     "target": null,
+     "ticker": "KXNBAWINMARGIN-26DEC15SASCLE-SAS6TO10",
+     "unreachable": false,
+     "variant": "t1h_hold",
+     "won": false
+    },
+    {
+     "ask": {
+      "book": null,
+      "first_quotes": false,
+      "how": "print",
+      "last_trade": 0.17,
+      "printed": 1004.75,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "cost": 0.17988,
+     "entry": 0.17,
+     "entry_i": 123,
+     "entry_ts": 1797379200,
+     "event": "KXNBAWINMARGIN-26DEC15SASCLE",
+     "exit": null,
+     "exit_i": null,
+     "exit_key": "split",
+     "exit_ts": 1797392700,
+     "filled_2x": true,
+     "filled_3x": true,
+     "hours": 1,
+     "legs": [
+      {
+       "filled_ts": 1797392580,
+       "multiple": 2.0,
+       "target": 0.34
+      },
+      {
+       "filled_ts": 1797392700,
+       "multiple": 3.0,
+       "target": 0.51
+      }
+     ],
+     "night": "2026-12-15",
+     "profit": 0.24097,
+     "reason": "split",
+     "roi": 1.3397,
+     "side": "yes",
+     "side_won": false,
+     "spread": 0.01,
+     "start_how": "lane source",
+     "start_ts": 1797382800,
+     "stop": null,
+     "target": null,
+     "ticker": "KXNBAWINMARGIN-26DEC15SASCLE-SAS6TO10",
+     "unreachable": false,
+     "variant": "t1h_split",
+     "won": true
     }
    ],
    "voided": {
@@ -444144,14 +444485,8 @@
    "watch": false
   }
  },
- "last_run": "2026-12-15T10:01:15.106781+00:00",
+ "last_run": "2026-12-16T04:24:05.984656+00:00",
  "runs": [
-  {
-   "at": "2026-12-03T09:00:57.594067+00:00",
-   "new": {
-    "nba_winmargin_live": 66
-   }
-  },
   {
    "at": "2026-12-03T09:30:59.401730+00:00",
    "new": {}
@@ -444379,6 +444714,12 @@
   {
    "at": "2026-12-15T10:01:15.106781+00:00",
    "new": {}
+  },
+  {
+   "at": "2026-12-16T04:24:05.984656+00:00",
+   "new": {
+    "nba_winmargin_live": 8
+   }
   }
  ],
  "version": "chaos-v2"
