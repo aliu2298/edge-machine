@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-16",
  "error": null,
- "last_run": "2026-12-16T23:30:34.873467+00:00",
+ "last_run": "2026-12-16T23:45:33.224445+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -2885,6 +2885,88 @@
    "spread": -4.5,
    "usable": 130
   },
+  "401910124": {
+   "at": "2026-12-16T23:45:33.224445+00:00",
+   "batch": 4,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "UTAH @ CHI",
+   "night": "2026-12-16",
+   "out": 67,
+   "skipped": {
+    "no quote": 2,
+    "outside 5-60c": 94
+   },
+   "spread": 1.5,
+   "usable": 167
+  },
+  "401910125": {
+   "at": "2026-12-16T23:45:33.224445+00:00",
+   "batch": 4,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "MIA @ MEM",
+   "night": "2026-12-16",
+   "out": 67,
+   "skipped": {
+    "no quote": 1,
+    "outside 5-60c": 87,
+    "wide": 7
+   },
+   "spread": 1.5,
+   "usable": 160
+  },
+  "401910126": {
+   "at": "2026-12-16T23:45:33.224445+00:00",
+   "batch": 4,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "NY @ NO",
+   "night": "2026-12-16",
+   "out": 67,
+   "skipped": {
+    "no quote": 3,
+    "outside 5-60c": 92
+   },
+   "spread": 6.5,
+   "usable": 171
+  },
+  "401910127": {
+   "at": "2026-12-16T23:45:33.224445+00:00",
+   "batch": 4,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 1,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "SAC @ OKC",
+   "night": "2026-12-16",
+   "out": 67,
+   "skipped": {
+    "no quote": 1,
+    "outside 5-60c": 70,
+    "wide": 2
+   },
+   "spread": -15.5,
+   "usable": 134
+  },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
    "batch": 2,
@@ -5130,7 +5212,7 @@
     "players": []
    },
    "spotter_fade_reb": {
-    "n": 7,
+    "n": 8,
     "players": [
      [
       "3032979",
@@ -5158,6 +5240,10 @@
      ],
      [
       "5203685",
+      "reb"
+     ],
+     [
+      "4431679",
       "reb"
      ]
     ]
@@ -13401,6 +13487,31 @@
      "unit": "rebounds",
      "why": "minutes up on last season",
      "yes_ask": 0.48
+    },
+    {
+     "bid": 0.34,
+     "edge": 0.0786,
+     "entered": "2026-12-16T23:45:33.224445+00:00",
+     "game": "SAC @ OKC",
+     "game_id": "401910127",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC16SACOKC-SACPACHIUWA9-6",
+     "lead_min": 74.4,
+     "night": "2026-12-16",
+     "p": 0.6886,
+     "pid": "4431679",
+     "player": "Precious Achiuwa",
+     "price": 0.66,
+     "rule": "spotter_fade_reb",
+     "rung": 6,
+     "side": "no",
+     "start": "2026-12-17T01:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "SAC",
+     "ticker": "KXNBAREB-26DEC16SACOKC-SACPACHIUWA9-6",
+     "unit": "rebounds",
+     "why": "came off the bench last game",
+     "yes_ask": 0.39
     }
    ]
   },
@@ -14159,6 +14270,31 @@
      "unit": "rebounds",
      "why": "drawn at random from this game's rungs at about the pick's price, NO side",
      "yes_ask": 0.47
+    },
+    {
+     "bid": 0.38,
+     "entered": "2026-12-16T23:45:33.224445+00:00",
+     "game": "SAC @ OKC",
+     "game_id": "401910127",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC16SACOKC-OKCJMCCAIN3-4",
+     "lead_min": 74.4,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC16SACOKC-SACPACHIUWA9-6",
+     "night": "2026-12-16",
+     "p": null,
+     "pid": "4683778",
+     "player": "Jared McCain",
+     "price": 0.62,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-17T01:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "OKC",
+     "ticker": "KXNBAREB-26DEC16SACOKC-OKCJMCCAIN3-4",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.39
     }
    ]
   },
@@ -34598,12 +34734,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-12T23:30:31.934232+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-12T23:45:31.794077+00:00",
    "box": 0,
    "due": 1,
@@ -34902,6 +35032,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-16T23:45:33.224445+00:00",
+   "box": 0,
+   "due": 4,
+   "new": 2
   }
  ],
  "schedule": [
