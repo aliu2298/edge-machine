@@ -1,5 +1,5 @@
 {
- "board_built_at": "2026-12-16T23:30:56+00:00",
+ "board_built_at": "2026-12-16T23:45:44+00:00",
  "collector_error": null,
  "collector_healthy": true,
  "corners_selections": {},
@@ -274,7 +274,7 @@
    "kickoff": "2026-12-17T00:00Z",
    "lane": "production",
    "last_seen": "2026-12-16",
-   "last_seen_at": "2026-12-16T23:30:56+00:00",
+   "last_seen_at": "2026-12-16T23:45:44+00:00",
    "league": "NBA",
    "match": "LAC @ CHA",
    "pair": "spotter_fade_reb|nba_reb",
@@ -312,7 +312,7 @@
    "kickoff": "2026-12-17T00:00Z",
    "lane": "production",
    "last_seen": "2026-12-16",
-   "last_seen_at": "2026-12-16T23:30:56+00:00",
+   "last_seen_at": "2026-12-16T23:45:44+00:00",
    "league": "NBA",
    "match": "LAC @ CHA",
    "pair": "spotter_fade_reb|nba_reb",
@@ -350,7 +350,7 @@
    "kickoff": "2026-12-17T00:00Z",
    "lane": "production",
    "last_seen": "2026-12-16",
-   "last_seen_at": "2026-12-16T23:30:56+00:00",
+   "last_seen_at": "2026-12-16T23:45:44+00:00",
    "league": "NBA",
    "match": "LAC @ CHA",
    "pair": "spotter_fade_reb|nba_reb",
@@ -388,7 +388,7 @@
    "kickoff": "2026-12-17T00:00Z",
    "lane": "production",
    "last_seen": "2026-12-16",
-   "last_seen_at": "2026-12-16T23:30:56+00:00",
+   "last_seen_at": "2026-12-16T23:45:44+00:00",
    "league": "NBA",
    "match": "PHX @ DET",
    "pair": "spotter_fade_reb|nba_reb",
@@ -410,6 +410,44 @@
    "sport": "nba_reb",
    "status": "pending"
   },
+  "2026-12-17|KXNBAREB-26DEC16SACOKC-SACPACHIUWA9-6|Precious Achiuwa under 6 rebounds \u00b7 NBA Spotter \u00b7 fade \u00b7 rebounds \u00b7 Dec 13 rules": {
+   "away": null,
+   "bet": {
+    "kind": "nba_reb_no",
+    "n": 6.0,
+    "player": "Precious Achiuwa"
+   },
+   "date": "2026-12-17",
+   "edge_at_log": null,
+   "first_seen": "2026-12-16",
+   "headline": "Precious Achiuwa under 6 rebounds",
+   "home": null,
+   "id": "2026-12-17|KXNBAREB-26DEC16SACOKC-SACPACHIUWA9-6|Precious Achiuwa under 6 rebounds \u00b7 NBA Spotter \u00b7 fade \u00b7 rebounds \u00b7 Dec 13 rules",
+   "kickoff": "2026-12-17T01:00Z",
+   "lane": "production",
+   "last_seen": "2026-12-16",
+   "last_seen_at": "2026-12-16T23:45:44+00:00",
+   "league": "NBA",
+   "match": "SAC @ OKC",
+   "pair": "spotter_fade_reb|nba_reb",
+   "price_at_log": 0.66,
+   "published_at": "2026-12-16T23:45:44+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 74,
+   "route": {
+    "claim": "Precious Achiuwa under 6 rebounds",
+    "event": "401910127",
+    "market": "KXNBAREB-26DEC16SACOKC-SACPACHIUWA9-6",
+    "outcome": "Precious Achiuwa: 6+ rebounds",
+    "outcome_side": "no",
+    "price_at_log": 0.66,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "spotter_fade_reb:KXNBAREB-26DEC16SACOKC-SACPACHIUWA9-6",
+   "source": "spotter_fade_reb",
+   "sport": "nba_reb",
+   "status": "pending"
+  },
   "2026-12-17|KXNBAREB-26DEC16WASBOS-BOSBSCHEIERMAN55-6|Baylor Scheierman under 6 rebounds \u00b7 NBA Spotter \u00b7 fade \u00b7 rebounds \u00b7 Dec 13 rules": {
    "away": null,
    "bet": {
@@ -426,7 +464,7 @@
    "kickoff": "2026-12-17T00:00Z",
    "lane": "production",
    "last_seen": "2026-12-16",
-   "last_seen_at": "2026-12-16T23:30:56+00:00",
+   "last_seen_at": "2026-12-16T23:45:44+00:00",
    "league": "NBA",
    "match": "WSH @ BOS",
    "pair": "spotter_fade_reb|nba_reb",
@@ -464,7 +502,7 @@
    "kickoff": "2026-12-17T00:00Z",
    "lane": "production",
    "last_seen": "2026-12-16",
-   "last_seen_at": "2026-12-16T23:30:56+00:00",
+   "last_seen_at": "2026-12-16T23:45:44+00:00",
    "league": "NBA",
    "match": "WSH @ BOS",
    "pair": "spotter_fade_reb|nba_reb",
@@ -502,7 +540,7 @@
    "kickoff": "2026-12-17T00:00Z",
    "lane": "production",
    "last_seen": "2026-12-16",
-   "last_seen_at": "2026-12-16T23:30:56+00:00",
+   "last_seen_at": "2026-12-16T23:45:44+00:00",
    "league": "NBA",
    "match": "WSH @ BOS",
    "pair": "spotter_fade_reb|nba_reb",
@@ -533,9 +571,9 @@
    "ready_at": "2026-12-13T12:00:00+00:00",
    "route": "moved by hand on 2026-12-13",
    "routing": {
-    "leads": 14,
+    "leads": 15,
     "problem": null,
-    "routed": 14,
+    "routed": 15,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -547,7 +585,7 @@
    "sandbox_roi_fee": 0.0447,
    "timing": {
     "late": [],
-    "timed": 7,
+    "timed": 8,
     "under_target": 0
    }
   }
@@ -556,5 +594,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-16T23:30:56+00:00"
+ "updated_at": "2026-12-16T23:45:44+00:00"
 }
