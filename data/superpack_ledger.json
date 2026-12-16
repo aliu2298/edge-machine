@@ -862,6 +862,10 @@
    "at": "2026-12-15T18:05:51.964085+00:00",
    "pool": "entered"
   },
+  "[\"finance_nc\", \"finance_nc\", [\"KXINXU-26DEC16H1600-T6974.9999\", \"no\"]]": {
+   "at": "2026-12-16T17:44:00.030280+00:00",
+   "pool": "entered"
+  },
   "[\"finance_nc\", \"finance_nc\", [\"KXINXU-26NOV05H1600-T7499.9999\", \"no\"]]": {
    "at": "2026-11-05T18:05:03.605874+00:00",
    "pool": "entered"
@@ -12622,7 +12626,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-16T17:13:42.966737+00:00",
+ "last_run": "2026-12-16T17:44:00.030280+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -37214,14 +37218,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-SaudiProLeague-2.5-yes\", [\"X-SaudiProLeague-2.5-yes:KXSAUDIPLTOTAL-26DEC16FATAKH\", \"yes\"]]",
    "price": 0.58,
-   "profit": null,
+   "profit": 0.6749,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-16T17:16:47.806474+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXSAUDIPLTOTAL-26DEC16SHANEO-3",
@@ -37247,6 +37251,29 @@
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
    "status": "won"
+  },
+  {
+   "contract": "KXINXU-26DEC16H1600-T6974.9999",
+   "entered_at": "2026-12-16T17:44:00.030280+00:00",
+   "entities": [
+    "S&P 500"
+   ],
+   "id": "superpack:[\"finance_nc\", \"finance_nc\", [\"KXINXU-26DEC16H1600-T6974.9999\", \"no\"]]",
+   "lane": "finance_nc",
+   "logged": "2026-12-16T17:31:23.853317+00:00",
+   "matched": [
+    "S&P 500"
+   ],
+   "pid": "[\"finance_nc\", \"finance_nc\", [\"KXINXU-26DEC16H1600-T6974.9999\", \"no\"]]",
+   "price": 0.93,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Finance",
+   "src": "finance_nc",
+   "status": "open"
   }
  ],
  "registered": "2026-11-05",
