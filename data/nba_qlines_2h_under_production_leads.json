@@ -1,5 +1,5 @@
 {
- "board_built_at": "2026-12-16T23:30:56+00:00",
+ "board_built_at": "2026-12-17T00:01:08+00:00",
  "collector_error": null,
  "collector_healthy": true,
  "corners_selections": {},
@@ -40,43 +40,6 @@
    "source": "qlines_2H_under",
    "sport": "nba_2hu",
    "status": "hit"
-  },
-  "2026-12-17|KXNBA2HTOTAL-26DEC16LACCHA-116|2nd half under 115.5 points \u00b7 2H under \u00b7 filtered \u00b7 Dec 13 rules": {
-   "away": null,
-   "bet": {
-    "kind": "nba_2h_under",
-    "n": 115.5
-   },
-   "date": "2026-12-17",
-   "edge_at_log": null,
-   "first_seen": "2026-12-16",
-   "headline": "2nd half under 115.5 points",
-   "home": null,
-   "id": "2026-12-17|KXNBA2HTOTAL-26DEC16LACCHA-116|2nd half under 115.5 points \u00b7 2H under \u00b7 filtered \u00b7 Dec 13 rules",
-   "kickoff": "2026-12-17T00:00Z",
-   "lane": "production",
-   "last_seen": "2026-12-16",
-   "last_seen_at": "2026-12-16T23:30:56+00:00",
-   "league": "NBA",
-   "match": "LAC @ CHA",
-   "pair": "qlines_2H_under|nba_2hu",
-   "price_at_log": 0.76,
-   "published_at": "2026-12-16T23:30:56+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 29,
-   "route": {
-    "claim": "2nd half under 115.5 points",
-    "event": "401910118",
-    "market": "KXNBA2HTOTAL-26DEC16LACCHA-116",
-    "outcome": "2nd half over 115.5 points",
-    "outcome_side": "no",
-    "price_at_log": 0.76,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "qlines_2H_under:KXNBA2HTOTAL-26DEC16LACCHA-116",
-   "source": "qlines_2H_under",
-   "sport": "nba_2hu",
-   "status": "pending"
   }
  },
  "pairs": {
@@ -87,9 +50,9 @@
    "ready_at": "2026-12-13T12:00:00+00:00",
    "route": "moved by hand on 2026-12-13",
    "routing": {
-    "leads": 2,
+    "leads": 1,
     "problem": null,
-    "routed": 2,
+    "routed": 1,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -101,8 +64,8 @@
    "sandbox_roi_fee": 0.3992,
    "timing": {
     "late": [],
-    "timed": 1,
-    "under_target": 1
+    "timed": 0,
+    "under_target": 0
    }
   }
  },
@@ -110,5 +73,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-16T23:30:56+00:00"
+ "updated_at": "2026-12-17T00:01:08+00:00"
 }
