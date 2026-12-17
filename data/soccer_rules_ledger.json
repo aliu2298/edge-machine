@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-16T17:16:47.806474+00:00",
+ "last_run": "2026-12-17T13:16:55.108452+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -9915,6 +9915,29 @@
      "ticker": "KXSAUDIPLTOTAL-26DEC16SHANEO-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Al Shabab v Neom SC \u00b7 Over 2.5 YES 0.58"
+    },
+    {
+     "ask": 0.65,
+     "bid": 0.64,
+     "event": "KXSAUDIPLTOTAL-26DEC17RIYITJ",
+     "group": "B",
+     "id": "X-SaudiProLeague-2.5-yes:KXSAUDIPLTOTAL-26DEC17RIYITJ",
+     "labels": {
+      "away": "O+D-",
+      "home": "O-D+"
+     },
+     "league": "Saudi Pro League",
+     "line": 2.5,
+     "logged": "2026-12-17T13:16:55.108452+00:00",
+     "match": "Al Riyadh v Al Ittihad",
+     "price": 0.65,
+     "rule": "X-SaudiProLeague-2.5-yes",
+     "side": "yes",
+     "start": "2026-12-17T14:45Z",
+     "status": "open",
+     "ticker": "KXSAUDIPLTOTAL-26DEC17RIYITJ-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Al Riyadh v Al Ittihad \u00b7 Over 2.5 YES 0.65"
     }
    ]
   },
@@ -10585,14 +10608,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-13T10:46:24.989069+00:00",
-   "candidates": 1,
-   "due": 2,
-   "labelled": 2,
-   "matched": 1,
-   "new": 0
-  },
-  {
    "at": "2026-12-13T11:31:30.650188+00:00",
    "candidates": 1,
    "due": 3,
@@ -10991,6 +11006,14 @@
    "labelled": 0,
    "matched": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-17T13:16:55.108452+00:00",
+   "candidates": 1,
+   "due": 1,
+   "labelled": 1,
+   "matched": 1,
+   "new": 1
   }
  ],
  "version": "soccer-rules-v1"
