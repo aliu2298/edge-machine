@@ -129,8 +129,64 @@
   },
   "KXJOBLESSCLAIMS-26DEC17": {
    "close": "2026-12-17T13:29:00+00:00",
-   "entries": [],
-   "frozen": false,
+   "done": false,
+   "entries": [
+    {
+     "ask_check": {
+      "book": null,
+      "first_quotes": false,
+      "how": "print",
+      "last_trade": null,
+      "printed": 55.09,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "at": "2026-12-17T10:29:00+00:00",
+     "event": "KXJOBLESSCLAIMS-26DEC17",
+     "price": 0.84,
+     "side": "yes",
+     "strike": 180000.0,
+     "ticker": "KXJOBLESSCLAIMS-26DEC17-180000",
+     "ts": 1797503340
+    },
+    {
+     "ask_check": {
+      "book": null,
+      "first_quotes": false,
+      "how": "print",
+      "last_trade": 0.71,
+      "printed": 118.55,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "at": "2026-12-17T10:29:00+00:00",
+     "event": "KXJOBLESSCLAIMS-26DEC17",
+     "price": 0.72,
+     "side": "yes",
+     "strike": 185000.0,
+     "ticker": "KXJOBLESSCLAIMS-26DEC17-185000",
+     "ts": 1797503340
+    },
+    {
+     "ask_check": {
+      "book": null,
+      "first_quotes": false,
+      "how": "print",
+      "last_trade": 0.66,
+      "printed": 23.0,
+      "source": "replayed",
+      "status": "verified"
+     },
+     "at": "2026-12-17T10:29:00+00:00",
+     "event": "KXJOBLESSCLAIMS-26DEC17",
+     "price": 0.73,
+     "side": "no",
+     "strike": 195000.0,
+     "ticker": "KXJOBLESSCLAIMS-26DEC17-195000",
+     "ts": 1797503340
+    }
+   ],
+   "frozen": true,
    "note": null
   },
   "KXJOBLESSCLAIMS-26NOV12": {
@@ -247,7 +303,7 @@
   }
  },
  "lane": "jobless_no_70_85",
- "last_run": "2026-12-16T21:55:38.985697+00:00",
+ "last_run": "2026-12-17T12:34:42.235327+00:00",
  "registered": "2026-11-11",
  "since": "2026-11-12",
  "version": "jobless-v1"
