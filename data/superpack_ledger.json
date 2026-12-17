@@ -726,6 +726,11 @@
    "entries": "entered",
    "pool": "entered"
   },
+  "[\"daily\", \"econ_nc_yes\", [\"KXAAAGASD-26DEC17-3.3650\", \"yes\"]]": {
+   "at": "2026-12-17T04:05:19.868484+00:00",
+   "entries": "duplicate",
+   "pool": "duplicate"
+  },
   "[\"daily\", \"econ_nc_yes\", [\"KXAAAGASD-26NOV16-3.8100\", \"yes\"]]": {
    "at": "2026-11-16T04:05:07.079764+00:00",
    "entries": "entered",
@@ -12730,7 +12735,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-17T03:46:26.799970+00:00",
+ "last_run": "2026-12-17T04:05:19.868484+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
