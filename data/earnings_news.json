@@ -10338,7 +10338,7 @@
    "sym": "COST"
   }
  ],
- "last_run": "2026-12-17T21:02:23Z",
+ "last_run": "2026-12-17T21:31:36Z",
  "predictions": [
   {
    "call": {
@@ -11882,23 +11882,54 @@
    "sym": "ACN"
   },
   {
+   "baselines": {
+    "random": {
+     "entry": 14.1706,
+     "entry_ts": 1796936400,
+     "exit": 17.2587,
+     "exit_ts": 1797541200,
+     "net": -0.220323,
+     "status": "settled"
+    },
+    "spy": {
+     "entry": 14.0745,
+     "entry_ts": 1796936400,
+     "exit": 14.3299,
+     "exit_ts": 1797541200,
+     "net": 0.015746,
+     "status": "settled"
+    },
+    "up": {
+     "entry": 14.2289,
+     "entry_ts": 1796936400,
+     "exit": 17.1461,
+     "exit_ts": 1797541200,
+     "net": 0.202619,
+     "status": "settled"
+    }
+   },
    "call": {
     "entry": 14.2289,
     "entry_ts": 1796936400,
-    "status": "open"
+    "exit": 17.1461,
+    "exit_ts": 1797541200,
+    "net": 0.202619,
+    "status": "settled"
    },
    "entry_due": "2026-12-10T21:00:00Z",
    "exit_due": "2026-12-17T21:00:00Z",
    "family": "runup",
+   "graded_at": "2026-12-17T21:31:31Z",
    "id": "runup:MU:2026-12-17",
    "logged_at": "2026-11-26T05:01:33Z",
+   "net": 0.202619,
    "perp": "KXMUPERP",
    "random_side": -1,
    "reason": "Up into the 2026-12-17 report (after-hours).",
    "report": "2026-12-17",
    "report_time": "after-hours",
    "side": 1,
-   "status": "open",
+   "status": "settled",
    "sym": "MU"
   },
   {
