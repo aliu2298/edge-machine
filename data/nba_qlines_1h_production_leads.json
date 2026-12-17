@@ -1,5 +1,5 @@
 {
- "board_built_at": "2026-12-17T02:01:38+00:00",
+ "board_built_at": "2026-12-17T02:30:36+00:00",
  "collector_error": null,
  "collector_healthy": true,
  "corners_selections": {},
@@ -776,43 +776,6 @@
    "sport": "nba_1h",
    "status": "hit"
   },
-  "2026-12-17|KXNBA1HTOTAL-26DEC16LALMIN-119|1st half under 118.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules": {
-   "away": null,
-   "bet": {
-    "kind": "nba_1h_under",
-    "n": 118.5
-   },
-   "date": "2026-12-17",
-   "edge_at_log": null,
-   "first_seen": "2026-12-17",
-   "headline": "1st half under 118.5 points",
-   "home": null,
-   "id": "2026-12-17|KXNBA1HTOTAL-26DEC16LALMIN-119|1st half under 118.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules",
-   "kickoff": "2026-12-17T02:30Z",
-   "lane": "production",
-   "last_seen": "2026-12-17",
-   "last_seen_at": "2026-12-17T02:01:38+00:00",
-   "league": "NBA",
-   "match": "LAL @ MIN",
-   "pair": "qlines_1H_under_blind|nba_1h",
-   "price_at_log": 0.6,
-   "published_at": "2026-12-17T02:01:38+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 28,
-   "route": {
-    "claim": "1st half under 118.5 points",
-    "event": "401910129",
-    "market": "KXNBA1HTOTAL-26DEC16LALMIN-119",
-    "outcome": "1st half over 118.5 points",
-    "outcome_side": "no",
-    "price_at_log": 0.6,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC16LALMIN-119",
-   "source": "qlines_1H_under_blind",
-   "sport": "nba_1h",
-   "status": "pending"
-  },
   "2026-12-17|KXNBA1HTOTAL-26DEC16PHXDET-120|1st half under 119.5 points \u00b7 NBA 1H under 119.5 \u00b7 every game \u00b7 Dec 13 rules": {
    "away": null,
    "bet": {
@@ -892,9 +855,9 @@
    "ready_at": "2026-12-13T12:00:00+00:00",
    "route": "moved by hand on 2026-12-13",
    "routing": {
-    "leads": 25,
+    "leads": 24,
     "problem": null,
-    "routed": 25,
+    "routed": 24,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -906,8 +869,8 @@
    "sandbox_roi_fee": -0.1006,
    "timing": {
     "late": [],
-    "timed": 1,
-    "under_target": 1
+    "timed": 0,
+    "under_target": 0
    }
   }
  },
@@ -915,5 +878,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-17T02:01:38+00:00"
+ "updated_at": "2026-12-17T02:30:36+00:00"
 }
