@@ -81,7 +81,7 @@
    "time": "after-hours"
   }
  ],
- "calendar_at": "2026-12-16T23:00:40Z",
+ "calendar_at": "2026-12-17T00:00:37Z",
  "kpi_reads": [
   {
    "at": "2026-11-07T03:49:31Z",
@@ -10340,7 +10340,7 @@
    "sym": "COST"
   }
  ],
- "last_run": "2026-12-16T23:01:23Z",
+ "last_run": "2026-12-17T00:03:17Z",
  "predictions": [
   {
    "call": {
@@ -11838,23 +11838,49 @@
    "sym": "UNH"
   },
   {
+   "baselines": {
+    "random": {
+     "status": "no_fill"
+    },
+    "spy": {
+     "entry": 14.5005,
+     "entry_ts": 1796850000,
+     "exit": 13.9057,
+     "exit_ts": 1797454800,
+     "net": -0.043419,
+     "status": "settled"
+    },
+    "up": {
+     "entry": 4.8821,
+     "entry_ts": 1796850600,
+     "exit": 4.4152,
+     "exit_ts": 1797462060,
+     "net": -0.098035,
+     "status": "settled"
+    }
+   },
    "call": {
     "entry": 4.8821,
     "entry_ts": 1796850600,
-    "status": "open"
+    "exit": 4.4152,
+    "exit_ts": 1797462060,
+    "net": -0.098035,
+    "status": "settled"
    },
    "entry_due": "2026-12-09T21:00:00Z",
    "exit_due": "2026-12-16T21:00:00Z",
    "family": "runup",
+   "graded_at": "2026-12-17T00:03:13Z",
    "id": "runup:ACN:2026-12-17",
    "logged_at": "2026-11-26T05:01:33Z",
+   "net": -0.098035,
    "perp": "KXACNPERP",
    "random_side": -1,
    "reason": "Up into the 2026-12-17 report (pre-market).",
    "report": "2026-12-17",
    "report_time": "pre-market",
    "side": 1,
-   "status": "open",
+   "status": "settled",
    "sym": "ACN"
   },
   {
