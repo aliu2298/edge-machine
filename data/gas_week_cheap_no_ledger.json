@@ -1440,6 +1440,60 @@
    "status": "open",
    "traded_to_entry": 90.0,
    "word": "Above 3.3000"
+  },
+  {
+   "ask_check": {
+    "book": 0,
+    "first_quotes": true,
+    "last_trade": null,
+    "printed": 0,
+    "reason": "0 contracts traded at or through the ask within 60 minutes (under 10)",
+    "source": "live",
+    "status": "unverified"
+   },
+   "bid": 0.15,
+   "book": {
+    "ask_depth": 21304.26,
+    "ask_levels": 15,
+    "ask_size": 1018.0,
+    "at": "2026-12-17T22:52:36.767103+00:00",
+    "at_or_under": 0,
+    "best_ask": 0.17,
+    "best_bid": 0.16,
+    "bid_depth": 11143.02,
+    "bid_levels": 8,
+    "bid_size": 2000.0
+   },
+   "book_at": "2026-12-17T22:52:36.767103+00:00",
+   "book_size": 0,
+   "entry_at": "2026-12-17T21:16:00+00:00",
+   "event": "KXAAAGASW-26DEC21",
+   "id": "KXAAAGASW-26DEC21-3.3300",
+   "last_trade": null,
+   "last_trade_at": null,
+   "legs": [
+    {
+     "late_checked": true,
+     "multiple": 2.0,
+     "share": 0.5,
+     "target": 0.32
+    },
+    {
+     "late_checked": true,
+     "multiple": 3.0,
+     "share": 0.5,
+     "target": 0.48
+    }
+   ],
+   "logged": "2026-12-17T22:52:36.767103+00:00",
+   "payout": null,
+   "price": 0.16,
+   "side": "no",
+   "spread": 0.01,
+   "spread_cost": null,
+   "status": "open",
+   "traded_to_entry": 0.0,
+   "word": "Above 3.3300"
   }
  ],
  "error": null,
@@ -1454,17 +1508,17 @@
   "KXAAAGASW-26NOV30": "2026-11-23T17:01:19.963473+00:00"
  },
  "lane": "gas_week_cheap_no",
- "last_success": "2026-12-17T19:06:00.475094+00:00",
+ "last_success": "2026-12-17T22:52:36.767103+00:00",
  "observations": {
-  "at": "2026-12-17T19:06:00.475094+00:00",
+  "at": "2026-12-17T22:52:36.767103+00:00",
   "checking": 0,
-  "entered": 0,
+  "entered": 1,
   "events": 1,
   "filled": 0,
   "fills_moved": 0,
   "skipped": 0,
-  "unverified": 7,
-  "waiting": 0
+  "unverified": 8,
+  "waiting": 2
  },
  "skips": {
   "KXAAAGASW-26DEC07-3.2600": {
