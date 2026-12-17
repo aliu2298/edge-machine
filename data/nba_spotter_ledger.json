@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-17",
  "error": null,
- "last_run": "2026-12-17T22:30:38.263896+00:00",
+ "last_run": "2026-12-17T22:45:36.800955+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -3008,6 +3008,48 @@
    "spread": 1.5,
    "usable": 134
   },
+  "401910130": {
+   "at": "2026-12-17T22:45:36.800955+00:00",
+   "batch": 2,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 4,
+    "spotter_hold_threes": 4,
+    "spotter_spike": 0
+   },
+   "game": "POR @ IND",
+   "night": "2026-12-17",
+   "out": 65,
+   "skipped": {
+    "no quote": 3,
+    "outside 5-60c": 80,
+    "wide": 1
+   },
+   "spread": 1.5,
+   "usable": 155
+  },
+  "401910131": {
+   "at": "2026-12-17T22:45:36.800955+00:00",
+   "batch": 2,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 4,
+    "spotter_hold_threes": 4,
+    "spotter_spike": 0
+   },
+   "game": "DAL @ PHI",
+   "night": "2026-12-17",
+   "out": 65,
+   "skipped": {
+    "listed out": 12,
+    "no quote": 3,
+    "outside 5-60c": 89
+   },
+   "spread": -7.5,
+   "usable": 141
+  },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
    "batch": 2,
@@ -5359,6 +5401,94 @@
      ],
      [
       "4433134",
+      "m3"
+     ]
+    ]
+   },
+   "spotter_spike": {
+    "n": 0,
+    "players": []
+   }
+  },
+  "2026-12-17": {
+   "spotter_fade": {
+    "n": 0,
+    "players": []
+   },
+   "spotter_fade_reb": {
+    "n": 0,
+    "players": []
+   },
+   "spotter_hold": {
+    "n": 8,
+    "players": [
+     [
+      "5041939",
+      "m3"
+     ],
+     [
+      "4873153",
+      "reb"
+     ],
+     [
+      "5041939",
+      "reb"
+     ],
+     [
+      "4278594",
+      "m3"
+     ],
+     [
+      "3149673",
+      "m3"
+     ],
+     [
+      "4431736",
+      "m3"
+     ],
+     [
+      "4395712",
+      "m3"
+     ],
+     [
+      "5105565",
+      "m3"
+     ]
+    ]
+   },
+   "spotter_hold_threes": {
+    "n": 8,
+    "players": [
+     [
+      "5041939",
+      "m3"
+     ],
+     [
+      "4278594",
+      "m3"
+     ],
+     [
+      "3149673",
+      "m3"
+     ],
+     [
+      "4431736",
+      "m3"
+     ],
+     [
+      "4395712",
+      "m3"
+     ],
+     [
+      "4278049",
+      "m3"
+     ],
+     [
+      "5105565",
+      "m3"
+     ],
+     [
+      "3138160",
       "m3"
      ]
     ]
@@ -19479,6 +19609,214 @@
      "ticker": "KXNBA3PT-26DEC16SASTOR-SASVWEMBANYAMA1-3",
      "unit": "threes",
      "why": "shots up on last season"
+    },
+    {
+     "bid": 0.49,
+     "edge": 0.1038,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "DAL @ PHI",
+     "game_id": "401910131",
+     "id": "spotter_hold:KXNBA3PT-26DEC17DALPHI-DALCFLAGG32-2",
+     "lead_min": 74.4,
+     "night": "2026-12-17",
+     "outs": [
+      "Kyrie Irving"
+     ],
+     "p": 0.6038,
+     "pid": "5041939",
+     "player": "Cooper Flagg",
+     "price": 0.5,
+     "rule": "spotter_hold",
+     "rung": 2,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DAL",
+     "ticker": "KXNBA3PT-26DEC17DALPHI-DALCFLAGG32-2",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.37,
+     "edge": 0.0846,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "DAL @ PHI",
+     "game_id": "401910131",
+     "id": "spotter_hold:KXNBAREB-26DEC17DALPHI-DALMJOHNSON14-8",
+     "lead_min": 74.4,
+     "night": "2026-12-17",
+     "outs": [
+      "Kyrie Irving"
+     ],
+     "p": 0.4646,
+     "pid": "4873153",
+     "player": "Morez Johnson Jr.",
+     "price": 0.38,
+     "rule": "spotter_hold",
+     "rung": 8,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "DAL",
+     "ticker": "KXNBAREB-26DEC17DALPHI-DALMJOHNSON14-8",
+     "unit": "rebounds",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.38,
+     "edge": 0.0801,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "DAL @ PHI",
+     "game_id": "401910131",
+     "id": "spotter_hold:KXNBAREB-26DEC17DALPHI-DALCFLAGG32-8",
+     "lead_min": 74.4,
+     "night": "2026-12-17",
+     "outs": [
+      "Kyrie Irving"
+     ],
+     "p": 0.4701,
+     "pid": "5041939",
+     "player": "Cooper Flagg",
+     "price": 0.39,
+     "rule": "spotter_hold",
+     "rung": 8,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "DAL",
+     "ticker": "KXNBAREB-26DEC17DALPHI-DALCFLAGG32-8",
+     "unit": "rebounds",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.32,
+     "edge": 0.0763,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "DAL @ PHI",
+     "game_id": "401910131",
+     "id": "spotter_hold:KXNBA3PT-26DEC17DALPHI-DALNMARSHALL3-2",
+     "lead_min": 74.4,
+     "night": "2026-12-17",
+     "outs": [
+      "Kyrie Irving"
+     ],
+     "p": 0.4063,
+     "pid": "4278594",
+     "player": "Naji Marshall",
+     "price": 0.33,
+     "rule": "spotter_hold",
+     "rung": 2,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DAL",
+     "ticker": "KXNBA3PT-26DEC17DALPHI-DALNMARSHALL3-2",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.53,
+     "edge": 0.0763,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "POR @ IND",
+     "game_id": "401910130",
+     "id": "spotter_hold:KXNBA3PT-26DEC17PORIND-INDPSIAKAM43-2",
+     "lead_min": 74.4,
+     "night": "2026-12-17",
+     "outs": [
+      "Tyrese Haliburton"
+     ],
+     "p": 0.6163,
+     "pid": "3149673",
+     "player": "Pascal Siakam",
+     "price": 0.54,
+     "rule": "spotter_hold",
+     "rung": 2,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "IND",
+     "ticker": "KXNBA3PT-26DEC17PORIND-INDPSIAKAM43-2",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.55,
+     "edge": 0.0753,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "POR @ IND",
+     "game_id": "401910130",
+     "id": "spotter_hold:KXNBA3PT-26DEC17PORIND-PORTCAMARA33-3",
+     "lead_min": 74.4,
+     "night": "2026-12-17",
+     "outs": [
+      "Damian Lillard"
+     ],
+     "p": 0.6353,
+     "pid": "4431736",
+     "player": "Toumani Camara",
+     "price": 0.56,
+     "rule": "spotter_hold",
+     "rung": 3,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "POR",
+     "ticker": "KXNBA3PT-26DEC17PORIND-PORTCAMARA33-3",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.52,
+     "edge": 0.0749,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "POR @ IND",
+     "game_id": "401910130",
+     "id": "spotter_hold:KXNBA3PT-26DEC17PORIND-INDANEMBHARD2-2",
+     "lead_min": 74.4,
+     "night": "2026-12-17",
+     "outs": [
+      "Tyrese Haliburton"
+     ],
+     "p": 0.6049,
+     "pid": "4395712",
+     "player": "Andrew Nembhard",
+     "price": 0.53,
+     "rule": "spotter_hold",
+     "rung": 2,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "IND",
+     "ticker": "KXNBA3PT-26DEC17PORIND-INDANEMBHARD2-2",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.55,
+     "edge": 0.074,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "POR @ IND",
+     "game_id": "401910130",
+     "id": "spotter_hold:KXNBA3PT-26DEC17PORIND-PORDCLINGAN23-1",
+     "lead_min": 74.4,
+     "night": "2026-12-17",
+     "outs": [
+      "Damian Lillard"
+     ],
+     "p": 0.634,
+     "pid": "5105565",
+     "player": "Donovan Clingan",
+     "price": 0.56,
+     "rule": "spotter_hold",
+     "rung": 1,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "POR",
+     "ticker": "KXNBA3PT-26DEC17PORIND-PORDCLINGAN23-1",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
     }
    ]
   },
@@ -24367,6 +24705,214 @@
      "ticker": "KXNBA3PT-26DEC16SASTOR-SASDVASSELL24-3",
      "unit": "threes",
      "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.47,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "DAL @ PHI",
+     "game_id": "401910131",
+     "id": "spotter_hold_blind:KXNBAPRA-26DEC17DALPHI-PHILJAMES23-30",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBA3PT-26DEC17DALPHI-DALCFLAGG32-2",
+     "night": "2026-12-17",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": null,
+     "pid": "1966",
+     "player": "LeBron James",
+     "price": 0.48,
+     "rule": "spotter_hold_blind",
+     "rung": 30,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBAPRA-26DEC17DALPHI-PHILJAMES23-30",
+     "unit": "points+rebounds+assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.33,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "DAL @ PHI",
+     "game_id": "401910131",
+     "id": "spotter_hold_blind:KXNBAPTS-26DEC17DALPHI-DALNMARSHALL3-15",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBAREB-26DEC17DALPHI-DALMJOHNSON14-8",
+     "night": "2026-12-17",
+     "outs": [
+      "Kyrie Irving"
+     ],
+     "p": null,
+     "pid": "4278594",
+     "player": "Naji Marshall",
+     "price": 0.36,
+     "rule": "spotter_hold_blind",
+     "rung": 15,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "DAL",
+     "ticker": "KXNBAPTS-26DEC17DALPHI-DALNMARSHALL3-15",
+     "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.37,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "DAL @ PHI",
+     "game_id": "401910131",
+     "id": "spotter_hold_blind:KXNBAAST-26DEC17DALPHI-DALCMARTIN16-4",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBAREB-26DEC17DALPHI-DALCFLAGG32-8",
+     "night": "2026-12-17",
+     "outs": [
+      "Kyrie Irving"
+     ],
+     "p": null,
+     "pid": "3138160",
+     "player": "Caleb Martin",
+     "price": 0.39,
+     "rule": "spotter_hold_blind",
+     "rung": 4,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "DAL",
+     "ticker": "KXNBAAST-26DEC17DALPHI-DALCMARTIN16-4",
+     "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.29,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "DAL @ PHI",
+     "game_id": "401910131",
+     "id": "spotter_hold_blind:KXNBAAST-26DEC17DALPHI-PHILJAMES23-8",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBA3PT-26DEC17DALPHI-DALNMARSHALL3-2",
+     "night": "2026-12-17",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": null,
+     "pid": "1966",
+     "player": "LeBron James",
+     "price": 0.3,
+     "rule": "spotter_hold_blind",
+     "rung": 8,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBAAST-26DEC17DALPHI-PHILJAMES23-8",
+     "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.56,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "POR @ IND",
+     "game_id": "401910130",
+     "id": "spotter_hold_blind:KXNBAAST-26DEC17PORIND-PORTCAMARA33-2",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBA3PT-26DEC17PORIND-INDPSIAKAM43-2",
+     "night": "2026-12-17",
+     "outs": [
+      "Damian Lillard"
+     ],
+     "p": null,
+     "pid": "4431736",
+     "player": "Toumani Camara",
+     "price": 0.57,
+     "rule": "spotter_hold_blind",
+     "rung": 2,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "POR",
+     "ticker": "KXNBAAST-26DEC17PORIND-PORTCAMARA33-2",
+     "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.57,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "POR @ IND",
+     "game_id": "401910130",
+     "id": "spotter_hold_blind:KXNBAREB-26DEC17PORIND-INDKOUBRE10-4",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBA3PT-26DEC17PORIND-PORTCAMARA33-3",
+     "night": "2026-12-17",
+     "outs": [
+      "Tyrese Haliburton"
+     ],
+     "p": null,
+     "pid": "3133603",
+     "player": "Kelly Oubre Jr.",
+     "price": 0.58,
+     "rule": "spotter_hold_blind",
+     "rung": 4,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "IND",
+     "ticker": "KXNBAREB-26DEC17PORIND-INDKOUBRE10-4",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.49,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "POR @ IND",
+     "game_id": "401910130",
+     "id": "spotter_hold_blind:KXNBAPTS-26DEC17PORIND-PORRWILLIAMS35-5",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBA3PT-26DEC17PORIND-INDANEMBHARD2-2",
+     "night": "2026-12-17",
+     "outs": [
+      "Damian Lillard"
+     ],
+     "p": null,
+     "pid": "4066211",
+     "player": "Robert Williams III",
+     "price": 0.5,
+     "rule": "spotter_hold_blind",
+     "rung": 5,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "POR",
+     "ticker": "KXNBAPTS-26DEC17PORIND-PORRWILLIAMS35-5",
+     "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.55,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "POR @ IND",
+     "game_id": "401910130",
+     "id": "spotter_hold_blind:KXNBAAST-26DEC17PORIND-PORSCISSOKO91-2",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBA3PT-26DEC17PORIND-PORDCLINGAN23-1",
+     "night": "2026-12-17",
+     "outs": [
+      "Damian Lillard"
+     ],
+     "p": null,
+     "pid": "5081727",
+     "player": "Sidy Cissoko",
+     "price": 0.56,
+     "rule": "spotter_hold_blind",
+     "rung": 2,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "POR",
+     "ticker": "KXNBAAST-26DEC17PORIND-PORSCISSOKO91-2",
+     "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
     }
    ]
   },
@@ -25608,6 +26154,214 @@
      "ticker": "KXNBA3PT-26DEC16SASTOR-TORSBARNES4-1",
      "unit": "threes",
      "why": "shots up on last season"
+    },
+    {
+     "bid": 0.24,
+     "edge": 0.0891,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "DAL @ PHI",
+     "game_id": "401910131",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC17DALPHI-DALCFLAGG32-3",
+     "lead_min": 74.4,
+     "night": "2026-12-17",
+     "outs": [
+      "Kyrie Irving"
+     ],
+     "p": 0.3391,
+     "pid": "5041939",
+     "player": "Cooper Flagg",
+     "price": 0.25,
+     "rule": "spotter_hold_threes",
+     "rung": 3,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DAL",
+     "ticker": "KXNBA3PT-26DEC17DALPHI-DALCFLAGG32-3",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.32,
+     "edge": 0.0763,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "DAL @ PHI",
+     "game_id": "401910131",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC17DALPHI-DALNMARSHALL3-2",
+     "lead_min": 74.4,
+     "night": "2026-12-17",
+     "outs": [
+      "Kyrie Irving"
+     ],
+     "p": 0.4063,
+     "pid": "4278594",
+     "player": "Naji Marshall",
+     "price": 0.33,
+     "rule": "spotter_hold_threes",
+     "rung": 2,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DAL",
+     "ticker": "KXNBA3PT-26DEC17DALPHI-DALNMARSHALL3-2",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.53,
+     "edge": 0.0763,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "POR @ IND",
+     "game_id": "401910130",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC17PORIND-INDPSIAKAM43-2",
+     "lead_min": 74.4,
+     "night": "2026-12-17",
+     "outs": [
+      "Tyrese Haliburton"
+     ],
+     "p": 0.6163,
+     "pid": "3149673",
+     "player": "Pascal Siakam",
+     "price": 0.54,
+     "rule": "spotter_hold_threes",
+     "rung": 2,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "IND",
+     "ticker": "KXNBA3PT-26DEC17PORIND-INDPSIAKAM43-2",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.55,
+     "edge": 0.0753,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "POR @ IND",
+     "game_id": "401910130",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC17PORIND-PORTCAMARA33-3",
+     "lead_min": 74.4,
+     "night": "2026-12-17",
+     "outs": [
+      "Damian Lillard"
+     ],
+     "p": 0.6353,
+     "pid": "4431736",
+     "player": "Toumani Camara",
+     "price": 0.56,
+     "rule": "spotter_hold_threes",
+     "rung": 3,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "POR",
+     "ticker": "KXNBA3PT-26DEC17PORIND-PORTCAMARA33-3",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.52,
+     "edge": 0.0749,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "POR @ IND",
+     "game_id": "401910130",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC17PORIND-INDANEMBHARD2-2",
+     "lead_min": 74.4,
+     "night": "2026-12-17",
+     "outs": [
+      "Tyrese Haliburton"
+     ],
+     "p": 0.6049,
+     "pid": "4395712",
+     "player": "Andrew Nembhard",
+     "price": 0.53,
+     "rule": "spotter_hold_threes",
+     "rung": 2,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "IND",
+     "ticker": "KXNBA3PT-26DEC17PORIND-INDANEMBHARD2-2",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.3,
+     "edge": 0.0745,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "DAL @ PHI",
+     "game_id": "401910131",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC17DALPHI-DALDGAFFORD21-1",
+     "lead_min": 74.4,
+     "night": "2026-12-17",
+     "outs": [
+      "Kyrie Irving"
+     ],
+     "p": 0.3845,
+     "pid": "4278049",
+     "player": "Daniel Gafford",
+     "price": 0.31,
+     "rule": "spotter_hold_threes",
+     "rung": 1,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DAL",
+     "ticker": "KXNBA3PT-26DEC17DALPHI-DALDGAFFORD21-1",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.55,
+     "edge": 0.074,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "POR @ IND",
+     "game_id": "401910130",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC17PORIND-PORDCLINGAN23-1",
+     "lead_min": 74.4,
+     "night": "2026-12-17",
+     "outs": [
+      "Damian Lillard"
+     ],
+     "p": 0.634,
+     "pid": "5105565",
+     "player": "Donovan Clingan",
+     "price": 0.56,
+     "rule": "spotter_hold_threes",
+     "rung": 1,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "POR",
+     "ticker": "KXNBA3PT-26DEC17PORIND-PORDCLINGAN23-1",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.35,
+     "edge": 0.0728,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "DAL @ PHI",
+     "game_id": "401910131",
+     "id": "spotter_hold_threes:KXNBA3PT-26DEC17DALPHI-DALCMARTIN16-2",
+     "lead_min": 74.4,
+     "night": "2026-12-17",
+     "outs": [
+      "Kyrie Irving"
+     ],
+     "p": 0.4328,
+     "pid": "3138160",
+     "player": "Caleb Martin",
+     "price": 0.36,
+     "rule": "spotter_hold_threes",
+     "rung": 2,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DAL",
+     "ticker": "KXNBA3PT-26DEC17DALPHI-DALCMARTIN16-2",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
     }
    ]
   },
@@ -26791,6 +27545,214 @@
      "status": "won",
      "team": "TOR",
      "ticker": "KXNBA3PT-26DEC16SASTOR-TORJWALTER14-2",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.23,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "DAL @ PHI",
+     "game_id": "401910131",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC17DALPHI-PHILJAMES23-3",
+     "lead_min": 74.4,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC17DALPHI-DALCFLAGG32-3",
+     "night": "2026-12-17",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": null,
+     "pid": "1966",
+     "player": "LeBron James",
+     "price": 0.24,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 3,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBA3PT-26DEC17DALPHI-PHILJAMES23-3",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.33,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "DAL @ PHI",
+     "game_id": "401910131",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC17DALPHI-PHIKCALDWELLPOPE1-2",
+     "lead_min": 74.4,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC17DALPHI-DALNMARSHALL3-2",
+     "night": "2026-12-17",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": null,
+     "pid": "2581018",
+     "player": "Kentavious Caldwell-Pope",
+     "price": 0.34,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 2,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBA3PT-26DEC17DALPHI-PHIKCALDWELLPOPE1-2",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.51,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "POR @ IND",
+     "game_id": "401910130",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC17PORIND-INDKOUBRE10-2",
+     "lead_min": 74.4,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC17PORIND-INDPSIAKAM43-2",
+     "night": "2026-12-17",
+     "outs": [
+      "Tyrese Haliburton"
+     ],
+     "p": null,
+     "pid": "3133603",
+     "player": "Kelly Oubre Jr.",
+     "price": 0.52,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 2,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "IND",
+     "ticker": "KXNBA3PT-26DEC17PORIND-INDKOUBRE10-2",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.52,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "POR @ IND",
+     "game_id": "401910130",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC17PORIND-PORJMORANT1-2",
+     "lead_min": 74.4,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC17PORIND-PORTCAMARA33-3",
+     "night": "2026-12-17",
+     "outs": [
+      "Damian Lillard"
+     ],
+     "p": null,
+     "pid": "4279888",
+     "player": "Ja Morant",
+     "price": 0.53,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 2,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "POR",
+     "ticker": "KXNBA3PT-26DEC17PORIND-PORJMORANT1-2",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.52,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "POR @ IND",
+     "game_id": "401910130",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC17PORIND-PORJMORANT1-2",
+     "lead_min": 74.4,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC17PORIND-INDANEMBHARD2-2",
+     "night": "2026-12-17",
+     "outs": [
+      "Damian Lillard"
+     ],
+     "p": null,
+     "pid": "4279888",
+     "player": "Ja Morant",
+     "price": 0.53,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 2,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "POR",
+     "ticker": "KXNBA3PT-26DEC17PORIND-PORJMORANT1-2",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.27,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "DAL @ PHI",
+     "game_id": "401910131",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC17DALPHI-PHIASIMONS5-3",
+     "lead_min": 74.4,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC17DALPHI-DALDGAFFORD21-1",
+     "night": "2026-12-17",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": null,
+     "pid": "4351851",
+     "player": "Anfernee Simons",
+     "price": 0.28,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 3,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBA3PT-26DEC17DALPHI-PHIASIMONS5-3",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.52,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "POR @ IND",
+     "game_id": "401910130",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC17PORIND-PORJMORANT1-2",
+     "lead_min": 74.4,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC17PORIND-PORDCLINGAN23-1",
+     "night": "2026-12-17",
+     "outs": [
+      "Damian Lillard"
+     ],
+     "p": null,
+     "pid": "4279888",
+     "player": "Ja Morant",
+     "price": 0.53,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 2,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "POR",
+     "ticker": "KXNBA3PT-26DEC17PORIND-PORJMORANT1-2",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.33,
+     "entered": "2026-12-17T22:45:36.800955+00:00",
+     "game": "DAL @ PHI",
+     "game_id": "401910131",
+     "id": "spotter_hold_threes_blind:KXNBA3PT-26DEC17DALPHI-PHIKCALDWELLPOPE1-2",
+     "lead_min": 74.4,
+     "matches": "spotter_hold_threes:KXNBA3PT-26DEC17DALPHI-DALCMARTIN16-2",
+     "night": "2026-12-17",
+     "outs": [
+      "Jaylen Brown"
+     ],
+     "p": null,
+     "pid": "2581018",
+     "player": "Kentavious Caldwell-Pope",
+     "price": 0.34,
+     "rule": "spotter_hold_threes_blind",
+     "rung": 2,
+     "start": "2026-12-18T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBA3PT-26DEC17DALPHI-PHIKCALDWELLPOPE1-2",
      "unit": "threes",
      "why": "drawn at random from this game's rungs at about the pick's price"
     }
@@ -35055,12 +36017,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-13T01:45:30.249177+00:00",
-   "box": 0,
-   "due": 1,
-   "new": 6
-  },
-  {
    "at": "2026-12-13T13:51:10.053285+00:00",
    "box": 7,
    "due": 0,
@@ -35359,6 +36315,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-17T22:45:36.800955+00:00",
+   "box": 0,
+   "due": 2,
+   "new": 32
   }
  ],
  "schedule": [
