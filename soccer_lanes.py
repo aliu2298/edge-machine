@@ -375,6 +375,10 @@ def team_rows(state=None):
                 gone=((gone.get("line") or f"Retired {gone['on']}: {gone['reason']}.") if gone else None),
                 entries=entries_table(picks, cols),
                 legs_html=legs_table(pick_record(tp), pick_record(picks)) if len(tp) != len(picks) else "")
+        for ck, cx in TR.XCTRL.items():       # 2026-12-10: the every-team control, folded inside the rule it judges, reading "from Dec 11" until it settles
+            if key in cx["parents"] and not gone:
+                r["controls"] = [dict(name=ck, since=cx["since"], a=pick_record((state.get("rules", {}).get(ck) or {}).get("picks") or []),
+                                      label=f"{cx['name']}, same window and read, no label test")]
         (gone_rows if gone else live).append(r)
         if key not in TRP.PAIRS:
             for p in picks:
@@ -1005,6 +1009,10 @@ def ere_draw_maker_row(state=None):
             anchor="ere-draw-maker", kind="Rule", note="Record: the settled fills, maker fee, held to settlement; beside ere_draw's taker result.")
     r["after"] = M.PARENT
     r["span_days"] = span_of(e.get("start") for e in state.get("entries") or [] if e.get("status") in ("won", "lost"))
+    every = [e["taker_roi"] for e in state.get("entries") or [] if e.get("taker_roi") is not None]      # 2026-12-10: the lane's own comparison, as its control
+    if every:
+        r["controls"] = [dict(name="ere_draw_taker_all", since=None, a=dict(n=len(every), won=sum(1 for x in every if x > 0), roi_fee=sum(every) / len(every)),
+                              label="ere_draw's taker entry (the ask at selection, taker fee) on every match this lane read, same selection, same dates, held to settlement")]
     return r
 
 
@@ -1037,6 +1045,10 @@ def dip_row(page):
                AB.panel(state, page), anchor=page["id"], kind="In-play",
                gone=(f"Retired {gone['on']}: {gone['reason']}" if gone else None),
                note=f"Record: the headline buy's counted fills (buy at {A.vkey(cfg['headline'])}% of the pregame ask P, sell at P).")
+    rows_h = A.rows_of(entries, cfg["headline"])
+    if rows_h and not gone:       # 2026-12-10: the lane's own control, the same fills held to settlement
+        r["controls"] = [dict(name="held_to_settlement", since=None, a=dict(n=len(rows_h), won=sum(1 for x in rows_h if x["hold"] > 0), roi_fee=s["hold"]),
+                              label="the same fills held to settlement instead of sold at P, same matches, same dates, maker fee on the buy")]
     r["span_days"] = span_of(e.get("matchday") or e.get("kickoff") for e in entries)
     return r
 
