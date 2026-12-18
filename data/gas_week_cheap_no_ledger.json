@@ -1508,17 +1508,17 @@
   "KXAAAGASW-26NOV30": "2026-11-23T17:01:19.963473+00:00"
  },
  "lane": "gas_week_cheap_no",
- "last_success": "2026-12-18T02:31:39.103557+00:00",
+ "last_success": "2026-12-18T03:31:35.857312+00:00",
  "observations": {
-  "at": "2026-12-18T02:31:39.103557+00:00",
+  "at": "2026-12-18T03:31:35.857312+00:00",
   "checking": 0,
   "entered": 0,
   "events": 1,
   "filled": 0,
   "fills_moved": 0,
-  "skipped": 0,
+  "skipped": 2,
   "unverified": 8,
-  "waiting": 2
+  "waiting": 0
  },
  "skips": {
   "KXAAAGASW-26DEC07-3.2600": {
@@ -1761,10 +1761,20 @@
    "reason": "no quote with a 10c spread and a NO ask of 0.15-0.30 inside 6h",
    "word": "Above 3.3400"
   },
+  "KXAAAGASW-26DEC21-3.3500": {
+   "event": "KXAAAGASW-26DEC21",
+   "reason": "no quote with a 10c spread and a NO ask of 0.15-0.30 inside 6h",
+   "word": "Above 3.3500"
+  },
   "KXAAAGASW-26DEC21-3.3600": {
    "event": "KXAAAGASW-26DEC21",
    "reason": "no quote with a 10c spread and a NO ask of 0.15-0.30 inside 6h",
    "word": "Above 3.3600"
+  },
+  "KXAAAGASW-26DEC21-3.3700": {
+   "event": "KXAAAGASW-26DEC21",
+   "reason": "no quote with a 10c spread and a NO ask of 0.15-0.30 inside 6h",
+   "word": "Above 3.3700"
   },
   "KXAAAGASW-26DEC21-3.3800": {
    "event": "KXAAAGASW-26DEC21",
