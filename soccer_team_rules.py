@@ -210,6 +210,7 @@ RETIRED = {
     "T5": dict(on="2026-11-16", reason="13 won, 10 lost on 23, −0.3% after fees (−5.7% on the first 22)",
                line="Retired Nov 16 by Olu at 22 settled, −5.7% after fees; its 23rd then settled a win: 13 won, 10 lost, −0.3%."),
 }
+RETIRED["T7"] = dict(on="2026-12-18", reason="decided at 27 settled, negative after fees: 21 won, 6 lost, \u22122.6% after fees on 27")      # Olu, 2026-12-18; its every-team control stops with it
 # 2026-12-04 (Olu, the Soccer review): the two T1 siblings, no new entry from the dated day on (their rows stay and settle).
 SIBLING_RETIRED = {
     "T1H": dict(on="2026-12-04", reason="8 won, 6 lost on 14, −4.2% after fees"),
@@ -330,7 +331,7 @@ def control_picks(f, ev, now):
     out = []
     for ck, cx in XCTRL.items():
         r = RULES[cx["rule"]]
-        if f["league"] not in r["leagues"] or now.date().isoformat() < cx["since"]:
+        if f["league"] not in r["leagues"] or now.date().isoformat() < cx["since"] or retired(cx["rule"], now):
             continue
         for team in ("home", "away"):
             m = market_for(ev, team, r["line"])

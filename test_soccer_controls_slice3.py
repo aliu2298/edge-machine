@@ -36,10 +36,10 @@ try:
 finally:
     SP.rule_row = orig
 print("rows that kept their own control")
-for n in ("p4_late_over", "ere_draw_maker", "arg_goalless_dip"):
+for n in ("ere_draw_maker", "arg_goalless_dip"):      # Late Over Calm retired 2026-12-18
     check(f"{n}: a record in the control cell, not a dash", bool(re.match(r"^\d+–\d+ · [−+]\d", cells[n][0])), True)
 print("T7's every-team control")
-check("st_t7 reads 'from Dec 11' until it settles, then a record", cells["st_t7"][0] == "from Dec 11" or bool(re.match(r"^\d+–\d+ · [−+]\d", cells["st_t7"][0])), True)
+check("st_t7 is retired 2026-12-18: no running row (test_soccer_retire_dec18.py)", "st_t7" in cells, False)
 f = dict(league="MLS", home="A", away="B", kickoff="2026-12-12T00:00:00Z")
 ev = dict(event_ticker="KXMLSTEAMTOTAL-26DEC12AB", markets=[dict(ticker="KXMLSTEAMTOTAL-26DEC12AB-A3", status="active", title="A: over 2.5 goals", yes_sub_title="A over 2.5 goals", yes_bid_dollars="0.30", yes_ask_dollars="0.34", no_bid_dollars="0.66", no_ask_dollars="0.70"),
                                                            dict(ticker="KXMLSTEAMTOTAL-26DEC12AB-B3", status="active", title="B: over 2.5 goals", yes_sub_title="B over 2.5 goals", yes_bid_dollars="0.20", yes_ask_dollars="0.24", no_bid_dollars="0.76", no_ask_dollars="0.80")])
@@ -51,6 +51,6 @@ f2 = dict(f, league="Serie A")
 check("a league T7 does not cover is not read", TR.control_picks(f2, ev, after), [])
 check("the control is not a rule", ("X-T7" in TR.RULES, "X-T7" in TR.LANES), (False, False))
 print("header counts unchanged")
-check("10 Production · 23 Sandbox (First to score, lineup lag joined Dec 10)", (soccer_build.LAST_COUNT["production"], soccer_build.LAST_COUNT["sandbox"]), (10, 23))
+check("10 Production · 21 Sandbox", (soccer_build.LAST_COUNT["production"], soccer_build.LAST_COUNT["sandbox"]), (10, 21))      # 21 after the 2026-12-18 retirements
 print("\nFAILS:", FAILS)
 raise SystemExit(1 if FAILS else 0)
