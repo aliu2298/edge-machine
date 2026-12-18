@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-18T16:31:52.621906+00:00",
+ "last_run": "2026-12-18T17:16:51.637948+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -9982,11 +9982,14 @@
      "line": 2.5,
      "logged": "2026-12-18T13:16:57.596580+00:00",
      "match": "Al Taawoun v Al Faisaly",
+     "payout": 0.0,
      "price": 0.51,
+     "profit": -100.0,
      "rule": "X-SaudiProLeague-2.5-yes",
+     "settled": "2026-12-18T17:16:51.637948+00:00",
      "side": "yes",
      "start": "2026-12-18T14:45Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXSAUDIPLTOTAL-26DEC18ALTFAI-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Al Taawoun v Al Faisaly \u00b7 Over 2.5 YES 0.51"
@@ -10683,14 +10686,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-13T17:01:29.941497+00:00",
-   "candidates": 2,
-   "due": 3,
-   "labelled": 3,
-   "matched": 2,
-   "new": 2
-  },
-  {
    "at": "2026-12-13T17:31:32.473599+00:00",
    "candidates": 2,
    "due": 4,
@@ -11088,6 +11083,14 @@
    "due": 3,
    "labelled": 3,
    "matched": 1,
+   "new": 0
+  },
+  {
+   "at": "2026-12-18T17:16:51.637948+00:00",
+   "candidates": 0,
+   "due": 0,
+   "labelled": 0,
+   "matched": 0,
    "new": 0
   }
  ],
