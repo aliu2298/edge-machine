@@ -528,9 +528,11 @@ def btts_sa_rows(state=None):
     pct = ("Result", lambda p: _res_pct(p))
     live, gone_rows = [], []
     for key, label, keep in BS.ROWS:
-        picks = [p for p in allp if keep(p)]
-        control = key == "no"
         gone = BS.RETIRED.get(key)
+        # 2026-12-18: a retired row's record is final. The pooled row reads Argentina too, which keeps running, so without this cut its
+        # "final" record kept growing after 2026-12-03; entries logged before the retirement day stay and settle into it.
+        picks = [p for p in allp if keep(p) and not (gone and (p.get("logged") or "")[:10] >= gone["on"])]
+        control = key == "no"
         details = params_html([
             ("Leagues", "Brazil Serie A and Argentina Primera" if key == "all" else "Argentina Primera" if control else label),
             ("Rule", ("BTTS NO at the ask" if control else "BTTS YES at the ask") + ", every match, no selection, 20 to 90 minutes "

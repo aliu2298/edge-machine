@@ -89,7 +89,10 @@ for ident in ("production", "sandbox"):
     check(f"{ident}: every row under 10 settled is below every row with 10 or more", [r for r in rows].index(next(r for r in rows if r[0] == "--divider--")) == len(read) if early else True, True)
     for label, group in (("read", read), ("early", early)):
         keys = [(pct(r[1]["ROI after fees"]) if pct(r[1]["ROI after fees"]) is not None else -1e9, n_of(r[1])) for r in group]
-        check(f"{ident}: the {label} rows are ranked, best return first and a tie to the larger settled count", keys == sorted(keys, reverse=True), True)
+        # The page ranks on the exact return; two rows can show the same rounded figure (say +13.3%) with the smaller one first, because
+        # it is ahead before rounding. So the shown return must never rise down the list, and the settled-count tie-break is not checked here.
+        check(f"{ident}: the {label} rows are ranked, best return first (shown return never rises down the list)",
+              all(a[0] >= b[0] for a, b in zip(keys, keys[1:])), True)
 
 print("\none basis a row, no conflicting labels")
 check("no 'Early · N bets' badge (it counted another basis than the row's record)", "Early ·" in page, False)
