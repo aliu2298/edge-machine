@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-18T19:01:58.537717+00:00",
+ "last_run": "2026-12-18T19:31:58.838568+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -10689,11 +10689,14 @@
      "line": 2.5,
      "logged": "2026-12-18T16:02:14.416349+00:00",
      "match": "Frosinone v Lazio",
+     "payout": 1.0,
      "price": 0.71,
+     "profit": 38.04,
      "rule": "X-SerieA-2.5-yes",
+     "settled": "2026-12-18T19:31:58.838568+00:00",
      "side": "yes",
      "start": "2026-12-18T17:30Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXSERIEATOTAL-26DEC18FROLAZ-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Frosinone v Lazio \u00b7 Over 2.5 YES 0.71"
@@ -10731,14 +10734,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-13T19:16:37.610436+00:00",
-   "candidates": 2,
-   "due": 4,
-   "labelled": 4,
-   "matched": 2,
-   "new": 0
-  },
   {
    "at": "2026-12-13T19:31:36.034737+00:00",
    "candidates": 1,
@@ -11137,6 +11132,14 @@
    "due": 2,
    "labelled": 2,
    "matched": 2,
+   "new": 0
+  },
+  {
+   "at": "2026-12-18T19:31:58.838568+00:00",
+   "candidates": 0,
+   "due": 0,
+   "labelled": 0,
+   "matched": 0,
    "new": 0
   }
  ],
