@@ -73,13 +73,14 @@ print("\nthe NBA page")
 row = P.no85_rows(st)[0]
 check("one paper row, not Production, named and anchored", (row["name"], row["prod"], row["label"], row["anchor"], row["stage_text"]),
       ("nba_wm_no85_1h", False, M.NAME, "wm-no85-1h-row", "Sandbox · paper"))
-check("too early until 10 games with a fill; the read cell states the span", (row["v"], row["read"]), ("early", "1 of 10 · 2026-11-30 to 2026-12-01"))
+check("retired 2026-12-18 with its reason; the read cell states the span", (row["v"], row["gone"] == M.RETIRED_WHY, row["read"]),
+      ("retired", True, "1 of 10 · 2026-11-30 to 2026-12-01"))
 check("the blind set is the control cell", row["control"]["n"], 2)
 panel = P.no85_panel(st)
 check("the panel shows the rule, the stop rules, the research and the blind set", all(x in panel for x in ("85% of the pregame NO price", "Stop at 30 games",
       "+10.7% (z +1.9) on 63 games", M.BLIND_NAME, M.PREREG)), True)
 check("percentages only, no name", ("$" in panel + M.index_html(st), bool(re.search(r"\bOlu\b", panel + M.index_html(st)))), (False, False))
-check("the Sandbox index links to the row", f'./nba.html#{M.ANCHOR}' in M.index_html(st), True)
+check("retired 2026-12-18: no Sandbox index section (no empty table)", M.index_html(st), "")
 check("the pre-registration doc exists", os.path.exists(M.PREREG), True)
 
 print("\npaper only")

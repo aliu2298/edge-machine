@@ -62,9 +62,9 @@ print("\nthe Rules table")
 r_prod = main[main.find('<section id="rules"'):main.find('<section id="retired"')]
 ret_block = main[main.find('<section id="retired"'):main.find('<section id="qlines-teams"')]
 spot = lambda h, k: re.findall(r'data-source="(spotter_[a-z_]+)" data-sport="nba_spotter"', h)          # noqa: E731
-check("the Spotter boards are rows (2026-12-04): hold and the two new lanes in Rules under Player props; spike and fade under Retired",
+check("the Spotter boards are rows (2026-12-04): hold and fade rebounds in Rules under Player props; spike, fade and (2026-12-18) threes under Retired",
       (spot(r_prod, 0), sorted(spot(ret_block, 0)), 'data-group="Player props"' in r_prod, "<section id=\"spotter\"" in main),
-      (["spotter_hold", "spotter_hold_threes", "spotter_fade_reb"], ["spotter_fade", "spotter_spike"], True, False))
+      (["spotter_hold", "spotter_fade_reb"], ["spotter_fade", "spotter_hold_threes", "spotter_spike"], True, False))
 r = r_prod + ret_block          # 2026-11-28: the version 3, 75% and version 5 paper rows moved from the Sandbox fold into the Retired block, records and details intact
 rule_rows = re.findall(r'<details class="sp-rule[^"]*" id="([^"]+)" data-source="([^"]+)"[^>]*data-stage="(\w+)"', r)
 check("the only Production row is the 2H over line in every game, once listed (the win margin lanes went back to the Sandbox 2026-11-28; their rows keep #wm-yes and #wm-no)",
@@ -90,7 +90,8 @@ check("the Rules section is ONE open table, no fold: Club 90's 36 rules, the mar
       # 3Q under cushion, Fade · 4Q under, 1H under cushion): 40 or 41, 45 in all
       # 2026-12-11: Fade · 1H over · filtered and · value, 2H over · filtered · cushion (10+ settled, negative): 37 or 38, 42 in all
       # 2026-12-12: 1Q under · every game · under 60c (13 settled, negative): 36 or 37, 41 in all
-      (True, 0, 36 if PROD_LIVE else 37, True, 41 + (1 if PROD_1H and not PROD_LIVE else 0), PROD_ANY, PROD_ANY))
+      # 2026-12-18: 1H under 60c, Fade · 1H over · filtered · cushion, 4Q over value and cushion, Spotter threes, the 85% NO lane: 32 or 33, 35 in all
+      (True, 0, 32 if PROD_LIVE else 33, True, 35 + (1 if PROD_1H and not PROD_LIVE else 0), PROD_ANY, PROD_ANY))
 v3 = V3.load()
 _v4p = V4P.load()
 cur = _v4p if _v4p.get("since") else v3     # the record the page headlines: version 4 once it has a first night, else version 3

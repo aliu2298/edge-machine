@@ -25,9 +25,9 @@ def check(label, got, want):
 print("which rules retire and which are faded")
 check("13 over rules retire: v1 1H/1Q/2Q/3Q/4Q and both Nov 25 kinds of 1H/1Q/2Q/3Q", sorted(Q.OVER_RETIRED), sorted(
     [Q.lane(s, "over") for s in ("1H", "1Q", "2Q", "3Q", "4Q")] + [Q.lane_v2(s, "over", k) for s in ("1H", "1Q", "2Q", "3Q") for k in ("cushion", "value")]))
-check("kept: the two 4Q over Nov 25 lanes, the 1Q under rule, the 2H over value lane (2H over filtered retired 2026-12-10, cushion 2026-12-11)",
+check("kept: the 1Q under rule, the 2H over value lane (2H over filtered retired 2026-12-10, cushion 2026-12-11; the two 4Q over Nov 25 lanes 2026-12-18)",
       [x in Q.RETIRED for x in (Q.lane_v2("4Q", "over", "cushion"), Q.lane_v2("4Q", "over", "value"), Q.lane("1Q", "under"), Q.lane("1Q", "under"),
-                                Q.lane_v2("2H", "over", "value"))], [False] * 5)
+                                Q.lane_v2("2H", "over", "value"))], [True, True, False, False, False])
 check("19 fades: the five every-game over controls (not 2H over, live in Production), the 13 retired over rules and (Dec 4) the 4Q under filtered rule",
       (len(Q.FADE_LANES), Q.fade_lane(Q.lane("2H", "over", True)) in Q.FADE_LANES, Q.FADE_FROM), (19, False, "2026-12-03"))
 
@@ -76,8 +76,8 @@ check("the market says plainly what is bought", fr[Q.fade_lane(Q.lane("2Q", "ove
 check("the in-sample figure is in the details, labelled, not the headline", all("In-sample (not the record)" in r["detail_html"] and r["since"] == ("2026-12-05" if r["name"] == Q.fade_lane(Q.lane("4Q", "under")) else "2026-12-03")
                                                                               for r in fr.values()), True)
 rows = {r["name"]: r for r in NI.rows(Q.load())}
-check("the retired rows are retired with their reason; the kept 4Q over Nov 25 lanes are not",
-      (rows[Q.lane("1H", "over")]["v"], bool(rows[Q.lane("1H", "over")]["gone"]), rows[Q.lane_v2("4Q", "over", "cushion")]["v"] == "retired"), ("retired", True, False))
+check("the retired rows are retired with their reason (the 4Q over Nov 25 lanes too, from 2026-12-18)",
+      (rows[Q.lane("1H", "over")]["v"], bool(rows[Q.lane("1H", "over")]["gone"]), rows[Q.lane_v2("4Q", "over", "cushion")]["v"] == "retired"), ("retired", True, True))
 
 print("\nthe 4Q under filtered rules (2026-12-04)")
 U, UC, UV = Q.lane("4Q", "under"), Q.lane_v2("4Q", "under", "cushion"), Q.lane_v2("4Q", "under", "value")

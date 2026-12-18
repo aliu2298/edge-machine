@@ -41,13 +41,19 @@ READ_N, DECIDE_N = 10, 30                   # games with a fill
 MIN_FILLS_PER_GAME, FPG_AFTER_GAMES = 0.25, 30
 MIN_WIN, WIN_AT_FILLS = 0.76, 50
 EPS = 1e-9
+# 2026-12-18 (Olu: "yes retire those eight"): retired at 15 games with a fill, below zero after fees, re-checked on Dec 18. No game from
+# RETIRED_ON counts, for the lane or its blind set; the record is kept.
+RETIRED_ON = "2026-12-18"
+RETIRED_AT = 15
+RETIRED_WHY = (f"Retired {RETIRED_ON}, decided at {RETIRED_AT} settled, negative after fees. Its record is kept; no new entries. "
+               "Its blind set stops with it.")
 RESEARCH = ("Research (not counted): first hour 85% held, before Nov 8 +13.8% on 97 games; held out Nov 8-27 +10.7% (z +1.9) on 63 games; "
             "clean Nov 19-27 +7.2% on 24 games. The 85% depth was picked after seeing Nov 8-18, and about 20 variants were read. WATCH.")
 
 
 def entries(state):
     """The NO fade replay's games on this lane's fresh record (version 2 fill rules only)."""
-    return [e for e in (state or {}).get("entries") or [] if e["night"] >= SINCE and e.get("version") == N.VERSION]
+    return [e for e in (state or {}).get("entries") or [] if SINCE <= e["night"] < RETIRED_ON and e.get("version") == N.VERSION]
 
 
 def picks(e, first_hour=True, cap=MAX_FILLS):
@@ -154,6 +160,8 @@ def _pct(x):
 
 def index_html(state=None):
     """The Sandbox page's index of this lane: ONE row, its blind set inside it (2026-11-29: a blind set is never its own row)."""
+    if RETIRED_ON:                                           # 2026-12-18: retired; its row is in the NBA page's Retired block
+        return ""
     a, b, nights = summary(state)
     body = (f'<tr data-lane="{LANE}"><td><b>{NAME}</b></td><td><a href="./nba.html#{ANCHOR}">NBA</a></td>'
             f'<td class="num">{a["won_games"]}/{a["games"]}</td><td class="num">{_pct(a["roi"])}</td><td>{span(nights)}</td>'

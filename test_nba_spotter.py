@@ -245,7 +245,7 @@ check("an empty ledger still renders", "No open picks" in B.section(S.empty(), n
 print("\nthe spike board retired 2026-12-04 (Olu via the coordinator: retire the spike board)")
 check("spike and (same day, Olu: 'retire the rest and keep the rebound') fade retired Dec 4; hold keeps running",
       (S.RETIRED, S.running("spotter_hold"), S.running("spotter_fade"), S.running("spotter_spike")),
-      ({"spotter_spike": "2026-12-04", "spotter_fade": "2026-12-04"}, True, False, False))
+      ({"spotter_spike": "2026-12-04", "spotter_fade": "2026-12-04", "spotter_hold_threes": "2026-12-18"}, True, False, False))   # threes: 2026-12-18
 st7 = S.empty()
 S.read_game = lambda W_, g_, m_, o_: (fake, {})
 try:
@@ -257,7 +257,7 @@ check("from Dec 4 no new spike pick (nor spike blind); hold still enters", (len(
       len(st7["rules"]["spotter_hold"]["picks"]) > 0), (0, 0, True))
 _live = S.load()
 check("the records table lists the running boards only; spike's final record sits under it and in the NBA Retired block",
-      ("spotter_spike" in B.records_html(_live), 'data-retired="spotter_spike"' in B.section(_live, now2), "spike, fade retired" in B.summary_line(_live)), (False, True, True))
+      ("spotter_spike" in B.records_html(_live), 'data-retired="spotter_spike"' in B.section(_live, now2), "retired: spike; fade; hold, threes, gap under 10" in B.summary_line(_live)), (False, True, True))
 import nba_pace_build as _PB
 _rr = {r["name"]: r for r in B.rule_rows(_live)}
 check("the NBA page's Retired rows carry the spike board with its date and record (a row, 2026-12-04)",
