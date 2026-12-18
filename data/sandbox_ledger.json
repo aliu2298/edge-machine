@@ -4,22 +4,22 @@
    "kalshi_venue": 9,
    "polymarket_us": 15,
    "polymarket_us_listed": 15,
-   "polymarket_us_priced": 6
+   "polymarket_us_priced": 7
   },
   "commodities": {
    "cmd_market": {
-    "offered": 206,
-    "picked": 206
+    "offered": 214,
+    "picked": 214
    },
-   "kalshi_venue": 206
+   "kalshi_venue": 214
   },
   "commodities_fav": {
    "kalshi_venue": 60
   },
   "cricket": {
    "kalshi_venue": 6,
-   "polymarket_us": 13,
-   "polymarket_us_listed": 13,
+   "polymarket_us": 12,
+   "polymarket_us_listed": 12,
    "polymarket_us_priced": 6
   },
   "crypto": {
@@ -36,7 +36,7 @@
    "kalshi_venue": 30
   },
   "finance": {
-   "kalshi_venue": 35
+   "kalshi_venue": 30
   },
   "mma": {
    "kalshi_venue": 14,
@@ -61,7 +61,7 @@
     "offered": 9,
     "picked": 1
    },
-   "kalshi_venue": 156,
+   "kalshi_venue": 152,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -104,14 +104,14 @@
   },
   "soccer_ftts": {
    "ftts_lineup_lag": {
-    "offered": 40,
+    "offered": 42,
     "picked": 0
    },
    "ftts_market": {
-    "offered": 40,
-    "picked": 40
+    "offered": 42,
+    "picked": 42
    },
-   "kalshi_venue": 40
+   "kalshi_venue": 42
   },
   "soccer_o05": {
    "kalshi_venue": 0,
@@ -298,7 +298,7 @@
   "tennis": {
    "kalshi_venue": 8,
    "polymarket_us": 40,
-   "polymarket_us_listed": 193,
+   "polymarket_us_listed": 191,
    "polymarket_us_priced": 85
   },
   "tennis_combo": {
@@ -306,51 +306,51 @@
    "legs": 0
   },
   "tennis_pmcombo": {
-   "combo": 9,
-   "legs": 9
+   "combo": 10,
+   "legs": 10
   }
  },
  "feed_status": {},
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-18T07:33:36+00:00",
-   "commodities": "2026-12-18T07:33:36+00:00",
-   "commodities_fav": "2026-12-18T07:33:36+00:00",
-   "cricket": "2026-12-18T07:33:36+00:00",
-   "crypto": "2026-12-18T07:33:36+00:00",
-   "crypto_fav": "2026-12-18T07:33:36+00:00",
-   "economics": "2026-12-18T07:33:36+00:00",
-   "finance": "2026-12-18T07:33:36+00:00",
-   "mma": "2026-12-18T07:33:36+00:00",
-   "nfl": "2026-12-18T07:33:36+00:00",
-   "nhl_pl": "2026-12-18T07:33:36+00:00",
-   "nhl_rest": "2026-12-18T07:33:36+00:00",
-   "soccer": "2026-12-18T07:33:36+00:00",
-   "soccer_btts": "2026-12-18T07:33:36+00:00",
-   "soccer_btts_cup": "2026-12-18T07:33:36+00:00",
+   "boxing": "2026-12-18T07:48:53+00:00",
+   "commodities": "2026-12-18T07:48:53+00:00",
+   "commodities_fav": "2026-12-18T07:48:53+00:00",
+   "cricket": "2026-12-18T07:48:53+00:00",
+   "crypto": "2026-12-18T07:48:53+00:00",
+   "crypto_fav": "2026-12-18T07:48:53+00:00",
+   "economics": "2026-12-18T07:48:53+00:00",
+   "finance": "2026-12-18T07:48:53+00:00",
+   "mma": "2026-12-18T07:48:53+00:00",
+   "nfl": "2026-12-18T07:48:53+00:00",
+   "nhl_pl": "2026-12-18T07:48:53+00:00",
+   "nhl_rest": "2026-12-18T07:48:53+00:00",
+   "soccer": "2026-12-18T07:48:53+00:00",
+   "soccer_btts": "2026-12-18T07:48:53+00:00",
+   "soccer_btts_cup": "2026-12-18T07:48:53+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-18T07:33:36+00:00",
-   "soccer_ftts": "2026-12-18T07:33:36+00:00",
-   "soccer_o15": "2026-12-18T07:33:36+00:00",
-   "soccer_o15_cup": "2026-12-18T07:33:36+00:00",
+   "soccer_corners": "2026-12-18T07:48:53+00:00",
+   "soccer_ftts": "2026-12-18T07:48:53+00:00",
+   "soccer_o15": "2026-12-18T07:48:53+00:00",
+   "soccer_o15_cup": "2026-12-18T07:48:53+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-18T07:33:36+00:00",
-   "soccer_o25_cup": "2026-12-18T07:33:36+00:00",
+   "soccer_o25": "2026-12-18T07:48:53+00:00",
+   "soccer_o25_cup": "2026-12-18T07:48:53+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-18T07:33:36+00:00",
-   "soccer_p05_cup": "2026-12-18T07:33:36+00:00",
+   "soccer_p05": "2026-12-18T07:48:53+00:00",
+   "soccer_p05_cup": "2026-12-18T07:48:53+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2026-12-18T07:33:36+00:00",
+   "soccer_team1": "2026-12-18T07:48:53+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-18T07:33:36+00:00",
+   "soccer_team2": "2026-12-18T07:48:53+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-18T07:33:36+00:00",
-   "soccer_u35_cup": "2026-12-18T07:33:36+00:00",
+   "soccer_u35": "2026-12-18T07:48:53+00:00",
+   "soccer_u35_cup": "2026-12-18T07:48:53+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-18T07:33:36+00:00",
+   "tennis": "2026-12-18T07:48:53+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1293,7 +1293,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-18T07:33:36+00:00",
+   "at": "2026-12-18T07:48:53+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1314,7 +1314,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5012,
+  "runs": 5013,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1326,7 +1326,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-18T07:34:08+00:00"
+  "updated": "2026-12-18T07:49:24+00:00"
  },
  "quotes": [
   {
@@ -395784,7 +395784,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-18T07:33:36+00:00",
+   "close_at": "2026-12-18T07:48:53+00:00",
    "close_price": 0.25,
    "date": "2026-12-18",
    "edge": null,
@@ -402212,8 +402212,8 @@
    "price_b": 0.42,
    "price_draw": null,
    "prob_a": 0.605,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-18T07:49:22+00:00",
    "side_a": "Tumbas Kajgo, Kristian",
    "side_b": "Park, Jungwon",
    "source": "polymarket_us",
@@ -402222,7 +402222,7 @@
    "stake": 0.0,
    "start": "2026-12-18T05:30:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "utr",
    "uncovered": null,
    "untraded": false,
@@ -404788,6 +404788,40 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/utr-ploela-hlamar-2026-12-14",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-18",
+   "edge": -0.005,
+   "id": "polymarket_us:aec-utr-guzdom-tomrad-2026-12-18",
+   "label": "Guzmicky, Dominik vs Tomic, Radomir",
+   "liquidity": null,
+   "logged": "2026-12-18T07:48:53+00:00",
+   "market_id": "aec-utr-guzdom-tomrad-2026-12-18",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.31,
+   "price_b": 0.7,
+   "price_draw": null,
+   "prob_a": 0.305,
+   "result": null,
+   "settled": null,
+   "side_a": "Guzmicky, Dominik",
+   "side_b": "Tomic, Radomir",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.01,
+   "stake": 0.0,
+   "start": "2026-12-18T12:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "utr",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/utr-guzdom-tomrad-2026-12-18",
    "venue": "polymarket_us",
    "venue_start": null
   }
