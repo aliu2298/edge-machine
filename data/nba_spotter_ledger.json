@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-18",
  "error": null,
- "last_run": "2026-12-18T23:30:40.859979+00:00",
+ "last_run": "2026-12-18T23:45:54.703134+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -3090,6 +3090,27 @@
    "spread": 3.5,
    "usable": 178
   },
+  "401910134": {
+   "at": "2026-12-18T23:45:54.703134+00:00",
+   "batch": 6,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 3,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "LAC @ MIA",
+   "night": "2026-12-18",
+   "out": 71,
+   "skipped": {
+    "no quote": 2,
+    "outside 5-60c": 98,
+    "wide": 5
+   },
+   "spread": -10.5,
+   "usable": 150
+  },
   "401910135": {
    "at": "2026-12-18T22:45:57.189101+00:00",
    "batch": 3,
@@ -3195,6 +3216,109 @@
    },
    "spread": 2.5,
    "usable": 122
+  },
+  "401910140": {
+   "at": "2026-12-18T23:45:54.703134+00:00",
+   "batch": 6,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "HOU @ MEM",
+   "night": "2026-12-18",
+   "out": 71,
+   "skipped": {
+    "no quote": 5,
+    "outside 5-60c": 84,
+    "wide": 9
+   },
+   "spread": 5.5,
+   "usable": 177
+  },
+  "401910141": {
+   "at": "2026-12-18T23:45:54.703134+00:00",
+   "batch": 6,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "PHX @ MIL",
+   "night": "2026-12-18",
+   "out": 71,
+   "skipped": {
+    "outside 5-60c": 67,
+    "wide": 6
+   },
+   "spread": 6.5,
+   "usable": 128
+  },
+  "401910142": {
+   "at": "2026-12-18T23:45:54.703134+00:00",
+   "batch": 6,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "LAL @ MIN",
+   "night": "2026-12-18",
+   "out": 71,
+   "skipped": {
+    "no quote": 1,
+    "outside 5-60c": 87,
+    "wide": 3
+   },
+   "spread": -2.5,
+   "usable": 151
+  },
+  "401910143": {
+   "at": "2026-12-18T23:45:54.703134+00:00",
+   "batch": 6,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "SAC @ NO",
+   "night": "2026-12-18",
+   "out": 71,
+   "skipped": {
+    "no quote": 2,
+    "outside 5-60c": 87
+   },
+   "spread": -8.5,
+   "usable": 167
+  },
+  "401910144": {
+   "at": "2026-12-18T23:45:54.703134+00:00",
+   "batch": 6,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 1,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "CHI @ SA",
+   "night": "2026-12-18",
+   "out": 71,
+   "skipped": {
+    "no quote": 1,
+    "outside 5-60c": 88,
+    "wide": 10
+   },
+   "spread": -12.5,
+   "usable": 180
   },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
@@ -5650,7 +5774,7 @@
     "players": []
    },
    "spotter_fade_reb": {
-    "n": 3,
+    "n": 7,
     "players": [
      [
       "5104155",
@@ -5662,6 +5786,22 @@
      ],
      [
       "5160992",
+      "reb"
+     ],
+     [
+      "4702352",
+      "reb"
+     ],
+     [
+      "5061568",
+      "reb"
+     ],
+     [
+      "4432170",
+      "reb"
+     ],
+     [
+      "4065778",
       "reb"
      ]
     ]
@@ -14053,6 +14193,106 @@
      "unit": "rebounds",
      "why": "fewer shots than last season",
      "yes_ask": 0.49
+    },
+    {
+     "bid": 0.39,
+     "edge": 0.0599,
+     "entered": "2026-12-18T23:45:54.703134+00:00",
+     "game": "LAC @ MIA",
+     "game_id": "401910134",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC18LACMIA-LACKSANDERS4-4",
+     "lead_min": 74.1,
+     "night": "2026-12-18",
+     "p": 0.6599,
+     "pid": "4702352",
+     "player": "Kobe Sanders",
+     "price": 0.61,
+     "rule": "spotter_fade_reb",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-19T01:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "LAC",
+     "ticker": "KXNBAREB-26DEC18LACMIA-LACKSANDERS4-4",
+     "unit": "rebounds",
+     "why": "came off the bench last game",
+     "yes_ask": 0.4
+    },
+    {
+     "bid": 0.45,
+     "edge": 0.0569,
+     "entered": "2026-12-18T23:45:54.703134+00:00",
+     "game": "CHI @ SA",
+     "game_id": "401910144",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC18CHISAS-SASCBRYANT11-4",
+     "lead_min": 74.1,
+     "night": "2026-12-18",
+     "p": 0.5969,
+     "pid": "5061568",
+     "player": "Carter Bryant",
+     "price": 0.55,
+     "rule": "spotter_fade_reb",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-19T01:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "SA",
+     "ticker": "KXNBAREB-26DEC18CHISAS-SASCBRYANT11-4",
+     "unit": "rebounds",
+     "why": "came off the bench last game",
+     "yes_ask": 0.46
+    },
+    {
+     "bid": 0.4,
+     "edge": 0.0552,
+     "entered": "2026-12-18T23:45:54.703134+00:00",
+     "game": "LAC @ MIA",
+     "game_id": "401910134",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC18LACMIA-LACIJACKSON23-6",
+     "lead_min": 74.1,
+     "night": "2026-12-18",
+     "p": 0.6452,
+     "pid": "4432170",
+     "player": "Isaiah Jackson",
+     "price": 0.6,
+     "rule": "spotter_fade_reb",
+     "rung": 6,
+     "side": "no",
+     "start": "2026-12-19T01:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "LAC",
+     "ticker": "KXNBAREB-26DEC18LACMIA-LACIJACKSON23-6",
+     "unit": "rebounds",
+     "why": "came off the bench last game",
+     "yes_ask": 0.41
+    },
+    {
+     "bid": 0.4,
+     "edge": 0.0523,
+     "entered": "2026-12-18T23:45:54.703134+00:00",
+     "game": "LAC @ MIA",
+     "game_id": "401910134",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC18LACMIA-LACMSTRUSSF-6",
+     "lead_min": 74.1,
+     "night": "2026-12-18",
+     "p": 0.6423,
+     "pid": "4065778",
+     "player": "Max Strus",
+     "price": 0.6,
+     "rule": "spotter_fade_reb",
+     "rung": 6,
+     "side": "no",
+     "start": "2026-12-19T01:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "LAC",
+     "ticker": "KXNBAREB-26DEC18LACMIA-LACMSTRUSSF-6",
+     "unit": "rebounds",
+     "why": "came off the bench last game",
+     "yes_ask": 0.41
     }
    ]
   },
@@ -14959,6 +15199,106 @@
      "unit": "rebounds",
      "why": "drawn at random from this game's rungs at about the pick's price, NO side",
      "yes_ask": 0.47
+    },
+    {
+     "bid": 0.39,
+     "entered": "2026-12-18T23:45:54.703134+00:00",
+     "game": "LAC @ MIA",
+     "game_id": "401910134",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC18LACMIA-MIABPORTIS95-6",
+     "lead_min": 74.1,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC18LACMIA-LACKSANDERS4-4",
+     "night": "2026-12-18",
+     "p": null,
+     "pid": "3064482",
+     "player": "Bobby Portis",
+     "price": 0.61,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 6,
+     "side": "no",
+     "start": "2026-12-19T01:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "MIA",
+     "ticker": "KXNBAREB-26DEC18LACMIA-MIABPORTIS95-6",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.44
+    },
+    {
+     "bid": 0.42,
+     "entered": "2026-12-18T23:45:54.703134+00:00",
+     "game": "CHI @ SA",
+     "game_id": "401910144",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC18CHISAS-SASJCHAMPAGNIE30-6",
+     "lead_min": 74.1,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC18CHISAS-SASCBRYANT11-4",
+     "night": "2026-12-18",
+     "p": null,
+     "pid": "4592479",
+     "player": "Julian Champagnie",
+     "price": 0.58,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 6,
+     "side": "no",
+     "start": "2026-12-19T01:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "SA",
+     "ticker": "KXNBAREB-26DEC18CHISAS-SASJCHAMPAGNIE30-6",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.43
+    },
+    {
+     "bid": 0.39,
+     "entered": "2026-12-18T23:45:54.703134+00:00",
+     "game": "LAC @ MIA",
+     "game_id": "401910134",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC18LACMIA-MIABPORTIS95-6",
+     "lead_min": 74.1,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC18LACMIA-LACIJACKSON23-6",
+     "night": "2026-12-18",
+     "p": null,
+     "pid": "3064482",
+     "player": "Bobby Portis",
+     "price": 0.61,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 6,
+     "side": "no",
+     "start": "2026-12-19T01:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "MIA",
+     "ticker": "KXNBAREB-26DEC18LACMIA-MIABPORTIS95-6",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.44
+    },
+    {
+     "bid": 0.42,
+     "entered": "2026-12-18T23:45:54.703134+00:00",
+     "game": "LAC @ MIA",
+     "game_id": "401910134",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC18LACMIA-MIAPLARSSON9-4",
+     "lead_min": 74.1,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC18LACMIA-LACMSTRUSSF-6",
+     "night": "2026-12-18",
+     "p": null,
+     "pid": "4601025",
+     "player": "Pelle Larsson",
+     "price": 0.58,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-19T01:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "MIA",
+     "ticker": "KXNBAREB-26DEC18LACMIA-MIAPLARSSON9-4",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.43
     }
    ]
   },
@@ -37402,12 +37742,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-14T00:45:36.838138+00:00",
-   "box": 1,
-   "due": 1,
-   "new": 2
-  },
-  {
    "at": "2026-12-14T05:18:36.745093+00:00",
    "box": 3,
    "due": 0,
@@ -37706,6 +38040,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-18T23:45:54.703134+00:00",
+   "box": 0,
+   "due": 6,
+   "new": 8
   }
  ],
  "schedule": [
