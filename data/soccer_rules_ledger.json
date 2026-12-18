@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-18T21:01:54.675617+00:00",
+ "last_run": "2026-12-18T22:02:12.562517+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -7896,11 +7896,14 @@
      "line": 3.5,
      "logged": "2026-12-18T18:01:57.590098+00:00",
      "match": "Bayern Munich v Werder Bremen",
+     "payout": 0.0,
      "price": 0.59,
+     "profit": -100.0,
      "rule": "X-Bundesliga-3.5-yes",
+     "settled": "2026-12-18T22:02:12.562517+00:00",
      "side": "yes",
      "start": "2026-12-18T19:30Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXBUNDESLIGATOTAL-26DEC18BMUSVW-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Bayern Munich v Werder Bremen \u00b7 Over 3.5 YES 0.59"
@@ -10715,11 +10718,14 @@
      "line": 2.5,
      "logged": "2026-12-18T18:17:05.328682+00:00",
      "match": "Lecce v Internazionale",
+     "payout": 1.0,
      "price": 0.66,
+     "profit": 47.99,
      "rule": "X-SerieA-2.5-yes",
+     "settled": "2026-12-18T22:02:12.562517+00:00",
      "side": "yes",
      "start": "2026-12-18T19:45Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXSERIEATOTAL-26DEC18LECINT-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Lecce v Internazionale \u00b7 Over 2.5 YES 0.66"
@@ -10734,14 +10740,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-13T21:01:26.720483+00:00",
-   "candidates": 0,
-   "due": 0,
-   "labelled": 0,
-   "matched": 0,
-   "new": 0
-  },
   {
    "at": "2026-12-13T22:01:36.537365+00:00",
    "candidates": 0,
@@ -11136,6 +11134,14 @@
   },
   {
    "at": "2026-12-18T21:01:54.675617+00:00",
+   "candidates": 0,
+   "due": 0,
+   "labelled": 0,
+   "matched": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-18T22:02:12.562517+00:00",
    "candidates": 0,
    "due": 0,
    "labelled": 0,
