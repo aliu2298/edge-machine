@@ -65,6 +65,16 @@ LANES = {
                forecast=False, prereg="docs/prereg_climate_l1_2026-11-13.md"),
 }
 EARLY_STOP = -0.03
+# Retired 2026-12-06: both lanes buy No at 90-99c and cannot reach the 10% bar (lanes +0.8% / +1.4%). Nothing new is logged for them from that day;
+# open rows settle and the final record stays. "Cool step, daily lows · resting bid" (climate_cool_step.py) is the new version made from l1.
+RETIRED = {"c1v2": "2026-12-06", "l1": "2026-12-06"}
+RETIRED_WHY = "Retired Dec 6: buys No at 90–99c, cannot reach the 10% bar"
+
+
+def retired(lane, now=None):
+    """True from the retirement day: no new row is logged for the lane."""
+    day = RETIRED.get(lane)
+    return bool(day) and (now or dt.datetime.now(UTC)).astimezone(ET).date().isoformat() >= day
 
 
 # ------------------------------------------------------------------ time
@@ -384,6 +394,8 @@ def run(state, now=None, fetch=D.get, text_fetch=get_text, force=False):
         if state["since"] is None:
             state["since"] = night
         for lane, cfg in LANES.items():
+            if retired(lane, now):
+                continue
             for series in cfg["series"]:
                 try:
                     info["rows"] += enter_city(state, lane, series, now, fetch, shifts, cache, text_fetch)
@@ -520,6 +532,11 @@ def main(argv=None):
     if before == json.dumps({k: v for k, v in state.items() if k not in ("last_run", "error")}, sort_keys=True):
         state["last_run"] = old[0]          # nothing new to record: leave the file alone so the run commits nothing
     save(state)
+    try:                                                         # the new version made from l1: its own ledger, the same 10 pm window
+        import climate_cool_step as CS
+        CS.main(argv)
+    except Exception as exc:                                    # noqa: BLE001  one lane never stops the other
+        print(f"cool step: {str(exc)[:200]}")
     for lane in LANES:
         r = lane_record(state, lane)
         print(f"{lane}: {r['main']['n']} settled, {r['main']['open']} open, control {r['control']['n']}; {r['read']}")

@@ -29,6 +29,7 @@ LANES = {
     "econ_nc_no": ("Econ near-certain, No 3h", "2026-10-20", "Econ"),
     "econ_daily_fav_band": ("Econ favourite band, 3h", "2026-10-14", "Econ"),
     "finance_spx_nc_no": ("S&P near-certain, No 90–98¢ 3h", "2026-11-08", "Finance (S&P)"),
+    "climate_cool_step": ("Cool step, daily lows · resting bid", None, "Weather"),
     "finance_daily_fav_band": ("S&P favourite band, 3h", "2026-10-14", "Finance (S&P)"),
     "climate_c1v2": ("Cold lean, daily highs", "2026-11-15", "Weather"),
     "climate_l1": ("Warm lean, daily lows", "2026-11-15", "Weather"),
@@ -47,6 +48,10 @@ PAIRS = {
 }
 
 
+# A lane made from an earlier lane names its parent wherever it is listed (2026-12-06: highlight new versions).
+PARENT = {"climate_cool_step": "new version of Warm lean, daily lows (retired Dec 6)"}
+
+
 def day(iso):
     d = dt.date.fromisoformat(str(iso)[:10])
     return f"{d:%b} {d.day}"
@@ -55,6 +60,8 @@ def day(iso):
 def display(source):
     """'Crypto favourite band, No 70–80 · from Oct 18', or None for a source with no registered name."""
     x = LANES.get(source)
+    if x and x[1] is None:
+        return x[0]                      # named by role, no date (the four S&P No 3h paper lanes, Olu's naming preference, 2026-12-03)
     return f"{x[0]} · from {day(LIVE_FROM.get(source) or x[1])}" if x else None
 
 

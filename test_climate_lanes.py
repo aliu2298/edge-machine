@@ -314,7 +314,7 @@ with tempfile.TemporaryDirectory() as d:
     check("a missing ledger is empty", L.load(os.path.join(d, "none.json"))["rows"], [])
 html = B.section(state)
 check("the section names both lanes and the 10 pm Eastern read", all(x in html for x in ("Cold lean", "Warm lean", "10:00 pm Eastern")), True)
-check("each row is a collapsed fold with its record, control figure and read", html.count('<details class="sp-rule') == 2 and "vs control" in html, True)
+check("each row is a collapsed fold with its record, control figure and read", html.count('<details class="sp-rule') == 3 and "vs control" in html, True)      # the cool step and the two retired lean lanes (2026-12-06)
 check("no dollar amount anywhere in the section", "$" not in html, True)
 check("an empty section says the first read is at 10:00 pm Eastern", "first read is at 10:00 pm" in B.section(L.empty()), True)
 idx = B.index_html(state)
