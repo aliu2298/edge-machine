@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-19T13:02:10.722281+00:00",
+ "last_run": "2026-12-19T13:32:08.269169+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -4053,6 +4053,75 @@
      "ticker": "KXEPLTOTAL-26DEC19BRENEW-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Brentford v Newcastle United \u00b7 Under 2.5 NO 0.40"
+    },
+    {
+     "ask": 0.62,
+     "bid": 0.61,
+     "event": "KXEPLTOTAL-26DEC19BOUCOV",
+     "group": "B",
+     "id": "B5X:KXEPLTOTAL-26DEC19BOUCOV",
+     "labels": {
+      "away": "O+D+",
+      "home": "O+D+"
+     },
+     "league": "Premier League",
+     "line": 2.5,
+     "logged": "2026-12-19T13:32:08.269169+00:00",
+     "match": "AFC Bournemouth v Coventry City",
+     "price": 0.39,
+     "rule": "B5X",
+     "side": "no",
+     "start": "2026-12-19T15:00Z",
+     "status": "open",
+     "ticker": "KXEPLTOTAL-26DEC19BOUCOV-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "AFC Bournemouth v Coventry City \u00b7 Under 2.5 NO 0.39"
+    },
+    {
+     "ask": 0.43,
+     "bid": 0.42,
+     "event": "KXEPLTOTAL-26DEC19LEEFUL",
+     "group": "B",
+     "id": "B5X:KXEPLTOTAL-26DEC19LEEFUL",
+     "labels": {
+      "away": "O-D-",
+      "home": "O-D-"
+     },
+     "league": "Premier League",
+     "line": 2.5,
+     "logged": "2026-12-19T13:32:08.269169+00:00",
+     "match": "Leeds United v Fulham",
+     "price": 0.58,
+     "rule": "B5X",
+     "side": "no",
+     "start": "2026-12-19T15:00Z",
+     "status": "open",
+     "ticker": "KXEPLTOTAL-26DEC19LEEFUL-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Leeds United v Fulham \u00b7 Under 2.5 NO 0.58"
+    },
+    {
+     "ask": 0.69,
+     "bid": 0.68,
+     "event": "KXEPLTOTAL-26DEC19MCIHUL",
+     "group": "B",
+     "id": "B5X:KXEPLTOTAL-26DEC19MCIHUL",
+     "labels": {
+      "away": "O+D-",
+      "home": "O+D+"
+     },
+     "league": "Premier League",
+     "line": 2.5,
+     "logged": "2026-12-19T13:32:08.269169+00:00",
+     "match": "Manchester City v Hull City",
+     "price": 0.32,
+     "rule": "B5X",
+     "side": "no",
+     "start": "2026-12-19T15:00Z",
+     "status": "open",
+     "ticker": "KXEPLTOTAL-26DEC19MCIHUL-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Manchester City v Hull City \u00b7 Under 2.5 NO 0.32"
     }
    ]
   },
@@ -10951,14 +11020,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-14T21:01:42.980989+00:00",
-   "candidates": 0,
-   "due": 0,
-   "labelled": 0,
-   "matched": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-14T22:01:37.576327+00:00",
    "candidates": 0,
    "due": 0,
@@ -11357,6 +11418,14 @@
    "labelled": 5,
    "matched": 5,
    "new": 4
+  },
+  {
+   "at": "2026-12-19T13:32:08.269169+00:00",
+   "candidates": 8,
+   "due": 12,
+   "labelled": 12,
+   "matched": 8,
+   "new": 3
   }
  ],
  "version": "soccer-rules-v1"
