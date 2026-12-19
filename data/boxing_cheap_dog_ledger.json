@@ -4347,6 +4347,7 @@
   "KXBOXING-26DEC18MORAALBERE": "2026-12-18T20:40:58.812559+00:00",
   "KXBOXING-26DEC18PANTICLOPEZ": "2026-12-18T20:40:58.812559+00:00",
   "KXBOXING-26DEC18SHELAOANDONI": "2026-12-18T20:40:58.812559+00:00",
+  "KXBOXING-26DEC19AOKUSOKING": "2026-12-19T22:20:41.823286+00:00",
   "KXBOXING-26DEC19CACACEBALL": "2026-12-19T21:00:56.764681+00:00",
   "KXBOXING-26DEC19CAIRNSBLENKI": "2026-12-19T19:00:57.941339+00:00",
   "KXBOXING-26DEC19CROCKECOOPER": "2026-12-19T20:01:00.444761+00:00",
@@ -4474,16 +4475,16 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-19T22:00:56.791368+00:00",
+ "last_success": "2026-12-19T22:20:41.823286+00:00",
  "observations": {
-  "at": "2026-12-19T22:00:56.791368+00:00",
+  "at": "2026-12-19T22:20:41.823286+00:00",
   "entered": 0,
-  "events": 8,
+  "events": 7,
   "filled": 0,
   "no_start": 0,
-  "skipped": 0,
+  "skipped": 2,
   "unverified": 2,
-  "waiting": 14
+  "waiting": 13
  },
  "skips": {
   "KXBOXING-26DEC04ALIATKINS-ALI": {
@@ -5847,6 +5848,18 @@
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
    "start": "2026-12-18T21:00:00+00:00",
    "word": "Shelao"
+  },
+  "KXBOXING-26DEC19AOKUSOKING-AOKUSO": {
+   "event": "KXBOXING-26DEC19AOKUSOKING",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-19T23:00:00+00:00",
+   "word": "Paulo Aokuso"
+  },
+  "KXBOXING-26DEC19AOKUSOKING-KING": {
+   "event": "KXBOXING-26DEC19AOKUSOKING",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-19T23:00:00+00:00",
+   "word": "Lawrence King"
   },
   "KXBOXING-26DEC19CACACEBALL-BALL": {
    "event": "KXBOXING-26DEC19CACACEBALL",
