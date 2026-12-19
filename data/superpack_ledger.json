@@ -12809,7 +12809,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-19T05:05:05.683711+00:00",
+ "last_run": "2026-12-19T05:14:27.183510+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -38098,14 +38098,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-MLS-3.5-no\", [\"X-MLS-3.5-no:KXMLSTOTAL-26DEC18VANNE\", \"no\"]]",
    "price": 0.65,
-   "profit": null,
+   "profit": 0.5017,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-19T05:02:01.801189+00:00",
    "side": "no",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXMLSTEAMTOTAL-26DEC18VANNE-NE3",
@@ -38121,14 +38121,14 @@
    ],
    "pid": "[\"soccer_team_rules_ledger.json\", \"X-T7\", [\"X-T7:KXMLSTEAMTOTAL-26DEC18VANNE:away\", \"no\"]]",
    "price": 0.95,
-   "profit": null,
+   "profit": 0.049,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-19T05:02:13.910578+00:00",
    "side": "no",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_team_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXMLSTEAMTOTAL-26DEC18VANNE-VAN3",
@@ -38144,14 +38144,14 @@
    ],
    "pid": "[\"soccer_team_rules_ledger.json\", \"X-T7\", [\"X-T7:KXMLSTEAMTOTAL-26DEC18VANNE:home\", \"no\"]]",
    "price": 0.66,
-   "profit": null,
+   "profit": 0.4799,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-19T05:02:13.910578+00:00",
    "side": "no",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_team_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   }
  ],
  "registered": "2026-11-05",
