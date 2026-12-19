@@ -1,5 +1,5 @@
 {
- "board_built_at": "2026-12-19T14:46:51+00:00",
+ "board_built_at": "2026-12-19T15:02:15+00:00",
  "collector_error": null,
  "collector_healthy": {
   "sr_a2": true,
@@ -12,76 +12,6 @@
  "first_publish_min": 45,
  "late_publication_skipped": 0,
  "leads": {
-  "2026-12-12|Fulham|Brentford|Under 2.5 goals \u00b7 EPL O\u2212D\u2212 v an O+ opponent \u00b7 under 2.5": {
-   "away": "Brentford",
-   "bet": {
-    "kind": "total_lte",
-    "n": 2
-   },
-   "date": "2026-12-12",
-   "edge_at_log": null,
-   "first_seen": "2026-12-12",
-   "headline": "Under 2.5 goals",
-   "home": "Fulham",
-   "id": "2026-12-12|Fulham|Brentford|Under 2.5 goals \u00b7 EPL O\u2212D\u2212 v an O+ opponent \u00b7 under 2.5",
-   "kickoff": "2026-12-12T15:00Z",
-   "lane": "production",
-   "league": "Premier League",
-   "match": "Fulham v Brentford",
-   "pair": "sr_a6|soccer_o25",
-   "price_at_log": 0.47,
-   "published_at": "2026-12-12T17:31:38+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "Under 2.5 goals",
-    "event": "KXEPLTOTAL-26DEC12FULBRE",
-    "market": "KXEPLTOTAL-26DEC12FULBRE-3",
-    "outcome": "Over 2.5 goals scored",
-    "outcome_side": "no",
-    "price_at_log": 0.47,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "sr_a6:KXEPLTOTAL-26DEC12FULBRE-3",
-   "source": "sr_a6",
-   "sport": "soccer_o25",
-   "status": "hit"
-  },
-  "2026-12-12|Liverpool|Leeds United|Under 2.5 goals \u00b7 EPL O\u2212D\u2212 v an O+ opponent \u00b7 under 2.5": {
-   "away": "Leeds United",
-   "bet": {
-    "kind": "total_lte",
-    "n": 2
-   },
-   "date": "2026-12-12",
-   "edge_at_log": null,
-   "first_seen": "2026-12-12",
-   "headline": "Under 2.5 goals",
-   "home": "Liverpool",
-   "id": "2026-12-12|Liverpool|Leeds United|Under 2.5 goals \u00b7 EPL O\u2212D\u2212 v an O+ opponent \u00b7 under 2.5",
-   "kickoff": "2026-12-12T15:00Z",
-   "lane": "production",
-   "league": "Premier League",
-   "match": "Liverpool v Leeds United",
-   "pair": "sr_a6|soccer_o25",
-   "price_at_log": 0.42,
-   "published_at": "2026-12-12T17:01:32+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "Under 2.5 goals",
-    "event": "KXEPLTOTAL-26DEC12LFCLEE",
-    "market": "KXEPLTOTAL-26DEC12LFCLEE-3",
-    "outcome": "Over 2.5 goals scored",
-    "outcome_side": "no",
-    "price_at_log": 0.42,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "sr_a6:KXEPLTOTAL-26DEC12LFCLEE-3",
-   "source": "sr_a6",
-   "sport": "soccer_o25",
-   "status": "hit"
-  },
   "2026-12-13|Napoli|AC Milan|Over 2.5 goals \u00b7 Serie A O\u2212D\u2212 v O+D\u2212 \u00b7 over 2.5": {
    "away": "AC Milan",
    "bet": {
@@ -351,9 +281,9 @@
    "ready_at": "2026-10-21T23:00:00+00:00",
    "route": "moved by hand on 2026-10-21",
    "routing": {
-    "leads": 3,
+    "leads": 1,
     "problem": null,
-    "routed": 3,
+    "routed": 1,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -424,5 +354,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-19T14:46:51+00:00"
+ "updated_at": "2026-12-19T15:02:15+00:00"
 }
