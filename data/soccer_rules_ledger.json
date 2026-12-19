@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-19T18:16:46.829701+00:00",
+ "last_run": "2026-12-19T18:31:46.909892+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -9233,6 +9233,29 @@
      "ticker": "KXLALIGATOTAL-26DEC19OSAVIL-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Osasuna v Villarreal \u00b7 Under 3.5 NO 0.65"
+    },
+    {
+     "ask": 0.69,
+     "bid": 0.68,
+     "event": "KXLALIGATOTAL-26DEC19BARRSO",
+     "group": "B",
+     "id": "X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC19BARRSO",
+     "labels": {
+      "away": "O-D+",
+      "home": "O+D-"
+     },
+     "league": "La Liga",
+     "line": 3.5,
+     "logged": "2026-12-19T18:31:46.909892+00:00",
+     "match": "Barcelona v Real Sociedad",
+     "price": 0.32,
+     "rule": "X-LaLiga-3.5-no",
+     "side": "no",
+     "start": "2026-12-19T20:00Z",
+     "status": "open",
+     "ticker": "KXLALIGATOTAL-26DEC19BARRSO-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Barcelona v Real Sociedad \u00b7 Under 3.5 NO 0.32"
     }
    ]
   },
@@ -11217,14 +11240,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-17T17:16:33.656496+00:00",
-   "candidates": 0,
-   "due": 0,
-   "labelled": 0,
-   "matched": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-18T11:31:41.453277+00:00",
    "candidates": 1,
    "due": 1,
@@ -11622,6 +11637,14 @@
    "due": 1,
    "labelled": 1,
    "matched": 1,
+   "new": 1
+  },
+  {
+   "at": "2026-12-19T18:31:46.909892+00:00",
+   "candidates": 2,
+   "due": 3,
+   "labelled": 3,
+   "matched": 2,
    "new": 1
   }
  ],
