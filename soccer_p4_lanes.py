@@ -543,7 +543,8 @@ def run(state, now=None, fetch=D.get, fixtures_fn=None, board_fn=None, summary_f
 # Mid NO Mismatch (and its baseline) retired 2026-12-04 (Olu, the Soccer review): its record ends with the last game day read (2026-12-03);
 # matches after it are still logged for the other lanes but never counted for these two.
 # Late Under Leaky (and its baseline) retired 2026-12-10 (Olu): its record ends with the last game day read (2026-12-09).
-LANE_LAST_DAY = {"p4_mid_no": "2026-12-03", "p4_mid_no_all": "2026-12-03", "p4_late_under": "2026-12-09", "p4_late_under_all": "2026-12-09"}
+LANE_LAST_DAY = {"p4_mid_no": "2026-12-03", "p4_mid_no_all": "2026-12-03", "p4_late_under": "2026-12-09", "p4_late_under_all": "2026-12-09",
+                 "p4_late_over": "2026-12-17", "p4_late_over_all": "2026-12-17"}      # Late Over Calm (and its baseline) retired 2026-12-18 (Olu): its record ends with the last game day read (2026-12-17)
 
 
 def rows_for(state, lane):

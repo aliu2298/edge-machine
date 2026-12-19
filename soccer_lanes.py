@@ -1150,6 +1150,8 @@ RETIRED_DEC10 = {
     "quiet_first_half": "4\u20133, \u221230.5% after fees on 7",
     "fav_one_nil": "0\u20137, \u2212100% after fees on 7",
 }
+RETIRED_DEC18 = {"p4_late_over": "9\u20139, \u22127.8% after fees on 18"}      # Olu, 2026-12-18: decided at 18 settled, negative after fees
+RETIRED_DEC18_TAIL = " No new entries from 2026-12-18; its rows stay on file and its open bets still settle into the final record."
 RETIRED_DEC10_EARLY = ("p4_late_under", "quiet_first_half", "fav_one_nil")       # under 10 settled: "retired early on review", not "decided at"
 RETIRED_DEC10_TAIL = " No new entries from 2026-12-10; its rows stay on file and its open bets still settle into the final record."
 
@@ -1168,6 +1170,12 @@ def retire_dec4(live):
     """(still running, newly retired): the rows named in RETIRED_DEC4 get their retirement line and the retired verdict."""
     keep, out = [], []
     for r in live:
+        rec18 = RETIRED_DEC18.get(r.get("name"))
+        if rec18 and not r.get("gone"):
+            r["gone"] = f"Retired 2026-12-18 (Olu): decided at {rec18.split(' on ')[-1]} settled, negative after fees: {rec18}." + RETIRED_DEC18_TAIL
+            r["v"] = "retired"
+            out.append(r)
+            continue
         rec10 = RETIRED_DEC10.get(r.get("name"))
         if rec10 and not r.get("gone"):
             how = "retired early on review at" if r.get("name") in RETIRED_DEC10_EARLY else "decided at"
