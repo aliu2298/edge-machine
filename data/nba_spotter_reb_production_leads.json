@@ -1,5 +1,5 @@
 {
- "board_built_at": "2026-12-19T00:30:53+00:00",
+ "board_built_at": "2026-12-19T01:02:36+00:00",
  "collector_error": null,
  "collector_healthy": true,
  "corners_selections": {},
@@ -545,158 +545,6 @@
    "source": "spotter_fade_reb",
    "sport": "nba_reb",
    "status": "hit"
-  },
-  "2026-12-19|KXNBAREB-26DEC18CHISAS-SASCBRYANT11-4|Carter Bryant under 4 rebounds \u00b7 NBA Spotter \u00b7 fade \u00b7 rebounds \u00b7 Dec 13 rules": {
-   "away": null,
-   "bet": {
-    "kind": "nba_reb_no",
-    "n": 4.0,
-    "player": "Carter Bryant"
-   },
-   "date": "2026-12-19",
-   "edge_at_log": null,
-   "first_seen": "2026-12-18",
-   "headline": "Carter Bryant under 4 rebounds",
-   "home": null,
-   "id": "2026-12-19|KXNBAREB-26DEC18CHISAS-SASCBRYANT11-4|Carter Bryant under 4 rebounds \u00b7 NBA Spotter \u00b7 fade \u00b7 rebounds \u00b7 Dec 13 rules",
-   "kickoff": "2026-12-19T01:00Z",
-   "lane": "production",
-   "last_seen": "2026-12-19",
-   "last_seen_at": "2026-12-19T00:30:53+00:00",
-   "league": "NBA",
-   "match": "CHI @ SA",
-   "pair": "spotter_fade_reb|nba_reb",
-   "price_at_log": 0.55,
-   "published_at": "2026-12-19T00:01:17+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 58,
-   "route": {
-    "claim": "Carter Bryant under 4 rebounds",
-    "event": "401910144",
-    "market": "KXNBAREB-26DEC18CHISAS-SASCBRYANT11-4",
-    "outcome": "Carter Bryant: 4+ rebounds",
-    "outcome_side": "no",
-    "price_at_log": 0.55,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "spotter_fade_reb:KXNBAREB-26DEC18CHISAS-SASCBRYANT11-4",
-   "source": "spotter_fade_reb",
-   "sport": "nba_reb",
-   "status": "pending"
-  },
-  "2026-12-19|KXNBAREB-26DEC18LACMIA-LACIJACKSON23-6|Isaiah Jackson under 6 rebounds \u00b7 NBA Spotter \u00b7 fade \u00b7 rebounds \u00b7 Dec 13 rules": {
-   "away": null,
-   "bet": {
-    "kind": "nba_reb_no",
-    "n": 6.0,
-    "player": "Isaiah Jackson"
-   },
-   "date": "2026-12-19",
-   "edge_at_log": null,
-   "first_seen": "2026-12-18",
-   "headline": "Isaiah Jackson under 6 rebounds",
-   "home": null,
-   "id": "2026-12-19|KXNBAREB-26DEC18LACMIA-LACIJACKSON23-6|Isaiah Jackson under 6 rebounds \u00b7 NBA Spotter \u00b7 fade \u00b7 rebounds \u00b7 Dec 13 rules",
-   "kickoff": "2026-12-19T01:00Z",
-   "lane": "production",
-   "last_seen": "2026-12-19",
-   "last_seen_at": "2026-12-19T00:30:53+00:00",
-   "league": "NBA",
-   "match": "LAC @ MIA",
-   "pair": "spotter_fade_reb|nba_reb",
-   "price_at_log": 0.6,
-   "published_at": "2026-12-19T00:01:17+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 58,
-   "route": {
-    "claim": "Isaiah Jackson under 6 rebounds",
-    "event": "401910134",
-    "market": "KXNBAREB-26DEC18LACMIA-LACIJACKSON23-6",
-    "outcome": "Isaiah Jackson: 6+ rebounds",
-    "outcome_side": "no",
-    "price_at_log": 0.6,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "spotter_fade_reb:KXNBAREB-26DEC18LACMIA-LACIJACKSON23-6",
-   "source": "spotter_fade_reb",
-   "sport": "nba_reb",
-   "status": "pending"
-  },
-  "2026-12-19|KXNBAREB-26DEC18LACMIA-LACKSANDERS4-4|Kobe Sanders under 4 rebounds \u00b7 NBA Spotter \u00b7 fade \u00b7 rebounds \u00b7 Dec 13 rules": {
-   "away": null,
-   "bet": {
-    "kind": "nba_reb_no",
-    "n": 4.0,
-    "player": "Kobe Sanders"
-   },
-   "date": "2026-12-19",
-   "edge_at_log": null,
-   "first_seen": "2026-12-18",
-   "headline": "Kobe Sanders under 4 rebounds",
-   "home": null,
-   "id": "2026-12-19|KXNBAREB-26DEC18LACMIA-LACKSANDERS4-4|Kobe Sanders under 4 rebounds \u00b7 NBA Spotter \u00b7 fade \u00b7 rebounds \u00b7 Dec 13 rules",
-   "kickoff": "2026-12-19T01:00Z",
-   "lane": "production",
-   "last_seen": "2026-12-19",
-   "last_seen_at": "2026-12-19T00:30:53+00:00",
-   "league": "NBA",
-   "match": "LAC @ MIA",
-   "pair": "spotter_fade_reb|nba_reb",
-   "price_at_log": 0.61,
-   "published_at": "2026-12-19T00:01:17+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 58,
-   "route": {
-    "claim": "Kobe Sanders under 4 rebounds",
-    "event": "401910134",
-    "market": "KXNBAREB-26DEC18LACMIA-LACKSANDERS4-4",
-    "outcome": "Kobe Sanders: 4+ rebounds",
-    "outcome_side": "no",
-    "price_at_log": 0.61,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "spotter_fade_reb:KXNBAREB-26DEC18LACMIA-LACKSANDERS4-4",
-   "source": "spotter_fade_reb",
-   "sport": "nba_reb",
-   "status": "pending"
-  },
-  "2026-12-19|KXNBAREB-26DEC18LACMIA-LACMSTRUSSF-6|Max Strus under 6 rebounds \u00b7 NBA Spotter \u00b7 fade \u00b7 rebounds \u00b7 Dec 13 rules": {
-   "away": null,
-   "bet": {
-    "kind": "nba_reb_no",
-    "n": 6.0,
-    "player": "Max Strus"
-   },
-   "date": "2026-12-19",
-   "edge_at_log": null,
-   "first_seen": "2026-12-18",
-   "headline": "Max Strus under 6 rebounds",
-   "home": null,
-   "id": "2026-12-19|KXNBAREB-26DEC18LACMIA-LACMSTRUSSF-6|Max Strus under 6 rebounds \u00b7 NBA Spotter \u00b7 fade \u00b7 rebounds \u00b7 Dec 13 rules",
-   "kickoff": "2026-12-19T01:00Z",
-   "lane": "production",
-   "last_seen": "2026-12-19",
-   "last_seen_at": "2026-12-19T00:30:53+00:00",
-   "league": "NBA",
-   "match": "LAC @ MIA",
-   "pair": "spotter_fade_reb|nba_reb",
-   "price_at_log": 0.6,
-   "published_at": "2026-12-19T00:01:17+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 58,
-   "route": {
-    "claim": "Max Strus under 6 rebounds",
-    "event": "401910134",
-    "market": "KXNBAREB-26DEC18LACMIA-LACMSTRUSSF-6",
-    "outcome": "Max Strus: 6+ rebounds",
-    "outcome_side": "no",
-    "price_at_log": 0.6,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "spotter_fade_reb:KXNBAREB-26DEC18LACMIA-LACMSTRUSSF-6",
-   "source": "spotter_fade_reb",
-   "sport": "nba_reb",
-   "status": "pending"
   }
  },
  "pairs": {
@@ -707,9 +555,9 @@
    "ready_at": "2026-12-13T12:00:00+00:00",
    "route": "moved by hand on 2026-12-13",
    "routing": {
-    "leads": 19,
+    "leads": 15,
     "problem": null,
-    "routed": 19,
+    "routed": 15,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -721,8 +569,8 @@
    "sandbox_roi_fee": -0.0761,
    "timing": {
     "late": [],
-    "timed": 4,
-    "under_target": 4
+    "timed": 0,
+    "under_target": 0
    }
   }
  },
@@ -730,5 +578,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-19T00:30:53+00:00"
+ "updated_at": "2026-12-19T01:02:36+00:00"
 }
