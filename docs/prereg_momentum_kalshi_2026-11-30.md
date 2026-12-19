@@ -54,7 +54,7 @@ real. The page shows percentages only.
 - **Total exposure:** at most $50 plus a 5% buffer.
 - **Stops:** the follower's halt file, dry run and daily loss cap apply. The switch is off by default.
 
-**Amendment 2026-12-19 (a missed table, execution only).** When the lane was live in its window on the trade date and never
+**Amendment 2026-12-19 (a missed table, execution only; in force from 2026-12-19, first possible use Mon 2026-12-21).** When the lane was live in its window on the trade date and never
 had that check's table (the table it held was stale or missing), that check's buys run once, in the 9:31 to 9:35 ET window of
 the next weekday, with every guard above unchanged. Never more than one day late; otherwise buys stay on the trade date only.
 The paper twin still books the trade date's open, so a late buy shows as live minus twin. Cause: the Dec 11 check's table
