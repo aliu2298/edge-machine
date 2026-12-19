@@ -1,40 +1,5 @@
 {
  "lane": "safe_stakes",
- "updated_at": "2026-12-19T13:09:05Z",
- "leads": [
-  {
-   "id": "DhGW_WzxhdZ",
-   "type": "multi",
-   "posted_utc": "2026-12-18T18:09Z",
-   "first_kickoff_utc": "2026-12-19T15:00Z",
-   "quoted_odds": 2.04,
-   "legs": [
-    {
-     "league": "Bundesliga",
-     "home": "RB Leipzig",
-     "away": "Borussia Dortmund",
-     "kickoff": "2026-12-19T17:30Z",
-     "kind": "btts",
-     "text": "RB Leipzig v Borussia Dortmund both teams to score"
-    },
-    {
-     "league": "Bundesliga",
-     "home": "RB Leipzig",
-     "away": "Borussia Dortmund",
-     "kickoff": "2026-12-19T17:30Z",
-     "kind": "total_gte",
-     "n": 3,
-     "text": "RB Leipzig v Borussia Dortmund over 2.5 goals"
-    },
-    {
-     "league": "Premier League",
-     "home": "Manchester City",
-     "away": "Hull City",
-     "kickoff": "2026-12-19T15:00Z",
-     "kind": "other",
-     "text": "Man City 2-5 team goals v Hull"
-    }
-   ]
-  }
- ]
+ "updated_at": "2026-12-19T22:33:04Z",
+ "leads": []
 }
