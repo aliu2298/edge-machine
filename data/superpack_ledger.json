@@ -4154,6 +4154,10 @@
    "at": "2026-12-18T18:25:09.395688+00:00",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC19ACMCOM\", \"yes\"]]": {
+   "at": "2026-12-19T15:41:54.448287+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC19SASPAR\", \"yes\"]]": {
    "at": "2026-12-19T12:52:35.809632+00:00",
    "pool": "entered"
@@ -13252,7 +13256,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-19T15:23:32.639168+00:00",
+ "last_run": "2026-12-19T15:41:54.448287+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -39283,6 +39287,31 @@
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXSERIEATOTAL-26DEC19ACMCOM-3",
+   "entered_at": "2026-12-19T15:41:54.448287+00:00",
+   "entities": [
+    "AC Milan",
+    "Como"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC19ACMCOM\", \"yes\"]]",
+   "lane": "X-SerieA-2.5-yes",
+   "logged": "2026-12-19T15:32:14.976814+00:00",
+   "matched": [
+    "AC Milan",
+    "Como"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC19ACMCOM\", \"yes\"]]",
+   "price": 0.56,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
    "status": "open"
   }
  ],
