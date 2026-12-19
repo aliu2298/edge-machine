@@ -53,7 +53,8 @@ check("each lane's own reason is on the page", "lost live (3-4, -36.2%)" in html
 live = html.split('id="retired"', 1)[0]
 check("neither lane is in the live list", "both sides" not in re.sub(r"<[^>]+>", " ", live.split('id="rules"', 1)[-1]), True)
 check("the live lanes are", all(n in html for n in ("Favourite band, below", "Favourite band 60")), True)
-check("their rows stay on file", all(sum(q["source"] == n for q in d["quotes"]) > 0 for n in BOTH), True)
+# Settled rows move from the ledger into the monthly archive (data/sandbox_archive/), so "on file" is the ledger plus the archive.
+check("their rows stay on file (ledger or monthly archive)", all(sum(q.get("source") == n for q in d["quotes"] + d.get("_archive", [])) > 0 for n in BOTH), True)
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)
