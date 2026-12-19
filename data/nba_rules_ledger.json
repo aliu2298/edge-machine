@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-19T23:14:37.415286+00:00",
+ "last_run": "2026-12-19T23:30:40.811690+00:00",
  "rules": {
   "R1": {
    "picks": [
@@ -7649,16 +7649,55 @@
      "ticker": "KXNBATEAMTOTAL-26DEC19ORLATL-ATL109",
      "title": "Atlanta over 108.5 points",
      "why": "ATL O-D- v ORL O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.45"
+    },
+    {
+     "game": "401910147",
+     "id": "R7:KXNBATEAMTOTAL-26DEC19CHIDAL-DAL115",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O+D-",
+      "home": "O+D-",
+      "home_h1": "O-D+"
+     },
+     "logged": "2026-12-19T23:30:40.811690+00:00",
+     "match": "CHI @ DAL",
+     "price": 0.43,
+     "rule": "R7",
+     "side": "no",
+     "start": "2026-12-20T01:00Z",
+     "status": "open",
+     "strike": 114.5,
+     "team": "DAL",
+     "ticker": "KXNBATEAMTOTAL-26DEC19CHIDAL-DAL115",
+     "title": "Dallas over 114.5 points",
+     "why": "DAL O+D- v CHI O+D- \u00b7 both D\u2212 \u00b7 115+ NO 0.43"
+    },
+    {
+     "game": "401910147",
+     "id": "R7:KXNBATEAMTOTAL-26DEC19CHIDAL-CHI110",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O+D-",
+      "home": "O+D-",
+      "home_h1": "O-D+"
+     },
+     "logged": "2026-12-19T23:30:40.811690+00:00",
+     "match": "CHI @ DAL",
+     "price": 0.45,
+     "rule": "R7",
+     "side": "no",
+     "start": "2026-12-20T01:00Z",
+     "status": "open",
+     "strike": 109.5,
+     "team": "CHI",
+     "ticker": "KXNBATEAMTOTAL-26DEC19CHIDAL-CHI110",
+     "title": "Chicago over 109.5 points",
+     "why": "CHI O+D- v DAL O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.45"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-12-15T04:00:34.766346+00:00",
-   "due": 0,
-   "new": 0
-  },
   {
    "at": "2026-12-15T22:09:18.843069+00:00",
    "due": 0,
@@ -7908,6 +7947,11 @@
    "at": "2026-12-19T23:14:37.415286+00:00",
    "due": 1,
    "new": 0
+  },
+  {
+   "at": "2026-12-19T23:30:40.811690+00:00",
+   "due": 2,
+   "new": 2
   }
  ],
  "version": "nba-rules-v1"
