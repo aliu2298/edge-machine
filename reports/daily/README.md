@@ -33,6 +33,20 @@ than 2 hours without a build in the last 24. The health check reports it as `- g
 builds · ...`: amber when its `status` is `amber`, with the gap in hours; a `checked` time over 6 hours old is
 amber too (the heartbeat itself stopped).
 
+## Momentum Friday table
+
+The Momentum Kalshi 5 lane trades at the Monday open (9:31 ET) from `data/momentum_k5_leads.json`, the table written after
+each Friday check. Every run of the health check runs `python3 momentum_k5.py --status` and copies its one printed line into the
+report as it is: `- green|red · Momentum Friday table · ...`.
+
+- **red** when the newest check's table is not on main by 18:00 ET on the check day (the weekday run writes it at about 16:15
+  ET). The detail names the check, the table main still holds and the open that needs it. While it is red the server retries
+  every hour until 9:00 ET on the trade date (`scripts/vps_momentum_retry.sh`), so a red Friday-evening or weekend line is
+  "needs" only if it is still red on the next run. The health check never writes the table itself: it has no market-data key.
+- **green** otherwise, including the hours between the close and 18:00 ET.
+
+The line is status only: a date, never an amount or a name from the table.
+
 ## Server watch
 
 `data/bot_health.json` carries a `security` block from a watch that runs on the server every 10 minutes. It compares the

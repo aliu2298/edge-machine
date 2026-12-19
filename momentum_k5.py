@@ -23,6 +23,7 @@ import os
 import random
 import sys
 import urllib.request
+from zoneinfo import ZoneInfo
 
 import momentum_rot as R
 
@@ -116,6 +117,65 @@ def write_feed(payload, path=FEED):
     return True
 
 
+# THE FRIDAY TABLE ON TIME (2026-12-19). Fri 2026-12-11's run published nothing, so the table for the Dec 14 open reached the site
+# only on Monday evening and the follower refused the Dec 4 table it still held as stale (over its 5-day limit). The weekday run
+# (market_daily.sh, 16:10 ET) writes it; if a check's table is not on main by RETRY_FROM, the hourly server status job retries
+# (scripts/vps_momentum_retry.sh) until the trade date's RETRY_UNTIL, and the daily health check reports it red after DUE_BY.
+# None of this changes the rules, the table's format or the record: a retry is the same run as the weekday one.
+ET = ZoneInfo("America/New_York")
+RETRY_FROM = dt.time(17, 0)        # ET on the check day: past the 16:10 run and its pushes
+DUE_BY = dt.time(18, 0)            # ET on the check day: the table should be on the site by now
+RETRY_UNTIL = dt.time(9, 0)        # ET on the trade date: the follower reads the table from 9:31
+
+
+def latest_check(now):
+    """The newest check day (a Friday, or the Thursday before a Friday holiday) whose 16:00 ET close has passed at `now`, or None
+    before START_CHECK. Calendar only: no bars are needed, so the health check and the retry can call it anywhere."""
+    local = now.astimezone(ET)
+    d = local.date()
+    if local.time() < dt.time(16, 0):
+        d -= dt.timedelta(days=1)
+    while d.isoformat() >= START_CHECK:
+        nxt = (d + dt.timedelta(days=1)).isoformat()
+        if d.weekday() == 4 and d.isoformat() not in R.FRIDAY_HOLIDAYS or d.weekday() == 3 and nxt in R.FRIDAY_HOLIDAYS:
+            return d.isoformat()
+        d -= dt.timedelta(days=1)
+    return None
+
+
+def table_status(now, path=None):
+    """Is the newest check's table published? -> dict(check, published, trade_date, missing, retry, level, line).
+    `retry` is True from RETRY_FROM on the check day until RETRY_UNTIL on the trade date while the table is missing.
+    `level` is red once DUE_BY has passed with the table missing, else green. `line` is the health report's detail."""
+    try:
+        feed = json.load(open(path or FEED))
+    except (OSError, ValueError):
+        feed = {}
+    check = latest_check(now)
+    published = feed.get("check") if isinstance(feed, dict) else None
+    out = dict(check=check, published=published, trade_date=None, missing=False, retry=False, level="green")
+    if check is None:
+        out["line"] = f"waiting for the first check, Friday {START_CHECK}"
+        return out
+    trade = next_trading_day(check)
+    out["trade_date"] = trade
+    missing = (published or "") < check
+    local = now.astimezone(ET).replace(tzinfo=None)
+    day = dt.date.fromisoformat(check)
+    start = dt.datetime.combine(day, RETRY_FROM)
+    due = dt.datetime.combine(day, DUE_BY)
+    stop = dt.datetime.combine(dt.date.fromisoformat(trade), RETRY_UNTIL)
+    out.update(missing=missing, retry=missing and start <= local < stop, level="red" if missing and local >= due else "green")
+    if not missing:
+        out["line"] = f"the {check} table is on the site, for the {trade} open"
+    elif local < due:
+        out["line"] = f"the {check} table is due by {DUE_BY.strftime('%H:%M')} ET that day"
+    else:
+        out["line"] = (f"the {check} table is NOT on the site (it holds {published or 'none'}); the {trade} open needs it"
+                       + ("; the hourly retry is on" if local < stop else ""))
+    return out
+
+
 def results(data, snapshots, start_check=START_CHECK):
     """The twin's record: the rule, its random shadow and SPY, with momentum_rot's own replay and stats."""
     last = data.dates[-1] if data.dates else None
@@ -199,5 +259,24 @@ def main(now=None):
     return 0
 
 
+def cli(argv=None, now=None):
+    """--status: print the table's health line, exit 0 (green) or 1 (red). --retry: run only when table_status says the newest
+    check's table is missing inside the retry window (exit 0 and print why otherwise). No argument: the weekday run."""
+    argv = sys.argv[1:] if argv is None else argv
+    now = now or dt.datetime.now(dt.timezone.utc)
+    if "--status" in argv:
+        st = table_status(now)
+        print(f"{st['level']} · Momentum Friday table · {st['line']}")
+        return 1 if st["level"] == "red" else 0
+    if "--retry" in argv:
+        st = table_status(now)
+        if not st["retry"]:
+            print(f"no retry: {st['line']}")
+            return 0
+        print(f"retrying: {st['line']}")
+        return main(now)
+    return main(now)
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(cli())
