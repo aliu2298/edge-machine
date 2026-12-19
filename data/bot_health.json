@@ -6,8 +6,8 @@
   "rule": "LOW under the threshold set on the server"
  },
  "engine": {
-  "beat_age_s": 235,
-  "cycle": 51,
+  "beat_age_s": 191,
+  "cycle": 57,
   "last_error": null,
   "mode": "LIVE",
   "service_active": true,
@@ -22,35 +22,35 @@
  "feeds": {
   "production": {
    "actionable": 0,
-   "age_min": 15,
+   "age_min": 14,
    "leads": 1,
    "problems": 0,
    "status": "HTTP 200"
   },
   "production_econ": {
    "actionable": 0,
-   "age_min": 20,
+   "age_min": 22,
    "leads": 9,
    "problems": 0,
    "status": "HTTP 304 (cached)"
   },
   "production_gas_week": {
    "actionable": 0,
-   "age_min": 10,
+   "age_min": 20,
    "leads": 0,
    "problems": 0,
-   "status": "HTTP 200"
+   "status": "HTTP 304 (cached)"
   },
   "production_nba_qlines": {
    "actionable": 0,
-   "age_min": 20,
+   "age_min": 36,
    "leads": 0,
    "problems": 0,
    "status": "HTTP 304 (cached)"
   },
   "production_nba_value": {
    "actionable": 0,
-   "age_min": 20,
+   "age_min": 36,
    "leads": 0,
    "problems": 0,
    "status": "HTTP 304 (cached)"
@@ -81,18 +81,18 @@
   "today": "flat",
   "yesterday": "up"
  },
- "published_at": "2026-12-19T01:23:02+00:00",
+ "published_at": "2026-12-19T02:23:02+00:00",
  "schema": 1,
  "security": {
-  "checked_age_min": 3,
+  "checked_age_min": 2,
   "reasons": [
    "new login source"
   ],
   "status": "red"
  },
  "server": {
-  "backup_age_h": 18.9,
-  "disk_pct": 42,
+  "backup_age_h": 19.9,
+  "disk_pct": 41,
   "jobs": {
    "bot-backup": {
     "last": "ok",
@@ -107,6 +107,6 @@
     "timer": "active"
    }
   },
-  "mem_free_mb": 527
+  "mem_free_mb": 526
  }
 }
