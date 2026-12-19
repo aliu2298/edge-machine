@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-19T04:02:26.611877+00:00",
+ "last_run": "2026-12-19T05:02:13.910578+00:00",
  "rules": {
   "T1": {
    "picks": [
@@ -7294,11 +7294,14 @@
      "logged": "2026-12-19T00:32:12.421323+00:00",
      "match": "Vancouver Whitecaps v New England Revolution",
      "opponent": "New England Revolution",
+     "payout": 1.0,
      "price": 0.66,
+     "profit": 47.99,
      "rule": "X-T7",
+     "settled": "2026-12-19T05:02:13.910578+00:00",
      "side": "no",
      "start": "2026-12-19T02:00Z",
-     "status": "open",
+     "status": "won",
      "sub": "Reg Time: Vancouver over 2.5 goals",
      "team": "Vancouver Whitecaps",
      "team_side": "home",
@@ -7321,11 +7324,14 @@
      "logged": "2026-12-19T00:32:12.421323+00:00",
      "match": "Vancouver Whitecaps v New England Revolution",
      "opponent": "Vancouver Whitecaps",
+     "payout": 1.0,
      "price": 0.95,
+     "profit": 4.9,
      "rule": "X-T7",
+     "settled": "2026-12-19T05:02:13.910578+00:00",
      "side": "no",
      "start": "2026-12-19T02:00Z",
-     "status": "open",
+     "status": "won",
      "sub": "Reg Time: New England over 2.5 goals",
      "team": "New England Revolution",
      "team_side": "away",
@@ -7337,14 +7343,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-13T10:01:51.496800+00:00",
-   "candidates": 1,
-   "due": 1,
-   "labelled": 1,
-   "matched": 1,
-   "new": 0
-  },
   {
    "at": "2026-12-13T10:31:56.253668+00:00",
    "candidates": 1,
@@ -7739,6 +7737,14 @@
   },
   {
    "at": "2026-12-19T04:02:26.611877+00:00",
+   "candidates": 0,
+   "due": 0,
+   "labelled": 0,
+   "matched": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-19T05:02:13.910578+00:00",
    "candidates": 0,
    "due": 0,
    "labelled": 0,
