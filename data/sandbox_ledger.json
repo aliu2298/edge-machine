@@ -4,7 +4,7 @@
    "kalshi_venue": 1,
    "polymarket_us": 15,
    "polymarket_us_listed": 15,
-   "polymarket_us_priced": 11
+   "polymarket_us_priced": 13
   },
   "commodities": {
    "cmd_market": {
@@ -20,7 +20,7 @@
    "kalshi_venue": 6,
    "polymarket_us": 12,
    "polymarket_us_listed": 12,
-   "polymarket_us_priced": 7
+   "polymarket_us_priced": 8
   },
   "crypto": {
    "kalshi_venue": 80
@@ -36,7 +36,7 @@
    "kalshi_venue": 30
   },
   "finance": {
-   "kalshi_venue": 18
+   "kalshi_venue": 30
   },
   "mma": {
    "kalshi_venue": 0,
@@ -51,17 +51,17 @@
    "polymarket_us_priced": 15
   },
   "nhl_pl": {
-   "kalshi_venue": 23
+   "kalshi_venue": 22
   },
   "nhl_rest": {
-   "kalshi_venue": 35
+   "kalshi_venue": 34
   },
   "soccer": {
    "ere_draw_home": {
     "offered": 8,
     "picked": 0
    },
-   "kalshi_venue": 129,
+   "kalshi_venue": 157,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -299,7 +299,7 @@
    "kalshi_venue": 0,
    "polymarket_us": 40,
    "polymarket_us_listed": 144,
-   "polymarket_us_priced": 44
+   "polymarket_us_priced": 46
   },
   "tennis_combo": {
    "combo": 0,
@@ -307,50 +307,50 @@
   },
   "tennis_pmcombo": {
    "combo": 4,
-   "legs": 4
+   "legs": 5
   }
  },
  "feed_status": {},
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-19T02:52:04+00:00",
-   "commodities": "2026-12-19T02:52:04+00:00",
-   "commodities_fav": "2026-12-19T02:52:04+00:00",
-   "cricket": "2026-12-19T02:52:04+00:00",
-   "crypto": "2026-12-19T02:52:04+00:00",
-   "crypto_fav": "2026-12-19T02:52:04+00:00",
-   "economics": "2026-12-19T02:52:04+00:00",
-   "finance": "2026-12-19T02:52:04+00:00",
-   "mma": "2026-12-19T02:52:04+00:00",
-   "nfl": "2026-12-19T02:52:04+00:00",
-   "nhl_pl": "2026-12-19T02:52:04+00:00",
-   "nhl_rest": "2026-12-19T02:52:04+00:00",
-   "soccer": "2026-12-19T02:52:04+00:00",
-   "soccer_btts": "2026-12-19T02:52:04+00:00",
-   "soccer_btts_cup": "2026-12-19T02:52:04+00:00",
+   "boxing": "2026-12-19T03:04:50+00:00",
+   "commodities": "2026-12-19T03:04:50+00:00",
+   "commodities_fav": "2026-12-19T03:04:50+00:00",
+   "cricket": "2026-12-19T03:04:50+00:00",
+   "crypto": "2026-12-19T03:04:50+00:00",
+   "crypto_fav": "2026-12-19T03:04:50+00:00",
+   "economics": "2026-12-19T03:04:50+00:00",
+   "finance": "2026-12-19T03:04:50+00:00",
+   "mma": "2026-12-19T03:04:50+00:00",
+   "nfl": "2026-12-19T03:04:50+00:00",
+   "nhl_pl": "2026-12-19T03:04:50+00:00",
+   "nhl_rest": "2026-12-19T03:04:50+00:00",
+   "soccer": "2026-12-19T03:04:50+00:00",
+   "soccer_btts": "2026-12-19T03:04:50+00:00",
+   "soccer_btts_cup": "2026-12-19T03:04:50+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-19T02:52:04+00:00",
-   "soccer_ftts": "2026-12-19T02:52:04+00:00",
-   "soccer_o15": "2026-12-19T02:52:04+00:00",
-   "soccer_o15_cup": "2026-12-19T02:52:04+00:00",
+   "soccer_corners": "2026-12-19T03:04:50+00:00",
+   "soccer_ftts": "2026-12-19T03:04:50+00:00",
+   "soccer_o15": "2026-12-19T03:04:50+00:00",
+   "soccer_o15_cup": "2026-12-19T03:04:50+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-19T02:52:04+00:00",
-   "soccer_o25_cup": "2026-12-19T02:52:04+00:00",
+   "soccer_o25": "2026-12-19T03:04:50+00:00",
+   "soccer_o25_cup": "2026-12-19T03:04:50+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-19T02:52:04+00:00",
-   "soccer_p05_cup": "2026-12-19T02:52:04+00:00",
+   "soccer_p05": "2026-12-19T03:04:50+00:00",
+   "soccer_p05_cup": "2026-12-19T03:04:50+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2026-12-19T02:52:04+00:00",
+   "soccer_team1": "2026-12-19T03:04:50+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-19T02:52:04+00:00",
+   "soccer_team2": "2026-12-19T03:04:50+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-19T02:52:04+00:00",
-   "soccer_u35_cup": "2026-12-19T02:52:04+00:00",
+   "soccer_u35": "2026-12-19T03:04:50+00:00",
+   "soccer_u35_cup": "2026-12-19T03:04:50+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-19T02:52:04+00:00",
+   "tennis": "2026-12-19T03:04:50+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1293,7 +1293,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-19T02:52:04+00:00",
+   "at": "2026-12-19T03:04:50+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1314,7 +1314,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5089,
+  "runs": 5090,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1326,7 +1326,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-19T02:52:40+00:00"
+  "updated": "2026-12-19T03:05:26+00:00"
  },
  "quotes": [
   {
@@ -168349,44 +168349,6 @@
    "venue_start": null
   },
   {
-   "ask": 0.75,
-   "ask_size": 38.0,
-   "bet": true,
-   "bid": 0.73,
-   "close_at": "2026-11-03T18:53:44+00:00",
-   "close_price": 0.96,
-   "date": "2026-11-03",
-   "edge": null,
-   "id": "commod_fav_band:KXWTI-26NOV0314-T94.99",
-   "label": "Will the WTI crude oil settlement price be above 94.99 USD/Bbl on Nov 3, 2026?",
-   "liquidity": null,
-   "logged": "2026-11-03T16:03:01+00:00",
-   "market_id": "KXWTI-26NOV0314-T94.99",
-   "pick": "a",
-   "pnl": 33.33,
-   "price": 0.75,
-   "price_a": 0.75,
-   "price_b": 0.27,
-   "price_draw": null,
-   "prob_a": null,
-   "result": "a",
-   "settled": "2026-11-04T03:02:47+00:00",
-   "side_a": "Above $94.99",
-   "side_b": "No",
-   "source": "commod_fav_band",
-   "sport": "commodities_fav",
-   "spread": null,
-   "stake": 100.0,
-   "start": "2026-11-03T19:30:00+00:00",
-   "start_source": null,
-   "status": "won",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://kalshi.com/markets/kxwti",
-   "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
    "ask": 0.78,
    "ask_size": 500.0,
    "bet": true,
@@ -168463,44 +168425,6 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://kalshi.com/markets/kxueclteamtotal",
-   "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
-   "ask": 0.92,
-   "ask_size": 500.0,
-   "bet": true,
-   "bid": 0.9,
-   "close_at": "2026-11-03T18:53:44+00:00",
-   "close_price": 0.97,
-   "date": "2026-11-03",
-   "edge": null,
-   "id": "commod_nc_no:KXWTI-26NOV0314-T96.99",
-   "label": "Will the WTI crude oil settlement price be above 96.99 USD/Bbl on Nov 3, 2026?",
-   "liquidity": null,
-   "logged": "2026-11-03T18:16:58+00:00",
-   "market_id": "KXWTI-26NOV0314-T96.99",
-   "pick": "b",
-   "pnl": 8.7,
-   "price": 0.92,
-   "price_a": 0.1,
-   "price_b": 0.92,
-   "price_draw": null,
-   "prob_a": null,
-   "result": "b",
-   "settled": "2026-11-04T03:02:49+00:00",
-   "side_a": "Above $96.99",
-   "side_b": "No",
-   "source": "commod_nc_no",
-   "sport": "commodities_fav",
-   "spread": null,
-   "stake": 100.0,
-   "start": "2026-11-03T19:30:00+00:00",
-   "start_source": null,
-   "status": "won",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://kalshi.com/markets/kxwti",
    "venue": "kalshi_binary",
    "venue_start": null
   },
@@ -184663,39 +184587,6 @@
    "untraded": false,
    "url": "https://kalshi.com/markets/kxxrpd",
    "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-11",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-boxing-tysofur-anthjos-2026-12-11",
-   "label": "Tyson Fury vs Anthony Joshua",
-   "liquidity": null,
-   "logged": "2026-12-07T23:02:31+00:00",
-   "market_id": "aec-boxing-tysofur-anthjos-2026-12-11",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.59,
-   "price_b": 0.42,
-   "price_draw": null,
-   "prob_a": 0.585,
-   "result": "b",
-   "settled": "2026-12-12T03:03:58+00:00",
-   "side_a": "Tyson Fury",
-   "side_b": "Anthony Joshua",
-   "source": "polymarket_us",
-   "sport": "boxing",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-11T23:00:00+00:00",
-   "start_source": "venue",
-   "status": "graded",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/boxing-tysofur-anthjos-2026-12-11",
-   "venue": "polymarket_us",
    "venue_start": null
   },
   {
@@ -413190,6 +413081,40 @@
    "url": "https://kalshi.com/markets/kxaaagascdnm",
    "venue": "kalshi_binary",
    "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-19",
+   "edge": -0.025,
+   "id": "polymarket_us:aec-utr-pavkkat-mardia-2026-12-19",
+   "label": "Pavkova, Katrin vs Marcinkevica, Diana",
+   "liquidity": null,
+   "logged": "2026-12-19T03:04:49+00:00",
+   "market_id": "aec-utr-pavkkat-mardia-2026-12-19",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.28,
+   "price_b": 0.77,
+   "price_draw": null,
+   "prob_a": 0.255,
+   "result": null,
+   "settled": null,
+   "side_a": "Pavkova, Katrin",
+   "side_b": "Marcinkevica, Diana",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.05,
+   "stake": 0.0,
+   "start": "2026-12-19T07:30:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "utr",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/utr-pavkkat-mardia-2026-12-19",
+   "venue": "polymarket_us",
+   "venue_start": null
   }
  ],
  "retired": {
@@ -413264,24 +413189,24 @@
    "won": 0
   },
   "commod_fav_band": {
-   "bets": 50,
+   "bets": 51,
    "brier_n": 0,
    "brier_sum": 0.0,
-   "pnl": 844.1500000000005,
-   "quotes": 63,
-   "settled": 50,
-   "staked": 5000.0,
-   "won": 44
+   "pnl": 877.4800000000006,
+   "quotes": 64,
+   "settled": 51,
+   "staked": 5100.0,
+   "won": 45
   },
   "commod_nc_no": {
-   "bets": 31,
+   "bets": 32,
    "brier_n": 0,
    "brier_sum": 0.0,
-   "pnl": 178.03999999999996,
-   "quotes": 31,
-   "settled": 31,
-   "staked": 3100.0,
-   "won": 31
+   "pnl": 186.73999999999995,
+   "quotes": 32,
+   "settled": 32,
+   "staked": 3200.0,
+   "won": 32
   },
   "commod_nc_yes": {
    "bets": 26,
@@ -413695,10 +413620,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 27429,
-   "brier_sum": 4982.216475359766,
+   "brier_n": 27430,
+   "brier_sum": 4982.558700359767,
    "pnl": 0.0,
-   "quotes": 28119,
+   "quotes": 28120,
    "settled": 0,
    "staked": 0.0,
    "won": 0
