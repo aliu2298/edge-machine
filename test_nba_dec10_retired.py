@@ -68,8 +68,8 @@ check("retired with the dated reason, names unchanged", [(rows[x]["v"], rows[x][
       ("retired", "2H over · filtered · cushion", True)])
 check("the two fades keep their every-game fade frozen at its Dec 10 retirement", [rows[x]["control"]["label"] for x in d11[:2]],
       ["every game fade · frozen at its 2026-12-10 retirement"] * 2)
-check("Fade · 1H over · filtered · cushion and 2H over · filtered · value keep running",
-      [rows[x]["v"] != "retired" for x in (Q.fade_lane(Q.lane_v2("1H", "over", "cushion")), Q.lane_v2("2H", "over", "value"))], [True, True])
+check("2H over · filtered · value keeps running (Fade · 1H over · filtered · cushion ran on until its own Dec 18 retirement)",
+      [rows[x]["v"] != "retired" for x in (Q.fade_lane(Q.lane_v2("1H", "over", "cushion")), Q.lane_v2("2H", "over", "value"))], [False, True])
 st4 = {"rules": {k: {"picks": []} for k in Q.ALL_LANES + Q.V2_LANES + Q.FADE_LANES + Q.CHEAP_LANES}}
 for night in ("2026-12-10", "2026-12-11"):
     Q._place(st4, dict(base, id=f"h{night}", rule=Q.lane("1H", "over"), section="1H", direction="over", night=night), night, [])
@@ -86,9 +86,9 @@ check("retired with the dated reason, name unchanged", (c1["v"], c1["label"], "R
 b1 = dict(base, id="b1q", rule=Q.lane("1Q", "under", True), section="1Q", price=0.50)
 check("no row from Dec 12; the 1H under 60c lane still takes one", (bool(Q.cheap_row(b1, "2026-12-11")), Q.cheap_row(b1, "2026-12-12"),
       bool(Q.cheap_row(dict(b1, section="1H", rule=Q.lane("1H", "under", True)), "2026-12-12"))), (True, None, True))
-check("its control stops on Dec 12; the 1H under 60c lane and 1Q under · control keep running",
+check("its control stops on Dec 12; the 1H under 60c lane (retired Dec 18) and 1Q under · control",
       (c1["control"]["n"] == B2.live_stats([p for p in B2.live(B2._picks(st, Q.lane("1Q", "under", True))) if "2026-12-05" <= p.get("night", "") < "2026-12-12"])["n"],
-       cr["qlines_1H_under_cheap"]["v"] != "retired", rows[Q.lane("1Q", "under", True)]["v"] != "retired"), (True, True, True))
+       cr["qlines_1H_under_cheap"]["v"] != "retired", rows[Q.lane("1Q", "under", True)]["v"] != "retired"), (True, False, True))
 
 print("\nwhat stays")
 ctl = [Q.lane(s, d, True) for s in Q.SECTIONS for d in Q.DIRS if Q.lane(s, d, True) in rows]

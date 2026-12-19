@@ -74,11 +74,14 @@ BLIND_BAND = 0.03
 READ_AT = 200
 # 2026-12-04 (Olu via the coordinator, "retire the spike board"): retired before its 200-pick read, by decision. No new spike entries (nor its
 # blind control's) from this night; open picks still settle. The hold and fade boards run on unchanged to their read.
-RETIRED = {"spotter_spike": "2026-12-04", "spotter_fade": "2026-12-04"}
+# 2026-12-18 (Olu: "yes retire those eight"): the threes gap-under-10 lane at 46 settled, below zero after fees, re-checked on Dec 18. No entry
+# (nor its blind control's) from that night; open picks still settle.
+RETIRED = {"spotter_spike": "2026-12-04", "spotter_fade": "2026-12-04", "spotter_hold_threes": "2026-12-18"}
 RETIRED_WHY = {"spotter_spike": "early, before its 200-pick read, by decision on the record so far: it lost after fees while its blind "
                                 "control was about flat",
                "spotter_fade": "early, before its 200-pick read, by decision: about break-even after fees; its rebound rule runs on as a new "
-                               "lane, NBA Spotter · fade · rebounds"}
+                               "lane, NBA Spotter · fade · rebounds",
+               "spotter_hold_threes": "decided at 46 settled, negative after fees; its record is kept, no new entries"}
 
 
 def running(board):
@@ -742,7 +745,7 @@ def versus_blind(state, board):
 
 def read_text(state, board):
     if board in RETIRED:
-        return f"retired {RETIRED[board]}, before its read"
+        return f"retired {RETIRED[board]}" + ("" if board in NEW_LANES else ", before its read")
     s = stats(state["rules"][board]["picks"])
     n = s["n"]
     if board in NEW_LANES:

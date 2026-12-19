@@ -341,10 +341,10 @@ def no85_rows(nofade):
     rec = NO85.record(a)
     stop = NO85.stop_text(a, b)
     return [dict(name=NO85_ID, sport="nba_wm", meta=dict(label=NO85.NAME, kind="Rule"), a=rec, prod=False, open=0, since=NO85.SINCE,
-                 v=B.verdict(rec) if rec.get("z_known") or not rec["n"] else "early", anchor=NO85.ANCHOR, entries=None, entries_won=None,
+                 v="retired", anchor=NO85.ANCHOR, entries=None, entries_won=None,
                  live=None, market="Win margin · NO", label=NO85.NAME, stage_text="Sandbox · paper",
-                 control=dict(n=b["games"], won=b["won_games"], ret=b["roi"]) if b["games"] else None,
-                 read=f'{NI.read_text(rec["n"])} · {NO85.span(nights)}' + (f" · {stop}" if stop else ""))]
+                 control=dict(n=b["games"], won=b["won_games"], ret=b["roi"], label="blind set, the same bid at any time") if b["games"] else None,
+                 read=f'{NI.read_text(rec["n"])} · {NO85.span(nights)}' + (f" · {stop}" if stop else ""), gone=NO85.RETIRED_WHY)]
 
 
 def no85_panel(nofade):

@@ -177,7 +177,7 @@ def summary_line(state):
         name = S.NAMES[board].replace("NBA Spotter, ", "").split(" (")[0]
         parts.append(f"{name} {_pct(a['ret'], True, 1)} v blind {_pct(b['ret'], True, 1)} ({a['n']} graded)")
     gone = [S.NAMES[b].replace("NBA Spotter, ", "").split(" (")[0] for b in S.BOARDS if not S.running(b)]
-    return " · ".join(parts) + (f" · {', '.join(gone)} retired" if gone else "")
+    return " · ".join(parts) + (f" · retired: {'; '.join(gone)}" if gone else "")    # '; ': a board name can hold a comma
 
 
 def section(state=None, now=None):
