@@ -850,6 +850,11 @@ def c2_block(state, parts=True):
             # from Nov 14 beside it as its comparison (not a separate row), stage Production.
             ln = live["n"]
             body = body.replace(f'<b>{esc(C2.LABELS[lv])}</b>', f'<b>{esc(LIVE_SWEEP_NAME)}</b>', 1)
+            # 2026-12-19 stop line, pre-registered: text only; the live lane is never stopped automatically.
+            stop = (f'<p class="sm"><b>Stop line (pre-registered 2026-12-19).</b> The lane is stopped if its live return after fees falls to zero or below, '
+                    f'read on the full live record since Nov 18 (currently {live["won"]}–{live["lost"]}, {pct(live["roi"]) if ln else "—"} on {ln}). '
+                    f'Stopping it is a decision made by hand, not automatic.</p>')
+            body = body.replace('.md.</p>', '.md.</p>' + stop, 1)
             body = body.replace(f' · Kalshi 15-minute windows · paper · {esc(C2.VERSION)}</p>',
                                 ' · Kalshi 15-minute windows · Production · live from Nov 18 · the paper record from Nov 14 is its comparison · '
                                 f'{esc(C2.VERSION)}</p>', 1)
