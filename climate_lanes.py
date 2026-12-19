@@ -65,6 +65,18 @@ LANES = {
                forecast=False, prereg="docs/prereg_climate_l1_2026-11-13.md"),
 }
 EARLY_STOP = -0.03
+# "Cold lean, daily highs" (c1v2) retired 2026-12-19 (decided at 420 settled: the return is effectively nothing, +0.6% against a control at -0.6%). Nothing new is logged from
+# that day and its record is frozen (the warm lean "l1" followed the same day, at 326 settled: +1.5% against a control at -1.6%): only rows for days before the retirement count, so a row that settles later changes nothing (FROZEN_AT).
+RETIRED = {"c1v2": "2026-12-19", "l1": "2026-12-19"}
+FROZEN_AT = {"c1v2": "2026-12-19T08:30:00+00:00", "l1": "2026-12-19T08:30:00+00:00"}      # the record as the page read at the decision: only rows settled before this count, so a later settlement changes nothing
+RETIRED_WHY = {"c1v2": "Retired 2026-12-19, decided at 420 settled: the return is effectively nothing",
+               "l1": "Retired 2026-12-19, decided at 326 settled: the return is effectively nothing"}
+
+
+def retired(lane, now=None):
+    """True from the retirement day (Eastern): no new row is logged for the lane."""
+    day = RETIRED.get(lane)
+    return bool(day) and (now or dt.datetime.now(UTC)).astimezone(ET).date().isoformat() >= day
 
 
 # ------------------------------------------------------------------ time
@@ -384,6 +396,8 @@ def run(state, now=None, fetch=D.get, text_fetch=get_text, force=False):
         if state["since"] is None:
             state["since"] = night
         for lane, cfg in LANES.items():
+            if retired(lane, now):
+                continue
             for series in cfg["series"]:
                 try:
                     info["rows"] += enter_city(state, lane, series, now, fetch, shifts, cache, text_fetch)
@@ -488,7 +502,7 @@ def stats(rows):
 
 
 def lane_record(state, lane):
-    rows = [r for r in state["rows"] if r["lane"] == lane]
+    rows = [r for r in state["rows"] if r["lane"] == lane and (lane not in FROZEN_AT or (r["status"] == "settled" and (r.get("settled_logged") or "") < FROZEN_AT[lane]))]    # frozen at the decision
     by = lambda role: [r for r in rows if r["role"] == role]      # noqa: E731
     cfg = LANES[lane]
     main, ctl, skipped = stats(by("main")), stats(by("control")), stats(by("skipped"))
