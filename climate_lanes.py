@@ -66,10 +66,11 @@ LANES = {
 }
 EARLY_STOP = -0.03
 # "Cold lean, daily highs" (c1v2) retired 2026-12-19 (decided at 420 settled: the return is effectively nothing, +0.6% against a control at -0.6%). Nothing new is logged from
-# that day and its record is frozen: only rows for days before the retirement count, so a row that settles later changes nothing (FROZEN_AT).
-RETIRED = {"c1v2": "2026-12-19"}
-FROZEN_AT = {"c1v2": "2026-12-19T08:30:00+00:00"}      # the record as the page read at the decision: only rows settled before this count, so a later settlement changes nothing
-RETIRED_WHY = {"c1v2": "Retired 2026-12-19, decided at 420 settled: the return is effectively nothing"}
+# that day and its record is frozen (the warm lean "l1" followed the same day, at 326 settled: +1.5% against a control at -1.6%): only rows for days before the retirement count, so a row that settles later changes nothing (FROZEN_AT).
+RETIRED = {"c1v2": "2026-12-19", "l1": "2026-12-19"}
+FROZEN_AT = {"c1v2": "2026-12-19T08:30:00+00:00", "l1": "2026-12-19T08:30:00+00:00"}      # the record as the page read at the decision: only rows settled before this count, so a later settlement changes nothing
+RETIRED_WHY = {"c1v2": "Retired 2026-12-19, decided at 420 settled: the return is effectively nothing",
+               "l1": "Retired 2026-12-19, decided at 326 settled: the return is effectively nothing"}
 
 
 def retired(lane, now=None):

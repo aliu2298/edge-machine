@@ -8,7 +8,7 @@ import html as _h
 
 import climate_lanes as L
 
-ANCHOR = "temps"
+ANCHOR = "retired"          # both lanes are retired: their final records sit in the Daily Markets Retired block
 
 
 def esc(x):
@@ -156,7 +156,7 @@ def section(state=None):
     state = L.load() if state is None else state
     recs = {lane: L.lane_record(state, lane) for lane in L.LANES}
     since = state.get("since")
-    intro = ('<p class="scope sw15-intro">Paper · Kalshi weather lanes, one read each night at 10:00 pm Eastern · cold lean retired Dec 19 · '
+    intro = ('<p class="scope sw15-intro">Paper · Kalshi weather lanes, one read each night at 10:00 pm Eastern · both lean lanes retired Dec 19 · '
              + (f'fresh from {esc(since)}' if since else 'fresh from the first entry') + ' · a city-day is one outcome</p>')
     rows = "".join(_row(lane, recs[lane], state) for lane in ("c1v2", "l1"))
     night = state.get("last_run")

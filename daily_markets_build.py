@@ -356,6 +356,10 @@ def weather_html():
     shell = (f'<details class="fold sec dm-sec"><summary><h2 class="dm-title">Weather</h2>'
              f'<span class="mut sm">· paper · {esc(sum_line(stats))}</span></summary>\n{rest.strip()}\n</details>')
     weather_html.stats = stats
+    try:
+        weather_html.empty = all(W.L.retired(l) for l in W.L.LANES)    # no running lane: the section leaves the page, its rows stay in Retired
+    except Exception:                                           # noqa: BLE001
+        weather_html.empty = False
     return f'<section id="temps" class="dm-group" data-sp-group="temps">\n{shell}\n</section>'
 
 
@@ -382,7 +386,8 @@ def body_html(parts):
     links = " · ".join(f'<a href="#{g}">{esc(label)}</a>' for g, label, _f in GROUPS)
     sw = swing15_html()
     wx = weather_html()
-    entries = [("temps", "Weather", getattr(weather_html, "stats", dict(won=None, lost=0, wl="", roi=None))),
+    wx_gone = getattr(weather_html, "empty", False)
+    entries = ([] if wx_gone else [("temps", "Weather", getattr(weather_html, "stats", dict(won=None, lost=0, wl="", roi=None)))]) + [
                ("swing15", "15-Minute", getattr(swing15_html, "stats", dict(won=None, lost=0, wl="", roi=None)))]
     shells = []
     for g, label, _f in GROUPS:
@@ -409,6 +414,8 @@ def body_html(parts):
             (retired if SB.classify(r) == "retired" else running).append((r, label))
         return SB.drop_lists(SB.drop_empty(html, group) if group else html)
     wx = lift(wx, "Weather")
+    if wx_gone:
+        wx = ""                                                 # nothing left in it but the heading and the method fold
     sw = _drop_v1(lift(sw, "15-Minute"))
     shells = [lift(h, label, g) for g, label, h in shells]
     out = [f'<h1>{TITLE}</h1>\n<p class="lede">Kalshi daily-close ladders and the 15-minute and weather lanes: {links}. '
@@ -440,7 +447,7 @@ def build(now=None, builders=None):
     html = C.document(
         f"{C.SITE_NAME} · {TITLE}",
         "Kalshi daily-close ladder lanes in one tab: crypto, commodities, econ and finance, each rule's record per market-day.",
-        KEY, (("temps", "Weather"), ("swing15", "15-Minute")) + tuple((g, label) for g, label, _f in GROUPS), C.stamp(now), body_html(parts),
+        KEY, ((() if getattr(weather_html, "empty", False) else (("temps", "Weather"),)) + (("swing15", "15-Minute"),)) + tuple((g, label) for g, label, _f in GROUPS), C.stamp(now), body_html(parts),
         script_src="./site.js", scripts=("./tables.js",), sports=True)
     return B.label_cells(html)
 
