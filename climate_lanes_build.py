@@ -87,7 +87,7 @@ def record_table(rec, lane):
 
 
 def entries_table(state, lane, limit=60):
-    rows = [r for r in state["rows"] if r["lane"] == lane]
+    rows = [r for r in state["rows"] if r["lane"] == lane and (lane not in L.FROZEN_AT or (r["status"] == "settled" and (r.get("settled_logged") or "") < L.FROZEN_AT[lane]))]
     rows.sort(key=lambda r: (r["day"], r["series"], r["role"]), reverse=True)
     if not rows:
         return '<p class="sm mut">No entry yet. The first read is at 10:00 pm Eastern.</p>'
@@ -106,9 +106,14 @@ def entries_table(state, lane, limit=60):
             f'{" · newest " + str(limit) if n > limit else ""}</span></summary>{tbl}</details>')
 
 
+def _wl(s):
+    return f'{s["won"]}–{s["n"] - s["won"]}' if s["n"] else "—"
+
+
 def _row(lane, rec, state):
     s, c = rec["main"], rec["control"]
-    status = ('<span class="sig w">Read due</span>' if s["n"] >= rec["read_at"] else
+    gone = L.retired(lane)
+    status = ('<span class="sig x" data-verdict="retired">Retired</span>' if gone else '<span class="sig w">Read due</span>' if s["n"] >= rec["read_at"] else
               '<span class="sig w">Review</span>' if rec["read"].startswith("early") else
               f'<span class="sig n">Too early ({s["n"]}/{rec["read_at"]})</span>')
     record = f'{s["won"]}–{s["n"] - s["won"]}' if s["n"] else "—"
@@ -122,13 +127,23 @@ def _row(lane, rec, state):
     return (f'<details class="sp-rule{"" if s["n"] >= 10 else " is-early"}" id="wx-{lane}" data-source="climate_{lane}" data-sport="temps" '
             f'data-scope="cities" data-stage="sandbox"><summary class="sp-line"><span class="sp-cell sp-c-name"><span class="sp-chev" aria-hidden="true">›</span>'
             f'<b class="sp-name" title="{esc(rec["label"])}">{esc(rec["label"])}</b><span class="sr-only"> · Rule details</span></span>'
-            f'<span class="sp-cell sp-c-market" data-l="vs control"><span class="mut">{pct(c["roi"])}</span></span>'
+            f'<span class="sp-cell sp-c-market" data-l="vs control"><span class="mut" title="Control W–L (where shown), control return after fees">'
+            f'{(_wl(c) + " · ") if gone else ""}{pct(c["roi"])}</span></span>'
             f'<span class="sp-cell num" data-l="Record">{record}</span>'
             f'<span class="sp-cell num" data-l="Return after fees"><span class="{_tone(s, 10)}">{pct(s["roi"])}</span></span>'
             f'<span class="sp-cell num" data-l="Won v priced">{esc(wvp)}</span>'
             f'<span class="sp-cell num" data-l="Evidence">{min(s["n"], rec["read_at"])}/{rec["read_at"]}</span>'
             f'<span class="sp-cell sp-c-verdict" data-l="Status">{status}</span></summary>'
-            f'<div class="sp-details-body">{body}</div></details>')
+            f'<div class="sp-details-body">{body}</div></details>' + _why(lane, rec))
+
+
+def _why(lane, rec):
+    """A retired lane's dated reason with its final record and control, right after its row (the Daily Markets Retired block lifts it with the row)."""
+    if not L.retired(lane):
+        return ""
+    s, c = rec["main"], rec["control"]
+    return (f'<p class="sm mut sp-retired-why" data-source="climate_{lane}" data-sport="temps">{esc(L.RETIRED_WHY[lane])}: lane {_wl(s)}, {pct(s["roi"])} after fees '
+            f'on {s["n"]} settled bets, control {_wl(c)}, {pct(c["roi"])}. The record is frozen; nothing new is logged.</p>')
 
 
 HEAD_LINE = ('<div class="sp-line sp-head-line" aria-hidden="true"><span class="sp-cell sp-c-name">Rule</span>'
@@ -141,7 +156,7 @@ def section(state=None):
     state = L.load() if state is None else state
     recs = {lane: L.lane_record(state, lane) for lane in L.LANES}
     since = state.get("since")
-    intro = ('<p class="scope sw15-intro">Paper · two Kalshi weather lanes, one read each night at 10:00 pm Eastern · '
+    intro = ('<p class="scope sw15-intro">Paper · Kalshi weather lanes, one read each night at 10:00 pm Eastern · cold lean retired Dec 19 · '
              + (f'fresh from {esc(since)}' if since else 'fresh from the first entry') + ' · a city-day is one outcome</p>')
     rows = "".join(_row(lane, recs[lane], state) for lane in ("c1v2", "l1"))
     night = state.get("last_run")
@@ -161,6 +176,8 @@ def stats_for_tile(state=None):
     won = lost = 0
     num = 0.0
     for lane in L.LANES:
+        if L.retired(lane):
+            continue                                            # a retired lane is not a running lane: the tile counts what runs
         s = L.lane_record(state, lane)["main"]
         won += s["won"]
         lost += s["n"] - s["won"]
@@ -171,16 +188,23 @@ def stats_for_tile(state=None):
 
 
 def index_html(state=None):
-    """The Sandbox index rows, linking to the section on the Daily Markets tab."""
+    """The Sandbox index rows, linking to the section on the Daily Markets tab: the running lane first, the retired lane in a closed Retired block with its final record,
+    the control inside the row and the dated reason (2026-12-19)."""
     try:
         state = L.load() if state is None else state
         recs = [L.lane_record(state, lane) for lane in ("c1v2", "l1")]
     except Exception:                                           # noqa: BLE001
         return ""
-    rows = "".join(
-        f'<tr data-lane="temp_{esc(r["lane"])}"><td><b>{esc(r["label"])}</b></td><td><a href="./daily_markets.html#{ANCHOR}">Daily Markets</a></td>'
-        f'<td class="num">{r["main"]["n"]}</td><td class="num">{pct(r["main"]["roi"])}</td><td class="num">{pct(r["control"]["roi"])}</td>'
-        f'<td>{esc(r["read"])}</td></tr>' for r in recs)
-    return ('<section id="temps-index"><h2>Daily highs and lows</h2><p class="shell-kicker">Kalshi daily temperature ladders · two pre-registered lean lanes · '
-            'paper · not in Production</p><div class="tbl"><table><tr><th>Lane</th><th>Page</th><th class="num">Settled</th>'
-            '<th class="num">Return after fees</th><th class="num">Control</th><th>Read</th></tr>' + rows + '</table></div></section>')
+    link = f'<a href="./daily_markets.html#{ANCHOR}">Daily Markets</a>'
+    head = '<tr><th>Lane</th><th>Page</th><th class="num">Settled</th><th class="num">Return after fees</th><th class="num">Control</th><th>Read</th></tr>'
+
+    def line(r, read):
+        return (f'<tr data-lane="temp_{esc(r["lane"])}"><td><b>{esc(r["label"])}</b></td><td>{link}</td>'
+                f'<td class="num">{r["main"]["n"]}</td><td class="num">{pct(r["main"]["roi"])}</td><td class="num">{_wl(r["control"])} · {pct(r["control"]["roi"])}</td><td>{esc(read)}</td></tr>')
+    run = "".join(line(r, r["read"]) for r in recs if not L.retired(r["lane"]))
+    gone = "".join(line(r, L.RETIRED_WHY[r["lane"]]) for r in recs if L.retired(r["lane"]))
+    out = ('<section id="temps-index"><h2>Daily highs and lows</h2><p class="shell-kicker">Kalshi daily temperature ladders · pre-registered lean lanes · '
+           'paper · not in Production</p>' + (f'<div class="tbl"><table>{head}{run}</table></div>' if run else ""))
+    if gone:
+        out += f'<details class="fold"><summary>Retired · {sum(1 for r in recs if L.retired(r["lane"]))}</summary><div class="tbl"><table>{head}{gone}</table></div></details>'
+    return out + '</section>'

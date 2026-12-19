@@ -340,6 +340,25 @@ flow = open(".github/workflows/climate-lanes.yml").read()
 check("the VPS script allows the stamp path and the workflow runs on it", ("|data/climate_window/request.txt|" in vps, 'data/climate_window/**' in flow, "workflow_dispatch" in flow), (True, True, True))
 
 print()
+print("\nCold lean, daily highs retired 2026-12-19 (decided at 420 settled)")
+import datetime as _dt
+check("it is retired from Dec 19 (Eastern); Warm lean is not", (L.retired("c1v2", _dt.datetime(2026, 12, 19, 8, 0, tzinfo=UTC)), L.retired("l1", _dt.datetime(2026, 12, 19, 8, 0, tzinfo=UTC))), (True, False))
+check("the night before it still logs", L.retired("c1v2", _dt.datetime(2026, 12, 18, 12, 0, tzinfo=UTC)), False)
+_x = dict(series="KXHIGHNY", city="NYC", bracket="b", ticker="T", event="E", depth_bid=10)
+rows_ = [dict(_x, lane="c1v2", role="main", status="settled", won=True, roi=0.05, price=0.95, day="2026-12-17", settled_logged="2026-12-18T10:00:00+00:00"),
+         dict(_x, lane="c1v2", role="main", status="settled", won=False, roi=-1.0, price=0.95, day="2026-12-18", settled_logged="2026-12-20T10:00:00+00:00"),
+         dict(_x, lane="c1v2", role="main", status="open", won=None, roi=None, price=0.95, day="2026-12-19"),
+         dict(_x, lane="l1", role="main", status="settled", won=False, roi=-1.0, price=0.95, day="2026-12-18", settled_logged="2026-12-20T10:00:00+00:00")]
+fr = L.lane_record(dict(L.empty(), rows=rows_), "c1v2")["main"]
+check("the retired lane's record is frozen: a row that settles after the decision, and an open row, change nothing", (fr["n"], fr["won"], fr["open"]), (1, 1, 0))
+check("Warm lean is untouched by the freeze", L.lane_record(dict(L.empty(), rows=rows_), "l1")["main"]["n"], 1)
+html_r = B.section(dict(L.empty(), rows=rows_))
+check("the page marks it Retired with the dated reason, the final record and the control, and Warm lean is not", (html_r.count('data-verdict="retired"'), "Retired 2026-12-19, decided at 420 settled" in html_r, "sp-retired-why" in html_r), (1, True, True))
+check("the weather tile counts only the running lane", B.stats_for_tile(dict(L.empty(), rows=rows_))["wl"], "0–1")
+old = L.empty()
+L.run(old, dt.datetime(2026, 12, 20, 3, 5, tzinfo=UTC), lambda p: {"markets": []}, lambda u: "", force=True)
+check("a read after the retirement logs nothing for Cold lean (a ladder skip is logged for Warm lean only)", [k for k in old["skips"] if k.startswith("c1v2|")], [])
+
 if FAILS:
     print(f"{len(FAILS)} FAILED")
     sys.exit(1)
