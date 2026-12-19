@@ -39,6 +39,8 @@ def state(picks, last="2026-12-13T23:15:00+00:00", error=None):
 new = row("Mitchell Robinson", "2026-12-14T00:15:00+00:00", 6, 0.47)
 old = row("Payton Pritchard", "2026-12-12T23:00:00+00:00", 5, 0.5, entered="2026-12-12T22:00:00+00:00", status="won", ret=0.5, payout=1.0)
 st = state([old, new])
+SHIPPED_ENDED = N.ENDED_ON
+N.ENDED_ON = ""                    # the running behaviour is checked first; the pulled one (Olu, 2026-12-18) is checked below
 check("own pair, apart from the others", (N.PAIR, N.PAIR != N2U.PAIR), ("spotter_fade_reb|nba_reb", True))
 check("name is the paper lane's own plus the go-live day, as the Production page dates its lanes", (N.NAME, S.OWN_LEDGER_LABELS[N.LANE]), ("NBA Spotter · fade · rebounds · from Dec 13",) * 2)
 check("listed, tile names it", (list(N.pairs()), N.names(NOW)), ([N.PAIR], [N.NAME]))
@@ -55,10 +57,20 @@ check("id carries the frozen label", lead["id"].endswith("Mitchell Robinson unde
 check("timing 8 and 12", (PR.late_min(N.PAIR), PR.first_publish_min(N.PAIR)), (8, 12))
 check("a YES-side row is not a quote", N.quotes(state([dict(new, side="yes")])), [])
 check("a stale read publishes no pending lead", [l for l in N.feed(state([new], last="2026-12-13T12:00:00+00:00"), now=NOW)["leads"].values() if l["status"] == "pending"], [])
+N.ENDED_ON = "2026-12-18"
+check("pulled (Olu, 2026-12-18): no pair, no quote, no lead, no tile name, nothing for the page inputs to add",
+      (N.pairs(NOW), N.quotes(st), N.names(NOW), list(N.feed(st, now=NOW)["leads"]), N.page_inputs({}, {}, {}, st, now=NOW)), ({}, [], [], [], ({}, {}, {})))
+check("the shipped lane is pulled on 2026-12-18", SHIPPED_ENDED, "2026-12-18")
+N.ENDED_ON = SHIPPED_ENDED
 gate = json.load(open(os.path.join(ROOT, "data", "promotion_gate.json")))
 rec = gate["lanes"][N.PAIR]
 check("gate: positive, evidence waived by Olu", (rec["honest_positive"], rec["evidence"], rec["waiver"]["by"], rec["waiver"]["on"]), (True, False, "Olu", "2026-12-12"))
-check("gate knows the feed", (N.PAIR in PG.production_lanes(), PG.unknown_feeds(), PG.verify(gate, PG.production_lanes(), feeds=[])), (True, [], []))
+check("gate record kept as history, marked withdrawn by Olu on 2026-12-18; no longer a Production lane",
+      (rec["withdrawn"]["by"], rec["withdrawn"]["on"], rec["honest"]["n"], N.PAIR in PG.production_lanes(), PG.unknown_feeds(), PG.verify(gate, PG.production_lanes(), feeds=[])),
+      ("Olu", "2026-12-18", 5, False, [], []))
+import production_live as PL, production_overview as PO
+check("Production page lists the pull with its date and reason, no live record", (PL.PULLED_UNPLACED[0][0], PL.PULLED_UNPLACED[0][1], "14–12, −7.3%" in PL.PULLED_UNPLACED[0][2], "Pulled before a first live bet" in PO.unplaced_html()), (N.NAME, "2026-12-18", True, True))
+check("pull note passes the copy guard", sandbox_audit.COPY_RE.search(PL.PULLED_UNPLACED[0][2]) or re.search(r"\$\d", PL.PULLED_UNPLACED[0][2]), None)
 text = N.NAME + " " + N.NOTE + " " + N.DISCLOSURE
 check("copy: no dollar figure, passes the audit guard", (re.search(r"\$\d", text), sandbox_audit.COPY_RE.search(text)), (None, None))
 for must in ("5 paper bets on 2 nights", "one outcome cluster", "2 of the 5 prices", "Dec 7 to Dec 12", "10 settled", "30"):

@@ -28,7 +28,9 @@ NAME = "NBA Spotter · fade · rebounds · from Dec 13"
 ID_LABEL = "NBA Spotter · fade · rebounds · Dec 13 rules"
 REGISTERED = "2026-12-12"
 GO_LIVE = "2026-12-13T12:00:00+00:00"        # the go-live minute: before the first slate of Dec 13; rows entered before it are history, not Production record
-ENDED_ON = ""                                # set when the lane is pulled back to the Sandbox; empty = listed
+# Olu, 2026-12-18: taken off Production before a first live bet (paper turned negative: 14-12, -7.3% at 26 settled, after +36.0% at 5). Empty = listed. Once set the
+# feed names no pair and no lead, the Production page lists a dated note (production_live.PULLED_UNPLACED) and no record, and the paper lane keeps running on the NBA page.
+ENDED_ON = "2026-12-18"
 HEALTHY_HOURS = 3
 PAIRS = {LANE: NAME}
 NOTE = "The frozen model's fade on rebound rungs: NO where the model is 5+ points below the YES ask, NO ask 90c or less"

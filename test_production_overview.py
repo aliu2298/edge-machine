@@ -81,6 +81,8 @@ print("\nthe html")
 h = PO.tiles_html(m) + PO.section_html(m)
 text = re.sub(r"<[^>]+>", " ", h)
 check("three tiles", h.count('<div class="tile">'), 3)
+check("the pulled-before-a-first-bet fold (2026-12-18) sits after the groups, apart from the counts, with the dated reason",
+      (h.count('id="pulled-unplaced"'), "Pulled Dec 18" in text, "no live record" in text, h.rfind('id="pulled-unplaced"') > h.rfind("Retired lanes")), (1, True, True, True))
 check("every group folds and so does every lane", (h.count('<details class="fold lanes"'), h.count('<details class="lane">') >= 8), (5, True))
 check("waiting and retired groups are closed by default", ("Retired lanes" in h and '<details class="fold lanes"><summary><h3>Retired lanes' in h,
       '<details class="fold lanes"><summary><h3>Waiting for the first live bet' in h), (True, True))

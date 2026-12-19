@@ -549,6 +549,19 @@ def approved_html(rows):
             f'{"".join(row(r) for r in rows)}</details>')
 
 
+def unplaced_html():
+    """'Pulled before a first live bet': one dated line per lane taken off Production with no live bet on record (production_live.PULLED_UNPLACED).
+    Not counted as running, waiting or retired: it has no live record."""
+    if not PL.PULLED_UNPLACED:
+        return ""
+    rows = "".join(f'<details class="lane approved-lane"><summary><span class="ln">{esc(name)}</span><span class="lw mut">0–0</span><span class="lr mut">—</span>'
+                   f'<span class="lp mut">—</span></summary><div class="lane-body"><p class="sm">Pulled {esc(_day(on))}.</p><p class="sm mut">{esc(why)}</p></div></details>'
+                   for name, on, why in PL.PULLED_UNPLACED)
+    n = len(PL.PULLED_UNPLACED)
+    return (f'<details class="fold lanes unplaced" id="pulled-unplaced"><summary><h3>Pulled before a first live bet</h3>'
+            f'<span class="mut sm">· {n} lane{"s" if n != 1 else ""}, no live record (not counted above)</span></summary>{rows}</details>')
+
+
 def section_html(model, now=None, approved=None):
     """The lane section: 'Approved, going live' first, then sport groups of running lanes, 'Waiting for the first live bet', and 'Retired lanes'. Every group folds."""
     by = {g: [] for g in GROUPS}
@@ -565,4 +578,5 @@ def section_html(model, now=None, approved=None):
     r = model["retired"]
     if r:
         parts.append(_group("Retired lanes", r, retired=True, opened=False, now=now))
+    parts.append(unplaced_html())
     return "".join(parts)

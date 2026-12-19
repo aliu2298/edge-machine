@@ -439,6 +439,11 @@ HISTORY_NOTES = {"crypto_fav_band_below|crypto_fav": "Pulled from Production on 
                  "This is its final live record.",
                  "qlines_2H_over_blind|nba_2h": "Pulled from Production on Dec 6 and back in the Sandbox, where the every-game control keeps running on paper. "
                  "This is its final live record."}
+# Lanes pulled from Production before their first live bet: no live record to keep, so no Retired line; the Production page lists them here with the dated reason.
+# (name, day pulled, plain reason). Percentages only.
+PULLED_UNPLACED = (("NBA Spotter · fade · rebounds · from Dec 13", "2026-12-18",
+                    "Pulled from Production on Dec 18 and back in the Sandbox, before it placed a live bet. Its paper record turned negative: 14–12, −7.3% after fees at 26 settled, "
+                    "down from +36.0% when it was approved at 5. It has no live record. The paper lane keeps running on the NBA page."),)
 ENDED_LANES = {"o35_cheap_no": "Nov 6", "top5_dip": "Nov 16", "nba_wm_yes": "Nov 28", "nba_wm_nofade": "Nov 28"}      # own-state lanes back in the Sandbox: their live fills stay as history
 
 
