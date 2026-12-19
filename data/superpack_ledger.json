@@ -4177,6 +4177,10 @@
    "at": "2026-12-19T15:41:54.448287+00:00",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC19ROMJUV\", \"yes\"]]": {
+   "at": "2026-12-19T18:21:47.403853+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC19SASPAR\", \"yes\"]]": {
    "at": "2026-12-19T12:52:35.809632+00:00",
    "pool": "entered"
@@ -13364,7 +13368,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-19T18:14:06.120845+00:00",
+ "last_run": "2026-12-19T18:21:47.403853+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -39580,6 +39584,31 @@
    "scope": null,
    "settled": null,
    "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXSERIEATOTAL-26DEC19ROMJUV-3",
+   "entered_at": "2026-12-19T18:21:47.403853+00:00",
+   "entities": [
+    "AS Roma",
+    "Juventus"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC19ROMJUV\", \"yes\"]]",
+   "lane": "X-SerieA-2.5-yes",
+   "logged": "2026-12-19T18:16:46.829701+00:00",
+   "matched": [
+    "AS Roma",
+    "Juventus"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC19ROMJUV\", \"yes\"]]",
+   "price": 0.58,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
