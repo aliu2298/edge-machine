@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-19T15:32:14.976814+00:00",
+ "last_run": "2026-12-19T16:01:49.438134+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -1869,6 +1869,29 @@
      "ticker": "KXEPLTOTAL-26DEC19BRENEW-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Brentford O+D- v Newcastle United O-D- \u00b7 Under 2.5 NO 0.40"
+    },
+    {
+     "ask": 0.65,
+     "bid": 0.64,
+     "event": "KXEPLTOTAL-26DEC19LFCTOT",
+     "group": "A",
+     "id": "A6:KXEPLTOTAL-26DEC19LFCTOT",
+     "labels": {
+      "away": "O-D-",
+      "home": "O+D-"
+     },
+     "league": "Premier League",
+     "line": 2.5,
+     "logged": "2026-12-19T16:01:49.438134+00:00",
+     "match": "Liverpool v Tottenham Hotspur",
+     "price": 0.36,
+     "rule": "A6",
+     "side": "no",
+     "start": "2026-12-19T17:30Z",
+     "status": "open",
+     "ticker": "KXEPLTOTAL-26DEC19LFCTOT-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Liverpool O+D- v Tottenham Hotspur O-D- \u00b7 Under 2.5 NO 0.36"
     }
    ]
   },
@@ -4128,6 +4151,29 @@
      "ticker": "KXEPLTOTAL-26DEC19MCIHUL-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Manchester City v Hull City \u00b7 Under 2.5 NO 0.32"
+    },
+    {
+     "ask": 0.65,
+     "bid": 0.64,
+     "event": "KXEPLTOTAL-26DEC19LFCTOT",
+     "group": "B",
+     "id": "B5X:KXEPLTOTAL-26DEC19LFCTOT",
+     "labels": {
+      "away": "O-D-",
+      "home": "O+D-"
+     },
+     "league": "Premier League",
+     "line": 2.5,
+     "logged": "2026-12-19T16:01:49.438134+00:00",
+     "match": "Liverpool v Tottenham Hotspur",
+     "price": 0.36,
+     "rule": "B5X",
+     "side": "no",
+     "start": "2026-12-19T17:30Z",
+     "status": "open",
+     "ticker": "KXEPLTOTAL-26DEC19LFCTOT-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Liverpool v Tottenham Hotspur \u00b7 Under 2.5 NO 0.36"
     }
    ]
   },
@@ -8120,6 +8166,29 @@
      "ticker": "KXBUNDESLIGATOTAL-26DEC19SVEHSV-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "SV Elversberg v Hamburg SV \u00b7 Over 3.5 YES 0.41"
+    },
+    {
+     "ask": 0.57,
+     "bid": 0.56,
+     "event": "KXBUNDESLIGATOTAL-26DEC19RBLBVB",
+     "group": "B",
+     "id": "X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC19RBLBVB",
+     "labels": {
+      "away": "O+D-",
+      "home": "O+D+"
+     },
+     "league": "Bundesliga",
+     "line": 3.5,
+     "logged": "2026-12-19T16:01:49.438134+00:00",
+     "match": "RB Leipzig v Borussia Dortmund",
+     "price": 0.57,
+     "rule": "X-Bundesliga-3.5-yes",
+     "side": "yes",
+     "start": "2026-12-19T17:30Z",
+     "status": "open",
+     "ticker": "KXBUNDESLIGATOTAL-26DEC19RBLBVB-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "RB Leipzig v Borussia Dortmund \u00b7 Over 3.5 YES 0.57"
     }
    ]
   },
@@ -9117,6 +9186,29 @@
      "ticker": "KXLALIGATOTAL-26DEC19VCFESP-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Valencia v Espanyol \u00b7 Under 3.5 NO 0.77"
+    },
+    {
+     "ask": 0.36,
+     "bid": 0.35,
+     "event": "KXLALIGATOTAL-26DEC19OSAVIL",
+     "group": "B",
+     "id": "X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC19OSAVIL",
+     "labels": {
+      "away": "O+D-",
+      "home": "O+D-"
+     },
+     "league": "La Liga",
+     "line": 3.5,
+     "logged": "2026-12-19T16:01:49.438134+00:00",
+     "match": "Osasuna v Villarreal",
+     "price": 0.65,
+     "rule": "X-LaLiga-3.5-no",
+     "side": "no",
+     "start": "2026-12-19T17:30Z",
+     "status": "open",
+     "ticker": "KXLALIGATOTAL-26DEC19OSAVIL-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Osasuna v Villarreal \u00b7 Under 3.5 NO 0.65"
     }
    ]
   },
@@ -11032,11 +11124,14 @@
      "line": 2.5,
      "logged": "2026-12-19T12:32:12.107429+00:00",
      "match": "Sassuolo v Parma",
+     "payout": 1.0,
      "price": 0.53,
+     "profit": 82.67,
      "rule": "X-SerieA-2.5-yes",
+     "settled": "2026-12-19T16:01:49.438134+00:00",
      "side": "yes",
      "start": "2026-12-19T14:00Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXSERIEATOTAL-26DEC19SASPAR-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Sassuolo v Parma \u00b7 Over 2.5 YES 0.53"
@@ -11074,14 +11169,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-16T16:31:33.295088+00:00",
-   "candidates": 0,
-   "due": 0,
-   "labelled": 0,
-   "matched": 0,
-   "new": 0
-  },
   {
    "at": "2026-12-16T17:16:47.806474+00:00",
    "candidates": 0,
@@ -11481,6 +11568,14 @@
    "labelled": 2,
    "matched": 1,
    "new": 1
+  },
+  {
+   "at": "2026-12-19T16:01:49.438134+00:00",
+   "candidates": 4,
+   "due": 4,
+   "labelled": 4,
+   "matched": 4,
+   "new": 4
   }
  ],
  "version": "soccer-rules-v1"
