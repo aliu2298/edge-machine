@@ -444,10 +444,11 @@ def build(now=None, builders=None):
             parts[g] = (f'<h2 class="dm-title">{esc(label)}</h2>'
                         f'<p class="sm mut">This section could not be built ({esc(type(exc).__name__)}).</p>')
     import sandbox_build as B
+    body = body_html(parts)                                     # first: it decides whether Weather still has a running lane (the nav reads that)
     html = C.document(
         f"{C.SITE_NAME} · {TITLE}",
         "Kalshi daily-close ladder lanes in one tab: crypto, commodities, econ and finance, each rule's record per market-day.",
-        KEY, ((() if getattr(weather_html, "empty", False) else (("temps", "Weather"),)) + (("swing15", "15-Minute"),)) + tuple((g, label) for g, label, _f in GROUPS), C.stamp(now), body_html(parts),
+        KEY, ((() if getattr(weather_html, "empty", False) else (("temps", "Weather"),)) + (("swing15", "15-Minute"),)) + tuple((g, label) for g, label, _f in GROUPS), C.stamp(now), body,
         script_src="./site.js", scripts=("./tables.js",), sports=True)
     return B.label_cells(html)
 

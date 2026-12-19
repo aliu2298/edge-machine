@@ -192,5 +192,10 @@ check("no dollar amount, balance or stake in the new lines", re.search(r"balance
 BAD = ("real" + " money", "the " + "bo" + "t")
 check("none of the guarded phrases (whole words: 'bottom' is fine)", [w for w in BAD if re.search(r"\b" + w + r"\b", text.lower())], [])
 
+print("\nevery in-page link resolves")
+_ids = set(re.findall(r'\sid="([^"]+)"', html))
+_dead = sorted({h for h in re.findall(r'href="#([^"]+)"', html) if h not in _ids})
+check("every #anchor link on the page (nav, tiles, lede) points at an id that exists", _dead, [])
+
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)
