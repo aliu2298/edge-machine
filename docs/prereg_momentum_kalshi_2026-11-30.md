@@ -54,6 +54,13 @@ real. The page shows percentages only.
 - **Total exposure:** at most $50 plus a 5% buffer.
 - **Stops:** the follower's halt file, dry run and daily loss cap apply. The switch is off by default.
 
+**Amendment 2026-12-19 (a missed table, execution only).** When the lane was live in its window on the trade date and never
+had that check's table (the table it held was stale or missing), that check's buys run once, in the 9:31 to 9:35 ET window of
+the next weekday, with every guard above unchanged. Never more than one day late; otherwise buys stay on the trade date only.
+The paper twin still books the trade date's open, so a late buy shows as live minus twin. Cause: the Dec 11 check's table
+reached the site after the Dec 14 window, and nothing was bought for that check. The rule, the universe, the record and the
+version (`momk5-v1`) are unchanged.
+
 The three order guards (0.5%, 0.6%, 1%) are execution settings, not selection. They were checked on Nov 30 2026, before
 this document was merged, against one-minute snapshots of every stock perp on ten trading days (Nov 16 to Nov 27):
 

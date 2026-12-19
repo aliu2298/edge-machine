@@ -159,5 +159,13 @@ import sandbox_audit as A                                                       
 text = open(K.__file__).read() + open(B.__file__).read()
 ok(not A.COPY_RE.search(text), "no guarded phrase in the module or the page builder")
 
+print("the Dec 19 amendment (a missed table: one next-weekday buy window)")
+pre = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs", "prereg_momentum_kalshi_2026-11-30.md")).read()
+ok("**Amendment 2026-12-19" in pre and "Never more than one day late" in pre and "`momk5-v1`) are unchanged" in pre,
+   "the pre-registration carries the dated amendment and keeps the version")
+card = B.k5_card()
+ok("Amended Dec 19" in card and "never more than one day late" in card and "$" not in card.split("Amended Dec 19")[1].split("</p>")[0],
+   "the Trading page card states it, dated, with no amount")
+
 print("\n" + ("ALL PASS" if not FAILS else f"{len(FAILS)} FAILED"))
 sys.exit(1 if FAILS else 0)

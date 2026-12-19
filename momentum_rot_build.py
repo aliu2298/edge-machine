@@ -122,7 +122,10 @@ def k5_card(state=None):
                 'Exit when the 21-day return is 0 or below, then fill from the names up over every window, best 63-day return first. '
                 'This is the paper twin: ideal fills at the stock\'s next open, 10 bp a side. It never skips a name.')
         live = ('<p class="sm"><b>Live in Production:</b> switched on Dec 4, first buys at the Mon Dec 7 open. Its live record is on the '
-                'Production page; this card stays the paper twin it is judged against.</p>')
+                'Production page; this card stays the paper twin it is judged against.</p>'
+                '<p class="sm"><b>Amended Dec 19:</b> if a check\'s table was missing or stale at the trade-day window, that check\'s '
+                'buys run once at the next weekday\'s 9:31 to 9:35 ET window, with the same guards, never more than one day late. '
+                'The paper twin still books the trade day\'s open.</p>')
         if not r:
             return (f'<div class="mom-card" id="{esc(K.LANE)}"><h3>{esc(K.NAME)} {L.sig("scheduled", "n")}</h3>'
                     f'<p class="sm mut">Rule id {esc(K.LANE)} · from the {esc(K.START_CHECK)} close · none yet</p>'
