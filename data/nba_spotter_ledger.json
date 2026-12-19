@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-19",
  "error": null,
- "last_run": "2026-12-19T22:30:53.358448+00:00",
+ "last_run": "2026-12-19T22:45:38.517199+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -3341,6 +3341,25 @@
    "spread": 4.5,
    "usable": 172
   },
+  "401910146": {
+   "at": "2026-12-19T22:45:38.517199+00:00",
+   "batch": 1,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 4,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "ORL @ ATL",
+   "night": "2026-12-19",
+   "out": 55,
+   "skipped": {
+    "outside 5-60c": 76
+   },
+   "spread": -4.5,
+   "usable": 146
+  },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
    "batch": 2,
@@ -5916,7 +5935,7 @@
     "players": []
    },
    "spotter_hold": {
-    "n": 4,
+    "n": 8,
     "players": [
      [
       "4683021",
@@ -5933,6 +5952,22 @@
      [
       "4431736",
       "m3"
+     ],
+     [
+      "4278039",
+      "reb"
+     ],
+     [
+      "4397020",
+      "reb"
+     ],
+     [
+      "4431680",
+      "reb"
+     ],
+     [
+      "5149077",
+      "reb"
      ]
     ]
    },
@@ -21090,6 +21125,110 @@
      "ticker": "KXNBA3PT-26DEC19PORCHA-PORTCAMARA33-3",
      "unit": "threes",
      "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.44,
+     "edge": 0.12,
+     "entered": "2026-12-19T22:45:38.517199+00:00",
+     "game": "ORL @ ATL",
+     "game_id": "401910146",
+     "id": "spotter_hold:KXNBAREB-26DEC19ORLATL-ATLNALEXANDERWALKER7-4",
+     "lead_min": 74.4,
+     "night": "2026-12-19",
+     "outs": [
+      "Jalen Johnson"
+     ],
+     "p": 0.58,
+     "pid": "4278039",
+     "player": "Nickeil Alexander-Walker",
+     "price": 0.46,
+     "rule": "spotter_hold",
+     "rung": 4,
+     "start": "2026-12-20T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "ATL",
+     "ticker": "KXNBAREB-26DEC19ORLATL-ATLNALEXANDERWALKER7-4",
+     "unit": "rebounds",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.51,
+     "edge": 0.1141,
+     "entered": "2026-12-19T22:45:38.517199+00:00",
+     "game": "ORL @ ATL",
+     "game_id": "401910146",
+     "id": "spotter_hold:KXNBAREB-26DEC19ORLATL-ATLLDORT0-4",
+     "lead_min": 74.4,
+     "night": "2026-12-19",
+     "outs": [
+      "Jalen Johnson"
+     ],
+     "p": 0.6341,
+     "pid": "4397020",
+     "player": "Luguentz Dort",
+     "price": 0.52,
+     "rule": "spotter_hold",
+     "rung": 4,
+     "start": "2026-12-20T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "ATL",
+     "ticker": "KXNBAREB-26DEC19ORLATL-ATLLDORT0-4",
+     "unit": "rebounds",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.47,
+     "edge": 0.1104,
+     "entered": "2026-12-19T22:45:38.517199+00:00",
+     "game": "ORL @ ATL",
+     "game_id": "401910146",
+     "id": "spotter_hold:KXNBAREB-26DEC19ORLATL-ATLOOKONGWU17-8",
+     "lead_min": 74.4,
+     "night": "2026-12-19",
+     "outs": [
+      "Jalen Johnson"
+     ],
+     "p": 0.5904,
+     "pid": "4431680",
+     "player": "Onyeka Okongwu",
+     "price": 0.48,
+     "rule": "spotter_hold",
+     "rung": 8,
+     "start": "2026-12-20T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "ATL",
+     "ticker": "KXNBAREB-26DEC19ORLATL-ATLOOKONGWU17-8",
+     "unit": "rebounds",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.52,
+     "edge": 0.1068,
+     "entered": "2026-12-19T22:45:38.517199+00:00",
+     "game": "ORL @ ATL",
+     "game_id": "401910146",
+     "id": "spotter_hold:KXNBAREB-26DEC19ORLATL-ATLKFLEMINGS4-4",
+     "lead_min": 74.4,
+     "night": "2026-12-19",
+     "outs": [
+      "Jalen Johnson"
+     ],
+     "p": 0.6368,
+     "pid": "5149077",
+     "player": "Kingston Flemings",
+     "price": 0.53,
+     "rule": "spotter_hold",
+     "rung": 4,
+     "start": "2026-12-20T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "ATL",
+     "ticker": "KXNBAREB-26DEC19ORLATL-ATLKFLEMINGS4-4",
+     "unit": "rebounds",
+     "why": "a top scorer on his team is out"
     }
    ]
   },
@@ -26572,6 +26711,110 @@
      "team": "CHA",
      "ticker": "KXNBA3PT-26DEC19PORCHA-CHACWHITE3-3",
      "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.45,
+     "entered": "2026-12-19T22:45:38.517199+00:00",
+     "game": "ORL @ ATL",
+     "game_id": "401910146",
+     "id": "spotter_hold_blind:KXNBAPTS-26DEC19ORLATL-ORLABLACK0-15",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBAREB-26DEC19ORLATL-ATLNALEXANDERWALKER7-4",
+     "night": "2026-12-19",
+     "outs": [
+      "Franz Wagner"
+     ],
+     "p": null,
+     "pid": "4712849",
+     "player": "Anthony Black",
+     "price": 0.46,
+     "rule": "spotter_hold_blind",
+     "rung": 15,
+     "start": "2026-12-20T00:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "ORL",
+     "ticker": "KXNBAPTS-26DEC19ORLATL-ORLABLACK0-15",
+     "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.5,
+     "entered": "2026-12-19T22:45:38.517199+00:00",
+     "game": "ORL @ ATL",
+     "game_id": "401910146",
+     "id": "spotter_hold_blind:KXNBAAST-26DEC19ORLATL-ORLDBANE3-4",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBAREB-26DEC19ORLATL-ATLLDORT0-4",
+     "night": "2026-12-19",
+     "outs": [
+      "Franz Wagner"
+     ],
+     "p": null,
+     "pid": "4066320",
+     "player": "Desmond Bane",
+     "price": 0.51,
+     "rule": "spotter_hold_blind",
+     "rung": 4,
+     "start": "2026-12-20T00:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "ORL",
+     "ticker": "KXNBAAST-26DEC19ORLATL-ORLDBANE3-4",
+     "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.49,
+     "entered": "2026-12-19T22:45:38.517199+00:00",
+     "game": "ORL @ ATL",
+     "game_id": "401910146",
+     "id": "spotter_hold_blind:KXNBAAST-26DEC19ORLATL-ORLGBITADZE35-2",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBAREB-26DEC19ORLATL-ATLOOKONGWU17-8",
+     "night": "2026-12-19",
+     "outs": [
+      "Franz Wagner"
+     ],
+     "p": null,
+     "pid": "4348700",
+     "player": "Goga Bitadze",
+     "price": 0.5,
+     "rule": "spotter_hold_blind",
+     "rung": 2,
+     "start": "2026-12-20T00:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "ORL",
+     "ticker": "KXNBAAST-26DEC19ORLATL-ORLGBITADZE35-2",
+     "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.51,
+     "entered": "2026-12-19T22:45:38.517199+00:00",
+     "game": "ORL @ ATL",
+     "game_id": "401910146",
+     "id": "spotter_hold_blind:KXNBAPRA-26DEC19ORLATL-ATLNALEXANDERWALKER7-30",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBAREB-26DEC19ORLATL-ATLKFLEMINGS4-4",
+     "night": "2026-12-19",
+     "outs": [
+      "Jalen Johnson"
+     ],
+     "p": null,
+     "pid": "4278039",
+     "player": "Nickeil Alexander-Walker",
+     "price": 0.52,
+     "rule": "spotter_hold_blind",
+     "rung": 30,
+     "start": "2026-12-20T00:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "ATL",
+     "ticker": "KXNBAPRA-26DEC19ORLATL-ATLNALEXANDERWALKER7-30",
+     "unit": "points+rebounds+assists",
      "why": "drawn at random from this game's rungs at about the pick's price"
     }
    ]
@@ -38261,12 +38504,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-15T00:00:39.236024+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-15T00:15:35.106632+00:00",
    "box": 0,
    "due": 1,
@@ -38565,6 +38802,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-19T22:45:38.517199+00:00",
+   "box": 0,
+   "due": 1,
+   "new": 8
   }
  ],
  "schedule": [
