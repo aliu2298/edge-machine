@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-19T19:17:08.526830+00:00",
+ "last_run": "2026-12-19T19:31:48.262023+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -1884,11 +1884,14 @@
      "line": 2.5,
      "logged": "2026-12-19T16:01:49.438134+00:00",
      "match": "Liverpool v Tottenham Hotspur",
+     "payout": 0.0,
      "price": 0.36,
+     "profit": -100.0,
      "rule": "A6",
+     "settled": "2026-12-19T19:31:48.262023+00:00",
      "side": "no",
      "start": "2026-12-19T17:30Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXEPLTOTAL-26DEC19LFCTOT-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Liverpool O+D- v Tottenham Hotspur O-D- \u00b7 Under 2.5 NO 0.36"
@@ -4175,11 +4178,14 @@
      "line": 2.5,
      "logged": "2026-12-19T16:01:49.438134+00:00",
      "match": "Liverpool v Tottenham Hotspur",
+     "payout": 0.0,
      "price": 0.36,
+     "profit": -100.0,
      "rule": "B5X",
+     "settled": "2026-12-19T19:31:48.262023+00:00",
      "side": "no",
      "start": "2026-12-19T17:30Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXEPLTOTAL-26DEC19LFCTOT-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Liverpool v Tottenham Hotspur \u00b7 Under 2.5 NO 0.36"
@@ -8202,11 +8208,14 @@
      "line": 3.5,
      "logged": "2026-12-19T16:01:49.438134+00:00",
      "match": "RB Leipzig v Borussia Dortmund",
+     "payout": 0.0,
      "price": 0.57,
+     "profit": -100.0,
      "rule": "X-Bundesliga-3.5-yes",
+     "settled": "2026-12-19T19:31:48.262023+00:00",
      "side": "yes",
      "start": "2026-12-19T17:30Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXBUNDESLIGATOTAL-26DEC19RBLBVB-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "RB Leipzig v Borussia Dortmund \u00b7 Over 3.5 YES 0.57"
@@ -11243,14 +11252,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-18T13:16:57.596580+00:00",
-   "candidates": 1,
-   "due": 1,
-   "labelled": 1,
-   "matched": 1,
-   "new": 1
-  },
-  {
    "at": "2026-12-18T13:47:10.342012+00:00",
    "candidates": 1,
    "due": 1,
@@ -11648,6 +11649,14 @@
    "due": 4,
    "labelled": 4,
    "matched": 2,
+   "new": 0
+  },
+  {
+   "at": "2026-12-19T19:31:48.262023+00:00",
+   "candidates": 1,
+   "due": 3,
+   "labelled": 3,
+   "matched": 1,
    "new": 0
   }
  ],
