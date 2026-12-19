@@ -295,11 +295,18 @@ def _rec_cells(row, live):
     return rec, row["roi_html"], f'{row["n"]}{read}'
 
 
+def _parent_tag(r):
+    """A lane made from an earlier lane says so next to its name (lane_names.PARENT): 'new version of Warm lean, daily lows (retired Dec 6)'."""
+    import lane_names
+    p = lane_names.PARENT.get(r["source"])
+    return f'<span class="sp-parent mut sm">{esc(p)}</span>' if p else ""
+
+
 def _summary(r, section, live):
     rec, roi, settled = _rec_cells(r, live)
     ctrl = r["control"] or '<span class="mut">—</span>'
     return (f'<summary class="sp-line is-board"><span class="sp-cell sp-c-name"><span class="sp-chev" aria-hidden="true">›</span>'
-            f'<b class="sp-name" title="{esc(r["name"])}">{esc(r["name"])}</b><span class="sr-only"> · Rule details</span></span>'
+            f'<b class="sp-name" title="{esc(r["name"])}">{esc(r["name"])}</b>{_parent_tag(r)}<span class="sr-only"> · Rule details</span></span>'
             f'<span class="sp-cell sp-c-market" data-l="Section">{esc(section)}</span>'
             f'<span class="sp-cell sp-c-stage" data-l="Stage">{esc(STAGE_WORD[classify(r)])}</span>'
             f'<span class="sp-cell num" data-l="Record">{rec}</span>'
