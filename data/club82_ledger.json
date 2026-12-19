@@ -3,9 +3,9 @@
   "tt15": [
    {
     "median": 2.5,
-    "n": 23,
+    "n": 24,
     "name": "Barcelona",
-    "rate": 0.9565,
+    "rate": 0.9583,
     "safe": 1.5
    },
    {
@@ -45,9 +45,9 @@
    },
    {
     "median": 0.5,
-    "n": 21,
+    "n": 22,
     "name": "AS Roma",
-    "rate": 0.7619,
+    "rate": 0.7273,
     "safe": 0.5
    },
    {
@@ -94,9 +94,9 @@
    },
    {
     "median": 0.5,
-    "n": 19,
+    "n": 20,
     "name": "Borussia Dortmund",
-    "rate": 0.5789,
+    "rate": 0.55,
     "safe": 0.5
    },
    {
@@ -143,9 +143,9 @@
    },
    {
     "median": 0.5,
-    "n": 15,
+    "n": 16,
     "name": "Juventus",
-    "rate": 0.5333,
+    "rate": 0.5625,
     "safe": null
    },
    {
@@ -157,9 +157,9 @@
    },
    {
     "median": 0.5,
-    "n": 21,
+    "n": 22,
     "name": "Liverpool",
-    "rate": 0.619,
+    "rate": 0.6364,
     "safe": null
    },
    {
@@ -199,9 +199,9 @@
    },
    {
     "median": 0.5,
-    "n": 19,
+    "n": 20,
     "name": "RB Leipzig",
-    "rate": 0.5263,
+    "rate": 0.55,
     "safe": 0.5
    },
    {
@@ -209,13 +209,6 @@
     "n": 17,
     "name": "Racing Santander",
     "rate": 0.5882,
-    "safe": null
-   },
-   {
-    "median": 0.5,
-    "n": 17,
-    "name": "Real Sociedad",
-    "rate": 0.5294,
     "safe": null
    },
    {
@@ -255,9 +248,9 @@
    },
    {
     "median": 0.5,
-    "n": 22,
+    "n": 23,
     "name": "Villarreal",
-    "rate": 0.6818,
+    "rate": 0.6957,
     "safe": null
    },
    {
@@ -334,6 +327,13 @@
     "median": 0.0,
     "n": 14,
     "name": "Nice",
+    "rate": 0.5,
+    "safe": null
+   },
+   {
+    "median": 0.0,
+    "n": 18,
+    "name": "Real Sociedad",
     "rate": 0.5,
     "safe": null
    },
@@ -598,9 +598,9 @@
    },
    {
     "median": -0.5,
-    "n": 16,
+    "n": 17,
     "name": "Osasuna",
-    "rate": 0.3125,
+    "rate": 0.2941,
     "safe": null
    },
    {
@@ -689,9 +689,9 @@
    },
    {
     "median": -0.5,
-    "n": 15,
+    "n": 16,
     "name": "Tottenham Hotspur",
-    "rate": 0.4,
+    "rate": 0.375,
     "safe": null
    },
    {
@@ -873,13 +873,6 @@
    },
    {
     "median": 1.5,
-    "n": 15,
-    "name": "Juventus",
-    "rate": 0.7333,
-    "safe": 4.5
-   },
-   {
-    "median": 1.5,
     "n": 16,
     "name": "Leeds United",
     "rate": 0.875,
@@ -915,10 +908,10 @@
    },
    {
     "median": 1.5,
-    "n": 16,
+    "n": 17,
     "name": "Osasuna",
-    "rate": 0.75,
-    "safe": 5.5
+    "rate": 0.7059,
+    "safe": 4.5
    },
    {
     "median": 1.5,
@@ -950,9 +943,9 @@
    },
    {
     "median": 1.5,
-    "n": 15,
+    "n": 16,
     "name": "Tottenham Hotspur",
-    "rate": 0.8667,
+    "rate": 0.875,
     "safe": 3.5
    },
    {
@@ -1048,6 +1041,13 @@
    },
    {
     "median": 1.0,
+    "n": 16,
+    "name": "Juventus",
+    "rate": 0.75,
+    "safe": 4.5
+   },
+   {
+    "median": 1.0,
     "n": 14,
     "name": "Le Havre AC",
     "rate": 0.5714,
@@ -1125,9 +1125,9 @@
    },
    {
     "median": 0.5,
-    "n": 19,
+    "n": 20,
     "name": "Borussia Dortmund",
-    "rate": 0.7368,
+    "rate": 0.75,
     "safe": 4.5
    },
    {
@@ -1209,9 +1209,9 @@
    },
    {
     "median": 0.5,
-    "n": 21,
+    "n": 22,
     "name": "Liverpool",
-    "rate": 0.6667,
+    "rate": 0.6818,
     "safe": 4.5
    },
    {
@@ -1335,6 +1335,13 @@
    },
    {
     "median": 0.0,
+    "n": 18,
+    "name": "Real Sociedad",
+    "rate": 0.5,
+    "safe": 5.5
+   },
+   {
+    "median": 0.0,
     "n": 14,
     "name": "SC Paderborn 07",
     "rate": 0.5,
@@ -1356,9 +1363,9 @@
    },
    {
     "median": -0.5,
-    "n": 21,
+    "n": 22,
     "name": "AS Roma",
-    "rate": 0.4286,
+    "rate": 0.4545,
     "safe": 6.5
    },
    {
@@ -1461,9 +1468,9 @@
    },
    {
     "median": -0.5,
-    "n": 19,
+    "n": 20,
     "name": "RB Leipzig",
-    "rate": 0.2632,
+    "rate": 0.3,
     "safe": 6.5
    },
    {
@@ -1483,22 +1490,15 @@
    {
     "median": -0.5,
     "n": 17,
-    "name": "Real Sociedad",
-    "rate": 0.4706,
-    "safe": 5.5
-   },
-   {
-    "median": -0.5,
-    "n": 17,
     "name": "Sevilla",
     "rate": 0.4706,
     "safe": 5.5
    },
    {
     "median": -0.5,
-    "n": 22,
+    "n": 23,
     "name": "Villarreal",
-    "rate": 0.4545,
+    "rate": 0.4348,
     "safe": 5.5
    },
    {
@@ -1552,16 +1552,16 @@
    },
    {
     "median": -1.5,
-    "n": 23,
+    "n": 24,
     "name": "Barcelona",
-    "rate": 0.3043,
+    "rate": 0.3333,
     "safe": 6.5
    }
   ]
  },
  "error": null,
  "games_through": "2026-12-19",
- "last_run": "2026-12-19T19:15:35.875480+00:00",
+ "last_run": "2026-12-19T22:13:54.853389+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -14920,11 +14920,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-12T16:45:31.843027+00:00",
-   "due": 3,
-   "new": 0
-  },
-  {
    "at": "2026-12-12T19:00:34.287822+00:00",
    "due": 6,
    "new": 0
@@ -15173,11 +15168,14 @@
    "at": "2026-12-19T19:15:35.875480+00:00",
    "due": 1,
    "new": 0
+  },
+  {
+   "at": "2026-12-19T22:13:54.853389+00:00",
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
-  "2026-12-19T19:45Z",
-  "2026-12-19T20:00Z",
   "2026-12-20T11:30Z",
   "2026-12-20T13:00Z",
   "2026-12-20T14:00Z",
@@ -15245,11 +15243,11 @@
     "since": null
    },
    {
-    "hits": 15,
-    "n": 22,
+    "hits": 16,
+    "n": 23,
     "name": "Villarreal",
     "qualifies": false,
-    "rate": 0.6818181818181818,
+    "rate": 0.6956521739130435,
     "since": null
    },
    {
@@ -15342,10 +15340,10 @@
    },
    {
     "hits": 9,
-    "n": 17,
+    "n": 18,
     "name": "Real Sociedad",
     "qualifies": false,
-    "rate": 0.5294117647058824,
+    "rate": 0.5,
     "since": null
    },
    {
@@ -15446,10 +15444,10 @@
    },
    {
     "hits": 6,
-    "n": 15,
+    "n": 16,
     "name": "Tottenham Hotspur",
     "qualifies": false,
-    "rate": 0.4,
+    "rate": 0.375,
     "since": null
    },
    {
@@ -15677,11 +15675,11 @@
     "since": null
    },
    {
-    "hits": 13,
-    "n": 21,
+    "hits": 14,
+    "n": 22,
     "name": "Liverpool",
     "qualifies": false,
-    "rate": 0.6190476190476191,
+    "rate": 0.6363636363636364,
     "since": null
    },
    {
@@ -15693,11 +15691,11 @@
     "since": null
    },
    {
-    "hits": 8,
-    "n": 15,
+    "hits": 9,
+    "n": 16,
     "name": "Juventus",
     "qualifies": false,
-    "rate": 0.5333333333333333,
+    "rate": 0.5625,
     "since": null
    },
    {
@@ -15765,11 +15763,11 @@
     "since": null
    },
    {
-    "hits": 22,
-    "n": 23,
+    "hits": 23,
+    "n": 24,
     "name": "Barcelona",
     "qualifies": true,
-    "rate": 0.9565217391304348,
+    "rate": 0.9583333333333334,
     "since": "2026-09-19"
    },
    {
@@ -15790,18 +15788,18 @@
    },
    {
     "hits": 5,
-    "n": 16,
+    "n": 17,
     "name": "Osasuna",
     "qualifies": false,
-    "rate": 0.3125,
+    "rate": 0.29411764705882354,
     "since": null
    },
    {
     "hits": 16,
-    "n": 21,
+    "n": 22,
     "name": "AS Roma",
     "qualifies": false,
-    "rate": 0.7619047619047619,
+    "rate": 0.7272727272727273,
     "since": null
    },
    {
@@ -15893,11 +15891,11 @@
     "since": null
    },
    {
-    "hits": 10,
-    "n": 19,
+    "hits": 11,
+    "n": 20,
     "name": "RB Leipzig",
     "qualifies": false,
-    "rate": 0.5263157894736842,
+    "rate": 0.55,
     "since": null
    },
    {
@@ -15926,10 +15924,10 @@
    },
    {
     "hits": 11,
-    "n": 19,
+    "n": 20,
     "name": "Borussia Dortmund",
     "qualifies": false,
-    "rate": 0.5789473684210527,
+    "rate": 0.55,
     "since": null
    },
    {
@@ -16136,10 +16134,10 @@
    },
    {
     "hits": 10,
-    "n": 22,
+    "n": 23,
     "name": "Villarreal",
     "qualifies": false,
-    "rate": 0.45454545454545453,
+    "rate": 0.43478260869565216,
     "since": null
    },
    {
@@ -16231,11 +16229,11 @@
     "since": null
    },
    {
-    "hits": 8,
-    "n": 17,
+    "hits": 9,
+    "n": 18,
     "name": "Real Sociedad",
     "qualifies": false,
-    "rate": 0.47058823529411764,
+    "rate": 0.5,
     "since": null
    },
    {
@@ -16335,11 +16333,11 @@
     "since": null
    },
    {
-    "hits": 13,
-    "n": 15,
+    "hits": 14,
+    "n": 16,
     "name": "Tottenham Hotspur",
     "qualifies": true,
-    "rate": 0.8666666666666667,
+    "rate": 0.875,
     "since": "2026-11-21"
    },
    {
@@ -16567,11 +16565,11 @@
     "since": null
    },
    {
-    "hits": 14,
-    "n": 21,
+    "hits": 15,
+    "n": 22,
     "name": "Liverpool",
     "qualifies": false,
-    "rate": 0.6666666666666666,
+    "rate": 0.6818181818181818,
     "since": null
    },
    {
@@ -16583,11 +16581,11 @@
     "since": null
    },
    {
-    "hits": 11,
-    "n": 15,
+    "hits": 12,
+    "n": 16,
     "name": "Juventus",
     "qualifies": false,
-    "rate": 0.7333333333333333,
+    "rate": 0.75,
     "since": null
    },
    {
@@ -16655,11 +16653,11 @@
     "since": null
    },
    {
-    "hits": 7,
-    "n": 23,
+    "hits": 8,
+    "n": 24,
     "name": "Barcelona",
     "qualifies": false,
-    "rate": 0.30434782608695654,
+    "rate": 0.3333333333333333,
     "since": null
    },
    {
@@ -16680,18 +16678,18 @@
    },
    {
     "hits": 12,
-    "n": 16,
+    "n": 17,
     "name": "Osasuna",
     "qualifies": false,
-    "rate": 0.75,
+    "rate": 0.7058823529411765,
     "since": null
    },
    {
-    "hits": 9,
-    "n": 21,
+    "hits": 10,
+    "n": 22,
     "name": "AS Roma",
     "qualifies": false,
-    "rate": 0.42857142857142855,
+    "rate": 0.45454545454545453,
     "since": null
    },
    {
@@ -16783,11 +16781,11 @@
     "since": null
    },
    {
-    "hits": 5,
-    "n": 19,
+    "hits": 6,
+    "n": 20,
     "name": "RB Leipzig",
     "qualifies": false,
-    "rate": 0.2631578947368421,
+    "rate": 0.3,
     "since": null
    },
    {
@@ -16815,11 +16813,11 @@
     "since": null
    },
    {
-    "hits": 14,
-    "n": 19,
+    "hits": 15,
+    "n": 20,
     "name": "Borussia Dortmund",
     "qualifies": false,
-    "rate": 0.7368421052631579,
+    "rate": 0.75,
     "since": null
    },
    {
