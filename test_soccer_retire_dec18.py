@@ -49,6 +49,6 @@ check("T7's every-team control reads nothing once T7 is retired", TR.control_pic
 print("the page")
 page = soccer_build.build()
 m = re.search(r"<h2>Rules</h2><span class=\"sm mut\">(\d+) Production · (\d+) Sandbox", page)
-check("header: Production unchanged, Sandbox two fewer (23 → 21)", (m.group(1), m.group(2)), ("10", "21"))
+check("header: Production unchanged, Sandbox 21 after these two, 20 after Eredivisie draw band v2 on 2026-12-19", (m.group(1), m.group(2)), ("10", "20"))
 print("\nFAILS:", FAILS)
 raise SystemExit(1 if FAILS else 0)

@@ -169,6 +169,10 @@ TEAM2_RANKED_FADE_INTL_RETIRED_WHY = ("Retired 2026-12-04: negative after more t
 LIGA_BTTS_EVEN_RETIRED_WHY = ("Retired 2026-12-04: negative after more than 10 settled: 5\u20137, \u221222.4% after fees on 12." + RETIRED_TAIL_2026_12_04)
 RETIRED_TAIL_2026_12_10 = (" No new entries from 2026-12-10; its rows stay on file and its open bets "
                            "still settle into the final record.")
+RETIRED_TAIL_2026_12_19 = (" No new entries from 2026-12-19; its rows stay on file and its open bets "
+                           "still settle into the final record.")
+ERE_DRAW_HOME_RETIRED_WHY = ("Retired 2026-12-19 (Olu): decided at 10 settled, negative after fees: 2\u20138, \u221220.9% after fees on 10 "
+                             "(control, the draw on every three-way match: 13\u201335, +13.2%)." + RETIRED_TAIL_2026_12_19)
 LIGA_U15_DOG_24H_RETIRED_WHY = ("Retired 2026-12-10 (Olu): retired early on review at 7 settled, negative after fees: 0\u20137, \u2212100% after fees on 7." + RETIRED_TAIL_2026_12_10)
 TEAM1_CUP_RETIRED_WHY = ("Retired 2026-12-10 (Olu): retired early on review at 5 settled, negative after fees: 2\u20133, \u221254.2% after fees on 5." + RETIRED_TAIL_2026_12_10)
 CORNERS_UCL_FADE_RETIRED_WHY = ("Retired 2026-12-10 (Olu): decided at 11 settled, negative after fees: 6\u20135, \u221218.4% after fees on 11." + RETIRED_TAIL_2026_12_10)
@@ -1396,7 +1400,7 @@ SOURCES = {
              "draw fact. Parameters unchanged — only the expectation is revised upward."),
     "ere_draw_home": dict(
         label="Eredivisie draw band v2 (home favourite, inside 24h)", kind="Rule", connected=True,
-        site="edge-machine", sports=["soccer"], baseline="draw_population",
+        site="edge-machine", sports=[], retired_sports={"soccer": ERE_DRAW_HOME_RETIRED_WHY}, baseline="draw_population",
         note="Pre-registered 2026-11-12 (docs/prereg_ere_draw_v2_2026-11-12.md), a fresh record from "
              "that day; ere_draw (v1) keeps its own record and is this rule's comparison. Back the "
              "TIE on a Kalshi Eredivisie match on v1's own terms (de-vigged draw 0.20-0.25, ask 0.26 "

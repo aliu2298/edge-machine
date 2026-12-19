@@ -30,7 +30,7 @@ check("the final paper record is on the line", all(x in why for x in ("9 won v 6
 check("the earlier live run is on the line, as history", all(x in why for x in ("Earlier live run", "history", "4 won, 13 lost", "17 settled", "−4.3%")), True)
 check("no new entries, rows stay, open bets settle", "No new entries from 2026-11-12" in why and "still settle" in why, True)
 check("its stored rows are not removed rows", S.removed_row(dict(source="ere_draw", sport="soccer")), False)
-check("version 2 keeps running, and the maker lane is untouched", (S.SOURCES["ere_draw_home"]["sports"], S.SOURCES["ere_draw_maker"]["label"] if "ere_draw_maker" in S.SOURCES else "maker"),
+check("version 2 ran until its retirement 2026-12-19 (scope kept in retired_sports), and the maker lane is untouched", (list(S.SOURCES["ere_draw_home"]["retired_sports"]), S.SOURCES["ere_draw_maker"]["label"] if "ere_draw_maker" in S.SOURCES else "maker"),
       (["soccer"], "maker"))
 check("the stamp-of-approval table tags it retired", B.source_retired("ere_draw"), True)
 
