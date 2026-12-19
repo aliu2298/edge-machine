@@ -4117,23 +4117,30 @@
    "legs": [
     {
      "multiple": 2.0,
+     "settled_px": 0.0,
      "share": 0.5,
      "target": 0.26
     },
     {
      "multiple": 3.0,
+     "settled_px": 0.0,
      "share": 0.5,
      "target": 0.39
     }
    ],
    "logged": "2026-12-19T18:36:56.547501+00:00",
    "minutes_to_start": 59.0,
-   "payout": null,
+   "payout": 0.0,
+   "pnl": -0.1379,
    "price": 0.13,
+   "roi": -1.0,
+   "roi_2x": -1.0,
+   "roi_held": -1.0,
+   "settled": "2026-12-19T21:00:56.764681+00:00",
    "side": "yes",
    "spread": 0.02,
    "spread_cost": 0.0,
-   "status": "open",
+   "status": "settled",
    "traded_to_entry": 290.45,
    "word": "Paddy Walsh"
   },
@@ -4170,6 +4177,9 @@
    "last_trade_at": null,
    "legs": [
     {
+     "fill_px": 0.16,
+     "fill_volume": 2067.85,
+     "filled_at": "2026-12-19T20:20:00+00:00",
      "multiple": 2.0,
      "share": 0.5,
      "target": 0.16
@@ -4324,6 +4334,7 @@
   "KXBOXING-26DEC18MORAALBERE": "2026-12-18T20:40:58.812559+00:00",
   "KXBOXING-26DEC18PANTICLOPEZ": "2026-12-18T20:40:58.812559+00:00",
   "KXBOXING-26DEC18SHELAOANDONI": "2026-12-18T20:40:58.812559+00:00",
+  "KXBOXING-26DEC19CACACEBALL": "2026-12-19T21:00:56.764681+00:00",
   "KXBOXING-26DEC19CAIRNSBLENKI": "2026-12-19T19:00:57.941339+00:00",
   "KXBOXING-26DEC19CROCKECOOPER": "2026-12-19T20:01:00.444761+00:00",
   "KXBOXING-26DEC19LYNCHWALSH": "2026-12-19T18:36:56.547501+00:00",
@@ -4450,16 +4461,16 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-19T20:01:00.444761+00:00",
+ "last_success": "2026-12-19T21:00:56.764681+00:00",
  "observations": {
-  "at": "2026-12-19T20:01:00.444761+00:00",
+  "at": "2026-12-19T21:00:56.764681+00:00",
   "entered": 0,
   "events": 10,
-  "filled": 0,
+  "filled": 1,
   "no_start": 0,
   "skipped": 2,
   "unverified": 2,
-  "waiting": 15
+  "waiting": 14
  },
  "skips": {
   "KXBOXING-26DEC04ALIATKINS-ALI": {
@@ -5823,6 +5834,18 @@
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
    "start": "2026-12-18T21:00:00+00:00",
    "word": "Shelao"
+  },
+  "KXBOXING-26DEC19CACACEBALL-BALL": {
+   "event": "KXBOXING-26DEC19CACACEBALL",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-19T20:50:00+00:00",
+   "word": "Nick Ball"
+  },
+  "KXBOXING-26DEC19CACACEBALL-CACACE": {
+   "event": "KXBOXING-26DEC19CACACEBALL",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-19T20:50:00+00:00",
+   "word": "Anthony Cacace"
   },
   "KXBOXING-26DEC19CAIRNSBLENKI-CAIRNS": {
    "event": "KXBOXING-26DEC19CAIRNSBLENKI",
