@@ -4227,6 +4227,10 @@
    "at": "2026-12-19T12:52:35.809632+00:00",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC20FIOBFC\", \"yes\"]]": {
+   "at": "2026-12-20T10:13:42.278480+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_team_rules_ledger.json\", \"T1\", [\"T1:KXBUNDESLIGATEAMTOTAL-26NOV07RBLFCA:away\", \"yes\"]]": {
    "at": "2026-11-07T14:03:40.378413+00:00",
    "pool": "entered"
@@ -13498,7 +13502,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-20T10:05:32.799054+00:00",
+ "last_run": "2026-12-20T10:13:42.278480+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -40177,6 +40181,31 @@
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXSERIEATOTAL-26DEC20FIOBFC-3",
+   "entered_at": "2026-12-20T10:13:42.278480+00:00",
+   "entities": [
+    "Fiorentina",
+    "Bologna"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC20FIOBFC\", \"yes\"]]",
+   "lane": "X-SerieA-2.5-yes",
+   "logged": "2026-12-20T10:02:01.055572+00:00",
+   "matched": [
+    "Bologna",
+    "Fiorentina"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC20FIOBFC\", \"yes\"]]",
+   "price": 0.5,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
    "status": "open"
   }
  ],
