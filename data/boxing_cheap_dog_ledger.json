@@ -4376,9 +4376,11 @@
    "ask_check": {
     "book": null,
     "first_quotes": false,
+    "how": "print",
     "last_trade": 0.14,
+    "printed": 17964.24,
     "source": "replayed",
-    "status": "checking"
+    "status": "verified"
    },
    "bid": 0.07,
    "entry_at": "2026-12-20T21:15:00+00:00",
@@ -4681,14 +4683,14 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-20T22:01:00.956022+00:00",
+ "last_success": "2026-12-20T22:35:03.954228+00:00",
  "observations": {
-  "at": "2026-12-20T22:01:00.956022+00:00",
-  "entered": 1,
-  "events": 8,
+  "at": "2026-12-20T22:35:03.954228+00:00",
+  "entered": 0,
+  "events": 7,
   "filled": 0,
   "no_start": 0,
-  "skipped": 3,
+  "skipped": 0,
   "unverified": 2,
   "waiting": 3
  },
