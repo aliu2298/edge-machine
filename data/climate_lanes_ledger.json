@@ -3,7 +3,7 @@
  "forecast_errors": {
   "KXHIGHTMIN-26DEC19": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:2581)"
  },
- "last_run": "2026-12-20T06:00:45.917182+00:00",
+ "last_run": "2026-12-20T07:00:47.281565+00:00",
  "nights": {
   "2026-11-15": {
    "errors": [],
@@ -119865,7 +119865,7 @@
    "status": "open",
    "ticker": "KXHIGHTPHX-26DEC19-T77",
    "venue_expires": "2026-12-26T15:00:00Z",
-   "venue_status": "active",
+   "venue_status": "closed",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.02,
@@ -120202,7 +120202,7 @@
    "status": "open",
    "ticker": "KXHIGHDEN-26DEC19-B57.5",
    "venue_expires": "2026-12-26T15:00:00Z",
-   "venue_status": "active",
+   "venue_status": "closed",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.02,
@@ -120908,7 +120908,7 @@
    "status": "open",
    "ticker": "KXHIGHTPHX-26DEC19-B70.5",
    "venue_expires": "2026-12-26T15:00:00Z",
-   "venue_status": "active",
+   "venue_status": "closed",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.02,
@@ -121351,7 +121351,7 @@
    "status": "open",
    "ticker": "KXLOWTDEN-26DEC19-B33.5",
    "venue_expires": "2026-12-26T15:00:00Z",
-   "venue_status": "active",
+   "venue_status": "closed",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.06,
@@ -121847,7 +121847,7 @@
    "status": "open",
    "ticker": "KXLOWTPHX-26DEC19-B43.5",
    "venue_expires": "2026-12-26T15:00:00Z",
-   "venue_status": "active",
+   "venue_status": "closed",
    "version": "climate-v1",
    "won": null,
    "yes_ask": 0.04,
