@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-20T22:30:40.640744+00:00",
+ "last_run": "2026-12-20T23:00:46.821352+00:00",
  "rules": {
   "R1": {
    "picks": [
@@ -3102,11 +3102,14 @@
      },
      "logged": "2026-12-20T18:30:38.212936+00:00",
      "match": "WSH @ BKN",
+     "payout": 0.0,
      "price": 0.25,
+     "profit": -100.0,
      "rule": "R4",
+     "settled": "2026-12-20T23:00:46.821352+00:00",
      "side": "no",
      "start": "2026-12-20T20:00Z",
-     "status": "open",
+     "status": "lost",
      "strike": 104.5,
      "team": "BKN",
      "ticker": "KXNBATEAMTOTAL-26DEC20WASBKN-BKN105",
@@ -3124,11 +3127,14 @@
      },
      "logged": "2026-12-20T18:30:38.212936+00:00",
      "match": "WSH @ BKN",
+     "payout": 1.0,
      "price": 0.27,
+     "profit": 252.36,
      "rule": "R4",
+     "settled": "2026-12-20T23:00:46.821352+00:00",
      "side": "no",
      "start": "2026-12-20T20:00Z",
-     "status": "open",
+     "status": "won",
      "strike": 103.5,
      "team": "WSH",
      "ticker": "KXNBATEAMTOTAL-26DEC20WASBKN-WAS104",
@@ -7758,11 +7764,14 @@
      },
      "logged": "2026-12-20T18:30:38.212936+00:00",
      "match": "WSH @ BKN",
+     "payout": 1.0,
      "price": 0.45,
+     "profit": 113.98,
      "rule": "R7",
+     "settled": "2026-12-20T23:00:46.821352+00:00",
      "side": "no",
      "start": "2026-12-20T20:00Z",
-     "status": "open",
+     "status": "won",
      "strike": 110.5,
      "team": "BKN",
      "ticker": "KXNBATEAMTOTAL-26DEC20WASBKN-BKN111",
@@ -7780,11 +7789,14 @@
      },
      "logged": "2026-12-20T18:30:38.212936+00:00",
      "match": "WSH @ BKN",
+     "payout": 1.0,
      "price": 0.47,
+     "profit": 105.15,
      "rule": "R7",
+     "settled": "2026-12-20T23:00:46.821352+00:00",
      "side": "no",
      "start": "2026-12-20T20:00Z",
-     "status": "open",
+     "status": "won",
      "strike": 109.5,
      "team": "WSH",
      "ticker": "KXNBATEAMTOTAL-26DEC20WASBKN-WAS110",
@@ -7883,11 +7895,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-17T22:30:34.931218+00:00",
-   "due": 2,
-   "new": 0
-  },
   {
    "at": "2026-12-17T22:46:45.919328+00:00",
    "due": 2,
@@ -8137,6 +8144,11 @@
    "at": "2026-12-20T22:30:40.640744+00:00",
    "due": 4,
    "new": 2
+  },
+  {
+   "at": "2026-12-20T23:00:46.821352+00:00",
+   "due": 2,
+   "new": 0
   }
  ],
  "version": "nba-rules-v1"
