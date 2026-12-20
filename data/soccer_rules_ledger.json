@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-20T20:16:48.629081+00:00",
+ "last_run": "2026-12-20T21:01:51.714782+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -8416,11 +8416,14 @@
      "line": 3.5,
      "logged": "2026-12-20T17:01:56.679453+00:00",
      "match": "Schalke 04 v Borussia M\u00f6nchengladbach",
+     "payout": 0.0,
      "price": 0.36,
+     "profit": -100.0,
      "rule": "X-Bundesliga-3.5-yes",
+     "settled": "2026-12-20T21:01:51.714782+00:00",
      "side": "yes",
      "start": "2026-12-20T18:30Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXBUNDESLIGATOTAL-26DEC20SCHBMG-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Schalke 04 v Borussia M\u00f6nchengladbach \u00b7 Over 3.5 YES 0.36"
@@ -11720,14 +11723,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-19T15:32:14.976814+00:00",
-   "candidates": 1,
-   "due": 2,
-   "labelled": 2,
-   "matched": 1,
-   "new": 1
-  },
-  {
    "at": "2026-12-19T16:01:49.438134+00:00",
    "candidates": 4,
    "due": 4,
@@ -12121,6 +12116,14 @@
   },
   {
    "at": "2026-12-20T20:16:48.629081+00:00",
+   "candidates": 0,
+   "due": 0,
+   "labelled": 0,
+   "matched": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T21:01:51.714782+00:00",
    "candidates": 0,
    "due": 0,
    "labelled": 0,
