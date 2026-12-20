@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-20T20:00:51.566709+00:00",
+ "last_run": "2026-12-20T21:00:41.405708+00:00",
  "matches": [
   {
    "day": "2026-11-19",
@@ -17725,6 +17725,68 @@
    "logged": "2026-12-20T20:00:51.566709+00:00",
    "timed": 2,
    "title": "Estrela v Maritimo",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-20",
+   "entries": [
+    {
+     "ask": 0.6,
+     "bid": 0.59,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.6,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Schalke",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.62,
+      "depth": 251.72,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": "home",
+     "ticker": "KXBUNDESLIGAGAME-26DEC20SCHBMG-SCH",
+     "ts": 1797787800,
+     "v2": true,
+     "won": false
+    }
+   ],
+   "espn_id": "401884693",
+   "event": "KXBUNDESLIGAGAME-26DEC20SCHBMG",
+   "goals": 3,
+   "ht": 1797794421,
+   "ko": 1797791400,
+   "labels": {
+    "away": "O-D+",
+    "home": "O-D+"
+   },
+   "league": "BUNDESLIGA",
+   "logged": "2026-12-20T21:00:41.405708+00:00",
+   "timed": 3,
+   "title": "Schalke 04 v Borussia M\u00f6nchengladbach",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-20",
+   "entries": [],
+   "espn_id": "401875505",
+   "event": "KXEREDIVISIEGAME-26DEC20PSVZWO",
+   "goals": 1,
+   "ht": 1797796205,
+   "ko": 1797793200,
+   "labels": {
+    "away": null,
+    "home": null
+   },
+   "league": "EREDIVISIE",
+   "logged": "2026-12-20T21:00:41.405708+00:00",
+   "timed": 1,
+   "title": "PSV Eindhoven v PEC Zwolle",
    "version": "soccerp4-v1"
   }
  ],
