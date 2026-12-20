@@ -1676,6 +1676,15 @@
    "mirror": "entered",
    "pool": "entered"
   },
+  "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC20ALAELC-11\", \"a\"]]": {
+   "at": "2026-12-20T13:33:14.180216+00:00",
+   "pool": "entered"
+  },
+  "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC20GETLEV-11\", \"a\"]]": {
+   "at": "2026-12-20T13:33:14.180216+00:00",
+   "entries": "entered",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC20RCCATM-10\", \"a\"]]": {
    "at": "2026-12-20T11:21:54.459488+00:00",
    "pool": "entered"
@@ -13632,11 +13641,99 @@
    "sport": "Soccer",
    "src": "sandbox",
    "status": "open"
+  },
+  {
+   "contract": "KXLALIGACORNERS-26DEC20GETLEV-11",
+   "entered_at": "2026-12-20T13:33:14.180216+00:00",
+   "entities": [
+    "Getafe",
+    "Levante"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC20GETLEV-11\", \"a\"]]",
+   "lane": "corners_fav_fade_all",
+   "logged": "2026-12-20T13:32:35+00:00",
+   "matched": [
+    "Getafe"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC20GETLEV-11\", \"a\"]]",
+   "price": 0.37,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": {
+    "as_of": "2026-12-20T13:32:35+00:00",
+    "names": [
+     {
+      "bets": 12,
+      "name": "AFC Bournemouth",
+      "profit": 10.9474,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 68,
+      "name": "AAA gas",
+      "profit": 10.302,
+      "sport": "Commodities"
+     },
+     {
+      "bets": 9,
+      "name": "Real Sociedad",
+      "profit": 8.9028,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 13,
+      "name": "Hull City",
+      "profit": 8.7948,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Real Betis",
+      "profit": 7.2738,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 11,
+      "name": "Tottenham Hotspur",
+      "profit": 6.6156,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 10,
+      "name": "Arsenal",
+      "profit": 5.862,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Getafe",
+      "profit": 5.2752,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Bayern Munich",
+      "profit": 4.9664,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 18,
+      "name": "Ethereum",
+      "profit": 4.9462,
+      "sport": "Crypto"
+     }
+    ]
+   },
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
   }
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-20T13:24:13.790517+00:00",
+ "last_run": "2026-12-20T13:33:14.180216+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -40829,6 +40926,56 @@
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXLALIGACORNERS-26DEC20ALAELC-11",
+   "entered_at": "2026-12-20T13:33:14.180216+00:00",
+   "entities": [
+    "Alav\u00e9s",
+    "Elche"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC20ALAELC-11\", \"a\"]]",
+   "lane": "corners_fav_fade_all",
+   "logged": "2026-12-20T13:32:35+00:00",
+   "matched": [
+    "Alav\u00e9s",
+    "Elche"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC20ALAELC-11\", \"a\"]]",
+   "price": 0.38,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXLALIGACORNERS-26DEC20GETLEV-11",
+   "entered_at": "2026-12-20T13:33:14.180216+00:00",
+   "entities": [
+    "Getafe",
+    "Levante"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC20GETLEV-11\", \"a\"]]",
+   "lane": "corners_fav_fade_all",
+   "logged": "2026-12-20T13:32:35+00:00",
+   "matched": [
+    "Getafe",
+    "Levante"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC20GETLEV-11\", \"a\"]]",
+   "price": 0.37,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
    "status": "open"
   }
  ],
