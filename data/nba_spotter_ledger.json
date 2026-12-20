@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-20",
  "error": null,
- "last_run": "2026-12-20T18:30:52.936081+00:00",
+ "last_run": "2026-12-20T18:45:40.100673+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -3402,6 +3402,25 @@
    "spread": -7.5,
    "usable": 121
   },
+  "401910149": {
+   "at": "2026-12-20T18:45:40.100673+00:00",
+   "batch": 1,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 3,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "WSH @ BKN",
+   "night": "2026-12-20",
+   "out": 61,
+   "skipped": {
+    "outside 5-60c": 82
+   },
+   "spread": -2.5,
+   "usable": 132
+  },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
    "batch": 2,
@@ -6012,6 +6031,41 @@
       "reb"
      ]
     ]
+   },
+   "spotter_hold_threes": {
+    "n": 0,
+    "players": []
+   },
+   "spotter_spike": {
+    "n": 0,
+    "players": []
+   }
+  },
+  "2026-12-20": {
+   "spotter_fade": {
+    "n": 0,
+    "players": []
+   },
+   "spotter_fade_reb": {
+    "n": 3,
+    "players": [
+     [
+      "4432194",
+      "reb"
+     ],
+     [
+      "4712896",
+      "reb"
+     ],
+     [
+      "5107173",
+      "reb"
+     ]
+    ]
+   },
+   "spotter_hold": {
+    "n": 0,
+    "players": []
    },
    "spotter_hold_threes": {
     "n": 0,
@@ -14468,6 +14522,81 @@
      "unit": "rebounds",
      "why": "came off the bench last game",
      "yes_ask": 0.41
+    },
+    {
+     "bid": 0.44,
+     "edge": 0.0757,
+     "entered": "2026-12-20T18:45:40.100673+00:00",
+     "game": "WSH @ BKN",
+     "game_id": "401910149",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC20WASBKN-BKNDSHARPE20-10",
+     "lead_min": 74.3,
+     "night": "2026-12-20",
+     "p": 0.6257,
+     "pid": "4432194",
+     "player": "Day'Ron Sharpe",
+     "price": 0.56,
+     "rule": "spotter_fade_reb",
+     "rung": 10,
+     "side": "no",
+     "start": "2026-12-20T20:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "BKN",
+     "ticker": "KXNBAREB-26DEC20WASBKN-BKNDSHARPE20-10",
+     "unit": "rebounds",
+     "why": "minutes up on last season",
+     "yes_ask": 0.45
+    },
+    {
+     "bid": 0.54,
+     "edge": 0.0725,
+     "entered": "2026-12-20T18:45:40.100673+00:00",
+     "game": "WSH @ BKN",
+     "game_id": "401910149",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC20WASBKN-BKNNCLOWNEY21-4",
+     "lead_min": 74.3,
+     "night": "2026-12-20",
+     "p": 0.5225,
+     "pid": "4712896",
+     "player": "Noah Clowney",
+     "price": 0.46,
+     "rule": "spotter_fade_reb",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-20T20:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "BKN",
+     "ticker": "KXNBAREB-26DEC20WASBKN-BKNNCLOWNEY21-4",
+     "unit": "rebounds",
+     "why": "opponent gives up a lot of this",
+     "yes_ask": 0.55
+    },
+    {
+     "bid": 0.5,
+     "edge": 0.0609,
+     "entered": "2026-12-20T18:45:40.100673+00:00",
+     "game": "WSH @ BKN",
+     "game_id": "401910149",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC20WASBKN-BKNDWOLF2-6",
+     "lead_min": 74.3,
+     "night": "2026-12-20",
+     "p": 0.5509,
+     "pid": "5107173",
+     "player": "Danny Wolf",
+     "price": 0.5,
+     "rule": "spotter_fade_reb",
+     "rung": 6,
+     "side": "no",
+     "start": "2026-12-20T20:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "BKN",
+     "ticker": "KXNBAREB-26DEC20WASBKN-BKNDWOLF2-6",
+     "unit": "rebounds",
+     "why": "opponent gives up a lot of this",
+     "yes_ask": 0.51
     }
    ]
   },
@@ -15508,6 +15637,81 @@
      "unit": "rebounds",
      "why": "drawn at random from this game's rungs at about the pick's price, NO side",
      "yes_ask": 0.43
+    },
+    {
+     "bid": 0.4,
+     "entered": "2026-12-20T18:45:40.100673+00:00",
+     "game": "WSH @ BKN",
+     "game_id": "401910149",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC20WASBKN-WASADYBANTSA4-8",
+     "lead_min": 74.3,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC20WASBKN-BKNDSHARPE20-10",
+     "night": "2026-12-20",
+     "p": null,
+     "pid": "5142718",
+     "player": "AJ Dybantsa",
+     "price": 0.6,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 8,
+     "side": "no",
+     "start": "2026-12-20T20:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "WSH",
+     "ticker": "KXNBAREB-26DEC20WASBKN-WASADYBANTSA4-8",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.41
+    },
+    {
+     "bid": 0.55,
+     "entered": "2026-12-20T18:45:40.100673+00:00",
+     "game": "WSH @ BKN",
+     "game_id": "401910149",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC20WASBKN-WASASARR20-6",
+     "lead_min": 74.3,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC20WASBKN-BKNNCLOWNEY21-4",
+     "night": "2026-12-20",
+     "p": null,
+     "pid": "5160992",
+     "player": "Alex Sarr",
+     "price": 0.45,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 6,
+     "side": "no",
+     "start": "2026-12-20T20:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "WSH",
+     "ticker": "KXNBAREB-26DEC20WASBKN-WASASARR20-6",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.56
+    },
+    {
+     "bid": 0.55,
+     "entered": "2026-12-20T18:45:40.100673+00:00",
+     "game": "WSH @ BKN",
+     "game_id": "401910149",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC20WASBKN-WASASARR20-6",
+     "lead_min": 74.3,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC20WASBKN-BKNDWOLF2-6",
+     "night": "2026-12-20",
+     "p": null,
+     "pid": "5160992",
+     "player": "Alex Sarr",
+     "price": 0.45,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 6,
+     "side": "no",
+     "start": "2026-12-20T20:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "WSH",
+     "ticker": "KXNBAREB-26DEC20WASBKN-WASASARR20-6",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.56
     }
    ]
   },
@@ -38642,12 +38846,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-16T02:30:35.043864+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-16T02:45:50.952738+00:00",
    "box": 0,
    "due": 1,
@@ -38946,6 +39144,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-20T18:45:40.100673+00:00",
+   "box": 0,
+   "due": 1,
+   "new": 6
   }
  ],
  "schedule": [
