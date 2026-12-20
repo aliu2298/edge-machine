@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-20T14:47:10.802663+00:00",
+ "last_run": "2026-12-20T15:01:42.194367+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -4258,6 +4258,29 @@
      "ticker": "KXEPLTOTAL-26DEC20SUNCRY-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Sunderland v Crystal Palace \u00b7 Under 2.5 NO 0.56"
+    },
+    {
+     "ask": 0.67,
+     "bid": 0.66,
+     "event": "KXEPLTOTAL-26DEC20ARSMUN",
+     "group": "B",
+     "id": "B5X:KXEPLTOTAL-26DEC20ARSMUN",
+     "labels": {
+      "away": "O+D+",
+      "home": "O+D-"
+     },
+     "league": "Premier League",
+     "line": 2.5,
+     "logged": "2026-12-20T15:01:42.194367+00:00",
+     "match": "Arsenal v Manchester United",
+     "price": 0.34,
+     "rule": "B5X",
+     "side": "no",
+     "start": "2026-12-20T16:30Z",
+     "status": "open",
+     "ticker": "KXEPLTOTAL-26DEC20ARSMUN-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Arsenal v Manchester United \u00b7 Under 2.5 NO 0.34"
     }
    ]
   },
@@ -8311,6 +8334,29 @@
      "ticker": "KXBUNDESLIGATOTAL-26DEC20SCFVFB-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "SC Freiburg v VfB Stuttgart \u00b7 Over 3.5 YES 0.38"
+    },
+    {
+     "ask": 0.48,
+     "bid": 0.47,
+     "event": "KXBUNDESLIGATOTAL-26DEC20UNITSG",
+     "group": "B",
+     "id": "X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC20UNITSG",
+     "labels": {
+      "away": "O-D-",
+      "home": "O-D+"
+     },
+     "league": "Bundesliga",
+     "line": 3.5,
+     "logged": "2026-12-20T15:01:42.194367+00:00",
+     "match": "1. FC Union Berlin v TSG Hoffenheim",
+     "price": 0.48,
+     "rule": "X-Bundesliga-3.5-yes",
+     "side": "yes",
+     "start": "2026-12-20T16:30Z",
+     "status": "open",
+     "ticker": "KXBUNDESLIGATOTAL-26DEC20UNITSG-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "1. FC Union Berlin v TSG Hoffenheim \u00b7 Over 3.5 YES 0.48"
     }
    ]
   },
@@ -9378,11 +9424,14 @@
      "line": 3.5,
      "logged": "2026-12-20T11:31:47.606410+00:00",
      "match": "Rayo Vallecano v M\u00e1laga",
+     "payout": 0.0,
      "price": 0.64,
+     "profit": -100.0,
      "rule": "X-LaLiga-3.5-no",
+     "settled": "2026-12-20T15:01:42.194367+00:00",
      "side": "no",
      "start": "2026-12-20T13:00Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXLALIGATOTAL-26DEC20RVCMCF-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Rayo Vallecano v M\u00e1laga \u00b7 Under 3.5 NO 0.64"
@@ -11471,14 +11520,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-19T05:02:01.801189+00:00",
-   "candidates": 0,
-   "due": 0,
-   "labelled": 0,
-   "matched": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-19T09:02:19.392042+00:00",
    "candidates": 0,
    "due": 1,
@@ -11877,6 +11918,14 @@
    "labelled": 4,
    "matched": 1,
    "new": 0
+  },
+  {
+   "at": "2026-12-20T15:01:42.194367+00:00",
+   "candidates": 2,
+   "due": 5,
+   "labelled": 5,
+   "matched": 2,
+   "new": 2
   }
  ],
  "version": "soccer-rules-v1"
