@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-20T15:32:03.546904+00:00",
+ "last_run": "2026-12-20T16:01:59.250622+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -557,6 +557,29 @@
      "ticker": "KXLALIGATOTAL-26DEC14ESPRCC-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Espanyol O-D- v Celta Vigo O-D+ \u00b7 Under 3.5 NO 0.76"
+    },
+    {
+     "ask": 0.25,
+     "bid": 0.24,
+     "event": "KXLALIGATOTAL-26DEC20GETLEV",
+     "group": "A",
+     "id": "A3:KXLALIGATOTAL-26DEC20GETLEV",
+     "labels": {
+      "away": "O-D+",
+      "home": "O-D-"
+     },
+     "league": "La Liga",
+     "line": 3.5,
+     "logged": "2026-12-20T16:01:59.250622+00:00",
+     "match": "Getafe v Levante",
+     "price": 0.76,
+     "rule": "A3",
+     "side": "no",
+     "start": "2026-12-20T17:30Z",
+     "status": "open",
+     "ticker": "KXLALIGATOTAL-26DEC20GETLEV-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Getafe O-D- v Levante O-D+ \u00b7 Under 3.5 NO 0.76"
     }
    ]
   },
@@ -4204,11 +4227,14 @@
      "line": 2.5,
      "logged": "2026-12-20T12:32:00.871502+00:00",
      "match": "Brighton & Hove Albion v Ipswich Town",
+     "payout": 0.0,
      "price": 0.39,
+     "profit": -100.0,
      "rule": "B5X",
+     "settled": "2026-12-20T16:01:59.250622+00:00",
      "side": "no",
      "start": "2026-12-20T14:00Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXEPLTOTAL-26DEC20BRIIPS-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Brighton & Hove Albion v Ipswich Town \u00b7 Under 2.5 NO 0.39"
@@ -9458,6 +9484,52 @@
      "ticker": "KXLALIGATOTAL-26DEC20RCCATM-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Celta Vigo v Atl\u00e9tico Madrid \u00b7 Under 3.5 NO 0.78"
+    },
+    {
+     "ask": 0.29,
+     "bid": 0.28,
+     "event": "KXLALIGATOTAL-26DEC20ALAELC",
+     "group": "B",
+     "id": "X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC20ALAELC",
+     "labels": {
+      "away": "O-D-",
+      "home": "O+D-"
+     },
+     "league": "La Liga",
+     "line": 3.5,
+     "logged": "2026-12-20T16:01:59.250622+00:00",
+     "match": "Alav\u00e9s v Elche",
+     "price": 0.72,
+     "rule": "X-LaLiga-3.5-no",
+     "side": "no",
+     "start": "2026-12-20T17:30Z",
+     "status": "open",
+     "ticker": "KXLALIGATOTAL-26DEC20ALAELC-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Alav\u00e9s v Elche \u00b7 Under 3.5 NO 0.72"
+    },
+    {
+     "ask": 0.25,
+     "bid": 0.24,
+     "event": "KXLALIGATOTAL-26DEC20GETLEV",
+     "group": "B",
+     "id": "X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC20GETLEV",
+     "labels": {
+      "away": "O-D+",
+      "home": "O-D-"
+     },
+     "league": "La Liga",
+     "line": 3.5,
+     "logged": "2026-12-20T16:01:59.250622+00:00",
+     "match": "Getafe v Levante",
+     "price": 0.76,
+     "rule": "X-LaLiga-3.5-no",
+     "side": "no",
+     "start": "2026-12-20T17:30Z",
+     "status": "open",
+     "ticker": "KXLALIGATOTAL-26DEC20GETLEV-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Getafe v Levante \u00b7 Under 3.5 NO 0.76"
     }
    ]
   },
@@ -11477,11 +11549,14 @@
      "line": 2.5,
      "logged": "2026-12-20T12:32:00.871502+00:00",
      "match": "Torino v Cagliari",
+     "payout": 0.0,
      "price": 0.45,
+     "profit": -100.0,
      "rule": "X-SerieA-2.5-yes",
+     "settled": "2026-12-20T16:01:59.250622+00:00",
      "side": "yes",
      "start": "2026-12-20T14:00Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXSERIEATOTAL-26DEC20TORCAG-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Torino v Cagliari \u00b7 Over 2.5 YES 0.45"
@@ -11500,11 +11575,14 @@
      "line": 2.5,
      "logged": "2026-12-20T12:32:00.871502+00:00",
      "match": "Venezia v Monza",
+     "payout": 1.0,
      "price": 0.54,
+     "profit": 79.41,
      "rule": "X-SerieA-2.5-yes",
+     "settled": "2026-12-20T16:01:59.250622+00:00",
      "side": "yes",
      "start": "2026-12-20T14:00Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXSERIEATOTAL-26DEC20VENMON-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Venezia v Monza \u00b7 Over 2.5 YES 0.54"
@@ -11542,14 +11620,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-19T11:02:03.770611+00:00",
-   "candidates": 1,
-   "due": 1,
-   "labelled": 1,
-   "matched": 1,
-   "new": 2
-  },
   {
    "at": "2026-12-19T11:32:10.456502+00:00",
    "candidates": 2,
@@ -11949,6 +12019,14 @@
    "labelled": 4,
    "matched": 3,
    "new": 1
+  },
+  {
+   "at": "2026-12-20T16:01:59.250622+00:00",
+   "candidates": 5,
+   "due": 5,
+   "labelled": 5,
+   "matched": 5,
+   "new": 3
   }
  ],
  "version": "soccer-rules-v1"

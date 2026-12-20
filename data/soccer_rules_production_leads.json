@@ -1,5 +1,5 @@
 {
- "board_built_at": "2026-12-20T16:00:40+00:00",
+ "board_built_at": "2026-12-20T16:02:01+00:00",
  "collector_error": null,
  "collector_healthy": {
   "sr_a2": true,
@@ -256,6 +256,43 @@
    "source": "sr_a6",
    "sport": "soccer_o25",
    "status": "miss"
+  },
+  "2026-12-20|Getafe|Levante|Under 3.5 goals \u00b7 La Liga O\u2212D\u2212 v O\u2212D+ \u00b7 under 3.5": {
+   "away": "Levante",
+   "bet": {
+    "kind": "total_lte",
+    "n": 3
+   },
+   "date": "2026-12-20",
+   "edge_at_log": null,
+   "first_seen": "2026-12-20",
+   "headline": "Under 3.5 goals",
+   "home": "Getafe",
+   "id": "2026-12-20|Getafe|Levante|Under 3.5 goals \u00b7 La Liga O\u2212D\u2212 v O\u2212D+ \u00b7 under 3.5",
+   "kickoff": "2026-12-20T17:30Z",
+   "lane": "production",
+   "last_seen": "2026-12-20",
+   "last_seen_at": "2026-12-20T16:02:01+00:00",
+   "league": "La Liga",
+   "match": "Getafe v Levante",
+   "pair": "sr_a3|soccer_u35",
+   "price_at_log": 0.76,
+   "published_at": "2026-12-20T16:02:01+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 87,
+   "route": {
+    "claim": "Under 3.5 goals",
+    "event": "KXLALIGATOTAL-26DEC20GETLEV",
+    "market": "KXLALIGATOTAL-26DEC20GETLEV-4",
+    "outcome": "Over 3.5 goals scored",
+    "outcome_side": "no",
+    "price_at_log": 0.76,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "sr_a3:KXLALIGATOTAL-26DEC20GETLEV-4",
+   "source": "sr_a3",
+   "sport": "soccer_u35",
+   "status": "pending"
   }
  },
  "pairs": {
@@ -291,9 +328,9 @@
    "ready_at": "2026-11-06T15:00:00+00:00",
    "route": "moved by hand on 2026-11-06",
    "routing": {
-    "leads": 2,
+    "leads": 3,
     "problem": null,
-    "routed": 2,
+    "routed": 3,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -305,7 +342,7 @@
    "sandbox_roi_fee": 0.2851,
    "timing": {
     "late": [],
-    "timed": 0,
+    "timed": 1,
     "under_target": 0
    }
   },
@@ -389,5 +426,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-20T16:00:40+00:00"
+ "updated_at": "2026-12-20T16:02:01+00:00"
 }
