@@ -1,9 +1,9 @@
 {
  "coverage": {
   "boxing": {
-   "kalshi_venue": 1,
-   "polymarket_us": 12,
-   "polymarket_us_listed": 12,
+   "kalshi_venue": 4,
+   "polymarket_us": 11,
+   "polymarket_us_listed": 11,
    "polymarket_us_priced": 8
   },
   "commodities": {
@@ -17,10 +17,10 @@
    "kalshi_venue": 270
   },
   "cricket": {
-   "kalshi_venue": 5,
+   "kalshi_venue": 4,
    "polymarket_us": 11,
    "polymarket_us_listed": 11,
-   "polymarket_us_priced": 7
+   "polymarket_us_priced": 6
   },
   "crypto": {
    "kalshi_venue": 80
@@ -33,7 +33,7 @@
    "kalshi_venue": 275
   },
   "economics": {
-   "kalshi_venue": 34
+   "kalshi_venue": 30
   },
   "finance": {
    "kalshi_venue": 30
@@ -45,19 +45,19 @@
    "polymarket_us_priced": 0
   },
   "nfl": {
-   "kalshi_venue": 0,
+   "kalshi_venue": 1,
    "polymarket_us": 14,
    "polymarket_us_listed": 14,
    "polymarket_us_priced": 14
   },
   "nhl_pl": {
-   "kalshi_venue": 20
+   "kalshi_venue": 14
   },
   "nhl_rest": {
-   "kalshi_venue": 31
+   "kalshi_venue": 25
   },
   "soccer": {
-   "kalshi_venue": 93,
+   "kalshi_venue": 86,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -295,58 +295,58 @@
    "kalshi_venue": 0,
    "polymarket_us": 40,
    "polymarket_us_listed": 123,
-   "polymarket_us_priced": 41
+   "polymarket_us_priced": 42
   },
   "tennis_combo": {
    "combo": 0,
    "legs": 0
   },
   "tennis_pmcombo": {
-   "combo": 5,
-   "legs": 6
+   "combo": 4,
+   "legs": 5
   }
  },
  "feed_status": {},
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-19T23:53:04+00:00",
-   "commodities": "2026-12-19T23:53:04+00:00",
-   "commodities_fav": "2026-12-19T23:53:04+00:00",
-   "cricket": "2026-12-19T23:53:04+00:00",
-   "crypto": "2026-12-19T23:53:04+00:00",
-   "crypto_fav": "2026-12-19T23:53:04+00:00",
-   "economics": "2026-12-19T23:53:04+00:00",
-   "finance": "2026-12-19T23:53:04+00:00",
-   "mma": "2026-12-19T23:53:04+00:00",
-   "nfl": "2026-12-19T23:53:04+00:00",
-   "nhl_pl": "2026-12-19T23:53:04+00:00",
-   "nhl_rest": "2026-12-19T23:53:04+00:00",
-   "soccer": "2026-12-19T23:53:04+00:00",
-   "soccer_btts": "2026-12-19T23:53:04+00:00",
-   "soccer_btts_cup": "2026-12-19T23:53:04+00:00",
+   "boxing": "2026-12-20T00:04:30+00:00",
+   "commodities": "2026-12-20T00:04:30+00:00",
+   "commodities_fav": "2026-12-20T00:04:30+00:00",
+   "cricket": "2026-12-20T00:04:30+00:00",
+   "crypto": "2026-12-20T00:04:30+00:00",
+   "crypto_fav": "2026-12-20T00:04:30+00:00",
+   "economics": "2026-12-20T00:04:30+00:00",
+   "finance": "2026-12-20T00:04:30+00:00",
+   "mma": "2026-12-20T00:04:30+00:00",
+   "nfl": "2026-12-20T00:04:30+00:00",
+   "nhl_pl": "2026-12-20T00:04:30+00:00",
+   "nhl_rest": "2026-12-20T00:04:30+00:00",
+   "soccer": "2026-12-20T00:04:30+00:00",
+   "soccer_btts": "2026-12-20T00:04:30+00:00",
+   "soccer_btts_cup": "2026-12-20T00:04:30+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-19T23:53:04+00:00",
-   "soccer_ftts": "2026-12-19T23:53:04+00:00",
-   "soccer_o15": "2026-12-19T23:53:04+00:00",
-   "soccer_o15_cup": "2026-12-19T23:53:04+00:00",
+   "soccer_corners": "2026-12-20T00:04:30+00:00",
+   "soccer_ftts": "2026-12-20T00:04:30+00:00",
+   "soccer_o15": "2026-12-20T00:04:30+00:00",
+   "soccer_o15_cup": "2026-12-20T00:04:30+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-19T23:53:04+00:00",
-   "soccer_o25_cup": "2026-12-19T23:53:04+00:00",
+   "soccer_o25": "2026-12-20T00:04:30+00:00",
+   "soccer_o25_cup": "2026-12-20T00:04:30+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-19T23:53:04+00:00",
-   "soccer_p05_cup": "2026-12-19T23:53:04+00:00",
+   "soccer_p05": "2026-12-20T00:04:30+00:00",
+   "soccer_p05_cup": "2026-12-20T00:04:30+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2026-12-19T23:53:04+00:00",
+   "soccer_team1": "2026-12-20T00:04:30+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-19T23:53:04+00:00",
+   "soccer_team2": "2026-12-20T00:04:30+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-19T23:53:04+00:00",
-   "soccer_u35_cup": "2026-12-19T23:53:04+00:00",
+   "soccer_u35": "2026-12-20T00:04:30+00:00",
+   "soccer_u35_cup": "2026-12-20T00:04:30+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-19T23:53:04+00:00",
+   "tennis": "2026-12-20T00:04:30+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1373,7 +1373,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-19T23:53:04+00:00",
+   "at": "2026-12-20T00:04:30+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1394,7 +1394,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5183,
+  "runs": 5184,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1406,7 +1406,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-19T23:53:28+00:00"
+  "updated": "2026-12-20T00:04:55+00:00"
  },
  "quotes": [
   {
@@ -169167,82 +169167,6 @@
    "venue_start": null
   },
   {
-   "ask": 0.74,
-   "ask_size": 1404.0,
-   "bet": true,
-   "bid": 0.73,
-   "close_at": "2026-11-04T21:26:28+00:00",
-   "close_price": 0.94,
-   "date": "2026-11-04",
-   "edge": null,
-   "id": "commod_fav_band:KXGOLDD-26NOV0417-T4058",
-   "label": "Will the gold close price be above 4058 USD/t.oz on November 04, 2026 at 5:00 PM EST?",
-   "liquidity": null,
-   "logged": "2026-11-04T18:33:51+00:00",
-   "market_id": "KXGOLDD-26NOV0417-T4058",
-   "pick": "a",
-   "pnl": 35.14,
-   "price": 0.74,
-   "price_a": 0.74,
-   "price_b": 0.27,
-   "price_draw": null,
-   "prob_a": null,
-   "result": "a",
-   "settled": "2026-11-05T00:04:46+00:00",
-   "side_a": "Above $4058",
-   "side_b": "No",
-   "source": "commod_fav_band",
-   "sport": "commodities_fav",
-   "spread": null,
-   "stake": 100.0,
-   "start": "2026-11-04T22:00:00+00:00",
-   "start_source": null,
-   "status": "won",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://kalshi.com/markets/kxgoldd",
-   "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
-   "ask": 0.74,
-   "ask_size": 132.04,
-   "bet": true,
-   "bid": 0.72,
-   "close_at": "2026-11-04T21:26:28+00:00",
-   "close_price": 0.99,
-   "date": "2026-11-04",
-   "edge": null,
-   "id": "commod_fav_band:KXBRENTD-26NOV0417-T94.00",
-   "label": "Will the brent crude oil close price be above 94.00 USD/Bbl on November 04, 2026 at 5:00 P",
-   "liquidity": null,
-   "logged": "2026-11-04T18:57:26+00:00",
-   "market_id": "KXBRENTD-26NOV0417-T94.00",
-   "pick": "a",
-   "pnl": 35.14,
-   "price": 0.74,
-   "price_a": 0.74,
-   "price_b": 0.28,
-   "price_draw": null,
-   "prob_a": null,
-   "result": "a",
-   "settled": "2026-11-05T00:04:50+00:00",
-   "side_a": "Above $94.00",
-   "side_b": "No",
-   "source": "commod_fav_band",
-   "sport": "commodities_fav",
-   "spread": null,
-   "stake": 100.0,
-   "start": "2026-11-04T22:00:00+00:00",
-   "start_source": null,
-   "status": "won",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://kalshi.com/markets/kxbrentd",
-   "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
    "bet": true,
    "close_at": "2026-11-05T19:45:15+00:00",
    "close_price": 0.56,
@@ -184934,39 +184858,6 @@
    "untraded": false,
    "url": "https://kalshi.com/markets/kxxrpd",
    "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-12",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-ufc-roqcon-nilroj-2026-12-12",
-   "label": "Roque Concei\u00e7\u00e3o vs Nilson Rojas",
-   "liquidity": null,
-   "logged": "2026-12-08T22:14:16+00:00",
-   "market_id": "aec-ufc-roqcon-nilroj-2026-12-12",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.67,
-   "price_b": 0.34,
-   "price_draw": null,
-   "prob_a": 0.665,
-   "result": "a",
-   "settled": "2026-12-13T00:04:08+00:00",
-   "side_a": "Roque Concei\u00e7\u00e3o",
-   "side_b": "Nilson Rojas",
-   "source": "polymarket_us",
-   "sport": "mma",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-12T22:00:00+00:00",
-   "start_source": "venue",
-   "status": "graded",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/ufc-roqcon-nilroj-2026-12-12",
-   "venue": "polymarket_us",
    "venue_start": null
   },
   {
@@ -292621,8 +292512,8 @@
    "price_b": 0.43,
    "price_draw": null,
    "prob_a": 0.58,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-20T00:04:33+00:00",
    "side_a": "Anthony Cacace",
    "side_b": "Nick Ball",
    "source": "polymarket_us",
@@ -292631,7 +292522,7 @@
    "stake": 0.0,
    "start": "2026-12-19T19:00:00+00:00",
    "start_source": "venue",
-   "status": "open",
+   "status": "graded",
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/boxing-antcac-nicbal-2026-12-19",
@@ -388332,8 +388223,8 @@
    "price_b": 0.67,
    "price_draw": null,
    "prob_a": 0.335,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-20T00:04:48+00:00",
    "side_a": "Yuki Naito",
    "side_b": "Aoi Ito",
    "source": "polymarket_us",
@@ -388342,7 +388233,7 @@
    "stake": 0.0,
    "start": "2026-12-19T22:00:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "itfwo",
    "uncovered": null,
    "untraded": false,
@@ -401724,6 +401615,40 @@
    "url": "https://kalshi.com/markets/kxnatgasd",
    "venue": "kalshi_binary",
    "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-20",
+   "edge": -0.025,
+   "id": "polymarket_us:aec-itfwo-kseefr-sofjoh-2026-12-20",
+   "label": "Ksenia Efremova vs Sofia Johnson",
+   "liquidity": null,
+   "logged": "2026-12-20T00:04:30+00:00",
+   "market_id": "aec-itfwo-kseefr-sofjoh-2026-12-20",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.46,
+   "price_b": 0.59,
+   "price_draw": null,
+   "prob_a": 0.435,
+   "result": null,
+   "settled": null,
+   "side_a": "Ksenia Efremova",
+   "side_b": "Sofia Johnson",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.05,
+   "stake": 0.0,
+   "start": "2026-12-20T13:30:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "itfwo",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/itfwo-kseefr-sofjoh-2026-12-20",
+   "venue": "polymarket_us",
+   "venue_start": null
   }
  ],
  "retired": {
@@ -401798,14 +401723,14 @@
    "won": 0
   },
   "commod_fav_band": {
-   "bets": 52,
+   "bets": 54,
    "brier_n": 0,
    "brier_sum": 0.0,
-   "pnl": 905.6900000000006,
-   "quotes": 65,
-   "settled": 52,
-   "staked": 5200.0,
-   "won": 46
+   "pnl": 975.9700000000006,
+   "quotes": 67,
+   "settled": 54,
+   "staked": 5400.0,
+   "won": 48
   },
   "commod_nc_no": {
    "bets": 33,
@@ -402229,10 +402154,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 27595,
-   "brier_sum": 5018.993525359772,
+   "brier_n": 27596,
+   "brier_sum": 5019.105750359772,
    "pnl": 0.0,
-   "quotes": 28290,
+   "quotes": 28291,
    "settled": 0,
    "staked": 0.0,
    "won": 0
