@@ -3566,6 +3566,19 @@
    "entries": "entered",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC20BRIIPS\", \"no\"]]": {
+   "at": "2026-12-20T13:04:02.091717+00:00",
+   "mirror": "entered",
+   "pool": "entered"
+  },
+  "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC20NFOEVE\", \"no\"]]": {
+   "at": "2026-12-20T13:04:02.091717+00:00",
+   "pool": "entered"
+  },
+  "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC20SUNCRY\", \"no\"]]": {
+   "at": "2026-12-20T13:04:02.091717+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_rules_ledger.json\", \"B6\", [\"B6:KXLIGUE1TOTAL-26DEC04TFCPSG\", \"yes\"]]": {
    "at": "2026-12-04T18:20:58.789195+00:00",
    "pool": "entered"
@@ -4250,6 +4263,14 @@
   },
   "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC20FIOBFC\", \"yes\"]]": {
    "at": "2026-12-20T10:13:42.278480+00:00",
+   "pool": "entered"
+  },
+  "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC20TORCAG\", \"yes\"]]": {
+   "at": "2026-12-20T13:04:02.091717+00:00",
+   "pool": "entered"
+  },
+  "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC20VENMON\", \"yes\"]]": {
+   "at": "2026-12-20T13:04:02.091717+00:00",
    "pool": "entered"
   },
   "[\"soccer_team_rules_ledger.json\", \"T1\", [\"T1:KXBUNDESLIGATEAMTOTAL-26NOV07RBLFCA:away\", \"yes\"]]": {
@@ -13611,7 +13632,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-20T12:34:01.095377+00:00",
+ "last_run": "2026-12-20T13:04:02.091717+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -19484,6 +19505,94 @@
    },
    "sport": "Soccer",
    "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLTOTAL-26DEC20BRIIPS-3",
+   "entered_at": "2026-12-20T13:04:02.091717+00:00",
+   "entities": [
+    "Brighton & Hove Albion",
+    "Ipswich Town"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC20BRIIPS\", \"no\"]]",
+   "lane": "B5X",
+   "logged": "2026-12-20T12:32:00.871502+00:00",
+   "matched": [
+    "Ipswich Town"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC20BRIIPS\", \"no\"]]",
+   "price": 0.39,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": {
+    "as_of": "2026-12-20T12:32:00.871502+00:00",
+    "names": [
+     {
+      "bets": 6,
+      "name": "Napoli",
+      "profit": -6.0,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Werder Bremen",
+      "profit": -4.8966,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 10,
+      "name": "Osasuna",
+      "profit": -4.1088,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 10,
+      "name": "Barcelona",
+      "profit": -3.7767,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "M\u00e1laga",
+      "profit": -3.0791,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 5,
+      "name": "Manchester United",
+      "profit": -3.0295,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Newcastle United",
+      "profit": -2.5743,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 5,
+      "name": "Ipswich Town",
+      "profit": -2.4779,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Sevilla",
+      "profit": -2.0286,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "AC Milan",
+      "profit": -1.8028,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
    "status": "open"
   }
  ],
@@ -40566,6 +40675,131 @@
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLTOTAL-26DEC20BRIIPS-3",
+   "entered_at": "2026-12-20T13:04:02.091717+00:00",
+   "entities": [
+    "Brighton & Hove Albion",
+    "Ipswich Town"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC20BRIIPS\", \"no\"]]",
+   "lane": "B5X",
+   "logged": "2026-12-20T12:32:00.871502+00:00",
+   "matched": [
+    "Brighton & Hove Albion",
+    "Ipswich Town"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC20BRIIPS\", \"no\"]]",
+   "price": 0.39,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLTOTAL-26DEC20NFOEVE-3",
+   "entered_at": "2026-12-20T13:04:02.091717+00:00",
+   "entities": [
+    "Nottingham Forest",
+    "Everton"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC20NFOEVE\", \"no\"]]",
+   "lane": "B5X",
+   "logged": "2026-12-20T12:32:00.871502+00:00",
+   "matched": [
+    "Everton",
+    "Nottingham Forest"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC20NFOEVE\", \"no\"]]",
+   "price": 0.56,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLTOTAL-26DEC20SUNCRY-3",
+   "entered_at": "2026-12-20T13:04:02.091717+00:00",
+   "entities": [
+    "Sunderland",
+    "Crystal Palace"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC20SUNCRY\", \"no\"]]",
+   "lane": "B5X",
+   "logged": "2026-12-20T12:32:00.871502+00:00",
+   "matched": [
+    "Crystal Palace",
+    "Sunderland"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC20SUNCRY\", \"no\"]]",
+   "price": 0.56,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXSERIEATOTAL-26DEC20TORCAG-3",
+   "entered_at": "2026-12-20T13:04:02.091717+00:00",
+   "entities": [
+    "Torino",
+    "Cagliari"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC20TORCAG\", \"yes\"]]",
+   "lane": "X-SerieA-2.5-yes",
+   "logged": "2026-12-20T12:32:00.871502+00:00",
+   "matched": [
+    "Cagliari",
+    "Torino"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC20TORCAG\", \"yes\"]]",
+   "price": 0.45,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXSERIEATOTAL-26DEC20VENMON-3",
+   "entered_at": "2026-12-20T13:04:02.091717+00:00",
+   "entities": [
+    "Venezia",
+    "Monza"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC20VENMON\", \"yes\"]]",
+   "lane": "X-SerieA-2.5-yes",
+   "logged": "2026-12-20T12:32:00.871502+00:00",
+   "matched": [
+    "Monza",
+    "Venezia"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC20VENMON\", \"yes\"]]",
+   "price": 0.54,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
    "status": "open"
   }
  ],
