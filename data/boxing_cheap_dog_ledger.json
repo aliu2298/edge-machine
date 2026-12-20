@@ -4515,7 +4515,10 @@
   "KXBOXING-26DEC19LYNCHWALSH": "2026-12-19T18:36:56.547501+00:00",
   "KXBOXING-26DEC19RAMOSHOGAN": "2026-12-20T00:01:03.260887+00:00",
   "KXBOXING-26DEC19TURNERMCKENN": "2026-12-19T18:00:58.223374+00:00",
+  "KXBOXING-26DEC20ALLOTEEDWARD": "2026-12-20T21:01:00.664319+00:00",
+  "KXBOXING-26DEC20KAMOKOQUARTE": "2026-12-20T21:01:00.664319+00:00",
   "KXBOXING-26DEC20LARTEYKINDA": "2026-12-20T20:00:58.181216+00:00",
+  "KXBOXING-26DEC20TAKYIBELLOT": "2026-12-20T21:01:00.664319+00:00",
   "KXBOXING-26NOV06AOKUSOKHAHRA": "2026-11-06T08:00:17.982079+00:00",
   "KXBOXING-26NOV06FADELKUMAR": "2026-11-06T06:00:20.435378+00:00",
   "KXBOXING-26NOV06GALLENASOFAS": "2026-11-06T09:31:52.370870+00:00",
@@ -4638,16 +4641,16 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-20T20:00:58.181216+00:00",
+ "last_success": "2026-12-20T21:01:00.664319+00:00",
  "observations": {
-  "at": "2026-12-20T20:00:58.181216+00:00",
+  "at": "2026-12-20T21:01:00.664319+00:00",
   "entered": 0,
-  "events": 7,
+  "events": 9,
   "filled": 0,
   "no_start": 0,
-  "skipped": 2,
+  "skipped": 6,
   "unverified": 2,
-  "waiting": 8
+  "waiting": 5
  },
  "skips": {
   "KXBOXING-26DEC04ALIATKINS-ALI": {
@@ -6096,6 +6099,30 @@
    "start": "2026-12-19T18:10:00+00:00",
    "word": "Henry Turner"
   },
+  "KXBOXING-26DEC20ALLOTEEDWARD-ALLOTE": {
+   "event": "KXBOXING-26DEC20ALLOTEEDWARD",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-20T21:40:00+00:00",
+   "word": "Theophilous Kpakpo Allotey"
+  },
+  "KXBOXING-26DEC20ALLOTEEDWARD-EDWARD": {
+   "event": "KXBOXING-26DEC20ALLOTEEDWARD",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-20T21:40:00+00:00",
+   "word": "Charlie Edwards"
+  },
+  "KXBOXING-26DEC20KAMOKOQUARTE-KAMOKO": {
+   "event": "KXBOXING-26DEC20KAMOKOQUARTE",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-20T21:20:00+00:00",
+   "word": "Abu Kamoko"
+  },
+  "KXBOXING-26DEC20KAMOKOQUARTE-QUARTE": {
+   "event": "KXBOXING-26DEC20KAMOKOQUARTE",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-20T21:20:00+00:00",
+   "word": "Abdul Aziz Quartey"
+  },
   "KXBOXING-26DEC20LARTEYKINDA-KINDA": {
    "event": "KXBOXING-26DEC20LARTEYKINDA",
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
@@ -6107,6 +6134,18 @@
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
    "start": "2026-12-20T20:40:00+00:00",
    "word": "Jerry Lartey"
+  },
+  "KXBOXING-26DEC20TAKYIBELLOT-BELLOT": {
+   "event": "KXBOXING-26DEC20TAKYIBELLOT",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-20T21:00:00+00:00",
+   "word": "Reece Bellotti"
+  },
+  "KXBOXING-26DEC20TAKYIBELLOT-TAKYI": {
+   "event": "KXBOXING-26DEC20TAKYIBELLOT",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-20T21:00:00+00:00",
+   "word": "Samuel Takyi"
   },
   "KXBOXING-26NOV06AOKUSOKHAHRA-AOKUSO": {
    "event": "KXBOXING-26NOV06AOKUSOKHAHRA",
