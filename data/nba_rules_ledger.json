@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-20T17:56:10.104721+00:00",
+ "last_run": "2026-12-20T18:30:38.212936+00:00",
  "rules": {
   "R1": {
    "picks": [
@@ -3090,6 +3090,50 @@
      "ticker": "KXNBATEAMTOTAL-26DEC16LACCHA-LAC99",
      "title": "Los Angeles C over 98.5 points",
      "why": "LAC O-D- v CHA O-D- \u00b7 cheapest NO 0.31 at 98.5"
+    },
+    {
+     "game": "401910149",
+     "id": "R4:KXNBATEAMTOTAL-26DEC20WASBKN-BKN105",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D+",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-20T18:30:38.212936+00:00",
+     "match": "WSH @ BKN",
+     "price": 0.25,
+     "rule": "R4",
+     "side": "no",
+     "start": "2026-12-20T20:00Z",
+     "status": "open",
+     "strike": 104.5,
+     "team": "BKN",
+     "ticker": "KXNBATEAMTOTAL-26DEC20WASBKN-BKN105",
+     "title": "Brooklyn over 104.5 points",
+     "why": "BKN O-D- v WSH O-D- \u00b7 cheapest NO 0.25 at 104.5"
+    },
+    {
+     "game": "401910149",
+     "id": "R4:KXNBATEAMTOTAL-26DEC20WASBKN-WAS104",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D+",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-20T18:30:38.212936+00:00",
+     "match": "WSH @ BKN",
+     "price": 0.27,
+     "rule": "R4",
+     "side": "no",
+     "start": "2026-12-20T20:00Z",
+     "status": "open",
+     "strike": 103.5,
+     "team": "WSH",
+     "ticker": "KXNBATEAMTOTAL-26DEC20WASBKN-WAS104",
+     "title": "Washington over 103.5 points",
+     "why": "WSH O-D- v BKN O-D- \u00b7 cheapest NO 0.27 at 103.5"
     }
    ]
   },
@@ -7702,16 +7746,55 @@
      "ticker": "KXNBATEAMTOTAL-26DEC19CHIDAL-CHI110",
      "title": "Chicago over 109.5 points",
      "why": "CHI O+D- v DAL O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.45"
+    },
+    {
+     "game": "401910149",
+     "id": "R7:KXNBATEAMTOTAL-26DEC20WASBKN-BKN111",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D+",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-20T18:30:38.212936+00:00",
+     "match": "WSH @ BKN",
+     "price": 0.45,
+     "rule": "R7",
+     "side": "no",
+     "start": "2026-12-20T20:00Z",
+     "status": "open",
+     "strike": 110.5,
+     "team": "BKN",
+     "ticker": "KXNBATEAMTOTAL-26DEC20WASBKN-BKN111",
+     "title": "Brooklyn over 110.5 points",
+     "why": "BKN O-D- v WSH O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.45"
+    },
+    {
+     "game": "401910149",
+     "id": "R7:KXNBATEAMTOTAL-26DEC20WASBKN-WAS110",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D+",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-20T18:30:38.212936+00:00",
+     "match": "WSH @ BKN",
+     "price": 0.47,
+     "rule": "R7",
+     "side": "no",
+     "start": "2026-12-20T20:00Z",
+     "status": "open",
+     "strike": 109.5,
+     "team": "WSH",
+     "ticker": "KXNBATEAMTOTAL-26DEC20WASBKN-WAS110",
+     "title": "Washington over 109.5 points",
+     "why": "WSH O-D- v BKN O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.47"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-12-17T00:30:34.356847+00:00",
-   "due": 5,
-   "new": 0
-  },
   {
    "at": "2026-12-17T01:00:45.197542+00:00",
    "due": 2,
@@ -7961,6 +8044,11 @@
    "at": "2026-12-20T17:56:10.104721+00:00",
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-20T18:30:38.212936+00:00",
+   "due": 1,
+   "new": 4
   }
  ],
  "version": "nba-rules-v1"
