@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-20T09:47:11.422463+00:00",
+ "last_run": "2026-12-20T10:02:01.055572+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -11249,6 +11249,29 @@
      "ticker": "KXSERIEATOTAL-26DEC19ROMJUV-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "AS Roma v Juventus \u00b7 Over 2.5 YES 0.58"
+    },
+    {
+     "ask": 0.5,
+     "bid": 0.49,
+     "event": "KXSERIEATOTAL-26DEC20FIOBFC",
+     "group": "B",
+     "id": "X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC20FIOBFC",
+     "labels": {
+      "away": "O+D-",
+      "home": "O-D+"
+     },
+     "league": "Serie A",
+     "line": 2.5,
+     "logged": "2026-12-20T10:02:01.055572+00:00",
+     "match": "Fiorentina v Bologna",
+     "price": 0.5,
+     "rule": "X-SerieA-2.5-yes",
+     "side": "yes",
+     "start": "2026-12-20T11:30Z",
+     "status": "open",
+     "ticker": "KXSERIEATOTAL-26DEC20FIOBFC-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Fiorentina v Bologna \u00b7 Over 2.5 YES 0.50"
     }
    ]
   },
@@ -11260,14 +11283,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-18T17:32:16.683128+00:00",
-   "candidates": 0,
-   "due": 1,
-   "labelled": 1,
-   "matched": 0,
-   "new": 0
-  },
   {
    "at": "2026-12-18T18:01:57.590098+00:00",
    "candidates": 1,
@@ -11667,6 +11682,14 @@
    "labelled": 2,
    "matched": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-20T10:02:01.055572+00:00",
+   "candidates": 1,
+   "due": 3,
+   "labelled": 3,
+   "matched": 1,
+   "new": 1
   }
  ],
  "version": "soccer-rules-v1"
