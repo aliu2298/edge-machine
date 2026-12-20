@@ -4342,6 +4342,9 @@
    "last_trade_at": "2026-12-20T00:01:00+00:00",
    "legs": [
     {
+     "fill_px": 0.26,
+     "fill_volume": 12691.87,
+     "filled_at": "2026-12-20T04:20:00+00:00",
      "multiple": 2.0,
      "share": 0.5,
      "target": 0.26
@@ -4628,12 +4631,12 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-20T04:01:03.491978+00:00",
+ "last_success": "2026-12-20T05:01:01.995604+00:00",
  "observations": {
-  "at": "2026-12-20T04:01:03.491978+00:00",
+  "at": "2026-12-20T05:01:01.995604+00:00",
   "entered": 0,
-  "events": 9,
-  "filled": 0,
+  "events": 7,
+  "filled": 1,
   "no_start": 0,
   "skipped": 0,
   "unverified": 2,
