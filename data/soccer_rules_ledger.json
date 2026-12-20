@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-20T11:02:16.988807+00:00",
+ "last_run": "2026-12-20T11:31:47.606410+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -9271,6 +9271,29 @@
      "ticker": "KXLALIGATOTAL-26DEC19BARRSO-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Barcelona v Real Sociedad \u00b7 Under 3.5 NO 0.32"
+    },
+    {
+     "ask": 0.37,
+     "bid": 0.36,
+     "event": "KXLALIGATOTAL-26DEC20RVCMCF",
+     "group": "B",
+     "id": "X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC20RVCMCF",
+     "labels": {
+      "away": "O-D+",
+      "home": "O-D-"
+     },
+     "league": "La Liga",
+     "line": 3.5,
+     "logged": "2026-12-20T11:31:47.606410+00:00",
+     "match": "Rayo Vallecano v M\u00e1laga",
+     "price": 0.64,
+     "rule": "X-LaLiga-3.5-no",
+     "side": "no",
+     "start": "2026-12-20T13:00Z",
+     "status": "open",
+     "ticker": "KXLALIGATOTAL-26DEC20RVCMCF-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Rayo Vallecano v M\u00e1laga \u00b7 Under 3.5 NO 0.64"
     }
    ]
   },
@@ -11284,14 +11307,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-18T19:01:58.537717+00:00",
-   "candidates": 2,
-   "due": 2,
-   "labelled": 2,
-   "matched": 2,
-   "new": 0
-  },
-  {
    "at": "2026-12-18T19:31:58.838568+00:00",
    "candidates": 0,
    "due": 0,
@@ -11690,6 +11705,14 @@
    "labelled": 2,
    "matched": 1,
    "new": 0
+  },
+  {
+   "at": "2026-12-20T11:31:47.606410+00:00",
+   "candidates": 1,
+   "due": 3,
+   "labelled": 3,
+   "matched": 1,
+   "new": 1
   }
  ],
  "version": "soccer-rules-v1"
