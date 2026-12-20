@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-20T12:32:00.871502+00:00",
+ "last_run": "2026-12-20T13:01:54.369538+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -8288,6 +8288,29 @@
      "ticker": "KXBUNDESLIGATOTAL-26DEC19RBLBVB-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "RB Leipzig v Borussia Dortmund \u00b7 Over 3.5 YES 0.57"
+    },
+    {
+     "ask": 0.38,
+     "bid": 0.37,
+     "event": "KXBUNDESLIGATOTAL-26DEC20SCFVFB",
+     "group": "B",
+     "id": "X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC20SCFVFB",
+     "labels": {
+      "away": "O-D-",
+      "home": "O+D-"
+     },
+     "league": "Bundesliga",
+     "line": 3.5,
+     "logged": "2026-12-20T13:01:54.369538+00:00",
+     "match": "SC Freiburg v VfB Stuttgart",
+     "price": 0.38,
+     "rule": "X-Bundesliga-3.5-yes",
+     "side": "yes",
+     "start": "2026-12-20T14:30Z",
+     "status": "open",
+     "ticker": "KXBUNDESLIGATOTAL-26DEC20SCFVFB-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "SC Freiburg v VfB Stuttgart \u00b7 Over 3.5 YES 0.38"
     }
    ]
   },
@@ -11422,14 +11445,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-18T21:01:54.675617+00:00",
-   "candidates": 0,
-   "due": 0,
-   "labelled": 0,
-   "matched": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-18T22:02:12.562517+00:00",
    "candidates": 0,
    "due": 0,
@@ -11828,6 +11843,14 @@
    "labelled": 9,
    "matched": 6,
    "new": 5
+  },
+  {
+   "at": "2026-12-20T13:01:54.369538+00:00",
+   "candidates": 6,
+   "due": 9,
+   "labelled": 9,
+   "matched": 6,
+   "new": 1
   }
  ],
  "version": "soccer-rules-v1"
