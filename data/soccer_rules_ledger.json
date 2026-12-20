@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-20T19:17:01.164265+00:00",
+ "last_run": "2026-12-20T19:31:52.206124+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -9540,11 +9540,14 @@
      "line": 3.5,
      "logged": "2026-12-20T16:01:59.250622+00:00",
      "match": "Alav\u00e9s v Elche",
+     "payout": 1.0,
      "price": 0.72,
+     "profit": 36.22,
      "rule": "X-LaLiga-3.5-no",
+     "settled": "2026-12-20T19:31:52.206124+00:00",
      "side": "no",
      "start": "2026-12-20T17:30Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLALIGATOTAL-26DEC20ALAELC-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Alav\u00e9s v Elche \u00b7 Under 3.5 NO 0.72"
@@ -11711,14 +11714,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-19T14:46:49.610893+00:00",
-   "candidates": 1,
-   "due": 3,
-   "labelled": 3,
-   "matched": 1,
-   "new": 0
-  },
-  {
    "at": "2026-12-19T15:02:14.260469+00:00",
    "candidates": 0,
    "due": 2,
@@ -12116,6 +12111,14 @@
    "due": 3,
    "labelled": 3,
    "matched": 2,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T19:31:52.206124+00:00",
+   "candidates": 1,
+   "due": 2,
+   "labelled": 2,
+   "matched": 1,
    "new": 0
   }
  ],
