@@ -13714,9 +13714,9 @@
    ],
    "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC20GETLEV-11\", \"a\"]]",
    "price": 0.37,
-   "profit": null,
+   "profit": -1.0,
    "scope": "soccer_corners",
-   "settled": null,
+   "settled": "2026-12-20T19:37:01+00:00",
    "side": "a",
    "snapshot": {
     "as_of": "2026-12-20T13:32:35+00:00",
@@ -13785,7 +13785,7 @@
    },
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXEPLTOTAL-26DEC20ARSMUN-3",
@@ -13966,7 +13966,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-20T19:26:42.112434+00:00",
+ "last_run": "2026-12-20T19:37:04.476448+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -41353,14 +41353,14 @@
    ],
    "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC20ALAELC-11\", \"a\"]]",
    "price": 0.38,
-   "profit": null,
+   "profit": -1.0,
    "scope": "soccer_corners",
-   "settled": null,
+   "settled": "2026-12-20T19:37:01+00:00",
    "side": "a",
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXLALIGACORNERS-26DEC20GETLEV-11",
@@ -41378,14 +41378,14 @@
    ],
    "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC20GETLEV-11\", \"a\"]]",
    "price": 0.37,
-   "profit": null,
+   "profit": -1.0,
    "scope": "soccer_corners",
-   "settled": null,
+   "settled": "2026-12-20T19:37:01+00:00",
    "side": "a",
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXLALIGATOTAL-26DEC20RCCATM-4",
@@ -41553,14 +41553,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-no\", [\"X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC20ALAELC\", \"no\"]]",
    "price": 0.72,
-   "profit": null,
+   "profit": 0.3622,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-20T19:31:52.206124+00:00",
    "side": "no",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXBUNDESLIGATOTAL-26DEC20SCHBMG-4",
