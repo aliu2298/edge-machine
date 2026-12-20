@@ -395,9 +395,9 @@
    },
    {
     "median": -0.5,
-    "n": 15,
+    "n": 16,
     "name": "Bologna",
-    "rate": 0.4,
+    "rate": 0.4375,
     "safe": null
    },
    {
@@ -472,9 +472,9 @@
    },
    {
     "median": -0.5,
-    "n": 15,
+    "n": 16,
     "name": "Fiorentina",
-    "rate": 0.3333,
+    "rate": 0.3125,
     "safe": null
    },
    {
@@ -797,13 +797,6 @@
    {
     "median": 1.5,
     "n": 15,
-    "name": "Bologna",
-    "rate": 0.8,
-    "safe": 4.5
-   },
-   {
-    "median": 1.5,
-    "n": 15,
     "name": "Brighton & Hove Albion",
     "rate": 0.7333,
     "safe": 5.5
@@ -1014,6 +1007,13 @@
    {
     "median": 1.0,
     "n": 16,
+    "name": "Bologna",
+    "rate": 0.75,
+    "safe": 4.5
+   },
+   {
+    "median": 1.0,
+    "n": 16,
     "name": "Brentford",
     "rate": 0.6875,
     "safe": 4.5
@@ -1150,13 +1150,6 @@
     "name": "FC Cologne",
     "rate": 0.6429,
     "safe": 5.5
-   },
-   {
-    "median": 0.5,
-    "n": 15,
-    "name": "Fiorentina",
-    "rate": 0.5333,
-    "safe": 4.5
    },
    {
     "median": 0.5,
@@ -1325,6 +1318,13 @@
     "name": "Coventry City",
     "rate": 0.5,
     "safe": 5.5
+   },
+   {
+    "median": 0.0,
+    "n": 16,
+    "name": "Fiorentina",
+    "rate": 0.5,
+    "safe": 4.5
    },
    {
     "median": 0.0,
@@ -1560,8 +1560,8 @@
   ]
  },
  "error": null,
- "games_through": "2026-12-19",
- "last_run": "2026-12-20T13:26:34.615176+00:00",
+ "games_through": "2026-12-20",
+ "last_run": "2026-12-20T13:45:37.389040+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -14920,11 +14920,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-13T13:36:45.995027+00:00",
-   "due": 1,
-   "new": 0
-  },
-  {
    "at": "2026-12-13T13:45:31.072522+00:00",
    "due": 1,
    "new": 0
@@ -15172,6 +15167,11 @@
   {
    "at": "2026-12-20T13:26:34.615176+00:00",
    "due": 5,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T13:45:37.389040+00:00",
+   "due": 1,
    "new": 0
   }
  ],
@@ -15769,11 +15769,11 @@
     "since": "2026-09-19"
    },
    {
-    "hits": 6,
-    "n": 15,
+    "hits": 7,
+    "n": 16,
     "name": "Bologna",
     "qualifies": false,
-    "rate": 0.4,
+    "rate": 0.4375,
     "since": null
    },
    {
@@ -15802,10 +15802,10 @@
    },
    {
     "hits": 5,
-    "n": 15,
+    "n": 16,
     "name": "Fiorentina",
     "qualifies": false,
-    "rate": 0.3333333333333333,
+    "rate": 0.3125,
     "since": null
    },
    {
@@ -16660,10 +16660,10 @@
    },
    {
     "hits": 12,
-    "n": 15,
+    "n": 16,
     "name": "Bologna",
     "qualifies": false,
-    "rate": 0.8,
+    "rate": 0.75,
     "since": null
    },
    {
@@ -16692,10 +16692,10 @@
    },
    {
     "hits": 8,
-    "n": 15,
+    "n": 16,
     "name": "Fiorentina",
     "qualifies": false,
-    "rate": 0.5333333333333333,
+    "rate": 0.5,
     "since": null
    },
    {
