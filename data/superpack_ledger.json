@@ -13966,7 +13966,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-21T00:03:59.241011+00:00",
+ "last_run": "2026-12-21T00:11:54.073464+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -41626,14 +41626,14 @@
    ],
    "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXBTCD-26DEC2017-T46999.99\", \"b\"]]",
    "price": 0.77,
-   "profit": null,
+   "profit": 0.2987,
    "scope": "crypto_fav",
-   "settled": null,
+   "settled": "2026-12-21T00:11:50+00:00",
    "side": "b",
    "snapshot": null,
    "sport": "Crypto",
    "src": "sandbox",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXLALIGATOTAL-26DEC20DEPRMA-4",
