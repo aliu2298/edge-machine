@@ -482,6 +482,21 @@
    "entries": "entered",
    "pool": "entered"
   },
+  "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26DEC21-3.2600\", \"no\"]]": {
+   "at": "2026-12-21T17:12:39.129484+00:00",
+   "entries": "entered",
+   "pool": "entered"
+  },
+  "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26DEC21-3.2800\", \"no\"]]": {
+   "at": "2026-12-21T17:12:39.129484+00:00",
+   "entries": "entered",
+   "pool": "entered"
+  },
+  "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26DEC21-3.3000\", \"no\"]]": {
+   "at": "2026-12-21T17:12:39.129484+00:00",
+   "entries": "entered",
+   "pool": "entered"
+  },
   "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26NOV09-4.0050\", \"no\"]]": {
    "at": "2026-11-09T17:08:56.156291+00:00",
    "pool": "entered"
@@ -14075,11 +14090,272 @@
    "sport": "Soccer",
    "src": "sandbox",
    "status": "open"
+  },
+  {
+   "contract": "KXAAAGASW-26DEC21-3.2600",
+   "entered_at": "2026-12-21T17:12:39.129484+00:00",
+   "entities": [
+    "AAA gas"
+   ],
+   "id": "superpack:[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26DEC21-3.2600\", \"no\"]]",
+   "lane": "gas_week_cheap_no_ledger.json",
+   "logged": "2026-12-14T14:16:00+00:00",
+   "matched": [
+    "AAA gas"
+   ],
+   "pid": "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26DEC21-3.2600\", \"no\"]]",
+   "price": null,
+   "profit": -1.0,
+   "scope": null,
+   "settled": "2026-12-21T17:12:39.129484+00:00",
+   "side": "no",
+   "snapshot": {
+    "as_of": "2026-12-14T14:16:00+00:00",
+    "names": [
+     {
+      "bets": 65,
+      "name": "AAA gas",
+      "profit": 8.6082,
+      "sport": "Commodities"
+     },
+     {
+      "bets": 7,
+      "name": "Hull City",
+      "profit": 7.8478,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Real Betis",
+      "profit": 7.2738,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Real Sociedad",
+      "profit": 6.9198,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Liverpool",
+      "profit": 6.44,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 10,
+      "name": "Arsenal",
+      "profit": 5.862,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "AFC Bournemouth",
+      "profit": 5.6059,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Getafe",
+      "profit": 5.2752,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Manchester City",
+      "profit": 5.0121,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 5,
+      "name": "Bayern Munich",
+      "profit": 4.7794,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Commodities",
+   "src": "contract",
+   "status": "lost"
+  },
+  {
+   "contract": "KXAAAGASW-26DEC21-3.2800",
+   "entered_at": "2026-12-21T17:12:39.129484+00:00",
+   "entities": [
+    "AAA gas"
+   ],
+   "id": "superpack:[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26DEC21-3.2800\", \"no\"]]",
+   "lane": "gas_week_cheap_no_ledger.json",
+   "logged": "2026-12-14T14:16:00+00:00",
+   "matched": [
+    "AAA gas"
+   ],
+   "pid": "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26DEC21-3.2800\", \"no\"]]",
+   "price": null,
+   "profit": -1.0,
+   "scope": null,
+   "settled": "2026-12-21T17:12:39.129484+00:00",
+   "side": "no",
+   "snapshot": {
+    "as_of": "2026-12-14T14:16:00+00:00",
+    "names": [
+     {
+      "bets": 65,
+      "name": "AAA gas",
+      "profit": 8.6082,
+      "sport": "Commodities"
+     },
+     {
+      "bets": 7,
+      "name": "Hull City",
+      "profit": 7.8478,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Real Betis",
+      "profit": 7.2738,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Real Sociedad",
+      "profit": 6.9198,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Liverpool",
+      "profit": 6.44,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 10,
+      "name": "Arsenal",
+      "profit": 5.862,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "AFC Bournemouth",
+      "profit": 5.6059,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Getafe",
+      "profit": 5.2752,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Manchester City",
+      "profit": 5.0121,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 5,
+      "name": "Bayern Munich",
+      "profit": 4.7794,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Commodities",
+   "src": "contract",
+   "status": "lost"
+  },
+  {
+   "contract": "KXAAAGASW-26DEC21-3.3000",
+   "entered_at": "2026-12-21T17:12:39.129484+00:00",
+   "entities": [
+    "AAA gas"
+   ],
+   "id": "superpack:[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26DEC21-3.3000\", \"no\"]]",
+   "lane": "gas_week_cheap_no_ledger.json",
+   "logged": "2026-12-14T14:27:00+00:00",
+   "matched": [
+    "AAA gas"
+   ],
+   "pid": "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26DEC21-3.3000\", \"no\"]]",
+   "price": null,
+   "profit": -1.0,
+   "scope": null,
+   "settled": "2026-12-21T17:12:39.129484+00:00",
+   "side": "no",
+   "snapshot": {
+    "as_of": "2026-12-14T14:27:00+00:00",
+    "names": [
+     {
+      "bets": 65,
+      "name": "AAA gas",
+      "profit": 8.6082,
+      "sport": "Commodities"
+     },
+     {
+      "bets": 7,
+      "name": "Hull City",
+      "profit": 7.8478,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Real Betis",
+      "profit": 7.2738,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Real Sociedad",
+      "profit": 6.9198,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Liverpool",
+      "profit": 6.44,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 10,
+      "name": "Arsenal",
+      "profit": 5.862,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "AFC Bournemouth",
+      "profit": 5.6059,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Getafe",
+      "profit": 5.2752,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Manchester City",
+      "profit": 5.0121,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 5,
+      "name": "Bayern Munich",
+      "profit": 4.7794,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Commodities",
+   "src": "contract",
+   "status": "lost"
   }
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-21T17:05:19.622966+00:00",
+ "last_run": "2026-12-21T17:12:39.129484+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -41787,14 +42063,14 @@
    ],
    "pid": "[\"daily\", \"econ_nc_yes\", [\"KXDIESELD-26DEC21-T5.020\", \"yes\"]]",
    "price": 0.97,
-   "profit": null,
+   "profit": 0.0288,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-21T17:01:08.313095+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Commodities",
    "src": "daily",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXSAUDIPLTOTAL-26DEC21RIYHIL-3",
@@ -41895,6 +42171,75 @@
    "sport": "Soccer",
    "src": "sandbox",
    "status": "open"
+  },
+  {
+   "contract": "KXAAAGASW-26DEC21-3.2600",
+   "entered_at": "2026-12-21T17:12:39.129484+00:00",
+   "entities": [
+    "AAA gas"
+   ],
+   "id": "superpack:[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26DEC21-3.2600\", \"no\"]]",
+   "lane": "gas_week_cheap_no_ledger.json",
+   "logged": "2026-12-14T14:16:00+00:00",
+   "matched": [
+    "AAA gas"
+   ],
+   "pid": "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26DEC21-3.2600\", \"no\"]]",
+   "price": null,
+   "profit": -1.0,
+   "scope": null,
+   "settled": "2026-12-21T17:12:39.129484+00:00",
+   "side": "no",
+   "snapshot": null,
+   "sport": "Commodities",
+   "src": "contract",
+   "status": "lost"
+  },
+  {
+   "contract": "KXAAAGASW-26DEC21-3.2800",
+   "entered_at": "2026-12-21T17:12:39.129484+00:00",
+   "entities": [
+    "AAA gas"
+   ],
+   "id": "superpack:[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26DEC21-3.2800\", \"no\"]]",
+   "lane": "gas_week_cheap_no_ledger.json",
+   "logged": "2026-12-14T14:16:00+00:00",
+   "matched": [
+    "AAA gas"
+   ],
+   "pid": "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26DEC21-3.2800\", \"no\"]]",
+   "price": null,
+   "profit": -1.0,
+   "scope": null,
+   "settled": "2026-12-21T17:12:39.129484+00:00",
+   "side": "no",
+   "snapshot": null,
+   "sport": "Commodities",
+   "src": "contract",
+   "status": "lost"
+  },
+  {
+   "contract": "KXAAAGASW-26DEC21-3.3000",
+   "entered_at": "2026-12-21T17:12:39.129484+00:00",
+   "entities": [
+    "AAA gas"
+   ],
+   "id": "superpack:[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26DEC21-3.3000\", \"no\"]]",
+   "lane": "gas_week_cheap_no_ledger.json",
+   "logged": "2026-12-14T14:27:00+00:00",
+   "matched": [
+    "AAA gas"
+   ],
+   "pid": "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26DEC21-3.3000\", \"no\"]]",
+   "price": null,
+   "profit": -1.0,
+   "scope": null,
+   "settled": "2026-12-21T17:12:39.129484+00:00",
+   "side": "no",
+   "snapshot": null,
+   "sport": "Commodities",
+   "src": "contract",
+   "status": "lost"
   }
  ],
  "registered": "2026-11-05",
@@ -42258,6 +42603,9 @@
   "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26DEC07-3.4200\", \"no\"]]": "2026-12-07T17:14:44.599225+00:00",
   "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26DEC07-3.4700\", \"no\"]]": "2026-12-07T17:14:44.599225+00:00",
   "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26DEC14-3.3800\", \"no\"]]": "2026-12-14T17:12:50.890433+00:00",
+  "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26DEC21-3.2600\", \"no\"]]": "2026-12-21T17:12:39.129484+00:00",
+  "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26DEC21-3.2800\", \"no\"]]": "2026-12-21T17:12:39.129484+00:00",
+  "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26DEC21-3.3000\", \"no\"]]": "2026-12-21T17:12:39.129484+00:00",
   "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26NOV02-4.1600\", \"no\"]]": "2026-11-05T03:09:04.962721+00:00",
   "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26NOV02-4.1800\", \"no\"]]": "2026-11-05T03:09:04.962721+00:00",
   "[\"contract\", \"gas_week_cheap_no_ledger.json\", [\"KXAAAGASW-26NOV09-4.0050\", \"no\"]]": "2026-11-09T17:08:56.156291+00:00",
