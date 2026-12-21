@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-21",
  "error": null,
- "last_run": "2026-12-21T22:30:43.538990+00:00",
+ "last_run": "2026-12-21T22:45:40.933274+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -3603,6 +3603,66 @@
    "spread": 5.5,
    "usable": 152
   },
+  "401910159": {
+   "at": "2026-12-21T22:45:40.933274+00:00",
+   "batch": 3,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 3,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "PHI @ CHA",
+   "night": "2026-12-21",
+   "out": 72,
+   "skipped": {
+    "no quote": 1,
+    "outside 5-60c": 84
+   },
+   "spread": 1.5,
+   "usable": 131
+  },
+  "401910160": {
+   "at": "2026-12-21T22:45:40.933274+00:00",
+   "batch": 3,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 4,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "NY @ CLE",
+   "night": "2026-12-21",
+   "out": 72,
+   "skipped": {
+    "no quote": 1,
+    "outside 5-60c": 67
+   },
+   "spread": -1.5,
+   "usable": 124
+  },
+  "401910161": {
+   "at": "2026-12-21T22:45:40.933274+00:00",
+   "batch": 3,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 4,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "SAC @ ORL",
+   "night": "2026-12-21",
+   "out": 72,
+   "skipped": {
+    "no quote": 1,
+    "outside 5-60c": 84
+   },
+   "spread": -11.5,
+   "usable": 142
+  },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
    "batch": 2,
@@ -6294,6 +6354,74 @@
      ],
      [
       "4433083",
+      "m3"
+     ]
+    ]
+   },
+   "spotter_hold_threes": {
+    "n": 0,
+    "players": []
+   },
+   "spotter_spike": {
+    "n": 0,
+    "players": []
+   }
+  },
+  "2026-12-21": {
+   "spotter_fade": {
+    "n": 0,
+    "players": []
+   },
+   "spotter_fade_reb": {
+    "n": 3,
+    "players": [
+     [
+      "3135045",
+      "reb"
+     ],
+     [
+      "4066218",
+      "reb"
+     ],
+     [
+      "4433249",
+      "reb"
+     ]
+    ]
+   },
+   "spotter_hold": {
+    "n": 8,
+    "players": [
+     [
+      "3147657",
+      "reb"
+     ],
+     [
+      "3136195",
+      "reb"
+     ],
+     [
+      "3934719",
+      "reb"
+     ],
+     [
+      "3136195",
+      "m3"
+     ],
+     [
+      "4702382",
+      "m3"
+     ],
+     [
+      "4066320",
+      "m3"
+     ],
+     [
+      "4397140",
+      "m3"
+     ],
+     [
+      "4277847",
       "m3"
      ]
     ]
@@ -14970,6 +15098,81 @@
      "unit": "rebounds",
      "why": "came off the bench last game",
      "yes_ask": 0.59
+    },
+    {
+     "bid": 0.43,
+     "edge": 0.0668,
+     "entered": "2026-12-21T22:45:40.933274+00:00",
+     "game": "PHI @ CHA",
+     "game_id": "401910159",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC21PHICHA-CHAGALLEN8-4",
+     "lead_min": 74.3,
+     "night": "2026-12-21",
+     "p": 0.6268,
+     "pid": "3135045",
+     "player": "Grayson Allen",
+     "price": 0.57,
+     "rule": "spotter_fade_reb",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "CHA",
+     "ticker": "KXNBAREB-26DEC21PHICHA-CHAGALLEN8-4",
+     "unit": "rebounds",
+     "why": "fewer shots than last season",
+     "yes_ask": 0.44
+    },
+    {
+     "bid": 0.37,
+     "edge": 0.0623,
+     "entered": "2026-12-21T22:45:40.933274+00:00",
+     "game": "PHI @ CHA",
+     "game_id": "401910159",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC21PHICHA-CHAGWILLIAMS2-4",
+     "lead_min": 74.3,
+     "night": "2026-12-21",
+     "p": 0.6823,
+     "pid": "4066218",
+     "player": "Grant Williams",
+     "price": 0.63,
+     "rule": "spotter_fade_reb",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "CHA",
+     "ticker": "KXNBAREB-26DEC21PHICHA-CHAGWILLIAMS2-4",
+     "unit": "rebounds",
+     "why": "came off the bench last game",
+     "yes_ask": 0.38
+    },
+    {
+     "bid": 0.53,
+     "edge": 0.0534,
+     "entered": "2026-12-21T22:45:40.933274+00:00",
+     "game": "PHI @ CHA",
+     "game_id": "401910159",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC21PHICHA-CHAMDIABATE14-10",
+     "lead_min": 74.3,
+     "night": "2026-12-21",
+     "p": 0.5134,
+     "pid": "4433249",
+     "player": "Moussa Diabat\u00e9",
+     "price": 0.47,
+     "rule": "spotter_fade_reb",
+     "rung": 10,
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "CHA",
+     "ticker": "KXNBAREB-26DEC21PHICHA-CHAMDIABATE14-10",
+     "unit": "rebounds",
+     "why": "minutes up on last season",
+     "yes_ask": 0.54
     }
    ]
   },
@@ -16233,6 +16436,81 @@
      "unit": "rebounds",
      "why": "drawn at random from this game's rungs at about the pick's price, NO side",
      "yes_ask": 0.56
+    },
+    {
+     "bid": 0.41,
+     "entered": "2026-12-21T22:45:40.933274+00:00",
+     "game": "PHI @ CHA",
+     "game_id": "401910159",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC21PHICHA-PHIVEDGECOMBE77-6",
+     "lead_min": 74.3,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC21PHICHA-CHAGALLEN8-4",
+     "night": "2026-12-21",
+     "p": null,
+     "pid": "5124612",
+     "player": "VJ Edgecombe",
+     "price": 0.59,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 6,
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBAREB-26DEC21PHICHA-PHIVEDGECOMBE77-6",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.43
+    },
+    {
+     "bid": 0.34,
+     "entered": "2026-12-21T22:45:40.933274+00:00",
+     "game": "PHI @ CHA",
+     "game_id": "401910159",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC21PHICHA-CHANREID0-10",
+     "lead_min": 74.3,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC21PHICHA-CHAGWILLIAMS2-4",
+     "night": "2026-12-21",
+     "p": null,
+     "pid": "4396971",
+     "player": "Naz Reid",
+     "price": 0.66,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 10,
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "CHA",
+     "ticker": "KXNBAREB-26DEC21PHICHA-CHANREID0-10",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.35
+    },
+    {
+     "bid": 0.54,
+     "entered": "2026-12-21T22:45:40.933274+00:00",
+     "game": "PHI @ CHA",
+     "game_id": "401910159",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC21PHICHA-PHIDWADE45-4",
+     "lead_min": 74.3,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC21PHICHA-CHAMDIABATE14-10",
+     "night": "2026-12-21",
+     "p": null,
+     "pid": "3912848",
+     "player": "Dean Wade",
+     "price": 0.46,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBAREB-26DEC21PHICHA-PHIDWADE45-4",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.55
     }
    ]
   },
@@ -22300,6 +22578,214 @@
      "ticker": "KXNBA3PT-26DEC20PHXMEM-MEMCSPENCER24-3",
      "unit": "threes",
      "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.46,
+     "edge": 0.1016,
+     "entered": "2026-12-21T22:45:40.933274+00:00",
+     "game": "NY @ CLE",
+     "game_id": "401910160",
+     "id": "spotter_hold:KXNBAREB-26DEC21NYKCLE-NYKMBRIDGES25-4",
+     "lead_min": 74.3,
+     "night": "2026-12-21",
+     "outs": [
+      "Jalen Brunson"
+     ],
+     "p": 0.5716,
+     "pid": "3147657",
+     "player": "Mikal Bridges",
+     "price": 0.47,
+     "rule": "spotter_hold",
+     "rung": 4,
+     "start": "2026-12-22T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "NY",
+     "ticker": "KXNBAREB-26DEC21NYKCLE-NYKMBRIDGES25-4",
+     "unit": "rebounds",
+     "why": "teammates out"
+    },
+    {
+     "bid": 0.36,
+     "edge": 0.0925,
+     "entered": "2026-12-21T22:45:40.933274+00:00",
+     "game": "NY @ CLE",
+     "game_id": "401910160",
+     "id": "spotter_hold:KXNBAREB-26DEC21NYKCLE-NYKKTOWNS32-14",
+     "lead_min": 74.3,
+     "night": "2026-12-21",
+     "outs": [
+      "Jalen Brunson"
+     ],
+     "p": 0.4625,
+     "pid": "3136195",
+     "player": "Karl-Anthony Towns",
+     "price": 0.37,
+     "rule": "spotter_hold",
+     "rung": 14,
+     "start": "2026-12-22T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "NY",
+     "ticker": "KXNBAREB-26DEC21NYKCLE-NYKKTOWNS32-14",
+     "unit": "rebounds",
+     "why": "teammates out"
+    },
+    {
+     "bid": 0.44,
+     "edge": 0.0919,
+     "entered": "2026-12-21T22:45:40.933274+00:00",
+     "game": "NY @ CLE",
+     "game_id": "401910160",
+     "id": "spotter_hold:KXNBAREB-26DEC21NYKCLE-NYKOANUNOBY8-6",
+     "lead_min": 74.3,
+     "night": "2026-12-21",
+     "outs": [
+      "Jalen Brunson"
+     ],
+     "p": 0.5419,
+     "pid": "3934719",
+     "player": "OG Anunoby",
+     "price": 0.45,
+     "rule": "spotter_hold",
+     "rung": 6,
+     "start": "2026-12-22T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "NY",
+     "ticker": "KXNBAREB-26DEC21NYKCLE-NYKOANUNOBY8-6",
+     "unit": "rebounds",
+     "why": "teammates out"
+    },
+    {
+     "bid": 0.52,
+     "edge": 0.0838,
+     "entered": "2026-12-21T22:45:40.933274+00:00",
+     "game": "NY @ CLE",
+     "game_id": "401910160",
+     "id": "spotter_hold:KXNBA3PT-26DEC21NYKCLE-NYKKTOWNS32-2",
+     "lead_min": 74.3,
+     "night": "2026-12-21",
+     "outs": [
+      "Jalen Brunson"
+     ],
+     "p": 0.6138,
+     "pid": "3136195",
+     "player": "Karl-Anthony Towns",
+     "price": 0.53,
+     "rule": "spotter_hold",
+     "rung": 2,
+     "start": "2026-12-22T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "NY",
+     "ticker": "KXNBA3PT-26DEC21NYKCLE-NYKKTOWNS32-2",
+     "unit": "threes",
+     "why": "teammates out"
+    },
+    {
+     "bid": 0.37,
+     "edge": 0.0663,
+     "entered": "2026-12-21T22:45:40.933274+00:00",
+     "game": "SAC @ ORL",
+     "game_id": "401910161",
+     "id": "spotter_hold:KXNBA3PT-26DEC21SACORL-ORLTDASILVA23-4",
+     "lead_min": 74.3,
+     "night": "2026-12-21",
+     "outs": [
+      "Franz Wagner"
+     ],
+     "p": 0.4463,
+     "pid": "4702382",
+     "player": "Tristan da Silva",
+     "price": 0.38,
+     "rule": "spotter_hold",
+     "rung": 4,
+     "start": "2026-12-22T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "ORL",
+     "ticker": "KXNBA3PT-26DEC21SACORL-ORLTDASILVA23-4",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.51,
+     "edge": 0.0624,
+     "entered": "2026-12-21T22:45:40.933274+00:00",
+     "game": "SAC @ ORL",
+     "game_id": "401910161",
+     "id": "spotter_hold:KXNBA3PT-26DEC21SACORL-ORLDBANE3-4",
+     "lead_min": 74.3,
+     "night": "2026-12-21",
+     "outs": [
+      "Franz Wagner"
+     ],
+     "p": 0.5824,
+     "pid": "4066320",
+     "player": "Desmond Bane",
+     "price": 0.52,
+     "rule": "spotter_hold",
+     "rung": 4,
+     "start": "2026-12-22T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "ORL",
+     "ticker": "KXNBA3PT-26DEC21SACORL-ORLDBANE3-4",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.58,
+     "edge": 0.0592,
+     "entered": "2026-12-21T22:45:40.933274+00:00",
+     "game": "SAC @ ORL",
+     "game_id": "401910161",
+     "id": "spotter_hold:KXNBA3PT-26DEC21SACORL-ORLKPORTER7-1",
+     "lead_min": 74.3,
+     "night": "2026-12-21",
+     "outs": [
+      "Franz Wagner"
+     ],
+     "p": 0.6492,
+     "pid": "4397140",
+     "player": "Kevin Porter Jr.",
+     "price": 0.59,
+     "rule": "spotter_hold",
+     "rung": 1,
+     "start": "2026-12-22T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "ORL",
+     "ticker": "KXNBA3PT-26DEC21SACORL-ORLKPORTER7-1",
+     "unit": "threes",
+     "why": "minutes down on last season"
+    },
+    {
+     "bid": 0.59,
+     "edge": 0.0507,
+     "entered": "2026-12-21T22:45:40.933274+00:00",
+     "game": "SAC @ ORL",
+     "game_id": "401910161",
+     "id": "spotter_hold:KXNBA3PT-26DEC21SACORL-ORLWCARTER34-1",
+     "lead_min": 74.3,
+     "night": "2026-12-21",
+     "outs": [
+      "Franz Wagner"
+     ],
+     "p": 0.6507,
+     "pid": "4277847",
+     "player": "Wendell Carter Jr.",
+     "price": 0.6,
+     "rule": "spotter_hold",
+     "rung": 1,
+     "start": "2026-12-22T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "ORL",
+     "ticker": "KXNBA3PT-26DEC21SACORL-ORLWCARTER34-1",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
     }
    ]
   },
@@ -28175,6 +28661,199 @@
      "team": "MEM",
      "ticker": "KXNBAAST-26DEC20PHXMEM-MEMJGRANT9-2",
      "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.47,
+     "entered": "2026-12-21T22:45:40.933274+00:00",
+     "game": "NY @ CLE",
+     "game_id": "401910160",
+     "id": "spotter_hold_blind:KXNBAPRA-26DEC21NYKCLE-CLEJHARDEN1-30",
+     "lead_min": 74.3,
+     "matches": "spotter_hold:KXNBAREB-26DEC21NYKCLE-NYKMBRIDGES25-4",
+     "night": "2026-12-21",
+     "p": null,
+     "pid": "3992",
+     "player": "James Harden",
+     "price": 0.49,
+     "rule": "spotter_hold_blind",
+     "rung": 30,
+     "start": "2026-12-22T00:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "CLE",
+     "ticker": "KXNBAPRA-26DEC21NYKCLE-CLEJHARDEN1-30",
+     "unit": "points+rebounds+assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.33,
+     "entered": "2026-12-21T22:45:40.933274+00:00",
+     "game": "NY @ CLE",
+     "game_id": "401910160",
+     "id": "spotter_hold_blind:KXNBAAST-26DEC21NYKCLE-CLEDMITCHELL45-6",
+     "lead_min": 74.3,
+     "matches": "spotter_hold:KXNBAREB-26DEC21NYKCLE-NYKKTOWNS32-14",
+     "night": "2026-12-21",
+     "p": null,
+     "pid": "3908809",
+     "player": "Donovan Mitchell",
+     "price": 0.34,
+     "rule": "spotter_hold_blind",
+     "rung": 6,
+     "start": "2026-12-22T00:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "CLE",
+     "ticker": "KXNBAAST-26DEC21NYKCLE-CLEDMITCHELL45-6",
+     "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.42,
+     "entered": "2026-12-21T22:45:40.933274+00:00",
+     "game": "NY @ CLE",
+     "game_id": "401910160",
+     "id": "spotter_hold_blind:KXNBAAST-26DEC21NYKCLE-CLEJALLEN31-2",
+     "lead_min": 74.3,
+     "matches": "spotter_hold:KXNBAREB-26DEC21NYKCLE-NYKOANUNOBY8-6",
+     "night": "2026-12-21",
+     "p": null,
+     "pid": "4066328",
+     "player": "Jarrett Allen",
+     "price": 0.43,
+     "rule": "spotter_hold_blind",
+     "rung": 2,
+     "start": "2026-12-22T00:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "CLE",
+     "ticker": "KXNBAAST-26DEC21NYKCLE-CLEJALLEN31-2",
+     "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.52,
+     "entered": "2026-12-21T22:45:40.933274+00:00",
+     "game": "NY @ CLE",
+     "game_id": "401910160",
+     "id": "spotter_hold_blind:KXNBAPTS-26DEC21NYKCLE-NYKMBRIDGES25-15",
+     "lead_min": 74.3,
+     "matches": "spotter_hold:KXNBA3PT-26DEC21NYKCLE-NYKKTOWNS32-2",
+     "night": "2026-12-21",
+     "outs": [
+      "Jalen Brunson"
+     ],
+     "p": null,
+     "pid": "3147657",
+     "player": "Mikal Bridges",
+     "price": 0.53,
+     "rule": "spotter_hold_blind",
+     "rung": 15,
+     "start": "2026-12-22T00:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "NY",
+     "ticker": "KXNBAPTS-26DEC21NYKCLE-NYKMBRIDGES25-15",
+     "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.37,
+     "entered": "2026-12-21T22:45:40.933274+00:00",
+     "game": "SAC @ ORL",
+     "game_id": "401910161",
+     "id": "spotter_hold_blind:KXNBAPTS-26DEC21SACORL-ORLKPORTER7-15",
+     "lead_min": 74.3,
+     "matches": "spotter_hold:KXNBA3PT-26DEC21SACORL-ORLTDASILVA23-4",
+     "night": "2026-12-21",
+     "outs": [
+      "Franz Wagner"
+     ],
+     "p": null,
+     "pid": "4397140",
+     "player": "Kevin Porter Jr.",
+     "price": 0.38,
+     "rule": "spotter_hold_blind",
+     "rung": 15,
+     "start": "2026-12-22T00:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "ORL",
+     "ticker": "KXNBAPTS-26DEC21SACORL-ORLKPORTER7-15",
+     "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.5,
+     "entered": "2026-12-21T22:45:40.933274+00:00",
+     "game": "SAC @ ORL",
+     "game_id": "401910161",
+     "id": "spotter_hold_blind:KXNBAAST-26DEC21SACORL-SACDHUNTER15-2",
+     "lead_min": 74.3,
+     "matches": "spotter_hold:KXNBA3PT-26DEC21SACORL-ORLDBANE3-4",
+     "night": "2026-12-21",
+     "p": null,
+     "pid": "4065732",
+     "player": "De'Andre Hunter",
+     "price": 0.51,
+     "rule": "spotter_hold_blind",
+     "rung": 2,
+     "start": "2026-12-22T00:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "SAC",
+     "ticker": "KXNBAAST-26DEC21SACORL-SACDHUNTER15-2",
+     "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.55,
+     "entered": "2026-12-21T22:45:40.933274+00:00",
+     "game": "SAC @ ORL",
+     "game_id": "401910161",
+     "id": "spotter_hold_blind:KXNBA3PT-26DEC21SACORL-SACDHUNTER15-2",
+     "lead_min": 74.3,
+     "matches": "spotter_hold:KXNBA3PT-26DEC21SACORL-ORLKPORTER7-1",
+     "night": "2026-12-21",
+     "p": null,
+     "pid": "4065732",
+     "player": "De'Andre Hunter",
+     "price": 0.56,
+     "rule": "spotter_hold_blind",
+     "rung": 2,
+     "start": "2026-12-22T00:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "SAC",
+     "ticker": "KXNBA3PT-26DEC21SACORL-SACDHUNTER15-2",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.57,
+     "entered": "2026-12-21T22:45:40.933274+00:00",
+     "game": "SAC @ ORL",
+     "game_id": "401910161",
+     "id": "spotter_hold_blind:KXNBAPTS-26DEC21SACORL-ORLNVUCEVIC9-10",
+     "lead_min": 74.3,
+     "matches": "spotter_hold:KXNBA3PT-26DEC21SACORL-ORLWCARTER34-1",
+     "night": "2026-12-21",
+     "outs": [
+      "Franz Wagner"
+     ],
+     "p": null,
+     "pid": "6478",
+     "player": "Nikola Vu\u010devi\u0107",
+     "price": 0.58,
+     "rule": "spotter_hold_blind",
+     "rung": 10,
+     "start": "2026-12-22T00:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "ORL",
+     "ticker": "KXNBAPTS-26DEC21SACORL-ORLNVUCEVIC9-10",
+     "unit": "points",
      "why": "drawn at random from this game's rungs at about the pick's price"
     }
    ]
@@ -39864,12 +40543,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-17T22:30:38.263896+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-17T22:45:36.800955+00:00",
    "box": 0,
    "due": 2,
@@ -40168,6 +40841,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-21T22:45:40.933274+00:00",
+   "box": 0,
+   "due": 3,
+   "new": 22
   }
  ],
  "schedule": [
