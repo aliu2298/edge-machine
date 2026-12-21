@@ -754,7 +754,8 @@ def model(d, st, blob, now, nba=None, market=None, closes=None, runs=None, statu
             sr_names.append(challenger_production.NAME)
     if gasweek is not None:
         import gas_week_production
-        sr_names.append(gas_week_production.NAME)
+        if not gas_week_production.ENDED_ON:         # back in the Sandbox 2026-12-20
+            sr_names.append(gas_week_production.NAME)
     if nba_wm is not None:
         import nba_wm_production
         if not nba_wm_production.ENDED_ON:         # back in the Sandbox 2026-11-28: not a Production lane any more

@@ -412,8 +412,14 @@ def _cheap_row(cfg, st, retired=False):
             f'entries kept · review at {cfg["review_weeks"]} settled weeks, decide at {cfg["decide_weeks"]}+</dd>')
         early = " is-early" if n < cfg["review_weeks"] else ""
         # In Production since 2026-11-22 (gas_week_production): the same rule, $1 a bet, on a fresh live record that is read on the Production page.
-        live = cfg.get("lane") == "gas_week_cheap_no"
+        import gas_week_production as _GWP
+        live = cfg.get("lane") == "gas_week_cheap_no" and not _GWP.ENDED_ON
         badges = '<span class="sp-badges"><span class="badge stage">Production</span></span>' if live else ""
+        if cfg.get("lane") == "gas_week_cheap_no" and _GWP.ENDED_ON:       # 2026-12-20: pulled back to the Sandbox; the paper record carries on
+            params = params.replace(
+                '<dt>Liquidity</dt>',
+                '<dt>Production</dt><dd>Ran live at the standard trial stake from 2026-11-22 to 2026-12-20, then pulled back to the Sandbox; its live record is on the '
+                'Production page (one bet is still open). This paper record keeps running</dd><dt>Liquidity</dt>')
         if live:
             params = params.replace(
                 '<dt>Liquidity</dt>',
