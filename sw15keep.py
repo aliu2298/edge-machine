@@ -51,15 +51,36 @@ def in_record(w, start=None, stop=None):
 
 
 def records(state, start=None):
-    """{rule: {"all": cell (S&P 500), "background": {market: cell}}} for the two filter rules and the companion."""
+    """{rule: {"all": cell (S&P 500), "background": {market: cell}}} for the two filter rules and the companion.
+
+    Speed only (2026-12-21): the windows in the record are picked once per cut time and grouped by market, and each market's cells are computed
+    once and shared by the rules with that cut time. The same windows in the same order reach swing15.cells(), so every record is unchanged."""
     out = {}
-    markets = sorted({w["series"] for w in (state.get("windows") or {}).values()} - {MARKET, "KXCRYPTOLEAD15M"})
+    windows = state.get("windows") or {}
+    markets = sorted({w["series"] for w in windows.values()} - {MARKET, "KXCRYPTOLEAD15M"})
+    lo = W._ts(start or FROM)
+    opened = {k: W._ts(w["open"]) for k, w in windows.items()}
+    by_stop = {}                                       # cut time -> {market: that market's cells}
+
+    def market_cells(stop, market):
+        if stop not in by_stop:
+            hi = None if stop is None else W._ts(stop)
+            picked = {}
+            for k, w in windows.items():
+                if lo <= opened[k] and (hi is None or opened[k] < hi):
+                    picked.setdefault(w["series"], {})[k] = w
+            by_stop[stop] = picked
+        key = ("cells", stop, market)
+        if key not in by_stop:
+            by_stop[key] = W.cells({"windows": by_stop[stop].get(market, {})})
+        return by_stop[key]
+
     for k, r in list(RULES.items()) + list(COMPANION.items()):
         stop = C.retire_at(k)          # rule A retired 2026-11-13 (sw15cuts round 4): nothing from the cut on, so its record is final
-        out[k] = dict(all=W.cells(state, lambda w: in_record(w, start, stop) and w["series"] == MARKET).get(r["key"]),
-                      background={m: W.cells(state, lambda w, m=m: in_record(w, start, stop) and w["series"] == m).get(r["key"])
-                                  for m in markets})
+        out[k] = dict(all=market_cells(stop, MARKET).get(r["key"]),
+                      background={m: market_cells(stop, m).get(r["key"]) for m in markets})
     return out
+
 
 
 def ledger(state, now=None):
