@@ -714,7 +714,8 @@ import nba_qlines_2h_over_value_production as _N2OV
 import nba_qlines_fade_4q_production as _NF4
 import nba_qlines_fade_1q_value_production as _NF1
 import nba_spotter_reb_production as _NSR
-TIMING_BY_PAIR = {_NQP.PAIR: (8, 12), _N1H.PAIR: (8, 12), _N2U.PAIR: (8, 12), _N2UC.PAIR: (8, 12), _N2UV.PAIR: (8, 12), _N2OV.PAIR: (8, 12), _NF4.PAIR: (8, 12), _NF1.PAIR: (8, 12), _NSR.PAIR: (8, 12)}
+import btts_arg_production as _BAP
+TIMING_BY_PAIR = {_NQP.PAIR: (8, 12), _N1H.PAIR: (8, 12), _N2U.PAIR: (8, 12), _N2UC.PAIR: (8, 12), _N2UV.PAIR: (8, 12), _N2OV.PAIR: (8, 12), _NF4.PAIR: (8, 12), _NF1.PAIR: (8, 12), _NSR.PAIR: (8, 12), _BAP.PAIR: (8, 12)}      # the BTTS entry is made 20 to 90 minutes before kickoff: the usual 45-minute lead floor would drop most of them
 
 
 def late_min(pair):
@@ -1563,6 +1564,8 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
         d, st, blob = nba_qlines_fade_1q_value_production.page_inputs(d, st, blob, qlines, now=now_dt)
         import nba_spotter_reb_production
         d, st, blob = nba_spotter_reb_production.page_inputs(d, st, blob, qlines, now=now_dt)
+        import btts_arg_production
+        d, st, blob = btts_arg_production.page_inputs(d, st, blob, qlines, now=now_dt)
     if soccer_team_rules is not None:
         # Team-scoring rule T1, moved by hand 2026-10-24 (soccer_team_rules_production), from its
         # own ledger (data/soccer_team_rules_ledger.json).

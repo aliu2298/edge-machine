@@ -149,6 +149,47 @@
    "rules": "honest-v1",
    "waiver": null
   },
+  "btts_sa_arg|soccer_btts": {
+   "label": "Argentina \u00b7 BTTS YES \u00b7 every match \u00b7 from Dec 21",
+   "rules": "honest-v1",
+   "checked_at": "2026-12-20T00:00:00+00:00",
+   "exit": "hold",
+   "honest": {
+    "n": 15,
+    "outcomes": 10,
+    "roi": 0.1332,
+    "t": 0.47,
+    "halves": [
+     0.5654,
+     -0.3608
+    ],
+    "without_best": -0.0182,
+    "confirmed": 15
+   },
+   "page": {
+    "n": 15,
+    "roi": 0.1332
+   },
+   "note_touch": {
+    "n": 15,
+    "roi": 0.1332
+   },
+   "honest_positive": true,
+   "checks": {
+    "30+ bets": false,
+    "10+ outcomes": true,
+    "both halves up": false,
+    "up without its best outcome": false,
+    "t of 2+": false
+   },
+   "evidence": false,
+   "waiver": {
+    "by": "Olu",
+    "on": "2026-12-20",
+    "waives": "evidence test (30+ bets, both halves up, up without its best outcome, score of 2 or better). Honest return is positive: +13.3% on 15 (15 confirmed by prints, 10 match days, t 0.47); second half -36.1%, -1.8% without its best outcome. Buy-and-hold at the ask, so the honest figure is the page figure.",
+    "why": "small trial in Production at the default small stake, on a fresh live record (Olu, 2026-12-20: Argentina BTTS to production; waiver confirmed by Olu in the Production Moves session after seeing that four of the five evidence checks fail). Thin and fragile: 15 bets, the gain is one stretch; the pooled Brazil and Argentina lane (27-24, -0.8%) and Brazil (20-19, -8.3%) were retired on Dec 3; the paper record counts toward nothing and the live record starts at the first live bet"
+   }
+  },
   "challenger_won_here_hold": {
    "checked_at": "2026-11-12T06:43:18+00:00",
    "checks": {
@@ -264,6 +305,47 @@
     "on": "2026-11-12",
     "waives": "evidence test (both halves up; score of 2 or better). Honest return is positive: +8.2% on 64 (second half \u22122.2%, score 1.18).",
     "why": "$1 trial; earlier live run Oct 9\u2013Nov 8 was 21\u20134 +11.5%; stakes rise to $100 only once proven"
+   }
+  },
+  "corners_fav_fade|soccer_corners": {
+   "checked_at": "2026-12-20T00:00:00+00:00",
+   "checks": {
+    "10+ outcomes": false,
+    "30+ bets": false,
+    "both halves up": true,
+    "t of 2+": false,
+    "up without its best outcome": true
+   },
+   "evidence": false,
+   "exit": "hold",
+   "honest": {
+    "confirmed": 15,
+    "halves": [
+     0.3567,
+     0.4473
+    ],
+    "n": 20,
+    "outcomes": 9,
+    "roi": 0.4156,
+    "t": 1.39,
+    "without_best": 0.3186
+   },
+   "honest_positive": true,
+   "label": "Fade \u00b7 corners total \u00b7 favourite side \u00b7 from Dec 5",
+   "note_touch": {
+    "n": 20,
+    "roi": 0.4156
+   },
+   "page": {
+    "n": 20,
+    "roi": 0.4158
+   },
+   "rules": "honest-v1",
+   "waiver": {
+    "by": "Olu",
+    "on": "2026-12-20",
+    "waives": "evidence test (30+ bets, 10+ outcomes, score of 2 or better). Honest return is positive: +41.6% on 20 (15 confirmed by prints, 9 matches, t 1.39); both halves up (+35.7%, +44.7%); +31.9% without its best outcome. Buy-and-hold at the ask, so the honest figure is the page figure.",
+    "why": "small trial in Production at the default small stake, on a fresh live record (Olu, 2026-12-20: move fade corner totals to production; waiver confirmed by Olu in the Production Moves session). Thin evidence: 20 bets on 9 matches; the every-match control is +15.5% on 59 bets but only 11 matches, t 0.89. A new version of the retired favourite-side No (v2), the other side of the same selection; the paper record counts toward nothing and the live record starts at the first live bet"
    }
   },
   "corners_ucl_fade|soccer_corners": {

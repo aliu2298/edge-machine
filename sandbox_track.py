@@ -357,6 +357,11 @@ PAIR_OVERRIDES = {
     # above (Clubs stays retired) -- and team 2+ form, INTERNATIONALS scope (1-0, +21.8%) -- the Yes on the team's over-1.5 contract,
     # as its Clubs scope was in Production 2026-10-16 to 2026-11-02 (Cups stays in the Sandbox). A fresh Production record from the move.
     "u35_low_scoring|soccer_u35_cup": dict(moved_on="2026-11-06", production_at=None),
+    # 2026-12-20, as asked (Olu: "move fade corner totals to production"): "Fade · corners total · favourite side", the YES on the lowest match-total rung of
+    # a match with a de-vigged favourite of 0.55 or more (a new version of the retired corners_fav_no, "Corners total · favourite-side NO (v2)": the other side of
+    # the same selection, nothing retuned). Small trial stake, a FRESH live record from the first live bet; its Sandbox paper (20 settled) keeps running as the
+    # comparison. Gate: honest +41.6% on 20 bets, 9 matches, t 1.39 (promotion_gate); Olu's waiver of the evidence test is on the lane's gate record.
+    "corners_fav_fade|soccer_corners": dict(moved_on="2026-12-20", production_at=None),
     # (team2_form_l10|soccer_team2_intl: listed 2026-11-06, OUT 2026-11-16, as asked (Olu); see PAIR_REMOVALS. Its listing is removed here, as every
     # by-hand removal's is: left in, the tracker never demoted it and the Production page showed a lane the follower refuses by name as "waiting".)
     #   OLBG boxing — listed 2026-09-22, OUT 2026-09-27, as asked. It went 8-0 on the US

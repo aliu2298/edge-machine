@@ -623,6 +623,8 @@ def running_inputs(d, st, blob, now, daily=None, culture=None, soccer_rules=None
         d, st, blob = nba_qlines_fade_1q_value_production.page_inputs(d, st, blob, qlines, now=now)
         import nba_spotter_reb_production
         d, st, blob = nba_spotter_reb_production.page_inputs(d, st, blob, qlines, now=now)
+        import btts_arg_production
+        d, st, blob = btts_arg_production.page_inputs(d, st, blob, qlines, now=now)
     if soccer_team_rules is not None:
         # T1, moved by hand 2026-10-24 (soccer_team_rules_production), from its own ledger.
         import soccer_team_rules_production
@@ -730,6 +732,8 @@ def model(d, st, blob, now, nba=None, market=None, closes=None, runs=None, statu
         sr_names = sr_names + nba_qlines_fade_1q_value_production.names(now)
         import nba_spotter_reb_production
         sr_names = sr_names + nba_spotter_reb_production.names(now)
+        import btts_arg_production
+        sr_names = sr_names + btts_arg_production.names(now)
     if soccer_team_rules is not None:
         import soccer_team_rules_production
         sr_names += [n for _s, _sp, n in soccer_team_rules_production.PAIRS.values()]
