@@ -8,13 +8,13 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 285,
-    "picked": 285
+    "offered": 325,
+    "picked": 325
    },
-   "kalshi_venue": 285
+   "kalshi_venue": 325
   },
   "commodities_fav": {
-   "kalshi_venue": 330
+   "kalshi_venue": 370
   },
   "cricket": {
    "kalshi_venue": 14,
@@ -33,10 +33,10 @@
    "kalshi_venue": 275
   },
   "economics": {
-   "kalshi_venue": 30
+   "kalshi_venue": 32
   },
   "finance": {
-   "kalshi_venue": 0
+   "kalshi_venue": 30
   },
   "mma": {
    "kalshi_venue": 0,
@@ -57,7 +57,7 @@
    "kalshi_venue": 15
   },
   "soccer": {
-   "kalshi_venue": 8,
+   "kalshi_venue": 17,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -295,7 +295,7 @@
    "kalshi_venue": 0,
    "polymarket_us": 40,
    "polymarket_us_listed": 130,
-   "polymarket_us_priced": 25
+   "polymarket_us_priced": 24
   },
   "tennis_combo": {
    "combo": 0,
@@ -310,31 +310,31 @@
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-21T21:05:01+00:00",
-   "commodities": "2026-12-21T21:05:01+00:00",
-   "commodities_fav": "2026-12-21T21:05:01+00:00",
-   "cricket": "2026-12-21T21:05:01+00:00",
-   "crypto": "2026-12-21T21:05:01+00:00",
-   "crypto_fav": "2026-12-21T21:05:01+00:00",
-   "economics": "2026-12-21T21:05:01+00:00",
-   "finance": "2026-12-21T20:18:16+00:00",
+   "boxing": "2026-12-21T21:13:39+00:00",
+   "commodities": "2026-12-21T21:13:39+00:00",
+   "commodities_fav": "2026-12-21T21:13:39+00:00",
+   "cricket": "2026-12-21T21:13:39+00:00",
+   "crypto": "2026-12-21T21:13:39+00:00",
+   "crypto_fav": "2026-12-21T21:13:39+00:00",
+   "economics": "2026-12-21T21:13:39+00:00",
+   "finance": "2026-12-21T21:13:39+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-21T21:05:01+00:00",
-   "nhl_pl": "2026-12-21T21:05:01+00:00",
-   "nhl_rest": "2026-12-21T21:05:01+00:00",
-   "soccer": "2026-12-21T21:05:01+00:00",
-   "soccer_btts": "2026-12-21T21:05:01+00:00",
+   "nfl": "2026-12-21T21:13:39+00:00",
+   "nhl_pl": "2026-12-21T21:13:39+00:00",
+   "nhl_rest": "2026-12-21T21:13:39+00:00",
+   "soccer": "2026-12-21T21:13:39+00:00",
+   "soccer_btts": "2026-12-21T21:13:39+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
    "soccer_corners": "2026-12-21T19:43:41+00:00",
    "soccer_ftts": "2026-12-21T20:02:44+00:00",
-   "soccer_o15": "2026-12-21T21:05:01+00:00",
+   "soccer_o15": "2026-12-21T21:13:39+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-21T21:05:01+00:00",
+   "soccer_o25": "2026-12-21T21:13:39+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-21T21:05:01+00:00",
+   "soccer_p05": "2026-12-21T21:13:39+00:00",
    "soccer_p05_cup": "2026-12-20T19:54:04+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
    "soccer_team1": "2026-12-21T19:43:41+00:00",
@@ -343,10 +343,10 @@
    "soccer_team2": "2026-12-21T19:43:41+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-21T21:05:01+00:00",
+   "soccer_u35": "2026-12-21T21:13:39+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-21T21:05:01+00:00",
+   "tennis": "2026-12-21T21:13:39+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1436,7 +1436,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-21T21:05:01+00:00",
+   "at": "2026-12-21T21:13:39+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1457,7 +1457,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5368,
+  "runs": 5369,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1469,7 +1469,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-21T21:05:04+00:00"
+  "updated": "2026-12-21T21:13:41+00:00"
  },
  "quotes": [
   {
@@ -168243,51 +168243,6 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-06T18:55:25+00:00",
-   "close_price": 0.27,
-   "date": "2026-11-06",
-   "edge": null,
-   "id": "ere_draw:KXEREDIVISIEGAME-26NOV06WILZWO",
-   "label": "Willem II vs Zwolle",
-   "liquidity": null,
-   "logged": "2026-11-02T19:33:18+00:00",
-   "market_id": "KXEREDIVISIEGAME-26NOV06WILZWO",
-   "pick": "draw",
-   "pnl": 300.0,
-   "price": 0.25,
-   "price_a": 0.35,
-   "price_b": 0.42,
-   "price_draw": 0.25,
-   "prob_a": null,
-   "result": "draw",
-   "settled": "2026-11-06T21:10:23+00:00",
-   "side_a": "Willem II",
-   "side_b": "Zwolle",
-   "source": "ere_draw",
-   "sport": "soccer",
-   "spread": null,
-   "stake": 100.0,
-   "start": "2026-11-06T19:00:00+00:00",
-   "start_source": "espn",
-   "status": "won",
-   "tickers": {
-    "a": "KXEREDIVISIEGAME-26NOV06WILZWO-WIL",
-    "b": "KXEREDIVISIEGAME-26NOV06WILZWO-ZWO",
-    "draw": "KXEREDIVISIEGAME-26NOV06WILZWO-TIE"
-   },
-   "titles": {
-    "a": "Willem II",
-    "b": "Zwolle",
-    "draw": "Tie"
-   },
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://kalshi.com/markets/kxeredivisiegame",
-   "venue": "kalshi",
-   "venue_start": "2026-11-06T19:00:00+00:00"
-  },
-  {
-   "bet": true,
    "close_at": "2026-11-06T19:52:10+00:00",
    "close_price": 0.48,
    "date": "2026-11-06",
@@ -204802,39 +204757,6 @@
   },
   {
    "bet": false,
-   "date": "2026-12-14",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-atp-joagon-tszwon-2026-12-14",
-   "label": "Joao Goncalves vs Tsz Fu Wong",
-   "liquidity": null,
-   "logged": "2026-12-14T10:10:41+00:00",
-   "market_id": "aec-atp-joagon-tszwon-2026-12-14",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.92,
-   "price_b": 0.09,
-   "price_draw": null,
-   "prob_a": 0.915,
-   "result": "a",
-   "settled": "2026-12-14T21:11:37+00:00",
-   "side_a": "Joao Goncalves",
-   "side_b": "Tsz Fu Wong",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-14T14:00:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/atp-joagon-tszwon-2026-12-14",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
    "date": "2026-12-15",
    "edge": -0.025,
    "id": "polymarket_us:aec-t20icr-bhu-bah-2026-12-15",
@@ -205389,40 +205311,6 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/utr-corste-baeadr-2026-12-14",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-14",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-itfwo-dansou-valbar-2026-12-14",
-   "label": "Daniela Teodoro Souza vs Valentina De Andrade Silva Barros",
-   "liquidity": null,
-   "logged": "2026-12-14T14:03:55+00:00",
-   "market_id": "aec-itfwo-dansou-valbar-2026-12-14",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.9,
-   "price_b": 0.11,
-   "price_draw": null,
-   "prob_a": 0.895,
-   "result": "b",
-   "settled": "2026-12-14T21:11:44+00:00",
-   "side_a": "Daniela Teodoro Souza",
-   "side_b": "Valentina De Andrade Silva Barros",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-14T16:12:26+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "itfwo",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/itfwo-dansou-valbar-2026-12-14",
    "venue": "polymarket_us",
    "venue_start": null
   },
@@ -388215,14 +388103,14 @@
    "won": 0
   },
   "ere_draw": {
-   "bets": 23,
+   "bets": 24,
    "brier_n": 0,
    "brier_sum": 0.0,
-   "pnl": 245.75,
-   "quotes": 23,
-   "settled": 23,
-   "staked": 2300.0,
-   "won": 6
+   "pnl": 545.75,
+   "quotes": 24,
+   "settled": 24,
+   "staked": 2400.0,
+   "won": 7
   },
   "espn_fpi": {
    "bets": 50,
@@ -388496,10 +388384,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 28012,
-   "brier_sum": 5094.749762389776,
+   "brier_n": 28014,
+   "brier_sum": 5095.558012389776,
    "pnl": 0.0,
-   "quotes": 28723,
+   "quotes": 28725,
    "settled": 0,
    "staked": 0.0,
    "won": 0
