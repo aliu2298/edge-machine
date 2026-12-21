@@ -59,7 +59,14 @@ check("only the ladder domains take the close", {"crypto", "crypto_fav", "commod
 
 print("\nthe committed record")
 d = T.load()
-fixed = {q["id"]: q for q in d["quotes"] if q.get("id") in ("commod_fav_band:KXWTI-26NOV03-T94.99", "commod_nc_no:KXWTI-26NOV03-T96.99")}
+# 2026-12-21: settled quotes roll out of the ledger into data/sandbox_archive/<month>.json; the Nov 3 rows did on Dec 21, so read the archive too.
+import glob as _glob, json as _json, os as _os
+_all = list(d["quotes"])
+for _f in sorted(_glob.glob(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "data", "sandbox_archive", "*.json"))):
+    _a = _json.load(open(_f))
+    _q = _a.get("quotes", []) if isinstance(_a, dict) else _a
+    _all += [x for x in (_q.values() if isinstance(_q, dict) else _q) if isinstance(x, dict)]
+fixed = {q["id"]: q for q in _all if q.get("id") in ("commod_fav_band:KXWTI-26NOV03-T94.99", "commod_nc_no:KXWTI-26NOV03-T96.99")}
 check("the two mislabelled quotes are on Nov 3 at 19:30Z, results kept",
       sorted((i, q["start"], q["date"], q["status"]) for i, q in fixed.items()),
       [("commod_fav_band:KXWTI-26NOV03-T94.99", "2026-11-03T19:30:00+00:00", "2026-11-03", "won"),
