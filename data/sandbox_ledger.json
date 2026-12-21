@@ -8,13 +8,13 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 256,
-    "picked": 256
+    "offered": 291,
+    "picked": 291
    },
-   "kalshi_venue": 256
+   "kalshi_venue": 291
   },
   "commodities_fav": {
-   "kalshi_venue": 120
+   "kalshi_venue": 140
   },
   "cricket": {
    "kalshi_venue": 13,
@@ -27,16 +27,16 @@
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 295,
+    "offered": 425,
     "picked": 0
    },
-   "kalshi_venue": 295
+   "kalshi_venue": 425
   },
   "economics": {
-   "kalshi_venue": 34
+   "kalshi_venue": 30
   },
   "finance": {
-   "kalshi_venue": 38
+   "kalshi_venue": 35
   },
   "mma": {
    "kalshi_venue": 0,
@@ -57,7 +57,7 @@
    "kalshi_venue": 15
   },
   "soccer": {
-   "kalshi_venue": 19,
+   "kalshi_venue": 22,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -310,31 +310,31 @@
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-21T23:05:50+00:00",
-   "commodities": "2026-12-21T23:05:50+00:00",
-   "commodities_fav": "2026-12-21T23:05:50+00:00",
-   "cricket": "2026-12-21T23:05:50+00:00",
-   "crypto": "2026-12-21T23:05:50+00:00",
-   "crypto_fav": "2026-12-21T23:05:50+00:00",
-   "economics": "2026-12-21T23:05:50+00:00",
-   "finance": "2026-12-21T23:05:50+00:00",
+   "boxing": "2026-12-21T23:14:31+00:00",
+   "commodities": "2026-12-21T23:14:31+00:00",
+   "commodities_fav": "2026-12-21T23:14:31+00:00",
+   "cricket": "2026-12-21T23:14:31+00:00",
+   "crypto": "2026-12-21T23:14:31+00:00",
+   "crypto_fav": "2026-12-21T23:14:31+00:00",
+   "economics": "2026-12-21T23:14:31+00:00",
+   "finance": "2026-12-21T23:14:31+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-21T23:05:50+00:00",
-   "nhl_pl": "2026-12-21T23:05:50+00:00",
-   "nhl_rest": "2026-12-21T23:05:50+00:00",
-   "soccer": "2026-12-21T23:05:50+00:00",
-   "soccer_btts": "2026-12-21T23:05:50+00:00",
+   "nfl": "2026-12-21T23:14:31+00:00",
+   "nhl_pl": "2026-12-21T23:14:31+00:00",
+   "nhl_rest": "2026-12-21T23:14:31+00:00",
+   "soccer": "2026-12-21T23:14:31+00:00",
+   "soccer_btts": "2026-12-21T23:14:31+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
    "soccer_corners": "2026-12-21T19:43:41+00:00",
    "soccer_ftts": "2026-12-21T20:02:44+00:00",
-   "soccer_o15": "2026-12-21T23:05:50+00:00",
+   "soccer_o15": "2026-12-21T23:14:31+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-21T23:05:50+00:00",
+   "soccer_o25": "2026-12-21T23:14:31+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-21T23:05:50+00:00",
+   "soccer_p05": "2026-12-21T23:14:31+00:00",
    "soccer_p05_cup": "2026-12-20T19:54:04+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
    "soccer_team1": "2026-12-21T19:43:41+00:00",
@@ -343,10 +343,10 @@
    "soccer_team2": "2026-12-21T19:43:41+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-21T23:05:50+00:00",
+   "soccer_u35": "2026-12-21T23:14:31+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-21T23:05:50+00:00",
+   "tennis": "2026-12-21T23:14:31+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1436,7 +1436,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-21T23:05:50+00:00",
+   "at": "2026-12-21T23:14:31+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1457,7 +1457,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5376,
+  "runs": 5377,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1469,7 +1469,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-21T23:05:52+00:00"
+  "updated": "2026-12-21T23:14:33+00:00"
  },
  "quotes": [
   {
@@ -213286,40 +213286,6 @@
    "bet": false,
    "date": "2026-12-14",
    "edge": -0.005,
-   "id": "polymarket_us:aec-itfme-isabec-harpug-2026-12-14",
-   "label": "Isaac Becroft vs Harry Pugh",
-   "liquidity": null,
-   "logged": "2026-12-14T18:48:22+00:00",
-   "market_id": "aec-itfme-isabec-harpug-2026-12-14",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.89,
-   "price_b": 0.12,
-   "price_draw": null,
-   "prob_a": 0.885,
-   "result": "a",
-   "settled": "2026-12-14T23:06:03+00:00",
-   "side_a": "Isaac Becroft",
-   "side_b": "Harry Pugh",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-14T21:00:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "itfme",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/itfme-isabec-harpug-2026-12-14",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-14",
-   "edge": -0.005,
    "id": "polymarket_us:aec-itfme-chedon-ashmcl-2026-12-14",
    "label": "Chen Dong vs Ashton McLeod",
    "liquidity": null,
@@ -213529,40 +213495,6 @@
    "untraded": false,
    "url": "https://kalshi.com/markets/kxeredivisiegame",
    "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-14",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-itfwo-tahkok-emidun-2026-12-14",
-   "label": "Tahlia Kokkinis vs Emily Dunn",
-   "liquidity": null,
-   "logged": "2026-12-14T19:12:29+00:00",
-   "market_id": "aec-itfwo-tahkok-emidun-2026-12-14",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.96,
-   "price_b": 0.05,
-   "price_draw": null,
-   "prob_a": 0.955,
-   "result": "a",
-   "settled": "2026-12-14T23:06:07+00:00",
-   "side_a": "Tahlia Kokkinis",
-   "side_b": "Emily Dunn",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-14T21:00:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "itfwo",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/itfwo-tahkok-emidun-2026-12-14",
-   "venue": "polymarket_us",
    "venue_start": null
   },
   {
@@ -386375,10 +386307,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 28039,
-   "brier_sum": 5099.348412389777,
+   "brier_n": 28041,
+   "brier_sum": 5099.363662389776,
    "pnl": 0.0,
-   "quotes": 28750,
+   "quotes": 28752,
    "settled": 0,
    "staked": 0.0,
    "won": 0
