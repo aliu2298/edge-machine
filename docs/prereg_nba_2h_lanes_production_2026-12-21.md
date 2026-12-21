@@ -14,7 +14,7 @@ Olu's decisions in the NBA review of 2026-12-21, written before any live bet. Ea
 
 **Stake.** The default small trial stake on every lane. No larger size without a new decision.
 
-**Start.** Listed from 2026-12-21 12:00 UTC. The follower must be told to accept each pair, must learn the two new bet kinds (`nba_4q_under`, `nba_1q_under`), and its switch is Olu's own click, all through the server-side session. A lane is not betting until the bot health report lists its feed and the first order appears.
+**Start.** Listed from 2026-12-21 12:00 UTC. The follower must be told to accept each pair, must learn the two new bet kinds (`nba_4q_under`, `nba_1q_under`), and its switch is Olu's own click, all through the server-side session. A lane is not betting until the follower health report lists its feed and the first order appears.
 
 **Gate.** Every honest return is positive. Every lane fails the evidence test (30+ bets, 10+ outcomes, halves, score); Olu waived it for each on 2026-12-21 (records in `data/promotion_gate.json`). Nothing waives the positive return.
 
