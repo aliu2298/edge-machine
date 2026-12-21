@@ -57,20 +57,40 @@
    "cap": 0.85,
    "max_ask": 0.84
   },
+  "nba_qlines_v2_2H_over_value|nba_2h": {
+   "band": null,
+   "cap": 0.85,
+   "max_ask": 0.84
+  },
+  "nba_qlines_v2_2H_under_cushion|nba_2hu": {
+   "band": null,
+   "cap": 0.85,
+   "max_ask": 0.84
+  },
+  "nba_qlines_v2_2H_under_value|nba_2hu": {
+   "band": null,
+   "cap": 0.85,
+   "max_ask": 0.84
+  },
   "o15_ranked|soccer_o15_intl": {
    "band": null,
    "cap": 0.85,
    "max_ask": 0.84
   },
-  "qlines_1H_under_blind|nba_1h": {
-   "band": null,
-   "cap": 0.97,
-   "max_ask": 0.96
-  },
   "qlines_2H_under|nba_2hu": {
    "band": null,
    "cap": 0.97,
    "max_ask": 0.96
+  },
+  "qlines_fade_nba_qlines_v2_1Q_over_value|nba_1qu": {
+   "band": null,
+   "cap": 0.85,
+   "max_ask": 0.84
+  },
+  "qlines_fade_qlines_4Q_over|nba_4qu": {
+   "band": null,
+   "cap": 0.85,
+   "max_ask": 0.84
   },
   "sr_a2|soccer_u35": {
    "band": [
@@ -131,5 +151,5 @@
    "raised_at": "2026-11-08T08:07:13+00:00"
   }
  },
- "generated": "2026-12-21T02:07Z"
+ "generated": "2026-12-21T03:07Z"
 }

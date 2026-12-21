@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T02:07Z",
+ "generated": "2026-12-21T03:07Z",
  "lane_note": "own-state lanes: each entry as a trade after fees (the lane's own fill, the sells it logged, the unsold remainder at the market's settled result); a bet is flat when exited at cost (within +-2% before or after fees), won above +2% after fees, else lost. Entries with a tip before 2026-11-06 18:07Z are reconstructed from the exchange order list; later ones use the sell fills the follower logged",
  "lanes": {
   "arg_dip": [
@@ -7587,6 +7587,21 @@
    ],
    "refused": {}
   },
+  "nba_qlines_v2_2H_over_value|nba_2h": {
+   "entered": "2026-12-21T12:00:00+00:00",
+   "orders": [],
+   "refused": {}
+  },
+  "nba_qlines_v2_2H_under_cushion|nba_2hu": {
+   "entered": "2026-12-21T12:00:00+00:00",
+   "orders": [],
+   "refused": {}
+  },
+  "nba_qlines_v2_2H_under_value|nba_2hu": {
+   "entered": "2026-12-21T12:00:00+00:00",
+   "orders": [],
+   "refused": {}
+  },
   "o15_ranked|soccer_o15_intl": {
    "entered": "2026-11-22T19:19:22+00:00",
    "orders": [
@@ -7656,13 +7671,18 @@
    ],
    "refused": {}
   },
-  "qlines_1H_under_blind|nba_1h": {
+  "qlines_2H_under|nba_2hu": {
    "entered": "2026-12-13T12:00:00+00:00",
    "orders": [],
    "refused": {}
   },
-  "qlines_2H_under|nba_2hu": {
-   "entered": "2026-12-13T12:00:00+00:00",
+  "qlines_fade_nba_qlines_v2_1Q_over_value|nba_1qu": {
+   "entered": "2026-12-21T12:00:00+00:00",
+   "orders": [],
+   "refused": {}
+  },
+  "qlines_fade_qlines_4Q_over|nba_4qu": {
+   "entered": "2026-12-21T12:00:00+00:00",
    "orders": [],
    "refused": {}
   },
