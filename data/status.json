@@ -18,7 +18,7 @@
    "kind": "Baseline",
    "label": "Kalshi BTTS price (every match)",
    "last_quote": "2026-12-19T21:14:11+00:00",
-   "last_read": "2026-12-21T20:10:47.745168+00:00",
+   "last_read": "2026-12-21T20:18:18.913571+00:00",
    "offered": 3,
    "open": 0,
    "paused": false,
@@ -56,12 +56,12 @@
   "cmd_market|commodities": {
    "kind": "Baseline",
    "label": "Kalshi commodity price (every listed strike)",
-   "last_quote": "2026-12-21T20:02:44+00:00",
-   "last_read": "2026-12-21T20:10:47.745168+00:00",
-   "offered": 265,
+   "last_quote": "2026-12-21T20:18:16+00:00",
+   "last_read": "2026-12-21T20:18:18.913571+00:00",
+   "offered": 295,
    "open": 0,
    "paused": false,
-   "picked": 265,
+   "picked": 295,
    "read": "ok",
    "source": "cmd_market",
    "sport": "commodities"
@@ -200,7 +200,7 @@
    "kind": "Baseline",
    "label": "Kalshi goals price (every match)",
    "last_quote": "2026-12-19T21:14:11+00:00",
-   "last_read": "2026-12-21T20:10:47.745168+00:00",
+   "last_read": "2026-12-21T20:18:18.913571+00:00",
    "offered": 3,
    "open": 0,
    "paused": false,
@@ -239,7 +239,7 @@
    "kind": "Baseline",
    "label": "Kalshi goals price (every match)",
    "last_quote": "2026-12-19T21:14:11+00:00",
-   "last_read": "2026-12-21T20:10:47.745168+00:00",
+   "last_read": "2026-12-21T20:18:18.913571+00:00",
    "offered": 3,
    "open": 0,
    "paused": false,
@@ -278,7 +278,7 @@
    "kind": "Baseline",
    "label": "Kalshi goals price (every match)",
    "last_quote": "2026-12-18T20:56:05+00:00",
-   "last_read": "2026-12-21T20:10:47.745168+00:00",
+   "last_read": "2026-12-21T20:18:18.913571+00:00",
    "offered": 6,
    "open": 0,
    "paused": false,
@@ -395,7 +395,7 @@
    "kind": "Baseline",
    "label": "Kalshi goals price (every match)",
    "last_quote": "2026-12-19T21:14:11+00:00",
-   "last_read": "2026-12-21T20:10:47.745168+00:00",
+   "last_read": "2026-12-21T20:18:18.913571+00:00",
    "offered": 3,
    "open": 0,
    "paused": false,
@@ -576,7 +576,7 @@
   "polymarket_us|tennis": {
    "kind": "Prediction market",
    "label": "Polymarket US",
-   "last_quote": "2026-12-21T20:02:44+00:00",
+   "last_quote": "2026-12-21T20:18:15+00:00",
    "last_read": null,
    "offered": null,
    "open": 0,
@@ -717,7 +717,7 @@
    "sport": "soccer_u35_intl"
   }
  },
- "ledger_updated": "2026-12-21T20:10:47+00:00",
+ "ledger_updated": "2026-12-21T20:18:18+00:00",
  "overdue_open": [],
- "written": "2026-12-21T20:10:47.745168+00:00"
+ "written": "2026-12-21T20:18:18.913571+00:00"
 }
