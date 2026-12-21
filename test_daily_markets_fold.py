@@ -87,11 +87,12 @@ label_of = {"Crypto": "crypto", "Commodities": "commodities", "Econ": "econ", "F
 for g in ("crypto", "econ", "finance"):
     word = [k for k, v in label_of.items() if v == g][0]
     mine = [m for m in re.findall(r'<summary class="sp-line is-board">.*?</summary>', board, re.S) if f'data-l="Section">{word}<' in m and "Live " in m]
-    lw = sum(int(x) for m in mine for x in [re.search(r"Live (\d+)–\d+", m).group(1)])
-    ll = sum(int(x) for m in mine for x in [re.search(r"Live \d+–(\d+)", m).group(1)])
+    # a lane on a fresh record with nothing settled yet (Econ near-certain, Yes: raised stake, 2026-12-21) reads "Live 0 settled": a 0–0
+    lw = sum(int(x) for m in mine for x in [(re.search(r"Live (\d+)–\d+", m) or re.search(r"Live (0) settled", m)).group(1)])
+    ll = sum(int(x) for m in mine for x in [(re.search(r"Live \d+–(\d+)", m) or re.search(r"Live (0) settled", m)).group(1)])
     tile = [t for t in tiles if t[0] == g][0]
     # A section with no Production row left (Crypto, 2026-12-03) has no live record to add up: its tile reads the Sandbox count.
-    check(f"{g}: the tile's live record is its Production rows' live records added up ({lw}–{ll})", (tile[3].startswith(f"{lw}–{ll}") and tile[2].endswith("live")) or not mine, True)
+    check(f"{g}: the tile's live record is its Production rows' live records added up ({lw}–{ll})", (tile[3].startswith(f"{lw}–{ll}") and tile[2].endswith("live")) or not mine or (lw == ll == 0 and "live: none settled yet" in tile[3]), True)
 check("the page says what a tile counts, in a few words", "adds up the section" in main and "Production and Sandbox" in main, True)
 
 print("\nthe scoreboard (2026-11-28): every running lane in one table, every retired lane in one closed block")
@@ -159,10 +160,10 @@ for stage, tag in (("production", "In Production"), ("sandbox", "Sandbox")):
 # Production ranks on the LIVE record, not paper. The two lanes' live returns move with the data (Econ +4.5% v Crypto +3.6% when this was
 # written; Crypto +4.5% v Econ +4.4% on 2026-11-29), so the check reads each row's own live figure and asks the order to follow it.
 _live = lambda name: float(re.search(r"Live ([+−-]\d+\.\d)%", board[board.index(name):board.index(name) + 3000]).group(1).replace("−", "-"))  # noqa: E731
-# Crypto No 70–80 left Production on 2026-12-03, so Econ is compared with the S&P opening sweep, the other Production lane with 10 or more settled.
-_e, _c = _live("Econ near-certain, Yes last hour"), _live("S&amp;P 500 opening sweep")
-check("Production ranks on its live record: of Econ and the S&P opening sweep (both past 10 settled), the higher live return sits higher (ties left to the settled count)",
-      _e == _c or (board.index("Econ near-certain, Yes last hour") < board.index("S&amp;P 500 opening sweep")) == (_e > _c), True)
+# Econ near-certain, Yes started a fresh record at its stake raise (2026-12-21, nothing settled yet), so it is left out. Crypto No 70–80 left Production on 2026-12-03, so the S&P near-certain No (raised stake, fresh record from Nov 22) is compared with the S&P opening sweep, the other Production lane with 10 or more settled.
+_e, _c = _live("S&amp;P near-certain, No 90–98¢ 3h"), _live("S&amp;P 500 opening sweep")
+check("Production ranks on its live record: of S&P near-certain No (12 live on its fresh raised-stake record) and the S&P opening sweep (both past 10 settled), the higher live return sits higher (ties left to the settled count)",
+      _e == _c or (board.index("S&amp;P near-certain, No 90–98¢ 3h") < board.index("S&amp;P 500 opening sweep")) == (_e > _c), True)
 
 print("\none plain verdict per row")
 verdicts = re.findall(r'data-l="Verdict"><span class="sig [a-z]" data-verdict="([a-z-]+)">', board)

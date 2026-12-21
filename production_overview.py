@@ -54,7 +54,11 @@ def plain(name):
 
 # A lane relaunched on a FRESH live record (Olu): pair key -> date its new record starts. The orders before it are the lane's earlier run: they
 # leave the running lane's record and stay on the page as a Retired line (history), so the all-lanes totals keep counting them.
-FRESH = {"commod_fav_band|commodities_fav": "2026-11-12", "o15_ranked|soccer_o15_intl": "2026-11-22", "afq_dog_score|soccer_team1_intl": "2026-12-03"}
+FRESH = {"commod_fav_band|commodities_fav": "2026-11-12", "o15_ranked|soccer_o15_intl": "2026-11-22", "afq_dog_score|soccer_team1_intl": "2026-12-03",
+         "finance_spx_nc_no|finance_daily": "2026-11-22T17:49:00+00:00", "econ_nc_yes|econ_daily": "2026-12-21T01:00:00+00:00"}
+# Pairs whose fresh record starts at a STAKE RAISE (2026-12-20, from the server): the row says "Raised stake" and the record before the raise is dated history.
+# S&P near-certain No: raised between 17:49Z and 18:38Z on Nov 22 (last trial-stake order Nov 20, first raised-stake order Nov 24). Econ near-certain Yes: from Dec 21 01:00Z.
+RAISED_FRESH = {"finance_spx_nc_no|finance_daily", "econ_nc_yes|econ_daily"}
 
 
 def esc(x):
