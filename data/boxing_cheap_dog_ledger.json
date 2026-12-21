@@ -4392,23 +4392,30 @@
    "legs": [
     {
      "multiple": 2.0,
+     "settled_px": 0.0,
      "share": 0.5,
      "target": 0.24
     },
     {
      "multiple": 3.0,
+     "settled_px": 0.0,
      "share": 0.5,
      "target": 0.36
     }
    ],
    "logged": "2026-12-20T22:01:00.956022+00:00",
    "minutes_to_start": 45.0,
-   "payout": null,
+   "payout": 0.0,
+   "pnl": -0.1274,
    "price": 0.12,
+   "roi": -1.0,
+   "roi_2x": -1.0,
+   "roi_held": -1.0,
+   "settled": "2026-12-21T03:00:55.157826+00:00",
    "side": "yes",
    "spread": 0.05,
    "spread_cost": -0.02,
-   "status": "open",
+   "status": "settled",
    "traded_to_entry": 2552.41,
    "word": "Elvis Ahorgah"
   }
@@ -4683,9 +4690,9 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-21T02:21:51.447773+00:00",
+ "last_success": "2026-12-21T03:00:55.157826+00:00",
  "observations": {
-  "at": "2026-12-21T02:21:51.447773+00:00",
+  "at": "2026-12-21T03:00:55.157826+00:00",
   "entered": 0,
   "events": 7,
   "filled": 0,
