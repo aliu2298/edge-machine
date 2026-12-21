@@ -159,11 +159,15 @@ for stage, tag in (("production", "In Production"), ("sandbox", "Sandbox")):
     check(f"{tag}: the lanes above the divider have 10 or more settled", all(x[1] >= 10 for x in a_), True)
 # Production ranks on the LIVE record, not paper. The two lanes' live returns move with the data (Econ +4.5% v Crypto +3.6% when this was
 # written; Crypto +4.5% v Econ +4.4% on 2026-11-29), so the check reads each row's own live figure and asks the order to follow it.
-_live = lambda name: float(re.search(r"Live ([+−-]\d+\.\d)%", board[board.index(name):board.index(name) + 3000]).group(1).replace("−", "-"))  # noqa: E731
-# Econ near-certain, Yes started a fresh record at its stake raise (2026-12-21, nothing settled yet), so it is left out. Crypto No 70–80 left Production on 2026-12-03, so the S&P near-certain No (raised stake, fresh record from Nov 22) is compared with the S&P opening sweep, the other Production lane with 10 or more settled.
-_e, _c = _live("S&amp;P near-certain, No 90–98¢ 3h"), _live("S&amp;P 500 opening sweep")
-check("Production ranks on its live record: of S&P near-certain No (12 live on its fresh raised-stake record) and the S&P opening sweep (both past 10 settled), the higher live return sits higher (ties left to the settled count)",
-      _e == _c or (board.index("S&amp;P near-certain, No 90–98¢ 3h") < board.index("S&amp;P 500 opening sweep")) == (_e > _c), True)
+def _live(name):
+    m = re.search(r"Live ([+−-]\d+\.\d)%", board[board.index(name):board.index(name) + 3000])
+    return float(m.group(1).replace("−", "-")) if m else None
+# Both near-certain lanes started fresh live records at their stake raises (2026-12-21), so the S&P opening sweep is the one Production lane with a live return to rank;
+# the check asks the order to follow the live return of any two Production rows that have one.
+_pairs = [(n, _live(n)) for n in ("S&amp;P 500 opening sweep", "S&amp;P near-certain, No 90–98¢ 3h", "Econ near-certain, Yes last hour")]
+_pairs = [(n, v) for n, v in _pairs if v is not None]
+check("Production ranks on its live record: among Production rows with a live return, the higher live return sits higher",
+      all((board.index(a_[0]) < board.index(b_[0])) == (a_[1] > b_[1]) for i, a_ in enumerate(_pairs) for b_ in _pairs[i + 1:] if a_[1] != b_[1]), True)
 
 print("\none plain verdict per row")
 verdicts = re.findall(r'data-l="Verdict"><span class="sig [a-z]" data-verdict="([a-z-]+)">', board)

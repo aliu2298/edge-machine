@@ -54,11 +54,15 @@ def plain(name):
 
 # A lane relaunched on a FRESH live record (Olu): pair key -> date its new record starts. The orders before it are the lane's earlier run: they
 # leave the running lane's record and stay on the page as a Retired line (history), so the all-lanes totals keep counting them.
-FRESH = {"commod_fav_band|commodities_fav": "2026-11-12", "o15_ranked|soccer_o15_intl": "2026-11-22", "afq_dog_score|soccer_team1_intl": "2026-12-03",
-         "finance_spx_nc_no|finance_daily": "2026-11-22T17:49:00+00:00", "econ_nc_yes|econ_daily": "2026-12-21T01:00:00+00:00"}
-# Pairs whose fresh record starts at a STAKE RAISE (2026-12-20, from the server): the row says "Raised stake" and the record before the raise is dated history.
-# S&P near-certain No: raised between 17:49Z and 18:38Z on Nov 22 (last trial-stake order Nov 20, first raised-stake order Nov 24). Econ near-certain Yes: from Dec 21 01:00Z.
-RAISED_FRESH = {"finance_spx_nc_no|finance_daily", "econ_nc_yes|econ_daily"}
+# The raise instants of the pairs whose fresh record starts at a stake raise, in order (2026-12-20/21, from the server). The LAST one is the fresh record's start (FRESH);
+# the periods before it are dated history, each with its own record: the trial stake, then a first raised stake, then (S&P near-certain No) a higher one.
+# S&P near-certain No: first raised 2026-11-22 17:49Z (between 17:49Z and 18:38Z; last trial-stake order Nov 20, first raised-stake order Nov 24), higher from 2026-12-21 01:02Z.
+# Econ near-certain Yes: raised from 2026-12-21 01:00Z. No amount anywhere.
+RAISE_STEPS = {"finance_spx_nc_no|finance_daily": ["2026-11-22T17:49:00+00:00", "2026-12-21T01:02:00+00:00"],
+               "econ_nc_yes|econ_daily": ["2026-12-21T01:00:00+00:00"]}
+FRESH = {"commod_fav_band|commodities_fav": "2026-11-12", "o15_ranked|soccer_o15_intl": "2026-11-22", "afq_dog_score|soccer_team1_intl": "2026-12-03"}
+FRESH.update({k: v[-1] for k, v in RAISE_STEPS.items()})
+RAISED_FRESH = set(RAISE_STEPS)
 
 
 def esc(x):
@@ -156,6 +160,30 @@ def lane_earlier(key, live_blob):
         return None
     sp = _span(rows)
     return tally(rows, False), sp[0], sp[1], FRESH[key]
+
+
+def period_names(key):
+    """The labels of a raised pair's periods before its fresh record: 'trial stake', then 'raised stake' (then 'raised stake · tier 2', ...)."""
+    n = len(RAISE_STEPS.get(key) or [])
+    return ["trial stake"] + ["raised stake" if i == 1 else f"raised stake · tier {i}" for i in range(1, n)]
+
+
+def lane_runs(key, live_blob):
+    """[(label, record, first day, last day, start, end)] for each earlier period of a raised-stake pair (RAISE_STEPS) that has orders, oldest first; the periods
+    before the last raise, split at each earlier raise. [] for any other pair."""
+    steps = RAISE_STEPS.get(key)
+    if not steps or PL.OWN_PAIRS.get(key):
+        return []
+    rows = list(((live_blob or {}).get("pairs") or {}).get(key, {}).get("orders") or [])
+    edges = [None] + list(steps)
+    out = []
+    for i, name in enumerate(period_names(key)):
+        lo, hi = edges[i], edges[i + 1]
+        part = [o for o in rows if (lo is None or str(o.get("ko") or "") >= lo) and str(o.get("ko") or "") < hi]
+        if part:
+            sp = _span(part)
+            out.append((name, tally(part, False), sp[0], sp[1], lo, hi))
+    return out
 
 
 def lane_closed(key, live_blob):
@@ -271,13 +299,25 @@ def build(live_blob, pairs, now=None):
         if key in FRESH:
             early = [o for o in rows if str(o.get("ko") or "") < FRESH[key]]
             rows = [o for o in rows if str(o.get("ko") or "") >= FRESH[key]]
+            if key in RAISE_STEPS:                                    # a stake raise: one dated history line per earlier period, each with its own record
+                edges = [None] + list(RAISE_STEPS[key])
+                for i, pname in enumerate(period_names(key)):
+                    part = [o for o in early if (edges[i] is None or str(o.get("ko") or "") >= edges[i]) and str(o.get("ko") or "") < edges[i + 1]]
+                    if part:
+                        sp = _span(part)
+                        history.append(dict(key=f"{key}#{pname}", name=plain(meta["name"]) + f" · {pname} ({_day(sp[0])} – {_day(sp[1])})",
+                                            group=group_of(key), own=False, rows=part, live=tally(part, False), paper=None,
+                                            notes=[], rule="", clv=None, market=meta.get("market"), since=sp[0], last=sp[1]))
+                notes.append(f"Raised stake: a fresh live record from {_day(FRESH[key])}. The earlier runs are under Retired lanes, as history.")
+                early = []
             if early:
                 sp = _span(early)
                 history.append(dict(key=key + "#first-run", name=(PL.HISTORY_NAMES[key] + f" ({_day(sp[0])} – {_day(sp[1])})") if key in PL.HISTORY_NAMES
                                     else plain(meta["name"]) + f" · earlier run ({_day(sp[0])} – {_day(sp[1])})",
                                     group=group_of(key), own=False, rows=early, live=tally(early, False), paper=None,
                                     notes=[], rule="", clv=None, market=meta.get("market"), since=sp[0], last=sp[1]))
-            notes.append(f"Fresh live record from {_day(FRESH[key])}. The earlier live run is under Retired lanes, as history.")
+            if key not in RAISE_STEPS:
+                notes.append(f"Fresh live record from {_day(FRESH[key])}. The earlier live run is under Retired lanes, as history.")
         rule = _first_sentence(meta.get("rule")) or ""
         add(key, plain(meta["name"]), group_of(key), rows, False, dict(n=paper.get("n") or 0, won=paper.get("won") or 0, roi=paper.get("roi_fee")),
             notes=notes, rule=rule, clv=meta.get("clv"), market=meta.get("market"), listed=meta.get("since"))

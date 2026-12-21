@@ -306,22 +306,28 @@ def _raised_key(r):
 
 
 def _raised_history(r):
-    """Under a raised-stake lane: the live record before the raise, dated, kept as history (the live record above starts again at the raise). No amount."""
+    """Under a raised-stake lane: each earlier period of its live record, dated and with its own record, kept as history (the live record above starts again at
+    the latest raise). A lane raised twice shows two. No amount."""
     import production_live as PL
     import production_overview as PO
     key = _raised_key(r)
-    e = PO.lane_earlier(key, PL.load()) if key else None
-    if not e:
+    runs = PO.lane_runs(key, PL.load()) if key else []
+    if not runs:
         return ""
-    rec = e[0]
-    roi = f', {_fmt_roi(rec["roi"] * 100)}' if rec.get("roi") is not None else ""
-    return (f'<p class="sm mut sp-raised-history"><b>Raised stake from {esc(PO._day(PO.FRESH[key]))}.</b> The live record starts again there. '
-            f'Earlier run at the trial stake ({esc(PO._day(e[1]))} – {esc(PO._day(e[2]))}): {rec["won"]}–{rec["lost"]}{roi} live, kept as history.</p>')
+    bits = []
+    for name, rec, first, last, _lo, _hi in runs:
+        roi = f', {_fmt_roi(rec["roi"] * 100)}' if rec.get("roi") is not None else ""
+        bits.append(f'{esc(name.capitalize())} ({esc(PO._day(first))} – {esc(PO._day(last))}): {rec["won"]}–{rec["lost"]}{roi} live')
+    import raised_stakes as RS
+    return (f'<p class="sm mut sp-raised-history"><b>{esc(RS.label(key) or "Raised stake")} from {esc(PO._day(PO.FRESH[key]))}.</b> The live record starts again there. '
+            f'Earlier, kept as history: {"; ".join(bits)}.</p>')
 
 
 def _summary(r, section, live):
     rec, roi, settled = _rec_cells(r, live)
-    badge = ('<span class="badge stage raised" title="The live follower trades this rule at a raised stake">Raised stake</span>' if _raised_key(r) else "")
+    import raised_stakes as RS
+    rk = _raised_key(r)
+    badge = (f'<span class="badge stage raised" title="The live follower trades this rule at a raised stake">{esc(RS.label(rk) or "Raised stake")}</span>' if rk else "")
     ctrl = r["control"] or '<span class="mut">—</span>'
     return (f'<summary class="sp-line is-board"><span class="sp-cell sp-c-name"><span class="sp-chev" aria-hidden="true">›</span>'
             f'<b class="sp-name" title="{esc(r["name"])}">{esc(r["name"])}</b>{badge}<span class="sr-only"> · Rule details</span></span>'

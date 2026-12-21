@@ -66,7 +66,8 @@ def stake_note(key):
     if not at:
         return ""
     d = datetime.date.fromisoformat(str(at)[:10])
-    return f'<div class="sm mut">stake raised {d:%b} {d.day}</div>'
+    t = raised_stakes.tier(key)
+    return f'<div class="sm mut">stake raised {d:%b} {d.day}{f" · tier {t}" if t > 1 else ""}</div>'
 
 
 def _overview_note(key, raised_at, v3_since, v4_since, older_keys):
