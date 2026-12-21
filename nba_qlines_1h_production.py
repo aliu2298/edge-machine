@@ -33,7 +33,9 @@ NAME = "NBA 1H under · every game · from Dec 13"
 ID_LABEL = "NBA 1H under 119.5 · every game · Dec 13 rules"
 REGISTERED = "2026-12-12"
 GO_LIVE = "2026-12-13T12:00:00+00:00"        # the go-live minute: before the first slate of Dec 13; rows entered before it are history, not Production record
-ENDED_ON = ""                                # set when the lane is pulled back to the Sandbox; empty = listed
+# Olu, 2026-12-21: back to the Sandbox. The follower never read this feed (no live bet), and the paper record from GO_LIVE was 37-14, -3.2% after fees.
+# Once set the feed names no pair and no lead; the every-game control keeps logging on paper on the NBA page.
+ENDED_ON = "2026-12-21"
 HEALTHY_HOURS = 3
 PAIRS = {LANE: NAME}
 NOTE = "Every game with a spread of 5c or less; no team filter"

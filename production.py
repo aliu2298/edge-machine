@@ -189,7 +189,7 @@ def start_verified(q):
                     if isinstance(l, dict)
                     and l.get("start_source", "kalshi_milestone") == "kalshi_milestone"]
         return bool(carriers) and all(l.get("sport") == "cricket" for l in carriers)
-    if q.get("sport") in T.NBA_TT_SPORTS + T.NBA_WM_SPORTS + T.NBA_2H_SPORTS + T.NBA_1H_SPORTS + T.NBA_2HU_SPORTS + T.NBA_REB_SPORTS:
+    if q.get("sport") in T.NBA_TT_SPORTS + T.NBA_WM_SPORTS + T.NBA_2H_SPORTS + T.NBA_1H_SPORTS + T.NBA_2HU_SPORTS + T.NBA_4QU_SPORTS + T.NBA_1QU_SPORTS + T.NBA_REB_SPORTS:
         # An NBA tip is ESPN's own scheduled time (nba_value reads it from the scoreboard); a
         # row with no readable tip is held back like any other.
         return _kickoff(q) is not None and q.get("start_source") == "espn"
@@ -440,6 +440,14 @@ def lead_from_quote(q, pair_key, built, kalshi=None):
         line = float(q["line"])
         headline = f"1st half under {line:g} points"
         bet = {"kind": "nba_1h_under", "n": line}
+    elif q["sport"] in T.NBA_4QU_SPORTS + T.NBA_1QU_SPORTS:
+        # A quarter total of a Kalshi NBA game (2026-12-21): the NO that it goes UNDER the rung.
+        home = away = None
+        contest = q.get("label") or q["market_id"]
+        line = float(q["line"])
+        _q = "4th" if q["sport"] in T.NBA_4QU_SPORTS else "1st"
+        headline = f"{_q} quarter under {line:g} points"
+        bet = {"kind": "nba_4q_under" if q["sport"] in T.NBA_4QU_SPORTS else "nba_1q_under", "n": line}
     elif q["sport"] in T.NBA_2HU_SPORTS:
         # The 2nd-half total of a Kalshi NBA game: the NO that it goes UNDER the rung (overtime counts).
         home = away = None
@@ -528,10 +536,10 @@ def lead_from_quote(q, pair_key, built, kalshi=None):
                else f"{date}|{home}|{away}|{headline} · {label}"),
         "date": date, "kickoff": ko.strftime("%Y-%m-%dT%H:%MZ"),
         "league": ("Trump mentions" if q["sport"] in T.MENTION_SPORTS
-                   else "NBA" if q["sport"] in T.NBA_TT_SPORTS + T.NBA_WM_SPORTS + T.NBA_2H_SPORTS + T.NBA_1H_SPORTS + T.NBA_2HU_SPORTS + T.NBA_REB_SPORTS
+                   else "NBA" if q["sport"] in T.NBA_TT_SPORTS + T.NBA_WM_SPORTS + T.NBA_2H_SPORTS + T.NBA_1H_SPORTS + T.NBA_2HU_SPORTS + T.NBA_4QU_SPORTS + T.NBA_1QU_SPORTS + T.NBA_REB_SPORTS
                    else S.quote_league(q) or (S.SPORTS.get(q["sport"])
                                               if q["sport"] in T.ROUTED_SPORTS + T.LADDER_SPORTS else None)),
-        "match": (contest if q["sport"] in T.LADDER_SPORTS + T.MENTION_SPORTS + T.NBA_TT_SPORTS + T.NBA_WM_SPORTS + T.NBA_2H_SPORTS + T.NBA_1H_SPORTS + T.NBA_2HU_SPORTS + T.NBA_REB_SPORTS else headline) if home is None else f"{home} v {away}",
+        "match": (contest if q["sport"] in T.LADDER_SPORTS + T.MENTION_SPORTS + T.NBA_TT_SPORTS + T.NBA_WM_SPORTS + T.NBA_2H_SPORTS + T.NBA_1H_SPORTS + T.NBA_2HU_SPORTS + T.NBA_4QU_SPORTS + T.NBA_1QU_SPORTS + T.NBA_REB_SPORTS else headline) if home is None else f"{home} v {away}",
         "home": home, "away": away, "headline": headline,
         "bet": bet,
         "status": STATUS.get(q["status"], "void"),
@@ -700,8 +708,13 @@ FIRST_PUBLISH_MIN = LATE_MIN + 15
 import nba_qlines_production as _NQP
 import nba_qlines_1h_production as _N1H
 import nba_qlines_2h_under_production as _N2U
+import nba_qlines_2h_under_cushion_production as _N2UC
+import nba_qlines_2h_under_value_production as _N2UV
+import nba_qlines_2h_over_value_production as _N2OV
+import nba_qlines_fade_4q_production as _NF4
+import nba_qlines_fade_1q_value_production as _NF1
 import nba_spotter_reb_production as _NSR
-TIMING_BY_PAIR = {_NQP.PAIR: (8, 12), _N1H.PAIR: (8, 12), _N2U.PAIR: (8, 12), _NSR.PAIR: (8, 12)}
+TIMING_BY_PAIR = {_NQP.PAIR: (8, 12), _N1H.PAIR: (8, 12), _N2U.PAIR: (8, 12), _N2UC.PAIR: (8, 12), _N2UV.PAIR: (8, 12), _N2OV.PAIR: (8, 12), _NF4.PAIR: (8, 12), _NF1.PAIR: (8, 12), _NSR.PAIR: (8, 12)}
 
 
 def late_min(pair):
@@ -1362,7 +1375,7 @@ def _held_note(held, blob):
 # The sport sections of the pairs table, in this order; a sport the ledger adds
 # later lands after these, alphabetically. A sport with no pair is not drawn.
 # Sports with no registry label print a readable name, never the raw id (2026-12-06).
-READABLE_SPORT = {"nba_2h": "NBA · 2H over", "nba_1h": "NBA · 1H under", "nba_2hu": "NBA · 2H under", "nba_reb": "NBA · Spotter · rebounds", "gas_week": "Commodities · AAA gas weekly"}
+READABLE_SPORT = {"nba_2h": "NBA · 2H over", "nba_1h": "NBA · 1H under", "nba_2hu": "NBA · 2H under", "nba_4qu": "NBA · 4Q under", "nba_1qu": "NBA · 1Q under", "nba_reb": "NBA · Spotter · rebounds", "gas_week": "Commodities · AAA gas weekly"}
 SPORT_ORDER = ("Soccer", "Cricket", "Tennis", "Crypto", "Commodities")
 # Coming up shows leads inside this many hours by default; later days fold.
 SOON_H = 24
@@ -1538,6 +1551,16 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
         d, st, blob = nba_qlines_1h_production.page_inputs(d, st, blob, qlines, now=now_dt)
         import nba_qlines_2h_under_production
         d, st, blob = nba_qlines_2h_under_production.page_inputs(d, st, blob, qlines, now=now_dt)
+        import nba_qlines_2h_under_cushion_production
+        d, st, blob = nba_qlines_2h_under_cushion_production.page_inputs(d, st, blob, qlines, now=now_dt)
+        import nba_qlines_2h_under_value_production
+        d, st, blob = nba_qlines_2h_under_value_production.page_inputs(d, st, blob, qlines, now=now_dt)
+        import nba_qlines_2h_over_value_production
+        d, st, blob = nba_qlines_2h_over_value_production.page_inputs(d, st, blob, qlines, now=now_dt)
+        import nba_qlines_fade_4q_production
+        d, st, blob = nba_qlines_fade_4q_production.page_inputs(d, st, blob, qlines, now=now_dt)
+        import nba_qlines_fade_1q_value_production
+        d, st, blob = nba_qlines_fade_1q_value_production.page_inputs(d, st, blob, qlines, now=now_dt)
         import nba_spotter_reb_production
         d, st, blob = nba_spotter_reb_production.page_inputs(d, st, blob, qlines, now=now_dt)
     if soccer_team_rules is not None:

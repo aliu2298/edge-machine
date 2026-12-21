@@ -55,12 +55,12 @@ GRANDFATHERED = frozenset({
 # Every file and module that can put a lane in front of the follower. A new one must be added here AND to production_lanes().
 KNOWN_FEEDS = frozenset({
     "production_leads.json", "soccer_rules_production_leads.json", "soccer_team_rules_production_leads.json", "econ_production_leads.json",
-    "culture_production_leads.json", "nba_value_production_leads.json", "nba_qlines_production_leads.json", "nba_qlines_1h_production_leads.json", "nba_qlines_2h_under_production_leads.json", "nba_spotter_reb_production_leads.json", "club82_production_leads.json", "production_nba_wm_leads.json",
+    "culture_production_leads.json", "nba_value_production_leads.json", "nba_qlines_production_leads.json", "nba_qlines_1h_production_leads.json", "nba_qlines_2h_under_production_leads.json", "nba_qlines_2h_under_cushion_production_leads.json", "nba_qlines_2h_under_value_production_leads.json", "nba_qlines_2h_over_value_production_leads.json", "nba_qlines_fade_4q_production_leads.json", "nba_qlines_fade_1q_value_production_leads.json", "nba_spotter_reb_production_leads.json", "club82_production_leads.json", "production_nba_wm_leads.json",
     "production_nba_wm_nofade_leads.json", "production_o35_leads.json", "production_top5_dip_leads.json", "production_arg_dip_leads.json", "africa_goals_production_leads.json", "challenger_production_leads.json", "gas_week_production_leads.json",
 })
 KNOWN_MODULES = frozenset({
     "production.py", "production_live.py", "production_overview.py", "soccer_rules_production.py", "soccer_team_rules_production.py",
-    "daily_production.py", "culture_production.py", "nba_value_production.py", "nba_qlines_production.py", "nba_qlines_1h_production.py", "nba_qlines_2h_under_production.py", "nba_spotter_reb_production.py", "club82_production.py", "nba_wm_production.py", "o35_production.py",
+    "daily_production.py", "culture_production.py", "nba_value_production.py", "nba_qlines_production.py", "nba_qlines_1h_production.py", "nba_qlines_2h_under_production.py", "nba_qlines_2h_under_cushion_production.py", "nba_qlines_2h_under_value_production.py", "nba_qlines_2h_over_value_production.py", "nba_qlines_fade_4q_production.py", "nba_qlines_fade_1q_value_production.py", "nba_spotter_reb_production.py", "club82_production.py", "nba_wm_production.py", "o35_production.py",
     "top5_dip_production.py", "arg_dip_production.py", "live_record_publish.py", "africa_goals_production.py", "challenger_production.py", "gas_week_production.py",
 })
 # Own-engine Production lanes -> the fillsim_regrade lane that grades their own entries.
@@ -112,6 +112,21 @@ def production_lanes(today=None):
     import nba_qlines_2h_under_production as N2U
     for pair in N2U.pairs():                              # the 2H under · filtered (2026-12-12); listed from its GO_LIVE
         out[pair] = N2U.NAME
+    import nba_qlines_2h_under_cushion_production as N2UC
+    for pair in N2UC.pairs():                              # the 2H under · filtered · cushion (2026-12-21); listed from its GO_LIVE
+        out[pair] = N2UC.NAME
+    import nba_qlines_2h_under_value_production as N2UV
+    for pair in N2UV.pairs():                              # the 2H under · filtered · value (2026-12-21); listed from its GO_LIVE
+        out[pair] = N2UV.NAME
+    import nba_qlines_2h_over_value_production as N2OV
+    for pair in N2OV.pairs():                              # the 2H over · filtered · value (2026-12-21); listed from its GO_LIVE
+        out[pair] = N2OV.NAME
+    import nba_qlines_fade_4q_production as NF4
+    for pair in NF4.pairs():                              # 2026-12-21 (NBA review); listed from its GO_LIVE
+        out[pair] = NF4.NAME
+    import nba_qlines_fade_1q_value_production as NF1
+    for pair in NF1.pairs():                              # 2026-12-21 (NBA review); listed from its GO_LIVE
+        out[pair] = NF1.NAME
     import nba_spotter_reb_production as NSR
     for pair in NSR.pairs():                              # NBA Spotter · fade · rebounds (2026-12-12); listed from its GO_LIVE
         out[pair] = NSR.NAME
@@ -179,6 +194,12 @@ def grader(key):
         return (lambda tp: G.hold_lane(G.pick_bets([dict(p, logged=p.get("entered")) for p in
                                                     ((G.load("nba_qlines_ledger")["rules"].get(N2U.LANE) or {}).get("picks")) or []
                                                     if p.get("entered")]), tp)), "hold"
+    for _mod in ("nba_qlines_2h_under_cushion_production", "nba_qlines_2h_under_value_production", "nba_qlines_2h_over_value_production", "nba_qlines_fade_4q_production", "nba_qlines_fade_1q_value_production"):          # 2026-12-21: each on its own paper entries, held to settlement
+        _m = __import__(_mod)
+        if key == _m.PAIR:
+            return (lambda tp, _lane=_m.LANE: G.hold_lane(G.pick_bets([dict(p, logged=p.get("entered")) for p in
+                                                                       ((G.load("nba_qlines_ledger")["rules"].get(_lane) or {}).get("picks")) or []
+                                                                       if p.get("entered")]), tp)), "hold"
     import nba_spotter_reb_production as NSR
     if key == NSR.PAIR:                                   # NBA Spotter · fade · rebounds (2026-12-12): its own paper picks, held to settlement
         return (lambda tp: G.hold_lane(G.pick_bets([dict(p, logged=p.get("entered")) for p in
