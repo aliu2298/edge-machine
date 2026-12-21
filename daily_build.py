@@ -226,7 +226,8 @@ def build(key, state=None, now=None, nc=None):
         for r in rows:
             key = f"{r['name']}|{r['sport']}"
             if r.get('prod') and key in stages['pairs']:
-                r['a'] = dict(P._assess_since_kickoff(data, key, stages['pairs'][key], late=late), unit='contract')
+                # 2026-12-21: a raised stake restarts the record (production.fresh_view), as it does on the header tile; without it the row kept the old count.
+                r['a'] = dict(P._assess_since_kickoff(data, key, P.fresh_view(key, stages['pairs'][key]), late=late), unit='contract')
     html = SP.page(spec, data, stages, now, rows=[r for r in rows if not r.get('gone')])
     # Keep the template's design while preserving these lanes' record semantics:
     # contract wins are descriptive; market-days are the evidence clock, not an edge test.
