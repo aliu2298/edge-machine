@@ -8,13 +8,13 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 166,
-    "picked": 166
+    "offered": 291,
+    "picked": 291
    },
-   "kalshi_venue": 166
+   "kalshi_venue": 291
   },
   "commodities_fav": {
-   "kalshi_venue": 80
+   "kalshi_venue": 150
   },
   "cricket": {
    "kalshi_venue": 7,
@@ -27,16 +27,16 @@
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 235,
+    "offered": 195,
     "picked": 0
    },
-   "kalshi_venue": 235
+   "kalshi_venue": 195
   },
   "economics": {
    "kalshi_venue": 30
   },
   "finance": {
-   "kalshi_venue": 53
+   "kalshi_venue": 46
   },
   "mma": {
    "kalshi_venue": 0,
@@ -57,7 +57,7 @@
    "kalshi_venue": 16
   },
   "soccer": {
-   "kalshi_venue": 29,
+   "kalshi_venue": 25,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -294,59 +294,59 @@
   "tennis": {
    "kalshi_venue": 0,
    "polymarket_us": 40,
-   "polymarket_us_listed": 88,
-   "polymarket_us_priced": 18
+   "polymarket_us_listed": 84,
+   "polymarket_us_priced": 16
   },
   "tennis_combo": {
    "combo": 0,
    "legs": 0
   },
   "tennis_pmcombo": {
-   "combo": 0,
-   "legs": 0
+   "combo": 1,
+   "legs": 2
   }
  },
  "feed_status": {},
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-21T04:05:17+00:00",
-   "commodities": "2026-12-21T04:05:17+00:00",
-   "commodities_fav": "2026-12-21T04:05:17+00:00",
-   "cricket": "2026-12-21T04:05:17+00:00",
-   "crypto": "2026-12-21T04:05:17+00:00",
-   "crypto_fav": "2026-12-21T04:05:17+00:00",
-   "economics": "2026-12-21T04:05:17+00:00",
-   "finance": "2026-12-21T04:05:17+00:00",
+   "boxing": "2026-12-21T04:13:57+00:00",
+   "commodities": "2026-12-21T04:13:57+00:00",
+   "commodities_fav": "2026-12-21T04:13:57+00:00",
+   "cricket": "2026-12-21T04:13:57+00:00",
+   "crypto": "2026-12-21T04:13:57+00:00",
+   "crypto_fav": "2026-12-21T04:13:57+00:00",
+   "economics": "2026-12-21T04:13:57+00:00",
+   "finance": "2026-12-21T04:13:57+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-21T04:05:17+00:00",
-   "nhl_pl": "2026-12-21T04:05:17+00:00",
-   "nhl_rest": "2026-12-21T04:05:17+00:00",
-   "soccer": "2026-12-21T04:05:17+00:00",
-   "soccer_btts": "2026-12-21T04:05:17+00:00",
+   "nfl": "2026-12-21T04:13:57+00:00",
+   "nhl_pl": "2026-12-21T04:13:57+00:00",
+   "nhl_rest": "2026-12-21T04:13:57+00:00",
+   "soccer": "2026-12-21T04:13:57+00:00",
+   "soccer_btts": "2026-12-21T04:13:57+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-21T04:05:17+00:00",
-   "soccer_ftts": "2026-12-21T04:05:17+00:00",
-   "soccer_o15": "2026-12-21T04:05:17+00:00",
+   "soccer_corners": "2026-12-21T04:13:57+00:00",
+   "soccer_ftts": "2026-12-21T04:13:57+00:00",
+   "soccer_o15": "2026-12-21T04:13:57+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-21T04:05:17+00:00",
+   "soccer_o25": "2026-12-21T04:13:57+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-21T04:05:17+00:00",
+   "soccer_p05": "2026-12-21T04:13:57+00:00",
    "soccer_p05_cup": "2026-12-20T19:54:04+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2026-12-21T04:05:17+00:00",
+   "soccer_team1": "2026-12-21T04:13:57+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-21T04:05:17+00:00",
+   "soccer_team2": "2026-12-21T04:13:57+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-21T04:05:17+00:00",
+   "soccer_u35": "2026-12-21T04:13:57+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-21T04:05:17+00:00",
+   "tennis": "2026-12-21T04:13:57+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1422,7 +1422,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-21T04:05:17+00:00",
+   "at": "2026-12-21T04:13:57+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1443,7 +1443,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5310,
+  "runs": 5311,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1455,7 +1455,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-21T04:05:36+00:00"
+  "updated": "2026-12-21T04:14:19+00:00"
  },
  "quotes": [
   {
@@ -168224,49 +168224,6 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://kalshi.com/markets/kxboxing",
-   "venue": "kalshi",
-   "venue_start": null
-  },
-  {
-   "bet": true,
-   "close_at": "2026-11-06T01:00:58+00:00",
-   "close_price": 0.23,
-   "date": "2026-11-05",
-   "edge": 0.238,
-   "id": "espn_fpi:KXNFLGAME-26NOV05JACBAL",
-   "label": "Jacksonville vs Baltimore",
-   "liquidity": null,
-   "logged": "2026-11-02T00:03:21+00:00",
-   "market_id": "KXNFLGAME-26NOV05JACBAL",
-   "pick": "b",
-   "pnl": -100.0,
-   "price": 0.24,
-   "price_a": 0.77,
-   "price_b": 0.24,
-   "price_draw": null,
-   "prob_a": 0.522,
-   "result": "a",
-   "settled": "2026-11-06T04:11:57+00:00",
-   "side_a": "Jacksonville",
-   "side_b": "Baltimore",
-   "source": "espn_fpi",
-   "sport": "nfl",
-   "spread": null,
-   "stake": 100.0,
-   "start": "2026-11-06T01:15:00+00:00",
-   "start_source": null,
-   "status": "lost",
-   "tickers": {
-    "a": "KXNFLGAME-26NOV05JACBAL-JAC",
-    "b": "KXNFLGAME-26NOV05JACBAL-BAL"
-   },
-   "titles": {
-    "a": "Jacksonville",
-    "b": "Baltimore"
-   },
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://kalshi.com/markets/kxnflgame",
    "venue": "kalshi",
    "venue_start": null
   },
@@ -381767,8 +381724,9 @@
    "price_b": 0.59,
    "price_draw": null,
    "prob_a": 0.43,
-   "result": null,
-   "settled": null,
+   "result": "price",
+   "settle_px": 0.42,
+   "settled": "2026-12-21T04:14:15+00:00",
    "side_a": "Yanagi, Koyu",
    "side_b": "Nakanishi, Kosuke",
    "source": "polymarket_us",
@@ -381777,7 +381735,7 @@
    "stake": 0.0,
    "start": "2026-12-21T02:10:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "settled",
    "tier": "utr",
    "uncovered": null,
    "untraded": false,
@@ -383078,6 +383036,107 @@
    "url": "https://kalshi.com/markets/kxaaagascdin",
    "venue": "kalshi_binary",
    "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-21",
+   "edge": -0.025,
+   "id": "polymarket_us:aec-utr-shamic-curjac-2026-12-20",
+   "label": "Shaw, Michael vs Curtis, Jack",
+   "liquidity": null,
+   "logged": "2026-12-21T04:13:56+00:00",
+   "market_id": "aec-utr-shamic-curjac-2026-12-20",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.72,
+   "price_b": 0.33,
+   "price_draw": null,
+   "prob_a": 0.695,
+   "result": null,
+   "settled": null,
+   "side_a": "Shaw, Michael",
+   "side_b": "Curtis, Jack",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.05,
+   "stake": 0.0,
+   "start": "2026-12-21T10:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "utr",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/utr-shamic-curjac-2026-12-20",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-21",
+   "edge": -0.025,
+   "id": "polymarket_us:aec-utr-busteg-savlar-2026-12-20",
+   "label": "Bush, Tegan vs Savic, Lara",
+   "liquidity": null,
+   "logged": "2026-12-21T04:13:56+00:00",
+   "market_id": "aec-utr-busteg-savlar-2026-12-20",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.77,
+   "price_b": 0.28,
+   "price_draw": null,
+   "prob_a": 0.745,
+   "result": null,
+   "settled": null,
+   "side_a": "Bush, Tegan",
+   "side_b": "Savic, Lara",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.05,
+   "stake": 0.0,
+   "start": "2026-12-21T10:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "utr",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/utr-busteg-savlar-2026-12-20",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-21",
+   "edge": 0.0,
+   "id": "cmd_market:KXAAAGASCDHI-26DEC21-LD",
+   "label": "Will gas prices show a large decrease?",
+   "liquidity": null,
+   "logged": "2026-12-21T04:13:56+00:00",
+   "market_id": "KXAAAGASCDHI-26DEC21-LD",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.1,
+   "price_b": 0.99,
+   "price_draw": null,
+   "prob_a": 0.1,
+   "result": null,
+   "settled": null,
+   "side_a": "Large decrease",
+   "side_b": "No",
+   "source": "cmd_market",
+   "sport": "commodities",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2026-12-21T15:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxaaagascdhi",
+   "venue": "kalshi_binary",
+   "venue_start": null
   }
  ],
  "retired": {
@@ -383312,13 +383371,13 @@
    "won": 6
   },
   "espn_fpi": {
-   "bets": 49,
-   "brier_n": 134,
-   "brier_sum": 31.504540000000002,
-   "pnl": -862.7700000000001,
-   "quotes": 152,
-   "settled": 46,
-   "staked": 4600.0,
+   "bets": 50,
+   "brier_n": 135,
+   "brier_sum": 31.733024000000004,
+   "pnl": -962.7700000000001,
+   "quotes": 153,
+   "settled": 47,
+   "staked": 4700.0,
    "won": 18
   },
   "ftts_market": {
