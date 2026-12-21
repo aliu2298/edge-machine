@@ -121,7 +121,7 @@ import production_live as PL
 import production_overview as PO
 blob = PL.load()
 prod_rows = re.findall(r'<details class="sp-rule[^"]*"[^>]*data-stage="production".*?</summary>', board, re.S)
-check("the Production lanes are the four that run live (the S&P 500 opening sweep joined 2026-11-29; Crypto No 70–80 went back to the Sandbox 2026-12-03)", len(prod_rows), 4)
+check("the Production lanes are the three that run live (the S&P 500 opening sweep joined 2026-11-29; Crypto No 70–80 went back to the Sandbox 2026-12-03; AAA gas weekly 2026-12-20)", len(prod_rows), 3)
 for m in prod_rows:
     src = re.search(r'data-source="([^"]+)"', m).group(1)
     row = SB.parse(m + "</details>")

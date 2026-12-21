@@ -9,6 +9,8 @@ import production as P
 
 UTC = dt.timezone.utc
 FAILS = []
+SHIPPED_ENDED = G.ENDED_ON
+G.ENDED_ON = ""            # the running behaviour is checked first; the pulled one (Olu, 2026-12-20) is checked at the end
 
 
 def check(why, got, want):
@@ -69,6 +71,17 @@ check("the paper lane's own ledger is never written here", G.SOURCE_LEDGER != G.
 print("\nthe pair is a live Production pair on a fresh record")
 check("registered by name, from 2026-11-22", (G.PAIR, G.PROMOTED[:10], G.MOVED_ON, G.STAKE), ("gas_week_cheap_no|gas_week", "2026-11-22", "2026-11-22", 100.0))
 check("the sport is the gas week sport, not a daily-close ladder", (G.SPORT in P.T.GASW_SPORTS, G.SPORT in P.T.LADDER_SPORTS), (True, False))
+
+print("\nthe pull back to the Sandbox (Olu, 2026-12-20; the follower's switch off 2026-12-21T01:08Z)")
+G.ENDED_ON = SHIPPED_ENDED
+check("the shipped lane is pulled on 2026-12-20", SHIPPED_ENDED, "2026-12-20")
+check("no new entry is listed once pulled", G.listable(entry(), at(17, 30)), False)
+st2 = G.scan(at(17, 30), {"quotes": {}, "last_run": None, "error": None}, source={"entries": [entry()]}, fetch=FETCH)
+check("... and the ledger gets none", sorted(st2["quotes"]), [])
+st3 = {"quotes": dict(st["quotes"]), "last_run": at(17, 30).isoformat(), "error": None}
+check("the page lists no Production pair", G.pairs(), {})
+check("the feed still names the pair, so the one open bet is graded to its settlement", list(G.feed(st3, now=at(17, 31))["pairs"]), [G.PAIR])
+check("page inputs add nothing to the Production stage or feed", G.page_inputs({}, {}, {}, st3, now=at(17, 31)), ({}, {}, {}))
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)

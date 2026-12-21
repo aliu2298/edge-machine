@@ -38,6 +38,10 @@ BAND = (0.15, 0.30)
 MAX_SPREAD = 0.10
 OFFER_H = 4                                  # a listing is on offer this long after its paper entry was logged
 LATE_LOG_H = 3                               # an entry logged later than this after its own minute is a replay: never listed
+# Olu, 2026-12-20 (Chicago; the follower's switch went off 2026-12-21T01:08Z): back to the Sandbox, where the paper lane keeps running. Empty = listed. Once set no new
+# entry is listed and the page names no Production pair; the feed still carries the entries already listed, so the one bet still open is graded to its settlement.
+ENDED_ON = "2026-12-20"
+PULLED_AT = "2026-12-21T01:08:00+00:00"
 HEALTHY_HOURS = 3
 STAKE = 100.0
 UTC = dt.timezone.utc
@@ -76,7 +80,7 @@ def _close_time(ticker, fetch):
 
 def listable(e, now):
     """Is this paper entry one the live lane lists NOW? (verified ask, a fresh live entry, logged after promotion, still on offer)"""
-    if str(e.get("side") or "").lower() != "no":
+    if ENDED_ON or str(e.get("side") or "").lower() != "no":
         return False
     if (e.get("ask_check") or {}).get("status") != "verified":
         return False
@@ -137,8 +141,14 @@ def healthy(state, now):
     return stamp is not None and not state.get("error") and dt.timedelta(0) <= now - stamp <= dt.timedelta(hours=HEALTHY_HOURS)
 
 
-def pairs():
+def _feed_pairs():
+    """The pair as the feed still names it: the live book grades the position it already holds off this file (2026-12-21)."""
     return {PAIR: dict(stage="production", ready_at=PROMOTED, promoted_at=PROMOTED, by_hand=MOVED_ON)}
+
+
+def pairs():
+    """No Production pair since ENDED_ON: the lane is a Sandbox paper row again."""
+    return {} if ENDED_ON else _feed_pairs()
 
 
 def quotes(state):
@@ -151,7 +161,7 @@ def feed(state, now=None, previous=None, heartbeat=False):
     ok = healthy(state, now)
     rows = [q for q in quotes(state) if q["status"] != "open" or ok]
     built = now if heartbeat else (D.instant(state.get("last_run")) or now)
-    blob = P.build_feed({"quotes": rows}, {"pairs": pairs()}, now=built, previous=previous)
+    blob = P.build_feed({"quotes": rows}, {"pairs": _feed_pairs()}, now=built, previous=previous)
     blob["collector_healthy"] = {LANE: ok}
     blob["collector_error"] = state.get("error")
     blob["bands"] = {PAIR: list(BAND)}
@@ -160,6 +170,8 @@ def feed(state, now=None, previous=None, heartbeat=False):
 
 def page_inputs(d, st, blob, state, now=None):
     """Augment page inputs in memory; the ledger, stage and feed objects are untouched."""
+    if ENDED_ON:                        # Sandbox paper: nothing joins the Production stage or feed read
+        return d, st, blob
     current = feed(state, now=now)
     return (dict(d, quotes=list(d.get("quotes") or []) + quotes(state)),
             dict(st, pairs={**(st.get("pairs") or {}), **pairs()}),
