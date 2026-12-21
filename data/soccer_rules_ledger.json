@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-20T16:32:04.756923+00:00",
+ "last_run": "2026-12-20T22:01:57.146046+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -572,11 +572,14 @@
      "line": 3.5,
      "logged": "2026-12-20T16:01:59.250622+00:00",
      "match": "Getafe v Levante",
+     "payout": 1.0,
      "price": 0.76,
+     "profit": 29.4,
      "rule": "A3",
+     "settled": "2026-12-20T20:16:48.629081+00:00",
      "side": "no",
      "start": "2026-12-20T17:30Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLALIGATOTAL-26DEC20GETLEV-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Getafe O-D- v Levante O-D+ \u00b7 Under 3.5 NO 0.76"
@@ -4305,11 +4308,14 @@
      "line": 2.5,
      "logged": "2026-12-20T15:01:42.194367+00:00",
      "match": "Arsenal v Manchester United",
+     "payout": 0.0,
      "price": 0.34,
+     "profit": -100.0,
      "rule": "B5X",
+     "settled": "2026-12-20T18:31:48.251852+00:00",
      "side": "no",
      "start": "2026-12-20T16:30Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXEPLTOTAL-26DEC20ARSMUN-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Arsenal v Manchester United \u00b7 Under 2.5 NO 0.34"
@@ -8384,14 +8390,43 @@
      "line": 3.5,
      "logged": "2026-12-20T15:01:42.194367+00:00",
      "match": "1. FC Union Berlin v TSG Hoffenheim",
+     "payout": 1.0,
      "price": 0.48,
+     "profit": 101.02,
      "rule": "X-Bundesliga-3.5-yes",
+     "settled": "2026-12-20T18:31:48.251852+00:00",
      "side": "yes",
      "start": "2026-12-20T16:30Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXBUNDESLIGATOTAL-26DEC20UNITSG-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "1. FC Union Berlin v TSG Hoffenheim \u00b7 Over 3.5 YES 0.48"
+    },
+    {
+     "ask": 0.36,
+     "bid": 0.35,
+     "event": "KXBUNDESLIGATOTAL-26DEC20SCHBMG",
+     "group": "B",
+     "id": "X-Bundesliga-3.5-yes:KXBUNDESLIGATOTAL-26DEC20SCHBMG",
+     "labels": {
+      "away": "O-D+",
+      "home": "O-D+"
+     },
+     "league": "Bundesliga",
+     "line": 3.5,
+     "logged": "2026-12-20T17:01:56.679453+00:00",
+     "match": "Schalke 04 v Borussia M\u00f6nchengladbach",
+     "payout": 0.0,
+     "price": 0.36,
+     "profit": -100.0,
+     "rule": "X-Bundesliga-3.5-yes",
+     "settled": "2026-12-20T21:01:51.714782+00:00",
+     "side": "yes",
+     "start": "2026-12-20T18:30Z",
+     "status": "lost",
+     "ticker": "KXBUNDESLIGATOTAL-26DEC20SCHBMG-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Schalke 04 v Borussia M\u00f6nchengladbach \u00b7 Over 3.5 YES 0.36"
     }
    ]
   },
@@ -9485,11 +9520,14 @@
      "line": 3.5,
      "logged": "2026-12-20T13:46:50.575167+00:00",
      "match": "Celta Vigo v Atl\u00e9tico Madrid",
+     "payout": 1.0,
      "price": 0.78,
+     "profit": 26.26,
      "rule": "X-LaLiga-3.5-no",
+     "settled": "2026-12-20T17:31:59.017949+00:00",
      "side": "no",
      "start": "2026-12-20T15:15Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLALIGATOTAL-26DEC20RCCATM-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Celta Vigo v Atl\u00e9tico Madrid \u00b7 Under 3.5 NO 0.78"
@@ -9508,11 +9546,14 @@
      "line": 3.5,
      "logged": "2026-12-20T16:01:59.250622+00:00",
      "match": "Alav\u00e9s v Elche",
+     "payout": 1.0,
      "price": 0.72,
+     "profit": 36.22,
      "rule": "X-LaLiga-3.5-no",
+     "settled": "2026-12-20T19:31:52.206124+00:00",
      "side": "no",
      "start": "2026-12-20T17:30Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLALIGATOTAL-26DEC20ALAELC-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Alav\u00e9s v Elche \u00b7 Under 3.5 NO 0.72"
@@ -9531,14 +9572,43 @@
      "line": 3.5,
      "logged": "2026-12-20T16:01:59.250622+00:00",
      "match": "Getafe v Levante",
+     "payout": 1.0,
      "price": 0.76,
+     "profit": 29.4,
      "rule": "X-LaLiga-3.5-no",
+     "settled": "2026-12-20T20:16:48.629081+00:00",
      "side": "no",
      "start": "2026-12-20T17:30Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLALIGATOTAL-26DEC20GETLEV-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Getafe v Levante \u00b7 Under 3.5 NO 0.76"
+    },
+    {
+     "ask": 0.53,
+     "bid": 0.52,
+     "event": "KXLALIGATOTAL-26DEC20DEPRMA",
+     "group": "B",
+     "id": "X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC20DEPRMA",
+     "labels": {
+      "away": "O+D-",
+      "home": "O-D-"
+     },
+     "league": "La Liga",
+     "line": 3.5,
+     "logged": "2026-12-20T18:31:48.251852+00:00",
+     "match": "Deportivo v Real Madrid",
+     "payout": 1.0,
+     "price": 0.48,
+     "profit": 101.02,
+     "rule": "X-LaLiga-3.5-no",
+     "settled": "2026-12-20T22:01:57.146046+00:00",
+     "side": "no",
+     "start": "2026-12-20T20:00Z",
+     "status": "won",
+     "ticker": "KXLALIGATOTAL-26DEC20DEPRMA-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Deportivo v Real Madrid \u00b7 Under 3.5 NO 0.48"
     }
    ]
   },
@@ -11610,14 +11680,43 @@
      "line": 2.5,
      "logged": "2026-12-20T15:32:03.546904+00:00",
      "match": "Genoa v Udinese",
+     "payout": 0.0,
      "price": 0.4,
+     "profit": -100.0,
      "rule": "X-SerieA-2.5-yes",
+     "settled": "2026-12-20T19:01:46.782305+00:00",
      "side": "yes",
      "start": "2026-12-20T17:00Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXSERIEATOTAL-26DEC20GENUDI-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Genoa v Udinese \u00b7 Over 2.5 YES 0.40"
+    },
+    {
+     "ask": 0.66,
+     "bid": 0.65,
+     "event": "KXSERIEATOTAL-26DEC20ATANAP",
+     "group": "B",
+     "id": "X-SerieA-2.5-yes:KXSERIEATOTAL-26DEC20ATANAP",
+     "labels": {
+      "away": "O-D-",
+      "home": "O+D-"
+     },
+     "league": "Serie A",
+     "line": 2.5,
+     "logged": "2026-12-20T18:16:49.507796+00:00",
+     "match": "Atalanta v Napoli",
+     "payout": 1.0,
+     "price": 0.66,
+     "profit": 47.99,
+     "rule": "X-SerieA-2.5-yes",
+     "settled": "2026-12-20T22:01:57.146046+00:00",
+     "side": "yes",
+     "start": "2026-12-20T19:45Z",
+     "status": "won",
+     "ticker": "KXSERIEATOTAL-26DEC20ATANAP-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Atalanta v Napoli \u00b7 Over 2.5 YES 0.66"
     }
    ]
   },
@@ -11629,102 +11728,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-19T12:02:05.495043+00:00",
-   "candidates": 2,
-   "due": 3,
-   "labelled": 3,
-   "matched": 2,
-   "new": 0
-  },
-  {
-   "at": "2026-12-19T12:32:12.107429+00:00",
-   "candidates": 2,
-   "due": 3,
-   "labelled": 3,
-   "matched": 2,
-   "new": 1
-  },
-  {
-   "at": "2026-12-19T13:02:10.722281+00:00",
-   "candidates": 5,
-   "due": 5,
-   "labelled": 5,
-   "matched": 5,
-   "new": 4
-  },
-  {
-   "at": "2026-12-19T13:32:08.269169+00:00",
-   "candidates": 8,
-   "due": 12,
-   "labelled": 12,
-   "matched": 8,
-   "new": 3
-  },
-  {
-   "at": "2026-12-19T13:46:53.516551+00:00",
-   "candidates": 8,
-   "due": 12,
-   "labelled": 12,
-   "matched": 8,
-   "new": 1
-  },
-  {
-   "at": "2026-12-19T14:01:53.675561+00:00",
-   "candidates": 8,
-   "due": 13,
-   "labelled": 13,
-   "matched": 8,
-   "new": 0
-  },
-  {
-   "at": "2026-12-19T14:16:48.471175+00:00",
-   "candidates": 4,
-   "due": 9,
-   "labelled": 9,
-   "matched": 4,
-   "new": 0
-  },
-  {
-   "at": "2026-12-19T14:32:06.708231+00:00",
-   "candidates": 4,
-   "due": 10,
-   "labelled": 10,
-   "matched": 4,
-   "new": 0
-  },
-  {
-   "at": "2026-12-19T14:46:49.610893+00:00",
-   "candidates": 1,
-   "due": 3,
-   "labelled": 3,
-   "matched": 1,
-   "new": 0
-  },
-  {
-   "at": "2026-12-19T15:02:14.260469+00:00",
-   "candidates": 0,
-   "due": 2,
-   "labelled": 2,
-   "matched": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-12-19T15:32:14.976814+00:00",
-   "candidates": 1,
-   "due": 2,
-   "labelled": 2,
-   "matched": 1,
-   "new": 1
-  },
-  {
-   "at": "2026-12-19T16:01:49.438134+00:00",
-   "candidates": 4,
-   "due": 4,
-   "labelled": 4,
-   "matched": 4,
-   "new": 4
-  },
   {
    "at": "2026-12-19T16:16:48.397118+00:00",
    "candidates": 4,
@@ -12035,6 +12038,102 @@
    "due": 4,
    "labelled": 4,
    "matched": 3,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T17:01:56.679453+00:00",
+   "candidates": 3,
+   "due": 4,
+   "labelled": 4,
+   "matched": 3,
+   "new": 1
+  },
+  {
+   "at": "2026-12-20T17:31:59.017949+00:00",
+   "candidates": 1,
+   "due": 3,
+   "labelled": 3,
+   "matched": 1,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T18:01:47.276194+00:00",
+   "candidates": 1,
+   "due": 2,
+   "labelled": 2,
+   "matched": 1,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T18:16:49.507796+00:00",
+   "candidates": 1,
+   "due": 2,
+   "labelled": 2,
+   "matched": 1,
+   "new": 1
+  },
+  {
+   "at": "2026-12-20T18:31:48.251852+00:00",
+   "candidates": 2,
+   "due": 3,
+   "labelled": 3,
+   "matched": 2,
+   "new": 1
+  },
+  {
+   "at": "2026-12-20T18:46:58.722935+00:00",
+   "candidates": 2,
+   "due": 2,
+   "labelled": 2,
+   "matched": 2,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T19:01:46.782305+00:00",
+   "candidates": 2,
+   "due": 3,
+   "labelled": 3,
+   "matched": 2,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T19:17:01.164265+00:00",
+   "candidates": 2,
+   "due": 3,
+   "labelled": 3,
+   "matched": 2,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T19:31:52.206124+00:00",
+   "candidates": 1,
+   "due": 2,
+   "labelled": 2,
+   "matched": 1,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T20:16:48.629081+00:00",
+   "candidates": 0,
+   "due": 0,
+   "labelled": 0,
+   "matched": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T21:01:51.714782+00:00",
+   "candidates": 0,
+   "due": 0,
+   "labelled": 0,
+   "matched": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T22:01:57.146046+00:00",
+   "candidates": 0,
+   "due": 0,
+   "labelled": 0,
+   "matched": 0,
    "new": 0
   }
  ],

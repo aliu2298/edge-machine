@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-20",
  "error": null,
- "last_run": "2026-12-20T16:18:36.916486+00:00",
+ "last_run": "2026-12-20T23:50:07.134147+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -3402,6 +3402,186 @@
    "spread": -7.5,
    "usable": 121
   },
+  "401910149": {
+   "at": "2026-12-20T18:45:40.100673+00:00",
+   "batch": 1,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 3,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "WSH @ BKN",
+   "night": "2026-12-20",
+   "out": 61,
+   "skipped": {
+    "outside 5-60c": 82
+   },
+   "spread": -2.5,
+   "usable": 132
+  },
+  "401910150": {
+   "at": "2026-12-20T19:15:38.857011+00:00",
+   "batch": 1,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 4,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "HOU @ TOR",
+   "night": "2026-12-20",
+   "out": 63,
+   "skipped": {
+    "no quote": 5,
+    "outside 5-60c": 75
+   },
+   "spread": 8.5,
+   "usable": 133
+  },
+  "401910151": {
+   "at": "2026-12-20T19:45:35.147051+00:00",
+   "batch": 1,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 4,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "PHX @ MEM",
+   "night": "2026-12-20",
+   "out": 64,
+   "skipped": {
+    "no quote": 3,
+    "outside 5-60c": 84,
+    "wide": 2
+   },
+   "spread": -5.5,
+   "usable": 160
+  },
+  "401910152": {
+   "at": "2026-12-20T21:45:48.220213+00:00",
+   "batch": 2,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "UTAH @ CLE",
+   "night": "2026-12-20",
+   "out": 65,
+   "skipped": {
+    "no quote": 3,
+    "outside 5-60c": 92
+   },
+   "spread": -8.5,
+   "usable": 161
+  },
+  "401910153": {
+   "at": "2026-12-20T21:45:48.220213+00:00",
+   "batch": 2,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "SAC @ MIA",
+   "night": "2026-12-20",
+   "out": 65,
+   "skipped": {
+    "no quote": 1,
+    "outside 5-60c": 82
+   },
+   "spread": -14.5,
+   "usable": 139
+  },
+  "401910154": {
+   "at": "2026-12-20T22:45:36.645988+00:00",
+   "batch": 2,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "OKC @ ATL",
+   "night": "2026-12-20",
+   "out": 71,
+   "skipped": {
+    "outside 5-60c": 75,
+    "wide": 2
+   },
+   "spread": 1.5,
+   "usable": 128
+  },
+  "401910155": {
+   "at": "2026-12-20T22:45:36.645988+00:00",
+   "batch": 2,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 2,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "SA @ NO",
+   "night": "2026-12-20",
+   "out": 71,
+   "skipped": {
+    "no quote": 1,
+    "outside 5-60c": 79,
+    "wide": 1
+   },
+   "spread": 10.5,
+   "usable": 150
+  },
+  "401910156": {
+   "at": "2026-12-20T23:45:34.234712+00:00",
+   "batch": 2,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 1,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "DET @ BOS",
+   "night": "2026-12-20",
+   "out": 73,
+   "skipped": {
+    "outside 5-60c": 65
+   },
+   "spread": -8.5,
+   "usable": 110
+  },
+  "401910157": {
+   "at": "2026-12-20T23:45:34.234712+00:00",
+   "batch": 2,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "GS @ MIL",
+   "night": "2026-12-20",
+   "out": 73,
+   "skipped": {
+    "outside 5-60c": 66,
+    "wide": 4
+   },
+   "spread": 5.5,
+   "usable": 120
+  },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
    "batch": 2,
@@ -6010,6 +6190,86 @@
      [
       "5149077",
       "reb"
+     ]
+    ]
+   },
+   "spotter_hold_threes": {
+    "n": 0,
+    "players": []
+   },
+   "spotter_spike": {
+    "n": 0,
+    "players": []
+   }
+  },
+  "2026-12-20": {
+   "spotter_fade": {
+    "n": 0,
+    "players": []
+   },
+   "spotter_fade_reb": {
+    "n": 6,
+    "players": [
+     [
+      "4432194",
+      "reb"
+     ],
+     [
+      "4712896",
+      "reb"
+     ],
+     [
+      "5107173",
+      "reb"
+     ],
+     [
+      "5061568",
+      "reb"
+     ],
+     [
+      "4437244",
+      "reb"
+     ],
+     [
+      "4593841",
+      "reb"
+     ]
+    ]
+   },
+   "spotter_hold": {
+    "n": 8,
+    "players": [
+     [
+      "4395625",
+      "reb"
+     ],
+     [
+      "5149115",
+      "reb"
+     ],
+     [
+      "5149115",
+      "m3"
+     ],
+     [
+      "4395724",
+      "reb"
+     ],
+     [
+      "4594326",
+      "m3"
+     ],
+     [
+      "4903027",
+      "m3"
+     ],
+     [
+      "4600663",
+      "reb"
+     ],
+     [
+      "4433083",
+      "m3"
      ]
     ]
    },
@@ -14468,6 +14728,174 @@
      "unit": "rebounds",
      "why": "came off the bench last game",
      "yes_ask": 0.41
+    },
+    {
+     "bid": 0.44,
+     "edge": 0.0757,
+     "entered": "2026-12-20T18:45:40.100673+00:00",
+     "fee_in": 0.0173,
+     "game": "WSH @ BKN",
+     "game_id": "401910149",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC20WASBKN-BKNDSHARPE20-10",
+     "lead_min": 74.3,
+     "night": "2026-12-20",
+     "p": 0.6257,
+     "payout": 1.0,
+     "pid": "4432194",
+     "player": "Day'Ron Sharpe",
+     "price": 0.56,
+     "profit": 0.4227,
+     "ret": 0.7322,
+     "rule": "spotter_fade_reb",
+     "rung": 10,
+     "settled": "2026-12-20T23:30:36.981948+00:00",
+     "side": "no",
+     "sold": false,
+     "start": "2026-12-20T20:00:00+00:00",
+     "stat": "reb",
+     "status": "won",
+     "team": "BKN",
+     "ticker": "KXNBAREB-26DEC20WASBKN-BKNDSHARPE20-10",
+     "unit": "rebounds",
+     "why": "minutes up on last season",
+     "yes_ask": 0.45
+    },
+    {
+     "bid": 0.54,
+     "edge": 0.0725,
+     "entered": "2026-12-20T18:45:40.100673+00:00",
+     "fee_in": 0.0174,
+     "game": "WSH @ BKN",
+     "game_id": "401910149",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC20WASBKN-BKNNCLOWNEY21-4",
+     "lead_min": 74.3,
+     "night": "2026-12-20",
+     "p": 0.5225,
+     "payout": 1.0,
+     "pid": "4712896",
+     "player": "Noah Clowney",
+     "price": 0.46,
+     "profit": 0.5226,
+     "ret": 1.0947,
+     "rule": "spotter_fade_reb",
+     "rung": 4,
+     "settled": "2026-12-20T23:30:36.981948+00:00",
+     "side": "no",
+     "sold": false,
+     "start": "2026-12-20T20:00:00+00:00",
+     "stat": "reb",
+     "status": "won",
+     "team": "BKN",
+     "ticker": "KXNBAREB-26DEC20WASBKN-BKNNCLOWNEY21-4",
+     "unit": "rebounds",
+     "why": "opponent gives up a lot of this",
+     "yes_ask": 0.55
+    },
+    {
+     "bid": 0.5,
+     "edge": 0.0609,
+     "entered": "2026-12-20T18:45:40.100673+00:00",
+     "fee_in": 0.0175,
+     "game": "WSH @ BKN",
+     "game_id": "401910149",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC20WASBKN-BKNDWOLF2-6",
+     "lead_min": 74.3,
+     "night": "2026-12-20",
+     "p": 0.5509,
+     "payout": 1.0,
+     "pid": "5107173",
+     "player": "Danny Wolf",
+     "price": 0.5,
+     "profit": 0.4825,
+     "ret": 0.9324,
+     "rule": "spotter_fade_reb",
+     "rung": 6,
+     "settled": "2026-12-20T23:30:36.981948+00:00",
+     "side": "no",
+     "sold": false,
+     "start": "2026-12-20T20:00:00+00:00",
+     "stat": "reb",
+     "status": "won",
+     "team": "BKN",
+     "ticker": "KXNBAREB-26DEC20WASBKN-BKNDWOLF2-6",
+     "unit": "rebounds",
+     "why": "opponent gives up a lot of this",
+     "yes_ask": 0.51
+    },
+    {
+     "bid": 0.54,
+     "edge": 0.0651,
+     "entered": "2026-12-20T22:45:36.645988+00:00",
+     "game": "SA @ NO",
+     "game_id": "401910155",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC20SASNOP-SASCBRYANT11-4",
+     "lead_min": 74.4,
+     "night": "2026-12-20",
+     "p": 0.5151,
+     "pid": "5061568",
+     "player": "Carter Bryant",
+     "price": 0.46,
+     "rule": "spotter_fade_reb",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-21T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "SA",
+     "ticker": "KXNBAREB-26DEC20SASNOP-SASCBRYANT11-4",
+     "unit": "rebounds",
+     "why": "came off the bench last game",
+     "yes_ask": 0.55
+    },
+    {
+     "bid": 0.52,
+     "edge": 0.0624,
+     "entered": "2026-12-20T22:45:36.645988+00:00",
+     "game": "SA @ NO",
+     "game_id": "401910155",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC20SASNOP-NOPJGREEN4-4",
+     "lead_min": 74.4,
+     "night": "2026-12-20",
+     "p": 0.5224,
+     "pid": "4437244",
+     "player": "Jalen Green",
+     "price": 0.48,
+     "rule": "spotter_fade_reb",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-21T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "NO",
+     "ticker": "KXNBAREB-26DEC20SASNOP-NOPJGREEN4-4",
+     "unit": "rebounds",
+     "why": "fewer shots than last season",
+     "yes_ask": 0.54
+    },
+    {
+     "bid": 0.56,
+     "edge": 0.0537,
+     "entered": "2026-12-20T23:45:34.234712+00:00",
+     "game": "DET @ BOS",
+     "game_id": "401910156",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC20DETBOS-BOSBSCHEIERMAN55-4",
+     "lead_min": 74.4,
+     "night": "2026-12-20",
+     "p": 0.4837,
+     "pid": "4593841",
+     "player": "Baylor Scheierman",
+     "price": 0.44,
+     "rule": "spotter_fade_reb",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-21T01:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "BOS",
+     "ticker": "KXNBAREB-26DEC20DETBOS-BOSBSCHEIERMAN55-4",
+     "unit": "rebounds",
+     "why": "came off the bench last game",
+     "yes_ask": 0.57
     }
    ]
   },
@@ -15508,6 +15936,177 @@
      "unit": "rebounds",
      "why": "drawn at random from this game's rungs at about the pick's price, NO side",
      "yes_ask": 0.43
+    },
+    {
+     "bid": 0.4,
+     "entered": "2026-12-20T18:45:40.100673+00:00",
+     "fee_in": 0.0168,
+     "game": "WSH @ BKN",
+     "game_id": "401910149",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC20WASBKN-WASADYBANTSA4-8",
+     "lead_min": 74.3,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC20WASBKN-BKNDSHARPE20-10",
+     "night": "2026-12-20",
+     "p": null,
+     "payout": 0.0,
+     "pid": "5142718",
+     "player": "AJ Dybantsa",
+     "price": 0.6,
+     "profit": -0.6168,
+     "ret": -1.0,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 8,
+     "settled": "2026-12-20T23:30:36.981948+00:00",
+     "side": "no",
+     "sold": false,
+     "start": "2026-12-20T20:00:00+00:00",
+     "stat": "reb",
+     "status": "lost",
+     "team": "WSH",
+     "ticker": "KXNBAREB-26DEC20WASBKN-WASADYBANTSA4-8",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.41
+    },
+    {
+     "bid": 0.55,
+     "entered": "2026-12-20T18:45:40.100673+00:00",
+     "fee_in": 0.0174,
+     "game": "WSH @ BKN",
+     "game_id": "401910149",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC20WASBKN-WASASARR20-6",
+     "lead_min": 74.3,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC20WASBKN-BKNNCLOWNEY21-4",
+     "night": "2026-12-20",
+     "p": null,
+     "payout": 0.0,
+     "pid": "5160992",
+     "player": "Alex Sarr",
+     "price": 0.45,
+     "profit": -0.4674,
+     "ret": -1.0,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 6,
+     "settled": "2026-12-20T22:30:36.915732+00:00",
+     "side": "no",
+     "sold": false,
+     "start": "2026-12-20T20:00:00+00:00",
+     "stat": "reb",
+     "status": "lost",
+     "team": "WSH",
+     "ticker": "KXNBAREB-26DEC20WASBKN-WASASARR20-6",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.56
+    },
+    {
+     "bid": 0.55,
+     "entered": "2026-12-20T18:45:40.100673+00:00",
+     "fee_in": 0.0174,
+     "game": "WSH @ BKN",
+     "game_id": "401910149",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC20WASBKN-WASASARR20-6",
+     "lead_min": 74.3,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC20WASBKN-BKNDWOLF2-6",
+     "night": "2026-12-20",
+     "p": null,
+     "payout": 0.0,
+     "pid": "5160992",
+     "player": "Alex Sarr",
+     "price": 0.45,
+     "profit": -0.4674,
+     "ret": -1.0,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 6,
+     "settled": "2026-12-20T22:30:36.915732+00:00",
+     "side": "no",
+     "sold": false,
+     "start": "2026-12-20T20:00:00+00:00",
+     "stat": "reb",
+     "status": "lost",
+     "team": "WSH",
+     "ticker": "KXNBAREB-26DEC20WASBKN-WASASARR20-6",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.56
+    },
+    {
+     "bid": 0.53,
+     "entered": "2026-12-20T22:45:36.645988+00:00",
+     "game": "SA @ NO",
+     "game_id": "401910155",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC20SASNOP-NOPYMISSI21-6",
+     "lead_min": 74.4,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC20SASNOP-SASCBRYANT11-4",
+     "night": "2026-12-20",
+     "p": null,
+     "pid": "5061589",
+     "player": "Yves Missi",
+     "price": 0.47,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 6,
+     "side": "no",
+     "start": "2026-12-21T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "NO",
+     "ticker": "KXNBAREB-26DEC20SASNOP-NOPYMISSI21-6",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.55
+    },
+    {
+     "bid": 0.54,
+     "entered": "2026-12-20T22:45:36.645988+00:00",
+     "game": "SA @ NO",
+     "game_id": "401910155",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC20SASNOP-SASDVASSELL24-4",
+     "lead_min": 74.4,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC20SASNOP-NOPJGREEN4-4",
+     "night": "2026-12-20",
+     "p": null,
+     "pid": "4395630",
+     "player": "Devin Vassell",
+     "price": 0.46,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-21T00:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "SA",
+     "ticker": "KXNBAREB-26DEC20SASNOP-SASDVASSELL24-4",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.55
+    },
+    {
+     "bid": 0.54,
+     "entered": "2026-12-20T23:45:34.234712+00:00",
+     "game": "DET @ BOS",
+     "game_id": "401910156",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC20DETBOS-DETATHOMPSON9-8",
+     "lead_min": 74.4,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC20DETBOS-BOSBSCHEIERMAN55-4",
+     "night": "2026-12-20",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": null,
+     "pid": "4684742",
+     "player": "Ausar Thompson",
+     "price": 0.46,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 8,
+     "side": "no",
+     "start": "2026-12-21T01:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBAREB-26DEC20DETBOS-DETATHOMPSON9-8",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.55
     }
    ]
   },
@@ -21319,6 +21918,262 @@
      "ticker": "KXNBAREB-26DEC19ORLATL-ATLKFLEMINGS4-4",
      "unit": "rebounds",
      "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.5,
+     "edge": 0.0925,
+     "entered": "2026-12-20T19:15:38.857011+00:00",
+     "fee_in": 0.0175,
+     "game": "HOU @ TOR",
+     "game_id": "401910150",
+     "id": "spotter_hold:KXNBAREB-26DEC20HOUTOR-TORRBARRETT9-6",
+     "lead_min": 74.4,
+     "night": "2026-12-20",
+     "outs": [
+      "Scottie Barnes"
+     ],
+     "p": 0.6025,
+     "payout": 1.0,
+     "pid": "4395625",
+     "player": "RJ Barrett",
+     "price": 0.51,
+     "profit": 0.4725,
+     "ret": 0.8957,
+     "rule": "spotter_hold",
+     "rung": 6,
+     "settled": "2026-12-20T23:30:36.981948+00:00",
+     "sold": false,
+     "start": "2026-12-20T20:30:00+00:00",
+     "stat": "reb",
+     "status": "won",
+     "team": "TOR",
+     "ticker": "KXNBAREB-26DEC20HOUTOR-TORRBARRETT9-6",
+     "unit": "rebounds",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.45,
+     "edge": 0.0911,
+     "entered": "2026-12-20T19:15:38.857011+00:00",
+     "fee_in": 0.0174,
+     "game": "HOU @ TOR",
+     "game_id": "401910150",
+     "id": "spotter_hold:KXNBAREB-26DEC20HOUTOR-TORAGRAVES22-6",
+     "lead_min": 74.4,
+     "night": "2026-12-20",
+     "outs": [
+      "Scottie Barnes"
+     ],
+     "p": 0.5511,
+     "payout": 1.0,
+     "pid": "5149115",
+     "player": "Allen Graves",
+     "price": 0.46,
+     "profit": 0.5226,
+     "ret": 1.0947,
+     "rule": "spotter_hold",
+     "rung": 6,
+     "settled": "2026-12-20T23:30:36.981948+00:00",
+     "sold": false,
+     "start": "2026-12-20T20:30:00+00:00",
+     "stat": "reb",
+     "status": "won",
+     "team": "TOR",
+     "ticker": "KXNBAREB-26DEC20HOUTOR-TORAGRAVES22-6",
+     "unit": "rebounds",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.35,
+     "edge": 0.0877,
+     "entered": "2026-12-20T19:15:38.857011+00:00",
+     "fee_in": 0.0162,
+     "game": "HOU @ TOR",
+     "game_id": "401910150",
+     "id": "spotter_hold:KXNBA3PT-26DEC20HOUTOR-TORAGRAVES22-2",
+     "lead_min": 74.4,
+     "night": "2026-12-20",
+     "outs": [
+      "Scottie Barnes"
+     ],
+     "p": 0.4477,
+     "payout": 0.0,
+     "pid": "5149115",
+     "player": "Allen Graves",
+     "price": 0.36,
+     "profit": -0.3762,
+     "ret": -1.0,
+     "rule": "spotter_hold",
+     "rung": 2,
+     "settled": "2026-12-20T23:30:36.981948+00:00",
+     "sold": false,
+     "start": "2026-12-20T20:30:00+00:00",
+     "stat": "m3",
+     "status": "lost",
+     "team": "TOR",
+     "ticker": "KXNBA3PT-26DEC20HOUTOR-TORAGRAVES22-2",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.55,
+     "edge": 0.0865,
+     "entered": "2026-12-20T19:15:38.857011+00:00",
+     "fee_in": 0.0173,
+     "game": "HOU @ TOR",
+     "game_id": "401910150",
+     "id": "spotter_hold:KXNBAREB-26DEC20HOUTOR-TORIQUICKLEY5-4",
+     "lead_min": 74.4,
+     "night": "2026-12-20",
+     "outs": [
+      "Scottie Barnes"
+     ],
+     "p": 0.6465,
+     "payout": 0.0,
+     "pid": "4395724",
+     "player": "Immanuel Quickley",
+     "price": 0.56,
+     "profit": -0.5773,
+     "ret": -1.0,
+     "rule": "spotter_hold",
+     "rung": 4,
+     "settled": "2026-12-20T23:30:36.981948+00:00",
+     "sold": false,
+     "start": "2026-12-20T20:30:00+00:00",
+     "stat": "reb",
+     "status": "lost",
+     "team": "TOR",
+     "ticker": "KXNBAREB-26DEC20HOUTOR-TORIQUICKLEY5-4",
+     "unit": "rebounds",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.5,
+     "edge": 0.0718,
+     "entered": "2026-12-20T19:45:35.147051+00:00",
+     "fee_in": 0.0175,
+     "game": "PHX @ MEM",
+     "game_id": "401910151",
+     "id": "spotter_hold:KXNBA3PT-26DEC20PHXMEM-MEMKMURRAY24-1",
+     "lead_min": 74.4,
+     "night": "2026-12-20",
+     "outs": [
+      "Ty Jerome"
+     ],
+     "p": 0.5818,
+     "payout": 1.0,
+     "pid": "4594326",
+     "player": "Kris Murray",
+     "price": 0.51,
+     "profit": 0.4725,
+     "ret": 0.8957,
+     "rule": "spotter_hold",
+     "rung": 1,
+     "settled": "2026-12-20T23:30:36.981948+00:00",
+     "sold": false,
+     "start": "2026-12-20T21:00:00+00:00",
+     "stat": "m3",
+     "status": "won",
+     "team": "MEM",
+     "ticker": "KXNBA3PT-26DEC20PHXMEM-MEMKMURRAY24-1",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.46,
+     "edge": 0.0686,
+     "entered": "2026-12-20T19:45:35.147051+00:00",
+     "fee_in": 0.0175,
+     "game": "PHX @ MEM",
+     "game_id": "401910151",
+     "id": "spotter_hold:KXNBA3PT-26DEC20PHXMEM-MEMCCOWARD23-3",
+     "lead_min": 74.4,
+     "night": "2026-12-20",
+     "outs": [
+      "Ty Jerome"
+     ],
+     "p": 0.5386,
+     "payout": 1.0,
+     "pid": "4903027",
+     "player": "Cedric Coward",
+     "price": 0.47,
+     "profit": 0.5125,
+     "ret": 1.0513,
+     "rule": "spotter_hold",
+     "rung": 3,
+     "settled": "2026-12-20T23:30:36.981948+00:00",
+     "sold": false,
+     "start": "2026-12-20T21:00:00+00:00",
+     "stat": "m3",
+     "status": "won",
+     "team": "MEM",
+     "ticker": "KXNBA3PT-26DEC20PHXMEM-MEMCCOWARD23-3",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.3,
+     "edge": 0.0664,
+     "entered": "2026-12-20T19:45:35.147051+00:00",
+     "fee_in": 0.015,
+     "game": "PHX @ MEM",
+     "game_id": "401910151",
+     "id": "spotter_hold:KXNBAREB-26DEC20PHXMEM-MEMZEDEY14-10",
+     "lead_min": 74.4,
+     "night": "2026-12-20",
+     "outs": [
+      "Ty Jerome"
+     ],
+     "p": 0.3764,
+     "payout": 0.0,
+     "pid": "4600663",
+     "player": "Zach Edey",
+     "price": 0.31,
+     "profit": -0.325,
+     "ret": -1.0,
+     "rule": "spotter_hold",
+     "rung": 10,
+     "settled": "2026-12-20T23:45:34.234712+00:00",
+     "sold": false,
+     "start": "2026-12-20T21:00:00+00:00",
+     "stat": "reb",
+     "status": "lost",
+     "team": "MEM",
+     "ticker": "KXNBAREB-26DEC20PHXMEM-MEMZEDEY14-10",
+     "unit": "rebounds",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.45,
+     "edge": 0.0658,
+     "entered": "2026-12-20T19:45:35.147051+00:00",
+     "fee_in": 0.0174,
+     "game": "PHX @ MEM",
+     "game_id": "401910151",
+     "id": "spotter_hold:KXNBA3PT-26DEC20PHXMEM-MEMCSPENCER24-3",
+     "lead_min": 74.4,
+     "night": "2026-12-20",
+     "outs": [
+      "Ty Jerome"
+     ],
+     "p": 0.5258,
+     "payout": 0.0,
+     "pid": "4433083",
+     "player": "Cam Spencer",
+     "price": 0.46,
+     "profit": -0.4774,
+     "ret": -1.0,
+     "rule": "spotter_hold",
+     "rung": 3,
+     "settled": "2026-12-20T23:45:34.234712+00:00",
+     "sold": false,
+     "start": "2026-12-20T21:00:00+00:00",
+     "stat": "m3",
+     "status": "lost",
+     "team": "MEM",
+     "ticker": "KXNBA3PT-26DEC20PHXMEM-MEMCSPENCER24-3",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
     }
    ]
   },
@@ -26953,6 +27808,247 @@
      "team": "ATL",
      "ticker": "KXNBAPRA-26DEC19ORLATL-ATLNALEXANDERWALKER7-30",
      "unit": "points+rebounds+assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.49,
+     "entered": "2026-12-20T19:15:38.857011+00:00",
+     "fee_in": 0.0175,
+     "game": "HOU @ TOR",
+     "game_id": "401910150",
+     "id": "spotter_hold_blind:KXNBA3PT-26DEC20HOUTOR-TORIQUICKLEY5-3",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBAREB-26DEC20HOUTOR-TORRBARRETT9-6",
+     "night": "2026-12-20",
+     "outs": [
+      "Scottie Barnes"
+     ],
+     "p": null,
+     "payout": 1.0,
+     "pid": "4395724",
+     "player": "Immanuel Quickley",
+     "price": 0.5,
+     "profit": 0.4825,
+     "ret": 0.9324,
+     "rule": "spotter_hold_blind",
+     "rung": 3,
+     "settled": "2026-12-20T23:30:36.981948+00:00",
+     "sold": false,
+     "start": "2026-12-20T20:30:00+00:00",
+     "stat": "m3",
+     "status": "won",
+     "team": "TOR",
+     "ticker": "KXNBA3PT-26DEC20HOUTOR-TORIQUICKLEY5-3",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.43,
+     "entered": "2026-12-20T19:15:38.857011+00:00",
+     "fee_in": 0.0173,
+     "game": "HOU @ TOR",
+     "game_id": "401910150",
+     "id": "spotter_hold_blind:KXNBA3PT-26DEC20HOUTOR-HOUASENGUN28-1",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBAREB-26DEC20HOUTOR-TORAGRAVES22-6",
+     "night": "2026-12-20",
+     "p": null,
+     "payout": 1.0,
+     "pid": "4871144",
+     "player": "Alperen Sengun",
+     "price": 0.44,
+     "profit": 0.5427,
+     "ret": 1.1867,
+     "rule": "spotter_hold_blind",
+     "rung": 1,
+     "settled": "2026-12-20T23:30:36.981948+00:00",
+     "sold": false,
+     "start": "2026-12-20T20:30:00+00:00",
+     "stat": "m3",
+     "status": "won",
+     "team": "HOU",
+     "ticker": "KXNBA3PT-26DEC20HOUTOR-HOUASENGUN28-1",
+     "unit": "threes",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.35,
+     "entered": "2026-12-20T19:15:38.857011+00:00",
+     "fee_in": 0.0162,
+     "game": "HOU @ TOR",
+     "game_id": "401910150",
+     "id": "spotter_hold_blind:KXNBAPTS-26DEC20HOUTOR-HOUKDURANT7-25",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBA3PT-26DEC20HOUTOR-TORAGRAVES22-2",
+     "night": "2026-12-20",
+     "p": null,
+     "payout": 0.0,
+     "pid": "3202",
+     "player": "Kevin Durant",
+     "price": 0.36,
+     "profit": -0.3762,
+     "ret": -1.0,
+     "rule": "spotter_hold_blind",
+     "rung": 25,
+     "settled": "2026-12-20T23:30:36.981948+00:00",
+     "sold": false,
+     "start": "2026-12-20T20:30:00+00:00",
+     "stat": "pts",
+     "status": "lost",
+     "team": "HOU",
+     "ticker": "KXNBAPTS-26DEC20HOUTOR-HOUKDURANT7-25",
+     "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.58,
+     "entered": "2026-12-20T19:15:38.857011+00:00",
+     "fee_in": 0.017,
+     "game": "HOU @ TOR",
+     "game_id": "401910150",
+     "id": "spotter_hold_blind:KXNBAPRA-26DEC20HOUTOR-HOURSHEPPARD15-10",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBAREB-26DEC20HOUTOR-TORIQUICKLEY5-4",
+     "night": "2026-12-20",
+     "p": null,
+     "payout": 1.0,
+     "pid": "4711272",
+     "player": "Reed Sheppard",
+     "price": 0.59,
+     "profit": 0.393,
+     "ret": 0.6474,
+     "rule": "spotter_hold_blind",
+     "rung": 10,
+     "settled": "2026-12-20T23:30:36.981948+00:00",
+     "sold": false,
+     "start": "2026-12-20T20:30:00+00:00",
+     "stat": "pra",
+     "status": "won",
+     "team": "HOU",
+     "ticker": "KXNBAPRA-26DEC20HOUTOR-HOURSHEPPARD15-10",
+     "unit": "points+rebounds+assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.51,
+     "entered": "2026-12-20T19:45:35.147051+00:00",
+     "fee_in": 0.0175,
+     "game": "PHX @ MEM",
+     "game_id": "401910151",
+     "id": "spotter_hold_blind:KXNBAPTS-26DEC20PHXMEM-MEMJWELLS0-10",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBA3PT-26DEC20PHXMEM-MEMKMURRAY24-1",
+     "night": "2026-12-20",
+     "outs": [
+      "Ty Jerome"
+     ],
+     "p": null,
+     "payout": 0.0,
+     "pid": "5112087",
+     "player": "Jaylen Wells",
+     "price": 0.52,
+     "profit": -0.5375,
+     "ret": -1.0,
+     "rule": "spotter_hold_blind",
+     "rung": 10,
+     "settled": "2026-12-20T23:30:36.981948+00:00",
+     "sold": false,
+     "start": "2026-12-20T21:00:00+00:00",
+     "stat": "pts",
+     "status": "lost",
+     "team": "MEM",
+     "ticker": "KXNBAPTS-26DEC20PHXMEM-MEMJWELLS0-10",
+     "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.47,
+     "entered": "2026-12-20T19:45:35.147051+00:00",
+     "fee_in": 0.0175,
+     "game": "PHX @ MEM",
+     "game_id": "401910151",
+     "id": "spotter_hold_blind:KXNBAPTS-26DEC20PHXMEM-PHXKMALUACH10-10",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBA3PT-26DEC20PHXMEM-MEMCCOWARD23-3",
+     "night": "2026-12-20",
+     "p": null,
+     "payout": 0.0,
+     "pid": "5203685",
+     "player": "Khaman Maluach",
+     "price": 0.48,
+     "profit": -0.4975,
+     "ret": -1.0,
+     "rule": "spotter_hold_blind",
+     "rung": 10,
+     "settled": "2026-12-20T23:45:34.234712+00:00",
+     "sold": false,
+     "start": "2026-12-20T21:00:00+00:00",
+     "stat": "pts",
+     "status": "lost",
+     "team": "PHX",
+     "ticker": "KXNBAPTS-26DEC20PHXMEM-PHXKMALUACH10-10",
+     "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.31,
+     "entered": "2026-12-20T19:45:35.147051+00:00",
+     "fee_in": 0.0155,
+     "game": "PHX @ MEM",
+     "game_id": "401910151",
+     "id": "spotter_hold_blind:KXNBAPRA-26DEC20PHXMEM-PHXOIGHODARO11-15",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBAREB-26DEC20PHXMEM-MEMZEDEY14-10",
+     "night": "2026-12-20",
+     "p": null,
+     "payout": 1.0,
+     "pid": "4601023",
+     "player": "Oso Ighodaro",
+     "price": 0.33,
+     "profit": 0.6545,
+     "ret": 1.8944,
+     "rule": "spotter_hold_blind",
+     "rung": 15,
+     "settled": "2026-12-20T23:45:34.234712+00:00",
+     "sold": false,
+     "start": "2026-12-20T21:00:00+00:00",
+     "stat": "pra",
+     "status": "won",
+     "team": "PHX",
+     "ticker": "KXNBAPRA-26DEC20PHXMEM-PHXOIGHODARO11-15",
+     "unit": "points+rebounds+assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.47,
+     "entered": "2026-12-20T19:45:35.147051+00:00",
+     "fee_in": 0.0175,
+     "game": "PHX @ MEM",
+     "game_id": "401910151",
+     "id": "spotter_hold_blind:KXNBAAST-26DEC20PHXMEM-MEMJGRANT9-2",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBA3PT-26DEC20PHXMEM-MEMCSPENCER24-3",
+     "night": "2026-12-20",
+     "outs": [
+      "Ty Jerome"
+     ],
+     "p": null,
+     "payout": 0.0,
+     "pid": "2991070",
+     "player": "Jerami Grant",
+     "price": 0.48,
+     "profit": -0.4975,
+     "ret": -1.0,
+     "rule": "spotter_hold_blind",
+     "rung": 2,
+     "settled": "2026-12-20T23:45:34.234712+00:00",
+     "sold": false,
+     "start": "2026-12-20T21:00:00+00:00",
+     "stat": "ast",
+     "status": "lost",
+     "team": "MEM",
+     "ticker": "KXNBAAST-26DEC20PHXMEM-MEMJGRANT9-2",
+     "unit": "assists",
      "why": "drawn at random from this game's rungs at about the pick's price"
     }
    ]
@@ -38642,90 +39738,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-15T23:45:36.515775+00:00",
-   "box": 0,
-   "due": 1,
-   "new": 16
-  },
-  {
-   "at": "2026-12-16T02:30:35.043864+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-12-16T02:45:50.952738+00:00",
-   "box": 0,
-   "due": 1,
-   "new": 12
-  },
-  {
-   "at": "2026-12-16T08:09:38.571562+00:00",
-   "box": 2,
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-12-16T19:07:36.508618+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-12-16T22:30:39.755439+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-12-16T22:45:32.646099+00:00",
-   "box": 0,
-   "due": 5,
-   "new": 34
-  },
-  {
-   "at": "2026-12-16T23:00:38.665036+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-12-16T23:15:34.351340+00:00",
-   "box": 0,
-   "due": 2,
-   "new": 12
-  },
-  {
-   "at": "2026-12-16T23:30:34.873467+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-12-16T23:45:33.224445+00:00",
-   "box": 0,
-   "due": 4,
-   "new": 2
-  },
-  {
-   "at": "2026-12-17T00:00:38.182770+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-12-17T00:15:38.191549+00:00",
-   "box": 0,
-   "due": 1,
-   "new": 0
-  },
-  {
-   "at": "2026-12-17T01:00:35.287041+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-17T01:01:45.405390+00:00",
    "box": 0,
    "due": 0,
@@ -38946,14 +39958,93 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-20T18:30:52.936081+00:00",
+   "box": 0,
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T18:45:40.100673+00:00",
+   "box": 0,
+   "due": 1,
+   "new": 6
+  },
+  {
+   "at": "2026-12-20T19:00:38.883542+00:00",
+   "box": 0,
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T19:15:38.857011+00:00",
+   "box": 0,
+   "due": 1,
+   "new": 8
+  },
+  {
+   "at": "2026-12-20T19:30:38.908377+00:00",
+   "box": 0,
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T19:45:35.147051+00:00",
+   "box": 0,
+   "due": 1,
+   "new": 8
+  },
+  {
+   "at": "2026-12-20T20:17:30.885857+00:00",
+   "box": 0,
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T21:30:52.286479+00:00",
+   "box": 0,
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T21:45:48.220213+00:00",
+   "box": 0,
+   "due": 2,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T22:30:36.915732+00:00",
+   "box": 0,
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T22:45:36.645988+00:00",
+   "box": 1,
+   "due": 2,
+   "new": 4
+  },
+  {
+   "at": "2026-12-20T23:30:36.981948+00:00",
+   "box": 2,
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T23:45:34.234712+00:00",
+   "box": 0,
+   "due": 2,
+   "new": 2
+  },
+  {
+   "at": "2026-12-20T23:50:07.134147+00:00",
+   "box": 0,
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
-  "2026-12-20T20:00:00+00:00",
-  "2026-12-20T20:30:00+00:00",
-  "2026-12-20T21:00:00+00:00",
-  "2026-12-20T23:00:00+00:00",
-  "2026-12-20T23:00:00+00:00",
   "2026-12-21T00:00:00+00:00",
   "2026-12-21T00:00:00+00:00",
   "2026-12-21T01:00:00+00:00",
