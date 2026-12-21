@@ -42,13 +42,13 @@ c = T.assess({"meta": {}, "quotes": mixed, "coverage": {}}, "crypto_fav_band", "
 ok(c["unit"] == "market-day" and abs(c["z"]) < 2, f"the crypto lanes take the same market-day path (z {c['z']:+.2f})")
 
 print("\n2. a Production pair that has not bet yet is still listed, so the counts agree")
-st = {"pairs": {"corners_ucl_fade|soccer_corners": {"stage": "production", "by_hand": "2026-10-15"}}}
+st = {"pairs": {"mls_fade_home|soccer_p05": {"stage": "production", "by_hand": "2026-10-15"}}}
 listed = [r for r in B.pair_list({"meta": {}, "quotes": []}, st) if r["prod"]]
-ok([(r["name"], r["v"]) for r in listed] == [("corners_ucl_fade", "nobets")], "corners_ucl_fade is listed, Too early")
+ok([(r["name"], r["v"]) for r in listed] == [("mls_fade_home", "nobets")], "mls_fade_home is listed, Too early")
 entries = CC.scorecard_rows(listed)
 html = CC._scorecard_html(entries, ["Econ Daily favourite band"])
 ok("Production 1 lists the sports pairs; Econ Daily favourite band is also in Production through its own feed, "
-   "which makes the 2 in the tile above." in html, "the scorecard says why its Production count is one under the tile")
+   "which makes 2 (the tile above)." in html, "the scorecard says why its Production count is one under the tile")
 ok("cc-prod-note" not in CC._scorecard_html(entries), "and says nothing when nothing sits outside it")
 
 print("\n3. market labels follow the side the lane bets")
@@ -67,7 +67,7 @@ ld = {"meta": {}, "quotes": [bet("bund_o35", "soccer_u35", "KXBUNDESLIGATOTAL-26
 row = next(r for r in B.pair_list(ld, {"pairs": {}}, show_retired=True) if r["name"] == "bund_o35")
 ok((row["side"], B.side_label(row), SC.market(ld, row)) == ("a", "Soccer · Over 3.5", "Over 3.5"),
    f"bund_o35 reads Over 3.5 in the scorecard and on the Soccer page ({B.side_label(row)!r}, {SC.market(ld, row)!r})")
-fade = next(r for r in B.pair_list({"meta": {}, "quotes": []}, {"pairs": {}}) if r["name"] == "team2_ranked_fade")
+fade = next(r for r in B.pair_list({"meta": {}, "quotes": []}, {"pairs": {}}, show_retired=True) if r["name"] == "team2_ranked_fade")      # retired 2026-12-04
 ok(B.side_label(fade) == "Soccer · Team 2+ · No · Internationals",
    f"a fade with no bets yet reads its No side, ahead of the scope ({B.side_label(fade)!r})")
 sc = CC.scorecard_rows([row])

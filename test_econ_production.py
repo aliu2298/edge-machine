@@ -136,7 +136,7 @@ class EconProduction(unittest.TestCase):
         self.assertEqual({YES_PAIR,NO_PAIR}&set(bb['pairs']),{YES_PAIR})
         self.assertEqual(len(dd['quotes']),1)
         h=P.page(d,st,blob,'',now=NOW,daily=state())
-        self.assertIn('Near-certain · last hour · YES',h)
+        self.assertIn('Econ near-certain, Yes last hour · from Oct 20',h)
         # the Retired lanes fold (2026-11-11) lists every lane that ever bet, so look at the live lanes and the table only
         self.assertNotIn('Near-certain · 3h · NO',re.sub(r'<details class="fold lanes"><summary><h3>Retired lanes</h3>.*?</details>(?=\s*<p class="sm mut">|\s*</section>)','',h,flags=re.S))
 

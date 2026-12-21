@@ -40,6 +40,13 @@ LANES = {
     "BRA": dict(group="soccer", ledger="sa_o15_ledger.json", rule="BRA", kind="full", ht="zero", series="KXBRASILEIROBTTS",
                 in_sample=dict(btts=None, ht=None)),
 }
+# The T1 and A7 shadows (half-time sell and 2H BTTS) were retired 2026-12-04 (Olu, the Soccer review) with their source rules: no new entry for a source pick
+# logged from that UTC day on; their rows stay and resolve.
+LANE_ENDS = {"T1": "2026-12-04", "A7": "2026-12-04"}
+
+
+def lane_ended(lane, now):
+    return bool(LANE_ENDS.get(lane)) and now.date().isoformat() >= LANE_ENDS[lane]
 GROUPS = {"soccer": os.path.join(SR.ROOT, "data", "shadows_soccer_ledger.json"), "team": os.path.join(SR.ROOT, "data", "shadows_team_ledger.json")}
 
 
@@ -204,12 +211,12 @@ def run(state, group, fixtures, now=None, fetch=D.get, get=None, events=None):
             key = f"{lane}:{p['event']}"
             fresh = (now - logged).total_seconds() <= MAX_AGE_MIN * 60
             try:
-                if new_entries and fresh and key not in state["btts"]:
+                if new_entries and fresh and key not in state["btts"] and not lane_ended(lane, now):
                     series = btts_series(lane, p)
                     if series not in cache:
                         cache[series] = (events or (lambda s: SR.series_events(s, fetch)))(series)
                     state["btts"][key] = btts_record(lane, p, cache[series], now)
-                if new_entries and fresh and p["id"] not in state["ht"]:
+                if new_entries and fresh and p["id"] not in state["ht"] and not lane_ended(lane, now):
                     state["ht"][p["id"]] = dict(lane=lane, pick=p["id"], match=p["match"], start=p["start"], status="pending", price=p["price"])
             except Exception as e:                              # noqa: BLE001
                 errs.append(f"{p['id']}: {str(e)[:70]}")

@@ -25,6 +25,7 @@ import soccer_rules as SR
 KEY = "flipped_unders"
 NAME = "Flipped Unders"
 REGISTERED = "2026-11-21"
+STOP_FROM = "2026-12-10"      # retired 2026-12-10 (Olu): 12 settled, negative after fees; no entry from this day (UTC) on, the ledger stays and open bets settle
 PATH = os.path.join(SR.ROOT, "data", "flipped_unders_ledger.json")
 SOURCES = ("C5", "C6", "C7", "B4")
 REVIEW_AT = 10
@@ -92,7 +93,7 @@ def run(state, fixtures, now=None, fetch=D.get):
     seen = {p["event"] for p in picks}
     log, errs, cache = [], [], {}
     stats = dict(due=0, selected=0, matched=0)
-    for f in due(fixtures, now):
+    for f in ([] if now.date().isoformat() >= STOP_FROM else due(fixtures, now)):
         stats["due"] += 1
         labs = SR.labels(fixtures, f)
         if not all(labs):

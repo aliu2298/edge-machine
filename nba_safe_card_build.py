@@ -64,7 +64,7 @@ def retired_line(state=None):
     r = SC.records(state)
     lm = r["label_modes"]
     return (f"Retired {RETIRED_ON}: cards {r['won']} won / {r['lost']} lost / {r['no_card']} no-card nights, "
-            f"${r['profit']:+.2f} at $1 a card; legs {r['legs_won']}/{r['legs']}. Legs where both labels agree hit "
+            f"{r['profit'] / max(r['won'] + r['lost'], 1) * 100:+.1f}% a card; legs {r['legs_won']}/{r['legs']}. Legs where both labels agree hit "
             f"{lm['both']['won']}/{lm['both']['n']} ({lm['both']['won'] / max(lm['both']['n'], 1) * 100:.0f}%) at "
             f"{lm['both']['price'] * 100:.0f}c, against one side {lm['one']['won']}/{lm['one']['n']} "
             f"({lm['one']['won'] / max(lm['one']['n'], 1) * 100:.0f}%). It stopped scanning; its record is kept.")
@@ -78,8 +78,8 @@ def section(state=None, retired=False):
     latest = cards[nights[0]] if nights else None
     r = SC.records(state)
     card_rec = (f"{r['won']} won · {r['lost']} lost · {r['open']} open · {r['no_card']} no-card night"
-                f"{'s' if r['no_card'] != 1 else ''} · ${r['profit']:+.2f} at $1 a card")
-    leg_rec = f"{_pct(r['legs_won'], r['legs'])} · ${r['leg_profit']:+.2f} at $1 a leg after the fee"
+                f"{'s' if r['no_card'] != 1 else ''} · {r['profit'] / max(r['won'] + r['lost'], 1) * 100:+.1f}% a card")
+    leg_rec = f"{_pct(r['legs_won'], r['legs'])} · {r['leg_profit'] / max(r['legs'], 1) * 100:+.1f}% a leg after the fee"
     steps = "".join(
         f'<tr><td>{esc(SC.STEP_WORDS[s["step"]])}</td><td class="num">{s["n"]}</td>'
         f'<td class="num">{_pct(s["won"], s["n"])}</td>'

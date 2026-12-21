@@ -357,7 +357,8 @@ PAIR_OVERRIDES = {
     # above (Clubs stays retired) -- and team 2+ form, INTERNATIONALS scope (1-0, +21.8%) -- the Yes on the team's over-1.5 contract,
     # as its Clubs scope was in Production 2026-10-16 to 2026-11-02 (Cups stays in the Sandbox). A fresh Production record from the move.
     "u35_low_scoring|soccer_u35_cup": dict(moved_on="2026-11-06", production_at=None),
-    "team2_form_l10|soccer_team2_intl": dict(moved_on="2026-11-06", production_at=None),
+    # (team2_form_l10|soccer_team2_intl: listed 2026-11-06, OUT 2026-11-16, as asked (Olu); see PAIR_REMOVALS. Its listing is removed here, as every
+    # by-hand removal's is: left in, the tracker never demoted it and the Production page showed a lane the follower refuses by name as "waiting".)
     #   OLBG boxing — listed 2026-09-22, OUT 2026-09-27, as asked. It went 8-0 on the US
     #   exchanges (+17.4%, +16.3% after fees) and is still taken off, because the win record
     #   is not the point: it backed the FAVOURITE in all nine bets, at prices from 0.64 to
@@ -392,7 +393,7 @@ PAIR_OVERRIDES = {
     # ETH 28/30 at 69c, +31.9%, z +3.76; SOL 32/38 at 72c, +15.5%, z +1.92, on the window they
     # were found on. The feed learned the No of a ladder rung for them ({"kind": "ladder",
     # "side": "no"}). The below lane takes a shared No rung first; the coin lanes yield it.
-    "crypto_fav_band_below|crypto_fav": dict(moved_on="2026-10-20", production_at=None),
+    # (crypto_fav_band_below|crypto_fav: listed 2026-10-20, OUT 2026-12-03, as asked (Olu: live 29-7, -2.4% stake-weighted); see PAIR_REMOVALS. Open live positions settle on their own.)
     #   crypto_eth_fav_both|crypto_fav — OUT 2026-10-27, back to the Sandbox, as asked (Olu): crypto_eth_fav_both (2-3, -38.0%). Whole record kept
     #   (PAIR_REMOVALS); it keeps collecting in the Sandbox.
     #   crypto_sol_fav_both|crypto_fav — OUT 2026-10-27, back to the Sandbox, as asked (Olu): crypto_sol_fav_both (1-1, -32.8%). Whole record kept
@@ -437,7 +438,7 @@ PAIR_OVERRIDES = {
     # rule's gates at logging; the feed publishes only what the rule logged.
     # 2026-11-08, as asked (Olu: "promote all four"): the Champions League corners fade back into Production on a fresh Production record,
     # its Sandbox paper (6 settled) still running. Re-listed with a date after its 2026-10-21 removal, which stands as the record it left on.
-    "corners_ucl_fade|soccer_corners": dict(moved_on="2026-11-08", production_at=None),
+    # (corners_ucl_fade|soccer_corners: back in Production 2026-11-08, OUT again 2026-11-28, as asked (Olu: live 1-2, -45.3%); see PAIR_REMOVALS.)
     # 2026-11-12, as asked (Olu): the commodities favourite band (3h to the close) back into Production for a $1 TRIAL, on a FRESH live record
     # (the Production page counts it from the first bet after this date; its Oct 9 - Nov 8 live run, 21-4 +11.5%, stays on the page as history). Gate:
     # honest +8.2% on 64 (the promotion gate); Olu's waiver of the evidence test is on the lane's gate record. Re-listed with a date after its
@@ -490,7 +491,7 @@ PAIR_OVERRIDES = {
     # favourite to score 2+, ranked by margin, CLUBS scope (the internationals twin was
     # retired and faded on 2026-10-11, and is not listed): 1-0 on 1 (+105%), nothing to
     # read. The feed names its Yes on the team-total contract (FEED_BETS soccer_team2).
-    "team2_ranked|soccer_team2": dict(moved_on="2026-10-11", production_at=None),
+    # (2026-11-25: OUT again, as asked (Olu): its listing is removed here and in PAIR_REMOVALS below; the record it ran on stays on the page.)
     # Turkey over 2.5 in heavy mismatches: 1-0 on 1 (+43.8%), nothing to read. The feed
     # learned the over-2.5 Yes for it (FEED_BETS soccer_o25, total_gte 3).
     #   turkey_o25_dog|soccer_o25 — OUT 2026-10-20, back to the Sandbox, as asked (Olu): 2/4,
@@ -505,8 +506,8 @@ PAIR_OVERRIDES = {
     #   price of 0.38, -2.2% after fees, z +0.03: exactly the price, no edge, and 1-7 live on
     #   2026-10-17. Live $1 bets stop; it keeps its whole record (PAIR_REMOVALS), no reset,
     #   no retune.
-    "mls_fade_home|soccer_p05": dict(moved_on="2026-10-16", production_at=None),
-    "ftts_no_70_80|soccer_ftts": dict(moved_on="2026-10-16", production_at=None),
+    # (mls_fade_home|soccer_p05: listed 2026-10-16, OUT 2026-11-28, as asked (Olu); see PAIR_REMOVALS. Its 2 open live positions settle on their own.)
+    # (ftts_no_70_80|soccer_ftts: listed 2026-10-16, OUT 2026-11-25, as asked (Olu); see PAIR_REMOVALS.)
     # Congestion under 2.5, CLUBS scope: moved by hand on 2026-10-18 (30 settled, +16.4% after
     # fees, z +1.11, below the stamp) and OUT again the same week, as asked (Olu, 2026-10-19):
     # 43 settled, 15-28, -14.4% after fees, a 3-14 day on 2026-10-18, Eredivisie 0-6. The net
@@ -537,7 +538,8 @@ PAIR_REMOVALS = {
     # 2026-10-21, as asked (Olu): the Champions League corners total fade, out on its whole
     # record (1/2, -10.3% after fees). Its override is gone, so nothing re-promotes it on the
     # removal's own day (#176). corners_total_under stays in Production.
-    "corners_ucl_fade|soccer_corners": dict(removed_on="2026-10-21", keep_record=True),
+    "corners_ucl_fade|soccer_corners": dict(removed_on="2026-11-28", keep_record=True),
+    # (The 2026-10-21 removal above was replaced by this one: the pair was relisted 2026-11-08 and is removed again.)
     # 2026-10-27, as asked (Olu: "pull from production"): seven more lanes back to the Sandbox on their
     # whole records, paper and still collecting, not retired. No override is left for any of them, so
     # nothing re-promotes them on the removal's own day (#176). u35_low_scoring|soccer_u35 is the Clubs
@@ -581,6 +583,17 @@ PAIR_REMOVALS = {
     # 2026-11-16, as asked (Olu): team 2+ form, Internationals scope, back to the Sandbox on its whole record (0 live bets since Nov 6, 1 paper pick). Paper and still
     # collecting. Its listing above stays as the record it left on; the follower refuses the pair by name.
     "team2_form_l10|soccer_team2_intl": dict(removed_on="2026-11-16", keep_record=True),
+    # 2026-11-25, as asked (Olu, typed in the Production Moves session): three lanes back to the Sandbox on their whole records, paper and still collecting
+    # (live and paper: the UCL over 3.5 rule 7-7 -40.0% v +14.8%; Clubs team 2+ ranked 15-16 -32.5% v +0.9%; first to score NO 0.70-0.80 11-5 -9.1% v -2.0%).
+    # The UCL rule (soccer_rules_production A7) is out of that adapter's PAIRS. Open live positions settle on their own; the follower refuses all three by name.
+    "team2_ranked|soccer_team2": dict(removed_on="2026-11-25", keep_record=True),
+    "ftts_no_70_80|soccer_ftts": dict(removed_on="2026-11-25", keep_record=True),
+    # 2026-11-28, as asked (Olu, typed in the Production Moves session): MLS fade the home side priced 0.40-0.45 back to the Sandbox on its whole record, paper and still collecting.
+    # Its live fills stay on the Production page as history; the follower refuses the pair by name and its two open positions settle on their own.
+    "mls_fade_home|soccer_p05": dict(removed_on="2026-11-28", keep_record=True),
+    # 2026-12-03, as asked (Olu, Daily Markets review: "move crypto back to sandbox"): the crypto favourite band, No 70-80, back to the Sandbox on its whole record (live 29-7, -2.4% stake-weighted), paper and still collecting.
+    # Its live fills stay on the Production page as history; the follower refuses the pair by name and its open positions settle on their own.
+    "crypto_fav_band_below|crypto_fav": dict(removed_on="2026-12-03", keep_record=True),
 }
 
 
@@ -1883,6 +1896,10 @@ def publish(d, universe, coverage, verbose=True, now=None):
                 if (S.SOURCES.get(name) or {}).get("one_per_corners_fixture"):
                     fixture = S.corners_fixture_key(r)
                     if fixture is None or fixture in corners_fixtures:
+                        continue
+                if (S.SOURCES.get(name) or {}).get("one_per_corners_fixture_own"):       # a control: only its own earlier bets count
+                    fixture = S.corners_fixture_key(r)
+                    if fixture is None or any(S.corners_fixture_key(q) == fixture for q in prior.get((name, sport), ()) if q.get("bet")):
                         continue
                 if sport in ONE_LANE_SPORTS and mid in one_lane.get(sport, ()):
                     continue
@@ -3495,6 +3512,16 @@ MENTION_SPORTS = ("culture_mentions",)
 # nba_value_production.py): YES that the team scores over the line, or its NO. The lead names the
 # exact contract (KXNBATEAMTOTAL-26OCT22CLEPHI-PHI115) and its line; the game's tip is the kickoff.
 NBA_TT_SPORTS = ("nba_tt",)
+# A Kalshi NBA 2nd-half total rung (2026-11-30, with qlines_2H_over_blind, published by nba_qlines_production.py): YES that the 2nd half (overtime
+# included) goes over the rung. The lead names the exact contract (KXNBA2HTOTAL-26NOV29ORLDET-102) and its rung; the game's tip is the kickoff.
+NBA_2H_SPORTS = ("nba_2h",)
+# A Kalshi NBA 1st-half total rung (2026-12-12, with qlines_1H_under_blind, published by nba_qlines_1h_production.py): the NO that the 1st half goes
+# UNDER the rung (a NO bet: pick "b", the NO ask is the price). The lead names the exact contract (KXNBA1HTOTAL-...) and its rung; the tip is the kickoff.
+NBA_1H_SPORTS = ("nba_1h",)
+# 2026-12-12: the 2H under · filtered lane (qlines_2H_under, nba_qlines_2h_under_production.py): the NO that the 2nd half goes UNDER the rung (pick "b").
+NBA_2HU_SPORTS = ("nba_2hu",)
+# 2026-12-12: NBA Spotter · fade · rebounds (spotter_fade_reb, nba_spotter_reb_production.py): the NO on a player's rebound rung (pick "b").
+NBA_REB_SPORTS = ("nba_reb",)
 # A Kalshi NBA win margin bucket (2026-11-03, with nba_winmargin_live and nba_wm_nofade, published by nba_wm_production.py): YES that a
 # team wins by the bucket (the split lane), or its NO (the fade). The lead names the exact contract (KXNBAWINMARGIN-26NOV02OKCCLE-OKC1TO5).
 NBA_WM_SPORTS = ("nba_wm",)
@@ -3682,6 +3709,26 @@ def placeable(q):
         return (q.get("pick") in ("a", "b") and q.get("venue") == "kalshi_binary"
                 and str(q.get("market_id") or "").startswith("KXNBAWINMARGIN-")
                 and bool(q.get("kalshi_title")) and q.get("price") is not None and 0 < float(q["price"]) < 1)
+    if q.get("sport") in NBA_2H_SPORTS:
+        return (q.get("pick") == "a" and q.get("venue") == "kalshi_binary"
+                and str(q.get("market_id") or "").startswith("KXNBA2HTOTAL-")
+                and bool(q.get("kalshi_title")) and q.get("line") is not None
+                and q.get("price") is not None and 0 < float(q["price"]) < 1)
+    if q.get("sport") in NBA_1H_SPORTS:
+        return (q.get("pick") == "b" and q.get("venue") == "kalshi_binary"
+                and str(q.get("market_id") or "").startswith("KXNBA1HTOTAL-")
+                and bool(q.get("kalshi_title")) and q.get("line") is not None
+                and q.get("price") is not None and 0 < float(q["price"]) < 1)
+    if q.get("sport") in NBA_REB_SPORTS:
+        return (q.get("pick") == "b" and q.get("venue") == "kalshi_binary"
+                and str(q.get("market_id") or "").startswith("KXNBAREB-")
+                and bool(q.get("kalshi_title")) and q.get("line") is not None
+                and q.get("price") is not None and 0 < float(q["price"]) < 1)
+    if q.get("sport") in NBA_2HU_SPORTS:
+        return (q.get("pick") == "b" and q.get("venue") == "kalshi_binary"
+                and str(q.get("market_id") or "").startswith("KXNBA2HTOTAL-")
+                and bool(q.get("kalshi_title")) and q.get("line") is not None
+                and q.get("price") is not None and 0 < float(q["price"]) < 1)
     if q.get("sport") in NBA_TT_SPORTS:
         return (q.get("pick") in ("a", "b") and q.get("venue") == "kalshi_binary"
                 and str(q.get("market_id") or "").startswith("KXNBATEAMTOTAL-")
@@ -3870,6 +3917,28 @@ def event_clustered_var(rows):
     return var + sum(sum(w - p for p, w in rs) ** 2 for rs in events.values())
 
 
+LEAGUE_CONTROL = {"ere_o15": None, "mls_fade_home": None, "liga_u15_dog_24h": None, "ere_draw_home": None, "corners_ucl_fade": "KXUCLCORNERS"}      # rules made for one league or competition: their control reads that league only (None: the series their own bets sit in)
+
+
+def _series_scope(name, bets, strike):
+    """(series, strike) a one-league rule's own bets sit in (Kalshi's market id: SERIES-DATEMATCH-STRIKE), or (None, None) for a rule that spans leagues (the cups and internationals
+    scopes, the form rules): its control then reads the whole sport scope."""
+    if name in LEAGUE_CONTROL and LEAGUE_CONTROL[name]:
+        return LEAGUE_CONTROL[name], None
+    ser = {str(q["market_id"]).split("-")[0] for q in bets}
+    if name not in LEAGUE_CONTROL or len(ser) != 1:
+        return None, None
+    tail = {str(q["market_id"]).rsplit("-", 1)[-1] for q in bets} if strike else set()
+    return next(iter(ser)), (next(iter(tail)) if len(tail) == 1 else None)
+
+
+def _in_scope(q, ser, tail):
+    if ser is None:
+        return True
+    mid = str(q["market_id"])
+    return mid.split("-")[0] == ser and (tail is None or mid.rsplit("-", 1)[-1] == tail)
+
+
 def assess(d, name, sport=None, since=None, venues=None, until=None):
     """Judge one source (optionally in one sport) against APPROVAL.
 
@@ -3991,6 +4060,7 @@ def assess(d, name, sport=None, since=None, venues=None, until=None):
     # Against each blind rule on the contests where that rule has a bet, the source's own
     # ROI on exactly those contests. The hardest of them is the one reported.
     blind = []
+    pop = None            # 2026-12-05 (Olu: a control on every dash): the population a rule is judged against, as a record (n, won, ROI before fees), for the "v control" cell
     for kind in BLIND_KINDS:
         pairs = [(q, blind_pnl(q, kind)) for q in bets]
         pairs = [(q, b) for q, b in pairs if b is not None]
@@ -4011,14 +4081,20 @@ def assess(d, name, sport=None, since=None, venues=None, until=None):
         pop = [q for q in all_bets(d) if q["source"] == pop_source and q["sport"] in {b["sport"] for b in bets}
                and q.get("result") in ("a", "b") and (since is None or q["logged"] >= since)
                and (venues is None or (q.get("venue") or "polymarket") in venues)]
-        pnls = []
+        pnls, pnls_own = [], []
+        ser, tail = _series_scope(name, bets, strike=True)
         for q in pop:
             for side in sides:
                 price = q.get("price_a") if side == "a" else q.get("price_b")
                 lo, hi = price_band(q.get("sport"))
                 if price is not None and lo <= price <= hi:
-                    pnls.append(STAKE * (1.0 / price - 1.0) if q["result"] == side else -STAKE)
+                    x = STAKE * (1.0 / price - 1.0) if q["result"] == side else -STAKE
+                    pnls.append(x)
+                    if _in_scope(q, ser, tail):
+                        pnls_own.append(x)
         own = sum(q["pnl"] for q in bets) / (len(bets) * STAKE)
+        if pnls_own:             # the control reads the rule's own league and line when it is a one-league rule; the verdict's blind set above is unchanged
+            pop = dict(n=len(pnls_own), won=sum(1 for x in pnls_own if x > 0), roi=sum(pnls_own) / (len(pnls_own) * STAKE), scoped=bool(ser))
         blind = ([(f"{'Yes' if sides == {'a'} else 'the same side'} on every match", own,
                    sum(pnls) / (len(pnls) * STAKE))] if pnls else [])
     # A PRICE-BAND rule (back whoever the market prices 0.75-0.90) is "back the favourite" on
@@ -4061,7 +4137,8 @@ def assess(d, name, sport=None, since=None, venues=None, until=None):
     # soccer, not just the rule's own competition — a harder test than the league-only one,
     # and the only one with enough contests to read.
     if (S.SOURCES.get(name) or {}).get("baseline") == "draw_population" and bets:
-        seen_c, drawn = set(), []
+        seen_c, drawn, drawn_own = set(), [], []
+        ser, tail = _series_scope(name, bets, strike=False)
         for q in sorted(all_bets(d), key=_logged_id):
             if (q["sport"] not in {b["sport"] for b in bets}
                     or q.get("result") not in ("a", "b", "draw")
@@ -4073,7 +4150,11 @@ def assess(d, name, sport=None, since=None, venues=None, until=None):
             if pnl_d is not None:
                 seen_c.add(q["market_id"])
                 drawn.append(pnl_d)
+                if _in_scope(q, ser, tail):
+                    drawn_own.append(pnl_d)
         own = sum(q["pnl"] for q in bets) / (len(bets) * STAKE)
+        if drawn_own:
+            pop = dict(n=len(drawn_own), won=sum(1 for x in drawn_own if x > 0), roi=sum(drawn_own) / (len(drawn_own) * STAKE), scoped=bool(ser))
         blind = [("the draw on every match", own, sum(drawn) / (len(drawn) * STAKE))] if drawn else []
     beats_all = bool(blind) and all(own > base for _k, own, base in blind)
     hardest = max(blind, key=lambda t: t[2] - t[1]) if blind else None
@@ -4140,7 +4221,7 @@ def assess(d, name, sport=None, since=None, venues=None, until=None):
                                      "market-day" if sport in S.DAY_CLUSTERED or day_collapsed else
                                      "bet"),
                 z=z, weeks=weeks, span_days=span_days, n_eff=n_eff, z_dropped=z_dropped,
-                base_roi=base_roi, own_roi=own_roi, expected=expected,
+                base_roi=base_roi, own_roi=own_roi, pop=pop, expected=expected,
                 roi_fee=(pnl_fee / money_stake) if money_stake else None,
                 clv=(sum(clv) / len(clv)) if clv else None, clv_n=len(clv),
                 clv_sd=clv_sd, clv_t=clv_t, clv_read=clv_read(len(clv), clv_t),
@@ -4199,7 +4280,34 @@ def load_stages(path=None):
     else:
         st = {"pairs": {}, "events": []}
     apply_resets(st)
+    apply_removals(st)
     return st
+
+
+def apply_removals(st):
+    """Demote, in `st` in place, every Production pair that PAIR_REMOVALS takes off the list. Returns the keys it changed.
+
+    The stage file is rewritten by every tracker run (about every ten minutes), so a pull-back that has to carry its own regenerated stage file
+    cannot be merged: the file moves while its checks run. The change lives in code instead, like a reset (apply_resets): the pair reads as a
+    Sandbox pair, record kept, the moment the removal reaches main, and evaluate_stages (which reads through here) saves it on its next run.
+    Only a pair that is off the live list (PAIR_OVERRIDES) and still staged Production or QA is touched, so a removal already saved is a no-op.
+    An applied removal is appended to st["events"] once, with the reason evaluate_stages gives.
+    """
+    changed = []
+    pairs = st.setdefault("pairs", {})
+    events = st.setdefault("events", [])
+    for key, rem in PAIR_REMOVALS.items():
+        pair = pairs.get(key)
+        if key in PAIR_OVERRIDES or not pair or pair.get("stage") not in ("production", "qa"):
+            continue
+        at = f"{rem['removed_on']}T00:00:00+00:00"
+        keep = bool(rem.get("keep_record"))
+        pairs[key] = dict(stage="sandbox", since=record_since(pair) if keep else at, demoted_at=at)
+        changed.append(key)
+        if not any(e.get("pair") == key and e.get("to") == "sandbox" and e.get("at") == at for e in events):
+            events.append(dict(pair=key, to="sandbox", at=at,
+                               reason="taken off the Production list by hand" + (", record kept" if keep else "")))
+    return changed
 
 
 # A reset registered in code, applied to the stage file on every read (load_stages),
@@ -4274,12 +4382,40 @@ def inactivity_demotes(sport):
     return not (sport == "soccer" or str(sport).startswith("soccer_"))
 
 
+LIVE_RECORD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "live_record.json")
+
+
+def live_last(key, since, path=None):
+    """The kickoff of Production's latest live bet on the pair (its orders in data/live_record.json), or `since` when it has none."""
+    try:
+        with open(path or LIVE_RECORD) as f:
+            orders = ((json.load(f).get("pairs") or {}).get(key) or {}).get("orders") or []
+    except (OSError, ValueError):
+        orders = []
+    ts = [str(o.get("ko")) for o in orders if o.get("ko")]
+    return max(ts + [since]) if ts else since
+
+
+def idle_due(d, name, sport, pair, now, live_path=None):
+    """When a pair counts as idle (2026-11-28, Olu: option A), or None. A lane is idle only when its OWN rule had qualifying matches in the window
+    (it logged a bet) and Production took no live bet on them: STALE_DAYS after the last live bet. A rule with no qualifying fixture at all lets
+    the clock stand still, because a quiet fixture list is not a stale lane."""
+    since = pair["promoted_at"]
+    window = (now - timedelta(days=STALE_DAYS)).isoformat()
+    if not (_last_logged(d, name, sport, max(since, window)) or None):
+        return None
+    last = live_last(f"{name}|{sport}", since, live_path)
+    due = datetime.fromisoformat(last) + timedelta(days=STALE_DAYS)
+    return due if due.tzinfo else due.replace(tzinfo=timezone.utc)
+
+
 def demote_reason(d, name, sport, pair, a, now):
     """Why a QA pair goes back to the Sandbox this run, or None."""
     since = pair["promoted_at"]
-    last = _last_logged(d, name, sport, since) or since
-    if inactivity_demotes(sport) and now - datetime.fromisoformat(last) >= timedelta(days=STALE_DAYS):
-        return f"no new bet in {STALE_DAYS} days"
+    if inactivity_demotes(sport):
+        due = idle_due(d, name, sport, pair, now)
+        if due is not None and now >= due:
+            return f"no live bet in {STALE_DAYS} days while its rule had qualifying matches"
     if a["n"] < sport_rules(sport)["demote_bets"]:
         return None
     if a["z"] < QA_DEMOTE["z_below"]:

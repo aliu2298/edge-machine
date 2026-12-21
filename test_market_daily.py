@@ -763,6 +763,47 @@ def case_fills_published():
         repo.close()
 
 
+FAILING_TRACK = r'''#!/usr/bin/env python3
+import sys
+from pathlib import Path
+(Path(__file__).resolve().parent / "stub_runs.log").open("a").write("track failed\n")
+sys.exit(1)
+'''
+
+EXEC_MARK = r'''#!/usr/bin/env python3
+from pathlib import Path
+(Path(__file__).resolve().parent / "stub_runs.log").open("a").write("exec\n")
+'''
+
+MOMK5_STUB = r'''#!/usr/bin/env python3
+import json
+from pathlib import Path
+data = Path(__file__).resolve().parent / "data"
+(data / "momentum_k5_leads.json").write_text(json.dumps({"check": "2026-12-11", "trade_date": "2026-12-14"}), encoding="utf-8")
+(data / "momentum_k5_ledger.json").write_text(json.dumps({"runs": [{"at": "2026-12-11T21:12:00+00:00"}]}), encoding="utf-8")
+'''
+
+
+def case_track_fails_momentum_still_published():
+    print("market_track fails on a Friday: the momentum table is still published (2026-12-11)")
+    repo = Repo(stub=FAILING_TRACK)
+    try:
+        write(os.path.join(repo.clone, "market_exec.py"), EXEC_MARK)
+        write(os.path.join(repo.clone, "momentum_k5.py"), MOMK5_STUB)
+        proc = repo.run()
+        text = combined(proc)
+        eq(proc.returncode, 1, "the run still exits 1, so the failure shows in the journal")
+        ok("market_track failed" in text and "published on attempt 1" in text, "it names the failure and still publishes")
+        eq(repo.stub_lines(), ["track failed"], "no order and no fill check ran on a ledger market_track did not write")
+        names = repo.origin_names()
+        ok({"data/momentum_k5_leads.json", "data/momentum_k5_ledger.json"} <= set(names), f"the momentum files reached main ({names})")
+        ok("data/market_ledger.json" not in names, "the unwritten trading ledger is not republished")
+        shown = json.loads(git(repo.origin, "show", "main:data/momentum_k5_leads.json").stdout)
+        eq(shown["check"], "2026-12-11", "main holds the Friday table")
+    finally:
+        repo.close()
+
+
 def main():
     digest = hashlib.sha256(open(SCRIPT, "rb").read()).hexdigest()
     print(f"script {SCRIPT}")
@@ -787,6 +828,7 @@ def main():
     case_remote_url_quiet()
     case_save_stamps_sha()
     case_fills_published()
+    case_track_fails_momentum_still_published()
     print()
     if FAILS:
         print(f"FAILED: {len(FAILS)}")

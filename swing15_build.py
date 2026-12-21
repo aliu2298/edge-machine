@@ -754,17 +754,28 @@ def lsb2_card(state):
     return _card(row, split)
 
 
+LIVE_SWEEP_NAME = "S&P 500 opening sweep, 10c sell 3x · from Nov 18"
+
+
+def _live_sweep():
+    """The 10c level's live record (production_live.sp_sweep_rows, the executor's public decisions), as the Production page counts it; None
+    when there is no live row."""
+    try:
+        import production_live as PL
+        import production_overview as PO
+        rows = PL.sp_sweep_rows()
+        return PO.tally(rows, True) if rows else None
+    except Exception:                                           # noqa: BLE001
+        return None
+
+
 def live_trial_html(C2, led, path=None):
     """The 10c row's live trial (the live executor, Production from 2026-11-17): the executor's own decision rows against the paper row, same windows.
     Percentages, cents and seconds only; the return is before the exit fee."""
     import json as _json
     import statistics as _st
-    path = path or os.path.join(C2.W.ROOT, "data", "sp_sweep_decisions.json")
-    try:
-        with open(path) as f:
-            dec = (_json.load(f) or {}).get("decisions") or {}
-    except (OSError, ValueError):
-        dec = {}
+    import production_live as PL
+    dec = PL.sp_sweep_decisions(path)                      # the archive plus the executor's rolling file (2026-12-03): a settled bet never drops out
     rows = [d for d in dec.values() if d.get("outcome") in ("entered", "no_fill")]
     intro = ('<p class="sp-def"><b>Live trial</b> (Production, a small fixed stake, 10 contracts a side): the same rule with real orders, bids resting within about 5 seconds of '
              'the open, one clock-aligned loop in the live executor. Review at 10 live fills, decide at 30. The live figures are before the exit fee.</p>')
@@ -833,6 +844,35 @@ def c2_block(state, parts=True):
                 f'"the opening has gone" if it gets fewer than one bet a trading day over any ten trading days.</p>{tbl}'
                 f'<p class="sm mut">Windows with a print through 10c or 90c in the first 5 minutes, by day: {esc(sweeps)}.</p>'
                 + (live_trial_html(C2, led) if lv == "10" else ""))
+        live = _live_sweep() if lv == "10" else None
+        if live is not None:
+            # 2026-11-29: the 10c level is LIVE in Production on Kalshi since Nov 18 (its own executor): ONE row, live first, the paper record
+            # from Nov 14 beside it as its comparison (not a separate row), stage Production.
+            ln = live["n"]
+            body = body.replace(f'<b>{esc(C2.LABELS[lv])}</b>', f'<b>{esc(LIVE_SWEEP_NAME)}</b>', 1)
+            # 2026-12-19 stop line, pre-registered: text only; the live lane is never stopped automatically.
+            stop = (f'<p class="sm"><b>Stop line (pre-registered 2026-12-19).</b> The lane is stopped if its live return after fees falls to zero or below, '
+                    f'read on the full live record since Nov 18 (currently {live["won"]}–{live["lost"]}, {pct(live["roi"]) if ln else "—"} on {ln}). '
+                    f'Stopping it is a decision made by hand, not automatic.</p>')
+            body = body.replace('.md.</p>', '.md.</p>' + stop, 1)
+            body = body.replace(f' · Kalshi 15-minute windows · paper · {esc(C2.VERSION)}</p>',
+                                ' · Kalshi 15-minute windows · Production · live from Nov 18 · the paper record from Nov 14 is its comparison · '
+                                f'{esc(C2.VERSION)}</p>', 1)
+            row = (f'<details class="sp-rule{"" if ln >= 10 else " is-early"}" id="sw15-c2_{lv}" data-source="sw15c2_{lv}" data-sport="sw15c2" data-scope="clubs" data-stage="production">'
+                   f'<summary class="sp-line"><span class="sp-cell sp-c-name"><span class="sp-chev" aria-hidden="true">›</span><b class="sp-name" title="{esc(LIVE_SWEEP_NAME)}">{esc(LIVE_SWEEP_NAME)}</b>'
+                   f'<span class="sp-badge">Production · live</span><span class="sr-only"> · Rule details</span></span>'
+                   f'<span class="sp-cell sp-c-market" data-l="Paper from Nov 14"><span class="mut" title="The same rule on paper from Nov 14, bids up {C2.HEADLINE} seconds after the open">'
+                   f'paper {h["sold"]}–{n - h["sold"]} · {pct(h["roi"]) if n else "—"} on {n}</span></span>'
+                   f'<span class="sp-cell num" data-l="Live record">{live["won"]}–{live["lost"]}{f" · {live["flat"]} flat" if live["flat"] else ""}</span>'
+                   # the paper record (from Nov 14) in the cells the Daily Markets scoreboard reads as the paper side; the live side it reads itself
+                   f'<span class="sp-cell num" data-l="Record">{h["sold"]}–{n - h["sold"]}</span>'
+                   f'<span class="sp-cell num" data-l="Return after fees">{pct(h["roi"]) if n else "—"}</span>'
+                   f'<span class="sp-cell num" data-l="Live return"><span class="{"mut" if ln < 10 else "pos" if (live["roi"] or 0) > 0 else "neg"}">{pct(live["roi"]) if ln else "—"}</span></span>'
+                   f'<span class="sp-cell num" data-l="Won v priced">live, before the exit fee</span>'
+                   f'<span class="sp-cell num" data-l="Evidence">{min(ln, 30)}/30</span>'
+                   f'<span class="sp-cell sp-c-verdict" data-l="Status"><span class="sig y">Production · live</span></span></summary><div class="sp-details-body">{body}</div></details>')
+            cards.append(row)
+            continue
         row = (f'<details class="sp-rule{"" if n >= 10 else " is-early"}" id="sw15-c2_{lv}" data-source="sw15c2_{lv}" data-sport="sw15c2" data-scope="clubs" data-stage="sandbox">'
                f'<summary class="sp-line"><span class="sp-cell sp-c-name"><span class="sp-chev" aria-hidden="true">›</span><b class="sp-name" title="{esc(C2.LABELS[lv])}">{esc(C2.LABELS[lv])}</b>'
                f'<span class="sr-only"> · Rule details</span></span>'
@@ -899,7 +939,7 @@ def leadswap_block(state, parts=False):
     med = "—" if b["median_swing"] is None else "%gc" % b["median_swing"]
     f14 = "—" if b["fav14_won"] is None else "%.0f%%" % (b["fav14_won"] * 100)
     p2, p24 = b["past2h"], b["past24h"]
-    board = (f'<details class="fold" open><summary>Board · last 2 hours (8 windows) and last 24 hours</summary>'
+    board = (f'<details class="fold"><summary>Board · last 2 hours (8 windows) and last 24 hours</summary>'
              f'{picks_line}'
              f'<p class="sm">Most swaps, last 2 hours</p>{_table(rh, [_rank_tr(r) for r in p2[:5]])}'
              f'<p class="sm">Most stable, last 2 hours</p>{_table(rh, [_rank_tr(r) for r in p2[::-1][:5]])}'
@@ -951,13 +991,27 @@ def leadswap_block(state, parts=False):
             + ranks)
 
 
+# 2026-11-28: the two v1 baselines (S2 Favourite at start, S3 Favourite at 5 minutes left) are past their read and
+# retired. Their records are kept, final over the windows that opened before this instant; the grader still reads the
+# windows (C v2 shares the same window state), it just no longer adds to S2 and S3.
+V1_RETIRED_AT = "2026-11-28T22:00:00+00:00"
+V1_RETIRED_STATUS = '<span class="sig x" data-verdict="retired">Retired</span>'
+
+
+def v1_final_state(state):
+    """`state` with only the windows that opened before the v1 baselines retired: their final record."""
+    cut = W._ts(V1_RETIRED_AT)
+    return dict(state, windows={k: w for k, w in (state.get("windows") or {}).items() if W._ts(w["open"]) < cut})
+
+
 def _v1_block(state, allc, n_w):
-    """v1, the full collector on every series: the baseline, collapsed. S2 and S3 rows with their per-market split."""
+    """v1, the full collector on every series: the baseline, collapsed. S2 and S3 rows with their per-market split.
+    Retired 2026-11-28: `state` here is v1_final_state(state), so each row is its final record."""
     defs = {
-        "swing15_s2": ("S2 Favourite at start",
+        "swing15_s2": ("15-minute favourite at the start · from Nov 9",
                        "At minute 2, buy the side above 50c (by the mid) at its ask, filled only on a print at or through "
                        "it in the next minute; held to settlement. Judged against the price paid."),
-        "swing15_s3": ("S3 Favourite at 5 minutes left",
+        "swing15_s3": ("15-minute favourite at 5 minutes left · from Nov 9",
                        "The same at minute 10. Judged against the price paid."),
     }
     cards = []
@@ -966,6 +1020,8 @@ def _v1_block(state, allc, n_w):
         per = _per_series(state, ck)
         body = (f'<p class="sp-details-name"><b>{esc(label)}</b> · Kalshi 15-minute windows · paper · {esc(W.VERSION)}</p>'
                 f'<p class="sp-def">{esc(text)}</p>'
+                f'<p class="sm mut">Retired {esc(V1_RETIRED_AT[:10])}: a baseline past its read. Final record: windows '
+                f'opening before {esc(_start(V1_RETIRED_AT))}; nothing is added after.</p>'
                 '<dl class="sp-params"><dt>Scope</dt><dd>Every Kalshi 15-minute series in Crypto, Commodities and '
                 f'Financials (scanned {len(state.get("series") or [])} / with windows '
                 f'{len({w["series"] for w in (state.get("windows") or {}).values()})})</dd>'
@@ -974,7 +1030,7 @@ def _v1_block(state, allc, n_w):
                 'clustered by day</dd></dl>'
                 f'<details class="fold"><summary>Splits: group and hours</summary>{_splits(state, ck)}</details>')
         good, bad, mk = _v1_markets(state, ck)
-        cards.append(_card(_row(key, label, allc.get(ck), per, body, anchor=f"sw15-{key}"), count_line(good, bad) + mk))
+        cards.append(_card(_row(key, label, allc.get(ck), per, body, anchor=f"sw15-{key}", status=V1_RETIRED_STATUS), count_line(good, bad) + mk))
     last = state.get("last_run")
     method = (f'<section class="sp-method"><details><summary><b>Method</b><small>registration · fills · fees</small></summary><div>'
               f'<p class="sm">Pre-registered {esc(W.REGISTERED)} as {esc(W.VERSION)}, frozen before any window was graded: '
@@ -1072,12 +1128,15 @@ def _archive(state, s1_final, v1=""):
         if led.get("routing") is None:
             led = V2.update(state, L.load())
         rt = led.get("routing") or {}
-        for key, note in (("leadswap_v2", "Bitcoin, WTI, NEAR. Lost to its own control."),
-                          ("leadswap_v2_ctrl", "The same three markets when swappy.")):
-            c = rt.get(key)
-            if c:
-                trs.append(f'<tr><td>{esc(V2.LABELS[key])}</td><td class="num">{c["n"]}</td><td class="num">{c["hits"]}</td>'
-                           f'<td class="num">{pct(c["mean_roi"])}</td><td>{c["hits"]} v {c["fair"] * c["n"]:.1f} priced. {esc(note)}</td></tr>')
+        # The control is never its own row (2026-11-29): it shows inside the lane it judges, beside the filtered record (lane_controls).
+        c, ctl = rt.get("leadswap_v2"), rt.get("leadswap_v2_ctrl")
+        if c:
+            line = ""
+            if ctl:
+                line = (f" With filter: {c['hits']}–{c['n'] - c['hits']}, {pct(c['mean_roi'])} · the same three markets when swappy (control): "
+                        f"{ctl['hits']}–{ctl['n'] - ctl['hits']}, {pct(ctl['mean_roi'])}.")
+            trs.append(f'<tr><td>{esc(V2.LABELS["leadswap_v2"])}</td><td class="num">{c["n"]}</td><td class="num">{c["hits"]}</td>'
+                       f'<td class="num">{pct(c["mean_roi"])}</td><td>{c["hits"]} v {c["fair"] * c["n"]:.1f} priced. Bitcoin, WTI, NEAR. Lost to its own control.{esc(line)}</td></tr>')
         if not trs:
             return ""
         out = (f'<details class="fold sw15-removed sw15-round4"><summary>Retired {esc(_start(C.CUT4_AT))} · rules A and B · {len(trs)} rows, '
@@ -1266,13 +1325,15 @@ def section(state=None):
         import sw15keep as K
         import leadswap_v2 as V2
         import sw15c2 as C2
-        intro = (f'<p class="scope sw15-intro">Paper · one rule · C v2, the S&amp;P 500 opening sweep (10c row), fresh from '
-                 f'{esc(_start(C2.FROM))} · read once, at 40 bets · A, B and C v1 retired Nov 13; the 15c and 25c rows retired Nov 18</p>')
+        # 2026-11-29: the 10c row is live in Production from Nov 18; its paper record (from Nov 14) is its comparison.
+        intro = (f'<p class="scope sw15-intro">' + ('Production · live from Nov 18 · ' if _live_sweep() else 'Paper · ')
+                 + f'one rule · C v2, the S&amp;P 500 opening sweep (10c row), paper from '
+                 f'{esc(_start(C2.FROM))} · paper read once at 40 settled bets (the registered rule) · live trial: review at 10, decide at 30 live fills · A, B and C v1 retired Nov 13; the 15c and 25c rows retired Nov 18</p>')
         how = ('<details class="fold sw15-how"><summary>How the record is kept</summary>'
                + "".join(n if n.startswith("<") else f'<p class="sm">{esc(n)}</p>' for n in notes)
                + f'<p class="sm mut">{SORT_LINE}</p></details>')
         return (f'<h2 class="dm-title">15-Minute</h2><div class="sw15-lane">{intro}{_list(cards)}{how}</div>'
-                + f'<div class="sw15-lane">{_archive(state, s1_final, v1=_v1_block(state, allc, n_w))}</div>')
+                + f'<div class="sw15-lane">{_archive(state, s1_final, v1=_v1_block(v1_final_state(state), W.cells(v1_final_state(state)), n_w))}</div>')
     before = (lambda: lossreader_block(state), lambda: s3v2_block(state), lambda: steadyfav_block(state),
               lambda: leadswap_block(state), lambda: swing_v3_block(state), lambda: flip_block(state))
     for fn in before:
@@ -1284,9 +1345,9 @@ def section(state=None):
     # Each lane in its own div: tables.js opens a #swing15 link's first direct-child <details>, which must not be a fold.
     if not NARROWED:
         return (f'<h2 class="dm-title">15-Minute</h2>' + "".join(f'<div class="sw15-lane">{b}</div>' for b in blocks)
-                + f'<div class="sw15-lane">{_v1_block(state, allc, n_w)}{_archive(state, s1_final)}</div>')
+                + f'<div class="sw15-lane">{_v1_block(v1_final_state(state), W.cells(v1_final_state(state)), n_w)}{_archive(state, s1_final)}</div>')
     return (f'<h2 class="dm-title">15-Minute</h2>' + "".join(f'<div class="sw15-lane">{b}</div>' for b in blocks)
-            + f'<div class="sw15-lane">{_archive(state, s1_final, v1=_v1_block(state, allc, n_w))}</div>')
+            + f'<div class="sw15-lane">{_archive(state, s1_final, v1=_v1_block(v1_final_state(state), W.cells(v1_final_state(state)), n_w))}</div>')
 
 
 def index_rows(state=None):

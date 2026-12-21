@@ -49,8 +49,8 @@ check("a naive clock is read as UTC", picks(row("A", 0.55, 0.24, 0.25), now=NOW.
 
 print("registration")
 src = S.SOURCES["ere_draw_home"]
-check("registered as a rule on three-way soccer, judged against the draw population", (src["kind"], src["sports"], src["baseline"], src["connected"]),
-      ("Rule", ["soccer"], "draw_population", True))
+check("registered as a rule on three-way soccer, judged against the draw population (retired 2026-12-19: sports empty, scope in retired_sports)", (src["kind"], src["sports"], list(src["retired_sports"]), src["baseline"], src["connected"]),
+      ("Rule", [], ["soccer"], "draw_population", True))
 check("wired to its fetcher", S.CHALLENGERS["ere_draw_home"] is S.fetch_ere_draw_home, True)
 check("v1 keeps its own fetcher and terms", (S.CHALLENGERS["ere_draw"] is S.fetch_ere_draw, S.ERE_DRAW_BAND, S.ERE_DRAW_MAX_ASK), (True, (0.20, 0.25), 0.26))
 check("the note names its pre-registration and its weak parts", all(x in src["note"] for x in ("prereg_ere_draw_v2_2026-11-12.md", "Weak parts", "fresh record")), True)

@@ -134,6 +134,8 @@ def urow(i, day="2026-10-17", ev=None):
 urows = [urow(i) for i in range(7)] + [urow(9, ev="KXEPLFTTS-26OCT17M00")]
 _ch = S.CHALLENGERS
 _started = T._started
+_sports = S.SOURCES["ftts_no_70_80"]["sports"]
+S.SOURCES["ftts_no_70_80"]["sports"] = ["soccer_ftts"]          # retired 2026-12-03: these checks drive the lane as it ran
 S.CHALLENGERS = {"ftts_no_70_80": lambda sp: [dict(market_id=r["market_id"], pick="b") for r in urows]}
 T._started = lambda r, now: False
 try:
@@ -144,6 +146,7 @@ try:
     again = [q["market_id"][-6:-3] for q in led["quotes"] if q["source"] == "ftts_no_70_80" and q["bet"]]
 finally:
     S.CHALLENGERS, T._started = _ch, _started
+    S.SOURCES["ftts_no_70_80"]["sports"] = _sports
 check("five bets on the day, in the rule's order", first, ["M00", "M01", "M02", "M03", "M04"])
 check("a later run adds none once five are logged", again, first)
 check("the second leg of a match already bet is never logged",
@@ -151,6 +154,7 @@ check("the second leg of a match already bet is never logged",
 
 print("\nread windows")
 d0 = dt.date(2026, 10, 17)
+S.SOURCES["ftts_no_70_80"]["sports"] = ["soccer_ftts"]          # as the lane ran, before it was retired
 for h, m, want in ((8, 55, []), (9, 5, [1]), (9, 35, [2]), (10, 5, [3]), (10, 35, [])):
     t = dt.datetime(2026, 10, 17, h, m, tzinfo=CT).astimezone(UTC)
     got = [k for w, k in W.due(t, ledger={"quotes": []}) if w["lane"] == "ftts_no" and w["day"] == "2026-10-17"]
@@ -158,6 +162,9 @@ for h, m, want in ((8, 55, []), (9, 5, [1]), (9, 35, [2]), (10, 5, [3]), (10, 35
 full = {"quotes": [dict(source=s, bet=True, date="2026-10-17") for s in ("ftts_no_70_80", "ftts_no_60_70") for _ in range(5)]}
 check("no read once both NO lanes hold five that day",
       [k for w, k in W.due(dt.datetime(2026, 10, 17, 9, 35, tzinfo=CT).astimezone(UTC), ledger=full) if w["lane"] == "ftts_no"], [])
+S.SOURCES["ftts_no_70_80"]["sports"] = _sports
+check("retired 2026-12-03: no NO-lane read is due on any morning",
+      [k for h, m in ((9, 5), (9, 35), (10, 5)) for w, k in W.due(dt.datetime(2026, 10, 17, h, m, tzinfo=CT).astimezone(UTC), ledger={"quotes": []}) if w["lane"] == "ftts_no"], [])
 ko = dt.datetime(2026, 10, 17, 19, 0, tzinfo=UTC)
 led2 = {"quotes": [dict(sport="soccer_ftts", start=ko.isoformat(), source="ftts_market")]}
 for mins, want in ((65, []), (58, [1]), (45, [1]), (35, [2]), (22, []), (10, [])):

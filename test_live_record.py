@@ -48,6 +48,10 @@ check("categories", [X.category(t) for t in ("effective 0.9 above max_price 0.85
 check("a Finance/Econ gate refusal is a public category, not 'other'",
       X.category("Econ Daily price, spread or depth gate failed (No ask 0.89, bid 0.88, 855.0 at the ask; band 0.90-0.98)"),
       "price outside the band at the follower's read")
+check("a pair refused by name reads 'back in the Sandbox (refused by name)', not 'other'",
+      [X.category(t) for t in ("crypto_fav_band_below|crypto_fav is back in the Sandbox (paper only; pulled 2026-12-03)", "st_t1h|soccer_team2 is back in the Sandbox (paper only; pulled 2026-12-03)")],
+      ["back in the Sandbox (refused by name)"] * 2)
+check("the public category passes the whitelist", "back in the Sandbox (refused by name)" in {n for _r, n in X.REASONS}, True)
 
 print("\nthe whitelist refuses anything that is not public")
 good = dict(generated="x", pairs={"p|s": dict(entered="2026-11-01", orders=[dict(id="p:KX-1", ko="2026-11-03T20:00", side="yes", st="won", w=1.0, r=0.5)], refused={})}, lanes={})
@@ -180,9 +184,12 @@ check("the committed export passes the whitelist and carries no dollar sign", "$
 
 import production as P
 import raised_stakes as RS
-check("a raised stake shows its date under the pair, with no amount", ("stake raised Nov 6" in P.stake_note("sr_a7|soccer_u35"), "$" in P.stake_note("sr_a7|soccer_u35"), P.stake_note("sr_c1|soccer_u35")), (True, False, ""))
-_seven = {"mls_fade_home|soccer_p05", "crypto_fav_band_below|crypto_fav", "team2_ranked|soccer_team2", "sr_a7|soccer_u35", "sr_a6|soccer_o25",
-          "team1_form_l5|soccer_team1_intl", "u35_low_scoring|soccer_u35_intl"}
+# 2026-11-26: sr_a7 and team2_ranked went back to the Sandbox (Nov 25, #540), so the follower no longer raises them; sr_a6 is a pair still raised.
+check("a raised stake shows its date under the pair, with no amount", ("stake raised " in P.stake_note("sr_a6|soccer_o25"), "$" in P.stake_note("sr_a6|soccer_o25"), P.stake_note("sr_c1|soccer_u35"), P.stake_note("sr_a7|soccer_u35")), (True, False, "", ""))
+# 2026-11-28 23:07Z: the follower's own live caps no longer raise mls_fade_home|soccer_p05 (the VPS live record dropped it), so it left the set.
+# Crypto below dropped Dec 3 (back to Sandbox): crypto_fav_band_below|crypto_fav left the set.
+_seven = {"sr_a6|soccer_o25",
+          "team1_form_l5|soccer_team1_intl", "u35_low_scoring|soccer_u35_intl"}      # sr_a7 and team2_ranked left on 2026-11-25 (back to the Sandbox)
 # The follower's raised list grows as Olu raises lanes (st_t7|soccer_team3 and st_t1h|soccer_team2 on 2026-11-20, nine in all), so the test does
 # not pin the count: the original seven stay raised (the commodities band went back to the Sandbox 2026-11-08), and a pair added since is
 # one of the two named here or a Production pair the follower holds.

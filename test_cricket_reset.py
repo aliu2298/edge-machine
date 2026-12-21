@@ -243,7 +243,7 @@ ok(fold.startswith('<details class="sp-more sp-before-reset"><summary>Before the
 ok("<b>Not counted.</b> 7 bets logged" in fold, "it counts every pre-reset row on file")
 ok("3–1, 1 no result" in fold, "with the old W–L and no-result count on the US exchanges")
 ok("after fees" in fold and "3 won v 1.3 the prices implied" in fold, "the old ROI and won-v-priced")
-ok("gross at a flat $100 stake" in fold, "and the old gross")
+ok("% gross on a flat stake" in fold and "$" not in fold.split("gross")[0][-40:], "and the old gross, as a return")
 ok(f"before the clock at {CLOCK}" in fold, "naming the clock")
 ok("count toward nothing above" in fold, "and saying it counts toward nothing")
 sand = html[html.find('<details class="fold sp-sandbox"'):]

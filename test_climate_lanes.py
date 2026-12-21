@@ -250,8 +250,30 @@ try:
     check("a row the venue has not finalized records what the venue shows, and is listed once its day is 2+ days old",
           (bool(_w["rows"][0].get("venue_status")), len(L.awaiting_venue(_w, EST + dt.timedelta(days=4))), len(L.awaiting_venue(_w, EST + dt.timedelta(hours=3)))),
           (True, len(_w["rows"]), 0))
+    # Kalshi can finalize a ladder as result "scalar" with a fair value per bracket (San Diego, Nov 17 2026).
+    sc = ladder(L.event_ticker(hi, day), Q)
+    for i, m in enumerate(sc["markets"]):
+        m.update(status="finalized", result="scalar", settlement_value_dollars=("0.9900" if i == 2 else "0.0000"))
+    sc_books = dict(g_books)
+    sc_books[L.event_ticker(hi, day)] = sc
+    st = L.run(L.run(L.empty(), EST, fetch=fetcher(books), text_fetch=text_fetch), EST + dt.timedelta(days=2), fetch=fetcher(sc_books), text_fetch=text_fetch)
+    w = {r["id"]: r for r in st["rows"]}[f"c1v2|main|{L.event_ticker(hi, day)}"]
+    check("a scalar settlement at 0.00 on a NO bet's bracket settles it as a win", (w["status"], w["won"]), ("settled", True))
+    check("scalar bands: 0.01 is no, 0.99 is yes, 0.50 and a blank stay open, an unfinalized scalar stays open",
+          [L.venue_result(dict(status="finalized", result="scalar", settlement_value_dollars=v)) for v in ("0.0100", "0.9900", "0.5000", "")]
+          + [L.venue_result(dict(status="active", result="scalar", settlement_value_dollars="0.0000"))],
+          ["no", "yes", None, None, None])
     import stuck_picks as SP
     check("stuck_picks names the venue status next to a stuck row", any("[venue " in t for t, _h in SP.scan(_w, EST + dt.timedelta(days=4), 12.0)[0]), True)
+    # 2026-11-29 (KXLOWTSFO-26NOV25-B50.5): a market the venue closed with no result, while its own last day to post one is ahead,
+    # is waiting on the venue, not stuck; past that day with no result it is stuck again.
+    row = dict(status="open", day="2026-11-25", ticker="KXLOWTSFO-26NOV25-B50.5", venue_status="closed", venue_expires="2026-12-02T15:00:00Z")
+    waits = []
+    got = SP.scan({"rows": [row]}, dt.datetime(2026, 11, 28, 8, tzinfo=dt.timezone.utc), 12.0, waits)
+    check("a closed market with no result before its venue expiry is waiting, not stuck", (got[0], waits), ([], [("KXLOWTSFO-26NOV25-B50.5", "2026-12-02")]))
+    later = SP.scan({"rows": [row]}, dt.datetime(2026, 12, 3, tzinfo=dt.timezone.utc), 12.0, [])
+    check("past the venue's expiry with no result it is stuck again", [t for t, _h in later[0]], ["KXLOWTSFO-26NOV25-B50.5 [venue closed]"])
+    check("a row with no venue expiry stays stuck as before", len(SP.scan({"rows": [dict(row, venue_expires=None)]}, dt.datetime(2026, 11, 28, tzinfo=dt.timezone.utc), 12.0)[0]), 1)
 finally:
     L.LANES.clear()
     L.LANES.update(saved)
@@ -296,7 +318,7 @@ check("each row is a collapsed fold with its record, control figure and read", h
 check("no dollar amount anywhere in the section", "$" not in html, True)
 check("an empty section says the first read is at 10:00 pm Eastern", "first read is at 10:00 pm" in B.section(L.empty()), True)
 idx = B.index_html(state)
-check("the Sandbox index rows link to the Daily Markets section", 'href="./daily_markets.html#temps"' in idx, True)
+check("the Sandbox index rows link to the Retired block on Daily Markets", 'href="./daily_markets.html#retired"' in idx, True)
 check("... without the words the weather-removal check forbids", not re.search(r"\bclimate\b|KXHIGH|city-day", idx, re.I), True)
 copy = [m for m in (sandbox_audit.COPY_RE.findall(html + idx) if hasattr(sandbox_audit, "COPY_RE") else [])]
 check("none of the guarded public phrases", copy, [])
@@ -318,6 +340,26 @@ flow = open(".github/workflows/climate-lanes.yml").read()
 check("the VPS script allows the stamp path and the workflow runs on it", ("|data/climate_window/request.txt|" in vps, 'data/climate_window/**' in flow, "workflow_dispatch" in flow), (True, True, True))
 
 print()
+print("\nBoth lean lanes retired 2026-12-19 (Cold lean at 420 settled, Warm lean at 326)")
+import datetime as _dt
+_n = _dt.datetime(2026, 12, 19, 8, 0, tzinfo=UTC)
+check("both are retired from Dec 19 (Eastern)", (L.retired("c1v2", _n), L.retired("l1", _n)), (True, True))
+check("the night before they still log", (L.retired("c1v2", _dt.datetime(2026, 12, 18, 12, 0, tzinfo=UTC)), L.retired("l1", _dt.datetime(2026, 12, 18, 12, 0, tzinfo=UTC))), (False, False))
+_x = dict(series="KXHIGHNY", city="NYC", bracket="b", ticker="T", event="E", depth_bid=10)
+rows_ = [dict(_x, lane=ln, role="main", status="settled", won=True, roi=0.05, price=0.95, day="2026-12-17", settled_logged="2026-12-18T10:00:00+00:00") for ln in ("c1v2", "l1")]
+rows_ += [dict(_x, lane=ln, role="main", status="settled", won=False, roi=-1.0, price=0.95, day="2026-12-18", settled_logged="2026-12-20T10:00:00+00:00") for ln in ("c1v2", "l1")]
+rows_ += [dict(_x, lane=ln, role="main", status="open", won=None, roi=None, price=0.95, day="2026-12-19") for ln in ("c1v2", "l1")]
+for ln in ("c1v2", "l1"):
+    fr = L.lane_record(dict(L.empty(), rows=rows_), ln)["main"]
+    check(f"{ln} is frozen: a row that settles after the decision, and an open row, change nothing", (fr["n"], fr["won"], fr["open"]), (1, 1, 0))
+html_r = B.section(dict(L.empty(), rows=rows_))
+check("the page marks both Retired with the dated reasons, final records and controls",
+      (html_r.count('data-verdict="retired"'), "decided at 420 settled" in html_r, "decided at 326 settled" in html_r, html_r.count("sp-retired-why")), (2, True, True, 2))
+check("the weather tile has nothing running", B.stats_for_tile(dict(L.empty(), rows=rows_))["wl"], "0–0")
+old = L.empty()
+L.run(old, dt.datetime(2026, 12, 20, 3, 5, tzinfo=UTC), lambda p: {"markets": []}, lambda u: "", force=True)
+check("a read after the retirement logs nothing for either lane", [k for k in old["skips"] if k.split("|")[0] in ("c1v2", "l1")], [])
+
 if FAILS:
     print(f"{len(FAILS)} FAILED")
     sys.exit(1)

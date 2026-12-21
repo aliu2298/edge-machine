@@ -309,6 +309,12 @@ ok(not A.COPY_RE.search("the bottom of the list"), "a word that merely starts th
 _w = _plain.split(" ")
 ok(A.COPY_RE.search(f"# ends with {_w[0]}\n    # {_w[1]} starts the next line"),
    "a phrase wrapped across two comment lines is still caught")
+_armed = "".join(chr(c) for c in (97, 114, 109, 101, 100))               # built, not written
+ok(A.COPY_RE.search(f"this lane is {_armed}") and not A.VENUE_NAMES.search(f"this lane is {_armed}"),
+   "the guarded word in a sentence is still caught")
+ok(A.VENUE_NAMES.search(f"Karnali v {_armed.title()} Police Force Club Women"),
+   "but a venue's team name that contains it is recognised as a name")
+ok(not A.VENUE_NAMES.search(f"{_armed} police"), "only as the capitalised proper noun")
 ok(A._IDENT.search("if T." + A._FN + "(q):"), "an internal function name is recognised as one")
 ok(A.COPY_RE.pattern == A._COPY.replace(" ", r"[\s#/*]+") and "\\b" in A._COPY,
    "the patterns decode to word-bounded phrases, spaced to survive a line wrap")

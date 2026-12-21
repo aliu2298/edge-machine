@@ -11,7 +11,9 @@ import earnings_news as E
 
 SECTION_ID = "earnings-news"
 TITLE = "Earnings & news calls (paper)"
-HEAD = ("Family", "Venue", "Settled", "Win", "Avg net", "z", "Status")
+HEAD = ("Family", "Venue", "Settled", "Win", "Avg net", "z", "Every reporting stock (comparison)", "Status")
+# 2026-11-29 (Olu): a comparison line is never its own row. "Buy every reporting stock" sits inside each family it judges, beside its record.
+JUDGED = ("kpi_drift", "post_drift", "sentiment")
 
 DEFS = {
     "kpi_drift": "Kalshi's quarterly KPI ladder for the stock (for example, Home Depot customer transactions) is read "
@@ -32,6 +34,32 @@ DEFS = {
                  "(follow the crowd), and 35% or less is called Down, held one trading day. The fade is the "
                  "mirror image of these calls.",
 }
+
+# One plain display name per family, the same on every page (2026-11-28); the code (F1, F2b ...) stays in the details.
+NAMES = {"kpi_drift": "KPI ladder drift · Nov 11 rules", "runup": "Comparison · buy every reporting stock",
+         "post_drift": "Post-earnings drift · Nov 11 rules", "news": "News-cycle calls · Nov 7 rules",
+         "sentiment": "Trader sentiment extremes · Nov 11 rules"}
+EARLY = 10                                      # rules with fewer settled calls sit below the "Too early" divider
+
+
+def span(preds):
+    """The record's date span: the first to the last logged call ("Nov 9 to Nov 27"), or "no calls yet"."""
+    days = sorted({p["logged_at"][:10] for p in preds if p.get("status") != "void" and p.get("logged_at")})
+    if not days:
+        return "no calls yet"
+    f = lambda d: dt.date.fromisoformat(d).strftime("%b %-d")      # noqa: E731
+    return f(days[0]) if len(days) == 1 else f"{f(days[0])} to {f(days[-1])}"
+
+
+def ranked(keys, summ):
+    """(read, early): EARLY+ settled first, then the rest; each by average net, best first, ties to the larger settled count."""
+    key = lambda k: (summ[k]["avg_net"] is None, -(summ[k]["avg_net"] or 0.0), -summ[k]["settled"], k)     # noqa: E731
+    return (sorted([k for k in keys if summ[k]["settled"] >= EARLY], key=key), sorted([k for k in keys if summ[k]["settled"] < EARLY], key=key))
+
+
+def divider(text):
+    return f'<div class="sp-line sp-divider"><span class="sp-cell sp-c-name mut"><b>{esc(text)}</b></span></div>'
+
 
 CAVEAT = ("Big-cap news is priced within seconds to minutes. A public headline read later is NOT an edge, so a "
           "news call counts only from the moment it was logged, at the price at that moment. The likelier "
@@ -132,32 +160,41 @@ def _pred_table(ps):
 def _family_row(key, s, preds, comp=None):
     vs = s["vs"]
     zs = [v["z"] for v in vs.values() if v["z"] is not None]
-    params = [("Logged", f'{s["logged"]} calls · {s["no_call"]} no call · {s["open"]} waiting or open · '
+    params = [("Code", f'{E.FAMILIES[key]} · {key}'), ("Span", span(preds)), ("Logged", f'{s["logged"]} calls · {s["no_call"]} no call · {s["open"]} waiting or open · '
                          f'{s["no_fill"]} no fill'),
               ("v always-Up", f'{_pct(vs["up"]["mean"])} a call · z {_z(vs["up"]["z"])} · n {vs["up"]["n"]}'),
               ("v random side", f'{_pct(vs["random"]["mean"])} a call · z {_z(vs["random"]["z"])} · n {vs["random"]["n"]}'),
               ("v SPY Up", f'{_pct(vs["spy"]["mean"])} a call · z {_z(vs["spy"]["z"])} · n {vs["spy"]["n"]}')]
     if key == "sentiment":
         params.append(("Fade (other side)", f'{_pct(s.get("fade_avg_net"))} avg net'))
-    if comp and s.get("role") == "running" and key in ("kpi_drift", "post_drift"):
-        params.append(("v buying every reporting stock", f'{_pct(comp.get("avg_net"))} avg net on {comp.get("settled", 0)} '
-                                                         f'settled (the comparison line)'))
+    if comp and s.get("role") == "running" and key in JUDGED:
+        params.append(("Every reporting stock (comparison)", f'{comp.get("settled", 0)} settled, avg net {_pct(comp.get("avg_net"))}: '
+                                                              f'{DEFS["runup"]}'))
     if s.get("void"):
         params.append(("Void", f'{s["void"]} (report date moved)'))
+    # 2026-12-03 (Olu): an entered trade always closes; a call that never filled at entry stays out of the record.
+    params.append(("Exit", "the entry's rule with no try cap: a quote every 5 minutes until a print confirms it, so every entered trade closes "
+                           "(from Dec 3; ADI, HD, LLY and AMGN were closed this way). A call that never filled at entry stays a no fill, uncounted."))
     dl = '<dl class="sp-params">' + "".join(f"<dt>{esc(k)}</dt><dd>{esc(v)}</dd>" for k, v in params) + "</dl>"
     body = f'<p class="sp-def">{esc(DEFS[key])}</p>{dl}{_pred_table(preds)}'
     role = s.get("role", "running")
     if role == "comparison":
-        status = _sig("comparison · no review", "n")
-        label = "Comparison · buy every reporting stock"
+        status = _sig(f"comparison · no review · {span(preds)}", "n")
+        label = NAMES[key]
     elif role == "retired":
-        status = _sig(f"retired {E.RETIRED_FAMILIES[key][0]}", "n")
-        label = s["label"]
+        status = _sig(f"retired {E.RETIRED_FAMILIES[key][0]} · {span(preds)}", "n")
+        label = NAMES[key]
         body = f'<p class="sp-def">{esc(E.RETIRED_FAMILIES[key][1])}</p>' + body
     else:
-        status = _sig(f'judged after {E.JUDGE_AFTER[5:].replace("-", "/")} · {s["settled"]} settled', "n")
-        label = s["label"]
-    cells = [str(s["settled"]), _pct(s["win"], sign=False), _pct(s["avg_net"]), _z(min(zs) if zs else None), status]
+        # 2026-12-03: the Nov 12 - Dec 1 run is over; a running family is read at REVIEW_AT settled (no verdict before it).
+        n = s["settled"]
+        stage = (f"read at {E.REVIEW_AT} settled · {n} of {E.REVIEW_AT}" if n < E.REVIEW_AT else
+                 f"read · decide at {E.DECIDE_AT} settled · {n} settled" if n < E.DECIDE_AT else f"decide · {n} settled")
+        status = _sig(f'{stage} · {span(preds)}', "n")
+        label = NAMES[key]
+    cmp_cell = (f'{comp.get("settled", 0)} settled, avg net {_pct(comp.get("avg_net"))}'
+                if comp and s.get("role") == "running" and key in JUDGED else "—")
+    cells = [str(s["settled"]), _pct(s["win"], sign=False), _pct(s["avg_net"]), _z(min(zs) if zs else None), cmp_cell, status]
     return _rule(key, label, cells, body)
 
 
@@ -222,17 +259,29 @@ def section_and_counts(state=None, now=None):
     summ = E.summary(state)
     comp = summ.get(E.COMPARISON[0]) if E.COMPARISON else None
     running = [k for k in E.FAMILIES if summ[k].get("role") == "running"]
-    order = running + [k for k in E.FAMILIES if summ[k].get("role") == "comparison"]
-    rows = [_family_row(k, summ[k], [p for p in state["predictions"] if p["family"] == k], comp) for k in order]
+    read, early = ranked(running, summ)
+    row = lambda k: _family_row(k, summ[k], [p for p in state["predictions"] if p["family"] == k], comp)    # noqa: E731
+    rows = [row(k) for k in read] + ([divider(f"Too early (under {EARLY} settled)")] + [row(k) for k in early] if early else [])
     caveat = (f'<details class="fold"><summary>Read this first: a headline is not an edge</summary>'
               f'<p class="sm">{esc(CAVEAT)}</p></details>')
-    judged = (f'<p class="sm en-judged">Judged after the Nov 12 – Dec 1 earnings run. The comparison line buys every '
-              f'reporting stock with no selection: the baseline the others must beat. (Changes of 2026-11-11: '
+    judged = (f'<p class="sm en-judged">The Nov 12 – Dec 1 earnings run is over. KPI ladder drift (no call in the whole run) and Trader sentiment '
+              f'extremes (losing, most calls unfilled) were retired on Dec 3; Post-earnings drift is read at {E.REVIEW_AT} settled.</p>'
+              f'<p class="sm en-judged">Each earnings family is read beside '
+              f'every reporting stock (comparison): every stock with a report coming up, bought with no selection, the baseline it '
+              f'must beat. (Changes of 2026-11-11: '
               f'{esc(E.ADDENDUM)}.)</p>')
-    inner = (last_run_line(state, now) + judged + caveat
-             + f'<div class="sp-rules-list" data-list="earnings-news">{_head_line()}{"".join(rows)}</div>'
-             + _calendar_fold(state) + _method_fold())
-    count = f"{len(running)} running · 1 comparison line · paper · 1x"
+    if running:
+        inner = (last_run_line(state, now) + judged + caveat
+                 + f'<div class="sp-rules-list" data-list="earnings-news">{_head_line()}{"".join(rows)}</div>'
+                 + _calendar_fold(state) + _method_fold())
+    else:                                                       # 2026-12-10: every judged family retired; no empty table
+        cmp_txt = (f' Every reporting stock (comparison): {comp.get("settled", 0)} settled, avg net {_pct(comp.get("avg_net"))}.'
+                   if comp else "")
+        inner = (last_run_line(state, now)
+                 + f'<p class="sm en-judged">No earnings or news rule is running. Post-earnings drift was retired on 2026-12-10, '
+                   f'negative after fees at 8 settled; KPI ladder drift and Trader sentiment extremes were retired on 2026-12-03. '
+                   f'Their records are in Retired rules below.{esc(cmp_txt)}</p>')
+    count = f"{len(running)} running · paper · 1x"
     html = (f'<section id="{SECTION_ID}"><div class="sp-section-head"><h2>{esc(TITLE)}</h2>'
             f'<span class="sm mut">{esc(count)}</span></div>{inner}</section>')
     settled = sum(summ[k]["settled"] for k in running)

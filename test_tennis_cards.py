@@ -395,7 +395,7 @@ soc = soccer_build.build(d, st, NOW)
 cri = cricket_build.build(d, st, NOW)
 ok("Soccer Only vs Stay" not in html and "oddspedia" not in html.lower(),
    "the tennis page does not pick up soccer or cricket lanes")
-ok('data-list="sandbox"' in soc and "Soccer Only vs Stay" in soc,
+ok('data-list="sandbox"' in soc and "Over 1.5 form rule" in soc,        # 2026-12-04: retired rows open to name and market, so the retired form rule's pick is not on the page
    "soccer renders its own rules table and events")
 ok("tennis_fav_band_3h" not in soc and "Alpha vs Beta soonest" not in soc,
    "soccer does not pick up tennis lanes")

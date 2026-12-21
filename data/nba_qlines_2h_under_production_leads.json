@@ -1,0 +1,147 @@
+{
+ "board_built_at": "2026-12-20T16:30:44+00:00",
+ "collector_error": null,
+ "collector_healthy": false,
+ "corners_selections": {},
+ "first_publish_min": 45,
+ "late_publication_skipped": 0,
+ "leads": {
+  "2026-12-15|KXNBA2HTOTAL-26DEC14TORCHA-115|2nd half under 114.5 points \u00b7 2H under \u00b7 filtered \u00b7 Dec 13 rules": {
+   "away": null,
+   "bet": {
+    "kind": "nba_2h_under",
+    "n": 114.5
+   },
+   "date": "2026-12-15",
+   "edge_at_log": null,
+   "first_seen": "2026-12-14",
+   "headline": "2nd half under 114.5 points",
+   "home": null,
+   "id": "2026-12-15|KXNBA2HTOTAL-26DEC14TORCHA-115|2nd half under 114.5 points \u00b7 2H under \u00b7 filtered \u00b7 Dec 13 rules",
+   "kickoff": "2026-12-15T00:00Z",
+   "lane": "production",
+   "league": "NBA",
+   "match": "TOR @ CHA",
+   "pair": "qlines_2H_under|nba_2hu",
+   "price_at_log": 0.7,
+   "published_at": "2026-12-15T03:30:37+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": null,
+   "route": {
+    "claim": "2nd half under 114.5 points",
+    "event": "401910104",
+    "market": "KXNBA2HTOTAL-26DEC14TORCHA-115",
+    "outcome": "2nd half over 114.5 points",
+    "outcome_side": "no",
+    "price_at_log": 0.7,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "qlines_2H_under:KXNBA2HTOTAL-26DEC14TORCHA-115",
+   "source": "qlines_2H_under",
+   "sport": "nba_2hu",
+   "status": "hit"
+  },
+  "2026-12-17|KXNBA2HTOTAL-26DEC16LACCHA-116|2nd half under 115.5 points \u00b7 2H under \u00b7 filtered \u00b7 Dec 13 rules": {
+   "away": null,
+   "bet": {
+    "kind": "nba_2h_under",
+    "n": 115.5
+   },
+   "date": "2026-12-17",
+   "edge_at_log": null,
+   "first_seen": "2026-12-16",
+   "headline": "2nd half under 115.5 points",
+   "home": null,
+   "id": "2026-12-17|KXNBA2HTOTAL-26DEC16LACCHA-116|2nd half under 115.5 points \u00b7 2H under \u00b7 filtered \u00b7 Dec 13 rules",
+   "kickoff": "2026-12-17T00:00Z",
+   "lane": "production",
+   "league": "NBA",
+   "match": "LAC @ CHA",
+   "pair": "qlines_2H_under|nba_2hu",
+   "price_at_log": 0.76,
+   "published_at": "2026-12-17T02:54:00+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": null,
+   "route": {
+    "claim": "2nd half under 115.5 points",
+    "event": "401910118",
+    "market": "KXNBA2HTOTAL-26DEC16LACCHA-116",
+    "outcome": "2nd half over 115.5 points",
+    "outcome_side": "no",
+    "price_at_log": 0.76,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "qlines_2H_under:KXNBA2HTOTAL-26DEC16LACCHA-116",
+   "source": "qlines_2H_under",
+   "sport": "nba_2hu",
+   "status": "hit"
+  },
+  "2026-12-19|KXNBA2HTOTAL-26DEC18OKCCHA-116|2nd half under 115.5 points \u00b7 2H under \u00b7 filtered \u00b7 Dec 13 rules": {
+   "away": null,
+   "bet": {
+    "kind": "nba_2h_under",
+    "n": 115.5
+   },
+   "date": "2026-12-19",
+   "edge_at_log": null,
+   "first_seen": "2026-12-18",
+   "headline": "2nd half under 115.5 points",
+   "home": null,
+   "id": "2026-12-19|KXNBA2HTOTAL-26DEC18OKCCHA-116|2nd half under 115.5 points \u00b7 2H under \u00b7 filtered \u00b7 Dec 13 rules",
+   "kickoff": "2026-12-19T00:00Z",
+   "lane": "production",
+   "league": "NBA",
+   "match": "OKC @ CHA",
+   "pair": "qlines_2H_under|nba_2hu",
+   "price_at_log": 0.73,
+   "published_at": "2026-12-19T03:30:39+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": null,
+   "route": {
+    "claim": "2nd half under 115.5 points",
+    "event": "401910133",
+    "market": "KXNBA2HTOTAL-26DEC18OKCCHA-116",
+    "outcome": "2nd half over 115.5 points",
+    "outcome_side": "no",
+    "price_at_log": 0.73,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "qlines_2H_under:KXNBA2HTOTAL-26DEC18OKCCHA-116",
+   "source": "qlines_2H_under",
+   "sport": "nba_2hu",
+   "status": "hit"
+  }
+ },
+ "pairs": {
+  "qlines_2H_under|nba_2hu": {
+   "by_hand": "2026-12-13",
+   "entered_at": "2026-12-13T12:00:00+00:00",
+   "promoted_at": "2026-12-13T12:00:00+00:00",
+   "ready_at": "2026-12-13T12:00:00+00:00",
+   "route": "moved by hand on 2026-12-13",
+   "routing": {
+    "leads": 3,
+    "problem": null,
+    "routed": 3,
+    "unlisted": 0,
+    "unrouted": 0,
+    "unverified": 0,
+    "why": []
+   },
+   "sandbox_clv": null,
+   "sandbox_n": 3,
+   "sandbox_roi": 0.3459,
+   "sandbox_roi_fee": 0.3459,
+   "timing": {
+    "late": [],
+    "timed": 0,
+    "under_target": 0
+   }
+  }
+ },
+ "publication_withheld": {},
+ "stage": "production",
+ "unlisted_skipped": 0,
+ "unverified_kickoff_skipped": 0,
+ "updated_at": "2026-12-20T16:30:44+00:00"
+}

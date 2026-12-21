@@ -57,7 +57,7 @@ check("no retired pair is a Production pair", sorted(RETIRED & set(T.PAIR_OVERRI
 check("every Production pair is still on its source's live sports",
       [k for k in T.PAIR_OVERRIDES if k.split("|")[0] in S.SOURCES
        and k.split("|")[1] not in S.SOURCES[k.split("|")[0]]["sports"]], [])
-check("the live FTTS 0.70-0.80 lane is untouched", S.SOURCES["ftts_no_70_80"]["sports"], ["soccer_ftts"])
+check("the FTTS 0.70-0.80 lane was retired on 2026-12-03 (no new entries)", (S.SOURCES["ftts_no_70_80"]["sports"], list(S.SOURCES["ftts_no_70_80"]["retired_sports"])), ([], ["soccer_ftts"]))
 
 print("\nthe run: a retired lane is not fetched and logs nothing; a live lane beside it still logs")
 
@@ -96,8 +96,8 @@ finally:
 logged = {f'{q["source"]}|{q["sport"]}' for q in led["quotes"]}
 check("no retired pair was fetched", sorted(f"{n}|{s}" for n, s in called if f"{n}|{s}" in RETIRED), [])
 check("no retired pair logged a quote or a bet", sorted(logged & RETIRED), [])
-check("the live o15_ranked · Internationals and FTTS 0.70-0.80 lanes still log",
-      {"o15_ranked|soccer_o15_intl", "ftts_no_70_80|soccer_ftts"} <= logged, True)
+check("the live o15_ranked · Internationals lane still logs; FTTS 0.70-0.80 (retired 2026-12-03) logs nothing",
+      ("o15_ranked|soccer_o15_intl" in logged, "ftts_no_70_80|soccer_ftts" in logged), (True, False))
 
 print("\nthe ledger: every retired pair keeps its rows, and the Soccer page lists it as Retired")
 d, st = T.load(), T.load_stages()
@@ -122,7 +122,7 @@ fold = html[html.find('id="retired"'):]
 check("the Soccer page has a Retired rules fold", 'id="retired"' in html and "Retired rules" in fold, True)
 check("each retired pair is drawn in it with its reason",
       sorted(k for k in RETIRED if f'data-source="{k.split("|")[0]}" data-sport="{k.split("|")[1]}"' not in fold), [])
-check("and the fold carries the date", fold.count("Retired 2026-10-24 by Olu") >= len(RETIRED & set(rows)), True)
+check("and the fold carries the date", fold.count("Retired 2026-10-24 by hand") >= len(RETIRED & set(rows)), True)
 check("the main Sandbox pair list (no retired rows) leaves them out", sorted(
     {f'{r["name"]}|{r["sport"]}' for r in B.pair_list(d, st)} & RETIRED), [])
 
@@ -227,7 +227,7 @@ check("the label-rules section marks D2 Retired, dated, with its record",
       ('data-retired="2026-10-24"' in d2, "Retired" in d2, "3/11" in d2), (True, True, True))
 check("and the other marked rules are the 2026-10-31 retirements only (D1, C5, C6, C7)",
       (sec.count("data-retired="), sorted(set(re.findall(r'data-rule="([A-Z]\d)"[^>]*data-retired="2026-10-31"', sec)))),
-      (6, ["C5", "C6", "C7", "D1"]))      # + D3, retired 2026-11-01
+      (15, ["C5", "C6", "C7", "D1"]))      # + D3, retired 2026-11-01, A7 and B5, retired 2026-12-04, A1 B2 B3 B4 B6 C1 C2, retired 2026-12-10
 
 print()
 if FAILS:

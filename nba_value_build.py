@@ -6,6 +6,7 @@ drift and calibration, with the calibration table (the board carries no SVG, met
 wraps the call.
 """
 import html as _h
+import soccer_index as SI
 import os
 
 import fmt
@@ -85,7 +86,7 @@ def lanes_html(state):
     ent = []
     for p in recent:
         res = {"open": "open", "won": "won", "lost": "lost", "no_result": "no result"}.get(p["status"], p["status"])
-        money = f" · ${p['profit']:+.2f}" if p.get("profit") is not None else ""
+        money = f" · {SI.pct_of_stake(p['profit'])}" if p.get("profit") is not None else ""
         ent.append(f'<tr><td>{esc(fmt.when(p["start"]))}</td><td>{esc(p["match"])}</td><td>{esc(p["rule"])}</td>'
                    f'<td>{esc(p["unit"])} {"over" if p["side"] == "yes" else "under"} {esc(p["line"])}</td>'
                    f'<td>{esc(p["side"].upper())}</td><td class="num">{p["price"] * 100:.0f}c</td>'

@@ -1,3 +1,399 @@
 {
-  "picks": []
+  "picks": [
+    {
+      "combo_price": 0.4855,
+      "counted": true,
+      "fee": 0.04,
+      "id": "h01",
+      "kind": "combo",
+      "legs": [
+        {
+          "ask": 0.79,
+          "label": "MEM-MIN 1Q over 53.5",
+          "market": "1Q",
+          "side": "yes",
+          "ticker": "KXNBA1QTOTAL-26NOV21MEMMIN-54",
+          "value": 1.0
+        },
+        {
+          "ask": 0.71,
+          "label": "POR-NYK 1Q over 52.5",
+          "market": "1Q",
+          "side": "yes",
+          "ticker": "KXNBA1QTOTAL-26NOV21PORNYK-53",
+          "value": 1.0
+        }
+      ],
+      "payout_multiple": 2.05,
+      "placed_at": "2026-11-21T18:32:00Z",
+      "result": "won",
+      "value": 1.0
+    },
+    {
+      "combo_price": 0.5862,
+      "counted": true,
+      "fee": 0.03,
+      "id": "h02",
+      "kind": "combo",
+      "legs": [
+        {
+          "ask": 0.84,
+          "label": "MEM-MIN 1H over 107.5",
+          "market": "1H",
+          "side": "yes",
+          "ticker": "KXNBA1HTOTAL-26NOV21MEMMIN-108",
+          "value": 0.0
+        },
+        {
+          "ask": 0.75,
+          "label": "POR-NYK 1H over 103.5",
+          "market": "1H",
+          "side": "yes",
+          "ticker": "KXNBA1HTOTAL-26NOV21PORNYK-104",
+          "value": 1.0
+        }
+      ],
+      "payout_multiple": 1.7,
+      "placed_at": "2026-11-21T18:33:00Z",
+      "result": "lost",
+      "value": 0.0
+    },
+    {
+      "combo_price": 0.427,
+      "counted": true,
+      "fee": 0.04,
+      "id": "h03",
+      "kind": "combo",
+      "legs": [
+        {
+          "ask": 0.67,
+          "label": "Victor Wembanyama 40+ PRA",
+          "market": "PRA",
+          "side": "yes",
+          "ticker": "KXNBAPRA-26NOV21NOPSAS-SASVWEMBANYAMA1-40",
+          "value": 1.0
+        },
+        {
+          "ask": 0.64,
+          "label": "Karl-Anthony Towns 35+ PRA",
+          "market": "PRA",
+          "side": "yes",
+          "ticker": "KXNBAPRA-26NOV21PORNYK-NYKKTOWNS32-35",
+          "value": 0.65
+        }
+      ],
+      "note": "One leg's player did not play; that leg settled at its fair price, so the combo paid part value.",
+      "payout_multiple": 2.34,
+      "placed_at": "2026-11-21T18:38:00Z",
+      "result": "no_result",
+      "value": 0.65
+    },
+    {
+      "combo_price": 0.5842,
+      "counted": true,
+      "fee": 0.03,
+      "id": "h04",
+      "kind": "combo",
+      "legs": [
+        {
+          "ask": 0.7,
+          "label": "Domantas Sabonis 25+ PRA",
+          "market": "PRA",
+          "side": "yes",
+          "ticker": "KXNBAPRA-26NOV21BOSSAC-SACDSABONIS11-25",
+          "value": 1.0
+        },
+        {
+          "ask": 0.79,
+          "label": "Ty Jerome 25+ PRA",
+          "market": "PRA",
+          "side": "yes",
+          "ticker": "KXNBAPRA-26NOV21MEMMIN-MEMTJEROME2-25",
+          "value": 1.0
+        }
+      ],
+      "payout_multiple": 1.71,
+      "placed_at": "2026-11-21T18:44:00Z",
+      "result": "won",
+      "value": 1.0
+    },
+    {
+      "combo_price": 0.5455,
+      "counted": true,
+      "fee": 0.03,
+      "id": "h05",
+      "kind": "combo",
+      "legs": [
+        {
+          "ask": 0.77,
+          "label": "DET-ATL 1Q over 52.5",
+          "market": "1Q",
+          "side": "yes",
+          "ticker": "KXNBA1QTOTAL-26NOV22DETATL-53",
+          "value": 1.0
+        },
+        {
+          "ask": 0.71,
+          "label": "OKC-MIA 1Q over 52.5",
+          "market": "1Q",
+          "side": "yes",
+          "ticker": "KXNBA1QTOTAL-26NOV22OKCMIA-53",
+          "value": 1.0
+        }
+      ],
+      "payout_multiple": 1.83,
+      "placed_at": "2026-11-22T16:31:00Z",
+      "result": "won",
+      "value": 1.0
+    },
+    {
+      "combo_price": 0.5475,
+      "counted": true,
+      "fee": 0.03,
+      "id": "h06",
+      "kind": "combo",
+      "legs": [
+        {
+          "ask": 0.78,
+          "label": "DAL-UTA 1Q over 52.5",
+          "market": "1Q",
+          "side": "yes",
+          "ticker": "KXNBA1QTOTAL-26NOV22DALUTA-53",
+          "value": 1.0
+        },
+        {
+          "ask": 0.72,
+          "label": "Cade Cunningham 35+ PRA",
+          "market": "PRA",
+          "side": "yes",
+          "ticker": "KXNBAPRA-26NOV22DETATL-DETCCUNNINGHAM2-35",
+          "value": 0.0
+        }
+      ],
+      "payout_multiple": 1.82,
+      "placed_at": "2026-11-22T16:33:00Z",
+      "result": "lost",
+      "value": 0.0
+    },
+    {
+      "combo_price": 0.531,
+      "counted": true,
+      "fee": 0.03,
+      "id": "h07",
+      "kind": "combo",
+      "legs": [
+        {
+          "ask": 0.74,
+          "label": "POR-PHI 1Q over 54.5",
+          "market": "1Q",
+          "side": "yes",
+          "ticker": "KXNBA1QTOTAL-26NOV23PORPHI-55",
+          "value": 1.0
+        },
+        {
+          "ask": 0.73,
+          "label": "UTA-LAL 1Q over 50.5",
+          "market": "1Q",
+          "side": "yes",
+          "ticker": "KXNBA1QTOTAL-26NOV23UTALAL-51",
+          "value": 0.0
+        }
+      ],
+      "payout_multiple": 1.82,
+      "placed_at": "2026-11-23T20:17:00Z",
+      "result": "lost",
+      "value": 0.0
+    },
+    {
+      "combo_price": 0.527,
+      "counted": true,
+      "fee": 0.03,
+      "id": "h08",
+      "kind": "combo",
+      "legs": [
+        {
+          "ask": 0.75,
+          "label": "Shai Gilgeous-Alexander 35+ PRA",
+          "market": "PRA",
+          "side": "yes",
+          "ticker": "KXNBAPRA-26NOV23OKCIND-OKCSGILGEOUSALEXANDER2-35",
+          "value": 1.0
+        },
+        {
+          "ask": 0.7,
+          "label": "Luka Doncic 45+ PRA",
+          "market": "PRA",
+          "side": "yes",
+          "ticker": "KXNBAPRA-26NOV23UTALAL-LALLDONCIC77-45",
+          "value": 0.0
+        }
+      ],
+      "payout_multiple": 1.83,
+      "placed_at": "2026-11-23T20:31:00Z",
+      "result": "lost",
+      "value": 0.0
+    },
+    {
+      "combo_price": 0.552,
+      "counted": true,
+      "fee": 0.03,
+      "id": "h09",
+      "kind": "combo",
+      "legs": [
+        {
+          "ask": 0.79,
+          "label": "BKN-MIN 1Q under 64.5",
+          "market": "1Q",
+          "side": "no",
+          "ticker": "KXNBA1QTOTAL-26NOV23BKNMIN-65",
+          "value": 0.0
+        },
+        {
+          "ask": 0.71,
+          "label": "MIL-TOR 1Q under 59.5",
+          "market": "1Q",
+          "side": "no",
+          "ticker": "KXNBA1QTOTAL-26NOV23MILTOR-60",
+          "value": 1.0
+        }
+      ],
+      "payout_multiple": 1.75,
+      "placed_at": "2026-11-23T20:34:00Z",
+      "result": "lost",
+      "value": 0.0
+    },
+    {
+      "combo_price": 0.483,
+      "counted": true,
+      "fee": 0.035,
+      "id": "h10",
+      "kind": "combo",
+      "legs": [
+        {
+          "ask": null,
+          "label": "MIA-PHI 1Q over 56.5",
+          "market": "1Q",
+          "side": "yes",
+          "ticker": "KXNBA1QTOTAL-26NOV25MIAPHI-57",
+          "value": 1.0
+        },
+        {
+          "ask": null,
+          "label": "SAS-POR 1Q over 52.5",
+          "market": "1Q",
+          "side": "yes",
+          "ticker": "KXNBA1QTOTAL-26NOV25SASPOR-53",
+          "value": 1.0
+        }
+      ],
+      "payout_multiple": 2.07,
+      "placed_at": "2026-11-25T21:01:00Z",
+      "result": "won",
+      "value": 1.0
+    },
+    {
+      "combo_price": 0.318,
+      "counted": false,
+      "fee": 0.046,
+      "id": "c01",
+      "kind": "combo",
+      "legs": [
+        {
+          "ask": null,
+          "label": "Jayson Tatum 35+ PRA",
+          "market": "PRA",
+          "side": "yes",
+          "ticker": "KXNBAPRA-26NOV24BOSWAS-BOSJTATUM0-35",
+          "value": 1.0
+        },
+        {
+          "ask": null,
+          "label": "Jamal Murray 30+ PRA",
+          "market": "PRA",
+          "side": "yes",
+          "ticker": "KXNBAPRA-26NOV24DALDEN-DENJMURRAY27-30",
+          "value": 0.0
+        },
+        {
+          "ask": null,
+          "label": "Nikola Jokic 45+ PRA",
+          "market": "PRA",
+          "side": "yes",
+          "ticker": "KXNBAPRA-26NOV24DALDEN-DENNJOKIC15-45",
+          "value": 0.0
+        }
+      ],
+      "note": "Three legs: context only, the counted picks are two-leg combos.",
+      "payout_multiple": 3.14,
+      "placed_at": "2026-11-24T23:25:00Z",
+      "result": "lost",
+      "value": 0.0
+    },
+    {
+      "combo_price": 0.61,
+      "counted": false,
+      "fee": 0.0328,
+      "id": "c02",
+      "kind": "single",
+      "legs": [
+        {
+          "ask": 0.61,
+          "label": "Marcus Smart 2+ rebounds",
+          "market": "REB",
+          "side": "yes",
+          "ticker": "KXNBAREB-26NOV25PHXHOU-HOUMSMART36-2",
+          "value": 1.0
+        }
+      ],
+      "note": "A single: context only.",
+      "payout_multiple": 1.59,
+      "placed_at": "2026-11-25",
+      "result": "won",
+      "value": 1.0
+    },
+    {
+      "combo_price": 0.59,
+      "counted": false,
+      "fee": 0.0339,
+      "id": "c03",
+      "kind": "single",
+      "legs": [
+        {
+          "ask": 0.59,
+          "label": "Kevin Durant 20+ points",
+          "market": "PTS",
+          "side": "yes",
+          "ticker": "KXNBAPTS-26NOV25PHXHOU-HOUKDURANT7-20",
+          "value": 1.0
+        }
+      ],
+      "note": "A single: context only.",
+      "payout_multiple": 1.64,
+      "placed_at": "2026-11-25",
+      "result": "won",
+      "value": 1.0
+    },
+    {
+      "combo_price": 0.63,
+      "counted": false,
+      "fee": 0.0317,
+      "id": "c04",
+      "kind": "single",
+      "legs": [
+        {
+          "ask": 0.63,
+          "label": "Jarrett Allen 15+ points, No",
+          "market": "PTS",
+          "side": "no",
+          "ticker": "KXNBAPTS-26NOV25CLENYK-CLEJALLEN31-15",
+          "value": 1.0
+        }
+      ],
+      "note": "A single: context only.",
+      "payout_multiple": 1.54,
+      "placed_at": "2026-11-25",
+      "result": "won",
+      "value": 1.0
+    }
+  ]
 }

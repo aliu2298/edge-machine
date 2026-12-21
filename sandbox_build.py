@@ -107,9 +107,12 @@ def _price_cell(price):
     return _td_num(fmt.cents(price), fmt.shown_cents_digits(price))
 
 
-def _money_cell(pnl):
+def _money_cell(pnl, stake=100.0):
+    """A settled bet's result as a return on its stake (public pages show percentages, never a money amount)."""
     extra = cls(pnl) if pnl is not None else ""
-    return _td_num(money(pnl), fmt.shown_digits(pnl, spec=",.0f", scale=1), extra)
+    if pnl is None:
+        return _td_num("—", None, extra)
+    return _td_num(fmt.pct_of_stake(pnl, stake), f"{pnl / stake * 100:.1f}", extra)
 
 
 def _edge_cell(edge, digits=1):
@@ -287,7 +290,7 @@ def leaderboard(scores, d):
             kind = a["criteria"][2][3].split(" back the ")[-1]
             vb_cell = (f'<span class="{"mut" if thin else fmt.tone(gap, ".1f", 100)}">'
                        f'{pct(gap, digits=1, sign=True).replace("%", "pp")}</span>'
-                       f'<div class="sm mut">v back the {esc(kind)}</div>')
+                       f'<div class="sm mut">v back the {esc(kind)} (control): {pct(a["base_roi"], sign=True)}</div>')
         vp = vs_price(d, name)
         vp_cell = "—"
         if vp:
@@ -303,7 +306,7 @@ def leaderboard(scores, d):
 <td class="num">{roi}</td>
 <td class="num">{vb_cell}</td>
 <td class="num">{close_cell(a)}</td>
-<td class="num {cls(s['pnl'])}">{money(s['pnl']) if s['staked'] else '—'}</td>
+<td class="num {cls(s['pnl'])}">{fmt.pct_of_stake(s['pnl'], s['staked']) if s['staked'] else '—'}</td>
 <td class="num">{f"{s['brier']:.4f}" if s['brier'] is not None else '—'}</td>
 <td>{verdict}</td></tr>""")
     return "\n".join(rows)
@@ -456,12 +459,12 @@ def baseline_table(d):
             rows.append(f"""<tr><td>{esc(S.SPORTS[sport])}</td><td><b>{label}</b></td>
 <td class="num">{r['n']}</td><td class="num">{r['won']} v {r['expected']:.1f}</td>
 <td class="num"><span class="{fmt.tone(r['roi'], '.1f', 100) if r['n'] >= MIN_N else 'mut'}">{pct(r['roi'], sign=True)}</span></td>
-<td class="num {cls(r['pnl'])}">{money(r['pnl'])}</td></tr>""")
+<td class="num {cls(r['pnl'])}">{fmt.pct_of_stake(r['pnl'], 100.0 * r['n'])}</td></tr>""")
     if not rows:
         return '<div class="note">No settled contests yet.</div>'
     return f"""<div class="tbl"><table>
 <tr><th>Sport</th><th>Blind strategy</th><th class="num">Contests</th>
-<th class="num">Won v priced</th><th class="num">ROI</th><th class="num">P/L</th></tr>
+<th class="num">Won v priced</th><th class="num">ROI</th><th class="num">Return</th></tr>
 {''.join(rows)}</table></div>"""
 
 
@@ -610,7 +613,7 @@ def settled_rows(d, limit=None):
     for q in (done[:limit] if limit else done):
         klass, label = _badge(q)
         out.append(f"""<tr{_row_id(q)}><td>{esc(S.position_label(q))}</td>
-{_money_cell(q.get('pnl'))}
+{_money_cell(q.get('pnl'), float(q.get('stake') or 100.0))}
 <td>{esc(S.SPORTS.get(q['sport'], q['sport']))}</td>
 <td>{esc(_side(q))}</td>
 <td>{esc(_source_label(q))}</td>
@@ -622,7 +625,7 @@ def settled_rows(d, limit=None):
 
 LIVE_HEAD = ('<tr><th>Contest</th><th class="num">Price</th><th>Sport</th>'
              '<th>Backing</th><th>Source</th><th>Starts</th></tr>')
-HIST_HEAD = ('<tr><th>Contest</th><th class="num">P/L</th><th>Sport</th><th>Backed</th>'
+HIST_HEAD = ('<tr><th>Contest</th><th class="num">Return</th><th>Sport</th><th>Backed</th>'
              '<th>Source</th><th>Status</th><th class="num">Price</th><th>Settled</th></tr>')
 
 
@@ -1747,6 +1750,180 @@ def market_folds(d, rs, fam):
 BY_LEAGUE = ("Soccer",)
 
 
+FAMILY_PAGE = {"nba": "nba.html", "nfl": "nfl.html", "nhl": "nhl.html", "soccer": "soccer.html", "tennis": "tennis.html", "cricket": "cricket.html", "culture": "culture.html",
+               "boxing": "fights.html", "ufc": "fights.html", "mma": "fights.html", "fights": "fights.html", "crypto": "daily_markets.html", "commodities": "daily_markets.html",
+               "econ": "daily_markets.html", "finance": "daily_markets.html", "weather": "daily_markets.html"}
+
+
+def index_figure(r, blob):
+    """(display name, ROI after fees, settled n, "live" or "paper") for one lane's line in the index. A Production lane with live bets reads its LIVE record and carries the
+    date that record starts in its name; anything else reads its paper record (Sandbox: from the rule's start)."""
+    name = r["meta"]["label"].split(" (")[0]
+    a = r["a"]
+    if r.get("prod") and blob is not None:
+        import production_overview as PO
+        pair = r.get("pair") or f'{r["name"]}|{r["sport"]}'
+        lv = PO.lane_live(pair, blob)
+        if lv["n"]:
+            first = PO._span(PO.lane_rows(pair, blob))[0]
+            return f"{name} · from {PO._day(first)}", lv["roi"], lv["n"], "live"
+    return name, a.get("roi_fee"), a["n"], "paper"
+
+
+# 2026-11-29 (Olu): the Sandbox index covers every page with lanes. A section is a nav page: the Sandbox families map onto it (the four
+# daily-market families are one Daily Markets row), and NBA (its chaos lanes) and Trading (its running rules) are read
+# from their own engines. A lane in Production shows its LIVE record (the Production page's own lanes, passed by the tracker build).
+INDEX_SECTION = {"Crypto": "Daily Markets", "Commodities": "Daily Markets", "Econ": "Daily Markets", "Finance": "Daily Markets",
+                 "Weather": "Daily Markets", "Markets": "Daily Markets", "Econ Daily": "Daily Markets", "Finance Daily": "Daily Markets",
+                 "finance_daily": "Daily Markets", "gas_week": "Daily Markets", "weather": "Daily Markets"}
+INDEX_PAGE = {"Daily Markets": "daily_markets.html", "NBA": "nba.html", "Trading": "trading.html"}
+PROD_GROUP_SECTION = {"NBA": "NBA", "Soccer": "Soccer", "Crypto · Econ · S&P": "Daily Markets"}
+PROD_LANES = {}                 # set by main() around the Sandbox render: production.LAST_LANES
+PAGE_HTML = {}                  # set by main() before the Sandbox render: this build's soccer.html and daily_markets.html, which the index reads its rows from
+PAGE_SECTION = {"soccer": "Soccer", "daily_markets": "Daily Markets"}
+
+
+def _prod_section(key, lane):
+    sec = PROD_GROUP_SECTION.get(lane.get("group"))
+    if sec:
+        return sec
+    return "Daily Markets" if any(k in key for k in ("gas", "econ", "finance", "crypto", "commod")) else None
+
+
+def index_name(r):
+    """A Sandbox row's name in the index, from the shared name map (2026-12-01): lane_names for a daily-market lane, rule_names (via
+    production_overview.dated_name) for a soccer rule, else the registered label, dated the same way the Production page dates it."""
+    import lane_names as LN
+    import production_overview as PO
+    src = r["name"]
+    return LN.display(src) or PO.dated_name(dict(name=r["meta"]["label"].split(" (")[0], key=f'{src}|{r["sport"]}'))
+
+
+def _index_entries(rows, prod_lanes=None):
+    """{section: [dict(key, name, n, roi, prod, live)]}: the Sandbox rows, every page's ACTIVE lanes, and the Production lanes on their live record under the
+    name the Production page prints. A retired lane is never listed (2026-12-01)."""
+    prod_lanes = PROD_LANES if prod_lanes is None else prod_lanes
+    out = {}
+    seen = set()
+    try:
+        import production_live as PL
+        blob = PL.load()
+    except Exception:                                           # noqa: BLE001
+        blob = None
+    for r in rows:
+        if r.get("v") == "retired":
+            continue
+        f = family(r["sport"])
+        key = r.get("pair") or f'{r["name"]}|{r["sport"]}'
+        _name, roi, n, kind = index_figure(r, blob)             # a Production lane on its live record (2026-11-29, #581)
+        name = index_name(r)
+        if key in prod_lanes:                                   # the Production page's own name and live record for this pair
+            lv = prod_lanes[key].get("live") or {}
+            name, roi, n, kind = prod_lanes[key]["name"], lv.get("roi"), lv.get("n") or 0, "live"
+        seen.add(key)
+        out.setdefault(INDEX_SECTION.get(f, f), []).append(dict(key=key, name=name, n=n, roi=roi, prod=bool(r["prod"]) or key in prod_lanes, live=kind == "live"))
+    try:                                                         # NBA: exactly the rows the NBA page's "rules running" tile counts (2026-12-01)
+        import nba_page as NP
+        for r in NP.running_rows():
+            key = f'{r["name"]}|{r.get("sport") or ""}'
+            e = dict(key=key, name=r.get("label") or r["meta"]["label"], n=r["a"]["n"], roi=r["a"]["roi_fee"], prod=bool(r.get("prod")), live=bool(r.get("prod")))
+            if key in prod_lanes:
+                lv = prod_lanes[key].get("live") or {}
+                e.update(name=prod_lanes[key]["name"], n=lv.get("n") or 0, roi=lv.get("roi"), prod=True, live=True)
+            seen.add(key)
+            out.setdefault("NBA", []).append(e)
+    except Exception:                                           # noqa: BLE001
+        pass
+    import page_lanes
+    from_page = set()
+    for page, sec in PAGE_SECTION.items():                      # a page this build rendered: its index row is exactly the lanes it lists (2026-12-01)
+        if PAGE_HTML.get(page):
+            out[sec] = page_lanes.running(PAGE_HTML[page])
+            from_page.add(sec)
+    for key, lane in sorted(prod_lanes.items()):                # own-feed Production lanes (dips, soccer rules, Econ, gas, the S&P sweep, NBA 2H over)
+        sec = _prod_section(key, lane)
+        if key in seen or not sec or sec in from_page:
+            continue
+        if key in ("qlines_2H_under|nba_2hu", "spotter_fade_reb|nba_reb"):                    # 2026-12-12: its NBA row is the filtered rule's own paper row, already counted
+            continue
+        lv = lane.get("live") or {}
+        out.setdefault(sec, []).append(dict(key=key, name=lane["name"], n=lv.get("n") or 0, roi=lv.get("roi"), prod=True, live=True))
+    # Combo: closed 2026-12-03 (Olu, Combo page review) and archived: no line is running, so it has no row here (its records are in the Archives).
+    try:                                                         # Trading: what trading.html lists as running + scheduled (2026-12-01)
+        out["Trading"] = trading_index_entries()
+    except Exception:                                           # noqa: BLE001
+        out.setdefault("Trading", [])
+    return out
+
+
+def trading_index_entries(now=None):
+    """The Trading page's lanes as it counts them (its "rules running" + "scheduled" tiles): the running earnings & news families, the momentum
+    rules (running once momentum starts, scheduled before), and any running Invest or breakout rule. Names are the page's own."""
+    import earnings_news as E
+    import earnings_news_build as EB
+    out = []
+    summ = E.summary(E.load())
+    for k in E.FAMILIES:
+        if summ[k].get("role") == "running":
+            out.append(dict(key=k, name=EB.NAMES.get(k, k), n=summ[k]["settled"], roi=summ[k]["avg_net"], prod=False, live=False))
+    try:
+        import momentum_rot_build as MB
+        res = MB.M.load().get("results") or {}
+        for v in MB.M.VARIANTS:
+            r = res.get(v) or {}
+            out.append(dict(key=v, name=MB.NAMES.get(v, v), n=r.get("closed", 0), roi=None, prod=False, live=False))
+        try:
+            import momentum_k5 as K
+            out.append(dict(key=K.LANE, name=K.NAME, n=(K.load().get("result") or {}).get("closed", 0), roi=None, prod=False, live=False))
+        except Exception:                                       # noqa: BLE001
+            pass
+    except Exception:                                           # noqa: BLE001
+        pass
+    extra = trading_totals(now)["rules"] - sum(1 for e in out if e["key"] in E.FAMILIES)   # Invest / breakout rules the tiles count, unnamed here
+    try:
+        import momentum_rot_build as MB
+        extra -= MB.counts()[0] if MB.started(now) else 0
+    except Exception:                                           # noqa: BLE001
+        pass
+    for i in range(max(0, extra)):
+        out.append(dict(key=f"other_{i}", name="", n=0, roi=None, prod=False, live=False))
+    return out
+
+
+def best_worst(es):
+    """(best, worst) of the readable lanes (10+ settled, a figure): the best is the top POSITIVE record, never a loser (2026-12-01); the worst is the
+    lowest of the rest. Either is None when there is nothing to show."""
+    read = [e for e in es if e["n"] >= EARLY_N and e["roi"] is not None]
+    best = max((e for e in read if e["roi"] > 0), key=lambda e: e["roi"], default=None)
+    worst = min((e for e in read if e is not best), key=lambda e: e["roi"], default=None)
+    return best, worst
+
+
+def sport_index(rows, prod_lanes=None):
+    """The Sandbox is an index (2026-11-28, Olu): one line a page, its lanes, how many are in Production, the best and the worst readable record (10+ settled, after fees;
+    a Production lane on its LIVE record, marked live), and the link to the page. The full tables are below, folded."""
+    secs = _index_entries(rows, prod_lanes)
+    try:                                                         # an archived tab (out of the nav, its records on the Archives entry) has no index row
+        gone = {site_chrome.PAGES_LABEL_KEY.get(f, f.lower()) for f in secs} & set(site_chrome.archived_tabs())
+        secs = {f: v for f, v in secs.items() if site_chrome.PAGES_LABEL_KEY.get(f, f.lower()) not in gone}
+    except Exception:                                           # noqa: BLE001
+        pass
+    order = sorted(secs, key=lambda f: (-sum(e["prod"] for e in secs[f]), -len(secs[f]), f))
+    pr = lambda x: f"{x * 100:+.1f}%".replace("-", "−")      # noqa: E731
+    body = ""
+    for f in order:
+        es = secs[f]
+        best, worst = best_worst(es)
+        lab = lambda e: f'{esc(e["name"])} {pr(e["roi"])} ' + (f'· live {e["n"]}' if e["live"] else f'on {e["n"]}')      # noqa: E731
+        page = INDEX_PAGE.get(f) or FAMILY_PAGE.get(f.lower())
+        link = f'<a href="./{page}">{esc(f)} page</a>' if page else "—"
+        body += (f'<tr><td><b>{esc(f)}</b></td><td class="num">{len(es)}</td><td class="num">{sum(1 for e in es if e["prod"])}</td>'
+                 f'<td>{lab(best) if best else "—"}</td><td>{lab(worst) if worst else "—"}</td><td>{link}</td></tr>')
+    return ('<section id="index"><h2>Index by sport</h2><p class="shell-kicker">Every lane is on its own sport page, near the top; this page only indexes them · best and worst are records of 10+ settled, after fees · a lane in Production is read on its live record</p>'
+            '<div class="tbl"><table class="sport-index"><tr><th>Sport</th><th class="num">Lanes</th><th class="num">In Production</th><th>Best</th><th>Worst</th><th>Page</th></tr>'
+            f'{body}</table></div></section>')
+
+
 def sport_sections(d, rows):
     """One folding section per sport: Production and the strongest records first."""
     fams = {}
@@ -1777,7 +1954,7 @@ def sport_sections(d, rows):
 
 TRADE_HEAD = ('<tr><th>Rule</th><th>Verdict</th><th class="num">Entry days</th>'
               '<th class="num">Trades</th><th class="num">Mean per day</th>'
-              '<th class="num">Edge</th><th class="num">P/L</th><th class="num">Last</th></tr>')
+              '<th class="num">Edge</th><th class="num">Net per trade</th><th class="num">Last</th></tr>')   # percent, no amounts (2026-11-28)
 
 
 def _trade_day(value):
@@ -1954,7 +2131,7 @@ def trading_rows(md, cost=None):
 <td class="num">{r['trades']}<div class="sm mut">{r['open']} open</div></td>
 <td class="num">{pc(r['mean'])}<div class="sm mut">{fmt.tstat(r['t']) if r['days'] > 1 else ''}</div>{was(plain(a['mean'])) if a else ''}</td>
 <td class="num">{pc(r['edge'])}<div class="sm mut">{vs}{(" · " + fmt.tstat(r['edge_t'])) if r['days'] > 1 else ''}</div>{was(plain(a['edge'])) if a else ''}</td>
-<td class="num {cls(r['total'])}">{money(r['total']) if r['trades'] else '—'}{was(money(a['total'])) if a and r['trades'] else ''}</td>
+<td class="num {cls(r['total'])}">{pc(r['total'] / (MT.STAKE * r['trades'])) if r['trades'] else '—'}{was(plain(a['total'] / (MT.STAKE * r['trades']))) if a and r['trades'] else ''}</td>
 <td class="num mut sm">{esc(_trade_day(r['last']))}</td></tr>
 <tr class="rule-about"><td colspan="8"><details class="rule-more"><summary>What this rule does</summary>
 <div class="sm mut">{esc(meta['note'])}</div>{cost_about}
@@ -2250,13 +2427,16 @@ def _sandbox_html(d, st, now_dt, full=None):
 <p class="lede">Which rules and tipsters are making money, and which are failing. Every one is backed at real prices and settled on real results. Paper only.</p>
 {daily_health_card()}
 <div class="tiles">
-<div class="tile"><b>{in_prod}</b><span>in Production</span></div>
+{_prod_tile(in_prod)}
 <div class="tile"><b class="{'pos' if vc['proven'] + vc['working'] else ''}">{vc['proven'] + vc['working']}</b><span>working (30+ bets)</span></div>
 <div class="tile"><b>{vc['promising']}</b><span>promising (10+ bets)</span></div>
 <div class="tile"><b class="{'neg' if vc['noedge'] else ''}">{vc['noedge']}</b><span>no edge</span></div>
 <div class="tile"><b>{n_live:,}</b><span>bets running</span></div>
 </div>
+{_count_note()}
 {feed_health(d)}
+
+{sport_index(shown)}
 
 <section id="running">
 <h2>Running ({n_live:,})</h2>
@@ -2285,7 +2465,7 @@ def _sandbox_html(d, st, now_dt, full=None):
 </section>
 
 <section id="by-sport">
-<details class="sec" open><summary><h2>Every rule and tipster, by sport</h2></summary>
+<details class="sec"><summary><h2>Every rule and tipster, by sport</h2><span class="sm mut">the full tables, folded</span></summary>
 <div class="folds-ctl"><button type="button" data-fold="sport" data-open="1">Open all</button><button type="button" data-fold="sport" data-open="0">Close all</button></div>
 {legend()}
 {lane_note}{sport_sections(d, shown)}
@@ -2307,7 +2487,6 @@ def _sandbox_html(d, st, now_dt, full=None):
 wins beating the price by z ≥ {T.APPROVAL['z_min']:g}, ROI beating every blind rule on the same contests,
 still profitable without its biggest win, and profitable in both halves. Fixed 2026-09-12.</div>
 {approval_table(d, scores, full=full, extra=own_ledger_judged())}</details>
-<details class="ref"><summary>Blind baselines — what choosing nothing made</summary>{baseline_table(d)}</details>
 {"" if "pinnacle" in S.REMOVED_SOURCES else f'<details class="ref"><summary>Pinnacle v venue</summary>{pinnacle_table(d)}</details>'}
 <details class="ref"><summary>Feed coverage on the last run</summary>{coverage_table(cov)}
 <div class="note">A cell of the form k of n is quotes matched out of the board rows that lane examined: the right series, before its own band. 0 of 0 means nothing was offered. 0 of n means rows were offered and none qualified. A bare number is a count from a run that stored no denominator.</div></details>
@@ -2326,13 +2505,13 @@ A positive ROI under {MIN_N} settled bets is not a finding.</div></details>
 <footer>Read-only static export · rebuilt by GitHub Actions · research, not betting advice.</footer>
 """
     sections = (
+        ("index", "Index"),
         ("running", "Running"),
         ("recently-settled", "Recently settled"),
         ("archive", "Archive"),
         ("summary", "What it says"),
         ("by-sport", "By sport"),
-        ("chaos", "Chaos"),
-        ("paper-watches", "Paper watches"),
+        ("paper-lanes", "Paper lanes"),
         ("reference", "Reference"),
     )
     return site_chrome.document(
@@ -2376,48 +2555,21 @@ def daily_health_card():
 
 
 def chaos_html():
-    """The Chaos section: in-play take-profit lanes replayed nightly (chaos_build.py, 2026-10-25). Never breaks the page."""
-    try:
-        import chaos_build
-        html = chaos_build.section()
-    except Exception as exc:                                    # noqa: BLE001
-        return f'<section id="chaos"><p class="sm mut">Chaos section unavailable ({type(exc).__name__}).</p></section>'
-    # Resting in-play buys (arg_goalless_dip, 2026-10-30) index right after it, as their own section.
-    try:
-        html += chaos_build.in_play_index()
-    except Exception:                                           # noqa: BLE001
-        pass
-    # The 15-Minute Swing (swing15, 2026-11-08): its index rows; the section is on the Daily Markets tab.
-    try:
-        import swing15_build
-        html += swing15_build.index_html()
-    except Exception:                                           # noqa: BLE001
-        pass
-    # The Weather lanes (climate_lanes, 2026-11-13): their index rows; the section is on the Daily Markets tab.
-    try:
-        import climate_lanes_build
-        html += climate_lanes_build.index_html()
-    except Exception:                                           # noqa: BLE001
-        pass
-    # The Soccer shadows (2026-11-22): one index line linking to the Shadows block on the Soccer page.
-    try:
-        import soccer_lanes
-        html += soccer_lanes.shadows_index_html()
-    except Exception:                                           # noqa: BLE001
-        pass
-    # NBA quarter lines (nba_qlines, 2026-11-23): one index row a lane, linking to its fold on the NBA page.
-    try:
-        import nba_qlines_build
-        html += nba_qlines_build.index_html()
-    except Exception:                                           # noqa: BLE001
-        pass
-    # The paper watches (bs_bid, ko_bid, nl_dump, mentions_dump; 2026-11-14): one index row each, linking to the card on its sport page.
-    try:
-        import watch_index
-        html += watch_index.index_html()
-    except Exception:                                           # noqa: BLE001
-        pass
-    return html
+    """The paper lanes that live on their own sport pages (Chaos, resting in-play buys, the 15-Minute Swing, the Weather lanes, Shadows, Club 90, Club 82, the paper
+    watches): ONE section of one summary line each (2026-11-28, Olu: the Sandbox only indexes), read from each module's own index table, with links to the sport pages.
+    Never breaks the page."""
+    import index_line
+    pieces = []
+    for mod, fn in (("chaos_build", "section"), ("chaos_build", "in_play_index"), ("swing15_build", "index_html"), ("climate_lanes_build", "index_html"),
+                    ("soccer_lanes", "shadows_index_html"), ("nba_qlines_build", "index_html"), ("nba_wm_no85_1h", "index_html"), ("club82_build", "index_html"), ("watch_index", "index_html")):
+        try:
+            pieces.append(getattr(__import__(mod), fn)())
+        except Exception as exc:                                    # noqa: BLE001
+            if (mod, fn) == ("chaos_build", "section"):
+                return f'<section id="chaos"><p class="sm mut">Chaos section unavailable ({type(exc).__name__}).</p></section>'
+    lines = "".join(index_line.one_line(p) for p in pieces if p)
+    return ('<section id="paper-lanes"><h2>Paper lanes</h2><p class="shell-kicker">Each lane is on its own sport page, near the top; the Sandbox only indexes them · '
+            f'paper · not in Production</p><ul class="index-lines sm">{lines}</ul></section>')
 
 
 def invest_html():
@@ -2466,6 +2618,46 @@ def _running_counts():
     return rules, settled
 
 
+# 2026-11-28: the running rules first (earnings and news, then momentum from its first Friday close); the Invest gap log below them.
+TRADING_LEDE = ("Paper lanes: earnings and news calls on Kalshi Invest stocks, and momentum rotation on S&amp;P 500 stocks from its first Friday close. "
+                "Below them, the Kalshi Invest gap log (observation only). Paper only. Retired lanes and their records are at the bottom.")
+
+
+def trading_totals(now=None):
+    """What the Trading page's own tiles say (2026-11-29): rules running, settled entries, open now and the newest read of any running lane.
+    The Home card reads this instead of the stock-rule ledger the page keeps under Retired. Each lane is read the way the page reads it;
+    a lane that cannot be read counts nothing. -> dict(rules, settled, open, last_run)."""
+    now_dt = now or datetime.now(timezone.utc)
+    if now_dt.tzinfo is None:
+        now_dt = now_dt.replace(tzinfo=timezone.utc)
+    run_rules, run_settled = _running_counts()
+    try:
+        import momentum_rot_build
+        mom_rules, mom_closed = momentum_rot_build.counts()
+        if momentum_rot_build.started(now_dt):
+            run_rules, run_settled = run_rules + mom_rules, run_settled + mom_closed
+    except Exception:                                           # noqa: BLE001
+        pass
+    inv_rules = inv_settled = inv_open = en_rules = en_settled = en_open = 0
+    last = []
+    try:
+        import invest_build
+        import invest as I
+        _h, inv_rules, inv_settled, inv_open = invest_build.section_and_counts()
+        last.append(I.load().get("last_run"))
+    except Exception:                                           # noqa: BLE001
+        pass
+    try:
+        import earnings_news as E
+        import earnings_news_build
+        _h, en_rules, en_settled, en_open = earnings_news_build.section_and_counts()
+        last.append(E.load().get("last_run"))
+    except Exception:                                           # noqa: BLE001
+        pass
+    return dict(rules=run_rules + inv_rules + en_rules, settled=run_settled + inv_settled + en_settled,
+                open=inv_open + en_open, last_run=max([x for x in last if x] or [None], default=None))
+
+
 def trading_page(now=None):
     """public_site/trading.html — the paper trading lanes, on their own page.
 
@@ -2478,6 +2670,7 @@ def trading_page(now=None):
     import market_track as MT
     import earnings_news_build
     import nasdaq_orb_build
+    import momentum_rot_build
     import trading_layout as L
     now_dt = now or datetime.now(timezone.utc)
     if now_dt.tzinfo is None:
@@ -2490,6 +2683,16 @@ def trading_page(now=None):
     trade_n = sum(r["trades"] for r in trade_rules)
     invest, inv_rules, inv_settled, inv_open = invest_html()
     run_rules, run_settled = _running_counts()
+    try:
+        import momentum_rot_build
+        mom_rules, mom_closed = momentum_rot_build.counts()
+        mom_started = momentum_rot_build.started(now_dt)
+    except Exception:                                           # noqa: BLE001
+        mom_rules = mom_closed = 0
+        mom_started = False
+    # 2026-11-28: the tiles say what is running and what is only scheduled (momentum starts at its first Friday close).
+    mom_running, mom_scheduled = (mom_rules, 0) if mom_started else (0, mom_rules)
+    run_rules, run_settled = run_rules + mom_running, run_settled + (mom_closed if mom_started else 0)
     try:
         _h, en_rules, en_settled, en_open = earnings_news_build.section_and_counts()
     except Exception:                                           # noqa: BLE001
@@ -2504,7 +2707,13 @@ def trading_page(now=None):
     except Exception:                                           # noqa: BLE001
         inv_retired = ""
     still = f"{trade_open:,} still open" if trade_open else "all closed"
-    retired = f"""<section id="retired"><details class="fold sp-retired"><summary><h3>Retired rules</h3><span class="sm mut">· Kalshi Invest big moves · gold and Nasdaq breakouts · {len(trade_rules)} stock rules · {trade_n:,} trades logged · {still} · records kept</span></summary>
+    try:                                                        # 2026-12-03: the retired earnings and news families are counted in the summary
+        import earnings_news as _EN
+        en_n = len(_EN.RETIRED_FAMILIES)
+    except Exception:                                           # noqa: BLE001
+        en_n = 0
+    en_txt = f" · {en_n} earnings and news famil{'y' if en_n == 1 else 'ies'}" if en_n else ""
+    retired = f"""<section id="retired"><details class="fold sp-retired"><summary><h3>Retired rules</h3><span class="sm mut">· Kalshi Invest big moves{en_txt} · gold and Nasdaq breakouts · {len(trade_rules)} stock rules · {trade_n:,} trades logged · {still} · records kept</span></summary>
 {inv_retired}
 {earnings_news_build.retired_html()}
 {gold_orb_html()}
@@ -2526,15 +2735,16 @@ with its lean, <i>Promising</i> or <i>Behind</i>; under {MT.EARLY_N} a rule is o
 </details>
 </details></section>"""
     body = f"""<h1>Trading</h1>
-<p class="lede">Paper lanes: earnings and news calls on Kalshi Invest stocks, and next, a rebound-after-a-slide rule. Paper only. Retired lanes and their records are at the bottom.</p>
+<p class="lede">{TRADING_LEDE}</p>
 <div class="tiles">
 <div class="tile"><b>{run_rules + inv_rules + en_rules}</b><span>rules running</span></div>
-<div class="tile"><b>{en_rules}</b><span>earnings and news rules</span></div>
+<div class="tile"><b>{mom_scheduled}</b><span>scheduled{f" · from the {esc(momentum_rot_build.M.START_CHECK)} close" if mom_scheduled else ""}</span></div>
 <div class="tile"><b>{run_settled + inv_settled + en_settled:,}</b><span>settled entries, running rules</span></div>
 <div class="tile"><b>{inv_open + en_open:,}</b><span>open now</span></div>
 </div>
-{invest}
 {earnings_news_build.safe_section()}
+{momentum_rot_build.safe_section()}
+{invest}
 {retired}
 <footer>Read-only static export · rebuilt by GitHub Actions · research, not betting advice.</footer>
 """
@@ -2542,11 +2752,29 @@ with its lean, <i>Promising</i> or <i>Behind</i>; under {MT.EARLY_N} a rule is o
         "Edge Machine · Trading",
         "Paper trading lanes: earnings and news calls on Kalshi Invest stocks; retired lanes and stock rules kept at the bottom.",
         "trading",
-        (("invest", "Invest"), (earnings_news_build.SECTION_ID, "Earnings & news"), ("gold-orb", "Gold breakout"),
-         (nasdaq_orb_build.SECTION_ID, "Nasdaq breakout"), ("retired", "Retired")),
+        ((earnings_news_build.SECTION_ID, "Earnings & news"), (momentum_rot_build.SECTION_ID, "Momentum rotation"), ("invest", "Invest gaps"),
+         ("retired", "Retired")),
         site_chrome.stamp(now_dt),
         body,
     )
+
+
+def _count_note():
+    """What counts as in Production, one closed fold under the tiles (the same words as Home)."""
+    import production
+    return (f'<details class="fold"><summary class="sm">What counts as in Production</summary>'
+            f'<p class="sm mut">{esc(production.COUNT_NOTE)}</p></details>')
+
+
+# Set by main() around the Sandbox render only (it builds Production first); a Sandbox built any other way shows its own count.
+PROD_COUNT = {}
+
+
+def _prod_tile(fallback):
+    """The 'in Production' tile: the Production page's own count (production.count_tile), the same number on Home and Production."""
+    import production
+    value, sub = production.count_tile(fallback, PROD_COUNT)
+    return (f'<div class="tile"><b>{value}</b><span>in Production{(" · " + esc(sub)) if sub else ""}</span></div>')
 
 
 def not_found_page(now=None):
@@ -2557,10 +2785,15 @@ def not_found_page(now=None):
     """
     now_dt = _as_now(now)
     root = site_chrome.SITE_URL
-    links = "".join(
-        f'<li><a href="{esc(root + file)}">{esc(label)}</a></li>'
-        for key, label, _href in site_chrome.PAGES
-        for file in (site_chrome.PAGE_FILES.get(key),) if file)
+    # The live nav, in its order (2026-11-29): what the header shows, Method included, then the archived tabs, whose pages are still
+    # built, each marked archived. Generated, so a tab closed or added changes this list on the next build.
+    live = site_chrome.shown_pages("index")
+    links = "".join(f'<li><a href="{esc(root + href[2:])}">{esc(label)}</a></li>' for _key, label, href in live)
+    shown = {k for k, _l, _h in live}
+    gone = [(k, l) for k, l, _h in site_chrome.PAGES if k not in shown and site_chrome.PAGE_FILES.get(k)]
+    if gone:
+        links += ('<li>Archived: ' + ", ".join(f'<a href="{esc(root + site_chrome.PAGE_FILES[k])}">{esc(l)}</a>' for k, l in gone)
+                  + '</li>')
     body = f"""<h1>Page not found</h1>
 <p class="lede">Nothing is published at this address. The pages are rebuilt by GitHub Actions, so a link that worked once may have moved.</p>
 <div class="note"><b>Go to:</b>
@@ -2576,6 +2809,9 @@ def not_found_page(now=None):
 
 
 def _write(path, text):
+    import owner_scrub
+    if path.endswith(".html"):
+        text = owner_scrub.scrub(text)                 # the public pages never name the owner (2026-12-01)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w") as f:
         f.write(text)
@@ -2596,30 +2832,48 @@ def production_and_index(now, d, st, blob, extra=None):
     prod = label_cells(production.page(d, st, blob, "", now=now,
                                        daily=extra.get("daily"), culture=extra.get("culture"),
                                        soccer_rules=extra.get("soccer_rules"),
-                                       nba_value=extra.get("nba_value"),
+                                       nba_value=extra.get("nba_value"), qlines=extra.get("qlines"),
                                        soccer_team_rules=extra.get("soccer_team_rules"),
                                        o35=extra.get("o35"), nba_wm=extra.get("nba_wm"),
                                        top5_dip=extra.get("top5_dip"), arg_dip=extra.get("arg_dip"),
                                        challenger=extra.get("challenger"),
                                        gasweek=extra.get("gasweek")))
-    index = control_center.page(now, d=d, st=st, blob=blob, extra=extra)
+    # The Production page's own count (2026-11-29), passed on so Home and the Sandbox show the same Production number.
+    index = control_center.page(now, d=d, st=st, blob=blob, extra=extra, prod_count=dict(production.LAST_COUNT), prod_lanes=dict(production.LAST_LANES))
     return prod, index
 
 
 def main():
     now = datetime.now(timezone.utc)
-    sandbox, index, weeks = render_pages(now)
-    _write(OUT, label_cells(sandbox))
-    print(f"wrote {OUT}")
     import production
     prod_out = os.path.join(os.path.dirname(OUT), "production.html")
     index_out = os.path.join(os.path.dirname(OUT), "index.html")
     # The tracker build is the one that reads the last workflow runs for the Control
     # Center's attention list; a fixture build passes its own inputs and reads nothing.
+    try:                                               # the Soccer page first of all (2026-12-01): Home's Soccer card reads its rule count, and the index lists exactly its lanes
+        import soccer_build
+        PAGE_HTML["soccer"] = soccer_build.build(now=now)
+    except Exception as exc:                                    # noqa: BLE001
+        print(f"::warning::soccer page not rebuilt ({type(exc).__name__}: {exc})")
+    # Production is built first (2026-11-29): its count (production.LAST_COUNT) is the one the Sandbox tile shows.
     import control_center
     prod_html, index_html = production_and_index(
         now, T.load(), T.load_stages(), production.load_feed(),
         extra=control_center.inputs(runs=os.environ.get("EDGE_SKIP_RUNS") != "1"))
+    PROD_COUNT.update(production.LAST_COUNT)          # the Sandbox tile shows the Production page's own count, for this render only
+    PROD_LANES.update(production.LAST_LANES)          # and its index reads the Production lanes' live records
+    try:
+        import daily_markets_build
+        PAGE_HTML["daily_markets"] = daily_markets_build.build(now)
+    except Exception as exc:                                    # noqa: BLE001
+        print(f"::warning::daily markets page not built ({type(exc).__name__}: {exc})")
+    try:
+        sandbox, index, weeks = render_pages(now)
+    finally:
+        PROD_COUNT.clear()
+        PROD_LANES.clear()
+    _write(OUT, label_cells(sandbox))
+    print(f"wrote {OUT}")
     _write(prod_out, prod_html)
     print(f"wrote {prod_out}")
     _write(index_out, index_html)
@@ -2636,9 +2890,10 @@ def main():
     # pre-flight must not read as a dead tracker. The Soccer page therefore renders the
     # pre-flight file only when one exists, and says how old it is.
     try:
-        import soccer_build
         soccer_out = os.path.join(os.path.dirname(OUT), "soccer.html")
-        _write(soccer_out, label_cells(soccer_build.build(now=now)))
+        if not PAGE_HTML.get("soccer"):
+            raise RuntimeError("not built")
+        _write(soccer_out, label_cells(PAGE_HTML["soccer"]))
         print(f"wrote {soccer_out}")
     except Exception as exc:                                    # noqa: BLE001
         print(f"::warning::soccer page not rebuilt ({type(exc).__name__}: {exc})")
@@ -2678,10 +2933,11 @@ def main():
     # own builder as before; crypto.html, commodities.html, econ_daily.html and finance_daily.html become redirects.
     try:
         import daily_markets_build
-        for path in daily_markets_build.write(now=now, out_dir=os.path.dirname(OUT)):
+        for path in daily_markets_build.write(now=now, out_dir=os.path.dirname(OUT), page=PAGE_HTML.get("daily_markets")):
             print(f"wrote {path}")
     except Exception as exc:                                    # noqa: BLE001
         print(f"::warning::daily markets page not rebuilt ({type(exc).__name__}: {exc})")
+    PAGE_HTML.clear()                                  # read by this build's index only
     # The Culture tab (2026-10-16): four observation lanes, own ledger (culture_track.py).
     try:
         import culture_build
@@ -2740,6 +2996,10 @@ def main():
         if name.endswith(".html") and name not in keep:
             os.remove(os.path.join(archive_dir, name))
     print(f"wrote {len(keep)} archive pages in {archive_dir}")
+    import owner_scrub
+    fixed = owner_scrub.scrub_site(os.path.dirname(OUT))            # any page a builder wrote by its own path
+    if fixed:
+        print(f"owner name removed from {fixed} page(s) written outside _write")
     return 0
 
 

@@ -3,6 +3,7 @@
 heavy-mismatch lanes (over 2.5 and BTTS, siblings on the same fixtures). None is in Production. The AAA gas cheap-NO
 lanes stay, and are live again: they were copies of the mentions WIDE config, so they had inherited its 2026-10-31
 retirement and logged nothing from that day."""
+import sport_page as _SPC
 import datetime as dt
 import html
 import inspect
@@ -46,7 +47,7 @@ i = sh.find('<section id="retired"')
 fold = sh[i:sh.find("</section>", i)]
 for name, why in (("turkey_o25_dog", S.TURKEY_O25_DOG_RETIRED_WHY), ("turkey_btts_dog", S.TURKEY_BTTS_DOG_RETIRED_WHY)):
     m = re.search(rf'sp-retired-why" data-source="{name}"[^>]*>(.*?)</p>', fold, re.S)
-    check(f"{name}: its line in the fold", html.unescape(re.sub(r"<[^>]+>", "", m.group(1))) if m else None, why)
+    check(f"{name}: its line in the fold", html.unescape(re.sub(r"<[^>]+>", "", m.group(1))) if m else None, _SPC.public_copy(why))
     check(f"{name}: not above the fold", f'data-source="{name}"' in sh[:i], False)
 
 print("\nthe stamp-of-approval table tags both RETIRED")

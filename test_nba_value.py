@@ -172,18 +172,23 @@ for lead_h, want in ((17.9, False), (18, True), (24, True), (26, True), (26.1, F
 check("lane_windows copies the 1h window", W.NBA_VALUE_1H, tuple(reversed(V.WINDOW_MIN[V.TT_1H])))
 check("lane_windows copies the 24h window", W.NBA_VALUE_24H, tuple(reversed(V.WINDOW_MIN[V.TT_24H])))
 ws = W.nba_value_windows(TIP, [TIP])
-check("two windows per tip", len(ws), 2)
+# 2026-12-12: the value lanes are retired, so only the 1h window is asked; its stamp is what starts the NBA Spotter's pre-game read
+# (nba-spotter.yml listens to data/nba_value_window/**), fed from the NBA pace file's tips. The value workflow itself stays manual only.
+check("one window per tip while the value lanes are retired (the Spotter's read)", (len(ws), ws[0]["label"].startswith("NBA Spotter read")), (1, True))
 reads = [k for m in range(0, 40, 5) for w, k in W.due(TIP - dt.timedelta(minutes=90) + dt.timedelta(minutes=m), nba_value=[TIP])
          if w["lane"] == "nba_value" and not w.get("early")]
 check("the 1h window is asked twice (K-90, K-75)", sorted(set(reads)), [1, 2])
-early = sorted({k for m in range(0, 8 * 60 + 1, 15) for w, k in W.due(TIP - dt.timedelta(hours=26) + dt.timedelta(minutes=m), nba_value=[TIP])
-                if w.get("early")})
-check("the 24h window is asked hourly, up to 8 reads", early, list(range(1, 9)))
-lines = W.stamp_lines(TIP - dt.timedelta(hours=25, minutes=59), nba_value=[TIP])
+check("no 24h read is asked", sorted({k for m in range(0, 8 * 60 + 1, 15) for w, k in W.due(TIP - dt.timedelta(hours=26) + dt.timedelta(minutes=m),
+      nba_value=[TIP]) if w.get("early")}), [])
+lines = W.stamp_lines(TIP - dt.timedelta(minutes=89), nba_value=[TIP])
 check("the stamp path", "data/nba_value_window/request.txt" in lines, True)
-check("the 24h stamp says so", lines["data/nba_value_window/request.txt"].startswith("nba_value 24h "), True)
 check("the stamp path is allowed on the VPS", "data/nba_value_window/request.txt" in open("scripts/vps_window_requests.sh").read(), True)
-check("the workflow triggers on the stamp", "data/nba_value_window/**" in open(".github/workflows/nba-value.yml").read(), True)
+_wf = open(".github/workflows/nba-value.yml").read()
+_sw = open(".github/workflows/nba-spotter.yml").read()
+_pace = [dict(id="p1", start="2026-10-28T23:30:00Z")]
+check("retired 2026-12-04: the value workflow is manual only (no cron, no stamp trigger); the Spotter listens to the stamp",
+      ("schedule:" in _wf, "data/nba_value_window/**" in _wf, "workflow_dispatch:" in _wf, "data/nba_value_window/**" in _sw), (False, False, True, True))
+check("2026-12-12: while retired, the tips come from the NBA pace file", W.nba_tips(TIP - dt.timedelta(hours=2), _pace), [TIP])
 games = {"9001": GAME, "9002": dict(GAME, id="9002", start="2026-10-30T00:00Z")}
 check("schedule: unplayed tips in the next 3 days", V.schedule(games, TIP - dt.timedelta(hours=30)),
       ["2026-10-28T23:30:00+00:00", "2026-10-30T00:00:00+00:00"])
@@ -521,34 +526,30 @@ empty_html = VB.section(V.empty(), T.empty())
 check("an empty ledger renders", "No tracked game yet" in empty_html and "No entries yet" in empty_html, True)
 import nba_pace_build
 page = nba_pace_build.build(json.load(open(nba_pace_build.SRC)), now=TIP)
-check("the NBA page keeps the ladder tracker, folded in Research, and its nav", all(x in page for x in ('id="ladder"', 'href="#research"')), True)
+check("the NBA page no longer shows the ladder tracker (retired 2026-12-04); the Retired block names it", ('id="ladder"' in page, "Ladder tracker" in page, 'href="#observation"' in page), (False, True, False))
 import re
-ret_i = page.index('<section id="retired">')
-ret_part = page[ret_i:page.index("</section>", ret_i)]
-above = page[:ret_i]
-check("the Retired fold is collapsed, near the bottom: after Results and Teams, before the method fold",
-      ('<details class="section-disclosure nba-retired">' in ret_part, "<details open" in ret_part,
-       page.index('id="graded"') < page.index('id="teams"') < ret_i < page.index('<section id="method"')), (True, False, True))
+# 2026-12-04 (Olu: "I don't want anything hidden"): Retired is open, directly under the Rules, before the Club 90 summary and Observation.
+ret_i = page.index('<section id="retired"')
+ret_part = page[ret_i:page.index('<section id="qlines-teams"')]
+above = page[:page.index('<section id="rules"')] + page[page.index('<section id="rules"'):ret_i]
+check("the Retired block is open, right under the Rules, before the method",
+      ('<details class="section-disclosure nba-retired" open>' in ret_part,
+       ret_i < page.index('<section id="qlines-teams"')), (True, True))
 check("one line each for every retired lane: R1-R7, six value lanes and controls, four baselines, the cheap-side lanes "
       "(the moneyline underdog retired 2026-11-01)",
-      sorted(re.findall(r'<li data-lane="([^"]+)"', ret_part)),
-      sorted(["R1", "R2", "R3", "R4", "R5", "R6", "R7", *V.LANES, *V.CONTROLS, *V.BASE.values(), "nba_tt_cheap_tp30", "nba_ml_dog_tp50", "nba_winmargin_split"]))
+      sorted(re.findall(r'<tr data-lane="([^"]+)"', ret_part)),
+      sorted(["R1", "R2", "R3", "R4", "R5", "R6", "R7", *V.LANES, *V.CONTROLS, *V.BASE.values(), "nba_tt_cheap_tp30", "nba_ml_dog_tp50", "nba_winmargin_split", "nba_safe_card"]))
 check("each line carries its date and reason (R2 keeps its Oct 24 note)",
       (ret_part.count("Retired 2026-10-28") >= 16, "Retired 2026-10-24: 3/10" in ret_part, "Retired 2026-10-27 at 145 settled" in ret_part,
        ret_part.count("no edge against Kalshi") >= 10), (True, True, True, True))
 check("above the fold only the active lanes: no retired lane id, label table or entry list",
       [x for x in ("R1:", "nba_tt_value", "nba_1q_value", "fade_overs", "base_nba", "nba_tt_cheap_tp30", "Value lanes",
                    "Level guard", "Model level v Kalshi level", "Calibration · team totals", "Retired 2026") if x in above], [])
-check("above the fold the page shows the lanes' Rules, then the folded Research (ladder) and the games; the Safe Card sits in the Retired fold",
-      [i for i in ("rules", "safe-card", "ladder", "matchups", "graded", "teams") if f'id="{i}"' in above] ==
-      ["rules", "ladder", "matchups", "graded", "teams"] and
-      [page.index(f'id="{i}"') for i in ("rules", "ladder", "matchups")] ==
-      sorted(page.index(f'id="{i}"') for i in ("rules", "ladder", "matchups")) and
-      'id="safe-card"' in ret_part and "Retired 2026-10-30" in ret_part, True)
+below = page[page.index('<section id="qlines-teams"'):]
+check("the page shows the lanes' Rules, then Retired (with the Safe Card), then Observation; no ladder or games section (retired 2026-12-04)",
+      ([i for i in ("rules", "ladder", "matchups", "graded", "teams") if f'id="{i}"' in page], '<tr data-lane="nba_safe_card"' in ret_part, "Retired 2026-10-30" in ret_part),
+      (["rules"], True, True))
 check("the retired cheap-side lane is not listed in the cheap-side section", "cheap-side-retired" not in page, True)
-check("the ladder reference keeps the team table and drops the value lanes' checks",
-      ("Team climb" not in page and "Ask drift" in page and "Line move" in page, "Calibration" in page.split('id="ladder"')[1].split('id="graded"')[0]),
-      (True, False))
 check("no dangling link: every in-page anchor on the page resolves",
       [a for a in re.findall(r'href="#([a-z0-9-]+)"', page) if f'id="{a}"' not in page], [])
 check("the page no longer says the value lanes are in Production", "in Production since" not in page, True)

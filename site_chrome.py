@@ -14,7 +14,9 @@ SITE_NAME = "Edge Machine"
 SITE_URL = "https://aliu2298.github.io/edge-machine/"
 
 PAGES = (
-    ("sandbox", "Archives", "./sandbox.html"),
+    # 2026-11-29: the pill says where it goes: sandbox.html is the Sandbox (its title and heading). Its archive of retired tabs and
+    # lanes is a section on it (#archived-tabs); Method is its method section. Only the page itself is ever current.
+    ("sandbox", "Sandbox", "./sandbox.html"),
     ("production", "Production", "./production.html"),
     ("trading", "Trading", "./trading.html"),
     ("nba", "NBA", "./nba.html"),
@@ -31,6 +33,8 @@ PAGES = (
     ("combo", "Combo", "./combo.html"),
     ("method", "Method", "./sandbox.html#method"),
 )
+# A nav label -> its page key ("Daily Markets" -> "daily_markets"), for pages that index by label.
+PAGES_LABEL_KEY = {label: key for key, label, _href in PAGES}
 SPORT_KEYS = ("nba", "nfl", "nhl", "soccer", "tennis", "cricket", "crypto", "commodities")
 # The file each page key is published as, for the canonical and og:url tags.
 PAGE_FILES = {

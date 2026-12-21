@@ -204,14 +204,23 @@ RETIRED = {
     "T2": dict(on="2026-11-01", reason="4 won of 10, −21.8% after fees at the 10-bet review; research was +29%"),
     # 2026-11-16 (Olu). T5 was read at 22 settled; its 23rd, a Nov 8 match left unsettled by the idle break, settled afterwards (a win), so the ledger now says 13-10, -0.3%.
     "T3": dict(on="2026-11-16", reason="6 won, 19 lost on 25, −24.7% after fees", line="Retired Nov 16 by Olu: 6 won, 19 lost on 25, −24.7% after fees."),
+    # 2026-12-04 (Olu, the Soccer review): T1 itself, read done and flat. Its siblings and its shadows end with it.
+    "T1": dict(on="2026-12-04", reason="41 won, 35 lost on 76, +2.6% after fees; the read is done and the record is flat"),
+    "T4": dict(on="2026-12-04", reason="14 won, 9 lost on 23, +1.5% after fees (won 14 v 13.7 priced); flat at its read"),
     "T5": dict(on="2026-11-16", reason="13 won, 10 lost on 23, −0.3% after fees (−5.7% on the first 22)",
                line="Retired Nov 16 by Olu at 22 settled, −5.7% after fees; its 23rd then settled a win: 13 won, 10 lost, −0.3%."),
+}
+RETIRED["T7"] = dict(on="2026-12-18", reason="decided at 27 settled, negative after fees: 21 won, 6 lost, \u22122.6% after fees on 27")      # Olu, 2026-12-18; its every-team control stops with it
+# 2026-12-04 (Olu, the Soccer review): the two T1 siblings, no new entry from the dated day on (their rows stay and settle).
+SIBLING_RETIRED = {
+    "T1H": dict(on="2026-12-04", reason="8 won, 6 lost on 14, −4.2% after fees"),
+    "T1M": dict(on="2026-12-04", reason="5 won, 9 lost on 14, −36.1% after fees"),
 }
 
 
 def retired(rule, now):
     """True once `rule` is retired as of `now` (its dated day, Eastern, or later)."""
-    r = RETIRED.get(rule)
+    r = RETIRED.get(rule) or SIBLING_RETIRED.get(rule)
     return bool(r) and now.astimezone(SR.ET).date().isoformat() >= r["on"]
 
 
@@ -310,9 +319,37 @@ def settle(state, now, fetch):
     return SR.settle(state, now, fetch)
 
 
+# 2026-12-10 (Olu, a control on every dash): the every-team control of T7, the same rung and side (the NO on the team's over 2.5) on EVERY team of T7's leagues, the same
+# entry window and the same read, no label test. It lives in the ledger beside the rules (state["rules"][key]) but is not a rule: never a row of its own, never counted. No stored
+# quote exists for the teams a rule did not fire on, so it starts on XCTRL_FROM and the page says "from Dec 11". Same Kalshi events T7 reads: no new data pull.
+XCTRL_FROM = "2026-12-11"
+XCTRL = {"X-T7": dict(rule="T7", since=XCTRL_FROM, parents=["T7"], name="NO on a team's over 2.5, every team in MLS, La Liga, Bundesliga and the Premier League")}
+
+
+def control_picks(f, ev, now):
+    """The every-team control entries for one fixture: both teams of a match in a control's leagues, at the rule's rung and side, from the control's start date."""
+    out = []
+    for ck, cx in XCTRL.items():
+        r = RULES[cx["rule"]]
+        if f["league"] not in r["leagues"] or now.date().isoformat() < cx["since"] or retired(cx["rule"], now):
+            continue
+        for team in ("home", "away"):
+            m = market_for(ev, team, r["line"])
+            q = SR.quote(m) if m else None
+            if not q:
+                continue
+            b, a = q
+            px = a if r["side"] == "yes" else round(1 - b, 4)
+            if PRICE_LO - 1e-9 <= px <= PRICE_HI + 1e-9:
+                p = entry(cx["rule"], f, ev, m, team, px, b, a, ("", ""), now)
+                p.update(id=f"{ck}:{ev['event_ticker']}:{team}", rule=ck, group="X", labels=dict(own="", opp=""))
+                out.append(p)
+    return out
+
+
 def run(state, fixtures, now=None, fetch=D.get):
     now = now or dt.datetime.now(dt.timezone.utc)
-    for k in LANES:
+    for k in list(LANES) + list(XCTRL):
         state["rules"].setdefault(k, {"picks": []})
     seen = {p["id"] for lane in state["rules"].values() for p in lane["picks"]}
     log, errs, cache = [], [], {}
@@ -335,8 +372,8 @@ def run(state, fixtures, now=None, fetch=D.get):
             if ev:
                 stats["matched"] += 1
                 picks = picks_for(f, labs, ev, now)
-            sib = [("T1H", lambda: t1h_pick(f, labs, ev, now))]
-            if t1_sides(f["league"], labs):
+            sib = [] if retired("T1H", now) else [("T1H", lambda: t1h_pick(f, labs, ev, now))]
+            if t1_sides(f["league"], labs) and not retired("T1M", now):
                 total = SR.SERIES.get(f["league"])
                 if total and total not in cache:
                     cache[total] = SR.series_events(total, fetch)
@@ -358,6 +395,21 @@ def run(state, fixtures, now=None, fetch=D.get):
                 (state["rules"][p["rule"]].get("skips") or {}).pop(f"{f['home']} v {f['away']} · {f['kickoff']}", None)
         except Exception as e:                                  # noqa: BLE001
             errs.append(f"{f['home']} v {f['away']}: {str(e)[:80]}")
+    for f in due(fixtures, now):                                  # the every-team controls: no label test, so a match the labels skipped is read too
+        try:
+            if not any(f["league"] in RULES[cx["rule"]]["leagues"] and now.date().isoformat() >= cx["since"] for cx in XCTRL.values()):
+                continue
+            series = SERIES[f["league"]]
+            if series not in cache:
+                cache[series] = SR.series_events(series, fetch)
+            ev = SR.find_event(f, cache[series])
+            for p in (control_picks(f, ev, now) if ev else []):
+                if p["id"] not in seen:
+                    state["rules"][p["rule"]]["picks"].append(p)
+                    seen.add(p["id"])
+                    log.append(p["id"])
+        except Exception as e:                                  # noqa: BLE001
+            errs.append(f"control {f['home']} v {f['away']}: {str(e)[:80]}")
     errs += settle(state, now, fetch)
     state["last_run"] = now.isoformat()
     state["error"] = "; ".join(errs)[:1000] or None

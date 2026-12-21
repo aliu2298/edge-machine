@@ -318,7 +318,7 @@ def test_flagged_void_one_bucket():
     rows, n = SB.settled_rows({"quotes": quotes})
     eq(n, 1, "the flagged void is the one settled row")
     eq(rows.count('data-id="v1"'), 1, "the flagged void appears once")
-    ok("VOID" in rows and fmt.money(0) in rows, "the flagged void keeps its result and P&L")
+    ok("VOID" in rows and "+0.0%" in rows, "the flagged void keeps its result and P&L")
 
 
 if __name__ == "__main__":

@@ -38,7 +38,7 @@ CANCEL_S, SELL_UNTIL_S = 300, 840          # bids cancelled 5 minutes after the 
 EARLY_DAYS = 10
 KEEP_SCORE = 1.5
 MAX_PER_RUN = 60
-LABELS = {"10": "C v2 · S&P 500 opening sweep, 10c sell 3x", "15": "C v2 · S&P 500 opening sweep, 15c sell 2x", "25": "C v2 · S&P 500 opening sweep, 25c sell 2x"}
+LABELS = {"10": "S&P 500 opening sweep, 10c sell 3x · from Nov 14", "15": "C v2 · S&P 500 opening sweep, 15c sell 2x", "25": "C v2 · S&P 500 opening sweep, 25c sell 2x"}
 
 
 def live_levels():

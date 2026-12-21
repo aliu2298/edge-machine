@@ -16,8 +16,11 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 PATH = os.path.join(ROOT, "data", "live_record.json")
 GAP_BETS = 1.0              # a gap beyond about one bet is explained
 SETTLED = ("won", "lost")
-LANE_NAMES = {"o35_cheap_no": "Over 3.5 cheap NO", "nba_wm_yes": "NBA win margin YES split", "nba_wm_nofade": "NBA win margin NO fade",
-              "top5_dip": "Top-5 goalless dip", "arg_dip": "Argentina goalless dip"}
+LANE_NAMES = {"o35_cheap_no": "Over 3.5 cheap NO", "nba_wm_yes": "NBA margin YES · all live since Nov 3 (pooled rules)", "nba_wm_nofade": "NBA margin NO · all live since Nov 3 (pooled rules)",
+              "top5_dip": "Top-5 goalless dip", "arg_dip": "Argentina goalless dip",
+              "sp_sweep": "S&P 500 opening sweep, 10c sell 3x · from Nov 18",
+              "momentum_k5": "Momentum 30-day · Kalshi 5 · Nov 30 rules"}
+MOMENTUM = "momentum_k5"            # a book of holdings, not single bets: it has its own row with its paper twin and SPY beside it (momentum_table)
 CLUSTERED = ("commodities_fav", "crypto_fav")    # the paper record counts one result per market-day (a day's rungs grade together)
 EXITS = {"o35_cheap_no", "nba_wm_yes"}      # lanes that sell early: an export from before the trades schema counted only their held-to-settle bets
 # The Production pairs the follower runs from its own state files (no orders_placed rows), and the live rows each reads: pair key -> (lane in
@@ -116,6 +119,63 @@ def own_rows(live_blob, key, v3_since=None, v4_since=None):
     if lane in OWN_FROM:                 # relaunched on a fresh record: the earlier run is history (production_overview.build)
         return [r for r in rows if str(r.get("ko") or "")[:10] >= OWN_FROM[lane]]
     return list(rows)
+
+
+# 2026-11-29: every LIVE feed the site publishes (an executor's decisions or a live ledger snapshot in data/) and the own-state lane(s) it
+# belongs to. test_live_lanes_listed.py fails if a data/*_decisions.json or data/*_live.json file is not here, or if a lane here is missing
+# from production.html (running, waiting or retired), so a live lane cannot go unlisted again.
+LIVE_FEEDS = {
+    "arg_dip_decisions.json": ("arg_dip",), "arg_dip_live.json": ("arg_dip",),
+    "top5_dip_decisions.json": ("top5_dip",), "top5_dip_live.json": ("top5_dip",),
+    "nba_wm_decisions.json": ("nba_wm_yes", "nba_wm_nofade"),
+    "sp_sweep_decisions.json": ("sp_sweep",),
+    "live_record.json": ("momentum_k5",),      # 2026-12-04: switched on; its trades come from the follower's own-state export (live_record_publish.py)
+}
+# The S&P 500 opening sweep (lane sp_sweep_10c), LIVE on Kalshi since 2026-11-18 from its own executor: its whitelisted public decision
+# rows (sp_sweep_publish.py -> data/sp_sweep_decisions.json) are its live record. One entered window = one trade.
+SP_SWEEP_PATH = os.path.join(ROOT, "data", "sp_sweep_decisions.json")
+SP_SWEEP_ARCHIVE = os.path.join(ROOT, "data", "sp_sweep_archive.json")      # append-only (sp_sweep_archive.py): the executor's file is a rolling window
+
+
+def sp_sweep_decisions(path=None, archive=None):
+    """Every sweep decision ever shown: the append-only archive plus the executor's rolling file (its copy of a window wins). A settled live bet
+    never leaves the count when the rolling file drops its oldest rows (2026-12-03: a Nov 18 loss fell off and 13-20 read 13-19)."""
+    def load(p):
+        try:
+            with open(p) as f:
+                return (json.load(f) or {}).get("decisions") or {}
+        except (OSError, ValueError):
+            return {}
+    out = load(archive) if archive else ({} if path else load(SP_SWEEP_ARCHIVE))      # a test's own file stands alone
+    out.update(load(path or SP_SWEEP_PATH))
+    return out
+SP_SWEEP_FROM = "2026-11-18"
+SP_SWEEP_LANE = "sp_sweep"
+
+
+def sp_sweep_rows(path=None, archive=None):
+    """The sweep's entered windows as own-state trade rows (id, ko, side, st, r, g, w): r = (sold x sold price + the rest paid at settlement)
+    / cost - 1, the executor's own figures. The entry is a resting bid (no fee); the exit fee is not in its rows, so r is before it.
+    A window not yet settled and not fully sold is open."""
+    dec = sp_sweep_decisions(path, archive)
+    out = []
+    for key, d in sorted(dec.items(), key=lambda kv: str(kv[1].get("open") or "")):
+        if d.get("outcome") != "entered" or not d.get("fill_side"):
+            continue
+        q, px = float(d.get("qty") or 0), float(d.get("fill_price") or 0)
+        if q <= 0 or px <= 0:
+            continue
+        sold = float(d.get("sold") or 0)
+        done = sold >= q - 1e-9 or d.get("result") in ("yes", "no")
+        row = dict(id=str(d.get("ticker") or key), ko=str(d.get("open") or "")[:16], side=d["fill_side"], w=round(q * px, 4), src="decisions")
+        if not done:
+            out.append(dict(row, st="open", r=None, g=None))
+            continue
+        held = max(0.0, q - sold)
+        pay = sold * float(d.get("sold_price") or 0) + held * (1.0 if d.get("result") == d["fill_side"] else 0.0)
+        r = pay / (q * px) - 1.0
+        out.append(dict(row, st="flat" if abs(r) <= 0.02 else "won" if r > 0 else "lost", r=round(r, 4), g=round(r, 4)))
+    return out
 
 
 FLAT = 0.02                 # flat (F): within +-2% of cost before OR after fees; W: above +2% after fees and not flat; L: the rest
@@ -370,16 +430,35 @@ def gap_section(rows, paper_by_pair, in_feed=None, feed_from=None, horizon=None)
 
 # Non-soccer pairs whose live fills stay listed after the pair went back to the Sandbox (2026-11-08: the commodities favourite band).
 HISTORY_SPORTS = ("commodities_fav",)
-ENDED_LANES = {"o35_cheap_no": "Nov 6", "top5_dip": "Nov 16"}      # own-state lanes back in the Sandbox: their live fills stay as history
+HISTORY_PAIRS = ("challenger_won_here|tennis", "afq_dog_score|soccer_team1_intl", "crypto_fav_band_below|crypto_fav", "qlines_2H_over_blind|nba_2h")       # the tennis Challenger underdog, back in the Sandbox 2026-11-28: its live fills stay as history
+# The one name a history pair's earlier run carries on the Retired lines, when the scoped rule name would clash with its next run's (2026-12-03: the African
+# underdog's Nov 16 - Nov 17 live run is "Nov 16 rules"; the run Olu approved on Dec 3 is "Dec 3 rules" and starts a fresh record).
+HISTORY_NAMES = {"afq_dog_score|soccer_team1_intl": "African qualifiers · underdog to score · Nov 16 rules"}
+# The reason a history pair's Retired line carries, dated (2026-12-06). Crypto favourite band, No 70–80: pulled from Production on Dec 3 (back to the Sandbox).
+HISTORY_NOTES = {"crypto_fav_band_below|crypto_fav": "Pulled from Production on Dec 3 and back in the Sandbox, where it runs on paper and is read at 50 settled bets. "
+                 "This is its final live record.",
+                 "qlines_2H_over_blind|nba_2h": "Pulled from Production on Dec 6 and back in the Sandbox, where the every-game control keeps running on paper. "
+                 "This is its final live record."}
+# Lanes pulled from Production before their first live bet: no live record to keep, so no Retired line; the Production page lists them here with the dated reason.
+# (name, day pulled, plain reason). Percentages only.
+PULLED_UNPLACED = (("NBA Spotter · fade · rebounds · from Dec 13", "2026-12-18",
+                    "Pulled from Production on Dec 18 and back in the Sandbox, before it placed a live bet. Its paper record turned negative: 14–12, −7.3% after fees at 26 settled, "
+                    "down from +36.0% when it was approved at 5. It has no live record. The paper lane keeps running on the NBA page."),)
+ENDED_LANES = {"o35_cheap_no": "Nov 6", "top5_dip": "Nov 16", "nba_wm_yes": "Nov 28", "nba_wm_nofade": "Nov 28"}      # own-state lanes back in the Sandbox: their live fills stay as history
 
 
 def pulled_table(live_blob, name):
     """Live fills on pairs that are no longer in Production (their own pair, never another scope's), one fold under the lanes table.
     `name(pair)` words the pair as the page does. Settled fills only: won, lost; the rest is counted open or unfilled."""
     import sandbox_sources as S
-    pulled = (live_blob or {}).get("pulled") or {}
+    pulled = dict((live_blob or {}).get("pulled") or {})
+    # A pair back in the Sandbox whose own feed still names it (to grade what is held) keeps its fills under `pairs`: read from there (2026-11-28).
+    for p in HISTORY_PAIRS:
+        orders = (((live_blob or {}).get("pairs") or {}).get(p) or {}).get("orders")
+        if orders and p not in pulled:
+            pulled[p] = orders
     # Soccer pairs that left Production, never a removed lane (removed lanes render nowhere).
-    pulled = {p: o for p, o in pulled.items() if (p.split("|")[-1].startswith("soccer") or p.split("|")[-1] in HISTORY_SPORTS)
+    pulled = {p: o for p, o in pulled.items() if (p.split("|")[-1].startswith("soccer") or p.split("|")[-1] in HISTORY_SPORTS or p in HISTORY_PAIRS)
               and not S.lane_removed(*p.split("|", 1))}
     rows = [(p, record(o)) for p, o in pulled.items() if o]
     rows = [(p, r) for p, r in rows if r["won"] or r["lost"] or r["open"]]
@@ -415,6 +494,35 @@ def raised_fold(rows):
             '<p class="sm mut">Entry to the raise. The Since Production columns above count from the raise.</p></details>')
 
 
+def momentum_table(live_blob, twin=None):
+    """The Kalshi 5 momentum lane, live, with its controls inside the same row: the paper twin (the same rule with ideal fills), SPY held
+    and the random shadow, all from the twin's ledger (momentum_k5.py). "" until the lane has a live trade. Percentages only."""
+    rows = ((live_blob or {}).get("lanes") or {}).get(MOMENTUM) or []
+    if not rows or not current_schema(rows):
+        return ""
+    try:
+        import momentum_k5 as K
+        res = (K.load() if twin is None else twin).get("result") or {}
+    except Exception:                                            # noqa: BLE001  the live record never depends on the twin being readable
+        res = {}
+    st = res.get("stats") or {}
+    pct = lambda v: "—" if v is None else f"{v * 100:+.1f}%"     # noqa: E731
+    rec = own_summary(rows)
+    since = min(str(r.get("ko") or "")[:10] for r in rows)
+    gone = sum(1 for r in rows if r["st"] == "unconfirmed")
+    cells = "".join(f'<td class="num">{pct((st.get(k) or {}).get("ret"))}</td>' for k in ("lane", "spy", "random"))
+    note = (f'Live is the lane\'s own fills on Kalshi stock perps, after fees and funding, as a return on each closed trade (stake-weighted). '
+            f'{rec["open"]} holding{"" if rec["open"] == 1 else "s"} open. The paper twin is the same rule with ideal fills at the stock\'s next open; '
+            f'it never skips a name. The twin, SPY and the random shadow are whole-book returns since the first check, so the gap between Live '
+            f'and the twin is only a rough read of the cost of trading it until more trades have closed.'
+            + (f' {gone} trade{"" if gone == 1 else "s"} closed outside the lane and counted in no bucket.' if gone else ""))
+    return ('<div class="tbl"><table><thead><tr><th>Lane</th><th class="num">Live W–F–L</th><th class="num">Live return</th>'
+            '<th class="num">Paper twin</th><th class="num">SPY held</th><th class="num">Random shadow</th></tr></thead><tbody>'
+            f'<tr><td><b>{esc(LANE_NAMES[MOMENTUM])}</b><br><span class="sm mut">Live since {esc(since)}</span></td>'
+            f'<td class="num"><b>{wfl(rec)}</b></td><td class="num">{pct(rec["roi"])}</td>{cells}</tr></tbody></table></div>'
+            f'<p class="sm mut">{esc(FLAT_NOTE)}. {note}</p>')
+
+
 def lanes_table(live_blob):
     """The own-state lanes (o35, nba_wm, the top-5 dip), live only: their paper record sits on their own lane pages.
 
@@ -425,7 +533,7 @@ def lanes_table(live_blob):
         return ""
     body, notes = "", []
     for lane, rows in live_blob["lanes"].items():
-        if not rows or not current_schema(rows):
+        if not rows or not current_schema(rows) or lane == MOMENTUM:      # the momentum lane has its own row (momentum_table)
             continue
         parts = [(LANE_NAMES.get(lane, lane) + (f" · back in the Sandbox {ENDED_LANES[lane]}" if lane in ENDED_LANES else ""), rows)]
         if lane in OWN_FROM:               # a fresh record from OWN_FROM: the earlier run is its own line

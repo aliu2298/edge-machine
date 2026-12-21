@@ -30,7 +30,7 @@ check("the final paper record is on the line", all(x in why for x in ("9 won v 6
 check("the earlier live run is on the line, as history", all(x in why for x in ("Earlier live run", "history", "4 won, 13 lost", "17 settled", "−4.3%")), True)
 check("no new entries, rows stay, open bets settle", "No new entries from 2026-11-12" in why and "still settle" in why, True)
 check("its stored rows are not removed rows", S.removed_row(dict(source="ere_draw", sport="soccer")), False)
-check("version 2 keeps running, and the maker lane is untouched", (S.SOURCES["ere_draw_home"]["sports"], S.SOURCES["ere_draw_maker"]["label"] if "ere_draw_maker" in S.SOURCES else "maker"),
+check("version 2 ran until its retirement 2026-12-19 (scope kept in retired_sports), and the maker lane is untouched", (list(S.SOURCES["ere_draw_home"]["retired_sports"]), S.SOURCES["ere_draw_maker"]["label"] if "ere_draw_maker" in S.SOURCES else "maker"),
       (["soccer"], "maker"))
 check("the stamp-of-approval table tags it retired", B.source_retired("ere_draw"), True)
 
@@ -53,12 +53,12 @@ check("it was never in Production, and says so", ("Never in Production" in why, 
 check("no new entries, rows stay, open bets settle", "No new entries from 2026-11-12" in why and "still settle" in why, True)
 check("its stored rows are not removed rows", S.removed_row(dict(source="liga_u15_dog", sport="soccer_o15")), False)
 check("version 2 runs on the same market, under its own key", (S.SOURCES["liga_u15_dog_24h"]["sports"], S.CHALLENGERS["liga_u15_dog_24h"] is S.fetch_liga_u15_dog_24h),
-      (["soccer_o15"], True))
-check("the stamp-of-approval table tags v1 retired, not v2", (B.source_retired("liga_u15_dog"), B.source_retired("liga_u15_dog_24h")), (True, False))
+      ([], True))      # v2 itself retired 2026-12-10 (Olu); its own key and fetcher stay
+check("the stamp-of-approval table tags v1 retired, and v2 too since 2026-12-10", (B.source_retired("liga_u15_dog"), B.source_retired("liga_u15_dog_24h")), (True, True))
 check("v1 is not in the live rules table", 'data-source="liga_u15_dog" ' in html[r_at:e_at], False)
 check("it is in the Retired block, with its paper record and the reason", ('data-source="liga_u15_dog"' in ret, "median 4 days" in ret, "3–6" in ret), (True, True, True))
 check("version 2 is on the Soccer page", "La Liga under 1.5 in heavy mismatches v2" in html and "liga_u15_dog_24h" in html, True)
-check("the La Liga BTTS lane is untouched", (S.SOURCES["liga_btts_even"]["sports"], 'data-source="liga_btts_even" ' in html[r_at:e_at]), (["soccer_btts"], True))
+check("the La Liga BTTS lane was untouched that day; it retired later (2026-12-04, test_soccer_dec4_review.py)", (S.SOURCES["liga_btts_even"]["sports"], "soccer_btts" in S.SOURCES["liga_btts_even"]["retired_sports"]), ([], True))
 check("plain copy: no dollar amount, no guarded phrase", (re.search(r"\$\d", why), sandbox_audit.COPY_RE.findall(why)), (None, []))
 v2 = S.SOURCES["liga_u15_dog_24h"]
 check("version 2's label and note: no dollar amount, no guarded phrase",

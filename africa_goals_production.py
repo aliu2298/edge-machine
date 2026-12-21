@@ -33,11 +33,15 @@ PROMOTED = "2026-11-16T18:00:00+00:00"
 HEALTHY_HOURS = SRP.HEALTHY_HOURS
 DOG_BELOW = 0.60                        # the underdog: the to-score YES ask is under this
 U35_NO_FROM = 0.80                      # afq_u35_80 (Sandbox paper): the NO ask is this or more
-BAND = {"DOG": (0.02, DOG_BELOW), "BTTS": (AG.PRICE_MIN, AG.PRICE_MAX)}
+NO_TO = 0.98                            # afq_u35_80: the NO ask is at most this
+BAND = {"DOG": (0.02, DOG_BELOW), "BTTS": (AG.PRICE_MIN, AG.PRICE_MAX), "U35": (U35_NO_FROM, NO_TO)}
 # leg key -> (Production source id, the claim domain it publishes on, display name)
 PAIRS = {
     "DOG": ("afq_dog_score", "soccer_team1_intl", "African qualifiers · underdog to score"),
     "BTTS": ("afq_btts", "soccer_btts_intl", "African qualifiers · both teams to score"),
+    # Approved 2026-12-03: the NO on over 3.5 when the NO ask is 80c or more (paper 16-1 v the every-match control 15-10). The follower refuses it
+    # until its own switch is on and its engine side lists it; the page lists no Production pair while ENDED_ON is set.
+    "U35": ("afq_u35_80", "soccer_u35_intl", "African qualifiers · NO on over 3.5 at 80c or more · Dec 3 rules"),
 }
 LABELS = {src: name for src, _s, name in PAIRS.values()}
 
@@ -62,6 +66,11 @@ def btts_picks(state):
     return AG.leg_picks(state, "BTTS")
 
 
+def u35_picks(state):
+    """The NO on over 3.5 entries whose NO ask is 80c or more."""
+    return AG.leg_picks(state, "U35_80")
+
+
 def _quote(leg, r):
     src, sport, _n = PAIRS[leg]
     start, logged, price = D.instant(r.get("start")), D.instant(r.get("logged")), D.number(r.get("price"))
@@ -76,24 +85,32 @@ def _quote(leg, r):
         opp = away if AG.same_team(team, home) else home
         title = TRP.kalshi_title(r)
         label = f"{home} v {away}: {team} to score"
+    elif leg == "U35":
+        if r.get("side") != "no":
+            return None
+        team = opp = None
+        title = "Over 3.5 goals scored"            # the Yes wording of the contract; the lead backs its No
+        label = f"{home} v {away}: under 3.5"
     else:
         team = opp = None
         title = "Both teams to score"
         label = f"{home} v {away}"
+    pick = "b" if leg == "U35" else "a"
+    won_side = pick if status == "won" else ("b" if pick == "a" else "a")
     return dict(
         id=f"{src}:{r['ticker']}", source=src, sport=sport, venue="kalshi_binary", market_id=r["ticker"], event=r.get("event"),
         label=label, side_a="Yes", side_b="No", kalshi_title=title, league=r.get("league"), team=team, opponent=opp,
         espn_home=home, espn_away=away, date=start.date().isoformat(), start=start.isoformat(), logged=logged.isoformat(), price=price,
-        price_a=price, price_b=None, price_draw=None, pick="a", bet=True, stake=100.0, status=status,
+        price_a=price if pick == "a" else None, price_b=price if pick == "b" else None, price_draw=None, pick=pick, bet=True, stake=100.0, status=status,
         pnl=round(float(r.get("profit") or 0), 2) if status != "open" else 0.0,
-        result=("price" if status == "settled" else ("a" if status == "won" else "b")) if status != "open" else None,
+        result=("price" if status == "settled" else won_side) if status != "open" else None,
         settle_px=r.get("payout"), settled=r.get("settled"), prob_a=None, edge=None, untraded=False, start_source="espn", url="", rule=leg)
 
 
 def quotes(state):
     """The two legs' entries as Sandbox-style quotes. Read-only. A no-fill (refuted ask) is not a bet."""
     out = []
-    for leg, picks in (("DOG", dog_picks(state)), ("BTTS", btts_picks(state))):
+    for leg, picks in (("DOG", dog_picks(state)), ("BTTS", btts_picks(state)), ("U35", u35_picks(state))):
         for r in picks:
             q = _quote(leg, r)
             if q:

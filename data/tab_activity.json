@@ -1,7 +1,13 @@
 {
- "generated": "2026-11-23T06:34Z",
+ "generated": "2026-12-20T16:42Z",
  "rule": "active = not retired, not a baseline, a bet or an open pick in its current record window",
  "tabs": {
+  "combo": {
+   "active": [],
+   "archived": true,
+   "error": null,
+   "since": "2026-12-03"
+  },
   "commodities": {
    "active": [
     "gas_week_cheap_no"
@@ -25,13 +31,10 @@
    "since": null
   },
   "culture": {
-   "active": [
-    "mentions_dip_hold",
-    "rt_model"
-   ],
-   "archived": false,
+   "active": [],
+   "archived": true,
    "error": null,
-   "since": null
+   "since": "2026-11-28"
   },
   "econ_daily": {
    "active": [
@@ -59,9 +62,11 @@
   "nba": {
    "active": [
     "nba_winmargin_live",
+    "nba_wm_no85_1h",
     "nba_wm_nofade",
     "nba_wm_nofade_75",
     "nba_wm_nofade_v5",
+    "nba_wm_yes_610",
     "nba_wm_yes_v3",
     "nba_wm_yes_v5"
    ],
@@ -83,66 +88,43 @@
   },
   "soccer": {
    "active": [
+    "X-Bundesliga-3.5-yes",
+    "X-LaLiga-3.5-no",
+    "X-MLS-3.5-no",
+    "X-SaudiProLeague-2.5-yes",
+    "X-SerieA-2.5-yes",
     "afq_btts",
     "afq_dog_score",
-    "afq_o15_v2",
     "afq_u35_80",
     "arg_goalless_dip",
     "btts_form_l10|soccer_btts_intl",
-    "btts_sa_all",
     "btts_sa_arg",
-    "btts_sa_bra",
     "btts_sa_no",
-    "corners_fav_no|soccer_corners",
-    "corners_ucl_fade|soccer_corners",
-    "ere_draw_home|soccer",
+    "corners_fav_fade_all|soccer_corners",
+    "corners_fav_fade|soccer_corners",
     "ere_draw_maker",
     "ere_o15|soccer_o15",
-    "fav_one_nil",
-    "flipped_unders",
-    "ftts_no_70_80|soccer_ftts",
-    "ko_bid_national",
-    "liga_btts_even|soccer_btts",
-    "liga_u15_dog_24h|soccer_o15",
+    "ftts_lineup_lag|soccer_ftts",
+    "futures_longshot_no",
+    "futures_longshot_no_relegation",
+    "ko_bid_club",
     "mls_fade_home|soccer_p05",
-    "mls_tie_split",
     "o15_ranked|soccer_o15_intl",
-    "p4_late_over",
-    "p4_late_under",
-    "p4_mid_no",
-    "quiet_first_half",
-    "shadow_t1_ht_sell",
-    "sr_a1",
+    "pl_o25_fade",
+    "pl_o25_fade_all",
+    "safe_stakes_multis",
     "sr_a2",
     "sr_a3",
     "sr_a4",
     "sr_a5",
     "sr_a6",
-    "sr_a7",
     "sr_b1",
-    "sr_b2",
-    "sr_b3",
-    "sr_b4",
-    "sr_b5",
-    "sr_b6",
-    "sr_c1",
-    "sr_c2",
     "sr_c3",
     "sr_c4",
     "sr_c8",
-    "st_t1",
-    "st_t1h",
-    "st_t1m",
-    "st_t4",
-    "st_t7",
-    "t1m_sell15",
-    "team1_form_l5|soccer_team1_cup",
     "team1_form_l5|soccer_team1_intl",
+    "team2_form_l10|soccer_team2_cup",
     "team2_form_l10|soccer_team2_intl",
-    "team2_ranked_fade|soccer_team2_intl",
-    "team2_ranked|soccer_team2",
-    "top5_dip_live_run",
-    "top5_goalless_dip",
     "u35_low_scoring|soccer_u35_cup",
     "u35_low_scoring|soccer_u35_intl"
    ],
@@ -151,12 +133,10 @@
    "since": null
   },
   "tennis": {
-   "active": [
-    "challenger_won_here_hold"
-   ],
-   "archived": false,
+   "active": [],
+   "archived": true,
    "error": null,
-   "since": null
+   "since": "2026-11-28"
   }
  }
 }

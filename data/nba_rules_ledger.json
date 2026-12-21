@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-11-23T05:14:28.174505+00:00",
+ "last_run": "2026-12-20T13:37:50.913743+00:00",
  "rules": {
   "R1": {
    "picks": [
@@ -2490,6 +2490,606 @@
      "ticker": "KXNBATEAMTOTAL-26NOV21PORNYK-POR100",
      "title": "Portland over 99.5 points",
      "why": "POR O-D- v NY O-D- \u00b7 cheapest NO 0.27 at 99.5"
+    },
+    {
+     "game": "401909314",
+     "id": "R4:KXNBATEAMTOTAL-26NOV24DETORL-ORL100",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D+",
+      "home": "O-D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-11-24T22:30:26.825734+00:00",
+     "match": "DET @ ORL",
+     "payout": 1.0,
+     "price": 0.3,
+     "profit": 217.76,
+     "rule": "R4",
+     "settled": "2026-11-25T02:45:27.229311+00:00",
+     "side": "no",
+     "start": "2026-11-25T00:00Z",
+     "status": "won",
+     "strike": 99.5,
+     "team": "ORL",
+     "ticker": "KXNBATEAMTOTAL-26NOV24DETORL-ORL100",
+     "title": "Orlando over 99.5 points",
+     "why": "ORL O-D- v DET O-D- \u00b7 cheapest NO 0.30 at 99.5"
+    },
+    {
+     "game": "401909314",
+     "id": "R4:KXNBATEAMTOTAL-26NOV24DETORL-DET101",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D+",
+      "home": "O-D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-11-24T22:30:26.825734+00:00",
+     "match": "DET @ ORL",
+     "payout": 0.0,
+     "price": 0.29,
+     "profit": -100.0,
+     "rule": "R4",
+     "settled": "2026-11-25T02:45:27.229311+00:00",
+     "side": "no",
+     "start": "2026-11-25T00:00Z",
+     "status": "lost",
+     "strike": 100.5,
+     "team": "DET",
+     "ticker": "KXNBATEAMTOTAL-26NOV24DETORL-DET101",
+     "title": "Detroit over 100.5 points",
+     "why": "DET O-D- v ORL O-D- \u00b7 cheapest NO 0.29 at 100.5"
+    },
+    {
+     "game": "401909325",
+     "id": "R4:KXNBATEAMTOTAL-26NOV25SASPOR-POR105",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D-",
+      "home": "O-D-",
+      "home_h1": "O-D+"
+     },
+     "logged": "2026-11-26T01:30:34.014274+00:00",
+     "match": "SA @ POR",
+     "payout": 0.0,
+     "price": 0.27,
+     "profit": -100.0,
+     "rule": "R4",
+     "settled": "2026-11-26T05:59:00.729030+00:00",
+     "side": "no",
+     "start": "2026-11-26T03:00Z",
+     "status": "lost",
+     "strike": 104.5,
+     "team": "POR",
+     "ticker": "KXNBATEAMTOTAL-26NOV25SASPOR-POR105",
+     "title": "Portland over 104.5 points",
+     "why": "POR O-D- v SA O-D- \u00b7 cheapest NO 0.27 at 104.5"
+    },
+    {
+     "game": "401909325",
+     "id": "R4:KXNBATEAMTOTAL-26NOV25SASPOR-SAS109",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D-",
+      "home": "O-D-",
+      "home_h1": "O-D+"
+     },
+     "logged": "2026-11-26T01:30:34.014274+00:00",
+     "match": "SA @ POR",
+     "payout": 0.0,
+     "price": 0.3,
+     "profit": -100.0,
+     "rule": "R4",
+     "settled": "2026-11-26T05:59:00.729030+00:00",
+     "side": "no",
+     "start": "2026-11-26T03:00Z",
+     "status": "lost",
+     "strike": 108.5,
+     "team": "SA",
+     "ticker": "KXNBATEAMTOTAL-26NOV25SASPOR-SAS109",
+     "title": "San Antonio over 108.5 points",
+     "why": "SA O-D- v POR O-D- \u00b7 cheapest NO 0.30 at 108.5"
+    },
+    {
+     "game": "401910055",
+     "id": "R4:KXNBATEAMTOTAL-26NOV29ORLDET-DET100",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D-",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-11-29T21:30:31.003246+00:00",
+     "match": "ORL @ DET",
+     "payout": 0.0,
+     "price": 0.33,
+     "profit": -100.0,
+     "rule": "R4",
+     "settled": "2026-11-30T01:45:27.745191+00:00",
+     "side": "no",
+     "start": "2026-11-29T23:00Z",
+     "status": "lost",
+     "strike": 99.5,
+     "team": "DET",
+     "ticker": "KXNBATEAMTOTAL-26NOV29ORLDET-DET100",
+     "title": "Detroit over 99.5 points",
+     "why": "DET O-D- v ORL O-D- \u00b7 cheapest NO 0.33 at 99.5"
+    },
+    {
+     "game": "401910055",
+     "id": "R4:KXNBATEAMTOTAL-26NOV29ORLDET-ORL99",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D-",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-11-29T21:30:31.003246+00:00",
+     "match": "ORL @ DET",
+     "payout": 0.0,
+     "price": 0.42,
+     "profit": -100.0,
+     "rule": "R4",
+     "settled": "2026-11-30T01:45:27.745191+00:00",
+     "side": "no",
+     "start": "2026-11-29T23:00Z",
+     "status": "lost",
+     "strike": 98.5,
+     "team": "ORL",
+     "ticker": "KXNBATEAMTOTAL-26NOV29ORLDET-ORL99",
+     "title": "Orlando over 98.5 points",
+     "why": "ORL O-D- v DET O-D- \u00b7 cheapest NO 0.42 at 98.5"
+    },
+    {
+     "game": "401910056",
+     "id": "R4:KXNBATEAMTOTAL-26NOV29ATLNYK-NYK105",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-11-29T21:30:31.003246+00:00",
+     "match": "ATL @ NY",
+     "payout": 0.0,
+     "price": 0.27,
+     "profit": -100.0,
+     "rule": "R4",
+     "settled": "2026-11-30T01:45:27.745191+00:00",
+     "side": "no",
+     "start": "2026-11-29T23:00Z",
+     "status": "lost",
+     "strike": 104.5,
+     "team": "NY",
+     "ticker": "KXNBATEAMTOTAL-26NOV29ATLNYK-NYK105",
+     "title": "New York over 104.5 points",
+     "why": "NY O-D- v ATL O-D- \u00b7 cheapest NO 0.27 at 104.5"
+    },
+    {
+     "game": "401910056",
+     "id": "R4:KXNBATEAMTOTAL-26NOV29ATLNYK-ATL101",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-11-29T21:30:31.003246+00:00",
+     "match": "ATL @ NY",
+     "payout": 0.0,
+     "price": 0.31,
+     "profit": -100.0,
+     "rule": "R4",
+     "settled": "2026-11-30T01:45:27.745191+00:00",
+     "side": "no",
+     "start": "2026-11-29T23:00Z",
+     "status": "lost",
+     "strike": 100.5,
+     "team": "ATL",
+     "ticker": "KXNBATEAMTOTAL-26NOV29ATLNYK-ATL101",
+     "title": "Atlanta over 100.5 points",
+     "why": "ATL O-D- v NY O-D- \u00b7 cheapest NO 0.31 at 100.5"
+    },
+    {
+     "game": "401910076",
+     "id": "R4:KXNBATEAMTOTAL-26DEC02MEMDET-DET102",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-02T22:30:33.577177+00:00",
+     "match": "MEM @ DET",
+     "payout": 1.0,
+     "price": 0.27,
+     "profit": 252.36,
+     "rule": "R4",
+     "settled": "2026-12-03T03:15:31.026415+00:00",
+     "side": "no",
+     "start": "2026-12-03T00:00Z",
+     "status": "won",
+     "strike": 101.5,
+     "team": "DET",
+     "ticker": "KXNBATEAMTOTAL-26DEC02MEMDET-DET102",
+     "title": "Detroit over 101.5 points",
+     "why": "DET O-D- v MEM O-D- \u00b7 cheapest NO 0.27 at 101.5"
+    },
+    {
+     "game": "401910076",
+     "id": "R4:KXNBATEAMTOTAL-26DEC02MEMDET-MEM100",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-02T22:30:33.577177+00:00",
+     "match": "MEM @ DET",
+     "payout": 1.0,
+     "price": 0.28,
+     "profit": 240.01,
+     "rule": "R4",
+     "settled": "2026-12-03T03:15:31.026415+00:00",
+     "side": "no",
+     "start": "2026-12-03T00:00Z",
+     "status": "won",
+     "strike": 99.5,
+     "team": "MEM",
+     "ticker": "KXNBATEAMTOTAL-26DEC02MEMDET-MEM100",
+     "title": "Memphis over 99.5 points",
+     "why": "MEM O-D- v DET O-D- \u00b7 cheapest NO 0.28 at 99.5"
+    },
+    {
+     "game": "401909450",
+     "id": "R4:KXNBATEAMTOTAL-26DEC04PHIATL-ATL106",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D-",
+      "home": "O-D-",
+      "home_h1": "O+D+"
+     },
+     "logged": "2026-12-04T22:30:32.961410+00:00",
+     "match": "PHI @ ATL",
+     "payout": 0.0,
+     "price": 0.26,
+     "profit": -100.0,
+     "rule": "R4",
+     "settled": "2026-12-05T03:00:44.782729+00:00",
+     "side": "no",
+     "start": "2026-12-05T00:00Z",
+     "status": "lost",
+     "strike": 105.5,
+     "team": "ATL",
+     "ticker": "KXNBATEAMTOTAL-26DEC04PHIATL-ATL106",
+     "title": "Atlanta over 105.5 points",
+     "why": "ATL O-D- v PHI O-D- \u00b7 cheapest NO 0.26 at 105.5"
+    },
+    {
+     "game": "401909450",
+     "id": "R4:KXNBATEAMTOTAL-26DEC04PHIATL-PHI107",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D-",
+      "home": "O-D-",
+      "home_h1": "O+D+"
+     },
+     "logged": "2026-12-04T22:30:32.961410+00:00",
+     "match": "PHI @ ATL",
+     "payout": 1.0,
+     "price": 0.28,
+     "profit": 240.01,
+     "rule": "R4",
+     "settled": "2026-12-05T03:00:44.782729+00:00",
+     "side": "no",
+     "start": "2026-12-05T00:00Z",
+     "status": "won",
+     "strike": 106.5,
+     "team": "PHI",
+     "ticker": "KXNBATEAMTOTAL-26DEC04PHIATL-PHI107",
+     "title": "Philadelphia over 106.5 points",
+     "why": "PHI O-D- v ATL O-D- \u00b7 cheapest NO 0.28 at 106.5"
+    },
+    {
+     "game": "401937079",
+     "id": "R4:KXNBATEAMTOTAL-26DEC08BOSATL-ATL100",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O+D+"
+     },
+     "logged": "2026-12-08T22:30:34.081916+00:00",
+     "match": "BOS @ ATL",
+     "payout": 1.0,
+     "price": 0.28,
+     "profit": 240.01,
+     "rule": "R4",
+     "settled": "2026-12-09T03:00:33.301745+00:00",
+     "side": "no",
+     "start": "2026-12-09T00:00Z",
+     "status": "won",
+     "strike": 99.5,
+     "team": "ATL",
+     "ticker": "KXNBATEAMTOTAL-26DEC08BOSATL-ATL100",
+     "title": "Atlanta over 99.5 points",
+     "why": "ATL O-D- v BOS O-D- \u00b7 cheapest NO 0.28 at 99.5"
+    },
+    {
+     "game": "401937079",
+     "id": "R4:KXNBATEAMTOTAL-26DEC08BOSATL-BOS105",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O+D+"
+     },
+     "logged": "2026-12-08T22:30:34.081916+00:00",
+     "match": "BOS @ ATL",
+     "payout": 0.0,
+     "price": 0.3,
+     "profit": -100.0,
+     "rule": "R4",
+     "settled": "2026-12-09T03:00:33.301745+00:00",
+     "side": "no",
+     "start": "2026-12-09T00:00Z",
+     "status": "lost",
+     "strike": 104.5,
+     "team": "BOS",
+     "ticker": "KXNBATEAMTOTAL-26DEC08BOSATL-BOS105",
+     "title": "Boston over 104.5 points",
+     "why": "BOS O-D- v ATL O-D- \u00b7 cheapest NO 0.30 at 104.5"
+    },
+    {
+     "game": "401938680",
+     "id": "R4:KXNBATEAMTOTAL-26DEC10DETPHI-PHI103",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-10T22:30:43.535318+00:00",
+     "match": "DET @ PHI",
+     "payout": 1.0,
+     "price": 0.28,
+     "profit": 240.01,
+     "rule": "R4",
+     "settled": "2026-12-11T02:30:33.959335+00:00",
+     "side": "no",
+     "start": "2026-12-11T00:00Z",
+     "status": "won",
+     "strike": 102.5,
+     "team": "PHI",
+     "ticker": "KXNBATEAMTOTAL-26DEC10DETPHI-PHI103",
+     "title": "Philadelphia over 102.5 points",
+     "why": "PHI O-D- v DET O-D- \u00b7 cheapest NO 0.28 at 102.5"
+    },
+    {
+     "game": "401938680",
+     "id": "R4:KXNBATEAMTOTAL-26DEC10DETPHI-DET100",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-10T22:30:43.535318+00:00",
+     "match": "DET @ PHI",
+     "payout": 0.0,
+     "price": 0.33,
+     "profit": -100.0,
+     "rule": "R4",
+     "settled": "2026-12-11T02:30:33.959335+00:00",
+     "side": "no",
+     "start": "2026-12-11T00:00Z",
+     "status": "lost",
+     "strike": 99.5,
+     "team": "DET",
+     "ticker": "KXNBATEAMTOTAL-26DEC10DETPHI-DET100",
+     "title": "Detroit over 99.5 points",
+     "why": "DET O-D- v PHI O-D- \u00b7 cheapest NO 0.33 at 99.5"
+    },
+    {
+     "game": "401910092",
+     "id": "R4:KXNBATEAMTOTAL-26DEC12ORLPHI-PHI101",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O-D+"
+     },
+     "logged": "2026-12-12T23:00:34.392563+00:00",
+     "match": "ORL @ PHI",
+     "payout": 1.0,
+     "price": 0.27,
+     "profit": 252.36,
+     "rule": "R4",
+     "settled": "2026-12-13T04:00:32.381814+00:00",
+     "side": "no",
+     "start": "2026-12-13T00:30Z",
+     "status": "won",
+     "strike": 100.5,
+     "team": "PHI",
+     "ticker": "KXNBATEAMTOTAL-26DEC12ORLPHI-PHI101",
+     "title": "Philadelphia over 100.5 points",
+     "why": "PHI O-D- v ORL O-D- \u00b7 cheapest NO 0.27 at 100.5"
+    },
+    {
+     "game": "401910092",
+     "id": "R4:KXNBATEAMTOTAL-26DEC12ORLPHI-ORL100",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O-D+"
+     },
+     "logged": "2026-12-12T23:00:34.392563+00:00",
+     "match": "ORL @ PHI",
+     "payout": 0.0,
+     "price": 0.29,
+     "profit": -100.0,
+     "rule": "R4",
+     "settled": "2026-12-13T04:00:32.381814+00:00",
+     "side": "no",
+     "start": "2026-12-13T00:30Z",
+     "status": "lost",
+     "strike": 99.5,
+     "team": "ORL",
+     "ticker": "KXNBATEAMTOTAL-26DEC12ORLPHI-ORL100",
+     "title": "Orlando over 99.5 points",
+     "why": "ORL O-D- v PHI O-D- \u00b7 cheapest NO 0.29 at 99.5"
+    },
+    {
+     "game": "401910106",
+     "id": "R4:KXNBATEAMTOTAL-26DEC14PHIORL-ORL99",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D+",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-14T22:30:41.335294+00:00",
+     "match": "PHI @ ORL",
+     "payout": 0.0,
+     "price": 0.29,
+     "profit": -100.0,
+     "rule": "R4",
+     "settled": "2026-12-15T02:41:44.483911+00:00",
+     "side": "no",
+     "start": "2026-12-15T00:00Z",
+     "status": "lost",
+     "strike": 98.5,
+     "team": "ORL",
+     "ticker": "KXNBATEAMTOTAL-26DEC14PHIORL-ORL99",
+     "title": "Orlando over 98.5 points",
+     "why": "ORL O-D- v PHI O-D- \u00b7 cheapest NO 0.29 at 98.5"
+    },
+    {
+     "game": "401910106",
+     "id": "R4:KXNBATEAMTOTAL-26DEC14PHIORL-PHI100",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D+",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-14T22:30:41.335294+00:00",
+     "match": "PHI @ ORL",
+     "payout": 0.0,
+     "price": 0.28,
+     "profit": -100.0,
+     "rule": "R4",
+     "settled": "2026-12-15T02:41:44.483911+00:00",
+     "side": "no",
+     "start": "2026-12-15T00:00Z",
+     "status": "lost",
+     "strike": 99.5,
+     "team": "PHI",
+     "ticker": "KXNBATEAMTOTAL-26DEC14PHIORL-PHI100",
+     "title": "Philadelphia over 99.5 points",
+     "why": "PHI O-D- v ORL O-D- \u00b7 cheapest NO 0.28 at 99.5"
+    },
+    {
+     "game": "401910107",
+     "id": "R4:KXNBATEAMTOTAL-26DEC14WASBOS-BOS104",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-14T23:00:37.607041+00:00",
+     "match": "WSH @ BOS",
+     "payout": 0.0,
+     "price": 0.28,
+     "profit": -100.0,
+     "rule": "R4",
+     "settled": "2026-12-15T04:00:34.766346+00:00",
+     "side": "no",
+     "start": "2026-12-15T00:30Z",
+     "status": "lost",
+     "strike": 103.5,
+     "team": "BOS",
+     "ticker": "KXNBATEAMTOTAL-26DEC14WASBOS-BOS104",
+     "title": "Boston over 103.5 points",
+     "why": "BOS O-D- v WSH O-D- \u00b7 cheapest NO 0.28 at 103.5"
+    },
+    {
+     "game": "401910107",
+     "id": "R4:KXNBATEAMTOTAL-26DEC14WASBOS-WAS100",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-14T23:00:37.607041+00:00",
+     "match": "WSH @ BOS",
+     "payout": 0.0,
+     "price": 0.41,
+     "profit": -100.0,
+     "rule": "R4",
+     "settled": "2026-12-15T04:00:34.766346+00:00",
+     "side": "no",
+     "start": "2026-12-15T00:30Z",
+     "status": "lost",
+     "strike": 99.5,
+     "team": "WSH",
+     "ticker": "KXNBATEAMTOTAL-26DEC14WASBOS-WAS100",
+     "title": "Washington over 99.5 points",
+     "why": "WSH O-D- v BOS O-D- \u00b7 cheapest NO 0.41 at 99.5"
+    },
+    {
+     "game": "401910118",
+     "id": "R4:KXNBATEAMTOTAL-26DEC16LACCHA-CHA101",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D-",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-16T22:30:57.975192+00:00",
+     "match": "LAC @ CHA",
+     "payout": 0.0,
+     "price": 0.29,
+     "profit": -100.0,
+     "rule": "R4",
+     "settled": "2026-12-17T03:00:35.376541+00:00",
+     "side": "no",
+     "start": "2026-12-17T00:00Z",
+     "status": "lost",
+     "strike": 100.5,
+     "team": "CHA",
+     "ticker": "KXNBATEAMTOTAL-26DEC16LACCHA-CHA101",
+     "title": "Charlotte over 100.5 points",
+     "why": "CHA O-D- v LAC O-D- \u00b7 cheapest NO 0.29 at 100.5"
+    },
+    {
+     "game": "401910118",
+     "id": "R4:KXNBATEAMTOTAL-26DEC16LACCHA-LAC99",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D-",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-16T22:30:57.975192+00:00",
+     "match": "LAC @ CHA",
+     "payout": 1.0,
+     "price": 0.31,
+     "profit": 207.72,
+     "rule": "R4",
+     "settled": "2026-12-17T03:00:35.376541+00:00",
+     "side": "no",
+     "start": "2026-12-17T00:00Z",
+     "status": "won",
+     "strike": 98.5,
+     "team": "LAC",
+     "ticker": "KXNBATEAMTOTAL-26DEC16LACCHA-LAC99",
+     "title": "Los Angeles C over 98.5 points",
+     "why": "LAC O-D- v CHA O-D- \u00b7 cheapest NO 0.31 at 98.5"
     }
    ]
   },
@@ -5702,263 +6302,1663 @@
      "ticker": "KXNBATEAMTOTAL-26NOV21MEMMIN-MEM109",
      "title": "Memphis over 108.5 points",
      "why": "MEM O+D- v MIN O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.40"
+    },
+    {
+     "game": "401910036",
+     "id": "R7:KXNBATEAMTOTAL-26NOV23MEMCHA-MEM110",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O+D+",
+      "home": "O-D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-11-23T22:30:28.365577+00:00",
+     "match": "MEM @ CHA",
+     "payout": 0.0,
+     "price": 0.56,
+     "profit": -100.0,
+     "rule": "R7",
+     "settled": "2026-11-24T02:45:30.823905+00:00",
+     "side": "no",
+     "start": "2026-11-24T00:00Z",
+     "status": "lost",
+     "strike": 109.5,
+     "team": "MEM",
+     "ticker": "KXNBATEAMTOTAL-26NOV23MEMCHA-MEM110",
+     "title": "Memphis over 109.5 points",
+     "why": "MEM O+D- v CHA O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.56"
+    },
+    {
+     "game": "401909314",
+     "id": "R7:KXNBATEAMTOTAL-26NOV24DETORL-DET109",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D+",
+      "home": "O-D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-11-24T22:30:26.825734+00:00",
+     "match": "DET @ ORL",
+     "payout": 1.0,
+     "price": 0.56,
+     "profit": 73.24,
+     "rule": "R7",
+     "settled": "2026-11-25T02:45:27.229311+00:00",
+     "side": "no",
+     "start": "2026-11-25T00:00Z",
+     "status": "won",
+     "strike": 108.5,
+     "team": "DET",
+     "ticker": "KXNBATEAMTOTAL-26NOV24DETORL-DET109",
+     "title": "Detroit over 108.5 points",
+     "why": "DET O-D- v ORL O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.56"
+    },
+    {
+     "game": "401909325",
+     "id": "R7:KXNBATEAMTOTAL-26NOV25SASPOR-POR111",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D-",
+      "home": "O-D-",
+      "home_h1": "O-D+"
+     },
+     "logged": "2026-11-26T01:30:34.014274+00:00",
+     "match": "SA @ POR",
+     "payout": 0.0,
+     "price": 0.47,
+     "profit": -100.0,
+     "rule": "R7",
+     "settled": "2026-11-26T05:59:00.729030+00:00",
+     "side": "no",
+     "start": "2026-11-26T03:00Z",
+     "status": "lost",
+     "strike": 110.5,
+     "team": "POR",
+     "ticker": "KXNBATEAMTOTAL-26NOV25SASPOR-POR111",
+     "title": "Portland over 110.5 points",
+     "why": "POR O-D- v SA O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.47"
+    },
+    {
+     "game": "401909325",
+     "id": "R7:KXNBATEAMTOTAL-26NOV25SASPOR-SAS115",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D-",
+      "home": "O-D-",
+      "home_h1": "O-D+"
+     },
+     "logged": "2026-11-26T01:30:34.014274+00:00",
+     "match": "SA @ POR",
+     "payout": 1.0,
+     "price": 0.5,
+     "profit": 93.24,
+     "rule": "R7",
+     "settled": "2026-11-26T05:59:00.729030+00:00",
+     "side": "no",
+     "start": "2026-11-26T03:00Z",
+     "status": "won",
+     "strike": 114.5,
+     "team": "SA",
+     "ticker": "KXNBATEAMTOTAL-26NOV25SASPOR-SAS115",
+     "title": "San Antonio over 114.5 points",
+     "why": "SA O-D- v POR O-D- \u00b7 both D\u2212 \u00b7 115+ NO 0.50"
+    },
+    {
+     "game": "401909330",
+     "id": "R7:KXNBATEAMTOTAL-26NOV27ATLBOS-ATL110",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-11-27T23:30:28.795833+00:00",
+     "match": "ATL @ BOS",
+     "payout": 1.0,
+     "price": 0.57,
+     "profit": 70.31,
+     "rule": "R7",
+     "settled": "2026-11-28T04:00:35.493917+00:00",
+     "side": "no",
+     "start": "2026-11-28T01:00Z",
+     "status": "won",
+     "strike": 109.5,
+     "team": "ATL",
+     "ticker": "KXNBATEAMTOTAL-26NOV27ATLBOS-ATL110",
+     "title": "Atlanta over 109.5 points",
+     "why": "ATL O+D- v BOS O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.57"
+    },
+    {
+     "game": "401909331",
+     "id": "R7:KXNBATEAMTOTAL-26NOV27MEMMIN-MIN110",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O+D-",
+      "home": "O+D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-11-28T00:00:36.366968+00:00",
+     "match": "MEM @ MIN",
+     "payout": 1.0,
+     "price": 0.44,
+     "profit": 118.7,
+     "rule": "R7",
+     "settled": "2026-11-28T04:00:35.493917+00:00",
+     "side": "no",
+     "start": "2026-11-28T01:30Z",
+     "status": "won",
+     "strike": 109.5,
+     "team": "MIN",
+     "ticker": "KXNBATEAMTOTAL-26NOV27MEMMIN-MIN110",
+     "title": "Minnesota over 109.5 points",
+     "why": "MIN O+D- v MEM O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.44"
+    },
+    {
+     "game": "401909331",
+     "id": "R7:KXNBATEAMTOTAL-26NOV27MEMMIN-MEM110",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O+D-",
+      "home": "O+D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-11-28T00:00:36.366968+00:00",
+     "match": "MEM @ MIN",
+     "payout": 0.0,
+     "price": 0.54,
+     "profit": -100.0,
+     "rule": "R7",
+     "settled": "2026-11-28T04:00:35.493917+00:00",
+     "side": "no",
+     "start": "2026-11-28T01:30Z",
+     "status": "lost",
+     "strike": 109.5,
+     "team": "MEM",
+     "ticker": "KXNBATEAMTOTAL-26NOV27MEMMIN-MEM110",
+     "title": "Memphis over 109.5 points",
+     "why": "MEM O+D- v MIN O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.54"
+    },
+    {
+     "game": "401909332",
+     "id": "R7:KXNBATEAMTOTAL-26NOV27DALPHX-PHX115",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O+D-",
+      "home_h1": "O+D+"
+     },
+     "logged": "2026-11-28T00:30:29.850800+00:00",
+     "match": "DAL @ PHX",
+     "payout": 1.0,
+     "price": 0.51,
+     "profit": 89.58,
+     "rule": "R7",
+     "settled": "2026-11-28T05:00:29.841742+00:00",
+     "side": "no",
+     "start": "2026-11-28T02:00Z",
+     "status": "won",
+     "strike": 114.5,
+     "team": "PHX",
+     "ticker": "KXNBATEAMTOTAL-26NOV27DALPHX-PHX115",
+     "title": "Phoenix over 114.5 points",
+     "why": "PHX O+D- v DAL O-D- \u00b7 both D\u2212 \u00b7 115+ NO 0.51"
+    },
+    {
+     "game": "401909332",
+     "id": "R7:KXNBATEAMTOTAL-26NOV27DALPHX-DAL110",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O+D-",
+      "home_h1": "O+D+"
+     },
+     "logged": "2026-11-28T00:30:29.850800+00:00",
+     "match": "DAL @ PHX",
+     "payout": 0.0,
+     "price": 0.45,
+     "profit": -100.0,
+     "rule": "R7",
+     "settled": "2026-11-28T05:00:29.841742+00:00",
+     "side": "no",
+     "start": "2026-11-28T02:00Z",
+     "status": "lost",
+     "strike": 109.5,
+     "team": "DAL",
+     "ticker": "KXNBATEAMTOTAL-26NOV27DALPHX-DAL110",
+     "title": "Dallas over 109.5 points",
+     "why": "DAL O-D- v PHX O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.45"
+    },
+    {
+     "game": "401909333",
+     "id": "R7:KXNBATEAMTOTAL-26NOV27LALSAS-SAS116",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D-",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-11-28T01:00:37.407823+00:00",
+     "match": "LAL @ SA",
+     "payout": 1.0,
+     "price": 0.49,
+     "profit": 97.05,
+     "rule": "R7",
+     "settled": "2026-11-28T06:00:28.254087+00:00",
+     "side": "no",
+     "start": "2026-11-28T02:30Z",
+     "status": "won",
+     "strike": 115.5,
+     "team": "SA",
+     "ticker": "KXNBATEAMTOTAL-26NOV27LALSAS-SAS116",
+     "title": "San Antonio over 115.5 points",
+     "why": "SA O+D- v LAL O-D- \u00b7 both D\u2212 \u00b7 115+ NO 0.49"
+    },
+    {
+     "game": "401909333",
+     "id": "R7:KXNBATEAMTOTAL-26NOV27LALSAS-LAL109",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D-",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-11-28T01:00:37.407823+00:00",
+     "match": "LAL @ SA",
+     "payout": 1.0,
+     "price": 0.45,
+     "profit": 113.98,
+     "rule": "R7",
+     "settled": "2026-11-28T06:00:28.254087+00:00",
+     "side": "no",
+     "start": "2026-11-28T02:30Z",
+     "status": "won",
+     "strike": 108.5,
+     "team": "LAL",
+     "ticker": "KXNBATEAMTOTAL-26NOV27LALSAS-LAL109",
+     "title": "Los Angeles L over 108.5 points",
+     "why": "LAL O-D- v SA O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.45"
+    },
+    {
+     "game": "401909336",
+     "id": "R7:KXNBATEAMTOTAL-26NOV27GSWPOR-POR115",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O+D-",
+      "home_h1": "O-D+"
+     },
+     "logged": "2026-11-28T01:00:37.407823+00:00",
+     "match": "GS @ POR",
+     "payout": 0.0,
+     "price": 0.57,
+     "profit": -100.0,
+     "rule": "R7",
+     "settled": "2026-11-28T06:00:28.254087+00:00",
+     "side": "no",
+     "start": "2026-11-28T02:30Z",
+     "status": "lost",
+     "strike": 114.5,
+     "team": "POR",
+     "ticker": "KXNBATEAMTOTAL-26NOV27GSWPOR-POR115",
+     "title": "Portland over 114.5 points",
+     "why": "POR O+D- v GS O-D- \u00b7 both D\u2212 \u00b7 115+ NO 0.57"
+    },
+    {
+     "game": "401910051",
+     "id": "R7:KXNBATEAMTOTAL-26NOV29LALMEM-MEM110",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O+D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-11-29T19:30:29.307618+00:00",
+     "match": "LAL @ MEM",
+     "payout": 1.0,
+     "price": 0.4,
+     "profit": 139.92,
+     "rule": "R7",
+     "settled": "2026-11-30T00:00:33.493193+00:00",
+     "side": "no",
+     "start": "2026-11-29T21:00Z",
+     "status": "won",
+     "strike": 109.5,
+     "team": "MEM",
+     "ticker": "KXNBATEAMTOTAL-26NOV29LALMEM-MEM110",
+     "title": "Memphis over 109.5 points",
+     "why": "MEM O+D- v LAL O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.40"
+    },
+    {
+     "game": "401910051",
+     "id": "R7:KXNBATEAMTOTAL-26NOV29LALMEM-LAL116",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O+D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-11-29T19:30:29.307618+00:00",
+     "match": "LAL @ MEM",
+     "payout": 1.0,
+     "price": 0.45,
+     "profit": 113.98,
+     "rule": "R7",
+     "settled": "2026-11-30T00:00:33.493193+00:00",
+     "side": "no",
+     "start": "2026-11-29T21:00Z",
+     "status": "won",
+     "strike": 115.5,
+     "team": "LAL",
+     "ticker": "KXNBATEAMTOTAL-26NOV29LALMEM-LAL116",
+     "title": "Los Angeles L over 115.5 points",
+     "why": "LAL O-D- v MEM O+D- \u00b7 both D\u2212 \u00b7 115+ NO 0.45"
+    },
+    {
+     "game": "401910052",
+     "id": "R7:KXNBATEAMTOTAL-26NOV29BOSSAS-SAS110",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D-",
+      "home": "O+D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-11-29T19:30:29.307618+00:00",
+     "match": "BOS @ SA",
+     "payout": 0.0,
+     "price": 0.5,
+     "profit": -100.0,
+     "rule": "R7",
+     "settled": "2026-11-30T00:00:33.493193+00:00",
+     "side": "no",
+     "start": "2026-11-29T21:00Z",
+     "status": "lost",
+     "strike": 109.5,
+     "team": "SA",
+     "ticker": "KXNBATEAMTOTAL-26NOV29BOSSAS-SAS110",
+     "title": "San Antonio over 109.5 points",
+     "why": "SA O+D- v BOS O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.50"
+    },
+    {
+     "game": "401910056",
+     "id": "R7:KXNBATEAMTOTAL-26NOV29ATLNYK-NYK115",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-11-29T21:30:31.003246+00:00",
+     "match": "ATL @ NY",
+     "payout": 1.0,
+     "price": 0.6,
+     "profit": 62.13,
+     "rule": "R7",
+     "settled": "2026-11-30T01:45:27.745191+00:00",
+     "side": "no",
+     "start": "2026-11-29T23:00Z",
+     "status": "won",
+     "strike": 114.5,
+     "team": "NY",
+     "ticker": "KXNBATEAMTOTAL-26NOV29ATLNYK-NYK115",
+     "title": "New York over 114.5 points",
+     "why": "NY O-D- v ATL O-D- \u00b7 both D\u2212 \u00b7 115+ NO 0.60"
+    },
+    {
+     "game": "401910056",
+     "id": "R7:KXNBATEAMTOTAL-26NOV29ATLNYK-ATL109",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-11-29T21:30:31.003246+00:00",
+     "match": "ATL @ NY",
+     "payout": 0.0,
+     "price": 0.57,
+     "profit": -100.0,
+     "rule": "R7",
+     "settled": "2026-11-30T01:45:27.745191+00:00",
+     "side": "no",
+     "start": "2026-11-29T23:00Z",
+     "status": "lost",
+     "strike": 108.5,
+     "team": "ATL",
+     "ticker": "KXNBATEAMTOTAL-26NOV29ATLNYK-ATL109",
+     "title": "Atlanta over 108.5 points",
+     "why": "ATL O-D- v NY O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.57"
+    },
+    {
+     "game": "401910064",
+     "id": "R7:KXNBATEAMTOTAL-26NOV30LALHOU-HOU115",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-11-30T23:00:34.589846+00:00",
+     "match": "LAL @ HOU",
+     "payout": 1.0,
+     "price": 0.54,
+     "profit": 79.41,
+     "rule": "R7",
+     "settled": "2026-12-01T04:00:34.408336+00:00",
+     "side": "no",
+     "start": "2026-12-01T00:30Z",
+     "status": "won",
+     "strike": 114.5,
+     "team": "HOU",
+     "ticker": "KXNBATEAMTOTAL-26NOV30LALHOU-HOU115",
+     "title": "Houston over 114.5 points",
+     "why": "HOU O+D- v LAL O-D- \u00b7 both D\u2212 \u00b7 115+ NO 0.54"
+    },
+    {
+     "game": "401910064",
+     "id": "R7:KXNBATEAMTOTAL-26NOV30LALHOU-LAL109",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-11-30T23:00:34.589846+00:00",
+     "match": "LAL @ HOU",
+     "payout": 1.0,
+     "price": 0.53,
+     "profit": 82.67,
+     "rule": "R7",
+     "settled": "2026-12-01T04:00:34.408336+00:00",
+     "side": "no",
+     "start": "2026-12-01T00:30Z",
+     "status": "won",
+     "strike": 108.5,
+     "team": "LAL",
+     "ticker": "KXNBATEAMTOTAL-26NOV30LALHOU-LAL109",
+     "title": "Los Angeles L over 108.5 points",
+     "why": "LAL O-D- v HOU O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.53"
+    },
+    {
+     "game": "401910065",
+     "id": "R7:KXNBATEAMTOTAL-26NOV30BOSDAL-DAL110",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D-",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-11-30T23:30:34.282295+00:00",
+     "match": "BOS @ DAL",
+     "payout": 1.0,
+     "price": 0.54,
+     "profit": 79.41,
+     "rule": "R7",
+     "settled": "2026-12-01T04:00:34.408336+00:00",
+     "side": "no",
+     "start": "2026-12-01T01:00Z",
+     "status": "won",
+     "strike": 109.5,
+     "team": "DAL",
+     "ticker": "KXNBATEAMTOTAL-26NOV30BOSDAL-DAL110",
+     "title": "Dallas over 109.5 points",
+     "why": "DAL O+D- v BOS O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.54"
+    },
+    {
+     "game": "401910065",
+     "id": "R7:KXNBATEAMTOTAL-26NOV30BOSDAL-BOS110",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D-",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-11-30T23:30:34.282295+00:00",
+     "match": "BOS @ DAL",
+     "payout": 0.0,
+     "price": 0.46,
+     "profit": -100.0,
+     "rule": "R7",
+     "settled": "2026-12-01T04:00:34.408336+00:00",
+     "side": "no",
+     "start": "2026-12-01T01:00Z",
+     "status": "lost",
+     "strike": 109.5,
+     "team": "BOS",
+     "ticker": "KXNBATEAMTOTAL-26NOV30BOSDAL-BOS110",
+     "title": "Boston over 109.5 points",
+     "why": "BOS O-D- v DAL O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.46"
+    },
+    {
+     "game": "401910072",
+     "id": "R7:KXNBATEAMTOTAL-26DEC01TORHOU-HOU110",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O-D-",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-02T00:00:43.552912+00:00",
+     "match": "TOR @ HOU",
+     "payout": 0.0,
+     "price": 0.48,
+     "profit": -100.0,
+     "rule": "R7",
+     "settled": "2026-12-02T05:00:34.520066+00:00",
+     "side": "no",
+     "start": "2026-12-02T01:30Z",
+     "status": "lost",
+     "strike": 109.5,
+     "team": "HOU",
+     "ticker": "KXNBATEAMTOTAL-26DEC01TORHOU-HOU110",
+     "title": "Houston over 109.5 points",
+     "why": "HOU O+D- v TOR O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.48"
+    },
+    {
+     "game": "401910074",
+     "id": "R7:KXNBATEAMTOTAL-26DEC01MINPOR-POR109",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O+D-",
+      "home": "O+D-",
+      "home_h1": "O+D+"
+     },
+     "logged": "2026-12-02T02:30:30.432088+00:00",
+     "match": "MIN @ POR",
+     "payout": 1.0,
+     "price": 0.42,
+     "profit": 128.81,
+     "rule": "R7",
+     "settled": "2026-12-02T07:00:34.568453+00:00",
+     "side": "no",
+     "start": "2026-12-02T04:00Z",
+     "status": "won",
+     "strike": 108.5,
+     "team": "POR",
+     "ticker": "KXNBATEAMTOTAL-26DEC01MINPOR-POR109",
+     "title": "Portland over 108.5 points",
+     "why": "POR O+D- v MIN O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.42"
+    },
+    {
+     "game": "401910074",
+     "id": "R7:KXNBATEAMTOTAL-26DEC01MINPOR-MIN110",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O+D-",
+      "home": "O+D-",
+      "home_h1": "O+D+"
+     },
+     "logged": "2026-12-02T02:30:30.432088+00:00",
+     "match": "MIN @ POR",
+     "payout": 0.0,
+     "price": 0.57,
+     "profit": -100.0,
+     "rule": "R7",
+     "settled": "2026-12-02T07:00:34.568453+00:00",
+     "side": "no",
+     "start": "2026-12-02T04:00Z",
+     "status": "lost",
+     "strike": 109.5,
+     "team": "MIN",
+     "ticker": "KXNBATEAMTOTAL-26DEC01MINPOR-MIN110",
+     "title": "Minnesota over 109.5 points",
+     "why": "MIN O+D- v POR O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.57"
+    },
+    {
+     "game": "401910076",
+     "id": "R7:KXNBATEAMTOTAL-26DEC02MEMDET-DET110",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-02T22:30:33.577177+00:00",
+     "match": "MEM @ DET",
+     "payout": 1.0,
+     "price": 0.51,
+     "profit": 89.58,
+     "rule": "R7",
+     "settled": "2026-12-03T03:15:31.026415+00:00",
+     "side": "no",
+     "start": "2026-12-03T00:00Z",
+     "status": "won",
+     "strike": 109.5,
+     "team": "DET",
+     "ticker": "KXNBATEAMTOTAL-26DEC02MEMDET-DET110",
+     "title": "Detroit over 109.5 points",
+     "why": "DET O-D- v MEM O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.51"
+    },
+    {
+     "game": "401910079",
+     "id": "R7:KXNBATEAMTOTAL-26DEC02ORLDAL-DAL110",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-02T23:30:33.883859+00:00",
+     "match": "ORL @ DAL",
+     "payout": 1.0,
+     "price": 0.51,
+     "profit": 89.58,
+     "rule": "R7",
+     "settled": "2026-12-03T04:00:32.728213+00:00",
+     "side": "no",
+     "start": "2026-12-03T01:00Z",
+     "status": "won",
+     "strike": 109.5,
+     "team": "DAL",
+     "ticker": "KXNBATEAMTOTAL-26DEC02ORLDAL-DAL110",
+     "title": "Dallas over 109.5 points",
+     "why": "DAL O+D- v ORL O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.51"
+    },
+    {
+     "game": "401910079",
+     "id": "R7:KXNBATEAMTOTAL-26DEC02ORLDAL-ORL110",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-02T23:30:33.883859+00:00",
+     "match": "ORL @ DAL",
+     "payout": 1.0,
+     "price": 0.53,
+     "profit": 82.67,
+     "rule": "R7",
+     "settled": "2026-12-03T04:00:32.728213+00:00",
+     "side": "no",
+     "start": "2026-12-03T01:00Z",
+     "status": "won",
+     "strike": 109.5,
+     "team": "ORL",
+     "ticker": "KXNBATEAMTOTAL-26DEC02ORLDAL-ORL110",
+     "title": "Orlando over 109.5 points",
+     "why": "ORL O-D- v DAL O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.53"
+    },
+    {
+     "game": "401910084",
+     "id": "R7:KXNBATEAMTOTAL-26DEC02MINLAC-MIN110",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O+D+",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-03T02:00:34.703853+00:00",
+     "match": "MIN @ LAC",
+     "payout": 0.0,
+     "price": 0.45,
+     "profit": -100.0,
+     "rule": "R7",
+     "settled": "2026-12-03T07:00:36.448707+00:00",
+     "side": "no",
+     "start": "2026-12-03T03:30Z",
+     "status": "lost",
+     "strike": 109.5,
+     "team": "MIN",
+     "ticker": "KXNBATEAMTOTAL-26DEC02MINLAC-MIN110",
+     "title": "Minnesota over 109.5 points",
+     "why": "MIN O+D- v LAC O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.45"
+    },
+    {
+     "game": "401909450",
+     "id": "R7:KXNBATEAMTOTAL-26DEC04PHIATL-ATL116",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D-",
+      "home": "O-D-",
+      "home_h1": "O+D+"
+     },
+     "logged": "2026-12-04T22:30:32.961410+00:00",
+     "match": "PHI @ ATL",
+     "payout": 1.0,
+     "price": 0.6,
+     "profit": 62.13,
+     "rule": "R7",
+     "settled": "2026-12-05T03:00:44.782729+00:00",
+     "side": "no",
+     "start": "2026-12-05T00:00Z",
+     "status": "won",
+     "strike": 115.5,
+     "team": "ATL",
+     "ticker": "KXNBATEAMTOTAL-26DEC04PHIATL-ATL116",
+     "title": "Atlanta over 115.5 points",
+     "why": "ATL O-D- v PHI O-D- \u00b7 both D\u2212 \u00b7 115+ NO 0.60"
+    },
+    {
+     "game": "401909450",
+     "id": "R7:KXNBATEAMTOTAL-26DEC04PHIATL-PHI115",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D-",
+      "home": "O-D-",
+      "home_h1": "O+D+"
+     },
+     "logged": "2026-12-04T22:30:32.961410+00:00",
+     "match": "PHI @ ATL",
+     "payout": 1.0,
+     "price": 0.54,
+     "profit": 79.41,
+     "rule": "R7",
+     "settled": "2026-12-05T03:00:44.782729+00:00",
+     "side": "no",
+     "start": "2026-12-05T00:00Z",
+     "status": "won",
+     "strike": 114.5,
+     "team": "PHI",
+     "ticker": "KXNBATEAMTOTAL-26DEC04PHIATL-PHI115",
+     "title": "Philadelphia over 114.5 points",
+     "why": "PHI O-D- v ATL O-D- \u00b7 both D\u2212 \u00b7 115+ NO 0.54"
+    },
+    {
+     "game": "401909453",
+     "id": "R7:KXNBATEAMTOTAL-26DEC05MEMPOR-POR115",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-06T01:30:30.817458+00:00",
+     "match": "MEM @ POR",
+     "payout": 1.0,
+     "price": 0.56,
+     "profit": 73.24,
+     "rule": "R7",
+     "settled": "2026-12-06T06:00:32.908739+00:00",
+     "side": "no",
+     "start": "2026-12-06T03:00Z",
+     "status": "won",
+     "strike": 114.5,
+     "team": "POR",
+     "ticker": "KXNBATEAMTOTAL-26DEC05MEMPOR-POR115",
+     "title": "Portland over 114.5 points",
+     "why": "POR O+D- v MEM O-D- \u00b7 both D\u2212 \u00b7 115+ NO 0.56"
+    },
+    {
+     "game": "401909453",
+     "id": "R7:KXNBATEAMTOTAL-26DEC05MEMPOR-MEM110",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-06T01:30:30.817458+00:00",
+     "match": "MEM @ POR",
+     "payout": 1.0,
+     "price": 0.51,
+     "profit": 89.58,
+     "rule": "R7",
+     "settled": "2026-12-06T06:00:32.908739+00:00",
+     "side": "no",
+     "start": "2026-12-06T03:00Z",
+     "status": "won",
+     "strike": 109.5,
+     "team": "MEM",
+     "ticker": "KXNBATEAMTOTAL-26DEC05MEMPOR-MEM110",
+     "title": "Memphis over 109.5 points",
+     "why": "MEM O-D- v POR O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.51"
+    },
+    {
+     "game": "401937096",
+     "id": "R7:KXNBATEAMTOTAL-26DEC06PHXHOU-HOU115",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D+",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-06T19:00:33.313512+00:00",
+     "match": "PHX @ HOU",
+     "payout": 0.0,
+     "price": 0.47,
+     "profit": -100.0,
+     "rule": "R7",
+     "settled": "2026-12-06T23:00:31.392920+00:00",
+     "side": "no",
+     "start": "2026-12-06T20:30Z",
+     "status": "lost",
+     "strike": 114.5,
+     "team": "HOU",
+     "ticker": "KXNBATEAMTOTAL-26DEC06PHXHOU-HOU115",
+     "title": "Houston over 114.5 points",
+     "why": "HOU O+D- v PHX O-D- \u00b7 both D\u2212 \u00b7 115+ NO 0.47"
+    },
+    {
+     "game": "401937096",
+     "id": "R7:KXNBATEAMTOTAL-26DEC06PHXHOU-PHX109",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D+",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-06T19:00:33.313512+00:00",
+     "match": "PHX @ HOU",
+     "payout": 0.0,
+     "price": 0.6,
+     "profit": -100.0,
+     "rule": "R7",
+     "settled": "2026-12-06T23:00:31.392920+00:00",
+     "side": "no",
+     "start": "2026-12-06T20:30Z",
+     "status": "lost",
+     "strike": 108.5,
+     "team": "PHX",
+     "ticker": "KXNBATEAMTOTAL-26DEC06PHXHOU-PHX109",
+     "title": "Phoenix over 108.5 points",
+     "why": "PHX O-D- v HOU O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.60"
+    },
+    {
+     "game": "401937100",
+     "id": "R7:KXNBATEAMTOTAL-26DEC06LACMIN-MIN114",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D-",
+      "home": "O+D-",
+      "home_h1": "O-D+"
+     },
+     "logged": "2026-12-06T22:30:30.584728+00:00",
+     "match": "LAC @ MIN",
+     "payout": 1.0,
+     "price": 0.57,
+     "profit": 70.31,
+     "rule": "R7",
+     "settled": "2026-12-07T03:00:31.605344+00:00",
+     "side": "no",
+     "start": "2026-12-07T00:00Z",
+     "status": "won",
+     "strike": 113.5,
+     "team": "MIN",
+     "ticker": "KXNBATEAMTOTAL-26DEC06LACMIN-MIN114",
+     "title": "Minnesota over 113.5 points",
+     "why": "MIN O+D- v LAC O-D- \u00b7 both D\u2212 \u00b7 115+ NO 0.57"
+    },
+    {
+     "game": "401937079",
+     "id": "R7:KXNBATEAMTOTAL-26DEC08BOSATL-BOS109",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O+D+"
+     },
+     "logged": "2026-12-08T22:30:34.081916+00:00",
+     "match": "BOS @ ATL",
+     "payout": 0.0,
+     "price": 0.41,
+     "profit": -100.0,
+     "rule": "R7",
+     "settled": "2026-12-09T03:00:33.301745+00:00",
+     "side": "no",
+     "start": "2026-12-09T00:00Z",
+     "status": "lost",
+     "strike": 108.5,
+     "team": "BOS",
+     "ticker": "KXNBATEAMTOTAL-26DEC08BOSATL-BOS109",
+     "title": "Boston over 108.5 points",
+     "why": "BOS O-D- v ATL O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.41"
+    },
+    {
+     "game": "401938680",
+     "id": "R7:KXNBATEAMTOTAL-26DEC10DETPHI-PHI109",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-10T22:30:43.535318+00:00",
+     "match": "DET @ PHI",
+     "payout": 1.0,
+     "price": 0.49,
+     "profit": 97.05,
+     "rule": "R7",
+     "settled": "2026-12-11T02:30:33.959335+00:00",
+     "side": "no",
+     "start": "2026-12-11T00:00Z",
+     "status": "won",
+     "strike": 108.5,
+     "team": "PHI",
+     "ticker": "KXNBATEAMTOTAL-26DEC10DETPHI-PHI109",
+     "title": "Philadelphia over 108.5 points",
+     "why": "PHI O-D- v DET O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.49"
+    },
+    {
+     "game": "401937117",
+     "id": "R7:KXNBATEAMTOTAL-26DEC10HOULAC-HOU115",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O+D-",
+      "home": "O-D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-11T02:00:34.941139+00:00",
+     "match": "HOU @ LAC",
+     "payout": 0.0,
+     "price": 0.49,
+     "profit": -100.0,
+     "rule": "R7",
+     "settled": "2026-12-11T07:00:40.239288+00:00",
+     "side": "no",
+     "start": "2026-12-11T03:30Z",
+     "status": "lost",
+     "strike": 114.5,
+     "team": "HOU",
+     "ticker": "KXNBATEAMTOTAL-26DEC10HOULAC-HOU115",
+     "title": "Houston over 114.5 points",
+     "why": "HOU O+D- v LAC O-D- \u00b7 both D\u2212 \u00b7 115+ NO 0.49"
+    },
+    {
+     "game": "401910092",
+     "id": "R7:KXNBATEAMTOTAL-26DEC12ORLPHI-PHI109",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O-D+"
+     },
+     "logged": "2026-12-12T23:00:34.392563+00:00",
+     "match": "ORL @ PHI",
+     "payout": 1.0,
+     "price": 0.54,
+     "profit": 79.41,
+     "rule": "R7",
+     "settled": "2026-12-13T04:00:32.381814+00:00",
+     "side": "no",
+     "start": "2026-12-13T00:30Z",
+     "status": "won",
+     "strike": 108.5,
+     "team": "PHI",
+     "ticker": "KXNBATEAMTOTAL-26DEC12ORLPHI-PHI109",
+     "title": "Philadelphia over 108.5 points",
+     "why": "PHI O-D- v ORL O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.54"
+    },
+    {
+     "game": "401910098",
+     "id": "R7:KXNBATEAMTOTAL-26DEC13BOSBKN-BOS110",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-13T18:30:36.846623+00:00",
+     "match": "BOS @ BKN",
+     "payout": 0.0,
+     "price": 0.46,
+     "profit": -100.0,
+     "rule": "R7",
+     "settled": "2026-12-13T23:00:41.810341+00:00",
+     "side": "no",
+     "start": "2026-12-13T20:00Z",
+     "status": "lost",
+     "strike": 109.5,
+     "team": "BOS",
+     "ticker": "KXNBATEAMTOTAL-26DEC13BOSBKN-BOS110",
+     "title": "Boston over 109.5 points",
+     "why": "BOS O-D- v BKN O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.46"
+    },
+    {
+     "game": "401910100",
+     "id": "R7:KXNBATEAMTOTAL-26DEC13DETIND-IND110",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O+D-",
+      "home_h1": "O+D+"
+     },
+     "logged": "2026-12-13T20:30:41.484079+00:00",
+     "match": "DET @ IND",
+     "payout": 0.0,
+     "price": 0.56,
+     "profit": -100.0,
+     "rule": "R7",
+     "settled": "2026-12-14T01:00:39.591561+00:00",
+     "side": "no",
+     "start": "2026-12-13T22:00Z",
+     "status": "lost",
+     "strike": 109.5,
+     "team": "IND",
+     "ticker": "KXNBATEAMTOTAL-26DEC13DETIND-IND110",
+     "title": "Indiana over 109.5 points",
+     "why": "IND O+D- v DET O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.56"
+    },
+    {
+     "game": "401910100",
+     "id": "R7:KXNBATEAMTOTAL-26DEC13DETIND-DET110",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O+D-",
+      "home_h1": "O+D+"
+     },
+     "logged": "2026-12-13T20:30:41.484079+00:00",
+     "match": "DET @ IND",
+     "payout": 1.0,
+     "price": 0.56,
+     "profit": 73.24,
+     "rule": "R7",
+     "settled": "2026-12-14T01:00:39.591561+00:00",
+     "side": "no",
+     "start": "2026-12-13T22:00Z",
+     "status": "won",
+     "strike": 109.5,
+     "team": "DET",
+     "ticker": "KXNBATEAMTOTAL-26DEC13DETIND-DET110",
+     "title": "Detroit over 109.5 points",
+     "why": "DET O-D- v IND O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.56"
+    },
+    {
+     "game": "401910102",
+     "id": "R7:KXNBATEAMTOTAL-26DEC13LACSAS-SAS114",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D-",
+      "home": "O+D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-13T22:30:32.980634+00:00",
+     "match": "LAC @ SA",
+     "payout": 1.0,
+     "price": 0.5,
+     "profit": 93.24,
+     "rule": "R7",
+     "settled": "2026-12-14T03:00:35.182263+00:00",
+     "side": "no",
+     "start": "2026-12-14T00:00Z",
+     "status": "won",
+     "strike": 113.5,
+     "team": "SA",
+     "ticker": "KXNBATEAMTOTAL-26DEC13LACSAS-SAS114",
+     "title": "San Antonio over 113.5 points",
+     "why": "SA O+D- v LAC O-D- \u00b7 both D\u2212 \u00b7 115+ NO 0.50"
+    },
+    {
+     "game": "401910102",
+     "id": "R7:KXNBATEAMTOTAL-26DEC13LACSAS-LAC109",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D-",
+      "home": "O+D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-13T22:30:32.980634+00:00",
+     "match": "LAC @ SA",
+     "payout": 1.0,
+     "price": 0.55,
+     "profit": 76.27,
+     "rule": "R7",
+     "settled": "2026-12-14T03:00:35.182263+00:00",
+     "side": "no",
+     "start": "2026-12-14T00:00Z",
+     "status": "won",
+     "strike": 108.5,
+     "team": "LAC",
+     "ticker": "KXNBATEAMTOTAL-26DEC13LACSAS-LAC109",
+     "title": "Los Angeles C over 108.5 points",
+     "why": "LAC O-D- v SA O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.55"
+    },
+    {
+     "game": "401910105",
+     "id": "R7:KXNBATEAMTOTAL-26DEC14BKNDET-DET110",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O+D-",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-14T22:30:41.335294+00:00",
+     "match": "BKN @ DET",
+     "payout": 1.0,
+     "price": 0.46,
+     "profit": 109.47,
+     "rule": "R7",
+     "settled": "2026-12-15T03:00:48.987114+00:00",
+     "side": "no",
+     "start": "2026-12-15T00:00Z",
+     "status": "won",
+     "strike": 109.5,
+     "team": "DET",
+     "ticker": "KXNBATEAMTOTAL-26DEC14BKNDET-DET110",
+     "title": "Detroit over 109.5 points",
+     "why": "DET O-D- v BKN O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.46"
+    },
+    {
+     "game": "401910107",
+     "id": "R7:KXNBATEAMTOTAL-26DEC14WASBOS-BOS110",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-14T23:00:37.607041+00:00",
+     "match": "WSH @ BOS",
+     "payout": 0.0,
+     "price": 0.47,
+     "profit": -100.0,
+     "rule": "R7",
+     "settled": "2026-12-15T04:00:34.766346+00:00",
+     "side": "no",
+     "start": "2026-12-15T00:30Z",
+     "status": "lost",
+     "strike": 109.5,
+     "team": "BOS",
+     "ticker": "KXNBATEAMTOTAL-26DEC14WASBOS-BOS110",
+     "title": "Boston over 109.5 points",
+     "why": "BOS O-D- v WSH O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.47"
+    },
+    {
+     "game": "401910118",
+     "id": "R7:KXNBATEAMTOTAL-26DEC16LACCHA-CHA109",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O+D-",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-16T22:30:57.975192+00:00",
+     "match": "LAC @ CHA",
+     "payout": 0.0,
+     "price": 0.56,
+     "profit": -100.0,
+     "rule": "R7",
+     "settled": "2026-12-17T03:00:35.376541+00:00",
+     "side": "no",
+     "start": "2026-12-17T00:00Z",
+     "status": "lost",
+     "strike": 108.5,
+     "team": "CHA",
+     "ticker": "KXNBATEAMTOTAL-26DEC16LACCHA-CHA109",
+     "title": "Charlotte over 108.5 points",
+     "why": "CHA O-D- v LAC O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.56"
+    },
+    {
+     "game": "401910122",
+     "id": "R7:KXNBATEAMTOTAL-26DEC16DALBKN-BKN109",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O-D-",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-16T23:00:38.421257+00:00",
+     "match": "DAL @ BKN",
+     "payout": 0.0,
+     "price": 0.45,
+     "profit": -100.0,
+     "rule": "R7",
+     "settled": "2026-12-17T04:00:36.117537+00:00",
+     "side": "no",
+     "start": "2026-12-17T00:30Z",
+     "status": "lost",
+     "strike": 108.5,
+     "team": "BKN",
+     "ticker": "KXNBATEAMTOTAL-26DEC16DALBKN-BKN109",
+     "title": "Brooklyn over 108.5 points",
+     "why": "BKN O+D- v DAL O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.45"
+    },
+    {
+     "game": "401910122",
+     "id": "R7:KXNBATEAMTOTAL-26DEC16DALBKN-DAL116",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O-D-",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-16T23:00:38.421257+00:00",
+     "match": "DAL @ BKN",
+     "payout": 0.0,
+     "price": 0.55,
+     "profit": -100.0,
+     "rule": "R7",
+     "settled": "2026-12-17T04:00:36.117537+00:00",
+     "side": "no",
+     "start": "2026-12-17T00:30Z",
+     "status": "lost",
+     "strike": 115.5,
+     "team": "DAL",
+     "ticker": "KXNBATEAMTOTAL-26DEC16DALBKN-DAL116",
+     "title": "Dallas over 115.5 points",
+     "why": "DAL O+D- v BKN O+D- \u00b7 both D\u2212 \u00b7 115+ NO 0.55"
+    },
+    {
+     "game": "401910133",
+     "id": "R7:KXNBATEAMTOTAL-26DEC18OKCCHA-OKC110",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O+D-",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-18T22:30:47.185475+00:00",
+     "match": "OKC @ CHA",
+     "payout": 1.0,
+     "price": 0.57,
+     "profit": 70.31,
+     "rule": "R7",
+     "settled": "2026-12-19T03:00:40.830448+00:00",
+     "side": "no",
+     "start": "2026-12-19T00:00Z",
+     "status": "won",
+     "strike": 109.5,
+     "team": "OKC",
+     "ticker": "KXNBATEAMTOTAL-26DEC18OKCCHA-OKC110",
+     "title": "Oklahoma City over 109.5 points",
+     "why": "OKC O+D- v CHA O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.57"
+    },
+    {
+     "game": "401910137",
+     "id": "R7:KXNBATEAMTOTAL-26DEC18ORLBKN-ORL111",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O-D-",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-18T23:00:43.305065+00:00",
+     "match": "ORL @ BKN",
+     "payout": 1.0,
+     "price": 0.58,
+     "profit": 67.49,
+     "rule": "R7",
+     "settled": "2026-12-19T04:00:40.623448+00:00",
+     "side": "no",
+     "start": "2026-12-19T00:30Z",
+     "status": "won",
+     "strike": 110.5,
+     "team": "ORL",
+     "ticker": "KXNBATEAMTOTAL-26DEC18ORLBKN-ORL111",
+     "title": "Orlando over 110.5 points",
+     "why": "ORL O+D- v BKN O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.58"
+    },
+    {
+     "game": "401910140",
+     "id": "R7:KXNBATEAMTOTAL-26DEC18HOUMEM-MEM109",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O+D-",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-18T23:30:37.815131+00:00",
+     "match": "HOU @ MEM",
+     "payout": 1.0,
+     "price": 0.48,
+     "profit": 101.02,
+     "rule": "R7",
+     "settled": "2026-12-19T04:00:40.623448+00:00",
+     "side": "no",
+     "start": "2026-12-19T01:00Z",
+     "status": "won",
+     "strike": 108.5,
+     "team": "MEM",
+     "ticker": "KXNBATEAMTOTAL-26DEC18HOUMEM-MEM109",
+     "title": "Memphis over 108.5 points",
+     "why": "MEM O+D- v HOU O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.48"
+    },
+    {
+     "game": "401910140",
+     "id": "R7:KXNBATEAMTOTAL-26DEC18HOUMEM-HOU115",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O+D-",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-18T23:30:37.815131+00:00",
+     "match": "HOU @ MEM",
+     "payout": 0.0,
+     "price": 0.53,
+     "profit": -100.0,
+     "rule": "R7",
+     "settled": "2026-12-19T04:00:40.623448+00:00",
+     "side": "no",
+     "start": "2026-12-19T01:00Z",
+     "status": "lost",
+     "strike": 114.5,
+     "team": "HOU",
+     "ticker": "KXNBATEAMTOTAL-26DEC18HOUMEM-HOU115",
+     "title": "Houston over 114.5 points",
+     "why": "HOU O+D- v MEM O+D- \u00b7 both D\u2212 \u00b7 115+ NO 0.53"
+    },
+    {
+     "game": "401910146",
+     "id": "R7:KXNBATEAMTOTAL-26DEC19ORLATL-ATL109",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O+D-",
+      "home": "O-D-",
+      "home_h1": "O-D+"
+     },
+     "logged": "2026-12-19T22:30:39.690411+00:00",
+     "match": "ORL @ ATL",
+     "payout": 1.0,
+     "price": 0.45,
+     "profit": 113.98,
+     "rule": "R7",
+     "settled": "2026-12-20T03:00:41.916369+00:00",
+     "side": "no",
+     "start": "2026-12-20T00:00Z",
+     "status": "won",
+     "strike": 108.5,
+     "team": "ATL",
+     "ticker": "KXNBATEAMTOTAL-26DEC19ORLATL-ATL109",
+     "title": "Atlanta over 108.5 points",
+     "why": "ATL O-D- v ORL O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.45"
+    },
+    {
+     "game": "401910147",
+     "id": "R7:KXNBATEAMTOTAL-26DEC19CHIDAL-DAL115",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O+D-",
+      "home": "O+D-",
+      "home_h1": "O-D+"
+     },
+     "logged": "2026-12-19T23:30:40.811690+00:00",
+     "match": "CHI @ DAL",
+     "payout": 0.0,
+     "price": 0.43,
+     "profit": -100.0,
+     "rule": "R7",
+     "settled": "2026-12-20T04:00:38.582318+00:00",
+     "side": "no",
+     "start": "2026-12-20T01:00Z",
+     "status": "lost",
+     "strike": 114.5,
+     "team": "DAL",
+     "ticker": "KXNBATEAMTOTAL-26DEC19CHIDAL-DAL115",
+     "title": "Dallas over 114.5 points",
+     "why": "DAL O+D- v CHI O+D- \u00b7 both D\u2212 \u00b7 115+ NO 0.43"
+    },
+    {
+     "game": "401910147",
+     "id": "R7:KXNBATEAMTOTAL-26DEC19CHIDAL-CHI110",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O+D-",
+      "home": "O+D-",
+      "home_h1": "O-D+"
+     },
+     "logged": "2026-12-19T23:30:40.811690+00:00",
+     "match": "CHI @ DAL",
+     "payout": 1.0,
+     "price": 0.45,
+     "profit": 113.98,
+     "rule": "R7",
+     "settled": "2026-12-20T04:00:38.582318+00:00",
+     "side": "no",
+     "start": "2026-12-20T01:00Z",
+     "status": "won",
+     "strike": 109.5,
+     "team": "CHI",
+     "ticker": "KXNBATEAMTOTAL-26DEC19CHIDAL-CHI110",
+     "title": "Chicago over 109.5 points",
+     "why": "CHI O+D- v DAL O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.45"
     }
    ]
   }
  },
  "runs": [
   {
-   "at": "2026-11-19T23:30:35.694236+00:00",
-   "due": 4,
-   "new": 4
-  },
-  {
-   "at": "2026-11-20T00:00:29.971054+00:00",
-   "due": 4,
+   "at": "2026-12-17T00:00:49.248488+00:00",
+   "due": 7,
    "new": 0
   },
   {
-   "at": "2026-11-20T00:54:42.415589+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-11-20T01:00:37.840515+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-11-20T02:00:32.102901+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-11-20T03:00:25.311929+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-11-20T04:00:32.991249+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-11-20T07:53:46.661025+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-11-20T16:30:20.840158+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-11-20T22:30:28.259226+00:00",
-   "due": 1,
-   "new": 0
-  },
-  {
-   "at": "2026-11-20T22:46:25.334538+00:00",
-   "due": 1,
-   "new": 0
-  },
-  {
-   "at": "2026-11-20T23:00:26.698902+00:00",
-   "due": 4,
-   "new": 0
-  },
-  {
-   "at": "2026-11-20T23:30:28.935080+00:00",
-   "due": 6,
-   "new": 0
-  },
-  {
-   "at": "2026-11-21T00:00:40.966940+00:00",
+   "at": "2026-12-17T00:30:34.356847+00:00",
    "due": 5,
    "new": 0
   },
   {
-   "at": "2026-11-21T01:00:28.478219+00:00",
-   "due": 1,
-   "new": 2
+   "at": "2026-12-17T01:00:45.197542+00:00",
+   "due": 2,
+   "new": 0
   },
   {
-   "at": "2026-11-21T01:30:25.673719+00:00",
+   "at": "2026-12-17T01:06:02.181663+00:00",
+   "due": 2,
+   "new": 0
+  },
+  {
+   "at": "2026-12-17T01:30:34.658524+00:00",
+   "due": 1,
+   "new": 0
+  },
+  {
+   "at": "2026-12-17T02:15:38.684960+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-17T03:00:35.376541+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-17T04:00:36.117537+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-17T07:13:01.107428+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-17T14:20:41.914526+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-17T19:10:49.260288+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-17T22:30:34.931218+00:00",
+   "due": 2,
+   "new": 0
+  },
+  {
+   "at": "2026-12-17T22:46:45.919328+00:00",
+   "due": 2,
+   "new": 0
+  },
+  {
+   "at": "2026-12-17T23:00:40.846239+00:00",
+   "due": 2,
+   "new": 0
+  },
+  {
+   "at": "2026-12-18T00:30:39.982190+00:00",
+   "due": 1,
+   "new": 0
+  },
+  {
+   "at": "2026-12-18T01:00:39.456778+00:00",
+   "due": 1,
+   "new": 0
+  },
+  {
+   "at": "2026-12-18T01:51:57.713607+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-18T07:31:44.946506+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-18T14:23:24.951948+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-18T19:07:11.545713+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-18T22:30:47.185475+00:00",
    "due": 3,
-   "new": 0
-  },
-  {
-   "at": "2026-11-21T02:00:32.358170+00:00",
-   "due": 3,
-   "new": 0
-  },
-  {
-   "at": "2026-11-21T02:45:26.065171+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-11-21T03:00:30.443010+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-11-21T03:38:34.562766+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-11-21T04:00:25.476201+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-11-21T05:00:27.602799+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-11-21T06:00:31.530827+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-11-21T11:45:39.036775+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-11-21T16:30:27.420334+00:00",
-   "due": 1,
-   "new": 0
-  },
-  {
-   "at": "2026-11-21T17:00:28.518176+00:00",
-   "due": 1,
-   "new": 0
-  },
-  {
-   "at": "2026-11-21T18:28:07.912043+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-11-21T23:00:27.617875+00:00",
-   "due": 1,
-   "new": 3
-  },
-  {
-   "at": "2026-11-21T23:30:27.281817+00:00",
-   "due": 4,
-   "new": 0
-  },
-  {
-   "at": "2026-11-21T23:31:32.802699+00:00",
-   "due": 4,
-   "new": 0
-  },
-  {
-   "at": "2026-11-22T00:00:36.300601+00:00",
-   "due": 4,
    "new": 1
   },
   {
-   "at": "2026-11-22T00:45:27.464311+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-11-22T01:00:26.303452+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-11-22T01:30:28.541764+00:00",
-   "due": 1,
-   "new": 0
-  },
-  {
-   "at": "2026-11-22T02:00:29.252552+00:00",
-   "due": 1,
-   "new": 0
-  },
-  {
-   "at": "2026-11-22T02:45:32.397448+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-11-22T03:00:27.512308+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-11-22T03:28:40.251443+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-11-22T11:49:12.355609+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-11-22T18:50:25.003227+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
-   "at": "2026-11-22T19:00:31.300677+00:00",
-   "due": 1,
-   "new": 0
-  },
-  {
-   "at": "2026-11-22T19:30:30.196712+00:00",
-   "due": 1,
-   "new": 0
-  },
-  {
-   "at": "2026-11-22T21:30:31.191425+00:00",
-   "due": 1,
-   "new": 0
-  },
-  {
-   "at": "2026-11-22T22:00:25.559121+00:00",
-   "due": 1,
-   "new": 0
-  },
-  {
-   "at": "2026-11-22T22:30:24.290144+00:00",
-   "due": 4,
-   "new": 0
-  },
-  {
-   "at": "2026-11-22T23:00:28.020465+00:00",
+   "at": "2026-12-18T22:44:41.521791+00:00",
    "due": 3,
    "new": 0
   },
   {
-   "at": "2026-11-22T23:30:27.740056+00:00",
-   "due": 4,
+   "at": "2026-12-18T23:00:43.305065+00:00",
+   "due": 6,
+   "new": 1
+  },
+  {
+   "at": "2026-12-18T23:30:37.815131+00:00",
+   "due": 12,
+   "new": 2
+  },
+  {
+   "at": "2026-12-19T00:00:48.418421+00:00",
+   "due": 9,
    "new": 0
   },
   {
-   "at": "2026-11-22T23:56:39.239393+00:00",
+   "at": "2026-12-19T00:45:55.265964+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-19T01:00:40.897674+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-19T01:42:15.126577+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-19T02:00:43.065895+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-19T03:00:40.830448+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-19T04:00:40.623448+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-19T06:58:20.870037+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-19T12:57:02.850065+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-19T17:26:14.699997+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-19T20:24:36.215154+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-19T21:30:39.073884+00:00",
    "due": 1,
    "new": 0
   },
   {
-   "at": "2026-11-23T00:00:28.997946+00:00",
+   "at": "2026-12-19T22:00:48.306282+00:00",
+   "due": 1,
+   "new": 0
+  },
+  {
+   "at": "2026-12-19T22:30:39.690411+00:00",
+   "due": 2,
+   "new": 1
+  },
+  {
+   "at": "2026-12-19T23:00:40.709578+00:00",
+   "due": 1,
+   "new": 0
+  },
+  {
+   "at": "2026-12-19T23:14:37.415286+00:00",
+   "due": 1,
+   "new": 0
+  },
+  {
+   "at": "2026-12-19T23:30:40.811690+00:00",
+   "due": 2,
+   "new": 2
+  },
+  {
+   "at": "2026-12-20T00:00:42.081833+00:00",
+   "due": 1,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T00:30:39.140402+00:00",
    "due": 2,
    "new": 0
   },
   {
-   "at": "2026-11-23T00:30:34.179612+00:00",
-   "due": 2,
+   "at": "2026-12-20T01:00:37.069141+00:00",
+   "due": 1,
    "new": 0
   },
   {
-   "at": "2026-11-23T05:14:28.174505+00:00",
+   "at": "2026-12-20T01:45:39.816451+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T01:56:15.532077+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T02:00:58.730973+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T03:00:41.916369+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T04:00:38.582318+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T07:27:12.412034+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-20T13:37:50.913743+00:00",
    "due": 0,
    "new": 0
   }

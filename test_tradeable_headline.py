@@ -49,7 +49,7 @@ print("\nthe committed caps file")
 blob = json.load(open(LC.PATH))
 caps = blob["caps"]
 check("every pair has a cap in (0, 1) and a max_ask under it", all(0 < c["cap"] < 1 and c["max_ask"] is not None and c["max_ask"] < c["cap"] for c in caps.values()), True)
-check("the soccer team 3+ NO pair is guarded", "st_t7|soccer_team3" in caps, True)
+# st_t7|soccer_team3 (the soccer team 3+ NO pair) went back to the Sandbox 2026-11-28: the caps file drops it on the next tracker run, so it is not asserted either way
 check("no dollar figure or key in the file", "$" in json.dumps(blob), False)
 
 print("\nthe record table and a T7-shaped row")
@@ -66,10 +66,10 @@ import soccer_team_rules as TR
 import soccer_team_rules_production as TRP
 state = TR.load()
 live, gone, quotes = L.team_rows(state)
-r7 = next(r for r in live if r["name"] == "st_t7")
+r7 = next(r for r in (live + gone) if r["name"] == "st_t7")
 all7 = L.pick_record((state["rules"].get("T7") or {}).get("picks") or [])
-check("T7's headline drops the legs above the cap and its fold shows both records",
-      (r7["a"]["n"] < all7["n"], "All paper legs" in r7["legs_html"], f'{all7["n"]}' in r7["legs_html"]), (True, True, True))
+check("T7 went back to the Sandbox 2026-11-28: its headline is its whole paper record and it has no above-the-cap fold",
+      (r7["a"]["n"] == all7["n"], "All paper legs" in r7["legs_html"]), (True, False))
 
 print("\nthe since-Production record and the header tile count the legs the follower can take")
 import datetime as dt

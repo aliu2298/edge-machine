@@ -21,8 +21,9 @@ def check(label, got, want):
 
 
 print("the listings")
-check("both are listed by hand on 2026-11-06 for the next run", (T.PAIR_OVERRIDES[CUP], T.PAIR_OVERRIDES[INTL]),
-      (dict(moved_on="2026-11-06", production_at=None), dict(moved_on="2026-11-06", production_at=None)))
+check("the Cups scope was listed by hand on 2026-11-06; the Internationals listing went with its 2026-11-16 removal (2026-11-30: left in, it was never demoted)",
+      (T.PAIR_OVERRIDES[CUP], INTL in T.PAIR_OVERRIDES, T.PAIR_REMOVALS[INTL]["removed_on"]),
+      (dict(moved_on="2026-11-06", production_at=None), False, "2026-11-16"))
 check("the rest of each rule stays out: Clubs under, Cups team 2+, Clubs team 2+",
       [k in T.PAIR_OVERRIDES for k in ("u35_low_scoring|soccer_u35", "team2_form_l10|soccer_team2_cup", "team2_form_l10|soccer_team2")], [False, False, False])
 check("the Internationals under stays in Production", "u35_low_scoring|soccer_u35_intl" in T.PAIR_OVERRIDES, True)

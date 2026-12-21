@@ -59,12 +59,24 @@ LST = {"NYC": 5, "MIA": 5, "PHL": 5, "ATL": 5, "BOS": 5, "DCA": 5, "MDW": 6, "AU
        "SAT": 6, "DEN": 7, "PHX": 7, "LAX": 8, "LAS": 8, "SAN": 8, "SEA": 8, "SFO": 8}
 
 LANES = {
-    "c1v2": dict(label="Cold lean · daily highs, version 2", series=HIGH_SERIES, side=-2, control_side=+2, read_at=1000, early_n=300,
+    "c1v2": dict(label="Cold lean, daily highs · from Nov 15", series=HIGH_SERIES, side=-2, control_side=+2, read_at=1000, early_n=300,
                  forecast=True, prereg="docs/prereg_climate_c1v2_2026-11-13.md"),
-    "l1": dict(label="Warm lean · daily lows", series=LOW_SERIES, side=+2, control_side=-2, read_at=500, early_n=150,
+    "l1": dict(label="Warm lean, daily lows · from Nov 15", series=LOW_SERIES, side=+2, control_side=-2, read_at=500, early_n=150,
                forecast=False, prereg="docs/prereg_climate_l1_2026-11-13.md"),
 }
 EARLY_STOP = -0.03
+# "Cold lean, daily highs" (c1v2) retired 2026-12-19 (decided at 420 settled: the return is effectively nothing, +0.6% against a control at -0.6%). Nothing new is logged from
+# that day and its record is frozen (the warm lean "l1" followed the same day, at 326 settled: +1.5% against a control at -1.6%): only rows for days before the retirement count, so a row that settles later changes nothing (FROZEN_AT).
+RETIRED = {"c1v2": "2026-12-19", "l1": "2026-12-19"}
+FROZEN_AT = {"c1v2": "2026-12-19T08:30:00+00:00", "l1": "2026-12-19T08:30:00+00:00"}      # the record as the page read at the decision: only rows settled before this count, so a later settlement changes nothing
+RETIRED_WHY = {"c1v2": "Retired 2026-12-19, decided at 420 settled: the return is effectively nothing",
+               "l1": "Retired 2026-12-19, decided at 326 settled: the return is effectively nothing"}
+
+
+def retired(lane, now=None):
+    """True from the retirement day (Eastern): no new row is logged for the lane."""
+    day = RETIRED.get(lane)
+    return bool(day) and (now or dt.datetime.now(UTC)).astimezone(ET).date().isoformat() >= day
 
 
 # ------------------------------------------------------------------ time
@@ -384,6 +396,8 @@ def run(state, now=None, fetch=D.get, text_fetch=get_text, force=False):
         if state["since"] is None:
             state["since"] = night
         for lane, cfg in LANES.items():
+            if retired(lane, now):
+                continue
             for series in cfg["series"]:
                 try:
                     info["rows"] += enter_city(state, lane, series, now, fetch, shifts, cache, text_fetch)
@@ -395,6 +409,34 @@ def run(state, now=None, fetch=D.get, text_fetch=get_text, force=False):
     state["last_run"] = now.astimezone(UTC).isoformat()
     state["error"] = "; ".join(errors)[:600] or None
     return state
+
+
+def venue_result(m):
+    """'yes', 'no' or None for one venue market.
+
+    A plain yes/no result is itself. Kalshi also finalizes a weather ladder as result
+    'scalar' with a fair value per bracket (2026-11-24: San Diego Nov 17, no official
+    reading, each bracket paid 0.00, 0.01 or 0.99). The same bands as the Sandbox
+    settler (sandbox_sources.classify_kalshi) apply: at or below 0.01 is 'no', at or
+    above 0.99 is 'yes'. A value between those, or no usable number, stays open.
+    """
+    result = str(m.get("result") or "").strip().lower()
+    if result in ("yes", "no"):
+        return result
+    if result != "scalar" or str(m.get("status") or "").lower() not in ("finalized", "settled"):
+        return None
+    raw = m.get("settlement_value_dollars")
+    try:
+        v = float(raw) if raw not in (None, "") else float(m["settlement_value"]) / 100.0
+    except (KeyError, TypeError, ValueError):
+        return None
+    if not math.isfinite(v) or v < 0.0 or v > 1.0:
+        return None
+    if v <= 0.01:
+        return "no"
+    if v >= 0.99:
+        return "yes"
+    return None
 
 
 def grade(state, now, fetch):
@@ -409,8 +451,9 @@ def grade(state, now, fetch):
         except Exception as exc:                                # noqa: BLE001
             errors.append(f"grade {event}: {str(exc)[:60]}")
             continue
-        res = {m["ticker"]: m.get("result") for m in ms}
+        res = {m["ticker"]: venue_result(m) for m in ms}
         status = {m["ticker"]: m.get("status") for m in ms}
+        expires = {m["ticker"]: m.get("latest_expiration_time") or m.get("expiration_time") for m in ms}
         for r in rows:
             if res.get(r["ticker"]) in ("yes", "no"):
                 won = res[r["ticker"]] == "no"
@@ -418,10 +461,15 @@ def grade(state, now, fetch):
                 r["roi"] = round((1.0 / r["cost"] - 1.0) if won else -1.0, 4)
                 r["settled_logged"] = now.astimezone(UTC).isoformat()
                 r.pop("venue_status", None)
+                r.pop("venue_expires", None)
             else:
                 # Still open: say what the VENUE shows, so "the settler skipped it" and "Kalshi has not finalized it" read differently.
                 # (2026-11-20: three San Diego rows sat 3 days at status closed, result blank; the settler was fine.)
                 r["venue_status"] = status.get(r["ticker"]) or "missing"
+                # 2026-11-29: the venue's own last day to post a result. Until then a closed market with no result is WAITING on
+                # Kalshi, not stuck (stuck_picks reads it); the row stays open and out of the record, nothing guessed.
+                if expires.get(r["ticker"]):
+                    r["venue_expires"] = expires[r["ticker"]]
     return errors
 
 
@@ -454,7 +502,7 @@ def stats(rows):
 
 
 def lane_record(state, lane):
-    rows = [r for r in state["rows"] if r["lane"] == lane]
+    rows = [r for r in state["rows"] if r["lane"] == lane and (lane not in FROZEN_AT or (r["status"] == "settled" and (r.get("settled_logged") or "") < FROZEN_AT[lane]))]    # frozen at the decision
     by = lambda role: [r for r in rows if r["role"] == role]      # noqa: E731
     cfg = LANES[lane]
     main, ctl, skipped = stats(by("main")), stats(by("control")), stats(by("skipped"))

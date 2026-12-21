@@ -537,8 +537,11 @@
           "id": "KXAAAGASD-26NOV23-3.6350",
           "logged": "2026-11-23T01:30:53.127901+00:00",
           "name": "US gas price up",
+          "payout": 1.0,
           "price": 0.78,
+          "profit": 26.26,
           "series": "KXAAAGASD",
+          "settled": "2026-11-23T13:00:45.098733+00:00",
           "size": 100.0,
           "sources": [
             {
@@ -546,41 +549,85 @@
               "url": "https://gasprices.aaa.com/"
             }
           ],
-          "status": "open",
+          "status": "won",
           "title": "Above 3.6350"
+        },
+        {
+          "bid": 0.76,
+          "close": "2026-11-26T04:59:00Z",
+          "event": "KXAAAGASD-26NOV26",
+          "id": "KXAAAGASD-26NOV26-3.5550",
+          "logged": "2026-11-26T01:30:49.357602+00:00",
+          "name": "US gas price up",
+          "payout": 1.0,
+          "price": 0.77,
+          "profit": 27.81,
+          "series": "KXAAAGASD",
+          "settled": "2026-11-26T17:00:58.572513+00:00",
+          "size": 1138.81,
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/"
+            }
+          ],
+          "status": "won",
+          "title": "Above 3.5550"
+        },
+        {
+          "bid": 0.69,
+          "close": "2026-12-02T04:59:00Z",
+          "event": "KXAAAGASD-26DEC02",
+          "id": "KXAAAGASD-26DEC02-3.4950",
+          "logged": "2026-12-02T01:30:54.861465+00:00",
+          "name": "US gas price up",
+          "payout": 1.0,
+          "price": 0.7,
+          "profit": 39.92,
+          "series": "KXAAAGASD",
+          "settled": "2026-12-02T17:01:11.381239+00:00",
+          "size": 2008.0,
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/"
+            }
+          ],
+          "status": "won",
+          "title": "Above 3.4950"
+        },
+        {
+          "bid": 0.73,
+          "close": "2026-12-17T04:59:00Z",
+          "event": "KXAAAGASD-26DEC17",
+          "id": "KXAAAGASD-26DEC17-3.3650",
+          "logged": "2026-12-17T02:01:13.187450+00:00",
+          "name": "US gas price up",
+          "payout": 1.0,
+          "price": 0.75,
+          "profit": 31.04,
+          "series": "KXAAAGASD",
+          "settled": "2026-12-17T17:01:31.881603+00:00",
+          "size": 30.0,
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/"
+            }
+          ],
+          "status": "won",
+          "title": "Above 3.3650"
         }
       ],
       "catalog": [
         {
           "lane": "econ_daily",
-          "name": "Wisconsin gas price",
-          "series": "KXAAAGASCDWI",
+          "name": "North Dakota gas price",
+          "series": "KXAAAGASDND",
           "sources": [
             {
               "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=WI"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Arizona gas price",
-          "series": "KXAAAGASCDAZ",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=AZ"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Truflation US CPI Inflation Index",
-          "series": "KXTRUFCPI",
-          "sources": [
-            {
-              "name": "Truflation",
-              "url": "https://truflation.com/marketplace/us-inflation-rate"
+              "url": "https://gasprices.aaa.com/?state=ND"
             }
           ]
         },
@@ -597,149 +644,6 @@
         },
         {
           "lane": "econ_daily",
-          "name": "West Virginia gas price",
-          "series": "KXAAAGASCDWV",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=WV"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "New York gas price",
-          "series": "KXAAAGASDNY",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=NY"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "New York gas price",
-          "series": "KXAAAGASCDNY",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=NY"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Texas ERCOT peak electricity demand",
-          "series": "KXTXERCOTPEAKD",
-          "sources": [
-            {
-              "name": "Electric Reliability Council of Texas (ERCOT)",
-              "url": "https://www.ercot.com/mp/data-products/data-product-details?id=NP6-346-CD"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Michigan gas price",
-          "series": "KXAAAGASDMI",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=MI"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "North Carolina gas price",
-          "series": "KXAAAGASDNC",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=NC"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Nebraska gas price",
-          "series": "KXAAAGASCDNE",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=NE"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Oregon gas price",
-          "series": "KXAAAGASDOR",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=OR"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Truflation Bitcoin Purchasing Power Index",
-          "series": "KXTRUFBPPI",
-          "sources": [
-            {
-              "name": "Truflation Bitcoin Purchasing Power Index",
-              "url": "https://truflation.com/marketplace/btc-pp-index"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "New Jersey gas price",
-          "series": "KXAAAGASCDNJ",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=NJ"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "North Dakota gas price",
-          "series": "KXAAAGASDND",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=ND"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Georgia gas price",
-          "series": "KXAAAGASCDGA",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=GA"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Washington gas price",
-          "series": "KXAAAGASDWA",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=WA"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
           "name": "Minnesota gas price",
           "series": "KXAAAGASDMN",
           "sources": [
@@ -751,74 +655,8 @@
         },
         {
           "lane": "econ_daily",
-          "name": "Hawaii gas price",
-          "series": "KXAAAGASCDHI",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=HI"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "South Dakota gas price",
-          "series": "KXAAAGASCDSD",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=SD"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Indiana gas price",
-          "series": "KXAAAGASCDIN",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=IN"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Texas gas price",
-          "series": "KXAAAGASCDTX",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=TX"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Idaho gas price",
-          "series": "KXAAAGASDID",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=ID"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Washington gas price",
-          "series": "KXAAAGASCDWA",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=WA"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
           "name": "Mississippi gas price",
-          "series": "KXAAAGASDMS",
+          "series": "KXAAAGASCDMS",
           "sources": [
             {
               "name": "AAA",
@@ -828,56 +666,12 @@
         },
         {
           "lane": "econ_daily",
-          "name": "Pennsylvania gas price",
-          "series": "KXAAAGASDPA",
+          "name": "Ohio gas price",
+          "series": "KXAAAGASDOH",
           "sources": [
             {
               "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=PA"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Maine gas price",
-          "series": "KXAAAGASDME",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=ME"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Delaware gas price",
-          "series": "KXAAAGASCDDE",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=DE"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "U.S. Dollar/Japanese yen exchange rate",
-          "series": "KXJPY",
-          "sources": [
-            {
-              "name": "International Monetary Fund",
-              "url": "https://www.imf.org/external/np/fin/data/rms_rep.aspx"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Wisconsin gas price",
-          "series": "KXAAAGASDWI",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=WI"
+              "url": "https://gasprices.aaa.com/?state=OH"
             }
           ]
         },
@@ -894,6 +688,325 @@
         },
         {
           "lane": "econ_daily",
+          "name": "South Dakota gas price",
+          "series": "KXAAAGASDSD",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=SD"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Truflation EV",
+          "series": "KXTRUEV",
+          "sources": [
+            {
+              "name": "Truflation",
+              "url": "https://truflation.com/marketplace/ev-index"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Indiana gas price",
+          "series": "KXAAAGASCDIN",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=IN"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "North Carolina gas price",
+          "series": "KXAAAGASCDNC",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=NC"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Iowa gas price",
+          "series": "KXAAAGASDIA",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=IA"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Indiana gas price",
+          "series": "KXAAAGASDIN",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=IN"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Oregon gas price",
+          "series": "KXAAAGASCDOR",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=OR"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "New Jersey gas prices",
+          "series": "KXAAAGASDNJ",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=NJ"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Utah gas price",
+          "series": "KXAAAGASCDUT",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=UT"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "South Dakota gas price",
+          "series": "KXAAAGASCDSD",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=SD"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "New Hampshire gas price",
+          "series": "KXAAAGASDNH",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=NH"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Oklahoma gas price",
+          "series": "KXAAAGASDOK",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=OK"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Massachusetts gas price",
+          "series": "KXAAAGASCDMA",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=MA"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Nevada gas price",
+          "series": "KXAAAGASCDNV",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=NV"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Texas gas price",
+          "series": "KXAAAGASCDTX",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=TX"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Utah gas price",
+          "series": "KXAAAGASDUT",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=UT"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "New Mexico gas price",
+          "series": "KXAAAGASCDNM",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=NM"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Oregon gas price",
+          "series": "KXAAAGASDOR",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=OR"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Wisconsin gas price",
+          "series": "KXAAAGASDWI",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=WI"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Louisiana gas price",
+          "series": "KXAAAGASDLA",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=LA"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Arizona gas price",
+          "series": "KXAAAGASCDAZ",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=AZ"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Pennsylvania gas price",
+          "series": "KXAAAGASDPA",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=PA"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "New Hampshire gas price",
+          "series": "KXAAAGASCDNH",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=NH"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Tennessee gas price",
+          "series": "KXAAAGASDTN",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=TN"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Delaware gas price",
+          "series": "KXAAAGASDDE",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=DE"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Rhode Island gas price",
+          "series": "KXAAAGASCDRI",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=RI"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Alaska gas price",
+          "series": "KXAAAGASDAK",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=AK"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "U.S. Dollar/Japanese yen exchange rate",
+          "series": "KXJPY",
+          "sources": [
+            {
+              "name": "International Monetary Fund",
+              "url": "https://www.imf.org/external/np/fin/data/rms_rep.aspx"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Wyoming gas price",
+          "series": "KXAAAGASDWY",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=WY"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
           "name": "Kansas gas price",
           "series": "KXAAAGASCDKS",
           "sources": [
@@ -905,12 +1018,232 @@
         },
         {
           "lane": "econ_daily",
-          "name": "South Dakota gas price",
-          "series": "KXAAAGASDSD",
+          "name": "California gas price",
+          "series": "KXAAAGASCDCA",
           "sources": [
             {
               "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=SD"
+              "url": "https://gasprices.aaa.com/?state=CA"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Georgia gas price",
+          "series": "KXAAAGASDGA",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=GA"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Tennessee gas price",
+          "series": "KXAAAGASCDTN",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=TN"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Alabama gas price",
+          "series": "KXAAAGASDAL",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=AL"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Truflation US CPI Inflation Index",
+          "series": "KXTRUFCPI",
+          "sources": [
+            {
+              "name": "Truflation",
+              "url": "https://truflation.com/marketplace/us-inflation-rate"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "California gas price",
+          "series": "KXAAAGASDCA",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=CA"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Montana gas price",
+          "series": "KXAAAGASCDMT",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=MT"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Virginia gas price",
+          "series": "KXAAAGASDVA",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=VA"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Pennsylvania gas price",
+          "series": "KXAAAGASCDPA",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=PA"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Nebraska gas price",
+          "series": "KXAAAGASCDNE",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=NE"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Daily TSA passenger screenings",
+          "series": "KXTSAD",
+          "sources": [
+            {
+              "name": "Transportation Security Administration",
+              "url": "https://www.tsa.gov/travel/passenger-volumes"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Wisconsin gas price",
+          "series": "KXAAAGASCDWI",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=WI"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "West Virginia gas price",
+          "series": "KXAAAGASCDWV",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=WV"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Florida gas price",
+          "series": "KXAAAGASCDFL",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=FL"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Texas ERCOT peak electricity demand",
+          "series": "KXTXERCOTPEAKD",
+          "sources": [
+            {
+              "name": "Electric Reliability Council of Texas (ERCOT)",
+              "url": "https://www.ercot.com/mp/data-products/data-product-details?id=NP6-346-CD"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Connecticut gas price",
+          "series": "KXAAAGASCDCT",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=CT"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Illinois gas price",
+          "series": "KXAAAGASDIL",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=IL"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Mississippi gas price",
+          "series": "KXAAAGASDMS",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=MS"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Washington gas price",
+          "series": "KXAAAGASCDWA",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=WA"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Vermont gas price",
+          "series": "KXAAAGASCDVT",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=VT"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Vermont gas price",
+          "series": "KXAAAGASDVT",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=VT"
             }
           ]
         },
@@ -928,44 +1261,11 @@
         {
           "lane": "econ_daily",
           "name": "Michigan gas price",
-          "series": "KXAAAGASCDMI",
+          "series": "KXAAAGASDMI",
           "sources": [
             {
               "name": "AAA",
               "url": "https://gasprices.aaa.com/?state=MI"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Vermont gas price",
-          "series": "KXAAAGASCDVT",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=VT"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Nevada gas price",
-          "series": "KXAAAGASDNV",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=NV"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "New Hampshire gas price",
-          "series": "KXAAAGASDNH",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=NH"
             }
           ]
         },
@@ -982,45 +1282,12 @@
         },
         {
           "lane": "econ_daily",
-          "name": "US gas price up",
-          "series": "KXAAAGASD",
+          "name": "Oklahoma gas price",
+          "series": "KXAAAGASCDOK",
           "sources": [
             {
               "name": "AAA",
-              "url": "https://gasprices.aaa.com/"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Minnesota gas price",
-          "series": "KXAAAGASCDMN",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=MN"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Pennsylvania gas price",
-          "series": "KXAAAGASCDPA",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=PA"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Idaho gas price",
-          "series": "KXAAAGASCDID",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=ID"
+              "url": "https://gasprices.aaa.com/?state=OK"
             }
           ]
         },
@@ -1037,188 +1304,12 @@
         },
         {
           "lane": "econ_daily",
-          "name": "Oklahoma gas price",
-          "series": "KXAAAGASDOK",
+          "name": "Colorado gas price",
+          "series": "KXAAAGASCDCO",
           "sources": [
             {
               "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=OK"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Wyoming gas price",
-          "series": "KXAAAGASDWY",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=WY"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Wyoming gas price",
-          "series": "KXAAAGASCDWY",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=WY"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Tennessee gas price",
-          "series": "KXAAAGASDTN",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=TN"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Maryland gas price",
-          "series": "KXAAAGASDMD",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=MD"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "South Carolina gas price",
-          "series": "KXAAAGASDSC",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=SC"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Utah gas price",
-          "series": "KXAAAGASDUT",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=UT"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Daily TSA passenger screenings",
-          "series": "KXTSAD",
-          "sources": [
-            {
-              "name": "Transportation Security Administration",
-              "url": "https://www.tsa.gov/travel/passenger-volumes"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Truflation Deadlift Index",
-          "series": "KXTRUFDEAD",
-          "sources": [
-            {
-              "name": "Truflation",
-              "url": "https://truflation.com/marketplace/deadlift-index"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Arkansas gas price",
-          "series": "KXAAAGASCDAR",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=AR"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Alabama gas price",
-          "series": "KXAAAGASCDAL",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=AL"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "TX gas price",
-          "series": "KXAAAGASDTX",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=TX"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Tennessee gas price",
-          "series": "KXAAAGASCDTN",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=TN"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Florida gas price",
-          "series": "KXAAAGASDFL",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=FL"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Nevada gas price",
-          "series": "KXAAAGASCDNV",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=NV"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "California gas price",
-          "series": "KXAAAGASDCA",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=CA"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Missouri gas price",
-          "series": "KXAAAGASCDMO",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=MO"
+              "url": "https://gasprices.aaa.com/?state=CO"
             }
           ]
         },
@@ -1235,96 +1326,8 @@
         },
         {
           "lane": "econ_daily",
-          "name": "Massachusetts gas price",
-          "series": "KXAAAGASCDMA",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=MA"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Arkansas gas price",
-          "series": "KXAAAGASDAR",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=AR"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Alabama gas price",
-          "series": "KXAAAGASDAL",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=AL"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Indiana gas price",
-          "series": "KXAAAGASDIN",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=IN"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Georgia gas price",
-          "series": "KXAAAGASDGA",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=GA"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Oklahoma gas price",
-          "series": "KXAAAGASCDOK",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=OK"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Virginia gas price",
-          "series": "KXAAAGASCDVA",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=VA"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "West Virginia gas price",
-          "series": "KXAAAGASDWV",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=WV"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
           "name": "Maine gas price",
-          "series": "KXAAAGASCDME",
+          "series": "KXAAAGASDME",
           "sources": [
             {
               "name": "AAA",
@@ -1334,23 +1337,23 @@
         },
         {
           "lane": "econ_daily",
-          "name": "Virginia gas price",
-          "series": "KXAAAGASDVA",
+          "name": "Missouri gas price",
+          "series": "KXAAAGASCDMO",
           "sources": [
             {
               "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=VA"
+              "url": "https://gasprices.aaa.com/?state=MO"
             }
           ]
         },
         {
           "lane": "econ_daily",
-          "name": "Louisiana gas price",
-          "series": "KXAAAGASCDLA",
+          "name": "Arkansas gas price",
+          "series": "KXAAAGASCDAR",
           "sources": [
             {
               "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=LA"
+              "url": "https://gasprices.aaa.com/?state=AR"
             }
           ]
         },
@@ -1367,140 +1370,41 @@
         },
         {
           "lane": "econ_daily",
-          "name": "Louisiana gas price",
-          "series": "KXAAAGASDLA",
+          "name": "New Mexico gas price",
+          "series": "KXAAAGASDNM",
           "sources": [
             {
               "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=LA"
+              "url": "https://gasprices.aaa.com/?state=NM"
             }
           ]
         },
         {
           "lane": "econ_daily",
-          "name": "Missouri gas price",
-          "series": "KXAAAGASDMO",
+          "name": "Nevada gas price",
+          "series": "KXAAAGASDNV",
           "sources": [
             {
               "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=MO"
+              "url": "https://gasprices.aaa.com/?state=NV"
             }
           ]
         },
         {
           "lane": "econ_daily",
-          "name": "Mississippi gas price",
-          "series": "KXAAAGASCDMS",
+          "name": "Colorado gas price",
+          "series": "KXAAAGASDCO",
           "sources": [
             {
               "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=MS"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Illinois gas price",
-          "series": "KXAAAGASDIL",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=IL"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Daily Diesel Price",
-          "series": "KXDIESELD",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Utah gas price",
-          "series": "KXAAAGASCDUT",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=UT"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Truflation Breakfast Commodity Index",
-          "series": "KXTRUFBFST",
-          "sources": [
-            {
-              "name": "Truflation",
-              "url": "https://truflation.com/marketplace/truflation-breakfast-index"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "New Hampshire gas price",
-          "series": "KXAAAGASCDNH",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=NH"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Truflation EV",
-          "series": "KXTRUEV",
-          "sources": [
-            {
-              "name": "Truflation",
-              "url": "https://truflation.com/marketplace/ev-index"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Iowa gas price",
-          "series": "KXAAAGASDIA",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=IA"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Vermont gas price",
-          "series": "KXAAAGASDVT",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=VT"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Truflation AI & DePIN Index",
-          "series": "KXTRUFAIDP",
-          "sources": [
-            {
-              "name": "Truflation",
-              "url": "https://truflation.com/marketplace/ai-index"
+              "url": "https://gasprices.aaa.com/?state=CO"
             }
           ]
         },
         {
           "lane": "econ_daily",
           "name": "Maryland gas price",
-          "series": "KXAAAGASCDMD",
+          "series": "KXAAAGASDMD",
           "sources": [
             {
               "name": "AAA",
@@ -1521,78 +1425,34 @@
         },
         {
           "lane": "econ_daily",
-          "name": "Ohio gas price",
-          "series": "KXAAAGASDOH",
+          "name": "Maryland gas price",
+          "series": "KXAAAGASCDMD",
           "sources": [
             {
               "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=OH"
+              "url": "https://gasprices.aaa.com/?state=MD"
             }
           ]
         },
         {
           "lane": "econ_daily",
-          "name": "Ohio gas price",
-          "series": "KXAAAGASCDOH",
+          "name": "Delaware gas price",
+          "series": "KXAAAGASCDDE",
           "sources": [
             {
               "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=OH"
+              "url": "https://gasprices.aaa.com/?state=DE"
             }
           ]
         },
         {
           "lane": "econ_daily",
-          "name": "Hawaii gas price",
-          "series": "KXAAAGASDHI",
+          "name": "Daily Diesel Price",
+          "series": "KXDIESELD",
           "sources": [
             {
               "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=HI"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Kansas gas price",
-          "series": "KXAAAGASDKS",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=KS"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "North Carolina gas price",
-          "series": "KXAAAGASCDNC",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=NC"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Connecticut gas price",
-          "series": "KXAAAGASDCT",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=CT"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Alaska gas price",
-          "series": "KXAAAGASDAK",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=AK"
+              "url": "https://gasprices.aaa.com/"
             }
           ]
         },
@@ -1609,23 +1469,12 @@
         },
         {
           "lane": "econ_daily",
-          "name": "Colorado gas price",
-          "series": "KXAAAGASDCO",
+          "name": "Idaho gas price",
+          "series": "KXAAAGASCDID",
           "sources": [
             {
               "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=CO"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "California gas price",
-          "series": "KXAAAGASCDCA",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=CA"
+              "url": "https://gasprices.aaa.com/?state=ID"
             }
           ]
         },
@@ -1642,45 +1491,89 @@
         },
         {
           "lane": "econ_daily",
-          "name": "Montana gas price",
-          "series": "KXAAAGASDMT",
+          "name": "North Carolina gas price",
+          "series": "KXAAAGASDNC",
           "sources": [
             {
               "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=MT"
+              "url": "https://gasprices.aaa.com/?state=NC"
             }
           ]
         },
         {
           "lane": "econ_daily",
-          "name": "Florida gas price",
-          "series": "KXAAAGASCDFL",
+          "name": "US gas price up",
+          "series": "KXAAAGASD",
           "sources": [
             {
               "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=FL"
+              "url": "https://gasprices.aaa.com/"
             }
           ]
         },
         {
           "lane": "econ_daily",
-          "name": "Rhode Island gas price",
-          "series": "KXAAAGASCDRI",
+          "name": "South Carolina gas price",
+          "series": "KXAAAGASDSC",
           "sources": [
             {
               "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=RI"
+              "url": "https://gasprices.aaa.com/?state=SC"
             }
           ]
         },
         {
           "lane": "econ_daily",
-          "name": "Oregon gas price",
-          "series": "KXAAAGASCDOR",
+          "name": "Arkansas gas price",
+          "series": "KXAAAGASDAR",
           "sources": [
             {
               "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=OR"
+              "url": "https://gasprices.aaa.com/?state=AR"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Hawaii gas price",
+          "series": "KXAAAGASCDHI",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=HI"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Connecticut gas price",
+          "series": "KXAAAGASDCT",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=CT"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "New York gas price",
+          "series": "KXAAAGASDNY",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=NY"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Missouri gas price",
+          "series": "KXAAAGASDMO",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=MO"
             }
           ]
         },
@@ -1697,34 +1590,12 @@
         },
         {
           "lane": "econ_daily",
-          "name": "New Mexico gas price",
-          "series": "KXAAAGASCDNM",
+          "name": "Truflation Deadlift Index",
+          "series": "KXTRUFDEAD",
           "sources": [
             {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=NM"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Montana gas price",
-          "series": "KXAAAGASCDMT",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=MT"
-            }
-          ]
-        },
-        {
-          "lane": "econ_daily",
-          "name": "Colorado gas price",
-          "series": "KXAAAGASCDCO",
-          "sources": [
-            {
-              "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=CO"
+              "name": "Truflation",
+              "url": "https://truflation.com/marketplace/deadlift-index"
             }
           ]
         },
@@ -1741,8 +1612,184 @@
         },
         {
           "lane": "econ_daily",
-          "name": "New Jersey gas prices",
-          "series": "KXAAAGASDNJ",
+          "name": "Michigan gas price",
+          "series": "KXAAAGASCDMI",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=MI"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Louisiana gas price",
+          "series": "KXAAAGASCDLA",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=LA"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Alabama gas price",
+          "series": "KXAAAGASCDAL",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=AL"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Minnesota gas price",
+          "series": "KXAAAGASCDMN",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=MN"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Idaho gas price",
+          "series": "KXAAAGASDID",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=ID"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Truflation AI & DePIN Index",
+          "series": "KXTRUFAIDP",
+          "sources": [
+            {
+              "name": "Truflation",
+              "url": "https://truflation.com/marketplace/ai-index"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Kansas gas price",
+          "series": "KXAAAGASDKS",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=KS"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Georgia gas price",
+          "series": "KXAAAGASCDGA",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=GA"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "TX gas price",
+          "series": "KXAAAGASDTX",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=TX"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "West Virginia gas price",
+          "series": "KXAAAGASDWV",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=WV"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Florida gas price",
+          "series": "KXAAAGASDFL",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=FL"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Truflation Breakfast Commodity Index",
+          "series": "KXTRUFBFST",
+          "sources": [
+            {
+              "name": "Truflation",
+              "url": "https://truflation.com/marketplace/truflation-breakfast-index"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Washington gas price",
+          "series": "KXAAAGASDWA",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=WA"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Wyoming gas price",
+          "series": "KXAAAGASCDWY",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=WY"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Ohio gas price",
+          "series": "KXAAAGASCDOH",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=OH"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "New York gas price",
+          "series": "KXAAAGASCDNY",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=NY"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "New Jersey gas price",
+          "series": "KXAAAGASCDNJ",
           "sources": [
             {
               "name": "AAA",
@@ -1752,656 +1799,87 @@
         },
         {
           "lane": "econ_daily",
-          "name": "Connecticut gas price",
-          "series": "KXAAAGASCDCT",
+          "name": "Virginia gas price",
+          "series": "KXAAAGASCDVA",
           "sources": [
             {
               "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=CT"
+              "url": "https://gasprices.aaa.com/?state=VA"
             }
           ]
         },
         {
           "lane": "econ_daily",
-          "name": "Delaware gas price",
-          "series": "KXAAAGASDDE",
+          "name": "Hawaii gas price",
+          "series": "KXAAAGASDHI",
           "sources": [
             {
               "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=DE"
+              "url": "https://gasprices.aaa.com/?state=HI"
             }
           ]
         },
         {
           "lane": "econ_daily",
-          "name": "New Mexico gas price",
-          "series": "KXAAAGASDNM",
+          "name": "Maine gas price",
+          "series": "KXAAAGASCDME",
           "sources": [
             {
               "name": "AAA",
-              "url": "https://gasprices.aaa.com/?state=NM"
+              "url": "https://gasprices.aaa.com/?state=ME"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Truflation Bitcoin Purchasing Power Index",
+          "series": "KXTRUFBPPI",
+          "sources": [
+            {
+              "name": "Truflation Bitcoin Purchasing Power Index",
+              "url": "https://truflation.com/marketplace/btc-pp-index"
+            }
+          ]
+        },
+        {
+          "lane": "econ_daily",
+          "name": "Montana gas price",
+          "series": "KXAAAGASDMT",
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/?state=MT"
             }
           ]
         }
       ],
       "error": null,
-      "last_run": "2026-11-23T04:30:56.194021+00:00",
-      "last_success": "2026-11-23T04:30:56.194021+00:00",
+      "last_run": "2026-12-20T13:29:25.023245+00:00",
+      "last_success": "2026-12-20T13:29:25.023245+00:00",
       "observations": [
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDWI"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDAZ"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXTRUFCPI"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDAZ"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDWV"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDNY"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDNY"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXTXERCOTPEAKD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDMI"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDNC"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDNE"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDOR"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXTRUFBPPI"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDNJ"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 0,
           "reasons": {},
           "series": "KXAAAGASDND"
         },
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDGA"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 0,
           "reasons": {},
-          "series": "KXAAAGASDWA"
+          "series": "KXAAAGASDAZ"
         },
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 0,
           "reasons": {},
           "series": "KXAAAGASDMN"
         },
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDHI"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDSD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDIN"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDTX"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDID"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDWA"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDMS"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDPA"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDME"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDDE"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXJPY"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDWI"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDRI"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDKS"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDSD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDNE"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDMI"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDVT"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDNV"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDNH"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDND"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 17,
-          "reasons": {
-            "Outside entry window": 17
-          },
-          "series": "KXAAAGASD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDMN"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDPA"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDID"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDIL"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDOK"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDWY"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDWY"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDTN"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDMD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDSC"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDUT"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXTSAD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXTRUFDEAD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDAR"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDAL"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDTX"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDTN"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDFL"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDNV"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDCA"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDMO"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDSC"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDMA"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDAR"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDAL"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDIN"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDGA"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDOK"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDVA"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDWV"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDME"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDVA"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDLA"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDKY"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDLA"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDMO"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 0,
           "reasons": {
@@ -2410,50 +1888,28 @@
           "series": "KXAAAGASCDMS"
         },
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 0,
           "reasons": {},
-          "series": "KXAAAGASDIL"
+          "series": "KXAAAGASDOH"
         },
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 21,
-          "reasons": {
-            "Outside entry window": 21
-          },
-          "series": "KXDIESELD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDUT"
+          "reasons": {},
+          "series": "KXAAAGASDRI"
         },
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXTRUFBFST"
+          "reasons": {},
+          "series": "KXAAAGASDSD"
         },
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDNH"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 0,
           "reasons": {
@@ -2462,78 +1918,16 @@
           "series": "KXTRUEV"
         },
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDIA"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDVT"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 0,
           "reasons": {
             "Unsupported or already-observed outcome": 1
           },
-          "series": "KXTRUFAIDP"
+          "series": "KXAAAGASCDIN"
         },
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDMD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXSOFRD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDOH"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDOH"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDHI"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDKS"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 0,
           "reasons": {
@@ -2542,80 +1936,21 @@
           "series": "KXAAAGASCDNC"
         },
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 0,
           "reasons": {},
-          "series": "KXAAAGASDCT"
+          "series": "KXAAAGASDIA"
         },
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 0,
           "reasons": {},
-          "series": "KXAAAGASDAK"
+          "series": "KXAAAGASDIN"
         },
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDIA"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDCO"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDCA"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDKY"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXAAAGASDMT"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDFL"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDRI"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 0,
           "reasons": {
@@ -2624,14 +1959,80 @@
           "series": "KXAAAGASCDOR"
         },
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 0,
           "reasons": {},
-          "series": "KXAAAGASDMA"
+          "series": "KXAAAGASDNJ"
         },
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDUT"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDSD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDNH"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDOK"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDMA"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDNV"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDTX"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDUT"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 0,
           "reasons": {
@@ -2640,7 +2041,156 @@
           "series": "KXAAAGASCDNM"
         },
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDOR"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDWI"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDLA"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDAZ"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDPA"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDNH"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDTN"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDDE"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDRI"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDAK"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXJPY"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDWY"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDKS"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDCA"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDGA"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDTN"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDAL"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXTRUFCPI"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDCA"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 0,
           "reasons": {
@@ -2649,32 +2199,77 @@
           "series": "KXAAAGASCDMT"
         },
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDCO"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAAAGASCDAK"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 0,
           "reasons": {},
-          "series": "KXAAAGASDNJ"
+          "series": "KXAAAGASDVA"
         },
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDPA"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDNE"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXTSAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDWI"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDWV"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDFL"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXTXERCOTPEAKD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 0,
           "reasons": {
@@ -2683,18 +2278,492 @@
           "series": "KXAAAGASCDCT"
         },
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 0,
           "reasons": {},
-          "series": "KXAAAGASDDE"
+          "series": "KXAAAGASDIL"
         },
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDMS"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDWA"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDVT"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDVT"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDNE"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDMI"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDND"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDOK"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDIL"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDCO"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDSC"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDME"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDMO"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDAR"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDKY"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 0,
           "reasons": {},
           "series": "KXAAAGASDNM"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDNV"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDCO"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDMD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXSOFRD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDMD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDDE"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 21,
+          "reasons": {
+            "Outside entry window": 21
+          },
+          "series": "KXDIESELD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDIA"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDID"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDKY"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDNC"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 17,
+          "reasons": {
+            "Outside entry window": 17
+          },
+          "series": "KXAAAGASD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDSC"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDAR"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDHI"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDCT"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDNY"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDMO"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDMA"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXTRUFDEAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDAK"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDMI"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDLA"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDAL"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDMN"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDID"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXTRUFAIDP"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDKS"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDGA"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDTX"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDWV"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDFL"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXTRUFBFST"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDWA"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDWY"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDOH"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDNY"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDNJ"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDVA"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDHI"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAAAGASCDME"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXTRUFBPPI"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXAAAGASDMT"
         }
       ],
       "picks": [
@@ -3211,8 +3280,11 @@
           "id": "KXAAAGASD-26NOV23-3.6350",
           "logged": "2026-11-23T01:30:53.127901+00:00",
           "name": "US gas price up",
+          "payout": 1.0,
           "price": 0.78,
+          "profit": 26.26,
           "series": "KXAAAGASD",
+          "settled": "2026-11-23T13:00:45.098733+00:00",
           "size": 100.0,
           "sources": [
             {
@@ -3220,8 +3292,74 @@
               "url": "https://gasprices.aaa.com/"
             }
           ],
-          "status": "open",
+          "status": "won",
           "title": "Above 3.6350"
+        },
+        {
+          "bid": 0.76,
+          "close": "2026-11-26T04:59:00Z",
+          "event": "KXAAAGASD-26NOV26",
+          "id": "KXAAAGASD-26NOV26-3.5550",
+          "logged": "2026-11-26T01:30:49.357602+00:00",
+          "name": "US gas price up",
+          "payout": 1.0,
+          "price": 0.77,
+          "profit": 27.81,
+          "series": "KXAAAGASD",
+          "settled": "2026-11-26T17:00:58.572513+00:00",
+          "size": 1138.81,
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/"
+            }
+          ],
+          "status": "won",
+          "title": "Above 3.5550"
+        },
+        {
+          "bid": 0.69,
+          "close": "2026-12-02T04:59:00Z",
+          "event": "KXAAAGASD-26DEC02",
+          "id": "KXAAAGASD-26DEC02-3.4950",
+          "logged": "2026-12-02T01:30:54.861465+00:00",
+          "name": "US gas price up",
+          "payout": 1.0,
+          "price": 0.7,
+          "profit": 39.92,
+          "series": "KXAAAGASD",
+          "settled": "2026-12-02T17:01:11.381239+00:00",
+          "size": 2008.0,
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/"
+            }
+          ],
+          "status": "won",
+          "title": "Above 3.4950"
+        },
+        {
+          "bid": 0.73,
+          "close": "2026-12-17T04:59:00Z",
+          "event": "KXAAAGASD-26DEC17",
+          "id": "KXAAAGASD-26DEC17-3.3650",
+          "logged": "2026-12-17T02:01:13.187450+00:00",
+          "name": "US gas price up",
+          "payout": 1.0,
+          "price": 0.75,
+          "profit": 31.04,
+          "series": "KXAAAGASD",
+          "settled": "2026-12-17T17:01:31.881603+00:00",
+          "size": 30.0,
+          "sources": [
+            {
+              "name": "AAA",
+              "url": "https://gasprices.aaa.com/"
+            }
+          ],
+          "status": "won",
+          "title": "Above 3.3650"
         }
       ]
     },
@@ -3429,170 +3567,12 @@
       "catalog": [
         {
           "lane": "finance_daily",
-          "name": "UST 5 Year Daily",
-          "series": "KXUST5A",
+          "name": "EUR/USD daily up/down",
+          "series": "KXEURUSDUD",
           "sources": [
             {
-              "name": "U.S. Department of the Treasury",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "S&P 500 close above/below",
-          "series": "KXINXAB",
-          "sources": [
-            {
-              "name": "For example, Google Finance",
-              "url": "https://www.google.com/finance/quote/.INX:INDEXSP?hl=en"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "UST 2 Year Daily",
-          "series": "KXUST2A",
-          "sources": [
-            {
-              "name": "U.S. Department of the Treasury",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "INXDUD",
-          "series": "KXINXDUD",
-          "sources": [
-            {
-              "name": "S&P Dow Jones Indices - S&P 500",
-              "url": "https://www.spglobal.com/spdji/en/indices/equity/sp-500/#overview"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "Nasdaq above/below",
-          "series": "KXNASDAQ100U",
-          "sources": [
-            {
-              "name": "For example, Google Finance",
-              "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ?hl=en"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "Nifty 50 daily close",
-          "series": "KXNIFTYD",
-          "sources": [
-            {
-              "name": "Trading View",
-              "url": "https://www.tradingview.com/symbols/NSE-NIFTY/"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "Shanghai Composite daily close",
-          "series": "KXSHCOMPD",
-          "sources": [
-            {
-              "name": "TradingView",
-              "url": "https://www.tradingview.com"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "EURUSD daily up down",
-          "series": "KXEURUSDD",
-          "sources": [
-            {
-              "name": "ICE",
-              "url": "https://www.ice.com/forex"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "NASDAQDUD",
-          "series": "KXNASDAQDUD",
-          "sources": [
-            {
-              "name": "For example, Google Finance",
-              "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ?hl=en"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "AUD/USD daily up/down",
-          "series": "KXAUDUSDUD",
-          "sources": [
-            {
-              "name": "Pyth - AUDUSD",
-              "url": "https://app.pyth.com/explore/FX.AUD%2FUSD?returnUrl=%2Fexplore%3Fsearch%3Daudusd%26state%3Dstable"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "Gold vs. Silver daily",
-          "series": "KXGOLDVSSILVERD",
-          "sources": [
-            {
-              "name": "Pyth - Gold",
-              "url": "https://pythdata.app/explore/Metal.XAU%2FUSD"
-            },
-            {
-              "name": "Pyth - Silver",
-              "url": "https://pythdata.app/explore/Metal.XAG%2FUSD"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "UST 10 Year Weekly",
-          "series": "KXUST10A",
-          "sources": [
-            {
-              "name": "U.S. Department of the Treasury",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "US 20Y Treasury yield daily",
-          "series": "KX20YRRATED",
-          "sources": [
-            {
-              "name": "Pyth",
-              "url": "https://Pyth.network"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "USD/JPY daily up/down",
-          "series": "KXUSDJPYUD",
-          "sources": [
-            {
-              "name": "Pyth - USDJPY",
-              "url": "https://app.pyth.com/explore/FX.USD%2FJPY?returnUrl=%2Fexplore%3Fsearch%3Dusdjpy%26state%3Dstable"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "GBP/USD daily up/down",
-          "series": "KXGBPUSDUD",
-          "sources": [
-            {
-              "name": "Pyth - GBPUSD",
-              "url": "https://app.pyth.com/explore/FX.GBP%2FUSD?returnUrl=%2Fexplore%3Fsearch%3Dgbpusd%26state%3Dstable"
+              "name": "Pyth - EURUSD",
+              "url": "https://app.pyth.com/explore/FX.EUR%2FUSD?returnUrl=%2Fexplore%3Fsearch%3DEURUSD%26state%3Dstable"
             }
           ]
         },
@@ -3609,160 +3589,6 @@
         },
         {
           "lane": "finance_daily",
-          "name": "Ibovespa daily close",
-          "series": "KXIBOVDAILY",
-          "sources": [
-            {
-              "name": "Trading View",
-              "url": "https://www.tradingview.com/symbols/INDEX-IBOV/"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "KOSPI 200 daily close",
-          "series": "KXKS200D",
-          "sources": [
-            {
-              "name": "TradingView",
-              "url": "https://www.tradingview.com"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "GBPUSD daily up down",
-          "series": "KXGBPUSDD",
-          "sources": [
-            {
-              "name": "ICE",
-              "url": "https://www.ice.com/forex"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "USDCHF Weekly",
-          "series": "KXUSDCHFAD",
-          "sources": [
-            {
-              "name": "Pyth - USDCHF",
-              "url": "https://app.pyth.com/explore/FX.USD%2FCHF?returnUrl=%2Fexplore%3Fsearch%3Dusdchf%26state%3Dstable"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "Nasdaq up",
-          "series": "KXNASDAQ100Z",
-          "sources": [
-            {
-              "name": "For example, Google Finance",
-              "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ?hl=en"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "Nikkei 225 daily close",
-          "series": "KXN225D",
-          "sources": [
-            {
-              "name": "Trading View",
-              "url": "https://www.tradingview.com/symbols/INDEX-NKY/"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "EURO STOXX 50 daily close",
-          "series": "KXSX5ED",
-          "sources": [
-            {
-              "name": "TradingView",
-              "url": "https://www.tradingview.com"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "USDNOK Daily ",
-          "series": "KXUSDNOKAD",
-          "sources": [
-            {
-              "name": "Pyth - USDNOK",
-              "url": "https://app.pyth.com/explore/FX.USD%2FNOK?returnUrl=%2Fexplore%3Fsearch%3Dusdnok%26state%3Dstable"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "UST 7 Year Daily",
-          "series": "KXUST7A",
-          "sources": [
-            {
-              "name": "U.S. Department of the Treasury",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "USDINR Weekly",
-          "series": "KXUSDINRAD",
-          "sources": [
-            {
-              "name": "Pyth - USDINR",
-              "url": "https://app.pyth.com/explore/FX.USD%2FINR?returnUrl=%2Fexplore%3Fsearch%3DUSDINR%26state%3Dstable"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "USD/CAD daily up/down",
-          "series": "KXUSDCADUD",
-          "sources": [
-            {
-              "name": "Pyth - USDCAD",
-              "url": "https://app.pyth.com/explore/FX.USD%2FCAD?returnUrl=%2Fexplore%3Fsearch%3Dusdcad%26state%3Dstable"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "UST 30 Year Daily",
-          "series": "KXUST30A",
-          "sources": [
-            {
-              "name": "U.S. Department of the Treasury",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "EURUSD daily ",
-          "series": "KXEURUSDAD",
-          "sources": [
-            {
-              "name": "Pyth - EURUSD",
-              "url": "https://app.pyth.com/explore/FX.EUR%2FUSD?returnUrl=%2Fexplore%3Fsearch%3DEURUSD%26state%3Dstable"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "Treasury 10Y daily yield",
-          "series": "KXTNOTED",
-          "sources": [
-            {
-              "name": "U.S. Department of the Treasury",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
           "name": "AUDUSD Daily",
           "series": "KXAUDUSDAD",
           "sources": [
@@ -3774,34 +3600,34 @@
         },
         {
           "lane": "finance_daily",
-          "name": "USDBRL Daily ",
-          "series": "KXUSDBRLAD",
+          "name": "UST 10 Year Weekly",
+          "series": "KXUST10A",
           "sources": [
             {
-              "name": "Pyth - USDBRL",
-              "url": "https://app.pyth.com/explore/FX.USD%2FBRL?returnUrl=%2Fexplore%3Fsearch%3DUSDBRL%26state%3Dstable"
+              "name": "U.S. Department of the Treasury",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
             }
           ]
         },
         {
           "lane": "finance_daily",
-          "name": "S&P 500 up",
-          "series": "KXINXZ",
+          "name": "USDTWD Daily",
+          "series": "KXUSDTWDAD",
           "sources": [
             {
-              "name": "For example, Google Finance",
-              "url": "https://www.google.com/finance/quote/.INX:INDEXSP?hl=en"
+              "name": "Pyth - USDTWD",
+              "url": "https://app.pyth.com/explore/FX.USD%2FTWD"
             }
           ]
         },
         {
           "lane": "finance_daily",
-          "name": "USDJPY Daily",
-          "series": "KXUSDJPYAD",
+          "name": "EUR/USD daily range",
+          "series": "KXEURUSD",
           "sources": [
             {
-              "name": "Pyth - USDJPY",
-              "url": "https://app.pyth.com/explore/FX.USD%2FJPY?returnUrl=%2Fexplore%3Fsearch%3Dusdjpy%26state%3Dstable"
+              "name": "ICE ",
+              "url": "https://www.tradingview.com/symbols/EURUSD/?exchange=FX_IDC"
             }
           ]
         },
@@ -3818,8 +3644,52 @@
         },
         {
           "lane": "finance_daily",
-          "name": "S&P 500 above/below",
-          "series": "KXINXU",
+          "name": "AUD/USD daily up/down",
+          "series": "KXAUDUSDUD",
+          "sources": [
+            {
+              "name": "Pyth - AUDUSD",
+              "url": "https://app.pyth.com/explore/FX.AUD%2FUSD?returnUrl=%2Fexplore%3Fsearch%3Daudusd%26state%3Dstable"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "USDPLN Daily",
+          "series": "KXUSDPLNAD",
+          "sources": [
+            {
+              "name": "Pyth - USDPLN",
+              "url": "https://app.pyth.com/explore/FX.USD%2FPLN"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "USDINR Weekly",
+          "series": "KXUSDINRAD",
+          "sources": [
+            {
+              "name": "Pyth - USDINR",
+              "url": "https://app.pyth.com/explore/FX.USD%2FINR?returnUrl=%2Fexplore%3Fsearch%3DUSDINR%26state%3Dstable"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "USD/JPY daily up/down",
+          "series": "KXUSDJPYUD",
+          "sources": [
+            {
+              "name": "Pyth - USDJPY",
+              "url": "https://app.pyth.com/explore/FX.USD%2FJPY?returnUrl=%2Fexplore%3Fsearch%3Dusdjpy%26state%3Dstable"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "INXDUD",
+          "series": "KXINXDUD",
           "sources": [
             {
               "name": "S&P Dow Jones Indices - S&P 500",
@@ -3829,12 +3699,122 @@
         },
         {
           "lane": "finance_daily",
-          "name": "EUR/USD daily range",
-          "series": "KXEURUSD",
+          "name": "2YR Test",
+          "series": "KX2YTEST",
+          "sources": [
+            {
+              "name": "Pyth - 2Y UST",
+              "url": "https://app.pyth.com/explore/InterestRate.US2Y"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "EUR/USD",
+          "series": "KXEUROIMF",
+          "sources": [
+            {
+              "name": "International Monetary Fund",
+              "url": "https://www.imf.org/external/np/fin/data/rms_rep.aspx"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "EURO STOXX 50 daily close",
+          "series": "KXSX5ED",
+          "sources": [
+            {
+              "name": "TradingView",
+              "url": "https://www.tradingview.com"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "NZDUSD Daily",
+          "series": "KXNZDUSDAD",
+          "sources": [
+            {
+              "name": "Pyth - NZDUSD",
+              "url": "https://app.pyth.com/explore/FX.NZD%2FUSD?returnUrl=%2Fexplore%3Fsearch%3Dnzdusd%26state%3Dstable"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "USD/JPY daily range",
+          "series": "KXUSDJPY",
           "sources": [
             {
               "name": "ICE ",
-              "url": "https://www.tradingview.com/symbols/EURUSD/?exchange=FX_IDC"
+              "url": "https://www.tradingview.com/symbols/USDJPY/?exchange=FX_IDC"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "USDTRY Daily",
+          "series": "KXUSDTRYAD",
+          "sources": [
+            {
+              "name": "Pyth - USDTRY",
+              "url": "https://app.pyth.com/explore/FX.USD%2FTRY"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "USDHUF Daily",
+          "series": "KXUSDHUFAD",
+          "sources": [
+            {
+              "name": "Pyth - USDHUF",
+              "url": "https://app.pyth.com/explore/FX.USD%2FHUF"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "USDHKD Daily",
+          "series": "KXUSDHKDAD",
+          "sources": [
+            {
+              "name": "Pyth - USDHKD",
+              "url": "https://app.pyth.com/explore/FX.USD%2FHKD"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "USDMYR Daily",
+          "series": "KXUSDMYRAD",
+          "sources": [
+            {
+              "name": "Pyth - USDMYR",
+              "url": "https://app.pyth.com/explore/FX.USD%2FMYR"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "Nifty 50 daily close",
+          "series": "KXNIFTYD",
+          "sources": [
+            {
+              "name": "Trading View",
+              "url": "https://www.tradingview.com/symbols/NSE-NIFTY/"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "KOSPI 200 daily close",
+          "series": "KXKS200D",
+          "sources": [
+            {
+              "name": "TradingView",
+              "url": "https://www.tradingview.com"
             }
           ]
         },
@@ -3862,34 +3842,177 @@
         },
         {
           "lane": "finance_daily",
-          "name": "EUR/USD",
-          "series": "KXEUROIMF",
+          "name": "USDBRL Daily ",
+          "series": "KXUSDBRLAD",
           "sources": [
             {
-              "name": "International Monetary Fund",
-              "url": "https://www.imf.org/external/np/fin/data/rms_rep.aspx"
+              "name": "Pyth - USDBRL",
+              "url": "https://app.pyth.com/explore/FX.USD%2FBRL?returnUrl=%2Fexplore%3Fsearch%3DUSDBRL%26state%3Dstable"
             }
           ]
         },
         {
           "lane": "finance_daily",
-          "name": "NZDUSD Daily",
-          "series": "KXNZDUSDAD",
+          "name": "UST 2 Year Daily",
+          "series": "KXUST2A",
           "sources": [
             {
-              "name": "Pyth - NZDUSD",
-              "url": "https://app.pyth.com/explore/FX.NZD%2FUSD?returnUrl=%2Fexplore%3Fsearch%3Dnzdusd%26state%3Dstable"
+              "name": "U.S. Department of the Treasury",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
             }
           ]
         },
         {
           "lane": "finance_daily",
-          "name": "GBPUSD Daily",
-          "series": "KXGBPUSDAD",
+          "name": "USDIDR Daily",
+          "series": "KXUSDIDRAD",
           "sources": [
             {
-              "name": "Pyth - GBPUSD",
-              "url": "https://app.pyth.com/explore/FX.GBP%2FUSD?returnUrl=%2Fexplore%3Fsearch%3Dgbpusd%26state%3Dstable"
+              "name": "Pyth - USDIDR",
+              "url": "https://app.pyth.com/explore/FX.USD%2FIDR"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "USDJPY Daily",
+          "series": "KXUSDJPYAD",
+          "sources": [
+            {
+              "name": "Pyth - USDJPY",
+              "url": "https://app.pyth.com/explore/FX.USD%2FJPY?returnUrl=%2Fexplore%3Fsearch%3Dusdjpy%26state%3Dstable"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "USD/CAD daily up/down",
+          "series": "KXUSDCADUD",
+          "sources": [
+            {
+              "name": "Pyth - USDCAD",
+              "url": "https://app.pyth.com/explore/FX.USD%2FCAD?returnUrl=%2Fexplore%3Fsearch%3Dusdcad%26state%3Dstable"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "Nasdaq up",
+          "series": "KXNASDAQ100Z",
+          "sources": [
+            {
+              "name": "For example, Google Finance",
+              "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ?hl=en"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "Treasury 10Y daily yield",
+          "series": "KXTNOTED",
+          "sources": [
+            {
+              "name": "U.S. Department of the Treasury",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "NASDAQDUD",
+          "series": "KXNASDAQDUD",
+          "sources": [
+            {
+              "name": "For example, Google Finance",
+              "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ?hl=en"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "EURUSD daily up down",
+          "series": "KXEURUSDD",
+          "sources": [
+            {
+              "name": "ICE",
+              "url": "https://www.ice.com/forex"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "USDCNY Daily",
+          "series": "KXUSDCNYAD",
+          "sources": [
+            {
+              "name": "Pyth - USDCNY",
+              "url": "https://app.pyth.com/explore/FX.USD%2FCNY"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "S&P 500 up",
+          "series": "KXINXZ",
+          "sources": [
+            {
+              "name": "For example, Google Finance",
+              "url": "https://www.google.com/finance/quote/.INX:INDEXSP?hl=en"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "Nasdaq above/below",
+          "series": "KXNASDAQ100U",
+          "sources": [
+            {
+              "name": "For example, Google Finance",
+              "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ?hl=en"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "GBPUSD daily up down",
+          "series": "KXGBPUSDD",
+          "sources": [
+            {
+              "name": "ICE",
+              "url": "https://www.ice.com/forex"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "UST 5 Year Daily",
+          "series": "KXUST5A",
+          "sources": [
+            {
+              "name": "U.S. Department of the Treasury",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "USDPHP Daily",
+          "series": "KXUSDPHPAD",
+          "sources": [
+            {
+              "name": "Pyth - USDPHP",
+              "url": "https://app.pyth.com/explore/FX.USD%2FPHP"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "Russell 2000 daily close",
+          "series": "KXRUTD",
+          "sources": [
+            {
+              "name": "Trading View",
+              "url": "https://www.tradingview.com/symbols/TVC-RUT/"
             }
           ]
         },
@@ -3906,56 +4029,34 @@
         },
         {
           "lane": "finance_daily",
-          "name": "British Pound/US Dollar exchange rate ",
-          "series": "KXGBP",
+          "name": "UST 7 Year Daily",
+          "series": "KXUST7A",
           "sources": [
             {
-              "name": "International Monetary Fund",
-              "url": "https://www.imf.org/external/np/fin/data/rms_rep.aspx"
+              "name": "U.S. Department of the Treasury",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
             }
           ]
         },
         {
           "lane": "finance_daily",
-          "name": "2YR Test",
-          "series": "KX2YTEST",
+          "name": "USDKRW Daily",
+          "series": "KXUSDKRWAD",
           "sources": [
             {
-              "name": "Pyth - 2Y UST",
-              "url": "https://app.pyth.com/explore/InterestRate.US2Y"
+              "name": "Pyth - USDKRW",
+              "url": "https://app.pyth.com/explore/FX.USD%2FKRW"
             }
           ]
         },
         {
           "lane": "finance_daily",
-          "name": "S&P 500 range",
-          "series": "KXINX",
+          "name": "USDCZK Daily",
+          "series": "KXUSDCZKAD",
           "sources": [
             {
-              "name": "S&P Dow Jones Indices - S&P 500",
-              "url": "https://www.spglobal.com/spdji/en/indices/equity/sp-500/#overview"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "USD/JPY daily range",
-          "series": "KXUSDJPY",
-          "sources": [
-            {
-              "name": "ICE ",
-              "url": "https://www.tradingview.com/symbols/USDJPY/?exchange=FX_IDC"
-            }
-          ]
-        },
-        {
-          "lane": "finance_daily",
-          "name": "EUR/USD daily up/down",
-          "series": "KXEURUSDUD",
-          "sources": [
-            {
-              "name": "Pyth - EURUSD",
-              "url": "https://app.pyth.com/explore/FX.EUR%2FUSD?returnUrl=%2Fexplore%3Fsearch%3DEURUSD%26state%3Dstable"
+              "name": "Pyth - USDCZK",
+              "url": "https://app.pyth.com/explore/FX.USD%2FCZK"
             }
           ]
         },
@@ -3972,6 +4073,87 @@
         },
         {
           "lane": "finance_daily",
+          "name": "USDCHF Weekly",
+          "series": "KXUSDCHFAD",
+          "sources": [
+            {
+              "name": "Pyth - USDCHF",
+              "url": "https://app.pyth.com/explore/FX.USD%2FCHF?returnUrl=%2Fexplore%3Fsearch%3Dusdchf%26state%3Dstable"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "USDSGD Daily",
+          "series": "KXUSDSGDAD",
+          "sources": [
+            {
+              "name": "Pyth - USDSGD",
+              "url": "https://app.pyth.com/explore/FX.USD%2FSGD"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "USDCNH Daily",
+          "series": "KXUSDCNHAD",
+          "sources": [
+            {
+              "name": "Pyth - USDCNH",
+              "url": "https://app.pyth.com/explore/FX.USD%2FCNH"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "USDZAR Daily",
+          "series": "KXUSDZARAD",
+          "sources": [
+            {
+              "name": "Pyth - USDZAR",
+              "url": "https://app.pyth.com/explore/FX.USD%2FZAR"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "GBPUSD Daily",
+          "series": "KXGBPUSDAD",
+          "sources": [
+            {
+              "name": "Pyth - GBPUSD",
+              "url": "https://app.pyth.com/explore/FX.GBP%2FUSD?returnUrl=%2Fexplore%3Fsearch%3Dgbpusd%26state%3Dstable"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "S&P 500 above/below",
+          "series": "KXINXU",
+          "sources": [
+            {
+              "name": "S&P Dow Jones Indices - S&P 500",
+              "url": "https://www.spglobal.com/spdji/en/indices/equity/sp-500/#overview"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "Gold vs. Silver daily",
+          "series": "KXGOLDVSSILVERD",
+          "sources": [
+            {
+              "name": "Pyth - Gold",
+              "url": "https://pythdata.app/explore/Metal.XAU%2FUSD"
+            },
+            {
+              "name": "Pyth - Silver",
+              "url": "https://pythdata.app/explore/Metal.XAG%2FUSD"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
           "name": "Nasdaq range",
           "series": "KXNASDAQ100",
           "sources": [
@@ -3983,19 +4165,151 @@
         },
         {
           "lane": "finance_daily",
-          "name": "Russell 2000 daily close",
-          "series": "KXRUTD",
+          "name": "GBP/USD daily up/down",
+          "series": "KXGBPUSDUD",
+          "sources": [
+            {
+              "name": "Pyth - GBPUSD",
+              "url": "https://app.pyth.com/explore/FX.GBP%2FUSD?returnUrl=%2Fexplore%3Fsearch%3Dgbpusd%26state%3Dstable"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "EURUSD daily ",
+          "series": "KXEURUSDAD",
+          "sources": [
+            {
+              "name": "Pyth - EURUSD",
+              "url": "https://app.pyth.com/explore/FX.EUR%2FUSD?returnUrl=%2Fexplore%3Fsearch%3DEURUSD%26state%3Dstable"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "S&P 500 daily thresholds",
+          "series": "KXINXTHRESHOLD",
+          "sources": [
+            {
+              "name": "S&P Dow Jones Indices - S&P 500",
+              "url": "https://www.spglobal.com/spdji/en/indices/equity/sp-500/#overview"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "S&P 500 range",
+          "series": "KXINX",
+          "sources": [
+            {
+              "name": "S&P Dow Jones Indices - S&P 500",
+              "url": "https://www.spglobal.com/spdji/en/indices/equity/sp-500/#overview"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "Shanghai Composite daily close",
+          "series": "KXSHCOMPD",
+          "sources": [
+            {
+              "name": "TradingView",
+              "url": "https://www.tradingview.com"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "USDTHB Daily",
+          "series": "KXUSDTHBAD",
+          "sources": [
+            {
+              "name": "Pyth - USDTHB",
+              "url": "https://app.pyth.com/explore/FX.USD%2FTHB"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "S&P 500 close above/below",
+          "series": "KXINXAB",
+          "sources": [
+            {
+              "name": "For example, Google Finance",
+              "url": "https://www.google.com/finance/quote/.INX:INDEXSP?hl=en"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "Ibovespa daily close",
+          "series": "KXIBOVDAILY",
           "sources": [
             {
               "name": "Trading View",
-              "url": "https://www.tradingview.com/symbols/TVC-RUT/"
+              "url": "https://www.tradingview.com/symbols/INDEX-IBOV/"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "British Pound/US Dollar exchange rate ",
+          "series": "KXGBP",
+          "sources": [
+            {
+              "name": "International Monetary Fund",
+              "url": "https://www.imf.org/external/np/fin/data/rms_rep.aspx"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "UST 30 Year Daily",
+          "series": "KXUST30A",
+          "sources": [
+            {
+              "name": "U.S. Department of the Treasury",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "Nikkei 225 daily close",
+          "series": "KXN225D",
+          "sources": [
+            {
+              "name": "Trading View",
+              "url": "https://www.tradingview.com/symbols/INDEX-NKY/"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "US 20Y Treasury yield daily",
+          "series": "KX20YRRATED",
+          "sources": [
+            {
+              "name": "Pyth",
+              "url": "https://Pyth.network"
+            }
+          ]
+        },
+        {
+          "lane": "finance_daily",
+          "name": "USDNOK Daily ",
+          "series": "KXUSDNOKAD",
+          "sources": [
+            {
+              "name": "Pyth - USDNOK",
+              "url": "https://app.pyth.com/explore/FX.USD%2FNOK?returnUrl=%2Fexplore%3Fsearch%3Dusdnok%26state%3Dstable"
             }
           ]
         }
       ],
       "error": null,
-      "last_run": "2026-11-23T04:30:56.194021+00:00",
-      "last_success": "2026-11-23T04:30:56.194021+00:00",
+      "last_run": "2026-12-20T13:29:25.023245+00:00",
+      "last_success": "2026-12-20T13:29:25.023245+00:00",
       "observations": [
         {
           "at": "2026-11-10T13:32:35.645857+00:00",
@@ -4142,425 +4456,7 @@
           "series": "KXMFTD"
         },
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 15,
-          "reasons": {
-            "Outside entry window": 15
-          },
-          "series": "KXUST5A"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXINXAB"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 15,
-          "reasons": {
-            "Outside entry window": 15
-          },
-          "series": "KXUST2A"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 1,
-          "reasons": {
-            "Outside entry window": 1
-          },
-          "series": "KXINXDUD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 2880,
-          "reasons": {
-            "Outside entry window": 2880
-          },
-          "series": "KXNASDAQ100U"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXNIFTYD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXSHCOMPD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXEURUSDD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 1,
-          "reasons": {
-            "Outside entry window": 1
-          },
-          "series": "KXNASDAQDUD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAUDUSDUD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXGOLDVSSILVERD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 15,
-          "reasons": {
-            "Outside entry window": 15
-          },
-          "series": "KXUST10A"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KX20YRRATED"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXUSDJPYUD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXGBPUSDUD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXHSID"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXIBOVDAILY"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXKS200D"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXGBPUSDD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXUSDCHFAD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXNASDAQ100Z"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXN225D"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXSX5ED"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXUSDNOKAD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 15,
-          "reasons": {
-            "Outside entry window": 15
-          },
-          "series": "KXUST7A"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXUSDINRAD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXUSDCADUD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 15,
-          "reasons": {
-            "Outside entry window": 15
-          },
-          "series": "KXUST30A"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXEURUSDAD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXTNOTED"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXAUDUSDAD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXUSDBRLAD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {},
-          "series": "KXINXZ"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXUSDJPYAD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXUSDJPYD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 770,
-          "reasons": {
-            "Outside entry window": 770
-          },
-          "series": "KXINXU"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXEURUSD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXUSDCADAD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXFTSED"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXEUROIMF"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXNZDUSDAD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXGBPUSDAD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXUSDMXNAD"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXGBP"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KX2YTEST"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 60,
-          "reasons": {
-            "Not an active above-threshold binary contract": 58,
-            "Outside entry window": 2
-          },
-          "series": "KXINX"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 0,
-          "reasons": {
-            "Unsupported or already-observed outcome": 1
-          },
-          "series": "KXUSDJPY"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 0,
           "reasons": {
@@ -4569,7 +4465,391 @@
           "series": "KXEURUSDUD"
         },
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXHSID"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAUDUSDAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXUST10A"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDTWDAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXEURUSD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDJPYD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXAUDUSDUD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDPLNAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDINRAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDJPYUD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 1,
+          "reasons": {
+            "Outside entry window": 1
+          },
+          "series": "KXINXDUD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KX2YTEST"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXEUROIMF"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXSX5ED"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXNZDUSDAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDJPY"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDTRYAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDHUFAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDHKDAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDMYRAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXNIFTYD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXKS200D"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDCADAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXFTSED"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDBRLAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXUST2A"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDIDRAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDJPYAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDCADUD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXNASDAQ100Z"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXTNOTED"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 1,
+          "reasons": {
+            "Outside entry window": 1
+          },
+          "series": "KXNASDAQDUD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXEURUSDD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDCNYAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXINXZ"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 2800,
+          "reasons": {
+            "Outside entry window": 2800
+          },
+          "series": "KXNASDAQ100U"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXGBPUSDD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXUST5A"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDPHPAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXRUTD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDMXNAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXUST7A"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDKRWAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDCZKAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 0,
           "reasons": {
@@ -4578,23 +4858,191 @@
           "series": "KXNDQDUD"
         },
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
-          "eligible": 0,
-          "listed": 60,
-          "reasons": {
-            "Not an active above-threshold binary contract": 58,
-            "Outside entry window": 2
-          },
-          "series": "KXNASDAQ100"
-        },
-        {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 0,
           "reasons": {
             "Unsupported or already-observed outcome": 1
           },
-          "series": "KXRUTD"
+          "series": "KXUSDCHFAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDSGDAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDCNHAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDZARAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXGBPUSDAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 560,
+          "reasons": {
+            "Outside entry window": 560
+          },
+          "series": "KXINXU"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXGOLDVSSILVERD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 30,
+          "reasons": {
+            "Not an active above-threshold binary contract": 29,
+            "Outside entry window": 1
+          },
+          "series": "KXNASDAQ100"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXGBPUSDUD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXEURUSDAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXINXTHRESHOLD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 30,
+          "reasons": {
+            "Not an active above-threshold binary contract": 29,
+            "Outside entry window": 1
+          },
+          "series": "KXINX"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXSHCOMPD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDTHBAD"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXINXAB"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXIBOVDAILY"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXGBP"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {},
+          "series": "KXUST30A"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXN225D"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KX20YRRATED"
+        },
+        {
+          "at": "2026-12-20T13:29:25.023245+00:00",
+          "eligible": 0,
+          "listed": 0,
+          "reasons": {
+            "Unsupported or already-observed outcome": 1
+          },
+          "series": "KXUSDNOKAD"
         }
       ],
       "picks": [
@@ -4670,8 +5118,8 @@
   "nc": {
     "econ_nc_no": {
       "error": null,
-      "last_run": "2026-11-23T04:30:56.194021+00:00",
-      "last_success": "2026-11-23T04:30:56.194021+00:00",
+      "last_run": "2026-12-20T13:29:25.023245+00:00",
+      "last_success": "2026-12-20T13:29:25.023245+00:00",
       "observations": [
         {
           "at": "2026-11-06T18:30:25.319688+00:00",
@@ -5119,11 +5567,11 @@
     },
     "econ_nc_yes": {
       "error": null,
-      "last_run": "2026-11-23T04:30:56.194021+00:00",
-      "last_success": "2026-11-23T04:30:56.194021+00:00",
+      "last_run": "2026-12-20T13:29:25.023245+00:00",
+      "last_success": "2026-12-20T13:29:25.023245+00:00",
       "observations": [
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 17,
           "logged": 0,
@@ -5133,7 +5581,7 @@
           "series": "KXAAAGASD"
         },
         {
-          "at": "2026-11-23T04:30:56.194021+00:00",
+          "at": "2026-12-20T13:29:25.023245+00:00",
           "eligible": 0,
           "listed": 21,
           "logged": 0,
@@ -5414,6 +5862,444 @@
           "size": 2000.75,
           "status": "won",
           "title": "Above $5.840",
+          "yes_ask": 0.98,
+          "yes_bid": 0.97
+        },
+        {
+          "bid": 0.96,
+          "close": "2026-11-25T04:59:00Z",
+          "event": "KXDIESELD-26NOV25",
+          "id": "KXDIESELD-26NOV25-T5.760",
+          "lane": "econ_nc_yes",
+          "logged": "2026-11-25T03:45:51.243901+00:00",
+          "minutes_to_close": 73.1,
+          "name": "Diesel price (daily)",
+          "payout": 1.0,
+          "price": 0.97,
+          "profit": 2.88,
+          "series": "KXDIESELD",
+          "settled": "2026-11-25T15:43:13.994252+00:00",
+          "side": "yes",
+          "size": 1000.35,
+          "status": "won",
+          "title": "Above $5.760",
+          "yes_ask": 0.97,
+          "yes_bid": 0.96
+        },
+        {
+          "bid": 0.97,
+          "close": "2026-11-26T04:59:00Z",
+          "event": "KXDIESELD-26NOV26",
+          "id": "KXDIESELD-26NOV26-T5.720",
+          "lane": "econ_nc_yes",
+          "logged": "2026-11-26T03:45:56.947933+00:00",
+          "minutes_to_close": 73.1,
+          "name": "Diesel price (daily)",
+          "payout": 1.0,
+          "price": 0.98,
+          "profit": 1.9,
+          "series": "KXDIESELD",
+          "settled": "2026-11-26T17:00:58.572513+00:00",
+          "side": "yes",
+          "size": 990.24,
+          "status": "won",
+          "title": "Above $5.720",
+          "yes_ask": 0.98,
+          "yes_bid": 0.97
+        },
+        {
+          "bid": 0.93,
+          "close": "2026-11-27T04:59:00Z",
+          "event": "KXAAAGASD-26NOV27",
+          "id": "KXAAAGASD-26NOV27-3.5450",
+          "lane": "econ_nc_yes",
+          "logged": "2026-11-27T03:46:05.984594+00:00",
+          "minutes_to_close": 72.9,
+          "name": "US gas price (AAA national average)",
+          "payout": 1.0,
+          "price": 0.94,
+          "profit": 5.94,
+          "series": "KXAAAGASD",
+          "settled": "2026-11-27T12:37:28.772193+00:00",
+          "side": "yes",
+          "size": 3023.0,
+          "status": "won",
+          "title": "Above 3.5450",
+          "yes_ask": 0.94,
+          "yes_bid": 0.93
+        },
+        {
+          "bid": 0.95,
+          "close": "2026-11-27T04:59:00Z",
+          "event": "KXDIESELD-26NOV27",
+          "id": "KXDIESELD-26NOV27-T5.700",
+          "lane": "econ_nc_yes",
+          "logged": "2026-11-27T03:46:05.984594+00:00",
+          "minutes_to_close": 72.9,
+          "name": "Diesel price (daily)",
+          "payout": 1.0,
+          "price": 0.96,
+          "profit": 3.88,
+          "series": "KXDIESELD",
+          "settled": "2026-11-27T17:01:03.092927+00:00",
+          "side": "yes",
+          "size": 1000.89,
+          "status": "won",
+          "title": "Above $5.700",
+          "yes_ask": 0.96,
+          "yes_bid": 0.95
+        },
+        {
+          "bid": 0.87,
+          "close": "2026-11-28T04:59:00Z",
+          "event": "KXAAAGASD-26NOV28",
+          "id": "KXAAAGASD-26NOV28-3.5300",
+          "lane": "econ_nc_yes",
+          "logged": "2026-11-28T03:45:54.570145+00:00",
+          "minutes_to_close": 73.1,
+          "name": "US gas price (AAA national average)",
+          "payout": 1.0,
+          "price": 0.9,
+          "profit": 10.34,
+          "series": "KXAAAGASD",
+          "settled": "2026-11-28T13:10:08.315231+00:00",
+          "side": "yes",
+          "size": 1282.7,
+          "status": "won",
+          "title": "Above 3.5300",
+          "yes_ask": 0.9,
+          "yes_bid": 0.87
+        },
+        {
+          "bid": 0.88,
+          "close": "2026-11-28T04:59:00Z",
+          "event": "KXDIESELD-26NOV28",
+          "id": "KXDIESELD-26NOV28-T5.665",
+          "lane": "econ_nc_yes",
+          "logged": "2026-11-28T03:45:54.570145+00:00",
+          "minutes_to_close": 73.1,
+          "name": "Diesel price (daily)",
+          "payout": 1.0,
+          "price": 0.9,
+          "profit": 10.34,
+          "series": "KXDIESELD",
+          "settled": "2026-11-28T21:00:08.291581+00:00",
+          "side": "yes",
+          "size": 1000.86,
+          "status": "won",
+          "title": "Above $5.665",
+          "yes_ask": 0.9,
+          "yes_bid": 0.88
+        },
+        {
+          "bid": 0.95,
+          "close": "2026-11-29T04:59:00Z",
+          "event": "KXDIESELD-26NOV29",
+          "id": "KXDIESELD-26NOV29-T5.655",
+          "lane": "econ_nc_yes",
+          "logged": "2026-11-29T03:45:59.209536+00:00",
+          "minutes_to_close": 73.0,
+          "name": "Diesel price (daily)",
+          "payout": 1.0,
+          "price": 0.96,
+          "profit": 3.88,
+          "series": "KXDIESELD",
+          "settled": "2026-11-29T19:22:23.193667+00:00",
+          "side": "yes",
+          "size": 3500.0,
+          "status": "won",
+          "title": "Above $5.655",
+          "yes_ask": 0.96,
+          "yes_bid": 0.95
+        },
+        {
+          "bid": 0.95,
+          "close": "2026-11-30T04:59:00Z",
+          "event": "KXAAAGASD-26NOV30",
+          "id": "KXAAAGASD-26NOV30-3.5050",
+          "lane": "econ_nc_yes",
+          "logged": "2026-11-30T03:45:56.346908+00:00",
+          "minutes_to_close": 73.1,
+          "name": "US gas price (AAA national average)",
+          "payout": 1.0,
+          "price": 0.96,
+          "profit": 3.88,
+          "series": "KXAAAGASD",
+          "settled": "2026-11-30T17:01:07.782701+00:00",
+          "side": "yes",
+          "size": 2052.0,
+          "status": "won",
+          "title": "Above 3.5050",
+          "yes_ask": 0.96,
+          "yes_bid": 0.95
+        },
+        {
+          "bid": 0.94,
+          "close": "2026-11-30T04:59:00Z",
+          "event": "KXDIESELD-26NOV30",
+          "id": "KXDIESELD-26NOV30-T5.630",
+          "lane": "econ_nc_yes",
+          "logged": "2026-11-30T03:45:56.346908+00:00",
+          "minutes_to_close": 73.1,
+          "name": "Diesel price (daily)",
+          "payout": 1.0,
+          "price": 0.96,
+          "profit": 3.88,
+          "series": "KXDIESELD",
+          "settled": "2026-11-30T17:01:07.782701+00:00",
+          "side": "yes",
+          "size": 2000.88,
+          "status": "won",
+          "title": "Above $5.630",
+          "yes_ask": 0.96,
+          "yes_bid": 0.94
+        },
+        {
+          "bid": 0.97,
+          "close": "2026-12-01T04:59:00Z",
+          "event": "KXAAAGASD-26DEC01",
+          "id": "KXAAAGASD-26DEC01-3.4850",
+          "lane": "econ_nc_yes",
+          "logged": "2026-12-01T03:46:03.431317+00:00",
+          "minutes_to_close": 72.9,
+          "name": "US gas price (AAA national average)",
+          "payout": 1.0,
+          "price": 0.98,
+          "profit": 1.9,
+          "series": "KXAAAGASD",
+          "settled": "2026-12-01T17:01:08.909833+00:00",
+          "side": "yes",
+          "size": 1364.45,
+          "status": "won",
+          "title": "Above 3.4850",
+          "yes_ask": 0.98,
+          "yes_bid": 0.97
+        },
+        {
+          "bid": 0.97,
+          "close": "2026-12-01T04:59:00Z",
+          "event": "KXDIESELD-26DEC01",
+          "id": "KXDIESELD-26DEC01-T5.610",
+          "lane": "econ_nc_yes",
+          "logged": "2026-12-01T03:46:03.431317+00:00",
+          "minutes_to_close": 72.9,
+          "name": "Diesel price (daily)",
+          "payout": 1.0,
+          "price": 0.98,
+          "profit": 1.9,
+          "series": "KXDIESELD",
+          "settled": "2026-12-01T17:01:08.909833+00:00",
+          "side": "yes",
+          "size": 1000.81,
+          "status": "won",
+          "title": "Above $5.610",
+          "yes_ask": 0.98,
+          "yes_bid": 0.97
+        },
+        {
+          "bid": 0.95,
+          "close": "2026-12-02T04:59:00Z",
+          "event": "KXAAAGASD-26DEC02",
+          "id": "KXAAAGASD-26DEC02-3.4950",
+          "lane": "econ_nc_yes",
+          "logged": "2026-12-02T04:01:03.392500+00:00",
+          "minutes_to_close": 57.9,
+          "name": "US gas price (AAA national average)",
+          "payout": 1.0,
+          "price": 0.97,
+          "profit": 2.88,
+          "series": "KXAAAGASD",
+          "settled": "2026-12-02T17:01:11.381239+00:00",
+          "side": "yes",
+          "size": 1091.63,
+          "status": "won",
+          "title": "Above 3.4950",
+          "yes_ask": 0.97,
+          "yes_bid": 0.95
+        },
+        {
+          "bid": 0.91,
+          "close": "2026-12-04T04:59:00Z",
+          "event": "KXAAAGASD-26DEC04",
+          "id": "KXAAAGASD-26DEC04-3.4950",
+          "lane": "econ_nc_yes",
+          "logged": "2026-12-04T04:01:02.735903+00:00",
+          "minutes_to_close": 58.0,
+          "name": "US gas price (AAA national average)",
+          "payout": 1.0,
+          "price": 0.92,
+          "profit": 8.09,
+          "series": "KXAAAGASD",
+          "settled": "2026-12-04T17:01:08.073718+00:00",
+          "side": "yes",
+          "size": 1029.0,
+          "status": "won",
+          "title": "Above 3.4950",
+          "yes_ask": 0.92,
+          "yes_bid": 0.91
+        },
+        {
+          "bid": 0.96,
+          "close": "2026-12-08T04:59:00Z",
+          "event": "KXDIESELD-26DEC08",
+          "id": "KXDIESELD-26DEC08-T5.440",
+          "lane": "econ_nc_yes",
+          "logged": "2026-12-08T03:46:06.352147+00:00",
+          "minutes_to_close": 72.9,
+          "name": "Diesel price (daily)",
+          "payout": 1.0,
+          "price": 0.98,
+          "profit": 1.9,
+          "series": "KXDIESELD",
+          "settled": "2026-12-08T15:36:51.830713+00:00",
+          "side": "yes",
+          "size": 2000.0,
+          "status": "won",
+          "title": "Above $5.440",
+          "yes_ask": 0.98,
+          "yes_bid": 0.96
+        },
+        {
+          "bid": 0.97,
+          "close": "2026-12-10T04:59:00Z",
+          "event": "KXDIESELD-26DEC10",
+          "id": "KXDIESELD-26DEC10-T5.370",
+          "lane": "econ_nc_yes",
+          "logged": "2026-12-10T03:46:08.844745+00:00",
+          "minutes_to_close": 72.9,
+          "name": "Diesel price (daily)",
+          "payout": 1.0,
+          "price": 0.98,
+          "profit": 1.9,
+          "series": "KXDIESELD",
+          "settled": "2026-12-10T17:01:29.550749+00:00",
+          "side": "yes",
+          "size": 2000.82,
+          "status": "won",
+          "title": "Above $5.370",
+          "yes_ask": 0.98,
+          "yes_bid": 0.97
+        },
+        {
+          "bid": 0.97,
+          "close": "2026-12-11T04:59:00Z",
+          "event": "KXDIESELD-26DEC11",
+          "id": "KXDIESELD-26DEC11-T5.335",
+          "lane": "econ_nc_yes",
+          "logged": "2026-12-11T03:45:58.343176+00:00",
+          "minutes_to_close": 73.0,
+          "name": "Diesel price (daily)",
+          "payout": 1.0,
+          "price": 0.98,
+          "profit": 1.9,
+          "series": "KXDIESELD",
+          "settled": "2026-12-11T17:01:15.899929+00:00",
+          "side": "yes",
+          "size": 1000.53,
+          "status": "won",
+          "title": "Above $5.335",
+          "yes_ask": 0.98,
+          "yes_bid": 0.97
+        },
+        {
+          "bid": 0.96,
+          "close": "2026-12-12T04:59:00Z",
+          "event": "KXDIESELD-26DEC12",
+          "id": "KXDIESELD-26DEC12-T5.300",
+          "lane": "econ_nc_yes",
+          "logged": "2026-12-12T04:01:11.751792+00:00",
+          "minutes_to_close": 57.8,
+          "name": "Diesel price (daily)",
+          "payout": 1.0,
+          "price": 0.97,
+          "profit": 2.88,
+          "series": "KXDIESELD",
+          "settled": "2026-12-12T22:22:39.178928+00:00",
+          "side": "yes",
+          "size": 3544.95,
+          "status": "won",
+          "title": "Above $5.300",
+          "yes_ask": 0.97,
+          "yes_bid": 0.96
+        },
+        {
+          "bid": 0.97,
+          "close": "2026-12-14T04:59:00Z",
+          "event": "KXDIESELD-26DEC14",
+          "id": "KXDIESELD-26DEC14-T5.240",
+          "lane": "econ_nc_yes",
+          "logged": "2026-12-14T04:01:05.319372+00:00",
+          "minutes_to_close": 57.9,
+          "name": "Diesel price (daily)",
+          "payout": 1.0,
+          "price": 0.98,
+          "profit": 1.9,
+          "series": "KXDIESELD",
+          "settled": "2026-12-14T17:01:27.336949+00:00",
+          "side": "yes",
+          "size": 8443.97,
+          "status": "won",
+          "title": "Above $5.240",
+          "yes_ask": 0.98,
+          "yes_bid": 0.97
+        },
+        {
+          "bid": 0.97,
+          "close": "2026-12-16T04:59:00Z",
+          "event": "KXDIESELD-26DEC16",
+          "id": "KXDIESELD-26DEC16-T5.185",
+          "lane": "econ_nc_yes",
+          "logged": "2026-12-16T03:46:01.306414+00:00",
+          "minutes_to_close": 73.0,
+          "name": "Diesel price (daily)",
+          "payout": 1.0,
+          "price": 0.98,
+          "profit": 1.9,
+          "series": "KXDIESELD",
+          "settled": "2026-12-16T17:01:21.713969+00:00",
+          "side": "yes",
+          "size": 1016.14,
+          "status": "won",
+          "title": "Above $5.185",
+          "yes_ask": 0.98,
+          "yes_bid": 0.97
+        },
+        {
+          "bid": 0.93,
+          "close": "2026-12-17T04:59:00Z",
+          "event": "KXAAAGASD-26DEC17",
+          "id": "KXAAAGASD-26DEC17-3.3650",
+          "lane": "econ_nc_yes",
+          "logged": "2026-12-17T03:46:04.872116+00:00",
+          "minutes_to_close": 72.9,
+          "name": "US gas price (AAA national average)",
+          "payout": 1.0,
+          "price": 0.95,
+          "profit": 4.9,
+          "series": "KXAAAGASD",
+          "settled": "2026-12-17T17:01:31.881603+00:00",
+          "side": "yes",
+          "size": 1307.86,
+          "status": "won",
+          "title": "Above 3.3650",
+          "yes_ask": 0.95,
+          "yes_bid": 0.93
+        },
+        {
+          "bid": 0.97,
+          "close": "2026-12-20T04:59:00Z",
+          "event": "KXDIESELD-26DEC20",
+          "id": "KXDIESELD-26DEC20-T5.055",
+          "lane": "econ_nc_yes",
+          "logged": "2026-12-20T03:46:07.056708+00:00",
+          "minutes_to_close": 72.9,
+          "name": "Diesel price (daily)",
+          "price": 0.98,
+          "series": "KXDIESELD",
+          "side": "yes",
+          "size": 1000.0,
+          "status": "open",
+          "title": "Above $5.055",
           "yes_ask": 0.98,
           "yes_bid": 0.97
         }

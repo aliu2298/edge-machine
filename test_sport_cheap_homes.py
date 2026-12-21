@@ -52,18 +52,25 @@ check("and so are Culture, Daily Markets (Commodities' tab since 2026-11-08) and
 print("\nthe sport pages")
 import nfl_build
 import tennis_build
+import tab_activity
+ARCHIVED = set(tab_activity.RETIRED_TABS)        # tabs archived by hand: their lanes leave the Sandbox index (tennis 2026-11-28)
 pages = {"tennis": tennis_build.build(), "nfl": nfl_build.build()}
 import nba_pace_build
 if os.path.exists(nba_pace_build.SRC):
     pages["nba"] = nba_pace_build.build(json.load(open(nba_pace_build.SRC)))
 for page, html in pages.items():
     first = re.search(r'<(?:section|details)[^>]*id="([^"]+)"', html[html.find("<main"):])
-    check(f"{page}: the cheap-side section is the first section of the page (the NBA page opens on its Rules, 2026-11-05)",
-          first and first.group(1), "rules" if page == "nba" or not CB.has_live(page) else "cheap-side")
+    if page not in ARCHIVED:                     # an archived tab's page (tennis 2026-11-28) keeps its records in whatever order it last had
+        check(f"{page}: the cheap-side section is the first section of the page (the NBA page opens on its Rules index, 2026-11-28)",
+              first and first.group(1), "rules" if (page == "nba" or not CB.has_live(page)) else "cheap-side")
     for lane in CB.HOMES[page]:
         L = next(x for x in chaos_lanes.LANES if x["id"] == lane)
         if L.get("retired"):
-            check(f"{page}: {lane} (retired) is in the collapsed Retired block", folded(html, f'<li data-lane="{lane}"'), True)
+            if page == "nba":                    # 2026-12-04 (Olu: nothing hidden): the NBA Retired block is open, one row per lane
+                _r = html[html.find('<section id="retired"'):html.find('<section id="qlines-teams"')]
+                check(f"{page}: {lane} (retired) is a row of the open Retired block", f'<tr data-lane="{lane}"' in _r, True)
+            else:
+                check(f"{page}: {lane} (retired) is in the collapsed Retired block", folded(html, f'<li data-lane="{lane}"'), True)
         elif page == "tennis" and lane in (C.load().get("lanes") or {}):
             # 2026-11-11: the tennis page is one row per live lane (its baseline's result beside it); the rule, voids,
             # skips and trades sit in closed folds, and the baseline's own fold keeps its anchor.
@@ -76,6 +83,9 @@ for page, html in pages.items():
         elif L.get("baseline") and lane in (C.load().get("lanes") or {}):
             check(f"{page}: {lane} (baseline) is its own open Baseline block, not under Retired",
                   (folded(html, f'id="baseline-{lane}" open>'), f'<li data-lane="{lane}"' in html), (False, False))
+        elif L.get("insample") and page == "nba":
+            # 2026-12-04 (task 13): the NBA retired rows show their facts only; the in-sample research folds left the page (the data stays).
+            check(f"{page}: {lane} (in-sample) is not on the page any more", f'id="{L["id"].replace("_insample", "")}-insample"' in html, False)
         elif L.get("insample"):
             check(f"{page}: {lane} (in-sample) sits in its lane's in-sample fold", f'id="{L["id"].replace("_insample", "")}-insample"' in html or "nofade-insample" in html, True)
         elif page == "nba" and lane in (C.load().get("lanes") or {}):
@@ -98,6 +108,7 @@ check("an index: a row per lane, a link to each home, no lane cards", (
         or (not CB.has_live(p) and f'href="./{p}.html#retired"' in idx) for p in CB.HOMES),
     "Split v hold" in idx), (True, True, False))
 check("challenger_dog_tp30 is marked retired there", "retired 2026-10-27" in idx, True)
+check("the tennis lanes read retired 2026-11-28 there, linking to the Tennis page's Retired block", ("retired 2026-11-28" in idx, 'href="./tennis.html#retired"' in idx), (True, True))
 
 print("\nthe retirement")
 lane = next(x for x in chaos_lanes.LANES if x["id"] == "challenger_dog_tp30")
@@ -118,14 +129,20 @@ check("the ledger carries the retirement", st["lanes"]["challenger_dog_tp30"]["r
 tt = next(x for x in chaos_lanes.LANES if x["id"] == "nba_tt_cheap_tp30")
 check("nba_tt_cheap_tp30 retired 2026-10-27 with its record", (tt["retired"]["on"], "145 settled, 26 won" in tt["retired"]["at"]),
       ("2026-10-27", True))
-check("the NBA page folds nba_ml_dog_tp50 (retired 2026-11-01) and nba_tt_cheap_tp30 into Retired, no baseline block",
-      (folded(pages["nba"], '<li data-lane="nba_ml_dog_tp50"'), folded(pages["nba"], '<li data-lane="nba_tt_cheap_tp30"'),
+check("the NBA page lists nba_ml_dog_tp50 (retired 2026-11-01) and nba_tt_cheap_tp30 under Retired (open, 2026-12-04), no baseline block",
+      ('<tr data-lane="nba_ml_dog_tp50"' in pages["nba"], '<tr data-lane="nba_tt_cheap_tp30"' in pages["nba"],
        'id="baseline-nba_ml_dog_tp50"' in pages["nba"]), (True, True, False))
-rules = pages["nba"][pages["nba"].find('<section id="rules"'):pages["nba"].find('<section id="research"')]
+rules = pages["nba"][pages["nba"].find('<section id="rules"'):pages["nba"].find('<section id="retired"')]
 _ids = re.findall(r'<details class="sp-rule[^"]*" id="([^"]+)"', rules)
-check("NBA: the Rules table lists the two Production lanes first, then the two Sandbox paper lanes (2026-11-08, the version 3 comparison), each its own row "
-      "(rows within each pair are ranked by sample size, so their order moves with the data)",
-      (sorted(_ids[:2]), sorted(_ids[2:])), (["wm-no", "wm-yes"], ["wm-no-75-row", "wm-no-v5-row", "wm-yes-v3-paper-row", "wm-yes-v5-row"]))
+_ret = pages["nba"][pages["nba"].find('<section id="retired"'):pages["nba"].find('<section id="qlines-teams"')]
+_cmp = ["wm-no-75-row", "wm-no-v5-row", "wm-yes-v3-paper-row", "wm-yes-v5-row"]
+_old = ["wm-no", "wm-yes"]                     # the two Nov 8 rules, retired 2026-11-29
+check("NBA: the Rules table lists no Production lane since 2026-11-28; since 2026-11-29 the two Nov 8 rules (#wm-yes, #wm-no) are in the Retired block, and its rows are the "
+      "NBA margin YES 6-10 · Nov 29 rules paper lane (#wm-yes-610-row, 2026-11-28) and the NBA margin NO · first hour 85% · Nov 30 rules paper lane (#wm-no85-1h-row, 2026-11-29); the four paper comparison rows "
+      "(version 3, 75%, version 5) are in the Retired block, each its own row (rows are ranked by sample size, so their order moves with the data)",
+      (sorted(i for i in _ids if i not in _cmp), sorted(re.findall(r'<details class="sp-rule[^"]*" id="([^"]+)"', _ret)), [i for i in _ids if i in _cmp]), (sorted((["qlines-2h-prod"] if __import__("nba_qlines_production").PAIR in (__import__("nba_qlines_production").pairs() or {}) else [])
+              + (["qlines-1h-prod"] if __import__("nba_qlines_1h_production").PAIR in (__import__("nba_qlines_1h_production").pairs() or {}) else [])
+              ), sorted(_cmp + _old + ["wm-yes-610-row", "wm-no85-1h-row"]), []))     # 2026-12-18: the 85% NO lane retired     # 2026-12-03: YES 6-10 retired (a losing lane)       # 2026-12-01: + the 2H over Production row once listed
 
 print("\nblind lanes demoted to baselines (2026-11-01, Olu: a lane needs a team or matchup filter)")
 cfg = next(x for x in chaos_lanes.LANES if x["id"] == "cfb_dog_tp50")
@@ -156,8 +173,8 @@ check("a baseline keeps replaying every new night (a live baseline, unlike a ret
       ["KXATPCHALLENGERMATCH-26NOV02AAABBB", "KXATPCHALLENGERMATCH-26NOV07CCCDDD"])
 check("the ledger carries the baseline mark", st_b["lanes"]["challenger_cheap_hold_base"]["baseline"]["on"], "2026-11-02")
 check("a baseline has no review status", CB.status_of(dict(baseline=cfb["baseline"]), 40), "baseline, not a lane")
-check("the Sandbox index lists the baselines apart, linking to each block, with no lane row",
-      ('<tr data-lane="challenger_cheap_hold_base"' in idx, 'href="./tennis.html#baseline-challenger_cheap_hold_base"' in idx), (False, True))
+check("the Challenger baseline has no index row and, retired with the tennis page 2026-11-28, no Baselines link",
+      ('<tr data-lane="challenger_cheap_hold_base"' in idx, 'href="./tennis.html#baseline-challenger_cheap_hold_base"' in idx), (False, False))
 
 print("\nCulture, Commodities and Fights: every active cheap-side lane visible")
 import commodities_build

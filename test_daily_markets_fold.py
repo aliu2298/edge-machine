@@ -26,17 +26,18 @@ main = html[html.index("<main"):]
 
 print("the summary tiles")
 tiles = re.findall(r'<a class="tile" href="#(\w+)"><b>(.*?)</b><span>(.*?)</span><span class="sub sm">(.*?)</span></a>', main)
-check("one tile per section, in page order", [t[0] for t in tiles], ["temps", "swing15", "crypto", "commodities", "econ", "finance"])
+check("one tile per section, in page order", [t[0] for t in tiles], ["swing15", "crypto", "commodities", "econ", "finance"])
 check("each tile is a win % (or a dash before a first settled bet)", all(re.fullmatch(r"\d+%|—", t[1]) for t in tiles), True)
-check("each tile's sub-line is a W–L and a return, in percentages", all(re.search(r"\d+–\d+ · [+−-]?\d+(\.\d+)?% return|no settled bets yet", t[3]) for t in tiles), True)
-check("the tile names are the section names", [t[2] for t in tiles], ["Weather", "15-Minute", "Crypto", "Commodities", "Econ", "Finance (S&amp;P)"])
+check("each tile's sub-line is a W–L and a return, in percentages", all(re.search(r"\d+–\d+(?: wks)? · [+−-]?\d+(\.\d+)?% return|no settled bets yet", t[3]) for t in tiles), True)
+check("the tile names are the section names, each saying live or paper", [re.sub(r" · (live|paper)$", "", t[2]) for t in tiles], ["15-Minute", "Crypto", "Commodities", "Econ", "Finance (S&amp;P)"])
+check("a tile never mixes live and paper without saying which", all(re.search(r" · (live|paper)$", t[2]) for t in tiles), True)
 
 print("\nevery section is a closed fold with its record on the line")
 secs = re.findall(r'<section id="(\w+)" class="dm-group" data-sp-group="\1">\s*<details class="fold sec dm-sec"( open)?><summary><h2 class="dm-title">(.*?)</h2><span class="mut sm">· (.*?)</span></summary>', main)
-check("six sections, each keeping its id and data-sp-group", [s[0] for s in secs], ["temps", "swing15", "crypto", "commodities", "econ", "finance"])
-check("none starts open", [s[1] for s in secs], [""] * 6)
+check("five sections (Weather has no running lane and sits in Retired), each keeping its id and data-sp-group", [s[0] for s in secs], ["swing15", "crypto", "commodities", "econ", "finance"])
+check("none starts open", [s[1] for s in secs], [""] * 5)
 check("the closed line carries the win % and the return (or says no settled bets)", all(("% won" in s[3] and "return" in s[3]) or "no settled bets" in s[3] for s in secs), True)
-check("the tile numbers are the sections' own numbers", all(t[1] in s[3] or t[1] == "—" for t, s in zip(tiles, secs)), True)
+check("the tile numbers are the sections' own numbers", all(t[3].split(" · ")[0].split(" ")[0] in s[3] or t[1] == "—" for t, s in zip(tiles, secs)), True)
 
 print("\nthe events")
 for g in ("crypto", "commodities", "econ", "finance"):
@@ -44,8 +45,8 @@ for g in ("crypto", "commodities", "econ", "finance"):
     ev = ev[:D._close(ev, 0)]
     check(f"{g}: Completed is one closed fold with a count line", re.search(r'<details class="fold dm-done"><summary>Completed · 14 days · <span class="sp-count">\d+</span> bets</summary>', ev) is not None, True)
     check(f"{g}: a tab with nothing in it is left out", ('data-tab="next"' in ev) == bool(re.search(r'data-tab="next"[^>]*>Next 24h <span class="sp-count">[1-9]', ev)), True)
-    check(f"{g}: the section's rules come before its events", main.index(f'id="{g}-rules"') < main.index(f'id="{g}-events"'), True)
-    check(f"{g}: the filters and event wiring ids are untouched", all(f'id="{g}-{x}"' in main for x in ("rules", "events")) and 'data-sp-role="events"' in ev, True)
+    check(f"{g}: its rules are on the scoreboard, not repeated here (no empty Rules section)", (f'id="{g}-rules"' in main, f'id="{g}-retired"' in main), (False, False))
+    check(f"{g}: the event wiring ids are untouched", f'id="{g}-events"' in main and 'data-sp-role="events"' in ev, True)
 check("the Econ weekly block is folded and closed", '<details class="fold dm-weekly"><summary>Econ weekly</summary>' in main, True)
 
 print("\nfolding only, on synthetic markup")
@@ -64,7 +65,7 @@ stats = D.group_stats('<div class="tiles sp-tiles"><div class="tile"><b>0</b><sp
                       '<div class="tile"><b>7–2</b><span>since Production · X</span></div><div class="tile"><b class="mut">+13.7%</b><span>ROI after fees · since Production</span></div></div></div>'
                       '<div class="tiles"><div class="tile"><b>+99.0%</b><span>ROI after fees · held</span></div></div>')
 check("the group's own four tiles are read, not a later block's", (stats["wl"], stats["roi"], stats["rules"], D.win_pct(7, 2), D.sum_line(stats)),
-      ("7–2", "+13.7%", "2", "78%", "78% won · 7–2 · +13.7% return"))
+      ("7–2", "+13.7%", "2", "78%", "paper 78% won · 7–2 · +13.7% return · pooled"))
 
 print("\none basis for every tile (2026-11-11): the running rules added up as their rows count them")
 row = lambda stage, rec, roi: (f'<details class="sp-rule" data-stage="{stage}"><summary class="sp-line"><span class="sp-cell num" data-l="Record">{rec}</span>'
@@ -72,15 +73,110 @@ row = lambda stage, rec, roi: (f'<details class="sp-rule" data-stage="{stage}"><
 sec = ('<section id="z-rules"><div class="sp-rules-list">' + row("production", "9–0", "+4.4%") + row("sandbox", "18–5", "+3.8%")
        + row("sandbox", "2–0 wks", "+145.3% held") + '</div></section><section id="z-events"></section>')
 rs = D.rules_stats(sec, "z")
-check("Production and Sandbox rows are added; a weekly row (another unit) is left out", (rs["wl"], rs["rules"]), ("27–5", "2"))
+check("Production and Sandbox rows are added; a weekly row (another unit) is left out beside them", (rs["wl"], rs["rules"]), ("27–5", "2"))
+wk = D.rules_stats('<section id="z-rules"><div class="sp-rules-list">' + row("production", "4–0 wks", "+97.1% held") + '</div></section><section id="z-events"></section>', "z")
+check("a section whose only settled rule is weekly counts its weeks (Commodities, 2026-11-28)", (wk["wl"], wk["roi"]), ("4–0 wks", "+97.1%"))
 check("the return is the average per bet", rs["roi"], f"{(9 * 4.4 + 23 * 3.8) / 32:+.1f}%")
 check("a section with no row says so", D.rules_stats('<section id="z-rules"></section>', "z"), None)
-for g in ("crypto", "commodities", "econ", "finance"):
-    a = main.index(f'<section id="{g}-rules"')
-    got = D.rules_stats(main[a:], g)
+import daily_scoreboard as SB
+board = main[main.index('<section id="scoreboard"'):]
+board = board[:D._close(board, 0)]
+lane_rows = [SB.parse(b) for b in re.findall(r'<details class="sp-rule.*?</summary>', board, re.S) if b]
+label_of = {"Crypto": "crypto", "Commodities": "commodities", "Econ": "econ", "Finance (S&amp;P)": "finance"}
+label_of = {"Crypto": "crypto", "Commodities": "commodities", "Econ": "econ", "Finance (S&amp;P)": "finance"}
+for g in ("crypto", "econ", "finance"):
+    word = [k for k, v in label_of.items() if v == g][0]
+    mine = [m for m in re.findall(r'<summary class="sp-line is-board">.*?</summary>', board, re.S) if f'data-l="Section">{word}<' in m and "Live " in m]
+    lw = sum(int(x) for m in mine for x in [re.search(r"Live (\d+)–\d+", m).group(1)])
+    ll = sum(int(x) for m in mine for x in [re.search(r"Live \d+–(\d+)", m).group(1)])
     tile = [t for t in tiles if t[0] == g][0]
-    check(f"{g}: the tile is its rule rows added up ({got['wl'] if got else '—'})", tile[3].startswith(got["wl"]) if got else tile[3] == "no settled bets yet", True)
+    # A section with no Production row left (Crypto, 2026-12-03) has no live record to add up: its tile reads the Sandbox count.
+    check(f"{g}: the tile's live record is its Production rows' live records added up ({lw}–{ll})", (tile[3].startswith(f"{lw}–{ll}") and tile[2].endswith("live")) or not mine, True)
 check("the page says what a tile counts, in a few words", "adds up the section" in main and "Production and Sandbox" in main, True)
+
+print("\nthe scoreboard (2026-11-28): every running lane in one table, every retired lane in one closed block")
+check("the scoreboard comes right after the tiles, before the section folds", main.index('id="dm-summary"') < main.index('id="scoreboard"') < main.index('<details class="fold sec dm-sec">'), True)
+groups = re.findall(r'<h3 class="db-group">(.*?) <span', board)
+check("two stages, Production first", groups, [g for g in ("In Production", "Sandbox") if g in groups])
+check("its columns: lane, section, stage, record, return, v control, settled / read at, verdict",
+      re.findall(r'<span class="sp-cell[^"]*">([^<]*)</span>', re.search(r'<div class="sp-line sp-head-line is-board".*?</div>', board, re.S).group(0)),
+      ["Lane", "Section", "Stage", "Record · live first", "Return after fees", "v control", "Settled / read at", "Verdict"])
+check("a row expands in place: each is a closed fold with its detail inside", all(m.count("sp-details-body") >= 1 for m in re.findall(r'<details class="sp-rule.*?</details>', board, re.S)), True)
+names = " ".join(r["name"] for r in lane_rows)
+check("the retired 15-minute baselines and every retired lane are off the scoreboard", [n for n in ("15-minute favourite at the start", "15-minute favourite at 5 minutes left", "WTI oil", "SOL favourite") if n in names], [])
+check("the S&P opening sweep still runs on it", "opening sweep" in names, True)
+ret = main[main.index('<section id="retired"'):]
+ret = ret[:D._close(ret, 0)]
+check("one Retired block, closed, holding S2 and S3 with their records", ('<details class="fold sp-retired">' in ret, "15-minute favourite at the start" in ret, "15-minute favourite at 5 minutes left" in ret), (True, True, True))
+check("no second Retired rules section anywhere", main.count('id="retired"'), 1)
+check("Commodities reads its AAA gas weeks, not 'no settled bets yet'", [t[3] for t in tiles if t[0] == "commodities"][0].startswith("4–0 wks") or "wks" in [t[3] for t in tiles if t[0] == "commodities"][0], True)
+
+import swing15_build as SW
+fin = SW.v1_final_state({"windows": {"a": {"open": "2026-11-28T21:45:00+00:00"}, "b": {"open": "2026-11-28T22:00:00+00:00"}}, "series": []})
+check("the retired baselines' record keeps only windows that opened before the retirement", sorted(fin["windows"]), ["a"])
+
+print("\nlive beside paper (2026-11-29)")
+import lane_names
+import production_live as PL
+import production_overview as PO
+blob = PL.load()
+prod_rows = re.findall(r'<details class="sp-rule[^"]*"[^>]*data-stage="production".*?</summary>', board, re.S)
+check("the Production lanes are the four that run live (the S&P 500 opening sweep joined 2026-11-29; Crypto No 70–80 went back to the Sandbox 2026-12-03)", len(prod_rows), 4)
+for m in prod_rows:
+    src = re.search(r'data-source="([^"]+)"', m).group(1)
+    row = SB.parse(m + "</details>")
+    key = lane_names.PAIRS.get(src) or f'{src}|{row["sport"]}'
+    # an own-state lane (the S&P 500 opening sweep) is counted from its executor's own rows, as the Production page counts it
+    want = PO.tally(PL.sp_sweep_rows(), True) if lane_names.OWN_LIVE.get(src) == "sp_sweep" else PO.lane_live(key, blob)
+    got = re.search(r'Live (\d+)–(\d+)|Live 0 settled', m)
+    check(f"{src}: its live record is the Production page's own (production_overview.lane_live)",
+          (int(got.group(1)), int(got.group(2))) if got.group(1) else (0, 0), (want["won"], want["lost"]))
+    check(f"{src}: live comes first, paper under it, each with its dates", (m.index("Live ") < m.index("Paper "), "since " in m or "–" in m), (True, True))
+    rt = re.search(r'Live ([+−-]\d+\.\d)%', m)
+    check(f"{src}: the live return is the Production page's", rt.group(1).replace("−", "-") if rt else None, None if want["roi"] is None or not want["n"] else f"{want['roi'] * 100:+.1f}")
+check("a lane's live and paper figures are two lines, never one number", all(m.count("Live ") >= 1 and m.count("Paper ") >= 1 for m in prod_rows), True)
+
+print("\nranked on every build, best return first, a Too early divider inside each stage")
+for stage, tag in (("production", "In Production"), ("sandbox", "Sandbox")):
+    part = board[board.index(f'data-list="{stage}"'):]
+    nxt = part.find('data-list=', 10)
+    part = part[:nxt] if nxt > 0 else part
+    rows = SB.lift(part)[1]
+    cut = part.find('data-divider="early"')
+    top = part[:cut] if cut > 0 else part
+    after = part[cut:] if cut > 0 else ""
+    def lead(chunk):
+        out = []
+        for m in re.findall(r'<summary class="sp-line is-board">.*?</summary>', chunk, re.S):
+            r = re.search(r'Live ([+−-]\d+\.\d)%', m) or re.search(r'data-l="Return after fees">(?:<span class="lp"><b>)?(?:<span class="[a-z]*">)?([+−-]\d+\.\d)%', m)
+            n = re.search(r'Live (\d+)', re.search(r'data-l="Settled / read at">.*?</span></span>|data-l="Settled / read at">.*?</span>', m, re.S).group(0)) or re.search(r'data-l="Settled / read at">(?:<[^>]+>)*(\d+)', m)
+            out.append((float(r.group(1).replace("−", "-")) if r else None, int(n.group(1)) if n else 0))
+        return out
+    a_, b_ = lead(top), lead(after)
+    check(f"{tag}: ranked best return first, ties to the larger settled count", a_, sorted(a_, key=lambda x: (x[0] is None, -(x[0] or 0), -x[1])))
+    check(f"{tag}: the lanes under the divider are ranked the same way and have under 10 settled", (b_ == sorted(b_, key=lambda x: (x[0] is None, -(x[0] or 0), -x[1])), all(x[1] < 10 for x in b_)), (True, True))
+    check(f"{tag}: the lanes above the divider have 10 or more settled", all(x[1] >= 10 for x in a_), True)
+# Production ranks on the LIVE record, not paper. The two lanes' live returns move with the data (Econ +4.5% v Crypto +3.6% when this was
+# written; Crypto +4.5% v Econ +4.4% on 2026-11-29), so the check reads each row's own live figure and asks the order to follow it.
+_live = lambda name: float(re.search(r"Live ([+−-]\d+\.\d)%", board[board.index(name):board.index(name) + 3000]).group(1).replace("−", "-"))  # noqa: E731
+# Crypto No 70–80 left Production on 2026-12-03, so Econ is compared with the S&P opening sweep, the other Production lane with 10 or more settled.
+_e, _c = _live("Econ near-certain, Yes last hour"), _live("S&amp;P 500 opening sweep")
+check("Production ranks on its live record: of Econ and the S&P opening sweep (both past 10 settled), the higher live return sits higher (ties left to the settled count)",
+      _e == _c or (board.index("Econ near-certain, Yes last hour") < board.index("S&amp;P 500 opening sweep")) == (_e > _c), True)
+
+print("\none plain verdict per row")
+verdicts = re.findall(r'data-l="Verdict"><span class="sig [a-z]" data-verdict="([a-z-]+)">', board)
+check("only plain verdicts", sorted(set(verdicts)) and set(verdicts) <= {"working", "too-early", "not-working", "behind-its-control"}, True)
+check("no Frozen tag in a lane name, no 'paper record' verdict", ("Frozen" in re.sub(r"<p.*?</p>", "", board.split("<details class=\"sp-rule")[1], flags=re.S).split("</summary>")[0], "Paper record · not graded" in board, "Production · paper record" in board), (False, False, False))
+
+print("\nretired baselines read as markets, not bets; pooled is labelled; names are unique and dated")
+check("S2 and S3 show a hit rate over windows, pooled, no W–L record", ("Pooled · 65% hit" in ret, "Pooled · 81% hit" in ret, re.search(r"24\d{3}–13\d{3}", ret) is None), (True, True, True))
+check("their return is labelled pooled", ret.count("pooled</small>") >= 2, True)
+check("every lane version has one unique name, dated by its rule start", (len(set(lane_names.names())) == len(lane_names.names()), all(" · from " in n for n in lane_names.names())), (True, True))
+check("no version is named 'v2' or 'version 2'", [n for n in lane_names.names() if re.search(r"\bv2\b|version 2", n, re.I)], [])
+import sandbox_sources as S_
+check("the Production, Sandbox and Daily Markets pages print the same name (sandbox_sources.scoped_rule)",
+      all(S_.scoped_rule(src, sport) == lane_names.display(src) for src, sport in (("crypto_fav_band_below", "crypto_fav"), ("econ_nc_yes", "econ_daily"), ("crypto_fav_band_v2", "crypto_fav"))), True)
 
 print("\nold URLs and anchors")
 for g, label, old in D.GROUPS:
@@ -95,6 +191,11 @@ text = re.sub(r"<[^>]+>", " ", main)
 check("no dollar amount, balance or stake in the new lines", re.search(r"balance|\bstake of\b", text, re.I) is None, True)
 BAD = ("real" + " money", "the " + "bo" + "t")
 check("none of the guarded phrases (whole words: 'bottom' is fine)", [w for w in BAD if re.search(r"\b" + w + r"\b", text.lower())], [])
+
+print("\nevery in-page link resolves")
+_ids = set(re.findall(r'\sid="([^"]+)"', html))
+_dead = sorted({h for h in re.findall(r'href="#([^"]+)"', html) if h not in _ids})
+check("every #anchor link on the page (nav, tiles, lede) points at an id that exists", _dead, [])
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)

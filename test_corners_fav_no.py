@@ -21,6 +21,8 @@ import sandbox_sources as S
 import sport_rows_testlib as _SRT_CTU
 _KEEP_CTU = _SRT_CTU.running_again("corners_total_under|soccer_corners")   # retired 2026-11-22 (Olu): replayed here, test_retired_2026_11_22 holds the retirement
 _KEEP_CTU.__enter__()
+_KEEP_FAV = _SRT_CTU.running_again("corners_fav_no|soccer_corners")      # retired 2026-12-04 (Olu): replayed here, test_soccer_dec4_review.py holds the retirement
+_KEEP_FAV.__enter__()
 import sandbox_track as T
 
 FAILS = []
@@ -182,9 +184,12 @@ import soccer_build as SBLD
 html = SBLD.build()
 rules = html[html.find('<section id="rules"'):html.find('<section id="events"')]
 names = re.findall(r'data-source="([^"]+)"', rules)
-i = names.index("corners_total_under")
-check("Corners total under, then this lane", names[i:i + 2], ["corners_total_under", "corners_fav_no"])
-check("one row", names.count("corners_fav_no"), 1)
+# 2026-11-28: the rules are grouped (in Production, being read, too early) and a retired rule leaves for the Retired block, so "right under Corners total under" no longer holds;
+# the lane is one row, listed once, in the group its evidence puts it in.
+# 2026-12-04 (Olu): the lane retired; its maker row sits in the Retired block, once, with the maker record.
+_ret = html[html.find('id="retired"'):]
+check("the maker-bid lane is one row on the Soccer page, listed once (the Retired block)", (names.count("corners_fav_no"), sum("Corners total · favourite-side NO (v2)" in re.sub(r"<[^>]+>", " ", ln) for ln in re.findall(r'<summary class="sp-line.*?</summary>', _ret, re.S))), (0, 1))
+check("one row", names.count("corners_fav_no"), 0)
 check("not listed among the idle lanes", "Corners total · favourite-side NO (v2)" in html[html.find('<section id="method"'):], False)
 r = CB.row(d, [], st)
 det = r["own"]["details"]

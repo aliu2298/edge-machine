@@ -153,7 +153,7 @@ st = T.build_status(d, now=run_at)
 eq(next(a for a in _model(d, None)["areas"] if a["key"] == "soccer")["status"], "stale",
    "without the file, a soccer read 20h ago is stale")
 fresh = copy.deepcopy(st)
-key = next(k for k, v in fresh["lanes"].items() if v["sport"] == "soccer")
+key = next(k for k, v in fresh["lanes"].items() if v["sport"].startswith("soccer"))
 fresh["lanes"][key]["last_read"] = (NOW - timedelta(hours=2)).isoformat()
 soccer = next(a for a in _model(d, fresh)["areas"] if a["key"] == "soccer")
 eq((soccer["status"], soccer["last_read"]), ("healthy", NOW - timedelta(hours=2)),
@@ -164,7 +164,7 @@ other["lanes"][key]["last_read"] = (NOW - timedelta(hours=1)).isoformat()
 eq(next(a for a in _model(d, other)["areas"] if a["key"] == "soccer")["status"], "stale",
    "a read on another family's lane does not freshen soccer")
 older = copy.deepcopy(st)
-key = next(k for k, v in older["lanes"].items() if v["sport"] == "soccer")
+key = next(k for k, v in older["lanes"].items() if v["sport"].startswith("soccer"))
 older["lanes"][key]["last_read"] = (NOW - timedelta(hours=40)).isoformat()
 eq(next(a for a in _model(d, older)["areas"] if a["key"] == "soccer")["last_read"], NOW - timedelta(hours=20),
    "an older file read never pulls the area back: the newest signal wins")

@@ -50,7 +50,7 @@ f = dict(league="Premier League", home="A", away="B", kickoff="2026-11-01T15:00:
 import re
 import inspect
 check("picks_for skips a retired rule before building any entry", "if retired(rule, now):" in inspect.getsource(TR.picks_for), True)
-check("the Production team-rule pairs are T7 and T1-H from 2026-11-08 (T4 2026-11-04 to 2026-11-08, T5 and T1-M 2026-11-08 to 2026-11-12 went back to the Sandbox)", sorted(TRP.PAIRS), ["T1H", "T7"])
+check("no team-rule pair is in Production (T1-H 2026-11-08 to 2026-12-03, T7 2026-10-28 to 2026-11-28, T4 2026-11-04 to 2026-11-08, T5 and T1-M 2026-11-08 to 2026-11-12 went back to the Sandbox)", sorted(TRP.PAIRS), [])
 
 print("\ncontender overs: the over 3.5 variant only")
 check("O35 retired on 2026-10-31; O15 and O25 are not yet then", (CO.retired("O35", AFTER), CO.retired("O15", AFTER), CO.retired("O25", AFTER),
@@ -66,8 +66,9 @@ sec = SRB.section(state)
 marked = sorted(set(re.findall(r'data-rule="([A-Z]\d)"[^>]*data-retired="([^"]+)"', sec)))
 check("the label-rules section marks D1, C5-C7 (2026-10-31) and D2 (2026-10-24), dated with their records",
       (marked, "retired at 27: 14 won, 13 lost" in sec and "0–10 across C5-C7" in sec),
-      ([("C5", "2026-10-31"), ("C6", "2026-10-31"), ("C7", "2026-10-31"), ("D1", "2026-10-31"), ("D2", "2026-10-24"),
-       ("D3", "2026-11-01")], True))      # D3 followed on 2026-11-01 (test_retired_2026_11_01.py)
+      ([("A1", "2026-12-10"), ("A7", "2026-12-04"), ("B2", "2026-12-10"), ("B3", "2026-12-10"), ("B4", "2026-12-10"), ("B5", "2026-12-04"), ("B6", "2026-12-10"),
+       ("C1", "2026-12-10"), ("C2", "2026-12-10"), ("C5", "2026-10-31"), ("C6", "2026-10-31"), ("C7", "2026-10-31"), ("D1", "2026-10-31"), ("D2", "2026-10-24"),
+       ("D3", "2026-11-01")], True))      # D3 followed on 2026-11-01 (test_retired_2026_11_01.py), A7 and B5 on 2026-12-04 (test_soccer_dec4_review.py), A1 B2 B3 B4 B6 C1 C2 on 2026-12-10 (test_soccer_retire_dec10.py)
 tsec = TRB.section({"rules": {k: {"picks": []} for k in TR.RULES}})
 check("the team-rules section marks T6 and T8 (2026-10-31), with their records; T2 followed on 2026-11-01",
       (sorted(re.findall(r'data-rule="(T\d)" data-retired="2026-10-31"', tsec)), "−23.0% after fees on 15 bets" in tsec, "−51.6% after fees on 11 bets" in tsec),
@@ -98,7 +99,7 @@ check("fetch_u35_low_o15 still selects a low-scoring match (retiring the Clubs u
 
 print("\nProduction soccer feeds still publish the Production rules")
 check("rules feed pairs A6, A7, C3, C4; team feed T7", (sorted(SRP.PAIRS), sorted(TRP.PAIRS)),
-      (sorted(SRP.PAIRS), ["T1H", "T7"]))
+      (sorted(SRP.PAIRS), []))
 check("none of the retired rules is a Production pair",
       sorted((set(SRP.PAIRS) | set(TRP.PAIRS)) & {"D1", "C5", "C6", "C7", "T6", "T8", "O35"}), [])
 check("no guarded phrase in the retirement copy",

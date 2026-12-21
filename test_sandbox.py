@@ -2109,6 +2109,14 @@ try:
     # Demotion still protects: behind the prices paid, not beating the blind rules, or quiet.
     _t2 = datetime(2026, 9, 25, tzinfo=timezone.utc)
     T.PAIR_OVERRIDES["covers|mlb"] = dict(moved_on="2026-09-01", production_at=None)
+    import json as _json, tempfile as _tf
+    _lr_dir = _tf.mkdtemp()
+    _lr_live = os.path.join(_lr_dir, "live.json")      # Production took a live bet on 2026-09-24
+    _lr_none = os.path.join(_lr_dir, "none.json")      # Production took no live bet at all
+    with open(_lr_live, "w") as _f:
+        _json.dump({"pairs": {"covers|mlb": {"orders": [{"ko": "2026-09-24T00:00:00+00:00"}]}}}, _f)
+    _old_lr = T.LIVE_RECORD
+    T.LIVE_RECORD = _lr_live
     try:
         _fresh_bad = [_sb(100 + i, i % 5 == 0, "a", 0.40, 4 + i // 10, logged=_t2 + timedelta(hours=1 + i))
                       for i in range(30)]
@@ -2131,12 +2139,21 @@ try:
         st6 = {"pairs": {"covers|mlb": dict(stage="production", promoted_at="2026-09-01T00:00:00+00:00",
                                             ready_at="2026-09-01T00:00:00+00:00", by_hand="2026-09-01")},
                "events": []}
-        _few = {"quotes": _chooser(5, 1)}
+        T.LIVE_RECORD = _lr_none
+        _few = {"quotes": _chooser(5, 1, logged=datetime(2026, 9, 20, tzinfo=timezone.utc))}
         eq(T.evaluate_stages(_few, st6, now=datetime(2026, 9, 20, tzinfo=timezone.utc), verbose=False), [],
            "a young pair with few bets is left alone")
         ch = T.evaluate_stages(_few, st6, now=datetime(2026, 9, 30, tzinfo=timezone.utc), verbose=False)
-        eq([(c["to"], c["reason"]) for c in ch], [("sandbox", "no new bet in 21 days")],
-           "21 days without a new bet sends it back, whatever the count")
+        eq([c["to"] for c in ch], ["sandbox"], "21 days without a live bet, while its rule logged bets, sends it back")
+        ok("no live bet in 21 days" in ch[0]["reason"], "with the idle reason recorded")
+        # 2026-11-28 (option A): a rule that logged nothing in the window is a quiet fixture list, not a stale lane.
+        st6b = {"pairs": {"covers|mlb": dict(stage="production", promoted_at="2026-09-01T00:00:00+00:00",
+                                             ready_at="2026-09-01T00:00:00+00:00", by_hand="2026-09-01")},
+                "events": []}
+        _quiet = {"quotes": _chooser(5, 1, logged=datetime(2026, 9, 2, tzinfo=timezone.utc))}
+        eq(T.evaluate_stages(_quiet, st6b, now=datetime(2026, 9, 30, tzinfo=timezone.utc), verbose=False), [],
+           "no qualifying bet in the window: the idle clock stands still")
+        T.LIVE_RECORD = _lr_live
 
         # The closing price is reported on the page, never a demotion (2026-09-18).
         _clv = [dict(q, close_price=q["price"] - 0.05,
@@ -2148,6 +2165,7 @@ try:
         ch = T.evaluate_stages({"quotes": _clv}, st7, now=_t2, verbose=False)
         eq([c["to"] for c in ch], [], "a pair behind the closing price keeps its place — that call is the owner's")
     finally:
+        T.LIVE_RECORD = _old_lr
         T.PAIR_OVERRIDES.clear(); T.PAIR_OVERRIDES.update(_saved_ov)
 
     # What the feed can publish is unchanged.
@@ -3427,12 +3445,12 @@ T.PAIR_OVERRIDES.clear(); T.PAIR_OVERRIDES.update(_live_ov)
 # What the live board is actually set to, stated once so a change here is a deliberate edit
 # and not a surprise. These are judgement calls; the test only pins that they were made.
 eq(sorted(T.PAIR_OVERRIDES),
-   ["corners_ucl_fade|soccer_corners", "crypto_fav_band_below|crypto_fav", "ere_o15|soccer_o15", "ftts_no_70_80|soccer_ftts",
-    "mls_fade_home|soccer_p05", "o15_ranked|soccer_o15_intl", "team1_form_l5|soccer_team1_intl",
-    "team2_form_l10|soccer_team2_intl", "team2_ranked|soccer_team2", "u35_low_scoring|soccer_u35_cup", "u35_low_scoring|soccer_u35_intl"],
-   "the Production list is exactly the pairs moved there by hand, and nothing else (the commodities favourite band back in 2026-11-12; the Internationals over 1.5 and the Eredivisie over 1.5 in 2026-11-22; corners_ucl_fade out 2026-10-21; four soccer lanes out, crypto_fav_band swapped for three crypto angle lanes, 2026-10-20) "
+   ["ere_o15|soccer_o15",
+    "o15_ranked|soccer_o15_intl", "team1_form_l5|soccer_team1_intl",
+    "u35_low_scoring|soccer_u35_cup", "u35_low_scoring|soccer_u35_intl"],
+   "the Production list is exactly the pairs moved there by hand, and nothing else (the crypto favourite band No 70-80 back to the Sandbox 2026-12-03; MLS fade the home side back to the Sandbox 2026-11-28; the Champions League corners fade back to the Sandbox 2026-11-28; team 2+ ranked (Clubs) and first to score NO 0.70-0.80 back to the Sandbox 2026-11-25; the commodities favourite band back in 2026-11-12; the Internationals over 1.5 and the Eredivisie over 1.5 in 2026-11-22; corners_ucl_fade out 2026-10-21; four soccer lanes out, crypto_fav_band swapped for three crypto angle lanes, 2026-10-20) "
    "(team scores 1+ · Clubs out 2026-10-14; five moved in 2026-10-16; seven lanes back to the Sandbox 2026-10-27; "
-   "ere_draw, liga_btts_even, team2_form_l10 Clubs and o15_ranked Internationals back 2026-11-02; the under's Cups scope and team 2+ form's Internationals scope moved in 2026-11-06; the commodities favourite band back 2026-11-08)")
+   "ere_draw, liga_btts_even, team2_form_l10 Clubs and o15_ranked Internationals back 2026-11-02; the under's Cups scope and team 2+ form's Internationals scope moved in 2026-11-06; team 2+ form's Internationals scope back to the Sandbox 2026-11-16 (its listing removed 2026-11-30); the commodities favourite band back 2026-11-08)")
 # pm_combo4 came OFF on 2026-10-03, not on its record: Polymarket US publishes no parlay
 # API, so in five days as a Production pair it published zero leads and never could. The
 # refusal below is why, and it must keep holding or the pair could be relisted as a label.
@@ -4769,14 +4787,14 @@ eq((S.SOURCES["u35_low_scoring"]["sports"], sorted(S.SOURCES["u35_low_scoring"][
 eq((S.SOURCES["o15_form_l10"]["sports"], list(S.SOURCES["o15_form_l10"]["retired_sports"])),
    ([], ["soccer_o15", "soccer_o15_cup", "soccer_o15_intl"]), "o15_form_l10 is retired on all three scopes")
 # Retired scopes (2026-10-11 and 2026-10-14): the twins that remain keep running.
-eq(S.SOURCES["team1_form_l5"]["sports"], ["soccer_team1_cup", "soccer_team1_intl"],
-   "team1_form_l5 runs Cups and Internationals; Clubs retired 2026-10-14")
+eq(S.SOURCES["team1_form_l5"]["sports"], ["soccer_team1_intl"],
+   "team1_form_l5 runs Internationals; Clubs retired 2026-10-14, Cups 2026-12-10")
 eq((S.SOURCES["p05_unbeaten"]["sports"], sorted(S.SOURCES["p05_unbeaten"]["retired_sports"])),
    ([], ["soccer_p05", "soccer_p05_cup", "soccer_p05_intl"]),
    "p05_unbeaten is retired on all three scopes: Clubs and Internationals 2026-10-14, Cups 2026-11-04")
 # btts_form_l10's Clubs scope was retired and faded on 2026-10-11; its twins keep running.
-eq(S.SOURCES["btts_form_l10"]["sports"], ["soccer_btts_cup", "soccer_btts_intl"],
-   "btts_form_l10 runs its Cups and Internationals pairs; Clubs is now btts_form_l10_fade")
+eq(S.SOURCES["btts_form_l10"]["sports"], ["soccer_btts_intl"],
+   "btts_form_l10 runs its Internationals pair; Clubs is now btts_form_l10_fade and Cups was retired 2026-12-04 (no bet since it was registered)")
 eq(S.SPORTS["soccer_o15_intl"], "Soccer · Over 1.5 · Internationals", "twins are labelled for review under Soccer")
 ok([k for k in T.PAIR_OVERRIDES if "_cup" in k] == ["u35_low_scoring|soccer_u35_cup"], "one cup pair is in Production: the under's Cups scope (2026-11-06)")
 ok("team1_form_l5|soccer_team1_intl" in T.PAIR_OVERRIDES
@@ -4974,7 +4992,7 @@ eq(sorted(k for k, v in T.PAIR_OVERRIDES.items() if k.startswith("corners_") and
    "and its three lanes went to Production that day; corners_team_fade came back out on 2026-10-20, "
    "corners_ucl_fade on 2026-10-21, corners_total_under on 2026-10-27")
 ok(T.PAIR_REMOVALS["corners_team_fade|soccer_corners"]["keep_record"]
-   and T.PAIR_REMOVALS["corners_ucl_fade|soccer_corners"] == dict(removed_on="2026-10-21", keep_record=True),
+   and T.PAIR_REMOVALS["corners_ucl_fade|soccer_corners"] == dict(removed_on="2026-11-28", keep_record=True),   # back in 2026-11-08, out again 2026-11-28
    "keeping their records")
 
 
@@ -7822,7 +7840,7 @@ eq((S.fetch_liga_btts_even("soccer_o15", universe=_lu), S.fetch_liga_u15_dog("so
    ([], []), "each lane answers only for its own domain")
 
 for _n, _sp in (("liga_btts_even", "soccer_btts"), ("liga_u15_dog", "soccer_o15")):
-    eq((S.SOURCES[_n]["sports"], S.SOURCES[_n]["baseline"]), ([_sp], "population"),
+    eq((S.SOURCES[_n]["sports"] or list(S.SOURCES[_n].get("retired_sports") or ()), S.SOURCES[_n]["baseline"]), ([_sp], "population"),     # liga_btts_even retired 2026-12-04
        f"{_n} is registered on its own domain, judged against the population")
     ok(not S.lane_paused(_n, _sp), f"{_n} is not paused")
 ok("z +3.52" in S.SOURCES["liga_btts_even"]["note"] and "4.16" in S.SOURCES["liga_btts_even"]["note"],

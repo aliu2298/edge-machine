@@ -186,5 +186,10 @@ check("the scope says scanned / with windows", "scanned 1 / with windows 1" in h
 check("no dollar sign, no guarded phrase", (re.search(r"\$\d", html), sandbox_audit.COPY_RE.findall(html + WB.index_html(state))), (None, []))
 check("the Sandbox index rows link to the section", 'href="./daily_markets.html#swing15"' in WB.index_html(state), True)
 
+print("\nthe workflow")
+_wf = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".github", "workflows", "swing15.yml")).read()
+check("a queued run checks out the latest main, so its save does not conflict with the run before it (2026-12-04)",
+      bool(re.search(r"uses: actions/checkout@\S+\n(?:\s*#.*\n)*\s*with:\n\s*ref: main\n", _wf)), True)
+
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)

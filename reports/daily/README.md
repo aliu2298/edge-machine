@@ -33,6 +33,35 @@ than 2 hours without a build in the last 24. The health check reports it as `- g
 builds · ...`: amber when its `status` is `amber`, with the gap in hours; a `checked` time over 6 hours old is
 amber too (the heartbeat itself stopped).
 
+## Momentum Friday table
+
+The Momentum Kalshi 5 lane trades at the Monday open (9:31 ET) from `data/momentum_k5_leads.json`, the table written after
+each Friday check. Every run of the health check runs `python3 momentum_k5.py --status` and copies its one printed line into the
+report as it is: `- green|red · Momentum Friday table · ...`.
+
+- **red** when the newest check's table is not on main by 18:00 ET on the check day (the weekday run writes it at about 16:15
+  ET). The detail names the check, the table main still holds and the open that needs it. While it is red the server retries
+  every hour until 9:00 ET on the trade date (`scripts/vps_momentum_retry.sh`), so a red Friday-evening or weekend line is
+  "needs" only if it is still red on the next run. The health check never writes the table itself: it has no market-data key.
+- **green** otherwise, including the hours between the close and 18:00 ET.
+
+The line is status only: a date, never an amount or a name from the table.
+
+## Server watch
+
+`data/bot_health.json` carries a `security` block from a watch that runs on the server every 10 minutes. It compares the
+login key, the scheduled jobs, the service files, the login users and the source of each login with an accepted baseline.
+The health check reports it as one line, `- green|amber|red · Server watch · ...`:
+
+- `status` `green`: green, "no change since the accepted baseline".
+- `status` `red`: **red**, with the block's `reasons` as the detail (for example `login key changed; new login source`).
+  It stays red until the change is reviewed and accepted on the server, so a red here is never "in progress elsewhere"
+  and is never fixed by the health check: it goes under "needs" in the Fixes section.
+- `status` `unknown` (`server watch not set up`): amber.
+
+The block holds a status and a fixed set of reasons only. A report never adds an address, a file name or an account name
+to this line; the detail stays on the server.
+
 ## What a report must never carry
 
 edge-machine is a public repository. A report carries **status only**:
@@ -58,5 +87,6 @@ edge-vps publishes `data/bot_health.json` every hour at :23 (`edge-health.timer`
   server only (`BOT_HEALTH_LOW_USD`, $50 by default) and is never published.
 - the sign of today's and yesterday's P&L
 - disk use, free memory, the newest backup's age, each scheduled job's last result, and `published_at`
+- `security`: the server watch's status (`green`, `red` or `unknown`), its fixed reasons and the age of its last check
 
 A `published_at` more than about 2 hours old means the publisher itself has stopped: report that as red.

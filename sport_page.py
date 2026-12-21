@@ -113,9 +113,16 @@ def spec(**kw):
         # full paper record under it; the tiles pool exactly those cells. fold_prod: the Production list is a closed fold. compact: the row drops its "Won v priced"
         # and "Evidence" cells (both stay in the fold; the verdict carries the evidence count) and the name may wrap.
         live=False, fold_prod=False, compact=False,
+        # group_sandbox (2026-11-28, Soccer): the Sandbox list becomes two folds, the rules being read (10+ settled) and the ones too early (under 10); a retired
+        # row leaves it for the Retired block, so no rule is listed twice.
+        group_sandbox=False,
+        # grid (2026-11-28, NBA): a named column grid for the rows (is-<grid>); extra_cols may sit after "market" as well.
+        grid="",
         # retired_extra: html listed under the retired rows (lanes kept outside the tracker, e.g. the NFL page's
         # retired college football cheap-side lanes, 2026-11-11), each its final record and dated reason.
         retired_extra="",
+        # retired_lean (2026-12-04, Soccer): a retired row opens to its name and market only; the row and the line under it carry the final record and the dated reason.
+        retired_lean=False,
     )
     out.update(kw)
     return out
@@ -172,6 +179,7 @@ VERDICT_WORDS = {               # key -> (word, chip class)
     "promising": ("Promising", "w"),
     "behind": ("Behind", "n"),
     "early": ("Too early", "n"),
+    "control": ("Control", "n"),
     "waiting": ("Too early", "n"),
     "nobets": ("Too early", "n"),
     "removed": ("Removed from Production", "x"),
@@ -249,6 +257,15 @@ def evidence(a, floor=EVIDENCE_FLOOR):
 
 # A rule's definition is its registration, verbatim. It is only ever drawn inside
 # the rule's closed "Rule details" fold: the page shows numbers on load, never prose.
+def public_copy(text):
+    """A registered note as public copy: percentages, never a money amount, and no person's name."""
+    text = re.sub(r"at \$\d[\d,]* a (bet|pick|contract)", r"on a flat stake a \1", text)
+    text = re.sub(r" \(Olu\)", "", text)
+    text = re.sub(r"\(Olu, ", "(", text)
+    text = re.sub(r"\bby Olu\b", "by hand", text)
+    return re.sub(r"\bOlu\b", "the owner", text)
+
+
 def definition_html(note, extra_class=""):
     """The registered definition as one paragraph, for inside a closed fold."""
     text = " ".join(str(note or "").split())
@@ -358,6 +375,8 @@ def live_tiles(sp, rows, open_n):
     import production_overview as PO
     prod = [r for r in rows if r.get("prod")]
     sand = [r for r in rows if not r.get("prod") and r.get("v") != "retired"]
+    counts = sp["rules_count"](rows) if sp.get("rules_count") else None        # a page whose Rules list counts differently (Soccer: folded controls, Club 82)
+    n_prod, n_sand, n_club = counts if counts else (len(prod), len(sand), 0)
     live = PO.combine([r["_live"] for r in prod if r.get("_live")])
     paper = production._group_record([r["_paper"] for r in prod if r.get("_paper")])
     pn = int(paper.get("n") or 0)
@@ -372,7 +391,7 @@ def live_tiles(sp, rows, open_n):
     return (
         '<div class="tiles sp-tiles">'
         f'<div class="tile"><b>{open_n}</b><span>open picks</span></div>'
-        f'<div class="tile"><b>{len(prod) + len(sand)}</b><span>rules · {len(prod)} Production · {len(sand)} Sandbox</span></div>'
+        f'<div class="tile"><b>{n_prod + n_sand + n_club}</b><span>rules · {n_prod} Production · {n_sand} Sandbox{f" · {n_club} Club 82" if n_club else ""}</span></div>'
         f'<div class="tile"><b>{esc(rec)}</b><span>Live · from the first live bet · {len(prod)} rules</span></div>'
         f'<div class="tile"><b class="{roi_class}">{roi_text}</b><span>Live ROI after fees</span>'
         f'<small class="mut tile-sub">{paper_line}</small></div></div>')
@@ -502,8 +521,8 @@ def rule_details(sp, d, row, now, ev_list=()):
     head = (f'<p class="sp-details-name"><b>{esc(sp["rule_name"](row))}</b>'
             f'{" · " + " · ".join(facts) if facts else ""}</p>')
     if sp.get("compact"):
-        a = row["a"]
-        full = (f'Full paper record {record_compact(a)} · ROI {roi_html(row)} · won {esc(won_v_priced(a))} priced · '
+        a = row.get("_paper") or row["a"]
+        full = (f'Full paper record {record_compact(a)} · ROI {roi_html(dict(row, a=a))} · won {esc(won_v_priced(a))} priced · '
                 f'evidence {esc(evidence(a, row.get("floor") or EVIDENCE_FLOOR))}')
         head += f'<p class="sm mut sp-details-figures">{full}</p>'
         if sp.get("live") and row.get("prod"):
@@ -515,10 +534,21 @@ def rule_details(sp, d, row, now, ev_list=()):
     recent = sp["recent"](d, row, now) if sp["recent"] else ""
     recent_html = (f'<h4 class="sp-details-sub">Recent picks{f" · {open_n} open" if open_n else ""}</h4>{recent}'
                    if recent else "")
-    return f'<div class="sp-details-body">{head}{sp["definition"](d, row)}{row.get("legs_html") or ""}{recent_html}</div>'
+    inner = f'{head}{sp["definition"](d, row)}{row.get("legs_html") or ""}{recent_html}'
+    if sp.get("cap_html"):                       # a page that keeps its rows' pick lists light (Soccer, 2026-11-28: the latest 10 of each)
+        inner = sp["cap_html"](inner, row)
+    return f'<div class="sp-details-body">{inner}</div>'
 
 
-def rule_row(sp, d, row, now, scoped, ev_list=()):
+def lean_details(sp, d, row):
+    """A retired row's fold (2026-12-04, Olu: nothing on the page that is not relevant): its name and market, and nothing else.
+    The final record, dates, control and the dated reason are on the row and the line under it; no picks, research or shadows."""
+    market = sp["market"](d, row) if sp["market"] else ""
+    return (f'<div class="sp-details-body"><p class="sp-details-name"><b>{esc(sp["rule_name"](row))}</b>'
+            f'{" · " + esc(market) if market else ""}</p></div>')
+
+
+def rule_row(sp, d, row, now, scoped, ev_list=(), lean=False):
     """One rule on one line: name and badges, market, (scope,) record, ROI after fees,
     won v priced, evidence n/30, verdict. The row is the summary of a closed
     <details> named "Rule details"; opening it shows the words."""
@@ -536,10 +566,10 @@ def rule_row(sp, d, row, now, scoped, ev_list=()):
                   if scoped else "")
     badges = row_badges(row)
     extra = _extra_cells(sp, row)
-    wide = " is-wide" if sp.get("extra_cols") else (" is-compact" if sp.get("compact") else "")
+    wide = f" is-{sp['grid']}" if sp.get("grid") else (" is-wide" if sp.get("extra_cols") else (" is-compact" if sp.get("compact") else ""))
     record_cell, roi_cell = record_compact(a), roi_html(row)
     rec_label, roi_label = sp.get("record_head") or "Record", "ROI after fees"
-    if sp.get("live") and row.get("prod"):
+    if sp.get("live") and row.get("prod") and not sp.get("index_cells"):
         rec_label, roi_label = "Live / Paper", "ROI · live / paper"
         lv, pp = row.get("_live"), row.get("_paper") or {}
         record_cell = (f'<span class="lp"><b>Live {esc(live_words(lv))}</b>'
@@ -559,32 +589,32 @@ def rule_row(sp, d, row, now, scoped, ev_list=()):
         f'<b class="sp-name" title="{esc(name)}">{esc(shown_name)}</b>'
         f'{f"<span class=\"sp-badges\">{badges}</span>" if badges else ""}'
         f'<span class="sr-only"> · Rule details</span></span>'
-        f'<span class="sp-cell sp-c-market" data-l="Market">{esc(market) or "—"}</span>{scope_cell}'
+        f'<span class="sp-cell sp-c-market" data-l="Market">{esc(market) or "—"}</span>{scope_cell}{extra["market"]}'
         f'<span class="sp-cell num" data-l="{esc(rec_label)}">{record_cell}</span>{extra["record"]}'
         f'<span class="sp-cell num" data-l="{esc(roi_label)}">{roi_cell}</span>{extra["roi"]}'
         f'{figures}'
         f'<span class="sp-cell sp-c-verdict" data-l="Verdict">{verdict_badge(row, row.get("floor") or EVIDENCE_FLOOR)}</span>'
-        f'</summary>{rule_details(sp, d, row, now, ev_list)}</details>')
+        f'</summary>{lean_details(sp, d, row) if lean else rule_details(sp, d, row, now, ev_list)}</details>')
 
 
 def _extra_cells(sp, row):
     """{"record": html, "roi": html}: a page's extra cells (spec extra_cols), each labelled for the phone cards."""
-    out = {"record": "", "roi": ""}
+    out = {"market": "", "record": "", "roi": ""}
     for after, head, fn in sp.get("extra_cols") or ():
-        out[after] += f'<span class="sp-cell num" data-l="{esc(head)}">{fn(row)}</span>'
+        out[after] += f'<span class="sp-cell {"sp-c-stage" if after == "market" else "num"}" data-l="{esc(head)}">{fn(row)}</span>'
     return out
 
 
 def list_head(scoped, first="Rule", sp=None):
     sp = sp or {}
     scope = '<span class="sp-cell sp-c-scope">Scope</span>' if scoped else ""
-    extra = {"record": "", "roi": ""}
+    extra = {"market": "", "record": "", "roi": ""}
     for after, head, _fn in sp.get("extra_cols") or ():
-        extra[after] += f'<span class="sp-cell num">{esc(head)}</span>'
-    wide = " is-wide" if sp.get("extra_cols") else (" is-compact" if sp.get("compact") else "")
+        extra[after] += f'<span class="sp-cell {"sp-c-stage" if after == "market" else "num"}">{esc(head)}</span>'
+    wide = f" is-{sp['grid']}" if sp.get("grid") else (" is-wide" if sp.get("extra_cols") else (" is-compact" if sp.get("compact") else ""))
     figures = "" if sp.get("compact") else '<span class="sp-cell num">Won v priced</span><span class="sp-cell num">Evidence</span>'
     return (f'<div class="sp-line sp-head-line{" is-scoped" if scoped else ""}{wide}" aria-hidden="true">'
-            f'<span class="sp-cell sp-c-name">{esc(first)}</span><span class="sp-cell sp-c-market">Market</span>{scope}'
+            f'<span class="sp-cell sp-c-name">{esc(first)}</span><span class="sp-cell sp-c-market">Market</span>{scope}{extra["market"]}'
             f'<span class="sp-cell num">{esc(sp.get("record_head") or "Record")}</span>{extra["record"]}'
             f'<span class="sp-cell num">ROI after fees</span>{extra["roi"]}'
             f'{figures}'
@@ -624,6 +654,8 @@ def place_after(rows, given=None):
 
 
 def rules_html(sp, d, rows, now, ev_list):
+    if sp.get("rules_fn"):                      # a page that lays its own Rules section out (Soccer, 2026-11-28: ranked open tables)
+        return sp["rules_fn"](sp, d, rows, now, ev_list)
     prod = place_after(sorted((r for r in rows if r.get("prod")), key=production_order), rows)
     sand = place_after(sorted((r for r in rows if not r.get("prod")), key=sandbox_order), rows)
     scoped = sp["scoped"] and len(scopes_present(rows)) > 1
@@ -649,6 +681,8 @@ def rules_html(sp, d, rows, now, ev_list):
                      f'{list_head(scoped, "Production rule", sp)}{shown}{more}</div>')
     else:
         prod_html = f'<p class="sp-empty" data-empty="production">No {family} rule is in Production.</p>'
+    if sp.get("group_sandbox"):
+        return _grouped_rules(sp, d, rows, prod, sand, prod_html, now, scoped, ev_list, family)
     # Retired rules (v "retired") stay in the Sandbox list, last, and are counted apart: they are
     # not under test, so neither "too early to read" nor "in the Sandbox" counts them (2026-10-24).
     n_retired = sum(1 for r in sand if r.get("v") == "retired")
@@ -679,16 +713,48 @@ def rules_html(sp, d, rows, now, ev_list):
             f'{prod_html}{sand_html}</section>')
 
 
+def sandbox_retired(rows):
+    """The Sandbox rows whose verdict is retired: with group_sandbox they are listed in the Retired block, not in the Sandbox."""
+    return sorted((r for r in rows if not r.get("prod") and (r.get("v") == "retired")), key=sandbox_order)
+
+
+def _grouped_rules(sp, d, rows, prod, sand, prod_html, now, scoped, ev_list, family):
+    """Rules with three groups (2026-11-28): In Production (above), the Sandbox rules being read (10+ settled), and the ones too early (under 10)."""
+    if not sand:
+        count = f'{len(prod)} in Production · 0 in the Sandbox' if rows else "no rule has a record yet"
+        return (f'<section id="rules" class="sp-section"><div class="sp-section-head"><h2>Rules</h2><span class="sm mut">{esc(count)}</span></div>'
+                f'{prod_html}<p class="sp-empty" id="sandbox" data-empty="sandbox">No {family} rule is in the Sandbox.</p></section>')
+    live = [r for r in sand if r.get("v") != "retired"]
+    read = [r for r in live if not is_early(r)]
+    early = [r for r in live if is_early(r)]
+    n_gone = len(sand) - len(live)
+
+    def fold(ident, title, hint, items, opened=False):
+        if not items:
+            return f'<p class="sp-empty" id="{ident}" data-empty="{ident}">No {family} rule is {esc(hint)}.</p>'
+        body = "".join(rule_row(sp, d, r, now, scoped, ev_list) for r in items)
+        n = f'{len(items)} rule{"s" if len(items) != 1 else ""}'
+        return (f'<details class="fold sp-sandbox" id="{ident}"{" open" if opened else ""}><summary><h3>{esc(title)}</h3>'
+                f'<span class="sm mut">· {esc(n)} · by evidence</span></summary>'
+                f'<div class="sp-rules-list" data-list="sandbox">{list_head(scoped, sp=sp)}{body}</div></details>')
+    count = f'{len(prod)} in Production · {len(read)} being read · {len(early)} too early' + (f' · {n_gone} retired' if n_gone else "")
+    return (f'<section id="rules" class="sp-section">'
+            f'<div class="sp-section-head"><h2>Rules</h2><span class="sm mut">{esc(count)}</span></div>'
+            f'{prod_html}{fold("sandbox", "Sandbox rules being read", "being read in the Sandbox (10+ settled)", read)}'
+            f'{fold("too-early", "Too early to read", "too early to read", early)}</section>')
+
+
 def retired_html(sp, d, now):
     """Rules retired by hand: their own folded section after Events (so the first screen keeps
     Rules and the Events heading), each row its final record and its dated reason."""
     gone = sorted(sp.get("retired") or (), key=lambda r: (-int(r["a"].get("n") or 0), sp_name(r)))
+    gone = gone + [r for r in sp.get("retired_from_sandbox") or ()]
     extra = sp.get("retired_extra") or ""
     if not gone and not extra:
         return ""
-    scoped = sp["scoped"] and len(scopes_present(gone)) > 1
+    scoped = sp["scoped"] and not sp.get("index_cells") and len(scopes_present(gone)) > 1
     body = "".join(
-        rule_row(sp, d, r, now, scoped)
+        rule_row(sp, d, r, now, scoped, lean=bool(sp.get("retired_lean")))
         + f'<p class="sm mut sp-retired-why" data-source="{esc(r["name"])}" data-sport="{esc(r["sport"])}">'
           f'{esc(r.get("gone") or "")}</p>'
         for r in gone)
@@ -953,7 +1019,7 @@ def body(sp, d, st, now, rows=None, idle=()):
         f'{filters_html(sp, rows)}\n'
         f'{rules_html(sp, d, rows, now, ev_list)}\n'
         f'{events_html(sp, d, rows, now, ev_list, idle)}\n'
-        f'{retired_html(sp, d, now)}\n'
+        f'{retired_html(dict(sp, retired_from_sandbox=sandbox_retired(rows)) if sp.get("group_sandbox") else sp, d, now)}\n'
         f'{method_html(label, hint, inner, opened)}\n'
         f'<footer>{FOOT}</footer>\n')
 

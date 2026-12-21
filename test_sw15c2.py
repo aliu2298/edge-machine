@@ -119,3 +119,16 @@ if FAILS:
     print(f"{len(FAILS)} FAILED")
     sys.exit(1)
 print("sw15c2 passed")
+
+
+def _stop_line_check():
+    import swing15_build as b
+    cards, _ = b.c2_block({})
+    live = [c for c in cards if 'data-stage="production"' in c]
+    assert live and all("Stop line (pre-registered 2026-12-19)" in c for c in live), "live sweep row lacks the stop line"
+    assert not any("Stop line" in c for c in cards if 'data-stage="sandbox"' in c), "stop line leaked onto a paper row"
+    print("  ok   live sweep rules carry the dated stop line; paper rows do not")
+
+
+if __name__ == "__main__":
+    _stop_line_check()

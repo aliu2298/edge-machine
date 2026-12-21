@@ -13,7 +13,7 @@ import top5_dip as T
 
 FAILS = []
 UTC = dt.timezone.utc
-CFG = T.TOP5
+CFG = dict(T.TOP5, ends=None, retired=None)          # the live lane is retired (2026-12-03); these checks drive the engine as it ran
 
 
 def check(label, got, want):
@@ -200,11 +200,22 @@ check("placed right after the page's cheap-side section, after Argentina, before
       placed.find('id="cheap-side"') < placed.find('id="arg-dip"') < placed.find('id="top5-dip"') < placed.find('id="leagues"'), True)
 import sandbox_build
 sbx = sandbox_build.chaos_html()
-check("the Sandbox's Resting in-play buys section lists both lanes, Argentina first; the Chaos section does not",
-      ('<section id="in-play">' in sbx, 0 < sbx.find('data-lane="arg_goalless_dip"') < sbx.find('data-lane="top5_goalless_dip"'),
-       "./soccer.html#top5-dip" in sbx, 'data-lane="top5_goalless_dip"' in chaos_build.section()),
+check("the Sandbox's Resting in-play buys line counts both lanes and links the Soccer page; the Chaos section does not carry them (2026-11-28: one summary line, no lane rows)",
+      ('<li id="in-play">' in sbx, "2 lanes" in sbx[sbx.find('id="in-play"'):sbx.find('id="in-play"') + 400], "./soccer.html#arg-dip" in sbx, 'data-lane="top5_goalless_dip"' in chaos_build.section()),
       (True, True, True, False))
 check("public copy passes the guard", sandbox_audit.COPY_RE.search(t), None)
+
+
+print("\nretired 2026-12-03: no matchday after the end date is read, nothing is watched")
+seen_until = []
+real_list = A.C.list_events
+A.C.list_events = lambda series, lo, fetch, until=None, cap=800: (seen_until.append(until) or [])
+ended = T.load("/nonexistent/top5c.json")
+A.run(ended, dt.datetime(2026, 12, 20, 12, 0, tzinfo=UTC), lambda p: {}, cfg=T.TOP5)
+A.C.list_events = real_list
+check("the events read stop at the end date", sorted(set(seen_until)), [dt.date(2026, 12, 3)])
+check("and the watch list is empty", ended["upcoming"], [])
+check("the lane config carries its retirement", T.TOP5["retired"]["on"], "2026-12-03")
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)

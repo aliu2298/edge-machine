@@ -104,6 +104,7 @@ def row(state=None):
               anchor=ANCHOR, kind="In-play",
               note="Observation only: T1-M's entries with a resting 1.5x sell, beside T1-M's hold on the same entries.")
     r["after"] = T.PARENT
+    r["span_days"] = L.span_of(e.get("day") for e in state["entries"])
     return r
 
 

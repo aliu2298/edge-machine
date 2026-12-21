@@ -89,6 +89,9 @@ COPY_RE = re.compile(_COPY.replace(" ", r"[\s#/*]+"), re.I)
 # Spelled in two halves for the same reason the patterns are encoded.
 _FN = "place" + "able"
 _IDENT = re.compile(rf"\bdef {_FN}\b|\b{_FN}\(|\.{_FN}\b")
+# A team name the venue wrote, rendered on a page (a Nepali cricket club, Dec 5 2026), is not our
+# copy. Matched case-sensitively as the proper noun only, so the guarded word in a sentence still fails.
+VENUE_NAMES = re.compile(r"\b" + "Arm" + r"ed (?:Police|Forces?)\b")   # spelled in halves, like _FN
 COPY_TYPES = (".py", ".yml", ".yaml", ".sh", ".md", ".html", ".txt")
 # data/ is public too, but most of it is text the venues and tipsters wrote, which is not ours
 # to police. These two carry prose this repository writes itself (stage reasons, lead routes).
@@ -331,9 +334,14 @@ def check_production(d, st, rep):
     if listed - prod:
         rep.warn("production", f"on the hand-kept list, not in Production: {sorted(listed - prod)} — "
                                f"awaiting the next tracker run, or demoted by the net")
-    if published != prod:
+    # A pair PAIR_REMOVALS takes off the list reads as Sandbox at once (load_stages), while the committed feed still names it until the next
+    # tracker run prunes it (production.prune_feed runs first): waiting, not a fault. Same for its open leads below.
+    pruned = {k for k in published if k in T.PAIR_REMOVALS and k not in T.PAIR_OVERRIDES and k not in prod}
+    if pruned:
+        rep.warn("production", f"removed pairs still in the committed feed, awaiting the next tracker run: {sorted(pruned)}")
+    if published - pruned != prod:
         rep.error("production", f"the feed and the stages file disagree: only in the feed "
-                                f"{sorted(published - prod)}, only in stages {sorted(prod - published)}")
+                                f"{sorted(published - pruned - prod)}, only in stages {sorted(prod - (published - pruned))}")
     for k in prod:
         s, sp = k.split("|")
         if (s, sp) in S.ELIMINATED:
@@ -342,7 +350,7 @@ def check_production(d, st, rep):
         if not m.get("connected") or sp not in (m.get("sports") or []):
             rep.error("production", f"{k} is in Production but not connected for {sp}")
     stray = [l for l in (feed.get("leads") or {}).values()
-             if l.get("status") == "pending" and l.get("pair") not in prod]
+             if l.get("status") == "pending" and l.get("pair") not in prod and l.get("pair") not in pruned]
     for l in stray:
         rep.error("production", f"an open lead belongs to {l.get('pair')}, which is not in Production: "
                                 f"{l.get('headline')} {str(l.get('kickoff'))[:16]}")
@@ -830,7 +838,10 @@ def check_copy(rep):
         except OSError:
             continue
         lines = text.splitlines()
+        names = [n.span() for n in VENUE_NAMES.finditer(text)]
         for m in COPY_RE.finditer(text):
+            if any(a <= m.start() < b for a, b in names):
+                continue
             i = text.count("\n", 0, m.start()) + 1
             line = lines[i - 1] if i <= len(lines) else ""
             # An internal function name, and nothing else guarded on its line, is not copy.
@@ -839,6 +850,17 @@ def check_copy(rep):
                 continue
             rep.error("copy", f"{f}:{i} uses a phrase the public pages are kept free of")
             hits += 1
+    import owner_scrub
+    for f in files:
+        if f.startswith("public_site/") and f.endswith(".html") or f == "data/approved_lanes.json":
+            try:
+                text = open(os.path.join(ROOT, f), errors="replace").read()
+            except OSError:
+                continue
+            m = owner_scrub.GUARD_RE.search(text)
+            if m:
+                rep.error("copy", f"{f}:{text.count(chr(10), 0, m.start()) + 1} names the owner; public pages never do")
+                hits += 1
     if not hits:
         rep.ok("copy", "no public file uses a phrase the public pages are kept free of")
 

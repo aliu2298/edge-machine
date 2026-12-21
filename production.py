@@ -79,11 +79,11 @@ def _overview_note(key, raised_at, v3_since, v4_since, older_keys):
         bits.append(f"Stake raised {day(at)}.")
     spec = PL.OWN_PAIRS.get(key)
     if spec and spec[1] == "v4" and v4_since:
-        bits.append(f"Version 4 from {day(v4_since)}.")
+        bits.append(f"Nov 8 rules from {day(v4_since)}.")
     elif spec and spec[1] == "v3" and v3_since:
-        bits.append(f"Version 3 from {day(v3_since)}" + (f" to {day(v4_since)}." if v4_since else "."))
+        bits.append(f"Nov 3 rules from {day(v3_since)}" + (f" to {day(v4_since)}." if v4_since else "."))
     elif spec and spec[1] == "v2" and v3_since:
-        bits.append(f"First version, until {day(v3_since)}.")
+        bits.append(f"Nov 2 rules, until {day(v3_since)}.")
     return " ".join(bits)
 
 
@@ -189,7 +189,7 @@ def start_verified(q):
                     if isinstance(l, dict)
                     and l.get("start_source", "kalshi_milestone") == "kalshi_milestone"]
         return bool(carriers) and all(l.get("sport") == "cricket" for l in carriers)
-    if q.get("sport") in T.NBA_TT_SPORTS + T.NBA_WM_SPORTS:
+    if q.get("sport") in T.NBA_TT_SPORTS + T.NBA_WM_SPORTS + T.NBA_2H_SPORTS + T.NBA_1H_SPORTS + T.NBA_2HU_SPORTS + T.NBA_REB_SPORTS:
         # An NBA tip is ESPN's own scheduled time (nba_value reads it from the scoreboard); a
         # row with no readable tip is held back like any other.
         return _kickoff(q) is not None and q.get("start_source") == "espn"
@@ -361,7 +361,7 @@ def lead_from_quote(q, pair_key, built, kalshi=None):
     ko = _kickoff(q)
     if ko is None:
         raise ValueError("kickoff is missing or out of range")
-    label = (S.SOURCES.get(q["source"], {}).get("label")
+    label = (S.ID_LABELS.get(q["source"]) or S.SOURCES.get(q["source"], {}).get("label")
              or S.OWN_LEDGER_LABELS.get(q["source"]) or q["source"]).split(" (")[0]
     date = ko.date().isoformat()
     if q.get("venue") == "combo":
@@ -426,6 +426,35 @@ def lead_from_quote(q, pair_key, built, kalshi=None):
         team = str(q.get("team_name") or q.get("kalshi_title", "").split(" over ")[0])
         headline = f"{team} over {line:g} points" if q["pick"] == "a" else f"{team} under {line:g} points"
         bet = {"kind": "nba_tt" if q["pick"] == "a" else "nba_tt_no", "n": line, "team": team}
+    elif q["sport"] in T.NBA_2H_SPORTS:
+        # The 2nd-half total of a Kalshi NBA game (overtime counts): YES that it goes over the rung. The claim names the exact rung.
+        home = away = None
+        contest = q.get("label") or q["market_id"]
+        line = float(q["line"])
+        headline = f"2nd half over {line:g} points"
+        bet = {"kind": "nba_2h", "n": line}
+    elif q["sport"] in T.NBA_1H_SPORTS:
+        # The 1st-half total of a Kalshi NBA game: the NO that it goes UNDER the rung. The claim names the exact rung.
+        home = away = None
+        contest = q.get("label") or q["market_id"]
+        line = float(q["line"])
+        headline = f"1st half under {line:g} points"
+        bet = {"kind": "nba_1h_under", "n": line}
+    elif q["sport"] in T.NBA_2HU_SPORTS:
+        # The 2nd-half total of a Kalshi NBA game: the NO that it goes UNDER the rung (overtime counts).
+        home = away = None
+        contest = q.get("label") or q["market_id"]
+        line = float(q["line"])
+        headline = f"2nd half under {line:g} points"
+        bet = {"kind": "nba_2h_under", "n": line}
+    elif q["sport"] in T.NBA_REB_SPORTS:
+        # A player's rebound rung on a Kalshi NBA game: the NO that he finishes under the rung. The claim names the player and the exact rung.
+        home = away = None
+        contest = q.get("label") or q["market_id"]
+        line = float(q["line"])
+        player = str(q.get("kalshi_title") or "").split(":")[0]
+        headline = f"{player} under {line:g} rebounds"
+        bet = {"kind": "nba_reb_no", "n": line, "player": player}
     elif q["sport"] in T.NBA_WM_SPORTS:
         # One win margin bucket of a Kalshi NBA game: YES that the team wins by the bucket, or its NO.
         home = away = None
@@ -499,10 +528,10 @@ def lead_from_quote(q, pair_key, built, kalshi=None):
                else f"{date}|{home}|{away}|{headline} · {label}"),
         "date": date, "kickoff": ko.strftime("%Y-%m-%dT%H:%MZ"),
         "league": ("Trump mentions" if q["sport"] in T.MENTION_SPORTS
-                   else "NBA" if q["sport"] in T.NBA_TT_SPORTS + T.NBA_WM_SPORTS
+                   else "NBA" if q["sport"] in T.NBA_TT_SPORTS + T.NBA_WM_SPORTS + T.NBA_2H_SPORTS + T.NBA_1H_SPORTS + T.NBA_2HU_SPORTS + T.NBA_REB_SPORTS
                    else S.quote_league(q) or (S.SPORTS.get(q["sport"])
                                               if q["sport"] in T.ROUTED_SPORTS + T.LADDER_SPORTS else None)),
-        "match": (contest if q["sport"] in T.LADDER_SPORTS + T.MENTION_SPORTS + T.NBA_TT_SPORTS + T.NBA_WM_SPORTS else headline) if home is None else f"{home} v {away}",
+        "match": (contest if q["sport"] in T.LADDER_SPORTS + T.MENTION_SPORTS + T.NBA_TT_SPORTS + T.NBA_WM_SPORTS + T.NBA_2H_SPORTS + T.NBA_1H_SPORTS + T.NBA_2HU_SPORTS + T.NBA_REB_SPORTS else headline) if home is None else f"{home} v {away}",
         "home": home, "away": away, "headline": headline,
         "bet": bet,
         "status": STATUS.get(q["status"], "void"),
@@ -665,6 +694,22 @@ LATE_MIN = 30
 TARGET_MIN = 60
 # Leave time for feed publication and the follower's ten-minute polling cycle.
 FIRST_PUBLISH_MIN = LATE_MIN + 15
+# A pair whose own rule reads the price 15 to 40 minutes before the tip (nba_qlines' 2H control) can never be 45 minutes ahead, so it has its own pair
+# of numbers: (the follower's cutoff for that pair, the least time left at first publication). The follower repo carries the same cutoff per pair
+# (min_minutes_by_pair). Every other pair keeps LATE_MIN and FIRST_PUBLISH_MIN.
+import nba_qlines_production as _NQP
+import nba_qlines_1h_production as _N1H
+import nba_qlines_2h_under_production as _N2U
+import nba_spotter_reb_production as _NSR
+TIMING_BY_PAIR = {_NQP.PAIR: (8, 12), _N1H.PAIR: (8, 12), _N2U.PAIR: (8, 12), _NSR.PAIR: (8, 12)}
+
+
+def late_min(pair):
+    return TIMING_BY_PAIR.get(pair, (LATE_MIN, FIRST_PUBLISH_MIN))[0]
+
+
+def first_publish_min(pair):
+    return TIMING_BY_PAIR.get(pair, (LATE_MIN, FIRST_PUBLISH_MIN))[1]
 # First successful feed published with the preventative cutoff (PR #143).
 LATE_PUBLICATION_RESOLVED_BEFORE = "2026-10-15T05:16:01+00:00"
 
@@ -702,7 +747,7 @@ def stamp_timing(leads, previous, logged_at, built):
             continue
         minutes = int((ko - pub).total_seconds() // 60)
         lead["published_min_before_kickoff"] = minutes
-        lead["published_late"] = minutes < LATE_MIN
+        lead["published_late"] = minutes < late_min(lead.get("pair"))
 
 
 def late_issue_active(lead):
@@ -757,11 +802,11 @@ def withhold_new_late_leads(leads, previous, now):
     for lid, lead in list(leads.items()):
         ko = _one_instant(lead.get("kickoff"))
         if lid not in published and lead.get("status") == "pending" and (
-                ko is None or (ko - now).total_seconds() < FIRST_PUBLISH_MIN * 60):
+                ko is None or (ko - now).total_seconds() < first_publish_min(lead.get("pair")) * 60):
             held.setdefault(lid, {k: lead.get(k) for k in
                                   ("id", "pair", "match", "headline", "kickoff")})
             held[lid].setdefault("withheld_at", now.replace(microsecond=0).isoformat())
-            held[lid]["reason"] = f"less than {FIRST_PUBLISH_MIN} minutes left at first publication"
+            held[lid]["reason"] = f"less than {first_publish_min(lead.get('pair'))} minutes left at first publication"
         if lid in held and lid not in published:
             del leads[lid]
     return held
@@ -1168,7 +1213,7 @@ HEALTH_WINDOW_DAYS = 7
 
 
 def pair_health(key, bets, lead_count, feed_pairs, now=None, window_days=HEALTH_WINDOW_DAYS,
-                routing=None, timing=None):
+                routing=None, timing=None, own_feed=False):
     """(state, reason) for one Production pair: "ok" or "bad", and why.
 
     `bets` is every bet the pair has logged, `lead_count` how many leads it has in the feed,
@@ -1180,7 +1225,8 @@ def pair_health(key, bets, lead_count, feed_pairs, now=None, window_days=HEALTH_
     if feed_pairs is not None and key not in feed_pairs:
         return "bad", "listed in Production but missing from the feed"
     recent = [q for q in bets if str(q.get("logged") or "") >= cut]
-    dropped = [q for q in recent if not T.placeable(q)]
+    # An own-state pair (the follower trades it from its own state and feed, production_live.OWN_PAIRS) is not judged by the standard claim feed (2026-11-28).
+    dropped = [] if own_feed else [q for q in recent if not T.placeable(q)]
     if dropped:
         return "bad", (f"{len(dropped)} of {len(recent)} recent bets cannot be published "
                        f"— the feed drops them silently")
@@ -1315,11 +1361,25 @@ def _held_note(held, blob):
 
 # The sport sections of the pairs table, in this order; a sport the ledger adds
 # later lands after these, alphabetically. A sport with no pair is not drawn.
+# Sports with no registry label print a readable name, never the raw id (2026-12-06).
+READABLE_SPORT = {"nba_2h": "NBA · 2H over", "nba_1h": "NBA · 1H under", "nba_2hu": "NBA · 2H under", "nba_reb": "NBA · Spotter · rebounds", "gas_week": "Commodities · AAA gas weekly"}
 SPORT_ORDER = ("Soccer", "Cricket", "Tennis", "Crypto", "Commodities")
 # Coming up shows leads inside this many hours by default; later days fold.
 SOON_H = 24
 # Recently settled shows this many days by default; older rows fold.
 RECENT_DAYS = 7
+
+
+def _after_pull(lead, today=None):
+    """True for a lead of a pair that left Production, dated on or after the day it left (sandbox_track.PAIR_REMOVALS): the feed may still hold
+    it, but no bet was placed, so it is not a Production result (2026-12-06). Leads from before the pull stay as the pair's Production history."""
+    rm = T.PAIR_REMOVALS.get(lead.get("pair") or "")
+    if not rm or lead.get("pair") in T.PAIR_OVERRIDES:
+        return False
+    cut = str(rm.get("removed_on") or "9999")
+    if today and str(today)[:10] < cut:                  # a page built as of a day before the pull still lists the pair
+        return False
+    return str(lead.get("kickoff") or lead.get("date") or "")[:10] >= cut
 
 
 def sport_group(sport):
@@ -1330,7 +1390,7 @@ def sport_group(sport):
     """The sport a pair belongs to, from its registered label: 'Soccer · Over 1.5' is
     Soccer, 'Commodities · Favourite band' is Commodities. A lane not in the registry
     is its own group under its key, so a new lane cannot fall out of the page."""
-    label = str(S.SPORTS.get(sport, sport) or sport)
+    label = str(S.SPORTS.get(sport) or READABLE_SPORT.get(sport, sport) or sport)
     return label.split(" · ")[0].strip() or str(sport)
 
 
@@ -1407,7 +1467,37 @@ def _bucket_priority_html(group, nba_wm):
     return nba_wm_bucket_priority.note_html(v3, v4)
 
 
-def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=None, nba_value=None, soccer_team_rules=None, o35=None, nba_wm=None, top5_dip=None, arg_dip=None, challenger=None, gasweek=None):
+# 2026-11-29: ONE Production count for every page (Home tile, Production page, Sandbox tile). The Production page's overview is the
+# source: lanes running (a live bet on record) + lanes waiting for a first bet. production.page() fills LAST_COUNT as it builds, and
+# the build passes a copy to the Home and Sandbox pages it renders after it (count_tile(count=...)). A page built alone shows its own count.
+LAST_COUNT = {}
+LAST_LANES = {}                 # the same build's Production lanes, key -> dict(name, group, live record): the Sandbox index reads their LIVE numbers
+COUNT_NOTE = ("A Production lane is one rule placing live bets: a pair from the main feed (a rule on one sport) or a lane with its own "
+              "feed (Econ Daily, the soccer label rules, the dips, AAA gas, the S&P 500 opening sweep). Running means it has a live bet on "
+              "record; waiting means it is listed but has not bet yet.")
+
+
+def count_of(overview):
+    """dict(total, running, waiting) from PO.build()'s tiles."""
+    t = (overview or {}).get("tiles") or {}
+    running, waiting = int(t.get("n_running") or 0), int(t.get("n_waiting") or 0)
+    return dict(total=running + waiting, running=running, waiting=waiting)
+
+
+def count_label(c):
+    """'14 running + 3 waiting for a first bet' (the waiting part only when there is one)."""
+    return f'{c["running"]} running' + (f' + {c["waiting"]} waiting for a first bet' if c.get("waiting") else "")
+
+
+def count_tile(fallback=None, count=None):
+    """(value, sub-label) for an 'in Production' tile: `count` (the dict production_and_index() takes from the Production page it just built,
+    passed explicitly so no page reads another build's state), else `fallback` with no sub-label."""
+    if count:
+        return count["total"], count_label(count)
+    return fallback, None
+
+
+def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=None, nba_value=None, soccer_team_rules=None, o35=None, nba_wm=None, top5_dip=None, arg_dip=None, challenger=None, gasweek=None, qlines=None):
     """public_site/production.html — shares the Sandbox stylesheet.
 
     Organised as the questions a visitor actually asks, in order: what is in Production and on
@@ -1440,6 +1530,16 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
         # their own ledger (nba_value_ledger).
         import nba_value_production
         d, st, blob = nba_value_production.page_inputs(d, st, blob, nba_value, now=now_dt)
+    if qlines is not None:
+        # The NBA 2H over 100.5 control (nba_qlines_production), from the qlines ledger; nothing until its GO_LIVE.
+        import nba_qlines_production
+        d, st, blob = nba_qlines_production.page_inputs(d, st, blob, qlines, now=now_dt)
+        import nba_qlines_1h_production
+        d, st, blob = nba_qlines_1h_production.page_inputs(d, st, blob, qlines, now=now_dt)
+        import nba_qlines_2h_under_production
+        d, st, blob = nba_qlines_2h_under_production.page_inputs(d, st, blob, qlines, now=now_dt)
+        import nba_spotter_reb_production
+        d, st, blob = nba_spotter_reb_production.page_inputs(d, st, blob, qlines, now=now_dt)
     if soccer_team_rules is not None:
         # Team-scoring rule T1, moved by hand 2026-10-24 (soccer_team_rules_production), from its
         # own ledger (data/soccer_team_rules_ledger.json).
@@ -1486,14 +1586,14 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
     _sides = _B.pair_sides(d)
     _plain = lambda key: S.SPORTS.get(key.split("|")[1], "Econ Daily" if key.endswith("|econ_daily")
                                       else "Finance Daily" if key.endswith("|finance_daily")
-                                      else S.OWN_LEDGER_SPORTS.get(key.split("|")[1], key.split("|")[1]))
+                                      else S.OWN_LEDGER_SPORTS.get(key.split("|")[1], READABLE_SPORT.get(key.split("|")[1], key.split("|")[1])))
     sport_of = lambda key: (_B.side_words(key.split("|")[1], _sides.get(tuple(key.split("|", 1))), words=_plain(key))
                             if "|" in key and key.split("|")[1] in S.SPORTS else _plain(key))
     label = lambda key: f"{name(key)} · {sport_of(key)}"
     pct = lambda x: fmt.pct(x, digits=1, sign=True)
     tone = lambda x, n: _tone(x, n, digits=1)
     leads = [l for l in blob.get("leads", {}).values()
-             if not S.removed_row(l) and not _weather_pair(l.get("pair") or "")]
+             if not S.removed_row(l) and not _weather_pair(l.get("pair") or "") and not _after_pull(l, now_dt.strftime('%Y-%m-%d'))]
     for lead in leads:
         _note_kickoff(lead)
     now_str = now_dt.strftime("%Y-%m-%dT%H:%MZ")
@@ -1511,6 +1611,11 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
 
     # ---- the pairs, each with the evidence it was moved on and what it has done since ----
     live_blob = PL.load()
+    # The S&P 500 opening sweep's live rows come from its own executor's public decisions (2026-11-29): an own-state lane like the dips.
+    # Only into a live record that exists: a page built without one (a fixture) reads the ledger, and must keep doing so.
+    _sw = PL.sp_sweep_rows() if live_blob else []
+    if _sw and PL.SP_SWEEP_LANE not in (live_blob.get("lanes") or {}):
+        live_blob = dict(live_blob, lanes=dict(live_blob.get("lanes") or {}, **{PL.SP_SWEEP_LANE: _sw}))
     # The pairs the follower runs from its own state files read their live trades (production_live.OWN_PAIRS); a pair that ended when its next
     # version started (NBA win margin version 2) is listed in an "Older versions" fold inside its sport's block, not as an active pair.
     v3_since = ((nba_wm or {}).get("v3") or {}).get("since")
@@ -1577,12 +1682,12 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
             # the audit).
             all_bets = [q for q in T.bet_rows(raw)
                         if q.get("source") == source and q.get("sport") == sport and q.get("bet")]
-            reach_n = sum(1 for q in all_bets if T.placeable(q))
+            reach_n = len(all_bets) if key in PL.OWN_PAIRS else sum(1 for q in all_bets if T.placeable(q))     # an own-state pair reaches the follower by its own feed
             reach = (f"{reach_n} of {len(all_bets)}" if all_bets else "—")
             reach_tone = "" if not all_bets or reach_n == len(all_bets) else "neg"
             state, why = pair_health(key, all_bets, len(mine), (blob.get("pairs") or None),
                                      routing=((blob.get("pairs") or {}).get(key) or {}).get("routing"),
-                                     timing=((blob.get("pairs") or {}).get(key) or {}).get("timing"))
+                                     timing=((blob.get("pairs") or {}).get(key) or {}).get("timing"), own_feed=key in PL.OWN_PAIRS)
             light = ("<b class=\"pos\">\u25cf</b>" if state == "ok" else "<b class=\"neg\">\u25cf</b>")
             idle_days = _days_since(since)
             if live["n"]:
@@ -1626,7 +1731,7 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
                     if no_orders:
                         no_order_rows.append((name(key), PL.no_orders_reason(key, live_data["refused"], len(mine))))
             early = early_state(pair, live["n"])
-            overview_pairs[key] = dict(name=name(key), market=sport_of(key), paper=whole, clv=(clv if whole.get("clv") is not None else None),
+            overview_pairs[key] = dict(name=name(key), since=entered_at(pair_orig), market=sport_of(key), paper=whole, clv=(clv if whole.get("clv") is not None else None),
                                        rule=(S.SOURCES.get(source) or {}).get("note"), note=_overview_note(key, raised_at, v3_since, v4_since, older_keys))
             live_gap_rows.append((name(key), key, paper_since["n"], paper_since["roi_fee"] if paper_since["n"] else None, live_data))
             if raised_at:
@@ -1687,7 +1792,7 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
         rows = "".join(cards[i] for i in grp["rows"])
         older_html = ""
         if grp.get("older"):
-            older_html = (f'<details class="fold"><summary>Older versions<span class="mut sm">· {("version 2 ended " + esc(v3_since) + ", version 3 ended " + esc(v4_since)) if v4_since else ("version 2, ended " + esc(v3_since))}</span></summary>'
+            older_html = (f'<details class="fold"><summary>Older versions<span class="mut sm">· {("Nov 2 rules ended " + esc(v3_since) + ", Nov 3 rules ended " + esc(v4_since)) if v4_since else ("Nov 2 rules, ended " + esc(v3_since))}</span></summary>'
                      f'<div class="tbl"><table>{pairs_head}{"".join(cards[i] for i in grp["older"])}</table></div></details>')
         sections.append(
             f'<details class="fold sport-fold" data-sport="{esc(sport_key(g))}"'
@@ -1696,7 +1801,7 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
             f'<div class="tbl"><table>{pairs_head}{rows}</table></div>'
             + PL.details_fold(own_items.get(g, [])) + _bucket_priority_html(g, nba_wm) + f'{older_html}</details>')
     pairs_html = ("".join(sections) + PL.gap_section(live_gap_rows, paper_bets, {l.get('sandbox_quote') for l in leads if l.get('sandbox_quote')},
-                                                                  _feed_from(leads), horizon=(now_dt - datetime.timedelta(days=KEEP_SETTLED_DAYS)).isoformat()) + PL.no_orders_fold(no_order_rows) + PL.lanes_table(live_blob) + PL.pulled_table(live_blob, name) + PL.raised_fold(raised_rows) +
+                                                                  _feed_from(leads), horizon=(now_dt - datetime.timedelta(days=KEEP_SETTLED_DAYS)).isoformat()) + PL.no_orders_fold(no_order_rows) + PL.momentum_table(live_blob) + PL.lanes_table(live_blob) + PL.pulled_table(live_blob, name) + PL.raised_fold(raised_rows) +
                   ('<p class="sm mut">Since Production is the follower\'s own fills, priced from the exchange\'s fills and fees and counted from the pair\'s Production date (or its stake raise), return per unit staked after fees, '
                    f'read {esc((live_blob or {}).get("generated") or "not yet")}. Paper is the Sandbox grade of the same bets, kept in the Sandbox record.</p>' if live_blob else "") +
                   '<p class="sm mut">Reaches the feed counts the pair\'s bets the feed could publish. A tip is unreachable when no Kalshi or Polymarket US market was listed for it, or its Kalshi market had no verified start time, so it stays in the Sandbox record and the feed cannot carry it.</p>'
@@ -1710,9 +1815,23 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
     lead_head = ('<tr><th>Starts</th><th>Competition</th><th>Match</th><th>Lead</th><th>From</th>'
                  '<th class="num">Logged at</th></tr>')
 
+    # The same lane name as its row on this page (2026-12-06): built here so "From" can read it.
+    overview = PO.build(live_blob, overview_pairs, now_dt)
+    row_name = {}
+    for _l in overview["running"] + overview["waiting"]:
+        row_name[_l["key"]] = PO.dated_name(_l)
+    for _l in overview["retired"]:
+        row_name.setdefault(_l["key"], PO.retired_name(_l))
+    for _pk, _spec in PL.OWN_PAIRS.items():
+        if _spec and _spec[0] in row_name:
+            row_name.setdefault(_pk, row_name[_spec[0]])
+
+    def lane_name(pair_key):
+        return row_name.get(pair_key) or name(pair_key)
+
     def lead_row(l, when):
         return (f"""<tr{lead_attr(l)}><td class="mut">{esc(when)}</td><td>{esc(l.get('league') or sport_of(l['pair']))}</td>
-<td>{esc(fmt.contest(l['match']))}</td><td><b>{esc(l['headline'])}</b>{' <span class="badge neg">too late for the follower</span>' if l.get('published_late') else ''}</td><td class="mut">{esc(name(l['pair']))}</td>
+<td>{esc(fmt.contest(l['match']))}</td><td><b>{esc(l['headline'])}</b>{' <span class="badge neg">too late for the follower</span>' if l.get('published_late') else ''}</td><td class="mut">{esc(lane_name(l['pair']))}</td>
 <td class="num">{fmt.cents(l['price_at_log']) if l.get('price_at_log') else '—'}</td></tr>""")
 
     def day_fold(label, ls, opened):
@@ -1755,7 +1874,7 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
     # cannot be read, so a missing kickoff cannot fall off the end of the list.
     def settled_row(l):
         return (f"""<tr{lead_attr(l)}><td class="mut">{esc(_ct_when(l.get('kickoff')) if _kickoff_known(l) else _KICKOFF_UNKNOWN)}</td><td>{esc(fmt.contest(l['match']))}</td>
-<td>{esc(l['headline'])}{' <span class="badge neg">too late for the follower</span>' if l.get('published_late') else ''}</td><td class="mut">{esc(name(l['pair']))}</td>
+<td>{esc(l['headline'])}{' <span class="badge neg">too late for the follower</span>' if l.get('published_late') else ''}</td><td class="mut">{esc(lane_name(l['pair']))}</td>
 <td class="num"><span class="{'pos' if l['status'] == 'hit' else ('mut' if l['status'] == 'price' else 'neg')}">{'landed' if l['status'] == 'hit' else (T.NO_RESULT_LABEL if l['status'] == 'price' else 'missed')}</span></td></tr>""")
 
     settled_head = ('<tr><th>Kickoff</th><th>Match</th><th>Lead</th><th>From</th>'
@@ -1784,25 +1903,30 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
     # `style` used to be the Sandbox page's inline stylesheet. The shared site.css
     # replaced it. The argument stays so existing callers do not break.
     del style
-    overview = PO.build(live_blob, overview_pairs, now_dt)
+    LAST_COUNT.clear()
+    LAST_COUNT.update(count_of(overview))
+    LAST_LANES.clear()
+    LAST_LANES.update({l["key"]: dict(name=PO.dated_name(l), group=l["group"], live=l["live"]) for l in overview["running"] + overview["waiting"]})   # the name the Production page prints (2026-12-01)
     body = f"""<h1>Production</h1>
 <p class="lede">Every lane that places live bets, with its record counted from its first live bet. Live is what was actually bet; Paper is the same rule graded without betting. Percentages are the return per unit staked, after fees.</p>
 
 {PO.tiles_html(overview)}
 
 <section id="lanes">
-{PO.section_html(overview)}
+{PO.section_html(overview, now=now_dt)}
 <p class="sm mut">A version change or a bigger stake is noted inside a lane, never a reset of its record. A flat result (exited within 2% of cost) is neither a win nor a loss.{f' Read {esc((live_blob or {}).get("generated") or "")}.' if live_blob else ""}</p>
 </section>
 
 <section id="pairs">
 <details class="fold sec"><summary><h2>Full table</h2> <span class="mut sm">· {len(pairs)}{f' · {n_early} early' if n_early else ''} · {len(groups)} sport{'s' if len(groups) != 1 else ''}</span></summary>
 <div class="tiles">
-<div class="tile"><b>{len(pairs)}</b><span>pairs in Production</span></div>
+<div class="tile"><b>{len(pairs)}</b><span>pairs in Production (running + waiting for a first bet)</span></div>
 <div class="tile"><b>{len(upcoming)}</b><span>leads still to come</span></div>
 <div class="tile"><b>{hits}/{len(landed)}</b><span>recent leads landed</span></div>
 <div class="tile"><b class="when">{esc(nxt)}</b><span>{'next lead (CT)' if upcoming else 'next lead · none logged yet'}</span></div>
 </div>
+<p class="sm mut" data-count-note="pairs">These {len(pairs)} are the pairs from the main feed. The lanes count above is {LAST_COUNT.get("total", len(pairs))} ({esc(count_label(LAST_COUNT) if LAST_COUNT else "")}): the pairs plus the lanes that run on their own feed, so the two numbers differ on purpose.</p>
+<p class="sm mut">Records in this table count from each pair's Production date (or its stake raise); the lane groups above count every live bet from a lane's first, so the two totals differ on purpose.</p>
 <p class="sm mut">By sport, each sport's combined record since Production on its line. Each pair's Sandbox record on the US exchanges — the same numbers the Sandbox page shows —
 and its record since it entered Production. Under {EARLY_N} settled bets an ROI is grey: one win at 0.46 reads
 +117%, and means nothing yet. A pair moved on or after {EARLY_STATE_SINCE} carries an <b>Early</b> badge with its
@@ -1833,7 +1957,7 @@ leads got dearer after they were published.</p>
 <div class="note">Nothing promotes itself. Every source and rule starts in the <a href="./sandbox.html">Sandbox</a>,
 logged before the start at the price available then and graded on the real result. A pair — one source in
 one sport — is moved into Production by hand, on that record. It leaves the same way, or on its own when it
-stops working: no new bet for {T.STALE_DAYS} days, behind the prices it logged at, or beaten by a blind rule
+stops working: no live bet for {T.STALE_DAYS} days while its own rule had qualifying matches (a rule with no qualifying fixture is never idle), behind the prices it logged at, or beaten by a blind rule
 on the same contests. Every lead a Production pair logs is published to
 <code>data/production_leads.json</code>.</div></details>
 </section>

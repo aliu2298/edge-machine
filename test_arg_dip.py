@@ -194,10 +194,10 @@ check("placed right after the page's cheap-side section, before the rest",
       placed.find('id="cheap-side"') < placed.find('id="arg-dip"') < placed.find('id="leagues"'), True)
 import sandbox_build
 sbx = sandbox_build.chaos_html()
-check("the Sandbox lists it in its own Resting in-play buys section, after the Chaos section and not inside it",
-      ('<section id="in-play">' in sbx, 'data-lane="arg_goalless_dip"' in sbx, "./soccer.html#arg-dip" in sbx,
-       sbx.find('id="in-play"') > sbx.find("</section>"), 'data-lane="arg_goalless_dip"' in chaos_build.section()),
-      (True, True, True, True, False))
+check("the Sandbox indexes it with one summary line (2026-11-28): Resting in-play buys, after the Chaos line, linking to the Soccer page; no lane row on the Sandbox, and it is not in the Chaos section",
+      ('<li id="in-play">' in sbx, 'data-lane="arg_goalless_dip"' in sbx, "./soccer.html#arg-dip" in sbx,
+       sbx.find('id="in-play"') > sbx.find('id="chaos"'), 'data-lane="arg_goalless_dip"' in chaos_build.section()),
+      (True, False, True, True, False))
 check("public copy passes the guard", sandbox_audit.COPY_RE.search(t), None)
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")

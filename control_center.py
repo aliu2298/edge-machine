@@ -43,6 +43,7 @@ import urllib.request
 from datetime import timedelta, timezone
 
 import daily_track as D
+import finance_nc as FN
 import fmt
 import market_track as MT
 import production
@@ -235,14 +236,25 @@ def fetch_runs(opener=None, timeout=RUNS_TIMEOUT):
     return runs
 
 
+def _with_page_totals(market):
+    """The market ledger plus the Trading page's own totals (sandbox_build.trading_totals); a failed read adds nothing."""
+    if not isinstance(market, dict):
+        return market
+    try:
+        return dict(market, page_totals=B.trading_totals(datetime.datetime.now(timezone.utc)))
+    except Exception:                                           # noqa: BLE001
+        return market
+
+
 def inputs(runs=False, opener=None):
     """Everything the model reads beside the ledger, the stages and the feed."""
-    return dict(nba=_read_json(NBA_PATH), market=_read_json(MARKET_PATH),
+    return dict(nba=_read_json(NBA_PATH), market=_with_page_totals(_read_json(MARKET_PATH)),
                 closes=closes_updated(), runs=fetch_runs(opener) if runs else None,
                 status=_read_json(STATUS_PATH), daily=_read_json(os.path.join(ROOT, 'data', 'daily_ledger.json')),
                 culture=_read_json(os.path.join(ROOT, 'data', 'culture_ledger.json')),
                 soccer_rules=_soccer_rules_states(),
                 nba_value=_read_json(os.path.join(ROOT, 'data', 'nba_value_ledger.json')),
+                qlines=_read_json(os.path.join(ROOT, 'data', 'nba_qlines_ledger.json')),
                 soccer_team_rules=_read_json(os.path.join(ROOT, 'data', 'soccer_team_rules_ledger.json')),
                 o35=_read_json(os.path.join(ROOT, 'data', 'o35_cheap_no_ledger.json')),
                 top5_dip=_read_json(os.path.join(ROOT, 'data', 'top5_dip_live.json')),
@@ -344,7 +356,12 @@ def _lane_area(key, label, rows, pair_rows, d, now, status=None):
     else:
         lanes = [r for r in pair_rows if B.family(r["sport"]) == label]
         n_prod = sum(1 for r in lanes if r.get("prod"))
-        coverage = f"{len(lanes)} rule{'s' if len(lanes) != 1 else ''} · {n_prod} in Production"
+        coverage = f"{len(lanes)} main-feed rule{'s' if len(lanes) != 1 else ''} · {n_prod} in Production"
+        if key == "soccer":                         # the Soccer page's own count (soccer_build.LAST_COUNT): the same set its tile and Rules list show
+            import soccer_build
+            c = soccer_build.LAST_COUNT
+            if c:
+                coverage = f"{c['total']} rules · {c['production']} in Production"
     reads = [r for r in (_lane_last_read(sports, d, mine, now), _status_last_read(sports, status))
              if r is not None]
     return dict(key=key, label=label, href=AREA_HREF[key], open=open_n, settled=settled,
@@ -367,6 +384,15 @@ def _nba_area(nba, now):
 
 
 def _trading_area(market, now):
+    # The Home card says what the Trading page's own tiles say (2026-11-29): its running rules, their settled entries and their open
+    # entries, and the newest read of any running lane (inputs() puts them in market["page_totals"]). The stock-rule ledger is the
+    # page's Retired block, not what is running; it is read only when no page totals were handed in.
+    t = (market or {}).get("page_totals")
+    if t:
+        coverage = f"{t['rules']} rule{'s' if t['rules'] != 1 else ''} running" if t["rules"] else "no rule running"
+        last = _utc(t.get("last_run")) or _utc(((market or {}).get("meta") or {}).get("updated"))
+        return dict(key="trading", label="Trading", href=AREA_HREF["trading"], open=t["open"], settled=t["settled"],
+                    next24=None, coverage=coverage, last_read=last)
     # A retired rule's rows from after its retirement are not its record (market_track.after_retirement).
     trades = [t for t in ((market or {}).get("trades") or []) if isinstance(t, dict) and not MT.after_retirement(t)]
     open_n = sum(1 for t in trades if t.get("status") == "open")
@@ -459,11 +485,12 @@ def _attention(d, st, pairs, now, closes, runs, status=None, status_note=None, b
     for key, pair in sorted(pairs.items()):
         name, sport = key.split("|", 1)
         since = pair.get("promoted_at") or production.entered_at(pair)
-        last = (T._last_logged(d, name, sport, since) if since else None) or since
-        last_at = _utc(last)
-        if last_at is None:
+        if not since:
             continue
-        demote_at = last_at + timedelta(days=T.STALE_DAYS)
+        # A lane is idle only when its own rule had qualifying matches and Production took no live bet (2026-11-28): no fixture, no clock.
+        idle = T.idle_due(d, name, sport, dict(pair, promoted_at=since), now) if T.inactivity_demotes(sport) else None
+        last_at = _utc(T.live_last(key, since))
+        demote_at = idle or ((last_at or now) + timedelta(days=T.STALE_DAYS))
         days_left = max(0, int(_hours(now, demote_at) // 24))
         rule = S.scoped_rule(name, sport)
         area = _area_of_sport(sport)
@@ -474,9 +501,9 @@ def _attention(d, st, pairs, now, closes, runs, status=None, status_note=None, b
                                     + (f" and the stale-pair net demotes it on {when} ({days_left} days)"
                                        if T.inactivity_demotes(sport) else "; Production rules must be active")),
                               href="./production.html"))
-        elif T.inactivity_demotes(sport) and days_left <= NEAR_DEMOTION_DAYS:
+        elif idle is not None and days_left <= NEAR_DEMOTION_DAYS:
             items.append(dict(kind="quiet", area=area,
-                              text=f"{rule}: no new bet since {fmt.day(last_at)}; the stale-pair net "
+                              text=f"{rule}: no live bet since {fmt.day(last_at)} though its rule had matches; the stale-pair net "
                                    f"demotes it on {when} ({days_left} days)",
                               href="./production.html"))
     # Nothing in Production is observation only: a pair whose leads carry no market a
@@ -558,7 +585,7 @@ def _age_text(hours):
 
 
 def running_inputs(d, st, blob, now, daily=None, culture=None, soccer_rules=None, nba_value=None,
-                   soccer_team_rules=None, o35=None, nba_wm=None, top5_dip=None, arg_dip=None, challenger=None, gasweek=None):
+                   soccer_team_rules=None, o35=None, nba_wm=None, top5_dip=None, arg_dip=None, challenger=None, gasweek=None, qlines=None):
     """(d, st, blob) with every own-feed Production lane merged in, as the Running list reads them.
 
     Econ Daily, Trump mentions, the soccer rules, the NBA value lanes and T1 publish from their
@@ -577,6 +604,15 @@ def running_inputs(d, st, blob, now, daily=None, culture=None, soccer_rules=None
     if nba_value is not None:
         import nba_value_production
         d, st, blob = nba_value_production.page_inputs(d, st, blob, nba_value, now=now)
+    if qlines is not None:
+        import nba_qlines_production
+        d, st, blob = nba_qlines_production.page_inputs(d, st, blob, qlines, now=now)
+        import nba_qlines_1h_production
+        d, st, blob = nba_qlines_1h_production.page_inputs(d, st, blob, qlines, now=now)
+        import nba_qlines_2h_under_production
+        d, st, blob = nba_qlines_2h_under_production.page_inputs(d, st, blob, qlines, now=now)
+        import nba_spotter_reb_production
+        d, st, blob = nba_spotter_reb_production.page_inputs(d, st, blob, qlines, now=now)
     if soccer_team_rules is not None:
         # T1, moved by hand 2026-10-24 (soccer_team_rules_production), from its own ledger.
         import soccer_team_rules_production
@@ -606,7 +642,7 @@ def running_inputs(d, st, blob, now, daily=None, culture=None, soccer_rules=None
 
 
 def model(d, st, blob, now, nba=None, market=None, closes=None, runs=None, status=None, daily=None, culture=None,
-          soccer_rules=None, nba_value=None, soccer_team_rules=None, o35=None, nba_wm=None, top5_dip=None, arg_dip=None, challenger=None, gasweek=None):
+          soccer_rules=None, nba_value=None, soccer_team_rules=None, o35=None, nba_wm=None, top5_dip=None, arg_dip=None, challenger=None, gasweek=None, qlines=None):
     """The Control Center as data. Pure: everything it reads is an argument.
 
     `status` is data/status.json as read (inputs()); it is used only when it
@@ -651,11 +687,11 @@ def model(d, st, blob, now, nba=None, market=None, closes=None, runs=None, statu
                 settled=sum(x.get('status')!='open' and _in_window(_utc(x.get('settled')),now) for x in picks),
                 next24=sum(x.get('status')=='open' and _utc(x.get('close')) is not None
                            and now < _utc(x['close']) <= now+timedelta(hours=NEXT_HOURS) for x in picks),
-                coverage=f"{len(lane.get('catalog') or [])} series · "+("Production" if key=="econ_daily" else "paper only"), last_read=last,
+                coverage=f"{len(lane.get('catalog') or [])} series · "+("Production" if key in ("econ_daily", "finance_daily") else "paper only"), last_read=last,
                 status=status_word, items=daily_items))
     live_d, live_st, live_blob = running_inputs(d, st, blob, now, daily=daily, culture=culture,
                                                 soccer_rules=soccer_rules, nba_value=nba_value,
-                                                soccer_team_rules=soccer_team_rules, o35=o35, nba_wm=nba_wm, top5_dip=top5_dip, arg_dip=arg_dip, challenger=challenger, gasweek=gasweek)
+                                                soccer_team_rules=soccer_team_rules, o35=o35, nba_wm=nba_wm, top5_dip=top5_dip, arg_dip=arg_dip, challenger=challenger, gasweek=gasweek, qlines=qlines)
     if daily is not None:
         import daily_production  # the pairs tile counts its lanes
     sr_names = []
@@ -665,6 +701,15 @@ def model(d, st, blob, now, nba=None, market=None, closes=None, runs=None, statu
     if nba_value is not None:
         import nba_value_production
         sr_names = sr_names + list(nba_value_production.PAIRS.values())
+    if qlines is not None:
+        import nba_qlines_production
+        sr_names = sr_names + nba_qlines_production.names(now)
+        import nba_qlines_1h_production
+        sr_names = sr_names + nba_qlines_1h_production.names(now)
+        import nba_qlines_2h_under_production
+        sr_names = sr_names + nba_qlines_2h_under_production.names(now)
+        import nba_spotter_reb_production
+        sr_names = sr_names + nba_spotter_reb_production.names(now)
     if soccer_team_rules is not None:
         import soccer_team_rules_production
         sr_names += [n for _s, _sp, n in soccer_team_rules_production.PAIRS.values()]
@@ -681,19 +726,22 @@ def model(d, st, blob, now, nba=None, market=None, closes=None, runs=None, statu
             sr_names.append(top5_dip_production.NAME)
     if arg_dip is not None:
         import arg_dip_production
-        sr_names.append(arg_dip_production.NAME)
+        if not arg_dip_production.ENDED_ON:         # back in the Sandbox 2026-12-03
+            sr_names.append(arg_dip_production.NAME)
     if challenger is not None:
         import challenger_production
-        sr_names.append(challenger_production.NAME)
+        if not challenger_production.ENDED_ON:         # back in the Sandbox 2026-11-28
+            sr_names.append(challenger_production.NAME)
     if gasweek is not None:
         import gas_week_production
         sr_names.append(gas_week_production.NAME)
     if nba_wm is not None:
         import nba_wm_production
-        sr_names += [nba_wm_production.YES_NAME, nba_wm_production.NO_NAME]
-        if nba_wm_production.v3_since(nba_wm.get("v3")):
+        if not nba_wm_production.ENDED_ON:         # back in the Sandbox 2026-11-28: not a Production lane any more
+            sr_names += [nba_wm_production.YES_NAME, nba_wm_production.NO_NAME]
+        if not nba_wm_production.ENDED_ON and nba_wm_production.v3_since(nba_wm.get("v3")):
             sr_names += [nba_wm_production.YES3_NAME, nba_wm_production.NO3_NAME]
-        if nba_wm_production.v4_since(nba_wm.get("v4")):
+        if not nba_wm_production.ENDED_ON and nba_wm_production.v4_since(nba_wm.get("v4")):
             sr_names += [nba_wm_production.YES4_NAME, nba_wm_production.NO4_NAME]
     # Trump mentions publishes through its own feed while it is listed (2026-10-20 to 2026-10-26);
     # out of Production it is named once, with the day it left and the record it left on.
@@ -715,9 +763,11 @@ def model(d, st, blob, now, nba=None, market=None, closes=None, runs=None, statu
         # Production outside the scorecard's pair rows: Econ Daily's two near-certain lanes
         # (2026-10-20) and Trump mentions publish through their own feeds (daily_production,
         # culture), so they are in the tile's count and not rows.
-        prod_outside=(["Econ Daily " + D.NC_LANES[k]["label"] for k in D.NC_ORDER] if daily is not None else [])
+        prod_outside=(["Econ Daily " + D.NC_LANES[k]["label"] for k in D.NC_ORDER if k in daily_production.NC_PUBLISHED]
+                      + [FN.LABEL] if daily is not None else [])
                      + (["Trump mentions"] if culture_listed else [])
                      + sr_names,
+        prod_pair_keys=sorted(pairs),
         prod_left=culture_left,
         runs_read=runs is not None, status_read=status is not None,
     )
@@ -766,6 +816,28 @@ def scorecard_counts(entries):
 # ------------------------------------------------------------------ the page
 def _tile(value, label):
     return f'<div class="tile"><b>{value}</b><span>{esc(label)}</span></div>'
+
+
+def _count_note():
+    """One closed fold under the tiles: what counts as in Production (pairs v own-feed lanes)."""
+    import production
+    return (f'<details class="fold cc-count-note"><summary class="sm">What counts as in Production</summary>'
+            f'<p class="sm mut">{esc(production.COUNT_NOTE)}</p></details>')
+
+
+def _tile_agrees(n, count=None):
+    """' (the tile above)' when the shared Production count is n; else say what the tile counts, so two numbers never disagree silently."""
+    import production
+    value, sub = production.count_tile(n, count)
+    return " (the tile above)" if value == n or sub is None else f"; the tile above counts every Production lane, {value} ({sub})"
+
+
+def _prod_tile(fallback, count=None):
+    """The 'in Production' tile: the Production page's own count (production.count_tile), the same number on every page."""
+    import production
+    value, sub = production.count_tile(fallback, count)
+    # Built alone (no count passed): its own pair count, labelled as before. In the tracker build: the shared count and its split.
+    return _tile(value, f"in Production · {sub}" if sub else "pairs in Production")
 
 
 def _area_card(area, now):
@@ -827,7 +899,16 @@ def _scorecard_row(e):
             f'<td class="cc-verdict">{SP.verdict_badge(r)}</td></tr>')
 
 
-def _scorecard_html(entries, outside=(), left=()):
+def _shared_outside(m, prod_lanes):
+    """The own-feed Production lanes the scorecard note lists. In the tracker build (the Production page's lanes passed in, like prod_count) they carry the names
+    production.html prints (PO.dated_name, the shared name map); built alone, the lanes' own labels."""
+    if not prod_lanes:
+        return list(m.get("prod_outside") or ())
+    keys = set(m.get("prod_pair_keys") or ())
+    return [l["name"] for k, l in prod_lanes.items() if k not in keys]
+
+
+def _scorecard_html(entries, outside=(), left=(), prod_count=None):
     if not entries:
         return '<p class="shell-empty">No rule has a record yet.</p>'
     counts = scorecard_counts(entries)
@@ -836,9 +917,12 @@ def _scorecard_html(entries, outside=(), left=()):
     outside_note = (f'<p class="sm mut cc-prod-note">Production {counts["production"]} lists the sports pairs; '
                     f'{" and ".join(esc(x) for x in outside)} {"is" if len(outside) == 1 else "are"} also in Production through '
                     f'{"its" if len(outside) == 1 else "their"} own feed, '
-                    f'which makes the {counts["production"] + len(outside)} in the tile above.</p>' if outside else "")
+                    f'which makes {counts["production"] + len(outside)}{_tile_agrees(counts["production"] + len(outside), prod_count)}.</p>' if outside else "")
     # Own-feed lanes taken out of Production by hand (Trump mentions, 2026-10-26): not in any count.
-    outside_note += "".join(f'<p class="sm mut cc-prod-left">{esc(x)}</p>' for x in left)
+    # A lane retired with a closed tab (Trump mentions, Culture 2026-11-28) links to its tab's Archives entry.
+    outside_note += "".join(f'<p class="sm mut cc-prod-left">{esc(x)}'
+                            + (' <a href="./sandbox.html#archived-culture">Culture on the Archives page</a>' if "Culture" in x else "")
+                            + '</p>' for x in left)
     chips = "".join(
         f'<button type="button" data-value="{key}" aria-pressed="{"true" if key == "all" else "false"}">'
         f'{esc(label)} <span class="count">{counts[key]}</span></button>'
@@ -875,8 +959,9 @@ def _attention_html(items):
 
 
 def page(now, d=None, st=None, blob=None, nba=None, market=None, closes=None, runs=None, extra=None,
-         status=None, daily=None, culture=None, soccer_rules=None, nba_value=None, soccer_team_rules=None, o35=None, nba_wm=None, top5_dip=None, arg_dip=None, challenger=None, gasweek=None):
-    """public_site/index.html. `extra` is the dict `inputs()` returns, for the tracker build."""
+         status=None, daily=None, culture=None, soccer_rules=None, nba_value=None, soccer_team_rules=None, o35=None, nba_wm=None, top5_dip=None, arg_dip=None, challenger=None, gasweek=None, qlines=None, prod_count=None, prod_lanes=None):
+    """public_site/index.html. `extra` is the dict `inputs()` returns, for the tracker build. `prod_count` is the Production page's own count
+    (production.count_of), passed by the build that just rendered it, so every page shows one Production number (2026-11-29)."""
     when = shell_build._now(now)
     d, st, blob = shell_build._load(d, st, blob)
     if extra:
@@ -889,6 +974,7 @@ def page(now, d=None, st=None, blob=None, nba=None, market=None, closes=None, ru
         culture = extra.get("culture") if culture is None else culture
         soccer_rules = extra.get("soccer_rules") if soccer_rules is None else soccer_rules
         nba_value = extra.get("nba_value") if nba_value is None else nba_value
+        qlines = extra.get("qlines") if qlines is None else qlines
         soccer_team_rules = extra.get("soccer_team_rules") if soccer_team_rules is None else soccer_team_rules
         o35 = extra.get("o35") if o35 is None else o35
         nba_wm = extra.get("nba_wm") if nba_wm is None else nba_wm
@@ -897,7 +983,7 @@ def page(now, d=None, st=None, blob=None, nba=None, market=None, closes=None, ru
         challenger = extra.get("challenger") if challenger is None else challenger
         gasweek = extra.get("gasweek") if gasweek is None else gasweek
     m = model(d, st, blob, when, nba=nba, market=market, closes=closes, runs=runs, status=status, daily=daily,
-              culture=culture, soccer_rules=soccer_rules, nba_value=nba_value, soccer_team_rules=soccer_team_rules, o35=o35, nba_wm=nba_wm, top5_dip=top5_dip, arg_dip=arg_dip, challenger=challenger, gasweek=gasweek)
+              culture=culture, soccer_rules=soccer_rules, nba_value=nba_value, soccer_team_rules=soccer_team_rules, o35=o35, nba_wm=nba_wm, top5_dip=top5_dip, arg_dip=arg_dip, challenger=challenger, gasweek=gasweek, qlines=qlines)
     tiles = m["tiles"]
     n_won, n_settled = tiles["landed"]
     healthy, total = tiles["healthy"]
@@ -909,12 +995,13 @@ def page(now, d=None, st=None, blob=None, nba=None, market=None, closes=None, ru
     body = f"""<h1 class="sr-only">Edge Machine · Control Center</h1>
 <section id="overview" class="cc-overview" aria-label="Overview">
 <div class="tiles">
-{_tile(tiles['pairs'], 'pairs in Production')}
+{_prod_tile(tiles['pairs'], prod_count)}
 {_tile(tiles['open'], 'open bets')}
 {_tile(f'{n_won}/{n_settled}', f'landed · last {window_days()} days')}
 {_tile(f'{healthy} of {total}', 'areas healthy')}
 {_tile(tiles['attention'], 'needs attention')}
 </div>
+{_count_note()}
 </section>
 
 <section id="areas" aria-labelledby="areas-title">
@@ -939,7 +1026,7 @@ def page(now, d=None, st=None, blob=None, nba=None, market=None, closes=None, ru
 <div class="pane-head">
 <div>
 <h3 id="running-title">Running markets</h3>
-<p class="shell-kicker">Production lanes · choose a market to inspect its rules</p>
+<p class="shell-kicker">Production lanes · choose a market to inspect its rules. The counts are each rule's paper entries (what it would buy); the orders actually placed are on the Production page.</p>
 </div>
 </div>
 <div class="running-filters" role="group" aria-label="Running filters">
@@ -974,7 +1061,7 @@ def page(now, d=None, st=None, blob=None, nba=None, market=None, closes=None, ru
 
 <section id="scorecard" aria-labelledby="scorecard-title" class="cc-scorecard-section">
 <div class="pane-head"><h2 id="scorecard-title">Rule scorecard</h2> <span class="mut sm">· {len(m['scorecard'])} rules</span></div>
-{_scorecard_html(m['scorecard'], list(m.get('prod_outside') or ()), m.get('prod_left') or ())}
+{_scorecard_html(m['scorecard'], _shared_outside(m, prod_lanes), m.get('prod_left') or (), prod_count)}
 </section>
 <footer>Read-only static export · rebuilt by GitHub Actions · research, not betting advice.</footer>
 """

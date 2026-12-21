@@ -93,7 +93,7 @@ row = L.ere_draw_maker_row(st)
 check("one Sandbox row, placed right under ere_draw", (row["name"], row["prod"], row["after"]), ("ere_draw_maker", False, "ere_draw"))
 text = row["own"]["details"]
 check("the fold carries the entry, fill, exit, the comparison and the matches", all(x in text for x in ("Entry", "Fill", "Exit", "Maker v taker", "ere_draw taker ROI", "Matches")), True)
-check("the in-sample replay is collapsed and labelled", ("Earlier matches, replayed once" in text, "not in the record" in text), (True, True))
+check("the in-sample replay is out of the row (2026-12-04, nothing on the page that is not relevant)", ("Earlier matches, replayed once" in text, "not in the record" in text), (False, False))
 check("public copy: the row's words pass the copy guard", bool(sandbox_audit.COPY_RE.search(text + row["own"]["label"])), False)
 check("no loose dollar amounts on the page words", "$" in text, False)
 

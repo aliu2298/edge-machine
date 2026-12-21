@@ -187,28 +187,53 @@ publish_ledger() {
   sha=$(git rev-parse HEAD)
   export MARKET_CODE_SHA="$sha"
   # ledger-run
+  # 2026-12-19: a market_track failure no longer stops the run before the momentum steps. On Fri 2026-12-11 the whole run
+  # published nothing, so the Friday momentum table for the Dec 14 open never reached the site. The momentum lanes read
+  # their own bars and do not need this ledger, so they still run and publish; the orders and the fill check (which read
+  # this ledger) are skipped, and the run still exits 1 at the end so the failure shows in the journal.
+  local track_failed=0
   if ! python3 market_track.py; then
-    echo "market_track failed"
-    exit 1
+    echo "market_track failed — skipping the orders and the fill check; the momentum steps still run"
+    track_failed=1
   fi
   if [ ! -f data/market_ledger.json ]; then
     echo "refusing: data/market_ledger.json is missing after market_track"
     exit 1
   fi
-  # Queue tomorrow's open orders, AFTER the record is written so market_exec sees everything
-  # market_track just logged and cannot re-send it. Never fatal: the ledger is the thing this
-  # job exists to publish, and a broker outage must not cost a day of the record.
-  if ! python3 market_exec.py --place; then
-    echo "market_exec failed — orders not placed, continuing to publish the ledger"
+  if [ "$track_failed" -eq 0 ]; then
+    # Queue tomorrow's open orders, AFTER the record is written so market_exec sees everything
+    # market_track just logged and cannot re-send it. Never fatal: the ledger is the thing this
+    # job exists to publish, and a broker outage must not cost a day of the record.
+    if ! python3 market_exec.py --place; then
+      echo "market_exec failed — orders not placed, continuing to publish the ledger"
+    fi
+    # Measure what the broker actually filled against what the record says it paid. The lane's
+    # net returns are all costed at an ASSUMED 5bp a side; this is the only thing that checks it.
+    # Non-fatal for the same reason as the orders: the ledger is what this job exists to publish.
+    if ! python3 market_exec.py --reconcile; then
+      echo "market_exec --reconcile failed — continuing to publish the ledger"
+    fi
+    live_pass
   fi
-  # Measure what the broker actually filled against what the record says it paid. The lane's
-  # net returns are all costed at an ASSUMED 5bp a side; this is the only thing that checks it.
-  # Non-fatal for the same reason as the orders: the ledger is what this job exists to publish.
-  if ! python3 market_exec.py --reconcile; then
-    echo "market_exec --reconcile failed — continuing to publish the ledger"
+  # The momentum rotation paper lanes (momentum_rot.py): a replay of a paper record, no order. Non-fatal for the same
+  # reason as the orders: a failed read costs a day of that record, never the trading ledger.
+  if ! python3 momentum_rot.py; then
+    echo "momentum_rot failed — continuing to publish the ledger"
   fi
-  live_pass
+  # Momentum 30-day, Kalshi 5 (momentum_k5.py): the paper twin's replay and the Friday table. No order, no key beyond the
+  # market-data one. Non-fatal for the same reason.
+  if ! python3 momentum_k5.py; then
+    echo "momentum_k5 failed — continuing to publish the ledger"
+  fi
   git add -- data/market_ledger.json
+  if [ -f data/momentum_rot_ledger.json ]; then
+    git add -- data/momentum_rot_ledger.json
+  fi
+  for f in data/momentum_k5_ledger.json data/momentum_k5_leads.json; do
+    if [ -f "$f" ]; then
+      git add -- "$f"
+    fi
+  done
   if [ -f data/sp500.json ]; then
     git add -- data/sp500.json
   fi
@@ -219,7 +244,7 @@ publish_ledger() {
   fi
   if git diff --cached --quiet; then
     echo "no change — nothing to publish"
-    exit 0
+    exit "$track_failed"
   fi
   if ! staged_only_ledger; then
     echo "refusing: commit would contain files other than the ledger data files"
@@ -245,7 +270,10 @@ publish_ledger() {
     fi
     if git_remote push origin main; then
       echo "published on attempt ${attempt}"
-      exit 0
+      if [ "$track_failed" -ne 0 ]; then
+        echo "market_track failed earlier in this run: published the momentum files only; exiting 1"
+      fi
+      exit "$track_failed"
     fi
     echo "push rejected — rebasing ledger commit onto origin/main (attempt ${attempt})"
     recover_status=0
@@ -333,7 +361,7 @@ staged_only_ledger() {
     [ -z "$f" ] && continue
     any=1
     case "$f" in
-      data/market_ledger.json|data/sp500.json|data/market_fills.json) ;;
+      data/market_ledger.json|data/sp500.json|data/market_fills.json|data/momentum_rot_ledger.json|data/momentum_k5_ledger.json|data/momentum_k5_leads.json) ;;
       *)
         echo "refusing: staged path ${f} is not ledger data"
         return 1
@@ -373,7 +401,7 @@ ledger_files_are_pushable() {
       # :oldmode newmode oldsha newsha status
       read -r oldmode newmode _ _ status <<< "${meta#:}"
       case "$path" in
-        data/market_ledger.json|data/sp500.json|data/market_fills.json) ;;
+        data/market_ledger.json|data/sp500.json|data/market_fills.json|data/momentum_rot_ledger.json|data/momentum_k5_ledger.json|data/momentum_k5_leads.json) ;;
         *)
           echo "refusing: commit ${c} touches ${path}, not only ledger data"
           return 1
@@ -444,7 +472,7 @@ ahead_is_ledger_only() {
     while IFS= read -r f; do
       [ -z "$f" ] && continue
       case "$f" in
-        data/market_ledger.json|data/sp500.json|data/market_fills.json) ;;
+        data/market_ledger.json|data/sp500.json|data/market_fills.json|data/momentum_rot_ledger.json|data/momentum_k5_ledger.json|data/momentum_k5_leads.json) ;;
         *)
           echo "refusing: commit ${c} touches ${f}, not only ledger data"
           return 1

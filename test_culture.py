@@ -446,9 +446,11 @@ for when, want in ((EVE, False), (REV, True)):
 check("  and the first revived scan says why it waits: 12h of snapshots before any bet",
       st_rt["lanes"]["rt_model"]["observations"]["reasons"], {"collecting review pace (12h of snapshots)": 1})
 wf = open(".github/workflows/culture.yml").read()
-check("culture.yml runs the scan hourly and saves the snapshots",
-      ("cron: '41 * * * *'" in wf, "run: python3 culture_track.py" in wf, "data/rt_snapshots.json" in wf.split("save_records.py", 1)[1]),
-      (True, True, True))
+# Culture closed down 2026-11-28 (Olu): culture.yml runs once a day only to settle what is open, and no stamp push triggers it.
+check("culture.yml settles once a day (closed down 2026-11-28), no hourly read and no stamp trigger",
+      ("cron: '41 5 * * *'" in wf, "cron: '41 * * * *'" in wf, "culture_window" in wf, "run: python3 culture_track.py" in wf,
+       "data/rt_snapshots.json" in wf.split("save_records.py", 1)[1]),
+      (True, False, False, True, True))
 
 print("\n2026-10-26: the fresh record and the pre-retirement history, apart")
 rv = fresh_state()

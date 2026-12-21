@@ -10,6 +10,7 @@ import corners_fav_no as C
 import sandbox_sources as S
 
 NAME, SPORT = "corners_fav_no", "soccer_corners"
+GONE = S.CORNERS_FAV_NO_RETIRED_WHY          # retired 2026-12-04 (Olu): the maker row moves to the Retired fold with its own record
 AFTER = "corners_total_under"
 IN_SAMPLE = ("On 188 settled match-total rungs in the corners_market baseline (Oct 15 to Nov 6): No ask 60c or more hit "
              "73% v 65% priced, +8.5%, z +0.97; No under 30c hit 12% v 23%, −45%. The corners_under form model's Brier "
@@ -88,7 +89,7 @@ def row(d, rows, state=None):
     out = dict(base or dict(name=NAME, sport=SPORT, prod=False, gone=None, since=None, side="b"),
                # The fold says the rule in its own lines, so the registration note (on the Sandbox page) is not repeated.
                meta=dict((base or {}).get("meta") or meta, note=""),
-               a=a, open=rec["maker"]["open"] + rec["maker"]["waiting"], v=L.verdict(a), after=AFTER,
+               a=a, open=rec["maker"]["open"] + rec["maker"]["waiting"], v=L.verdict(a, retired=True), after=AFTER, gone=GONE,
                own=dict(label=meta["label"], market="Corners · No", details=details(d, rec), entries=""))
     return out
 
@@ -96,3 +97,33 @@ def row(d, rows, state=None):
 def place(d, rows, state=None):
     """`rows` with the lane's row in it (replacing the tracker's own row for it)."""
     return [r for r in rows if not (r["name"] == NAME and r["sport"] == SPORT)] + [row(d, rows, state)]
+
+
+# ------------------------------------------------------------------ the fade (2026-12-04, Olu): one row from registration
+FADE, FADE_ALL = "corners_fav_fade", "corners_fav_fade_all"
+FADE_PARAMS = (
+    ("Entry", "The retired favourite-side No's own selection, the other side: a match whose own Kalshi 1X2 board has a de-vigged favourite of 0.55+, "
+              "within 4h of kickoff; the rung is the one that rule would have picked (the LOWEST match-total rung whose No ask is 0.60 or more, No book "
+              "5c or tighter, No ask 0.95 or less, never a No under 0.30). The bet is the YES on that rung at the real Yes ask"),
+    ("Exit", "Held to Kalshi's own settlement; taker fee 7% × p × (1 − p)"),
+    ("Count", "One entry a match, 5 a day · read after Corners total under and the Champions League fade, which keep their matches · "
+              "fresh record from 2026-12-04 · review at 10 settled, decide at 30"),
+    ("Look-back", "The No side went 5-8 on 13, and two retired corners lanes also lost on the under/No side (Corners total under 11-19, Corners team fade 6-13). "
+                  "That is why the Yes side is tried; those bets count toward nothing here"),
+)
+
+
+def fade_rows(rows):
+    """`rows` plus an empty row for the fade and its control when the tracker has no entry for them yet, so each shows from registration."""
+    import soccer_lanes as L
+    have = {(r["name"], r["sport"]) for r in rows}
+    out = list(rows)
+    for name, market, extra in ((FADE, "Corners · Yes", ()),
+                                (FADE_ALL, "Corners · Yes · control", (("Control", "The same rung rule and Yes ask on every match: no favourite filter, no board needed, no daily cap. "
+                                                                              "It judges the fade; it is never a lane of its own"),))):
+        if (name, SPORT) in have:
+            continue
+        meta = S.SOURCES[name]
+        a = L.pick_record([])
+        out.append(L.row(name, SPORT, meta["label"], market, a, L.params_html(list(FADE_PARAMS) + list(extra)), open_n=0, note=""))
+    return out

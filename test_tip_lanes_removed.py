@@ -661,7 +661,7 @@ def _region(html, start, end):
 def _strip_stamp(html):
     """The page with the stamp table removed, so the other aggregates can be compared."""
     start = html.find("Stamp of approval")
-    end = html.find("Blind baselines")
+    end = html.find("Feed coverage")
     if start < 0 or end < 0:
         return html
     return html[:start] + html[end:]
@@ -805,14 +805,13 @@ def _aggregates_ignore_removed_rows_body():
             got, want = _strip_stamp(got), _strip_stamp(want)
         eq(got, want, f"{name} aggregates are unchanged when removed-lane bets are in the ledger")
     for start, end, title in (
-            ("Blind baselines", "Feed coverage", "blind baselines"),
             ('id="by-sport"', 'id="reference"', "by-sport totals"),
     ):
         got = _region(sandbox, start, end)
         want = _region(pages_clean["sandbox.html"], start, end)
         ok(got is not None and got == want, f"the {title} table is unchanged")
-    ok(_region(sandbox, "Stamp of approval", "Blind baselines")
-       != _region(pages_clean["sandbox.html"], "Stamp of approval", "Blind baselines"),
+    ok(_region(sandbox, "Stamp of approval", "Feed coverage")
+       != _region(pages_clean["sandbox.html"], "Stamp of approval", "Feed coverage"),
        "the stamp moves to main's number when another source's removed contest is in the ledger")
     ok(">Table Tennis<" not in sandbox, "the page has no table-tennis baseline row")
     ok(SB.approval_table(dirty, T.score(dirty)) not in sandbox,

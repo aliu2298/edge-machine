@@ -17,6 +17,8 @@ import sandbox_track as T
 import soccer_cards
 import sport_page as SP
 import raised_stakes
+import lane_controls as LC
+import soccer_index as SI
 import soccer_lanes
 import sport_tab
 
@@ -34,7 +36,8 @@ SCOPE = "Match picks and the rules that fire them"
 # The page's layout (2026-11-11, Olu): the Production rows and tiles read Live (the follower's own fills) over Paper; every list
 # starts closed; rows drop the two evidence cells (in the fold) so names fit; a short empty state. A test of the shared template's
 # defaults sets this to {}.
-LAYOUT = dict(live=True, fold_prod=True, compact=True, empty_reason=lambda d_, rs, idle_, now_: "no qualifying price yet")
+LAYOUT = dict(live=True, fold_prod=True, compact=True, group_sandbox=True, grid="index", index_cells=True, cap_html=SI.cap,
+              record_head="Record", empty_reason=lambda d_, rs, idle_, now_: "no qualifying price yet")
 
 
 def method(idle):
@@ -59,80 +62,42 @@ def method(idle):
 
 # Plain-English names (2026-11-11, Olu: "plain-English rule names"): a team's label read as words. O+ / O- = scores at least / less
 # than its league's average, D+ / D- = concedes at least / less. The codes stay inside each rule's fold.
-_O = {"O+": "attacking", "O-": "low-scoring"}
-_D = {"D+": "leaky", "D-": "tight"}
+import rule_names as RN
 
-
-def label_words(part):
-    """'O+D-' -> 'attacking, tight'; 'O+' -> 'attacking'; 'D-' -> 'tight'."""
-    part = part.replace("−", "-")
-    if len(part) == 4:
-        return f"{_O[part[:2]]}, {_D[part[2:]]}"
-    return _O.get(part) or _D[part]
-
-
-def _a(words):
-    return ("an " if words[0] in "aeiou" else "a ") + words
-
-
-def test_words(test):
-    """A match test in words: 'two attacking, tight sides meet', 'a tight side meets an attacking one', 'either side is low-scoring'."""
-    if test[0] == "either":
-        return f"either side is {label_words(test[1])}"
-    _, x, y = test
-    if x == y:
-        return f"two {label_words(x)} sides meet"
-    return f"{_a(label_words(x))} side meets {_a(label_words(y))} one"
+label_words = RN.label_words
+_a = RN._a
+test_words = RN.test_words
 
 
 def plain_name(row):
-    """The plain-English name of a label rule (sr_*), a team rule (st_*) or T1-M's readout; None for any other row."""
-    import soccer_rules as SR
-    import soccer_team_rules as TR
-    name = row.get("name") or ""
-    t1 = test_words(("pair", "O+D-", "O+D-"))
-    if name.startswith("sr_"):
-        r = SR.RULES.get(name[3:].upper())
-        if not r:
-            return None
-        where = "Every BTTS league" if r["league"] == SR.ALL else r["league"]
-        bet = (f'Both teams to score {"YES" if r["side"] == "yes" else "NO"}' if r.get("market") == "btts"
-               else f'{"Over" if r["side"] == "yes" else "Under"} {r["line"]}')
-        return f"{where} · {bet} when {test_words(r['test'])}"
-    if name == "t1m_sell15":
-        return f"Over 3.5 when {t1}, sold at 1.5x (readout)"
-    if name == "st_t1h":
-        return f"Home side scores 2+ when {t1}"
-    if name == "st_t1m":
-        return f"Over 3.5 when {t1}"
-    if name.startswith("st_"):
-        r = TR.RULES.get(name[3:].upper())
-        if not r:
-            return None
-        bet = f"scores {r['goals']}+" if r["side"] == "yes" else f"held under {r['goals']}"
-        if r["own"] == r["opp"]:
-            return f"Team {bet} when two {label_words(r['own'])} sides meet"
-        return f"{_a(label_words(r['own'])).capitalize()} side {bet} v {_a(label_words(r['opp']))} one"
-    return None
+    """The plain-English name of a label rule (sr_*), a team rule (st_*) or T1-M's readout; None for any other row. One map (rule_names.py)
+    for the Soccer and Production pages."""
+    return RN.plain_for(row.get("name") or "")
 
 
 def rule_name(row):
+    if row.get("shown_name"):                  # the one display name the index gave this lane version (soccer_index.unique_names)
+        return row["shown_name"]
     own = row.get("own")
     return plain_name(row) or (own["label"] if own else soccer_cards._rule_name(row))
 
 
 def market(d, row):
+    if row.get("market"):
+        return row["market"]
     own = row.get("own")
     return own["market"] if own else soccer_cards.market(d, row)
 
 
 def definition(d, row):
+    if row.get("detail_html"):                 # an index row that brings its own details (Club 82)
+        return row["detail_html"]
     own = row.get("own")
     if not own:
-        return SP.default_definition(d, row)
+        return row.get("earlier_html", "") + LC.line_html(row) + SP.default_definition(d, row)
     note = (row.get("meta") or {}).get("note")
     code = (f'<p class="sm mut">Code: {SP.esc(own["label"])}</p>' if plain_name(row) else "")
-    return code + own["details"] + (SP.definition_html(note) if note else "")
+    return row.get("earlier_html", "") + LC.line_html(row) + code + SI.cap(own["details"]) + (SP.definition_html(note) if note else "")
 
 
 def recent(d, row, now=None):
@@ -140,8 +105,8 @@ def recent(d, row, now=None):
     rule's every entry, in a closed fold."""
     own = row.get("own")
     if own and own.get("entries_only"):        # a lane with no quotes in the page's ledger (africa_goals): its own entries alone
-        return own.get("entries") or ""
-    return soccer_cards.recent_html(d, row, now) + (own.get("entries") or "" if own else "")
+        return SI.cap(own.get("entries") or "")
+    return SI.cap(soccer_cards.recent_html(d, row, now) + (own.get("entries") or "" if own else ""))
 
 
 def _raised(row):
@@ -183,9 +148,9 @@ def _own_ledger_note():
     import fmt
     import soccer_lanes as L
     bits = []
+    # 2026-12-04 (Olu: nothing on the page that is not relevant): the title contenders' overs and Argentina & Brasileirão over 1.5 are retired, so their reads are gone.
     for title, mod in (("Label rules", "soccer_rules"), ("Team scoring rules", "soccer_team_rules"),
-                       ("Title contenders' overs", "contender_overs"), ("Argentina & Brasileirão over 1.5", "sa_o15"), ("Brazil and Argentina BTTS YES", "btts_sa"),
-                       ("African qualifiers goals check", "africa_goals")):
+                       ("Argentina BTTS YES", "btts_sa"), ("African qualifiers goals check", "africa_goals")):
         try:
             m = __import__(mod)
             st = m.load() if os.path.exists(m.PATH) else {}
@@ -196,6 +161,22 @@ def _own_ledger_note():
     return (
         '<details class="section-disclosure"><summary><b>Last data reads</b><span>rules with their own records</span></summary>'
         f'<p class="sm mut">{L.esc(" · ".join(bits))}.</p></details>')
+
+
+STAGE_COLS = (("market", "Stage", SI.stage_cell), ("roi", "v control", SI.control_cell), ("roi", "Settled · read", SI.read_cell))
+
+
+LAST_COUNT = {}          # the running counts the last full build printed: Home's Soccer card reads these (2026-12-01), the one source the tile and list use
+
+
+def _club_state(own_lanes):
+    if not own_lanes:
+        return None
+    try:
+        import club82
+        return club82.load()
+    except Exception:                                           # noqa: BLE001
+        return None
 
 
 def build(d=None, st=None, now=None, own_lanes=True):
@@ -210,20 +191,33 @@ def build(d=None, st=None, now=None, own_lanes=True):
     if own_lanes:          # 2026-11-06: one row from registration, its headline the maker bid (corners_fav_no_build)
         import corners_fav_no_build
         rows = corners_fav_no_build.place(d, rows)
+        rows = corners_fav_no_build.fade_rows(rows)
+    corners_gone = [r for r in rows if r.get("gone") and r["name"] == "corners_fav_no"]      # retired 2026-12-04: its maker row, with the maker record
+    rows = [r for r in rows if r not in corners_gone]
     idle = sport_tab.idle_lanes(KEY, d, skip=tuple(r["name"] for r in rows))
     # Retired by hand (2026-10-24 and before): their own fold, final record and reason.
-    retired = sport_tab.retired_rows(d, st, FAMILY)
+    retired = [r for r in sport_tab.retired_rows(d, st, FAMILY) if not (corners_gone and r["name"] == "corners_fav_no")]
     # own_lanes=False: the tracker's rows alone (a test that hands in its own ledger reads that ledger only).
     own_live, own_gone, d, st = (soccer_lanes.rows_and_inputs(d, st, now) if own_lanes else ([], [], d, st))
     own_live = sorted(own_live, key=lambda r: not r.get("top"))      # Flipped Unders (2026-11-21) sits first of the Sandbox rules
     rows = [_raised(_tradeable(r, d, st)) for r in rows + own_live]
+    spans = SI.spans_by_source(d)
+    club_gone = SI.club82_split(_club_state(own_lanes))[1] if _club_state(own_lanes) is not None else []        # Club 82 Under 3.5, retired 2026-12-04
+    retired = [SI.display(r, rule_name(r), spans) for r in list(retired) + own_gone + corners_gone + club_gone]
+    rows = [SI.display(r, rule_name(r), spans) if (r.get("v") == "retired" or r.get("gone")) else r for r in rows]
     sp = SP.spec(
         family=FAMILY, key=KEY, title=TITLE, description=DESCRIPTION, scope=SCOPE,
         venue="Kalshi", rows=rows, events=soccer_cards.events,
         rule_name=rule_name, market=market, definition=definition,
-        recent=recent, method=method(idle), retired=list(retired) + own_gone,
-        **LAYOUT)
-    return SP.page(sp, d, st, now, rows=rows, idle=idle)
+        recent=recent, method=method(idle), retired=retired, retired_lean=True,
+        **dict(LAYOUT, **({} if not LAYOUT else dict(
+            extra_cols=STAGE_COLS, rules_count=lambda rows_: SI.running_counts(rows_, _club_state(own_lanes)), rules_fn=lambda sp_, d_, rows_, now_, ev_: SI.rules_section(sp_, d_, rows_, now_, ev_, club_state=_club_state(own_lanes))))))
+    if own_lanes:
+        n_prod, n_sand, n_club = SI.running_counts(rows, _club_state(own_lanes))
+        LAST_COUNT.clear()
+        LAST_COUNT.update(total=n_prod + n_sand + n_club, production=n_prod, sandbox=n_sand, club82=n_club)
+    page = SP.page(sp, d, st, now, rows=rows, idle=idle)
+    return SP.public_copy(page)
 
 
 def main():

@@ -53,7 +53,10 @@ pos = [h.find(f'id="{i}"') for i in ids]
 check("standard, the 2 lane rows (dip bid, the model lane), one Retired block holding the mention lanes, the album lanes "
       "(retired 2026-11-11) and the archive", (all(p > 0 for p in pos), pos == sorted(pos)), (True, True))
 check("no album lane row since 2026-11-11", ('id="album-cheap-rungs-row"' in h, 'id="album-cheap-no-row"' in h), (False, False))
-check("the header counts 2 active lanes", ("2 active lanes" in t, "Lanes 2 active" in t), (True, True))
+# Culture closed down 2026-11-28 (Olu): the 2 lanes are retired, records frozen, and the page says so at the top.
+check("the header counts 2 retired lanes (closed down 2026-11-28)", ("2 retired lanes" in t, "Lanes 2 retired 2026-11-28" in t, "2 active lanes" in t),
+      (True, True, False))
+check("the closed-down note sits under the lede", "Closed down 2026-11-28." in t, True)
 check("the standard, in few words", all(x in t for x in ("Kalshi culture markets, paper only.", "A fill counts only on a traded print.")), True)
 
 print("\nthe lanes: one closed row per LIVE lane (2026-11-11, Olu)")
@@ -68,7 +71,7 @@ check("the columns: lane, market, record, entries, ROI after fees, comparison, w
       ["Lane", "Market", "Record (events)", "Entries", "ROI after fees", "Comparison", "Won v priced", "Evidence", "Verdict"])
 tl = re.findall(r'<div class="tile"><b>([^<]*)</b><span>([^<]+)</span>', h.split('id="lanes"')[0].split('id="standard"')[1])
 rowsum = lambda key: sum(int(x) for x in re.findall(rf'data-l="{key}">(\d+)', lanes_h))
-check("the header tiles agree with the rows: lanes and entries", (dict((k, v) for v, k in tl)["active lanes"], dict((k, v) for v, k in tl)["entries"]),
+check("the header tiles agree with the rows: lanes and entries", (dict((k, v) for v, k in tl)["retired lanes"], dict((k, v) for v, k in tl)["entries"]),
       (str(len(names)), str(rowsum("Entries"))))
 check("status moves at 10 and 30", (KB.status(9), KB.status(10), KB.status(30)),
       ("9 settled events · review at 10, decide at 30", "10 settled events · review due (10 reached) · decide at 30",

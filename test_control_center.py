@@ -192,8 +192,8 @@ soccer = _area(counts, "soccer")
 eq((soccer["open"], soccer["settled"], soccer["next24"]), (2, 1, 1),
    "soccer: two open, one settled in the window, one starting in the next 24h")
 n_soccer = sum(1 for r in SB.pair_list(_ledger(quotes), st) if not SB.eliminated(r) and SB.family(r["sport"]) == "Soccer")
-eq(soccer["coverage"], f"{n_soccer} rules · 1 in Production",
-   f"soccer's coverage line counts every configured soccer rule and how many are in Production ({soccer['coverage']})")
+eq(soccer["coverage"], f"{n_soccer} main-feed rules · 1 in Production",
+   f"soccer's coverage line, with no Soccer page built, counts the main-feed rules and says so ({soccer['coverage']})")
 eq((_area(counts, "tennis")["open"], _area(counts, "cricket")["settled"]), (1, 1), "tennis and cricket count their own rows")
 eq(_area(counts, "crypto")["coverage"], f"{len(S.COINS)} coins checked", "crypto's coverage line is its coins")
 eq(_area(counts, "commodities")["coverage"], f"{len(S.COMMOD_FAV_SERIES)} series checked", "commodities' is its series")
@@ -265,16 +265,16 @@ ok("paused in PAUSED_LANES" in m["attention"][0]["text"]
    "a paused soccer rule is a configuration fault, not a fixture-gap countdown")
 eq(m["attention"][0]["href"], "./production.html", "and links Production")
 quiet_key = "oddspedia|cricket"
-quiet_last = NOW - timedelta(days=T.STALE_DAYS - 3)
-st_q = {"pairs": {quiet_key: {"stage": "production", "by_hand": "2026-09-18", "ready_at": "2026-09-18T00:51:24+00:00",
-                              "promoted_at": "2026-09-18T00:43:21+00:00"}}}
-quiet_bet = _q(9, "oddspedia", "cricket", "won", hours=-24 * (T.STALE_DAYS - 3), logged=quiet_last.isoformat())
+quiet_last = NOW - timedelta(days=5)          # 2026-11-28 (Olu): idle = its rule had matches and Production took no live bet; promoted 18 days ago, so 3 days left
+_promo = (NOW - timedelta(days=T.STALE_DAYS - 3)).isoformat()
+st_q = {"pairs": {quiet_key: {"stage": "production", "by_hand": "2026-09-18", "ready_at": _promo,
+                              "promoted_at": _promo}}}
+quiet_bet = _q(9, "oddspedia", "cricket", "won", hours=-24 * 5, logged=quiet_last.isoformat())
 m = _model(_ledger([quiet_bet], lane_reads=read_now), st_q)
 eq([i["kind"] for i in m["attention"]], ["quiet"], "one item: a pair three days from demotion")
-ok("(3 days)" in m["attention"][0]["text"] and "no new bet since" in m["attention"][0]["text"],
+ok("(3 days)" in m["attention"][0]["text"] and "no live bet since" in m["attention"][0]["text"],
    f"it says how long is left ({m['attention'][0]['text']})")
-safe_bet = _q(9, "oddspedia", "cricket", "won", hours=-24, logged=(NOW - timedelta(days=1)).isoformat())
-eq(_model(_ledger([safe_bet], lane_reads=read_now), st_q)["attention"], [], "a pair that logged yesterday is not listed")
+eq(_model(_ledger([], lane_reads=read_now), st_q)["attention"], [], "a pair whose rule had no qualifying match in the window is not listed: no fixture, no clock")
 
 # A failed workflow run, read from the runs list.
 runs = [{"name": "Sandbox Tracker", "conclusion": "failure", "url": "https://github.com/x/y/actions/runs/1", "at": ISO},
@@ -383,6 +383,7 @@ eq([t[1] for t in tiles], ["pairs in Production", "open bets", "landed · last 1
    "five tiles, in order")
 tile_of = {label: value for value, label in tiles}
 eq(tile_of["pairs in Production"], "1", "the pairs tile")
+ok("What counts as in Production" in html, "a closed fold says what counts as in Production (pairs v own-feed lanes)")
 eq(tile_of["open bets"], "2", "the open tile")
 eq(tile_of["needs attention"], "6", "the attention tile")
 ok(re.fullmatch(r"\d+/\d+", tile_of["landed · last 14 days"]), "the landed tile is won/settled")
@@ -440,6 +441,26 @@ eq((CC.EXPECTED["econ_daily"], CC.EXPECTED["finance_daily"]), ((3, "always"), (3
 ok("expected interval" in CC._area_card(dict(key="not_listed", label="X", status="stale", last_read=None,
                                               next24=None, items=[], open=0, settled=0, coverage="", href="#"), NOW),
    "an area EXPECTED does not list still renders")
+
+print("\nthe 2026-11-29 Home fixes")
+import daily_production as _DP
+import daily_track as D
+import finance_nc as _FN
+_m = CC.model(_ledger([]), STAGES_EMPTY, blob, NOW, nba={}, market={}, closes={}, runs=None, daily=_stale_daily)
+_out = _m["prod_outside"]
+ok(_FN.LABEL in _out, "the Production sentence lists the live S&P near-certain lane")
+ok(not any("econ_nc_no" in x or D.NC_LANES["econ_nc_no"]["label"] in x for x in _out if x.startswith("Econ Daily")),
+   "and leaves out Econ Daily's retired NO lane")
+eq(sorted(x for x in _out if x.startswith("Econ Daily")), sorted("Econ Daily " + D.NC_LANES[k]["label"] for k in D.NC_ORDER if k in _DP.NC_PUBLISHED),
+   "the Econ Daily entries are exactly the published ones")
+ok('coverage">1 series · Production' in _dhtml.replace("\n", "") or "1 series · Production" in _dhtml,
+   "the Finance Daily card says Production, not paper only, for the live S&P lane")
+import sandbox_build as _B
+_tt = _B.trading_totals(NOW)
+_ta = CC._trading_area({"page_totals": _tt}, NOW)
+eq((_ta["open"], _ta["settled"]), (_tt["open"], _tt["settled"]), "the Trading card shows the Trading page's own open and settled counts")
+ok((f"{_tt['rules']} rule" in _ta["coverage"] if _tt["rules"] else _ta["coverage"] == "no rule running") and "running" in _ta["coverage"],
+   "and says how many rules are running, not how many sit in the retired ledger")      # 0 before momentum starts once F2b retired (2026-12-10)
 
 print(f"\n{len(FAILS)} FAILED" if FAILS else "\nall passed")
 sys.exit(1 if FAILS else 0)

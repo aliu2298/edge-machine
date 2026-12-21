@@ -240,7 +240,7 @@ def before_reset_html(d, row):
         f'<p class="sp-def"><b>Not counted.</b> {B.esc(found["bets"])} bet{"s" if found["bets"] != 1 else ""} '
         f'logged {B.esc(span)}, before the clock at {B.esc(found["since"])}. On the US exchanges: '
         f'{B.esc(T.record_text(a))}, {B.esc(roi)}, {B.esc(priced)}, '
-        f'{sign}${abs(found["gross"]):,.0f} gross at a flat ${int(T.STAKE)} stake. '
+        f'{sign}{abs(found["gross"]) / (T.STAKE * max(found["bets"], 1)) * 100:.1f}% gross on a flat stake. '
         f'These rows stay on file and count toward nothing above.</p>'
         f'<p class="sp-def sm mut">{B.esc(row["reset"])}</p></details>')
 

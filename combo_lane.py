@@ -30,6 +30,8 @@ MARKUP = 0.994 * 1.03
 FEE_RATE = 0.07
 MAX_GAP_MIN = 20          # the crypto pick must have been logged this recently for the minute to count as the same
 GIVE_UP_ET = (14, 30)     # no crypto pick by this time on a weekday: "no combo", the lane did not pick
+RETIRED_ON = "2026-12-03"   # Olu, Dec 3 (Combo page review): the daily read stopped; its crypto leg lane went back to the Sandbox after a negative live record, and the
+                            # pre-registration says retire at once if either lane's singles go under zero. Open combos still settle; the final record is kept.
 READ_AT = 30              # settled combos
 UTC = dt.timezone.utc
 
@@ -103,6 +105,8 @@ def add_day(state, quotes, fetch=D.get, now=None):
     et = now.astimezone(D.ET)
     day = et.date()
     if day.weekday() >= 5 or any(r["day"] == day.isoformat() for r in state["days"]):
+        return state
+    if RETIRED_ON and day.isoformat() >= RETIRED_ON:            # retired: no new combo and no "no combo" row, so the final record stays as it was
         return state
     cp = crypto_pick(quotes, day, now)
     base = dict(day=day.isoformat(), read_at=now.replace(microsecond=0).isoformat())

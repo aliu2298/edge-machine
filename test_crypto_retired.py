@@ -38,8 +38,8 @@ for lane in BOTH:
 check("the live crypto lane still fetches; the two Yes bands and band 60, below retired 2026-11-03 (test_retired_2026_11_03*.py)",
       ([n for n in ("crypto_fav_band", "crypto_fav_band_below", "crypto_fav_band_60", "crypto_fav_band_below_60")
         if S.SOURCES[n]["sports"] == ["crypto_fav"]]), ["crypto_fav_band_below"])
-check("the Production crypto pair is still moved on 2026-10-20",
-      T.PAIR_OVERRIDES["crypto_fav_band_below|crypto_fav"]["moved_on"], "2026-10-20")
+check("the crypto No 70-80 pair left Production 2026-12-03 (back in the Sandbox, record kept); it is not on the live list",
+      ("crypto_fav_band_below|crypto_fav" in T.PAIR_OVERRIDES, T.PAIR_REMOVALS["crypto_fav_band_below|crypto_fav"]), (False, dict(removed_on="2026-12-03", keep_record=True)))
 
 print("the page")
 d, st = T.load(), T.load_stages()
@@ -53,7 +53,8 @@ check("each lane's own reason is on the page", "lost live (3-4, -36.2%)" in html
 live = html.split('id="retired"', 1)[0]
 check("neither lane is in the live list", "both sides" not in re.sub(r"<[^>]+>", " ", live.split('id="rules"', 1)[-1]), True)
 check("the live lanes are", all(n in html for n in ("Favourite band, below", "Favourite band 60")), True)
-check("their rows stay on file", all(sum(q["source"] == n for q in d["quotes"]) > 0 for n in BOTH), True)
+# Settled rows move from the ledger into the monthly archive (data/sandbox_archive/), so "on file" is the ledger plus the archive.
+check("their rows stay on file (ledger or monthly archive)", all(sum(q.get("source") == n for q in d["quotes"] + d.get("_archive", [])) > 0 for n in BOTH), True)
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)

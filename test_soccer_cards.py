@@ -8,6 +8,7 @@ label is printed through S.position_label: "A v B" in the ledger reads
 would take, derived from the market title and the side backed; the stored
 label and side are untouched.
 """
+import re as SP_re
 import datetime
 import os
 import re
@@ -21,6 +22,8 @@ import sandbox_sources as S
 import sport_rows_testlib as _SRT_CTU
 _KEEP_CTU = _SRT_CTU.running_again("corners_total_under|soccer_corners")   # retired 2026-11-22 (Olu): replayed here, test_retired_2026_11_22 holds the retirement
 _KEEP_CTU.__enter__()
+_KEEP_LIGA = _SRT_CTU.running_again("liga_btts_even|soccer_btts")   # retired 2026-12-04 (Olu): replayed here, test_soccer_dec4_review.py holds the retirement
+_KEEP_LIGA.__enter__()
 import sport_page as SP
 
 FAILS = []
@@ -122,14 +125,14 @@ def _fixture():
     quotes.append(_quote(
         500, "team1_form_l5", "soccer_team1_intl", "open", 36,
         "Window Side v Keeper", bet=False))
-    quotes += _settled("team2_ranked", "soccer_team2", n=4, won=2, price=0.58)
+    quotes += _settled("team2_form_l10", "soccer_team2_cup", n=4, won=2, price=0.58)
     quotes.append(_quote(
-        501, "team2_ranked", "soccer_team2", "open", 12,
+        501, "team2_form_l10", "soccer_team2_cup", "open", 12,
         "Soon Side v Tonight", bet=False))
     # Same shape, kickoff past 48 hours: not shown, there is nothing to watch yet.
-    quotes += _settled("team1_form_l5", "soccer_team1_cup", n=3, won=1, price=0.61)
+    quotes += _settled("team1_form_l5", "soccer_team1_intl", n=3, won=1, price=0.61)
     quotes.append(_quote(
-        502, "team1_form_l5", "soccer_team1_cup", "open", 72,
+        502, "team1_form_l5", "soccer_team1_intl", "open", 72,
         "Far Side v Later", bet=False))
     return {"quotes": quotes}, {"pairs": {}}
 
@@ -303,8 +306,8 @@ rules = _section(html, "rules")
 ok('class="sp-rules-list" data-list="sandbox"' in rules, "the Sandbox rules are one list")
 head_line = re.search(r'<div class="sp-line sp-head-line[^"]*" aria-hidden="true">(.*?)</div>', rules.split('id="sandbox"', 1)[-1], re.S)
 eq(re.findall(r'<span class="sp-cell[^"]*">([^<]*)</span>', head_line.group(1)) if head_line else None,
-   ["Rule", "Market", "Scope", "Record", "ROI after fees", "Verdict"],
-   "the columns are Rule · Market · Scope · Record · ROI after fees · Verdict (2026-11-11: won v priced and evidence moved into the fold)")
+   ["Rule", "Market", "Stage", "Record", "ROI after fees", "v control", "Settled · read", "Verdict"],
+   "the columns are Rule · Market · Stage · Record · ROI after fees · v control · Settled · read · Verdict (2026-11-28: the index layout of nba.html)")
 srows = rule_rows(rules)
 eq(len(srows), len(rows), f"with nothing in Production, one row per soccer lane ({len(srows)} rows, {len(rows)} lanes)")
 ok("<h3>Goals</h3>" not in rules, "no per-market H3 groups")
@@ -315,26 +318,27 @@ for row in rows:
     rec = f'{a["won"]}–{a["n"] - a["won"]}' if a["n"] else "—"
     ok(row_text(r["cells"]["Record"]).startswith(rec), f"{row['name']}|{row['sport']} record is W–L")
     ok(not r["open"], f"{row['name']}|{row['sport']} Rule details starts closed")
-    note = " ".join((row["meta"].get("note") or "").split())
+    note = SP.public_copy(" ".join((row["meta"].get("note") or "").split()))   # the page is public copy: no money amount, no name
     ok(not note or B.esc(note) in r["body"], f"{row['name']}|{row['sport']} the fold carries the registered description, verbatim")
     ok('class="rule-picks"' in r["body"] or "No pick yet." in r["body"], f"{row['name']}|{row['sport']} the fold lists recent picks")
 ok(all(r["stage"] == "sandbox" for r in srows), "every row is a Sandbox row")
-by_n = [next(x for x in rows if x["name"] == r["source"] and x["sport"] == r["sport"])["a"]["n"] for r in srows]
+by_row = [next(x for x in rows if x["name"] == r["source"] and x["sport"] == r["sport"])["a"] for r in srows]
 early = [r["early"] for r in srows]
 ok(early == sorted(early), "the too-early rows (under 10 settled) are sunk under the read ones")
-ok(all(by_n[i] >= by_n[i + 1] for i in range(len(by_n) - 1) if early[i] == early[i + 1]),
-   "within each band, more evidence comes first")
+_roi = lambda a: a["roi_fee"] if a["n"] and a.get("roi_fee") is not None else float("-inf")        # noqa: E731
+ok(all((_roi(by_row[i]), by_row[i]["n"]) >= (_roi(by_row[i + 1]), by_row[i + 1]["n"]) for i in range(len(by_row) - 1) if early[i] == early[i + 1]),
+   "within each band, the best return comes first and a tie goes to the larger settled count")
 
 prod_st = {"pairs": {"o15_ranked|soccer_o15_intl": {"stage": "production", "by_hand": "2026-09-20", "promoted_at": "2026-09-20T00:00:00+00:00"},
-                     "team1_form_l5|soccer_team1_cup": {"stage": "production", "by_hand": "2026-09-20", "promoted_at": "2026-09-20T00:00:00+00:00"}}}
+                     "team1_form_l5|soccer_team1_intl": {"stage": "production", "by_hand": "2026-09-20", "promoted_at": "2026-09-20T00:00:00+00:00"}}}
 prod_html = soccer_build.build(d, prod_st, NOW, own_lanes=False)
 prod_rules = _section(prod_html, "rules")
-prod_list = prod_rules.split('class="sp-rules-list sp-prod"', 1)[1].split('id="sandbox"', 1)[0]
+prod_list = prod_rules.split('data-list="production"', 1)[1].split('id="sandbox"', 1)[0]
 prows = rule_rows(prod_list)
 eq(len(prows), 2, "a Production rule is a row in the Production list")
 eq(len(rule_rows(prod_rules.split('id="sandbox"', 1)[1])), len(rows) - 2, "and leaves the Sandbox list")
 ok(all(r["stage"] == "production" for r in prows), "its rows carry the Production stage for the chips")
-ok("Team scores 1+ form rule · Cups" in [r["full_name"] for r in prows], "a scoped twin carries its scope in its full name")
+ok(any(r["full_name"].startswith("Team scores 1+ form rule · Internationals") for r in prows), "a scoped twin carries its scope in its full name (then the day its record began, 2026-11-30)")
 # The fixture's picks are No sides, so the market reads for that side (2026-10-19, B.side_words).
 ok("Team 1+ · No" in [r["cells"]["Market"] for r in prows], "a row names the market the rule trades, on the side it bets")
 empty_rules = _section(empty_html, "rules")
@@ -431,9 +435,9 @@ if sync_playwright is not None:
                        f"{width}px sub-nav reaches unique sections")
                     eq(page.locator(".sp-day-head").first.evaluate("e => getComputedStyle(e).position"),
                        "sticky", f"{width}px day head is sticky")
-                    # Open the Sandbox fold if it is closed (it opens on load with at most one Production rule).
-                    if not page.locator("details.sp-sandbox").evaluate("e => e.open"):
-                        page.locator("details.sp-sandbox > summary").click()
+                    # The Sandbox table is open on load (2026-11-28: every stage is one open ranked table); open it if a layout ever closes it.
+                    if not page.locator("details#sandbox").evaluate("e => e.open"):
+                        page.locator("details#sandbox > summary").click()
                     eq(page.locator(".sp-details-body:visible").count(), 0, f"{width}px every Rule details fold starts closed")
                     page.locator('[data-list="sandbox"] details.sp-rule > summary').first.click()
                     eq(page.locator(".sp-details-body:visible").count(), 1, f"{width}px a row opens its one Rule details fold")

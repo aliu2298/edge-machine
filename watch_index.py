@@ -10,8 +10,6 @@ import html as _html
 
 import bs_bid as B
 import ko_bid as K
-import attendance_dump as AD
-import mentions_dump as MD
 
 
 def esc(x):
@@ -42,6 +40,8 @@ def rows():
         where = {"ufc": ("./fights.html#bs-bid-ufc", "Fights"), "boxing": ("./fights.html#bs-bid-boxing", "Fights"),
                  "nfl": ("./nfl.html#bs-bid-nfl", "NFL"), "cricket": ("./cricket.html#bs-bid-cricket", "Cricket")}
         for g, (href, page) in where.items():
+            if B.GROUPS[g].get("retired"):               # cricket retired 2026-12-03 (Olu): its frozen record is on the Archives page (tab_activity)
+                continue
             r = rec[g]
             out.append(_row(f"bs_bid_{g}", f"{B.GROUPS[g]['label']} · before-start bid · paper watch", href, page, r["games"], r["headline"]["n"], r["headline"]["roi"], r["read"]))
     except Exception:                                           # noqa: BLE001
@@ -55,22 +55,8 @@ def rows():
                             r["headline"]["n"], r["headline"]["roi"], r["read"]))
     except Exception:                                           # noqa: BLE001
         pass
-    try:
-        st = MD.load()
-        rec = MD.records(st)
-        r = rec[MD.HEAD_ROW]
-        out.append(_row("mentions_dump_m20", "Mentions · dump bid · paper watch", "./culture.html#dump-bid", "Culture", rec["events"], r["headline"]["n"],
-                        r["headline"]["roi"], r["read"]))
-    except Exception:                                           # noqa: BLE001
-        pass
-    try:
-        st = AD.load()
-        rec = AD.records(st)
-        r = rec[AD.HEAD_ROW]
-        out.append(_row("attendance_dump_m20", "Attendance and performers · dump bid · paper watch", "./culture.html#attendance-dump", "Culture", rec["events"],
-                        r["headline"]["n"], r["headline"]["roi"], r["read"]))
-    except Exception:                                           # noqa: BLE001
-        pass
+    # The Mentions and the Attendance and performers dump-bid watches left this index on 2026-11-28 (Culture closed down, Olu);
+    # their frozen records stay on the Archives page (tab_activity) and the Culture page.
     return out
 
 

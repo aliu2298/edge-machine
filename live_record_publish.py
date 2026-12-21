@@ -21,13 +21,15 @@ import datetime as dt
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "data", "live_record.json")
 FEEDS = ("production_leads", "soccer_rules_production_leads", "soccer_team_rules_production_leads", "econ_production_leads",
-         "culture_production_leads", "nba_value_production_leads", "africa_goals_production_leads", "challenger_production_leads",
+         "culture_production_leads", "nba_value_production_leads", "nba_qlines_production_leads", "nba_qlines_1h_production_leads", "nba_qlines_2h_under_production_leads", "nba_spotter_reb_production_leads", "africa_goals_production_leads", "challenger_production_leads",
          "gas_week_production_leads")
 _FOUND = sorted(glob.glob(os.path.expanduser("~/poly*/orders_placed.json")))
 SRC_DIR = os.path.expanduser(os.environ.get("LIVE_RECORD_DIR") or (os.path.dirname(_FOUND[0]) if _FOUND else "~/polymarket-src_dir"))
 
 # A refused lead's reason text -> the public category. Order matters (first match wins).
 REASONS = (
+    # 2026-12-03: a pair pulled back to the Sandbox is refused by name at the follower ("<pair> is back in the Sandbox (paper only; pulled <date>)").
+    (r"back in the Sandbox", "back in the Sandbox (refused by name)"),
     (r"above max_price", "price above the cap"),
     (r"price moved", "price moved from the logged price"),
     # Econ Daily and Finance Daily (2026-11-22): the follower re-reads the book and its price, spread and depth gate failed, in practice an ask
@@ -44,7 +46,7 @@ REASONS = (
     (r"exchange rejected|shard", "exchange rejected"),
     (r"halted|not listed", "market not open"),
 )
-FIELDS = {"id", "ko", "side", "st", "w", "r"}
+FIELDS = {"id", "ko", "side", "st", "w", "r", "at"}      # at = the day the order was placed (optional; the page's "last bet" reads it)
 # An own-state lane row also carries the legs it sold ("", "2x", "3x", "2x+3x", "sold"), the same entry held to settlement (YES split only)
 # and where its sells come from: "fills" (the sell fills the follower logged) or "reconstructed" (data/live_reconstructed.json).
 LANE_FIELDS = FIELDS | {"legs", "hold_r", "src", "g"}      # g = the same trade's return before any fee
@@ -61,7 +63,7 @@ def result_state(ret, gross):
     return "won" if ret > FLAT else "lost"
 RECON = os.path.join(ROOT, "data", "live_reconstructed.json")
 RECON_BEFORE = "2026-11-06T18:07"      # per-sell fill logging went live on the VPS at this instant (UTC): earlier tips are reconstructed
-LANES = ("o35_cheap_no", "nba_wm_yes", "nba_wm_nofade", "top5_dip", "arg_dip")
+LANES = ("o35_cheap_no", "nba_wm_yes", "nba_wm_nofade", "top5_dip", "arg_dip", "momentum_k5")
 # Fees are the EXCHANGE's, not a model. The exchange charged a taker fill 0.07 p (1-p) rounded up to $0.0001 and a resting (maker) fill nothing
 # (fee_cost 0 on every resting fill read from /portfolio/fills). The state files carry no fee for a buy, so the buy fee is that taker formula for a
 # taker buy (the YES split's immediate-or-cancel entry) and 0 for a resting bid; a logged sell piece carries its `taker` flag and
@@ -155,6 +157,8 @@ def order_row(key, o, res, kres=None, fills=None):
         qty, px, fee = booked
     state = o.get("order_state")
     base = dict(id=lead.get("sandbox_quote") or "", ko=str(lead.get("kickoff") or "")[:16], side=str(o.get("side") or "").lower() or None)
+    if str(o.get("claimed_at") or "")[:10]:
+        base["at"] = str(o["claimed_at"])[:10]
     if o.get("state") == "unfilled" or state in ("ORDER_STATE_CANCELED", "ORDER_STATE_EXPIRED") and not qty:
         return dict(base, st="unfilled", w=None, r=None), None
     if not qty or not px or state is None:
@@ -254,6 +258,39 @@ def own_trade(side, px, qty, buy_taker, sell_fills, result, split=False):
     return dict(st=result_state(ret, gross), r=ret, g=gross, legs=legs, hold_r=hold), stake
 
 
+def momentum_rows(state):
+    """The Kalshi 5 momentum lane (momentum_k5_state.json), as ([row, ...], [stake, ...]): one row per closed trade and per holding.
+
+    A trade's cost is what the lane paid plus its buy fee; what came back is the sale less its fee, plus the funding it received (a
+    funding payment made is negative). Return = what came back over the cost, less one. An open holding is `open` with no return. A trade
+    the lane did not close itself has no sale price and is `unconfirmed`: it is in no bucket."""
+    rows, stakes = [], []
+
+    def base(x):
+        return dict(id=str(x.get("ticker") or ""), ko=str(x.get("entry_at") or "")[:16], at=str(x.get("entry_at") or "")[:10], side="yes",
+                    src="fills", hold_r=None, w=None)
+
+    for c in (state or {}).get("closed") or []:
+        cost, fee = float(c.get("cost") or 0), float(c.get("buy_fee") or 0)
+        if cost <= 0:
+            continue
+        stake = cost + fee
+        if c.get("proceeds") is None:
+            rows.append(dict(base(c), st="unconfirmed", r=None, g=None, legs=""))
+        else:
+            back = float(c["proceeds"]) - float(c.get("sell_fee") or 0) + float(c.get("funding") or 0)
+            ret, gross = round((back - stake) / stake, 4), round((float(c["proceeds"]) - cost) / cost, 4)
+            rows.append(dict(base(c), st=result_state(ret, gross), r=ret, g=gross, legs="sold"))
+        stakes.append(stake)
+    for h in ((state or {}).get("holdings") or {}).values():
+        cost = float(h.get("cost") or 0)
+        if cost <= 0:
+            continue
+        rows.append(dict(base(h), st="open", r=None, g=None, legs=""))
+        stakes.append(cost + float(h.get("fees") or 0))
+    return rows, stakes
+
+
 def load_reconstructed(path=None):
     """{(lane, ticker): row} from the committed reconstruction of the orders that predate per-sell fill logging."""
     blob = load(RECON if path is None else path, {}) or {}
@@ -311,6 +348,7 @@ def lane_rows(src_dir, fetch=None, cache_path=None, recon=None):
         px = (m.get("bid") or {}).get("price")
         if m.get("filled") and px:
             row("arg_dip", tk, when(m.get("kickoff")), "yes", px, m["filled"], False, m)
+    out["momentum_k5"], stakes["momentum_k5"] = momentum_rows(load(os.path.join(src_dir, "momentum_k5_state.json"), {}))
     for lane in LANES:
         paid = sorted(s for s in stakes[lane] if s)
         med = paid[len(paid) // 2] if paid else None

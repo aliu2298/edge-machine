@@ -175,8 +175,91 @@ RETIRED = {
     "C7": dict(on="2026-10-31", reason="0–2; 0–10 across C5-C7, retired early by Olu"),
     # 2026-11-01 (Olu). D3 was in Production 2026-10-21 to 2026-10-28 and is a Sandbox rule again; retired here it
     # can no longer be re-promoted (no new entry means no lead for the Production feed, and it is not a pair there).
+    # 2026-12-04 (Olu, the Soccer review): A7 (Champions League over 3.5), flat at its read; its two shadows end with it. Not in Production (pulled Nov 25).
+    "A7": dict(on="2026-12-04", reason="12 won, 13 lost on 25, +4.1% after fees (won 12 v 11.4 priced); flat at its read"),
+    # 2026-12-04 (Olu, the Soccer review): B5 (Premier League over 2.5), 0 won of 7 at 57c; the NO side runs as a fresh lane (FADES below).
+    "B5": dict(on="2026-12-04", reason="0 won, 7 lost on 7 at an average 57c (priced to win 4.0), \u2212100% after fees"),
+    # 2026-12-10 (Olu): negative under 10 settled, retired early on review.
+    "A1": dict(on="2026-12-10", reason="retired early on review at 9 settled, negative after fees: 5\u20134, \u221217.0% after fees on 9"),
+    "C2": dict(on="2026-12-10", reason="retired early on review at 8 settled, negative after fees: 4\u20134, \u221210.0% after fees on 8"),
+    "C1": dict(on="2026-12-10", reason="retired early on review at 8 settled, negative after fees: 3\u20135, \u221221.4% after fees on 8"),
+    "B4": dict(on="2026-12-10", reason="retired early on review at 8 settled, negative after fees: 4\u20134, \u221228.2% after fees on 8"),
+    "B2": dict(on="2026-12-10", reason="retired early on review at 6 settled, negative after fees: 1\u20135, \u221245.2% after fees on 6"),
+    "B6": dict(on="2026-12-10", reason="retired early on review at 6 settled, negative after fees: 2\u20134, \u221247.4% after fees on 6"),
+    # 2026-12-10 (Olu): B3 (Eredivisie over 3.5), decided at 11 settled, negative after fees.
+    "B3": dict(on="2026-12-10", reason="decided at 11 settled, negative after fees: 3\u20138, \u221247.3% after fees on 11"),
     "D3": dict(on="2026-11-01", reason="23 won of 38, +1.6% after fees past the 30-bet decision; flat, and it lost its Production week"),
 }
+
+
+# 2026-12-04 (Olu, the Soccer review): the fade of B5, and its control. Both live in the same ledger and the same read as the rules (state["rules"][key]) but are not
+# rules: they never enter the Rules list, Production or the leaderboards' rule counts. B5F buys the NO on over 2.5 at the real NO ask on the matches B5 would have
+# picked (its label test AND its YES ask in B5's band, same entry window, same read), taker fee, held to settlement. B5X is the control: the same NO on every Premier
+# League match with a total, same window, no selection.
+FADES = {
+    "B5F": dict(league="Premier League", test=("pair", "O+D-", "O+D-"), gate="B5", line=2.5, name="Fade \u00b7 Premier League \u00b7 Over 2.5 \u00b7 two attacking tight sides"),
+    "B5X": dict(league="Premier League", test=None, gate=None, line=2.5, name="NO on over 2.5, every Premier League match"),
+}
+FADE_REGISTERED = "2026-12-04"
+
+# 2026-12-05 (Olu, the Soccer review): a control inside every running label rule that showed "\u2014" under "v control". One per league, line and side: the same market and side
+# on EVERY match of that league in the same entry window and the same read, no label test and no price band. It lives in the ledger beside the rules (state["rules"][key]),
+# is not a rule (never in the Rules list, Production or the rule counts), and starts on XCTRL_FROM: no stored quote exists for the matches a rule did not fire on, so there is
+# no rebuild, and the page says "control from <date>". Costs no new data pull: it reads the same Kalshi events the rules read.
+XCTRL_FROM = "2026-12-05"
+XCTRL = {}
+
+
+def _xkey(r):
+    return "X-" + "".join(c for c in r["league"] if c.isalnum()) + f"-{r['line']:g}-{r['side']}"
+
+
+for _k, _r_ in list(RULES.items()):
+    if _k in RETIRED or _r_["market"] != "total" or _r_["league"] == ALL:
+        continue
+    _x = XCTRL.setdefault(_xkey(_r_), dict(league=_r_["league"], test=None, gate=None, line=_r_["line"], market="total", side=_r_["side"], since=XCTRL_FROM, parents=[],
+                                           name=f"{'Over' if _r_['side'] == 'yes' else 'Under'} {_r_['line']:g} {_r_['side'].upper()}, every {_r_['league']} match"))
+    _x["parents"].append(_k)
+# The Premier League NO on over 2.5 is B5X (above), already every match: A6 judges against it, so no second control for it.
+FADES["B5X"]["parents"] = ["A6"]
+XCTRL.pop("X-PremierLeague-2.5-no", None)
+FADES.update(XCTRL)
+
+
+def fade_rules(f, labs, now):
+    """The fade keys that apply to this fixture: B5F when the label test holds, B5X on every Premier League match."""
+    out = []
+    for k, r in FADES.items():
+        if now.astimezone(ET).date().isoformat() < r.get("since", FADE_REGISTERED):
+            continue
+        if f.get("league") != r["league"]:
+            continue
+        if r["test"] is None or (labs and all(labs) and matches(r["test"], *labs)):
+            out.append(k)
+    return out
+
+
+def fade_picks(f, labs, ev, now, keys):
+    out = []
+    for k in keys:
+        r = FADES[k]
+        m = market_at(ev, r["line"], "total")
+        q = quote(m) if m else None
+        if not q:
+            continue
+        b, a = q
+        if r["gate"]:
+            g = RULES[r["gate"]]
+            if not g["lo"] - 1e-9 <= a <= g["hi"] + 1e-9:
+                continue
+        side = r.get("side", "no")
+        px = a if side == "yes" else round(1 - b, 4)
+        out.append(dict(id=f"{k}:{ev['event_ticker']}", rule=k, group="B", league=f["league"], event=ev["event_ticker"], match=f"{f['home']} v {f['away']}",
+                        start=f["kickoff"], ticker=m["ticker"], line=r["line"], side=side, price=px, bid=b, ask=a,
+                        title=m.get("title") or m.get("yes_sub_title"), logged=now.isoformat(), status="open",
+                        labels=dict(home=(labs or (None, None))[0], away=(labs or (None, None))[1]),
+                        why=f"{f['home']} v {f['away']} \u00b7 {'Over' if side == 'yes' else 'Under'} {r['line']} {side.upper()} {px:.2f}"))
+    return out
 
 
 def retired(rule, now):
@@ -451,7 +534,7 @@ def settle(state, now, fetch):
 
 def run(state, fixtures, now=None, fetch=D.get):
     now = now or dt.datetime.now(dt.timezone.utc)
-    for k in RULES:
+    for k in list(RULES) + list(FADES):
         state["rules"].setdefault(k, {"picks": []})
     seen = {p["id"] for lane in state["rules"].values() for p in lane["picks"]}
     log, errs, cache = [], [], {}
@@ -459,14 +542,16 @@ def run(state, fixtures, now=None, fetch=D.get):
     for f in due(fixtures, now):
         stats["due"] += 1
         labs = labels(fixtures, f)
-        if not all(labs):
+        fades = fade_rules(f, labs, now)
+        if not all(labs) and not fades:
             continue
-        stats["labelled"] += 1
-        if not live_rules(f["league"], *labs, now):
+        stats["labelled"] += bool(all(labs))
+        live = live_rules(f["league"], *labs, now) if all(labs) else []
+        if not live and not fades:
             continue
         stats["candidates"] += 1
         found = False
-        for market in sorted({RULES[k]["market"] for k in live_rules(f["league"], *labs, now)}):
+        for market in sorted({RULES[k]["market"] for k in live} | {FADES[k].get("market", "total") for k in fades}):
             series = MARKETS[market][f["league"]]
             try:
                 if series not in cache:
@@ -475,7 +560,7 @@ def run(state, fixtures, now=None, fetch=D.get):
                 if not ev:
                     continue
                 found = True
-                for p in picks_for(f, labs, ev, now, market):
+                for p in (picks_for(f, labs, ev, now, market) if all(labs) else []) + fade_picks(f, labs, ev, now, [k for k in fades if FADES[k].get("market", "total") == market]):
                     if p["id"] in seen:
                         continue
                     state["rules"][p["rule"]]["picks"].append(p)

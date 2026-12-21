@@ -95,7 +95,7 @@ check("an unreachable engine says so, with nothing invented",
 check("halted and stale engines are named", (H.engine_part(dict(ST, halted=True), True, NOW)["state"],
                                              H.engine_part(dict(ST, stale=True), True, NOW)["state"]), ("halted", "stale"))
 check("its top-level shape", sorted(doc), sorted(["schema", "published_at", "engine", "orders_24h", "errors", "feeds", "loss_cap",
-                                                  "balances", "pnl_sign", "server"]))
+                                                  "balances", "pnl_sign", "server", "security"]))
 
 print("\nthe committed files: data/bot_health.json and every reports/daily report")
 path = os.path.join(ROOT, "data", "bot_health.json")
@@ -121,7 +121,9 @@ with tempfile.TemporaryDirectory() as d:
         "- amber · Chaos replay · last run 26 h ago\n- red · Trading engine · not cycling for 12 min\n"
         f"- amber · {GUARDED.title()} engine · the {GUARDED} is stale\n")
     open(os.path.join(d, "notes.md"), "w").write("not a report")
-    c = DH.card(d)
+    import datetime as _dt
+    NOW = _dt.datetime(2026, 10, 31, 13, 0, tzinfo=_dt.timezone.utc)          # 08:00 CDT, half an hour after the 07:30 CT report
+    c = DH.card(d, now=NOW)
     t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", c))
     check("the newest report (am of the 31st after pm of the 30th), its verdict and time",
           ("1 red, 2 amber" in t, "checked 2026-10-31 07:30 CT" in t, "2026-10-31-am.md" in c), (True, True, True))
@@ -129,10 +131,66 @@ with tempfile.TemporaryDirectory() as d:
           re.findall(r'<li class="(\w+)">', c), ["red", "amber", "amber"])
     check("a line the public pages cannot carry shows only its status", "a component · detail in the report" in t, True)
     check("the card passes the copy guard and the money guard", (sandbox_audit.COPY_RE.search(t), H.guard(t)), (None, []))
+    # 2026-11-30: a report older than 14 h is not shown as current; the card says the check is overdue and folds the old lines away.
+    old = DH.card(d, now=NOW + _dt.timedelta(hours=19.5))
+    to = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", old))
+    check("past 14 h the card leads with 'health check overdue', the report's age and a link to it",
+          ("health check overdue" in to, "20 h ago" in to, "2026-10-31-am.md" in old), (True, True, True))
+    check("the old reds sit in a fold labelled as the last report, not current; the verdict is not the headline",
+          ("not current</summary>" in old, old.index("<details") < old.index('<li class="red">'), '<b class="neg">1 red, 2 amber</b>' in old), (True, True, False))
+    check("at 14 h it is still current", "health check overdue" in DH.card(d, now=NOW + _dt.timedelta(hours=13.4)), False)
+    check("a report with no Checked line is aged from its slot (am = 07:30 CT)",
+          DH.checked_at(dict(checked=None), "2026-10-31-pm.md").isoformat(), "2026-10-31T19:30:00-05:00")
     open(os.path.join(d, "2026-11-01-am.md"), "w").write("Everything fine\n")
     check("a newest report out of format says so", "not in the expected format" in DH.card(d), True)
 import sandbox_build
 check("the card sits on the Sandbox page", 'id="daily-health"' in sandbox_build.daily_health_card(), True)
+
+print("\nthe server watch: a status and fixed reasons only")
+WS = lambda mins, status, reasons: dict(checked_at=iso(mins), status=status, reasons=reasons)        # noqa: E731
+check("no folder on the server: unknown, not red", H.security_part(None, False, NOW),
+      dict(status="unknown", reasons=["server watch not set up"], checked_age_min=None))
+check("the folder is there but the status file is not: red, the watch has stopped", H.security_part(None, True, NOW),
+      dict(status="red", reasons=["server watch has stopped"], checked_age_min=None))
+check("a fresh green status is green", H.security_part(WS(6, "green", []), True, NOW), dict(status="green", reasons=[], checked_age_min=6))
+check("a fresh red passes its reasons on, in the fixed order",
+      H.security_part(WS(3, "red", ["new login source", "login key changed"]), True, NOW),
+      dict(status="red", reasons=["login key changed", "new login source"], checked_age_min=3))
+check("a status older than 45 minutes is red whatever it says: the watch has stopped",
+      H.security_part(WS(46, "green", []), True, NOW), dict(status="red", reasons=["server watch has stopped"], checked_age_min=46))
+check("a status with no readable time is red too", H.security_part(dict(status="green", reasons=[]), True, NOW)["status"], "red")
+check("words outside the fixed set are never passed on (an address, a path, a key)",
+      H.security_part(WS(1, "red", ["login from 198.51.100.7", "/home/x/.ssh/authorized_keys", "A" * 44]), True, NOW),
+      dict(status="red", reasons=["a change to review"], checked_age_min=1))
+check("green with reasons is not trusted as green", H.security_part(WS(1, "green", ["login key changed"]), True, NOW)["status"], "red")
+check("the watch's own 'not set up' is unknown", H.security_part(WS(1, "unknown", ["server watch not set up"]), True, NOW)["status"], "unknown")
+sec_doc = H.build(NOW, ST, True, LEDGER, RISK, PROJ, SERVER, low_usd=50,
+                  security=H.security_part(WS(3, "red", ["login key changed", "new login source"]), True, NOW))
+check("the block is published and the guard passes it", (sec_doc["security"]["status"], H.guard(sec_doc)), ("red", []))
+check("a build with no watch read says unknown", H.build(NOW, ST, True, LEDGER, RISK, PROJ, SERVER)["security"]["status"], "unknown")
+with tempfile.TemporaryDirectory() as td:
+    check("read_security: no folder", H.read_security(NOW, os.path.join(td, "none"))["status"], "unknown")
+    with open(os.path.join(td, "status.json"), "w") as f:
+        json.dump(WS(2, "red", ["scheduled jobs changed"]), f)
+    with open(os.path.join(td, "detail.json"), "w") as f:
+        f.write("not json: this file is never opened by the publisher")
+    check("read_security reads status.json only", H.read_security(NOW, td),
+          dict(status="red", reasons=["scheduled jobs changed"], checked_age_min=2))
+    hp = os.path.join(td, "bot_health.json")
+    with open(hp, "w") as f:
+        json.dump(sec_doc, f)
+    banner = DH.security_banner(hp)
+    check("the Sandbox banner shows a red with its reasons", ("server change to review" in banner, "login key changed; new login source" in banner), (True, True))
+    check("the banner carries no guarded phrase and passes the guard", (bool(sandbox_audit.COPY_RE.search(banner)), H.guard(banner)), (False, []))
+    for label, sec in (("green", dict(status="green", reasons=[])), ("not set up", dict(status="unknown", reasons=["server watch not set up"])),
+                       ("no block", None)):
+        with open(hp, "w") as f:
+            json.dump(dict(security=sec) if sec else {}, f)
+        check(f"no banner when the watch is {label}", DH.security_banner(hp), "")
+    with open(hp, "w") as f:
+        json.dump(dict(security=dict(status="red", reasons=["<b>198.51.100.7</b>"])), f)
+    check("a reason outside the fixed set is not shown on the page", ("198.51" in DH.security_banner(hp), "a change to review" in DH.security_banner(hp)), (False, True))
+    check("a missing or broken file is no banner, never an error", (DH.security_banner(os.path.join(td, "none.json")), DH.security_banner(os.path.join(td, "detail.json"))), ("", ""))
 
 print("\nthe VPS plumbing")
 sh = open(os.path.join(ROOT, "scripts", "vps_bot_health.sh")).read()

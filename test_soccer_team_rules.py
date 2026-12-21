@@ -161,7 +161,7 @@ check("all 8 rules are listed, in groups A, B and C",
 # figures labelled for the phone, each group a section disclosure with only Group A open.
 lines = re.findall(r'<div class="sp-line is-label(?: mut)?" data-rule="([^"]+)"(?: data-retired="[^"]*")?>(.*?)</div>', html)
 check("T6 and T8 are marked Retired 2026-10-31 with their records, no other rule is (2026-10-31)",
-      (sorted(re.findall(r'data-rule="(T\d)" data-retired="2026-10-31"', html)), html.count("data-retired=")), (["T6", "T8"], 5))      # + T2, retired 2026-11-01, T3 and T5, retired 2026-11-16
+      (sorted(re.findall(r'data-rule="(T\d)" data-retired="2026-10-31"', html)), html.count("data-retired=")), (["T6", "T8"], 8))      # + T2, retired 2026-11-01, T3 and T5, retired 2026-11-16, T1 and T4, retired 2026-12-04, T7, retired 2026-12-18
 check("team rules: one compact line per rule, no table rows", (sorted(k for k, _ in lines) == sorted(TR.RULES), "<tr><td><b>" + 'T1' in html), (True, False))
 check("team rules: every figure carries its phone label",
       all(all(f'data-l="{l}"' in body for l in ("Settled", "Won", "ROI", "Open")) for _, body in lines), True)
@@ -172,11 +172,11 @@ check("team rules: each group is a disclosure, only Group A open", [(g, bool(o))
 check("team rules: a group's summary carries its count and record",
       re.search(r'<b>Group B</b><span>\d+ rules · \d+ settled · \d+ won', html) is not None, True)
 check("its own id and heading", ('<section id="team-rules">' in html, "<h2>Team scoring rules</h2>" in html), (True, True))
-check("says paper, T7 in Production since 2026-10-28, T1 and T5 back in the Sandbox",
-      ("T7 in Production since 2026-10-28; T1 (2026-10-24 to 2026-10-28), T5 (2026-10-28 to 2026-11-02) and T4 (2026-11-04 to 2026-11-08) back in the Sandbox" in html,
+check("says paper, T1, T5, T4 and T7 back in the Sandbox",
+      ("T1 (2026-10-24 to 2026-10-28), T5 (2026-10-28 to 2026-11-02), T4 (2026-11-04 to 2026-11-08) and T7 (2026-10-28 to 2026-11-28) back in the Sandbox" in html,
        [k for k, body in lines if "Production 2026-10-24 to 2026-10-28, back in the Sandbox" in body],
        [k for k, body in lines if "Production 2026-10-28 to 2026-11-02, back in the Sandbox" in body],
-       [k for k, body in lines if "Production since 2026-10-28" in body]), (True, ["T1"], ["T5"], ["T7"]))
+       [k for k, body in lines if "Production 2026-10-28 to 2026-11-28, back in the Sandbox" in body]), (True, ["T1"], ["T5"], ["T7"]))
 check("the columns", all(c in html for c in ("Settled", "Won", "ROI after fee", "Open", "latest 25")), True)
 check("entries carry the team and labels", ("Alpha v Beta" in html, "O+D- v O+D-" in html), (True, True))
 check("an empty ledger says how entries arrive", "No entries yet" in TB.section({"rules": {}}), True)

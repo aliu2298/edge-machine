@@ -55,12 +55,12 @@ GRANDFATHERED = frozenset({
 # Every file and module that can put a lane in front of the follower. A new one must be added here AND to production_lanes().
 KNOWN_FEEDS = frozenset({
     "production_leads.json", "soccer_rules_production_leads.json", "soccer_team_rules_production_leads.json", "econ_production_leads.json",
-    "culture_production_leads.json", "nba_value_production_leads.json", "production_nba_wm_leads.json",
+    "culture_production_leads.json", "nba_value_production_leads.json", "nba_qlines_production_leads.json", "nba_qlines_1h_production_leads.json", "nba_qlines_2h_under_production_leads.json", "nba_spotter_reb_production_leads.json", "club82_production_leads.json", "production_nba_wm_leads.json",
     "production_nba_wm_nofade_leads.json", "production_o35_leads.json", "production_top5_dip_leads.json", "production_arg_dip_leads.json", "africa_goals_production_leads.json", "challenger_production_leads.json", "gas_week_production_leads.json",
 })
 KNOWN_MODULES = frozenset({
     "production.py", "production_live.py", "production_overview.py", "soccer_rules_production.py", "soccer_team_rules_production.py",
-    "daily_production.py", "culture_production.py", "nba_value_production.py", "nba_wm_production.py", "o35_production.py",
+    "daily_production.py", "culture_production.py", "nba_value_production.py", "nba_qlines_production.py", "nba_qlines_1h_production.py", "nba_qlines_2h_under_production.py", "nba_spotter_reb_production.py", "club82_production.py", "nba_wm_production.py", "o35_production.py",
     "top5_dip_production.py", "arg_dip_production.py", "live_record_publish.py", "africa_goals_production.py", "challenger_production.py", "gas_week_production.py",
 })
 # Own-engine Production lanes -> the fillsim_regrade lane that grades their own entries.
@@ -82,6 +82,8 @@ def production_lanes(today=None):
     import culture_production as CP
     import daily_production as DP
     import nba_value_production as NVP
+    import nba_qlines_production as NQP
+    import club82_production as C82P
     import nba_wm_production as NWP
     import o35_production as OP
     import sandbox_track as T
@@ -102,6 +104,19 @@ def production_lanes(today=None):
     out[DP.FIN_PAIR] = "S&P 500 near-certain NO"
     for pair in NVP.PAIRS:
         out[pair] = "NBA value"
+    for pair in NQP.pairs():
+        out[pair] = NQP.NAME
+    import nba_qlines_1h_production as N1H
+    for pair in N1H.pairs():                              # the 1H under, every game (2026-12-12); listed from its GO_LIVE
+        out[pair] = N1H.NAME
+    import nba_qlines_2h_under_production as N2U
+    for pair in N2U.pairs():                              # the 2H under · filtered (2026-12-12); listed from its GO_LIVE
+        out[pair] = N2U.NAME
+    import nba_spotter_reb_production as NSR
+    for pair in NSR.pairs():                              # NBA Spotter · fade · rebounds (2026-12-12); listed from its GO_LIVE
+        out[pair] = NSR.NAME
+    for pair in C82P.pairs():                             # empty until the page lists it (GO_LIVE)
+        out[pair] = C82P.NAME
     if not _ended(CP, today):
         out[CP.PAIR] = CP.LABEL
     if not _ended(OP, today):
@@ -111,11 +126,13 @@ def production_lanes(today=None):
     if not _ended(AP, today):
         out[AP.LANE] = AP.NAME
     import challenger_production as CHP
-    out[CHP.PAIR] = CHP.NAME
+    if not _ended(CHP, today):
+        out[CHP.PAIR] = CHP.NAME
     import gas_week_production as GWP
     out[GWP.PAIR] = GWP.NAME
-    out["nba_winmargin_live"] = "NBA win margin YES split"
-    out["nba_wm_nofade"] = "NBA win margin NO fade"
+    if not _ended(NWP, today):
+        out["nba_winmargin_live"] = "NBA margin YES · all live since Nov 3 (pooled rules)"
+        out["nba_wm_nofade"] = "NBA margin NO · all live since Nov 3 (pooled rules)"
     return out
 
 
@@ -147,6 +164,26 @@ def grader(key):
         return (lambda tp: G.hold_lane(G.pick_bets(((G.load("daily_ledger")["nc"].get(src) or {}).get("picks")) or []), tp)), "hold"
     if key == DP.FIN_PAIR:
         return (lambda tp: G.hold_lane(G.pick_bets(G.load("finance_nc_ledger").get("picks") or []), tp)), "hold"
+    import nba_qlines_production as NQP
+    if key == NQP.PAIR:                                   # the NBA 2H over control (2026-11-30): graded on the lane's own paper entries, held to settlement
+        return (lambda tp: G.hold_lane(G.pick_bets([dict(p, logged=p.get("entered")) for p in
+                                                    ((G.load("nba_qlines_ledger")["rules"].get(NQP.LANE) or {}).get("picks")) or []
+                                                    if p.get("entered")]), tp)), "hold"
+    import nba_qlines_1h_production as N1H
+    if key == N1H.PAIR:                                   # the NBA 1H under, every game (2026-12-12): its own paper entries, held to settlement
+        return (lambda tp: G.hold_lane(G.pick_bets([dict(p, logged=p.get("entered")) for p in
+                                                    ((G.load("nba_qlines_ledger")["rules"].get(N1H.LANE) or {}).get("picks")) or []
+                                                    if p.get("entered")]), tp)), "hold"
+    import nba_qlines_2h_under_production as N2U
+    if key == N2U.PAIR:                                   # the NBA 2H under · filtered (2026-12-12): its own paper entries, held to settlement
+        return (lambda tp: G.hold_lane(G.pick_bets([dict(p, logged=p.get("entered")) for p in
+                                                    ((G.load("nba_qlines_ledger")["rules"].get(N2U.LANE) or {}).get("picks")) or []
+                                                    if p.get("entered")]), tp)), "hold"
+    import nba_spotter_reb_production as NSR
+    if key == NSR.PAIR:                                   # NBA Spotter · fade · rebounds (2026-12-12): its own paper picks, held to settlement
+        return (lambda tp: G.hold_lane(G.pick_bets([dict(p, logged=p.get("entered")) for p in
+                                                    ((G.load("nba_spotter_ledger")["rules"].get(NSR.LANE) or {}).get("picks")) or []
+                                                    if p.get("entered")]), tp)), "hold"
     if scope:
         return (lambda tp: G.hold_lane(G.tracker_bets(src, scope), tp)), "hold"
     return None

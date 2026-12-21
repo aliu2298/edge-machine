@@ -75,7 +75,7 @@ check("no other domain", S.fetch_liga_u15_dog_24h("soccer_btts", uni(total("MIS"
 print("registration")
 src = S.SOURCES["liga_u15_dog_24h"]
 check("registered as a rule on over 1.5, judged against the population", (src["kind"], src["sports"], src["baseline"], src["connected"]),
-      ("Rule", ["soccer_o15"], "population", True))
+      ("Rule", [], "population", True))   # retired 2026-12-10: no live scope
 check("wired to its fetcher", S.CHALLENGERS["liga_u15_dog_24h"] is S.fetch_liga_u15_dog_24h, True)
 check("v1's terms are unchanged", (S.LIGA_U15_DOG_MAX, S.LIGA_U15_MAX_ASK, S.LIGA_MAX_HOLD), (0.135, 0.20, 0.06))
 check("the window is 24 hours", S.LIGA_U15_DOG_24H_MAX_H, 24.0)

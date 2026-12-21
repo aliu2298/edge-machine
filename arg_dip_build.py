@@ -242,16 +242,7 @@ def panel(state=None, page=None):
               if entries else f'<p class="sm mut">No match has settled since the record began on {esc(state.get("since"))}.</p>')
     if entries and cfg.get("leagues"):
         tables += fold("By league", f"the headline buy at {head}% of P", league_table(entries, f"{sid}-leagues", cfg))
-    ins_entries = ins.get("entries") or []
-    window = ins.get("window", cfg["insample"])
-    ins_block = (fold("In-sample research", f"{window[0]} to {window[1]} · the matches the rule was found on · not evidence, never in the record",
-                      '<p class="sm">Replayed once by the same code. The rule was chosen on these matches, so they cannot '
-                      'test it: only matches from the record date on count.</p>'
-                      + (f'<p class="sm">{esc(page["insample_note"])}</p>' if page.get("insample_note") else "")
-                      + variant_table(ins_entries, f"{sid}-insample-table", page)
-                      + (league_table(ins_entries, f"{sid}-insample-leagues", cfg) if cfg.get("leagues") else "")
-                      + f'<p class="sm mut">{esc(skips_line(ins.get("skips")))}.</p>', f' id="{sid}-insample"')
-                 if ins_entries else "")
+    ins_block = ""             # 2026-12-04 (Olu: nothing on the page that is not relevant): the in-sample research is out of the row; it was never in the record
     last = state.get("last_run")
     return (f'<p class="sm"><b>Record</b> since {esc(state.get("since"))} · {esc(summ)} · an outcome is a match · paper</p>'
             f'<p class="sm">{esc(page["intro"])}</p><p class="sm">{esc(page["rule"])}</p><p class="sm"><b>{esc(page["oos"])}</b></p>'

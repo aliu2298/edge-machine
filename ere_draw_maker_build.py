@@ -74,7 +74,7 @@ def match_table(entries):
 
 
 def panel(state):
-    """The row's fold: definition list, the record beside ere_draw, every match, the in-sample replay."""
+    """The row's fold: definition list, the record beside ere_draw, every match. (The in-sample replay left the row 2026-12-04.)"""
     import soccer_lanes as L
     entries, ins = state.get("entries") or [], state.get("insample") or []
     s = M.summary(entries)
@@ -82,11 +82,4 @@ def panel(state):
     n = len(entries)
     out.append(f'<details class="section-disclosure"><summary><b>Matches</b><span>{n} match{"es" if n != 1 else ""} since {esc(M.SINCE)}</span></summary>'
                f'{match_table(entries)}</details>')
-    if ins:
-        i = M.summary(ins)
-        out.append('<details class="section-disclosure"><summary><b>Earlier matches, replayed once</b>'
-                   f'<span>{i["matches"]} matches · in-sample · not in the record</span></summary>'
-                   '<p class="sm">ere_draw\'s settled matches before the lane existed, replayed from their trade prints under the same rules. '
-                   'Shown once and never counted in the record.</p>'
-                   f'{comparison(i)}{match_table(ins)}</details>')
     return "".join(out)

@@ -202,7 +202,7 @@ def test_map_uses_lane_constants():
             ("ere_draw", "three_way", "soccer")):
         if kind == "three_way":
             continue
-        eq(P.board_sport(lane, kind), S.SOURCES[lane]["sports"][0],
+        eq(P.board_sport(lane, kind), (S.SOURCES[lane]["sports"] or list(S.SOURCES[lane]["retired_sports"]))[0],
            f"{lane}'s {kind} board is the sport the lane is registered on")
 
 

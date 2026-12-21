@@ -540,11 +540,21 @@ def run(state, now=None, fetch=D.get, fixtures_fn=None, board_fn=None, summary_f
 
 
 # ------------------------------------------------------------------ the record
+# Mid NO Mismatch (and its baseline) retired 2026-12-04 (Olu, the Soccer review): its record ends with the last game day read (2026-12-03);
+# matches after it are still logged for the other lanes but never counted for these two.
+# Late Under Leaky (and its baseline) retired 2026-12-10 (Olu): its record ends with the last game day read (2026-12-09).
+LANE_LAST_DAY = {"p4_mid_no": "2026-12-03", "p4_mid_no_all": "2026-12-03", "p4_late_under": "2026-12-09", "p4_late_under_all": "2026-12-09",
+                 "p4_late_over": "2026-12-17", "p4_late_over_all": "2026-12-17"}      # Late Over Calm (and its baseline) retired 2026-12-18 (Olu): its record ends with the last game day read (2026-12-17)
+
+
 def rows_for(state, lane):
     """Every logged row of one lane (filled or not), oldest first, each with its match's fields."""
     cfg = BY_LANE[lane]
     out = []
+    last = LANE_LAST_DAY.get(lane)
     for g in state.get("matches") or []:
+        if last and str(g.get("day") or "")[:10] > last:
+            continue
         labs = g.get("labels") or {}
         for e in g.get("entries") or []:
             if (e["kind"], e["mom"], e["side"]) != (cfg["kind"], cfg["mom"], cfg["side"]) or not in_band(e["ask"], cfg["band"]):

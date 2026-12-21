@@ -38,13 +38,13 @@ html = soccer_build.build()
 main = html[html.find("<main"):html.find("</main>")]
 
 print("the layout: Econ Daily's")
-check("sections in order: rules, events, retired, method", re.findall(r'<section id="([^"]+)"', main),
+check("sections in order: rules (Club 82 is a ranked table inside it, 2026-11-28), events, retired, method", re.findall(r'<section id="([^"]+)"', main),
       ["rules", "events", "retired", "method"])
 check("no stand-alone lane section is left", [x for x in ("cheap-side", "arg-dip", "top5-dip", "label-rules", "team-rules",
                                                          "contender-overs", "sa-o15") if f'<section id="{x}"' in html], [])
-check("four tiles, the filters, a Production list and a closed Sandbox fold",
+check("four tiles, the filters, a Production list and an open Sandbox table",
       (main.count('<div class="tile">'), 'data-filter="stage"' in main, 'data-list="production"' in main,
-       '<details class="fold sp-sandbox" id="sandbox">' in main), (4, True, True, True))
+       '<details class="fold sp-sandbox sp-ranked" id="sandbox" open>' in main), (4, True, True, True))
 
 rows = re.findall(r'<details class="sp-rule[^"]*"(?: id="([^"]+)")? data-source="([^"]+)" data-sport="([^"]+)"[^>]*data-stage="(\w+)"', main)
 r_at, e_at, t_at = main.find('id="rules"'), main.find('id="events"'), main.find('id="retired"')
@@ -63,10 +63,10 @@ for key in TR.RULES:
     where = "retired" if key in TR.RETIRED else "rules"
     check(f"team rule {key}: one row, in {where}", (src in in_retired) if where == "retired" else (src in srcs), True)
 check("the Production label and team rules are Production rows", {RP.PAIRS[k][0] for k in RP.PAIRS} | {TRP.PAIRS[k][0] for k in TRP.PAIRS} <= prod, True)
-check("the in-play lanes: the cheap NO (retired 2026-11-16, all three rows) is in the Retired fold; the top-5 dip's live lane is out of Production again (2026-11-16), its closed run a Sandbox row; both dips' paper lanes are in the Sandbox",
+check("the in-play lanes: the cheap NO (retired 2026-11-16, all three rows) is in the Retired fold; the top-5 dip's live lane is out of Production again (2026-11-16), its closed run a Sandbox row; the Argentina dip is in the Sandbox and the top-5 dip's paper lane is retired (2026-12-03)",
       ("o35_cheap_no_wave" in prod, "top5_goalless_dip_live" in prod,
        {"o35_cheap_no_wave", "o35_cheap_no_v5", "o35_cheap_no_wave_live"} <= set(in_retired),
-       {"arg_goalless_dip", "top5_goalless_dip", "top5_dip_live_run"} <= srcs - prod), (False, False, True, True))
+       {"arg_goalless_dip"} <= srcs - prod and "top5_dip_live_run" in in_retired and "top5_goalless_dip" in in_retired and "top5_goalless_dip" not in srcs), (False, False, True, True))
 check("the Eredivisie draw v1 is retired (2026-11-12): a Retired row, no longer a live one", ("ere_draw" in srcs, "ere_draw" in in_retired), (False, True))
 check("La Liga under 1.5 v1 is retired (2026-11-12): a Retired row, no longer a live one", ("liga_u15_dog" in srcs, "liga_u15_dog" in in_retired), (False, True))
 check("contenders and Argentina & Brasileirao over 1.5 are in the Retired fold",
@@ -93,8 +93,8 @@ for page in AB.PAGES:
     sm = A.summary(es, page["cfg"]["headline"])
     a = L.dip_row(page)["a"]
     check(f"{page['id']}: the headline buy's fills and ROI", (a["n"], a["roi_fee"]), (sm["fills"], sm["roi"]))
-check("an in-play exit has no priced-win count: a dash (in the row's fold since 2026-11-11)", re.search(
-    r'data-source="o35_cheap_no_wave".*?sp-details-figures">.*? won ([^ ]*) priced', main, re.S).group(1), "—")
+check("the retired cheap NO opens to its name and market only (2026-12-04): no figures line, no priced-win count", re.search(
+    r'data-source="o35_cheap_no_wave".*?sp-details-figures', main[main.find('id="retired"'):], re.S) is None, True)
 
 print("\nthe row's fold holds the words, collapsed")
 k = main.find('id="cheap-side"')
@@ -102,14 +102,13 @@ fold = main[k:main.find('</details>', main.find('class="sp-details-body"', k))]
 check("the cheap NO row is closed on load", main[k - 40:k].count(" open") == 0 and ' open' not in main[k:k + 30], True)
 for word in ("<b>Exits</b>", "<b>Honest re-score by version</b>", "<b>Live run</b>", "<b>Before the honesty rules</b>", "<b>Fills</b>", "First-half fills", "v3", "v2", "v1"):
     check(f"its fold has {word!r}", word in OB.panel(o), True)
-check("the dips' folds carry the buy levels and the in-sample research",
-      all("<b>Buy levels</b>" in AB.panel(AB.load_state(p), p) for p in AB.PAGES)
-      and 'id="top5-dip-insample"' in AB.panel(AB.load_state(AB.TOP5_PAGE), AB.TOP5_PAGE), True)
+check("the dips' folds carry the buy levels, and no in-sample research (out 2026-12-04)",
+      all("<b>Buy levels</b>" in AB.panel(AB.load_state(p), p) and "In-sample research" not in AB.panel(AB.load_state(p), p) for p in AB.PAGES), True)
 check("a label rule's fold lists every entry", "<b>Entries</b>" in main, True)
 
 print("\nraised stake: a badge, no amount")
-check("mls_fade_home carries it", bool(re.search(r'data-source="mls_fade_home" data-sport="soccer_p05"[^>]*data-stage="production">'
-                                                 r'.*?Raised stake</span>', main[:main.find("</summary>", main.find('data-source="mls_fade_home"'))], re.S)), True)
+check("a listed pair (sr_a6) carries it", bool(re.search(r'data-source="sr_a6" data-sport="soccer_o25"[^>]*data-stage="production">'
+                                                 r'.*?Raised stake</span>', main[:main.find("</summary>", main.find('data-source="sr_a6"'))], re.S)), True)
 check("only listed pairs carry it", main.count(">Raised stake<"),
       sum(1 for s_, sp, stg in set(in_rules) if stg == "production" and raised_stakes.raised(f"{s_}|{sp}")))
 check("no guarded phrase or dollar amount in the badge or the method note",

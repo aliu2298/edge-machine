@@ -6,10 +6,18 @@ on:
     # Tracker and the lane workflows run many times a day, and a run of any of them restamps the feeds.
     - cron: '7,37 * * * *'
   workflow_dispatch:
+  # A second clock that does not ride a workflow chain (2026-12-01): the VPS pushes a lane-window stamp every 15-60 minutes, and GitHub
+  # stopped running this workflow after tracker completions for 4h (10:19Z-14:31Z). The 20-minute hold below keeps a burst to one write.
+  push:
+    branches: [main]
+    paths:
+      - "data/*_window/**"
   workflow_run:
     workflows:
       - "Sandbox Tracker"
       - "NBA value lanes and ladder tracker"
+      - "NBA quarter lines (Sandbox paper)"
+      - "Club 82 (Sandbox paper)"
       - "Econ and Finance Daily paper research"
       - "Soccer label rules paper research"
       - "Soccer team scoring rules paper research"
@@ -46,6 +54,16 @@ jobs:
         run: python3 africa_goals_production.py --heartbeat
       - name: NBA value feed (empty since the lanes left Production 2026-10-28)
         run: python3 nba_value_production.py --heartbeat
+      - name: NBA 2H over control feed (empty until it is listed in Production)
+        run: python3 nba_qlines_production.py --heartbeat
+      - name: NBA 1H under feed (empty until it is listed in Production)
+        run: python3 nba_qlines_1h_production.py --heartbeat
+      - name: NBA 2H under filtered feed (empty until it is listed in Production)
+        run: python3 nba_qlines_2h_under_production.py --heartbeat
+      - name: NBA Spotter rebound fade feed (empty until it is listed in Production)
+        run: python3 nba_spotter_reb_production.py --heartbeat
+      - name: Club 82 Team 2+ v2 value feed (follower switch off until the owner turns it on)
+        run: python3 club82_production.py --heartbeat
       - name: Econ feed
         run: python3 daily_production.py --heartbeat
       - name: Over 3.5 cheap NO feed (live Kalshi read)
@@ -76,6 +94,11 @@ jobs:
             --derived data/soccer_team_rules_production_leads.json "python3 soccer_team_rules_production.py --heartbeat" \
             --derived data/africa_goals_production_leads.json "python3 africa_goals_production.py --heartbeat" \
             --derived data/nba_value_production_leads.json "python3 nba_value_production.py --heartbeat" \
+            --derived data/nba_qlines_production_leads.json "python3 nba_qlines_production.py --heartbeat" \
+            --derived data/nba_qlines_1h_production_leads.json "python3 nba_qlines_1h_production.py --heartbeat" \
+            --derived data/nba_qlines_2h_under_production_leads.json "python3 nba_qlines_2h_under_production.py --heartbeat" \
+            --derived data/nba_spotter_reb_production_leads.json "python3 nba_spotter_reb_production.py --heartbeat" \
+            --derived data/club82_production_leads.json "python3 club82_production.py --heartbeat" \
             --derived data/econ_production_leads.json "python3 daily_production.py --heartbeat" \
             --derived data/production_o35_leads.json "python3 o35_production.py --heartbeat" \
             --derived data/production_top5_dip_leads.json "python3 top5_dip_production.py --heartbeat" \

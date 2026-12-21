@@ -24,11 +24,16 @@ SWITCH_ON = "2026-11-08"                                         # the first nig
 SELLS = ((2.0, 0.5), (2.5, 0.5))
 NO_DIP = 0.65
 MAX_FAV_SHARE = 0.70
+RETIRED_ON = "2026-11-29"        # both Nov 8 rules retired (the in-game spike they relied on ended around Nov 8): no decision from this night on is replayed
 BUCKETS = ("1-5", "6-10", "11-20")
 
 
 def take(d):
-    return d.get("bot_version") in (YES_VERSION, NO_VERSION)
+    """A version 4 decision from a night before RETIRED_ON. The ledger and its rows stay; nothing new is taken after the retirement."""
+    if d.get("bot_version") not in (YES_VERSION, NO_VERSION):
+        return False
+    tip = V3._ts(d.get("tip"))
+    return tip is None or V3.night_of(tip) < RETIRED_ON
 
 
 CFG = dict(path=PATH, yes_version=YES_VERSION, no_version=NO_VERSION, sells=SELLS, take=take, dip=NO_DIP, version="v4")

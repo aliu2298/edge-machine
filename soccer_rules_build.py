@@ -1,5 +1,6 @@
 """The Soccer page's Rules section: the 21 total-goals and 3 BTTS Sandbox label rules (soccer_rules.py), paper only."""
 import html as _h
+import soccer_index as SI
 import os
 
 import fmt
@@ -74,7 +75,7 @@ BTTS_NOTE = ('<details class="section-disclosure"><summary><b>Group BTTS evidenc
                'match; YES means both teams score.</p></details>')
 
 
-PRODUCTION_KEYS = ("A7", "A6", "C3", "C4", "A2", "A3")
+PRODUCTION_KEYS = ("A6", "C3", "C4", "A2", "A3")
 
 
 def section(state=None):
@@ -105,7 +106,7 @@ def section(state=None):
     pick_rows = []
     for p in recent[:25]:
         res = {"open": "open", "won": "won", "lost": "lost", "no_result": "no result"}.get(p["status"], p["status"])
-        money = f" · ${p['profit']:+.2f}" if p.get("profit") is not None else ""
+        money = f" · {SI.pct_of_stake(p['profit'])}" if p.get("profit") is not None else ""
         labs = p.get("labels") or {}
         pick_rows.append(f'<tr><td>{esc(fmt.when(p["start"]) if p.get("start") else "")}</td><td>{esc(p["match"])}</td>'
                          f'<td>{esc(labs.get("home") or "")} v {esc(labs.get("away") or "")}</td>'

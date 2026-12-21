@@ -241,7 +241,13 @@ def records(state):
     return out
 
 
+RETIRED = dict(on="2026-11-28", reason="Culture closed down (Olu, 2026-11-28); the record is frozen and nothing more is replayed")
+
+
 def main():
+    if RETIRED:
+        print(VERSION, f"retired {RETIRED['on']}; nothing is read")
+        return 0
     state = load()
     n = run(state)
     save(state)

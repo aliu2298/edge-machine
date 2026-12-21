@@ -148,6 +148,21 @@ def revived(key, now):
     return bool(r) and now >= D.instant(r["at"])
 
 
+# Culture closed down by hand (2026-11-28, Olu: "close down Culture"): rt_model, the one Culture lane still taking entries here,
+# is retired again from `at`. Its fresh record stays as the page reads it (revived() is unchanged, so history_split and the
+# revival note still work); only the scan stops, no entry and no Rotten Tomatoes snapshot, and its open picks still settle.
+CLOSED = {
+    "rt_model": dict(on="2026-11-28", at="2026-11-28T18:00:00+00:00",
+                     reason="Culture closed down: no lane here reached an edge after fees (Olu, 2026-11-28)"),
+}
+
+
+def closed(key, now):
+    """True once lane `key` is closed down (CLOSED[key]['at'] on)."""
+    r = CLOSED.get(key)
+    return bool(r) and now >= D.instant(r["at"])
+
+
 def fresh(key, picks):
     """A revived lane's record: only the entries logged under the revival (revived=<on>)."""
     r = REVIVED.get(key)
@@ -196,7 +211,7 @@ def retired(key, now):
     """True once lane `key` is retired as of `now` (its dated day, Eastern, or later), and not yet
     revived (REVIVED: live again from its `at`, the retirement kept as history)."""
     r = RETIRED.get(key)
-    return bool(r) and now.astimezone(D.ET).date().isoformat() >= r["on"] and not revived(key, now)
+    return bool(r) and now.astimezone(D.ET).date().isoformat() >= r["on"] and (not revived(key, now) or closed(key, now))
 
 
 def news_guard(side, yes_mid, p):

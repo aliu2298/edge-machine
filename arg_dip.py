@@ -316,7 +316,7 @@ def run(state, now=None, fetch=D.get, backfill=False, cfg=None):
     now = now or dt.datetime.now(UTC)
     book = state["insample"] if backfill else state
     lo, hi = ((dt.date.fromisoformat(cfg["insample"][0]), dt.date.fromisoformat(cfg["insample"][1])) if backfill
-              else (dt.date.fromisoformat(state["since"]), now.date()))
+              else (dt.date.fromisoformat(state["since"]), min(now.date(), dt.date.fromisoformat(cfg["ends"])) if cfg.get("ends") else now.date()))
     seen = {e["event"] for e in book["entries"]} | set(book["skips"]) | set(book.get("seen") or {})
     obs = dict(at=now.isoformat(), new=0, waiting=0, skipped=0, errors=[])
     events = []
@@ -350,7 +350,7 @@ def run(state, now=None, fetch=D.get, backfill=False, cfg=None):
     if backfill:
         book["built"] = now.isoformat()
     else:
-        state["upcoming"] = upcoming(fetch, now, since=state["since"], cfg=cfg)
+        state["upcoming"] = [] if cfg.get("ends") else upcoming(fetch, now, since=state["since"], cfg=cfg)
         state["last_run"] = now.isoformat()
         state["error"] = "; ".join(obs["errors"])[:600] or None
         state["observations"] = obs

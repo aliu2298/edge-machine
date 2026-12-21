@@ -9,6 +9,9 @@ from datetime import datetime, timezone
 import production as PR
 import sandbox_sources as S
 import sandbox_track as T
+import sport_rows_testlib as _SRT_NC
+_KEEP_NC = _SRT_NC.running_again("liga_btts_even|soccer_btts")      # retired 2026-12-04 (test_soccer_dec4_review.py): the machinery is tested on it
+_KEEP_NC.__enter__()
 
 FAILS = []
 
@@ -64,10 +67,9 @@ check("listed 2026-10-18 and removed 2026-10-19; the cup twin was never listed",
        "o25_congestion|soccer_o25_cup" in T.PAIR_OVERRIDES), (False, "2026-10-19", False))
 
 print("\nthe five promotions of 2026-10-16 (btts_form_l10_fade out again 2026-10-17, record kept)")
-check("two of the five are still listed by hand that day (espn_fpi|nfl back in the Sandbox 2026-10-27, team2_form_l10 Clubs 2026-11-02)",
+check("none of the five is still listed by hand that day (mls_fade_home 2026-11-28, espn_fpi|nfl back in the Sandbox 2026-10-27, team2_form_l10 Clubs 2026-11-02, ftts_no_70_80 2026-11-25)",
       sorted(k for k, v in T.PAIR_OVERRIDES.items() if v["moved_on"] == "2026-10-16"),
-      ["ftts_no_70_80|soccer_ftts",
-       "mls_fade_home|soccer_p05"])
+      [])
 check("btts_form_l10_fade|soccer_btts is off the list and goes back keeping its record",
       ("btts_form_l10_fade|soccer_btts" in T.PAIR_OVERRIDES, T.PAIR_REMOVALS["btts_form_l10_fade|soccer_btts"]["keep_record"]),
       (False, True))
@@ -84,15 +86,15 @@ T.evaluate_stages({"quotes": []}, _rm, now=datetime(2026, 10, 18, 6, tzinfo=time
 check("a kept-record removal returns to the Sandbox on its old clock (None = whole record), demoted_at set",
       {k: _rm["pairs"][_KR].get(k) for k in ("stage", "since", "demoted_at")},
       dict(stage="sandbox", since=None, demoted_at="2026-10-18T06:00:00+00:00"))
-_rm2 = {"pairs": {"ere_draw_home|soccer": dict(stage="production", promoted_at="2026-10-01T00:00:00+00:00")}, "events": []}
+_rm2 = {"pairs": {"btts_form_l10|soccer_btts_intl": dict(stage="production", promoted_at="2026-10-01T00:00:00+00:00")}, "events": []}
 T.evaluate_stages({"quotes": []}, _rm2, now=datetime(2026, 10, 18, 6, tzinfo=timezone.utc), verbose=False)
 check("an ordinary removal still restarts the clock at the removal",
-      _rm2["pairs"].get("ere_draw_home|soccer", {}).get("since"), "2026-10-18T06:00:00+00:00")
+      _rm2["pairs"].get("btts_form_l10|soccer_btts_intl", {}).get("since"), "2026-10-18T06:00:00+00:00")
 print("\na same-day listing cannot undo the net's demotion (the 2026-10-18 flip-flop)")
 check("o25_congestion|soccer_o25 is off the list and goes back keeping its record",
       ("o25_congestion|soccer_o25" in T.PAIR_OVERRIDES, T.PAIR_REMOVALS["o25_congestion|soccer_o25"]["keep_record"]),
       (False, True))
-_FF = "ere_draw_home|soccer"          # any live registered pair (pm_combo4 retired 2026-10-24); the override is put in for this check only
+_FF = "btts_form_l10|soccer_btts_intl"          # any live registered pair (pm_combo4 retired 2026-10-24); the override is put in for this check only
 _saved = dict(T.PAIR_OVERRIDES)
 T.PAIR_OVERRIDES[_FF] = dict(moved_on="2026-10-18", production_at=None)
 _ff = {"pairs": {_FF: dict(stage="sandbox", since="2026-10-18T22:32:01+00:00", demoted_at="2026-10-18T22:32:01+00:00")},

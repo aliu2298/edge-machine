@@ -94,8 +94,12 @@ print("\nthe stamps, the VPS allow-list and the workflows")
 vps = open("scripts/vps_window_requests.sh").read()
 for lane, path in [(k, v) for k, v in LW.STAMP.items() if k.endswith("_settle")]:
     wf = {"soccer_rules_settle": "soccer-rules", "soccer_team_rules_settle": "soccer-team-rules", "nba_rules_settle": "nba-rules",
-          "nba_value_settle": "nba-value", "climate_settle": "climate-lanes"}[lane]
+          "nba_value_settle": "nba-value", "climate_settle": "climate-lanes", "club82_settle": "club82",
+          "nba_qlines_settle": "nba-qlines"}[lane]
     y = open(f".github/workflows/{wf}.yml").read()
+    if lane == "nba_value_settle":        # 2026-12-04: nba-value.yml retired with the ladder tracker, manual only (no open pick left to settle)
+        check(f"{lane}: retired, its workflow is manual only and triggers on no stamp", ("push:" in y, "schedule:" in y, "workflow_dispatch:" in y), (False, False, True))
+        continue
     check(f"{lane}: allowed on the VPS, triggers {wf}.yml, sets the switch, and matches the window glob",
           (f"{path}" in vps, os.path.dirname(path) + "/**" in y, "EDGE_SETTLE_ONLY=1" in y, bool(re.match(r"data/[a-z_]+_window/request\.txt$", path))),
           (True, True, True, True))
@@ -117,6 +121,21 @@ perps = {"events": [dict(status="open", ticker="KXBAPERP", day="2026-11-20", ent
          "btts": {"T1:X": dict(status="open", event="X", start="2026-11-21T16:15Z", quote=False)}}
 check("a perp held over the weekend and a no-quote shadow are not stuck; a perp past any time stop is",
       [t for t, h in SP.scan(perps, at(2026, 11, 22, 8, 30), 12.0)[0]], ["KXOLDPERP"])
+# 2026-11-25: a weekly gas pick (start = the offer time, closes Nov 30) was reported stuck 36h after its offer.
+gas = {"quotes": {"g": dict(status="open", market_id="KXAAAGASW-26NOV30-3.4800", start="2026-11-23T21:01:19+00:00", closes="2026-11-30T04:59:00Z")}}
+check("a pick whose market has not closed is not stuck; 12h after the close it is",
+      ([t for t, h in SP.scan(gas, at(2026, 11, 25, 8, 30), 12.0)[0]], [t for t, h in SP.scan(gas, at(2026, 11, 30, 17, 30), 12.0)[0]]),
+      ([], ["KXAAAGASW-26NOV30-3.4800"]))
+# 2026-12-01: an earnings_news sentiment pick (day Nov 30, held until exit_due Dec 1 20:01Z) was reported stuck 15h before its exit.
+sent = {"predictions": [dict(status="open", id="sentiment:SPY:2026-11-30", day="2026-11-30", exit_due="2026-12-01T20:01:00Z")]}
+check("a pick held to its exit_due is not stuck before it; 12h after it is",
+      ([t for t, h in SP.scan(sent, at(2026, 12, 1, 14, 30), 12.0)[0]], [t for t, h in SP.scan(sent, at(2026, 12, 2, 8, 30), 12.0)[0]]),
+      ([], ["sentiment:SPY:2026-11-30"]))
+# 2026-12-02: 31 fut_ln season futures (logged Dec 1, expected expiration May 2027) were reported stuck 15h after their day.
+fut = {"entries": {"KXBELGIANPL-27-KAA": dict(status="open", ticker="KXBELGIANPL-27-KAA", day="2026-12-01", exp="2027-05-31T22:00:00Z")}}
+check("a future held to its exp is not stuck before it; 12h after it is",
+      ([t for t, h in SP.scan(fut, at(2026, 12, 2, 14, 30), 12.0)[0]], [t for t, h in SP.scan(fut, at(2027, 6, 1, 12, 0), 12.0)[0]]),
+      ([], ["KXBELGIANPL-27-KAA"]))
 d2 = tempfile.mkdtemp()
 os.makedirs(os.path.join(d2, "data"))
 json.dump(data, open(os.path.join(d2, "data", "x_ledger.json"), "w"))

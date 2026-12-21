@@ -80,8 +80,10 @@ check("public copy passes the guard", sandbox_audit.COPY_RE.search(text), None)
 
 print("\nthe Tennis page")
 page = TB.build()
-check("the section sits near the top: after the page heading, before the rules",
-      0 < page.find("<h1") < page.find('id="cheap-side"') and '<section id="rules"' not in page, True)
+# The tennis page closed 2026-11-28 (Olu): no live lane, so no cheap-side section; the closed line, then Retired.
+check("closed 2026-11-28: the closed line under the heading, no cheap-side or Rules section, Retired holds every lane",
+      (0 < page.find("<h1") < page.find("Closed 2026-11-28.") < page.find('id="retired"'), 'id="cheap-side"' in page, '<section id="rules"' in page,
+       all(f'data-lane="{x}"' in page for x in CB.HOMES["tennis"])), (True, False, False, True))
 check("the Chaos section links back to it", 'href="./tennis.html#cheap-side"' in CB.section(state), True)
 check("tables are header-row tables (the Sandbox's phone labels apply)", "<thead>" in h, False)
 

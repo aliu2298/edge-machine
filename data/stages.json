@@ -2124,6 +2124,42 @@
    "pair": "ere_o15|soccer_o15",
    "reason": "moved by hand \u2014 ready from this run",
    "to": "ready"
+  },
+  {
+   "at": "2026-11-25T00:00:00+00:00",
+   "pair": "team2_ranked|soccer_team2",
+   "reason": "taken off the Production list by hand, record kept",
+   "to": "sandbox"
+  },
+  {
+   "at": "2026-11-25T00:00:00+00:00",
+   "pair": "ftts_no_70_80|soccer_ftts",
+   "reason": "taken off the Production list by hand, record kept",
+   "to": "sandbox"
+  },
+  {
+   "at": "2026-11-28T00:00:00+00:00",
+   "pair": "corners_ucl_fade|soccer_corners",
+   "reason": "taken off the Production list by hand, record kept",
+   "to": "sandbox"
+  },
+  {
+   "at": "2026-11-28T00:00:00+00:00",
+   "pair": "mls_fade_home|soccer_p05",
+   "reason": "taken off the Production list by hand, record kept",
+   "to": "sandbox"
+  },
+  {
+   "at": "2026-11-16T00:00:00+00:00",
+   "pair": "team2_form_l10|soccer_team2_intl",
+   "reason": "taken off the Production list by hand, record kept",
+   "to": "sandbox"
+  },
+  {
+   "at": "2026-12-03T00:00:00+00:00",
+   "pair": "crypto_fav_band_below|crypto_fav",
+   "reason": "taken off the Production list by hand, record kept",
+   "to": "sandbox"
   }
  ],
  "pairs": {
@@ -2153,24 +2189,9 @@
    "stage": "sandbox"
   },
   "corners_ucl_fade|soccer_corners": {
-   "by_hand": "2026-11-08",
-   "entry": {
-    "base_roi": -0.1064,
-    "clv": -0.0067,
-    "clv_n": 6,
-    "n": 6,
-    "own_roi": 0.3157,
-    "roi": 0.3157,
-    "roi_fee": 0.2828,
-    "span_days": 15.0417,
-    "weeks": 2,
-    "z": 1.0153
-   },
-   "entry_since": null,
-   "promoted_at": "2026-11-08T08:37:32+00:00",
-   "ready_at": "2026-11-08T08:37:32+00:00",
-   "ready_since": "2026-11-08T08:37:32+00:00",
-   "stage": "production"
+   "demoted_at": "2026-11-28T00:00:00+00:00",
+   "since": null,
+   "stage": "sandbox"
   },
   "corners_under|soccer_corners": {
    "demoted_at": "2026-10-15T06:13:04+00:00",
@@ -2188,24 +2209,9 @@
    "stage": "sandbox"
   },
   "crypto_fav_band_below|crypto_fav": {
-   "by_hand": "2026-10-20",
-   "entry": {
-    "base_roi": 0.211,
-    "clv": 0.075,
-    "clv_n": 3,
-    "n": 3,
-    "own_roi": 0.3258,
-    "roi": 0.3258,
-    "roi_fee": 0.3034,
-    "span_days": 2.0,
-    "weeks": 0,
-    "z": 0.9904
-   },
-   "entry_since": null,
-   "promoted_at": "2026-10-21T00:47:16+00:00",
-   "ready_at": "2026-10-21T00:47:16+00:00",
-   "ready_since": "2026-10-21T00:47:16+00:00",
-   "stage": "production"
+   "demoted_at": "2026-12-03T00:00:00+00:00",
+   "since": null,
+   "stage": "sandbox"
   },
   "crypto_fav_band|crypto_fav": {
    "demoted_at": "2026-10-21T00:47:16+00:00",
@@ -2253,24 +2259,9 @@
    "stage": "sandbox"
   },
   "ftts_no_70_80|soccer_ftts": {
-   "by_hand": "2026-10-16",
-   "entry": {
-    "base_roi": -0.039,
-    "clv": 0.0017,
-    "clv_n": 6,
-    "n": 6,
-    "own_roi": 0.1218,
-    "roi": 0.1218,
-    "roi_fee": 0.1019,
-    "span_days": 1.0938,
-    "weeks": 0,
-    "z": 0.4642
-   },
-   "entry_since": null,
-   "promoted_at": "2026-10-16T17:17:38+00:00",
-   "ready_at": "2026-10-16T17:17:38+00:00",
-   "ready_since": "2026-10-16T17:17:38+00:00",
-   "stage": "production"
+   "demoted_at": "2026-11-25T00:00:00+00:00",
+   "since": null,
+   "stage": "sandbox"
   },
   "liga_btts_even|soccer_btts": {
    "demoted_at": "2026-11-02T12:00:00+00:00",
@@ -2278,24 +2269,9 @@
    "stage": "sandbox"
   },
   "mls_fade_home|soccer_p05": {
-   "by_hand": "2026-10-16",
-   "entry": {
-    "base_roi": -0.0272,
-    "clv": 0.001,
-    "clv_n": 10,
-    "n": 10,
-    "own_roi": 0.3685,
-    "roi": 0.3685,
-    "roi_fee": 0.3299,
-    "span_days": 4.125,
-    "weeks": 0,
-    "z": 1.3924
-   },
-   "entry_since": null,
-   "promoted_at": "2026-10-16T17:17:38+00:00",
-   "ready_at": "2026-10-16T17:17:38+00:00",
-   "ready_since": "2026-10-16T17:17:38+00:00",
-   "stage": "production"
+   "demoted_at": "2026-11-28T00:00:00+00:00",
+   "since": null,
+   "stage": "sandbox"
   },
   "mma_fav_band|mma": {
    "demoted_at": "2026-10-04T11:09:14+00:00",
@@ -2403,44 +2379,14 @@
    "stage": "sandbox"
   },
   "team2_form_l10|soccer_team2_intl": {
-   "by_hand": "2026-11-06",
-   "entry": {
-    "base_roi": -0.2498,
-    "clv": 0.01,
-    "clv_n": 1,
-    "n": 1,
-    "own_roi": 0.2346,
-    "roi": 0.2346,
-    "roi_fee": 0.2184,
-    "span_days": 0.0,
-    "weeks": 0,
-    "z": 0.4843
-   },
-   "entry_since": null,
-   "promoted_at": "2026-11-06T21:10:55+00:00",
-   "ready_at": "2026-11-06T21:10:55+00:00",
-   "ready_since": "2026-11-06T21:10:55+00:00",
-   "stage": "production"
+   "demoted_at": "2026-11-16T00:00:00+00:00",
+   "since": null,
+   "stage": "sandbox"
   },
   "team2_ranked|soccer_team2": {
-   "by_hand": "2026-10-11",
-   "entry": {
-    "base_roi": 0.0559,
-    "clv": -0.05,
-    "clv_n": 1,
-    "n": 1,
-    "own_roi": 1.1277,
-    "roi": 1.1277,
-    "roi_fee": 1.0515,
-    "span_days": 0.0,
-    "weeks": 0,
-    "z": 1.0619
-   },
-   "entry_since": null,
-   "promoted_at": "2026-10-11T19:34:45+00:00",
-   "ready_at": "2026-10-11T19:34:45+00:00",
-   "ready_since": "2026-10-11T19:34:45+00:00",
-   "stage": "production"
+   "demoted_at": "2026-11-25T00:00:00+00:00",
+   "since": null,
+   "stage": "sandbox"
   },
   "tennis_combo2|tennis_combo": {
    "by_hand": "2026-10-08",
@@ -2542,5 +2488,5 @@
    "stage": "production"
   }
  },
- "updated": "2026-11-23T06:34:42+00:00"
+ "updated": "2026-12-20T16:42:04+00:00"
 }
