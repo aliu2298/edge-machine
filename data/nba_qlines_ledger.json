@@ -8,9 +8,9 @@
  },
  "error": null,
  "games_through": "2026-12-20",
- "last_live_read": "2026-12-21T02:30:41.701534+00:00",
- "last_run": "2026-12-21T22:23:36.133475+00:00",
- "last_settle": "2026-12-21T22:23:36.133475+00:00",
+ "last_live_read": "2026-12-21T23:30:40.412135+00:00",
+ "last_run": "2026-12-21T23:30:40.412135+00:00",
+ "last_settle": "2026-12-21T23:30:40.412135+00:00",
  "looks": {
   "401909314": {
    "at": "2026-11-24T23:30:33.063986+00:00",
@@ -3681,6 +3681,75 @@
    "game": "IND @ LAC",
    "lead_min": 29.3,
    "night": "2026-12-20",
+   "priced": 12,
+   "skipped": {}
+  },
+  "401910159": {
+   "at": "2026-12-21T23:30:40.412135+00:00",
+   "entered": {
+    "1H over blind": 1,
+    "1H under blind": 1,
+    "1Q over blind": 1,
+    "1Q under blind": 1,
+    "2H over blind": 1,
+    "2H under": 1,
+    "2H under blind": 1,
+    "2Q over blind": 1,
+    "2Q under blind": 1,
+    "3Q over blind": 1,
+    "3Q under blind": 1,
+    "4Q over blind": 1,
+    "4Q under": 1,
+    "4Q under blind": 1
+   },
+   "game": "PHI @ CHA",
+   "lead_min": 29.3,
+   "night": "2026-12-21",
+   "priced": 12,
+   "skipped": {}
+  },
+  "401910160": {
+   "at": "2026-12-21T23:30:40.412135+00:00",
+   "entered": {
+    "1H over blind": 1,
+    "1H under blind": 1,
+    "1Q over blind": 1,
+    "1Q under blind": 1,
+    "2H over": 1,
+    "2H over blind": 1,
+    "2H under blind": 1,
+    "2Q over blind": 1,
+    "2Q under blind": 1,
+    "3Q over blind": 1,
+    "3Q under blind": 1,
+    "4Q over blind": 1,
+    "4Q under blind": 1
+   },
+   "game": "NY @ CLE",
+   "lead_min": 29.3,
+   "night": "2026-12-21",
+   "priced": 12,
+   "skipped": {}
+  },
+  "401910161": {
+   "at": "2026-12-21T23:30:40.412135+00:00",
+   "entered": {
+    "1H over blind": 1,
+    "1H under blind": 1,
+    "1Q over blind": 1,
+    "1Q under blind": 1,
+    "2H over blind": 1,
+    "2H under blind": 1,
+    "2Q over blind": 1,
+    "2Q under blind": 1,
+    "3Q over blind": 1,
+    "3Q under blind": 1,
+    "4Q over blind": 1,
+    "4Q under blind": 1
+   },
+   "game": "SAC @ ORL",
+   "lead_min": 29.3,
+   "night": "2026-12-21",
    "priced": 12,
    "skipped": {}
   },
@@ -7518,6 +7587,34 @@
      "ticker": "KXNBA2HTOTAL-26DEC20GSWMIL-108",
      "v1_line": 100.5,
      "value": 0.072
+    },
+    {
+     "ask": 0.7,
+     "bid": 0.68,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "NY @ CLE",
+     "game_id": "401910160",
+     "games": 29,
+     "id": "nba_qlines_v2_2H_over_value:KXNBA2HTOTAL-26DEC21NYKCLE-101",
+     "kind": "value",
+     "lead_min": 29.3,
+     "line": 100.5,
+     "night": "2026-12-21",
+     "no_ask": 0.32,
+     "offset": 0.0,
+     "price": 0.7,
+     "rate": 0.931,
+     "rule": "nba_qlines_v2_2H_over_value",
+     "rung": 100.5,
+     "section": "2H",
+     "side": "yes",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "team": "CLE",
+     "ticker": "KXNBA2HTOTAL-26DEC21NYKCLE-101",
+     "v1_line": 100.5,
+     "value": 0.2163
     }
    ]
   },
@@ -7731,6 +7828,34 @@
      "ticker": "KXNBA2HTOTAL-26DEC18OKCCHA-116",
      "v1_line": 115.5,
      "value": 0.2162
+    },
+    {
+     "ask": 0.21,
+     "bid": 0.2,
+     "direction": "under",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "PHI @ CHA",
+     "game_id": "401910159",
+     "games": 27,
+     "id": "nba_qlines_v2_2H_under_cushion:KXNBA2HTOTAL-26DEC21PHICHA-116",
+     "kind": "cushion",
+     "lead_min": 29.3,
+     "line": 115.5,
+     "night": "2026-12-21",
+     "no_ask": 0.8,
+     "offset": -0.0,
+     "price": 0.8,
+     "rate": 0.9259,
+     "rule": "nba_qlines_v2_2H_under_cushion",
+     "rung": 115.5,
+     "section": "2H",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "team": "CHA",
+     "ticker": "KXNBA2HTOTAL-26DEC21PHICHA-116",
+     "v1_line": 115.5,
+     "value": 0.1147
     }
    ]
   },
@@ -7979,6 +8104,34 @@
      "ticker": "KXNBA2HTOTAL-26DEC18OKCCHA-116",
      "v1_line": 115.5,
      "value": 0.2162
+    },
+    {
+     "ask": 0.21,
+     "bid": 0.2,
+     "direction": "under",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "PHI @ CHA",
+     "game_id": "401910159",
+     "games": 27,
+     "id": "nba_qlines_v2_2H_under_value:KXNBA2HTOTAL-26DEC21PHICHA-116",
+     "kind": "value",
+     "lead_min": 29.3,
+     "line": 115.5,
+     "night": "2026-12-21",
+     "no_ask": 0.8,
+     "offset": -0.0,
+     "price": 0.8,
+     "rate": 0.9259,
+     "rule": "nba_qlines_v2_2H_under_value",
+     "rung": 115.5,
+     "section": "2H",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "team": "CHA",
+     "ticker": "KXNBA2HTOTAL-26DEC21PHICHA-116",
+     "v1_line": 115.5,
+     "value": 0.1147
     }
    ]
   },
@@ -17751,6 +17904,84 @@
       "LAC": "15/26"
      },
      "ticker": "KXNBA1HTOTAL-26DEC20INDLAC-105"
+    },
+    {
+     "ask": 0.64,
+     "bid": 0.62,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "PHI @ CHA",
+     "game_id": "401910159",
+     "id": "qlines_1H_over_blind:KXNBA1HTOTAL-26DEC21PHICHA-106",
+     "lead_min": 29.3,
+     "line": 104.5,
+     "night": "2026-12-21",
+     "no_ask": 0.38,
+     "offset": 1,
+     "price": 0.64,
+     "rule": "qlines_1H_over_blind",
+     "rung": 105.5,
+     "section": "1H",
+     "side": "yes",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHA": "17/27",
+      "PHI": "24/28"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC21PHICHA-106"
+    },
+    {
+     "ask": 0.75,
+     "bid": 0.74,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "NY @ CLE",
+     "game_id": "401910160",
+     "id": "qlines_1H_over_blind:KXNBA1HTOTAL-26DEC21NYKCLE-106",
+     "lead_min": 29.3,
+     "line": 104.5,
+     "night": "2026-12-21",
+     "no_ask": 0.26,
+     "offset": 1,
+     "price": 0.75,
+     "rule": "qlines_1H_over_blind",
+     "rung": 105.5,
+     "section": "1H",
+     "side": "yes",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CLE": "26/29",
+      "NY": "18/28"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC21NYKCLE-106"
+    },
+    {
+     "ask": 0.74,
+     "bid": 0.73,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "SAC @ ORL",
+     "game_id": "401910161",
+     "id": "qlines_1H_over_blind:KXNBA1HTOTAL-26DEC21SACORL-105",
+     "lead_min": 29.3,
+     "line": 104.5,
+     "night": "2026-12-21",
+     "no_ask": 0.27,
+     "offset": 0,
+     "price": 0.74,
+     "rule": "qlines_1H_over_blind",
+     "rung": 104.5,
+     "section": "1H",
+     "side": "yes",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "ORL": "19/27",
+      "SAC": "22/27"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC21SACORL-105"
     }
    ]
   },
@@ -23445,6 +23676,84 @@
       "LAC": "19/26"
      },
      "ticker": "KXNBA1HTOTAL-26DEC20INDLAC-119"
+    },
+    {
+     "ask": 0.19,
+     "bid": 0.16,
+     "direction": "under",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "PHI @ CHA",
+     "game_id": "401910159",
+     "id": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC21PHICHA-120",
+     "lead_min": 29.3,
+     "line": 119.5,
+     "night": "2026-12-21",
+     "no_ask": 0.84,
+     "offset": 0,
+     "price": 0.84,
+     "rule": "qlines_1H_under_blind",
+     "rung": 119.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHA": "22/27",
+      "PHI": "19/28"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC21PHICHA-120"
+    },
+    {
+     "ask": 0.28,
+     "bid": 0.27,
+     "direction": "under",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "NY @ CLE",
+     "game_id": "401910160",
+     "id": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC21NYKCLE-120",
+     "lead_min": 29.3,
+     "line": 119.5,
+     "night": "2026-12-21",
+     "no_ask": 0.73,
+     "offset": 0,
+     "price": 0.73,
+     "rule": "qlines_1H_under_blind",
+     "rung": 119.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CLE": "20/29",
+      "NY": "25/28"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC21NYKCLE-120"
+    },
+    {
+     "ask": 0.29,
+     "bid": 0.28,
+     "direction": "under",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "SAC @ ORL",
+     "game_id": "401910161",
+     "id": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC21SACORL-119",
+     "lead_min": 29.3,
+     "line": 119.5,
+     "night": "2026-12-21",
+     "no_ask": 0.72,
+     "offset": 1,
+     "price": 0.72,
+     "rule": "qlines_1H_under_blind",
+     "rung": 118.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "ORL": "20/27",
+      "SAC": "16/27"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC21SACORL-119"
     }
    ]
   },
@@ -29418,6 +29727,84 @@
       "LAC": "16/26"
      },
      "ticker": "KXNBA1QTOTAL-26DEC20INDLAC-53"
+    },
+    {
+     "ask": 0.66,
+     "bid": 0.65,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "PHI @ CHA",
+     "game_id": "401910159",
+     "id": "qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC21PHICHA-52",
+     "lead_min": 29.3,
+     "line": 51.5,
+     "night": "2026-12-21",
+     "no_ask": 0.35,
+     "offset": 0,
+     "price": 0.66,
+     "rule": "qlines_1Q_over_blind",
+     "rung": 51.5,
+     "section": "1Q",
+     "side": "yes",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHA": "14/27",
+      "PHI": "24/28"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC21PHICHA-52"
+    },
+    {
+     "ask": 0.71,
+     "bid": 0.7,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "NY @ CLE",
+     "game_id": "401910160",
+     "id": "qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC21NYKCLE-53",
+     "lead_min": 29.3,
+     "line": 51.5,
+     "night": "2026-12-21",
+     "no_ask": 0.3,
+     "offset": 1,
+     "price": 0.71,
+     "rule": "qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "yes",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CLE": "24/29",
+      "NY": "21/28"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC21NYKCLE-53"
+    },
+    {
+     "ask": 0.67,
+     "bid": 0.66,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "SAC @ ORL",
+     "game_id": "401910161",
+     "id": "qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC21SACORL-53",
+     "lead_min": 29.3,
+     "line": 51.5,
+     "night": "2026-12-21",
+     "no_ask": 0.34,
+     "offset": 1,
+     "price": 0.67,
+     "rule": "qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "yes",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "ORL": "14/27",
+      "SAC": "21/27"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC21SACORL-53"
     }
    ]
   },
@@ -35077,6 +35464,84 @@
       "LAC": "19/26"
      },
      "ticker": "KXNBA1QTOTAL-26DEC20INDLAC-59"
+    },
+    {
+     "ask": 0.29,
+     "bid": 0.28,
+     "direction": "under",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "PHI @ CHA",
+     "game_id": "401910159",
+     "id": "qlines_1Q_under_blind:KXNBA1QTOTAL-26DEC21PHICHA-60",
+     "lead_min": 29.3,
+     "line": 59.5,
+     "night": "2026-12-21",
+     "no_ask": 0.72,
+     "offset": 0,
+     "price": 0.72,
+     "rule": "qlines_1Q_under_blind",
+     "rung": 59.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHA": "18/27",
+      "PHI": "18/28"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC21PHICHA-60"
+    },
+    {
+     "ask": 0.42,
+     "bid": 0.41,
+     "direction": "under",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "NY @ CLE",
+     "game_id": "401910160",
+     "id": "qlines_1Q_under_blind:KXNBA1QTOTAL-26DEC21NYKCLE-59",
+     "lead_min": 29.3,
+     "line": 59.5,
+     "night": "2026-12-21",
+     "no_ask": 0.59,
+     "offset": 1,
+     "price": 0.59,
+     "rule": "qlines_1Q_under_blind",
+     "rung": 58.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CLE": "23/29",
+      "NY": "20/28"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC21NYKCLE-59"
+    },
+    {
+     "ask": 0.39,
+     "bid": 0.38,
+     "direction": "under",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "SAC @ ORL",
+     "game_id": "401910161",
+     "id": "qlines_1Q_under_blind:KXNBA1QTOTAL-26DEC21SACORL-59",
+     "lead_min": 29.3,
+     "line": 59.5,
+     "night": "2026-12-21",
+     "no_ask": 0.62,
+     "offset": 1,
+     "price": 0.62,
+     "rule": "qlines_1Q_under_blind",
+     "rung": 58.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "ORL": "19/27",
+      "SAC": "19/27"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC21SACORL-59"
     }
    ]
   },
@@ -39130,6 +39595,84 @@
       "LAC": "22/26"
      },
      "ticker": "KXNBA2HTOTAL-26DEC20INDLAC-102"
+    },
+    {
+     "ask": 0.61,
+     "bid": 0.59,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "PHI @ CHA",
+     "game_id": "401910159",
+     "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC21PHICHA-102",
+     "lead_min": 29.3,
+     "line": 100.5,
+     "night": "2026-12-21",
+     "no_ask": 0.41,
+     "offset": 1,
+     "price": 0.61,
+     "rule": "qlines_2H_over_blind",
+     "rung": 101.5,
+     "section": "2H",
+     "side": "yes",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHA": "18/27",
+      "PHI": "18/28"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC21PHICHA-102"
+    },
+    {
+     "ask": 0.7,
+     "bid": 0.68,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "NY @ CLE",
+     "game_id": "401910160",
+     "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC21NYKCLE-101",
+     "lead_min": 29.3,
+     "line": 100.5,
+     "night": "2026-12-21",
+     "no_ask": 0.32,
+     "offset": 0,
+     "price": 0.7,
+     "rule": "qlines_2H_over_blind",
+     "rung": 100.5,
+     "section": "2H",
+     "side": "yes",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CLE": "27/29",
+      "NY": "22/28"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC21NYKCLE-101"
+    },
+    {
+     "ask": 0.65,
+     "bid": 0.61,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "SAC @ ORL",
+     "game_id": "401910161",
+     "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC21SACORL-102",
+     "lead_min": 29.3,
+     "line": 100.5,
+     "night": "2026-12-21",
+     "no_ask": 0.39,
+     "offset": 1,
+     "price": 0.65,
+     "rule": "qlines_2H_over_blind",
+     "rung": 101.5,
+     "section": "2H",
+     "side": "yes",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "ORL": "18/27",
+      "SAC": "22/27"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC21SACORL-102"
     }
    ]
   },
@@ -39466,6 +40009,36 @@
       "OKC": "16/26"
      },
      "ticker": "KXNBA2HTOTAL-26DEC18OKCCHA-116"
+    },
+    {
+     "ask": 0.21,
+     "bid": 0.2,
+     "direction": "under",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "PHI @ CHA",
+     "game_id": "401910159",
+     "id": "qlines_2H_under:KXNBA2HTOTAL-26DEC21PHICHA-116",
+     "lead_min": 29.3,
+     "line": 115.5,
+     "matches": "qlines_2H_under_blind:KXNBA2HTOTAL-26DEC21PHICHA-116",
+     "night": "2026-12-21",
+     "no_ask": 0.8,
+     "offset": 0,
+     "price": 0.8,
+     "qualifying": [
+      "CHA"
+     ],
+     "rule": "qlines_2H_under",
+     "rung": 115.5,
+     "section": "2H",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHA": "25/27",
+      "PHI": "22/28"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC21PHICHA-116"
     }
    ]
   },
@@ -43111,6 +43684,84 @@
       "LAC": "15/26"
      },
      "ticker": "KXNBA2HTOTAL-26DEC20INDLAC-116"
+    },
+    {
+     "ask": 0.21,
+     "bid": 0.2,
+     "direction": "under",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "PHI @ CHA",
+     "game_id": "401910159",
+     "id": "qlines_2H_under_blind:KXNBA2HTOTAL-26DEC21PHICHA-116",
+     "lead_min": 29.3,
+     "line": 115.5,
+     "night": "2026-12-21",
+     "no_ask": 0.8,
+     "offset": 0,
+     "price": 0.8,
+     "rule": "qlines_2H_under_blind",
+     "rung": 115.5,
+     "section": "2H",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHA": "25/27",
+      "PHI": "22/28"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC21PHICHA-116"
+    },
+    {
+     "ask": 0.27,
+     "bid": 0.23,
+     "direction": "under",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "NY @ CLE",
+     "game_id": "401910160",
+     "id": "qlines_2H_under_blind:KXNBA2HTOTAL-26DEC21NYKCLE-115",
+     "lead_min": 29.3,
+     "line": 115.5,
+     "night": "2026-12-21",
+     "no_ask": 0.77,
+     "offset": 1,
+     "price": 0.77,
+     "rule": "qlines_2H_under_blind",
+     "rung": 114.5,
+     "section": "2H",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CLE": "15/29",
+      "NY": "23/28"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC21NYKCLE-115"
+    },
+    {
+     "ask": 0.22,
+     "bid": 0.19,
+     "direction": "under",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "SAC @ ORL",
+     "game_id": "401910161",
+     "id": "qlines_2H_under_blind:KXNBA2HTOTAL-26DEC21SACORL-116",
+     "lead_min": 29.3,
+     "line": 115.5,
+     "night": "2026-12-21",
+     "no_ask": 0.81,
+     "offset": 0,
+     "price": 0.81,
+     "rule": "qlines_2H_under_blind",
+     "rung": 115.5,
+     "section": "2H",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "ORL": "20/27",
+      "SAC": "19/27"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC21SACORL-116"
     }
    ]
   },
@@ -48394,6 +49045,84 @@
       "LAC": "14/26"
      },
      "ticker": "KXNBA2QTOTAL-26DEC20INDLAC-51"
+    },
+    {
+     "ask": 0.7,
+     "bid": 0.68,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "PHI @ CHA",
+     "game_id": "401910159",
+     "id": "qlines_2Q_over_blind:KXNBA2QTOTAL-26DEC21PHICHA-51",
+     "lead_min": 29.3,
+     "line": 50.5,
+     "night": "2026-12-21",
+     "no_ask": 0.32,
+     "offset": 0,
+     "price": 0.7,
+     "rule": "qlines_2Q_over_blind",
+     "rung": 50.5,
+     "section": "2Q",
+     "side": "yes",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHA": "19/27",
+      "PHI": "22/28"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC21PHICHA-51"
+    },
+    {
+     "ask": 0.77,
+     "bid": 0.76,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "NY @ CLE",
+     "game_id": "401910160",
+     "id": "qlines_2Q_over_blind:KXNBA2QTOTAL-26DEC21NYKCLE-51",
+     "lead_min": 29.3,
+     "line": 50.5,
+     "night": "2026-12-21",
+     "no_ask": 0.24,
+     "offset": 0,
+     "price": 0.77,
+     "rule": "qlines_2Q_over_blind",
+     "rung": 50.5,
+     "section": "2Q",
+     "side": "yes",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CLE": "25/29",
+      "NY": "17/28"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC21NYKCLE-51"
+    },
+    {
+     "ask": 0.71,
+     "bid": 0.69,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "SAC @ ORL",
+     "game_id": "401910161",
+     "id": "qlines_2Q_over_blind:KXNBA2QTOTAL-26DEC21SACORL-52",
+     "lead_min": 29.3,
+     "line": 50.5,
+     "night": "2026-12-21",
+     "no_ask": 0.31,
+     "offset": 1,
+     "price": 0.71,
+     "rule": "qlines_2Q_over_blind",
+     "rung": 51.5,
+     "section": "2Q",
+     "side": "yes",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "ORL": "24/27",
+      "SAC": "22/27"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC21SACORL-52"
     }
    ]
   },
@@ -54038,6 +54767,84 @@
       "LAC": "20/26"
      },
      "ticker": "KXNBA2QTOTAL-26DEC20INDLAC-63"
+    },
+    {
+     "ask": 0.16,
+     "bid": 0.14,
+     "direction": "under",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "PHI @ CHA",
+     "game_id": "401910159",
+     "id": "qlines_2Q_under_blind:KXNBA2QTOTAL-26DEC21PHICHA-63",
+     "lead_min": 29.3,
+     "line": 63.5,
+     "night": "2026-12-21",
+     "no_ask": 0.86,
+     "offset": 1,
+     "price": 0.86,
+     "rule": "qlines_2Q_under_blind",
+     "rung": 62.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHA": "24/27",
+      "PHI": "21/28"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC21PHICHA-63"
+    },
+    {
+     "ask": 0.22,
+     "bid": 0.19,
+     "direction": "under",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "NY @ CLE",
+     "game_id": "401910160",
+     "id": "qlines_2Q_under_blind:KXNBA2QTOTAL-26DEC21NYKCLE-63",
+     "lead_min": 29.3,
+     "line": 63.5,
+     "night": "2026-12-21",
+     "no_ask": 0.81,
+     "offset": 1,
+     "price": 0.81,
+     "rule": "qlines_2Q_under_blind",
+     "rung": 62.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CLE": "22/29",
+      "NY": "25/28"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC21NYKCLE-63"
+    },
+    {
+     "ask": 0.18,
+     "bid": 0.15,
+     "direction": "under",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "SAC @ ORL",
+     "game_id": "401910161",
+     "id": "qlines_2Q_under_blind:KXNBA2QTOTAL-26DEC21SACORL-64",
+     "lead_min": 29.3,
+     "line": 63.5,
+     "night": "2026-12-21",
+     "no_ask": 0.85,
+     "offset": 0,
+     "price": 0.85,
+     "rule": "qlines_2Q_under_blind",
+     "rung": 63.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "ORL": "22/27",
+      "SAC": "18/27"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC21SACORL-64"
     }
    ]
   },
@@ -59337,6 +60144,84 @@
       "LAC": "20/26"
      },
      "ticker": "KXNBA3QTOTAL-26DEC20INDLAC-55"
+    },
+    {
+     "ask": 0.42,
+     "bid": 0.4,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "PHI @ CHA",
+     "game_id": "401910159",
+     "id": "qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC21PHICHA-55",
+     "lead_min": 29.3,
+     "line": 53.5,
+     "night": "2026-12-21",
+     "no_ask": 0.6,
+     "offset": 1,
+     "price": 0.42,
+     "rule": "qlines_3Q_over_blind",
+     "rung": 54.5,
+     "section": "3Q",
+     "side": "yes",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHA": "8/27",
+      "PHI": "19/28"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC21PHICHA-55"
+    },
+    {
+     "ask": 0.5,
+     "bid": 0.48,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "NY @ CLE",
+     "game_id": "401910160",
+     "id": "qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC21NYKCLE-54",
+     "lead_min": 29.3,
+     "line": 53.5,
+     "night": "2026-12-21",
+     "no_ask": 0.52,
+     "offset": 0,
+     "price": 0.5,
+     "rule": "qlines_3Q_over_blind",
+     "rung": 53.5,
+     "section": "3Q",
+     "side": "yes",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CLE": "21/29",
+      "NY": "14/28"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC21NYKCLE-54"
+    },
+    {
+     "ask": 0.5,
+     "bid": 0.47,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "SAC @ ORL",
+     "game_id": "401910161",
+     "id": "qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC21SACORL-54",
+     "lead_min": 29.3,
+     "line": 53.5,
+     "night": "2026-12-21",
+     "no_ask": 0.53,
+     "offset": 0,
+     "price": 0.5,
+     "rule": "qlines_3Q_over_blind",
+     "rung": 53.5,
+     "section": "3Q",
+     "side": "yes",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "ORL": "15/27",
+      "SAC": "15/27"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC21SACORL-54"
     }
    ]
   },
@@ -64540,6 +65425,84 @@
       "LAC": "20/26"
      },
      "ticker": "KXNBA3QTOTAL-26DEC20INDLAC-65"
+    },
+    {
+     "ask": 0.08,
+     "bid": 0.06,
+     "direction": "under",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "PHI @ CHA",
+     "game_id": "401910159",
+     "id": "qlines_3Q_under_blind:KXNBA3QTOTAL-26DEC21PHICHA-65",
+     "lead_min": 29.3,
+     "line": 64.5,
+     "night": "2026-12-21",
+     "no_ask": 0.94,
+     "offset": 0,
+     "price": 0.94,
+     "rule": "qlines_3Q_under_blind",
+     "rung": 64.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHA": "24/27",
+      "PHI": "25/28"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC21PHICHA-65"
+    },
+    {
+     "ask": 0.11,
+     "bid": 0.1,
+     "direction": "under",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "NY @ CLE",
+     "game_id": "401910160",
+     "id": "qlines_3Q_under_blind:KXNBA3QTOTAL-26DEC21NYKCLE-64",
+     "lead_min": 29.3,
+     "line": 64.5,
+     "night": "2026-12-21",
+     "no_ask": 0.9,
+     "offset": 1,
+     "price": 0.9,
+     "rule": "qlines_3Q_under_blind",
+     "rung": 63.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CLE": "20/29",
+      "NY": "25/28"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC21NYKCLE-64"
+    },
+    {
+     "ask": 0.11,
+     "bid": 0.1,
+     "direction": "under",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "SAC @ ORL",
+     "game_id": "401910161",
+     "id": "qlines_3Q_under_blind:KXNBA3QTOTAL-26DEC21SACORL-64",
+     "lead_min": 29.3,
+     "line": 64.5,
+     "night": "2026-12-21",
+     "no_ask": 0.9,
+     "offset": 1,
+     "price": 0.9,
+     "rule": "qlines_3Q_under_blind",
+     "rung": 63.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "ORL": "24/27",
+      "SAC": "23/27"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC21SACORL-64"
     }
    ]
   },
@@ -69466,6 +70429,84 @@
       "LAC": "22/26"
      },
      "ticker": "KXNBA4QTOTAL-26DEC20INDLAC-49"
+    },
+    {
+     "ask": 0.63,
+     "bid": 0.6,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "PHI @ CHA",
+     "game_id": "401910159",
+     "id": "qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC21PHICHA-49",
+     "lead_min": 29.3,
+     "line": 48.5,
+     "night": "2026-12-21",
+     "no_ask": 0.4,
+     "offset": 0,
+     "price": 0.63,
+     "rule": "qlines_4Q_over_blind",
+     "rung": 48.5,
+     "section": "4Q",
+     "side": "yes",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHA": "17/27",
+      "PHI": "16/28"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC21PHICHA-49"
+    },
+    {
+     "ask": 0.67,
+     "bid": 0.64,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "NY @ CLE",
+     "game_id": "401910160",
+     "id": "qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC21NYKCLE-49",
+     "lead_min": 29.3,
+     "line": 48.5,
+     "night": "2026-12-21",
+     "no_ask": 0.36,
+     "offset": 0,
+     "price": 0.67,
+     "rule": "qlines_4Q_over_blind",
+     "rung": 48.5,
+     "section": "4Q",
+     "side": "yes",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CLE": "22/29",
+      "NY": "16/28"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC21NYKCLE-49"
+    },
+    {
+     "ask": 0.6,
+     "bid": 0.59,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "SAC @ ORL",
+     "game_id": "401910161",
+     "id": "qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC21SACORL-50",
+     "lead_min": 29.3,
+     "line": 48.5,
+     "night": "2026-12-21",
+     "no_ask": 0.41,
+     "offset": 1,
+     "price": 0.6,
+     "rule": "qlines_4Q_over_blind",
+     "rung": 49.5,
+     "section": "4Q",
+     "side": "yes",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "ORL": "19/27",
+      "SAC": "23/27"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC21SACORL-50"
     }
    ]
   },
@@ -74942,6 +75983,84 @@
       "LAC": "21/26"
      },
      "ticker": "KXNBA4QTOTAL-26DEC20INDLAC-63"
+    },
+    {
+     "ask": 0.1,
+     "bid": 0.07,
+     "direction": "under",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "PHI @ CHA",
+     "game_id": "401910159",
+     "id": "qlines_4Q_under_blind:KXNBA4QTOTAL-26DEC21PHICHA-63",
+     "lead_min": 29.3,
+     "line": 62.5,
+     "night": "2026-12-21",
+     "no_ask": 0.93,
+     "offset": 0,
+     "price": 0.93,
+     "rule": "qlines_4Q_under_blind",
+     "rung": 62.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHA": "25/27",
+      "PHI": "25/28"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC21PHICHA-63"
+    },
+    {
+     "ask": 0.12,
+     "bid": 0.09,
+     "direction": "under",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "NY @ CLE",
+     "game_id": "401910160",
+     "id": "qlines_4Q_under_blind:KXNBA4QTOTAL-26DEC21NYKCLE-63",
+     "lead_min": 29.3,
+     "line": 62.5,
+     "night": "2026-12-21",
+     "no_ask": 0.91,
+     "offset": 0,
+     "price": 0.91,
+     "rule": "qlines_4Q_under_blind",
+     "rung": 62.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CLE": "21/29",
+      "NY": "24/28"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC21NYKCLE-63"
+    },
+    {
+     "ask": 0.12,
+     "bid": 0.11,
+     "direction": "under",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "game": "SAC @ ORL",
+     "game_id": "401910161",
+     "id": "qlines_4Q_under_blind:KXNBA4QTOTAL-26DEC21SACORL-62",
+     "lead_min": 29.3,
+     "line": 62.5,
+     "night": "2026-12-21",
+     "no_ask": 0.89,
+     "offset": 1,
+     "price": 0.89,
+     "rule": "qlines_4Q_under_blind",
+     "rung": 61.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "ORL": "22/27",
+      "SAC": "24/27"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC21SACORL-62"
     }
    ]
   },
@@ -81246,6 +82365,87 @@
       "LAC": "16/26"
      },
      "ticker": "KXNBA1QTOTAL-26DEC20INDLAC-53"
+    },
+    {
+     "ask": 0.66,
+     "bid": 0.65,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "faded_from": "qlines_1Q_over_blind",
+     "game": "PHI @ CHA",
+     "game_id": "401910159",
+     "id": "qlines_fade_qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC21PHICHA-52",
+     "lead_min": 29.3,
+     "line": 51.5,
+     "night": "2026-12-21",
+     "no_ask": 0.35,
+     "offset": 0,
+     "price": 0.35,
+     "rule": "qlines_fade_qlines_1Q_over_blind",
+     "rung": 51.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHA": "14/27",
+      "PHI": "24/28"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC21PHICHA-52"
+    },
+    {
+     "ask": 0.71,
+     "bid": 0.7,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "faded_from": "qlines_1Q_over_blind",
+     "game": "NY @ CLE",
+     "game_id": "401910160",
+     "id": "qlines_fade_qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC21NYKCLE-53",
+     "lead_min": 29.3,
+     "line": 51.5,
+     "night": "2026-12-21",
+     "no_ask": 0.3,
+     "offset": 1,
+     "price": 0.3,
+     "rule": "qlines_fade_qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CLE": "24/29",
+      "NY": "21/28"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC21NYKCLE-53"
+    },
+    {
+     "ask": 0.67,
+     "bid": 0.66,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "faded_from": "qlines_1Q_over_blind",
+     "game": "SAC @ ORL",
+     "game_id": "401910161",
+     "id": "qlines_fade_qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC21SACORL-53",
+     "lead_min": 29.3,
+     "line": 51.5,
+     "night": "2026-12-21",
+     "no_ask": 0.34,
+     "offset": 1,
+     "price": 0.34,
+     "rule": "qlines_fade_qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "ORL": "14/27",
+      "SAC": "21/27"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC21SACORL-53"
     }
    ]
   },
@@ -85289,6 +86489,87 @@
       "LAC": "20/26"
      },
      "ticker": "KXNBA3QTOTAL-26DEC20INDLAC-55"
+    },
+    {
+     "ask": 0.42,
+     "bid": 0.4,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "faded_from": "qlines_3Q_over_blind",
+     "game": "PHI @ CHA",
+     "game_id": "401910159",
+     "id": "qlines_fade_qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC21PHICHA-55",
+     "lead_min": 29.3,
+     "line": 53.5,
+     "night": "2026-12-21",
+     "no_ask": 0.6,
+     "offset": 1,
+     "price": 0.6,
+     "rule": "qlines_fade_qlines_3Q_over_blind",
+     "rung": 54.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CHA": "8/27",
+      "PHI": "19/28"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC21PHICHA-55"
+    },
+    {
+     "ask": 0.5,
+     "bid": 0.48,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "faded_from": "qlines_3Q_over_blind",
+     "game": "NY @ CLE",
+     "game_id": "401910160",
+     "id": "qlines_fade_qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC21NYKCLE-54",
+     "lead_min": 29.3,
+     "line": 53.5,
+     "night": "2026-12-21",
+     "no_ask": 0.52,
+     "offset": 0,
+     "price": 0.52,
+     "rule": "qlines_fade_qlines_3Q_over_blind",
+     "rung": 53.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "CLE": "21/29",
+      "NY": "14/28"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC21NYKCLE-54"
+    },
+    {
+     "ask": 0.5,
+     "bid": 0.47,
+     "direction": "over",
+     "entered": "2026-12-21T23:30:40.412135+00:00",
+     "faded_from": "qlines_3Q_over_blind",
+     "game": "SAC @ ORL",
+     "game_id": "401910161",
+     "id": "qlines_fade_qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC21SACORL-54",
+     "lead_min": 29.3,
+     "line": 53.5,
+     "night": "2026-12-21",
+     "no_ask": 0.53,
+     "offset": 0,
+     "price": 0.53,
+     "rule": "qlines_fade_qlines_3Q_over_blind",
+     "rung": 53.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-22T00:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "ORL": "15/27",
+      "SAC": "15/27"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC21SACORL-54"
     }
    ]
   },
@@ -86292,12 +87573,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-18T23:30:37.936316+00:00",
-   "due": 3,
-   "games": 0,
-   "new": 40
-  },
-  {
    "at": "2026-12-19T00:00:44.609884+00:00",
    "due": 3,
    "games": 0,
@@ -86596,6 +87871,12 @@
    "due": 0,
    "games": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-21T23:30:40.412135+00:00",
+   "due": 3,
+   "games": 0,
+   "new": 46
   }
  ],
  "schedule": [
