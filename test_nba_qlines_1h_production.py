@@ -42,6 +42,8 @@ def state(picks, last="2026-12-13T23:40:00+00:00", error=None):
 new = row("ATL NY", "2026-12-14T00:15:00+00:00", 119.5, 0.83)
 old = row("ORL DET", "2026-12-12T23:00:00+00:00", 119.5, 0.8, entered="2026-12-12T22:30:00+00:00", status="won", profit=0.17, ret=0.2, payout=1.0)
 st = state([old, new])
+SHIPPED_ENDED = N1.ENDED_ON
+N1.ENDED_ON = ""                   # the running behaviour is checked first; the pulled one (Olu, 2026-12-21) is checked at the bottom
 
 check("its own pair, apart from the pulled 2H pair", (N1.PAIR, N1.PAIR != N2.PAIR), ("qlines_1H_under_blind|nba_1h", True))
 check("the 2H pair is still ended", N2.ENDED_ON, "2026-12-06")
@@ -82,6 +84,8 @@ check("gate: every evidence check holds, no waiver", (rec["evidence"], rec["waiv
 check("the gate knows the feed and module", (N1.PAIR in PG.production_lanes(), PG.unknown_feeds()), (True, []))
 
 # Pages: the NBA row, with the plain disclosure and no dollar figure.
+import nba_qlines_build as _QB
+_QB.PROD_CONTROL[("1H", "under", "v1")] = N1.NAME          # as it was while the lane was listed (it is dropped once ENDED_ON is set)
 rows = nba_page.one_h_rows({}, NOW)
 check("one Production row on the NBA page, waiting for its first live bet", (len(rows), rows[0]["label"], rows[0]["read"]), (1, N1.NAME, "waiting for the first live bet"))
 check("its name is not the paper twin's", rows[0]["label"] != "1H under · control", True)
@@ -92,5 +96,10 @@ check("public text carries no dollar figure", re.search(r"\$\d", text), None)
 check("and passes the audit's guarded phrases", sandbox_audit.COPY_RE.search(text), None)
 check("the prereg doc is dated today and exists", os.path.exists(os.path.join(ROOT, "docs", "prereg_nba_1h_under_production_2026-12-12.md")), True)
 
+N1.ENDED_ON = SHIPPED_ENDED
+_QB.PROD_CONTROL.pop(("1H", "under", "v1"), None)
+check("and no Production row on the NBA page", nba_page.one_h_rows({}, NOW), [])
+check("back to the Sandbox (Olu, 2026-12-21): no pair, no quote, no lead, no tile name",
+      (N1.ENDED_ON, N1.pairs(NOW), N1.quotes(st), N1.names(NOW), list(N1.feed(st, now=NOW)["leads"])), ("2026-12-21", {}, [], [], []))
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)

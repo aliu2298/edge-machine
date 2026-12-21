@@ -611,6 +611,16 @@ def running_inputs(d, st, blob, now, daily=None, culture=None, soccer_rules=None
         d, st, blob = nba_qlines_1h_production.page_inputs(d, st, blob, qlines, now=now)
         import nba_qlines_2h_under_production
         d, st, blob = nba_qlines_2h_under_production.page_inputs(d, st, blob, qlines, now=now)
+        import nba_qlines_2h_under_cushion_production
+        d, st, blob = nba_qlines_2h_under_cushion_production.page_inputs(d, st, blob, qlines, now=now)
+        import nba_qlines_2h_under_value_production
+        d, st, blob = nba_qlines_2h_under_value_production.page_inputs(d, st, blob, qlines, now=now)
+        import nba_qlines_2h_over_value_production
+        d, st, blob = nba_qlines_2h_over_value_production.page_inputs(d, st, blob, qlines, now=now)
+        import nba_qlines_fade_4q_production
+        d, st, blob = nba_qlines_fade_4q_production.page_inputs(d, st, blob, qlines, now=now)
+        import nba_qlines_fade_1q_value_production
+        d, st, blob = nba_qlines_fade_1q_value_production.page_inputs(d, st, blob, qlines, now=now)
         import nba_spotter_reb_production
         d, st, blob = nba_spotter_reb_production.page_inputs(d, st, blob, qlines, now=now)
     if soccer_team_rules is not None:
@@ -708,6 +718,16 @@ def model(d, st, blob, now, nba=None, market=None, closes=None, runs=None, statu
         sr_names = sr_names + nba_qlines_1h_production.names(now)
         import nba_qlines_2h_under_production
         sr_names = sr_names + nba_qlines_2h_under_production.names(now)
+        import nba_qlines_2h_under_cushion_production
+        sr_names = sr_names + nba_qlines_2h_under_cushion_production.names(now)
+        import nba_qlines_2h_under_value_production
+        sr_names = sr_names + nba_qlines_2h_under_value_production.names(now)
+        import nba_qlines_2h_over_value_production
+        sr_names = sr_names + nba_qlines_2h_over_value_production.names(now)
+        import nba_qlines_fade_4q_production
+        sr_names = sr_names + nba_qlines_fade_4q_production.names(now)
+        import nba_qlines_fade_1q_value_production
+        sr_names = sr_names + nba_qlines_fade_1q_value_production.names(now)
         import nba_spotter_reb_production
         sr_names = sr_names + nba_spotter_reb_production.names(now)
     if soccer_team_rules is not None:

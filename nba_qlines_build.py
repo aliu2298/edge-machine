@@ -140,7 +140,8 @@ RULE_START = {"v1": Q.REGISTERED, "cushion": V2_RULES_DAY, "value": V2_RULES_DAY
 # Production" only once nba_qlines_production.pairs() lists the pair (own-feed lanes are never in data/stages.json; it lists it from GO_LIVE).
 import nba_qlines_production as _NQP
 import nba_qlines_1h_production as _N1H
-PROD_CONTROL = {("2H", "over", "v1"): _NQP.NAME, ("1H", "under", "v1"): _N1H.NAME}      # one name (2026-12-03): the line number and the date are in the row's details
+# 2026-12-21: the 1H under was pulled back to the Sandbox (ENDED_ON set) before any live bet, so its rows read as plain paper controls again.
+PROD_CONTROL = {("2H", "over", "v1"): _NQP.NAME, **({} if _N1H.ENDED_ON else {("1H", "under", "v1"): _N1H.NAME})}      # one name (2026-12-03): the line number and the date are in the row's details
 
 
 def prod_pair(sec, d, kind, now=None, listing=None):

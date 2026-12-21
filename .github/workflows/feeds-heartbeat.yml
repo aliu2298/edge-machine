@@ -60,6 +60,16 @@ jobs:
         run: python3 nba_qlines_1h_production.py --heartbeat
       - name: NBA 2H under filtered feed (empty until it is listed in Production)
         run: python3 nba_qlines_2h_under_production.py --heartbeat
+      - name: NBA 2H under filtered cushion feed
+        run: python3 nba_qlines_2h_under_cushion_production.py --heartbeat
+      - name: NBA 2H under filtered value feed
+        run: python3 nba_qlines_2h_under_value_production.py --heartbeat
+      - name: NBA 2H over filtered value feed
+        run: python3 nba_qlines_2h_over_value_production.py --heartbeat
+      - name: NBA Fade 4Q over filtered feed
+        run: python3 nba_qlines_fade_4q_production.py --heartbeat
+      - name: NBA Fade 1Q over filtered value feed
+        run: python3 nba_qlines_fade_1q_value_production.py --heartbeat
       - name: NBA Spotter rebound fade feed (empty until it is listed in Production)
         run: python3 nba_spotter_reb_production.py --heartbeat
       - name: Club 82 Team 2+ v2 value feed (follower switch off until the owner turns it on)
@@ -97,6 +107,11 @@ jobs:
             --derived data/nba_qlines_production_leads.json "python3 nba_qlines_production.py --heartbeat" \
             --derived data/nba_qlines_1h_production_leads.json "python3 nba_qlines_1h_production.py --heartbeat" \
             --derived data/nba_qlines_2h_under_production_leads.json "python3 nba_qlines_2h_under_production.py --heartbeat" \
+            --derived data/nba_qlines_2h_under_cushion_production_leads.json "python3 nba_qlines_2h_under_cushion_production.py --heartbeat" \
+            --derived data/nba_qlines_2h_under_value_production_leads.json "python3 nba_qlines_2h_under_value_production.py --heartbeat" \
+            --derived data/nba_qlines_2h_over_value_production_leads.json "python3 nba_qlines_2h_over_value_production.py --heartbeat" \
+            --derived data/nba_qlines_fade_4q_production_leads.json "python3 nba_qlines_fade_4q_production.py --heartbeat" \
+            --derived data/nba_qlines_fade_1q_value_production_leads.json "python3 nba_qlines_fade_1q_value_production.py --heartbeat" \
             --derived data/nba_spotter_reb_production_leads.json "python3 nba_spotter_reb_production.py --heartbeat" \
             --derived data/club82_production_leads.json "python3 club82_production.py --heartbeat" \
             --derived data/econ_production_leads.json "python3 daily_production.py --heartbeat" \

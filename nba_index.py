@@ -96,6 +96,13 @@ def detail(state, sec, d, kind, pr, games=None):
         if _N2U.pairs():
             ctl += (f" This rule is in Production at a small trial stake, as {_N2U.NAME}, waiting for its first live bet; the live record starts fresh "
                     f"and this row stays its paper record. {_N2U.DISCLOSURE}")
+    _moved = {("2H", "under", "cushion"): "nba_qlines_2h_under_cushion_production", ("2H", "under", "value"): "nba_qlines_2h_under_value_production",
+              ("2H", "over", "value"): "nba_qlines_2h_over_value_production"}.get((sec, d, kind))          # 2026-12-21 (Olu, NBA review)
+    if _moved:
+        _m = __import__(_moved)
+        if _m.pairs():
+            ctl += (f" This rule is in Production at a small trial stake, as {_m.NAME}; the live record starts fresh "
+                    f"and this row stays its paper record. {_m.DISCLOSURE}")
     picks = B._picks(state, B.rule_id(sec, d, kind))
     rows_ = [dict(p, line=p.get("line", line)) for p in picks]
     bets = P.bets_block(rows_, lambda p: B.game_name(p["game"]), lambda p: f"{B.version_of(p)} · {p['section']} {p['direction']} {p['rung']:g}",

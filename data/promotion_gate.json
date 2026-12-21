@@ -677,6 +677,123 @@
    "rules": "honest-v1",
    "waiver": null
   },
+  "nba_qlines_v2_2H_over_value|nba_2h": {
+   "checked_at": "2026-12-21T00:53:14+00:00",
+   "checks": {
+    "10+ outcomes": true,
+    "30+ bets": false,
+    "both halves up": true,
+    "t of 2+": false,
+    "up without its best outcome": true
+   },
+   "evidence": false,
+   "exit": "hold",
+   "honest": {
+    "confirmed": 3,
+    "halves": [
+     0.0836,
+     0.1244
+    ],
+    "n": 28,
+    "outcomes": 14,
+    "roi": 0.1055,
+    "t": 0.95,
+    "without_best": 0.0791
+   },
+   "honest_positive": true,
+   "label": "2H over \u00b7 filtered \u00b7 value \u00b7 from Dec 21",
+   "note_touch": {
+    "n": 28,
+    "roi": 0.1055
+   },
+   "page": {
+    "n": 28,
+    "roi": 0.1055
+   },
+   "rules": "honest-v1",
+   "waiver": {
+    "by": "Olu",
+    "on": "2026-12-21",
+    "waives": "evidence test (30+ bets, 10+ outcomes, both halves up, score of 2 or better). Honest return is positive: +10.5% on 28 (3 confirmed by prints, 14 outcomes, t 0.95). Buy-and-hold at the ask, so the honest figure is the page figure.",
+    "why": "small trial in Production at the default small stake on a fresh live record (Olu, NBA review of 2026-12-21: move to production; told the samples are tiny, answered that he is aware). The paper record counts toward nothing and the live record starts at the first live bet"
+   }
+  },
+  "nba_qlines_v2_2H_under_cushion|nba_2hu": {
+   "checked_at": "2026-12-21T00:52:56+00:00",
+   "checks": {
+    "10+ outcomes": false,
+    "30+ bets": false,
+    "both halves up": false,
+    "t of 2+": false,
+    "up without its best outcome": false
+   },
+   "evidence": false,
+   "exit": "hold",
+   "honest": {
+    "confirmed": 0,
+    "halves": null,
+    "n": 6,
+    "outcomes": 6,
+    "roi": 0.2193,
+    "t": 1.15,
+    "without_best": null
+   },
+   "honest_positive": true,
+   "label": "2H under \u00b7 filtered \u00b7 cushion \u00b7 from Dec 21",
+   "note_touch": {
+    "n": 6,
+    "roi": 0.2193
+   },
+   "page": {
+    "n": 6,
+    "roi": 0.2193
+   },
+   "rules": "honest-v1",
+   "waiver": {
+    "by": "Olu",
+    "on": "2026-12-21",
+    "waives": "evidence test (30+ bets, 10+ outcomes, both halves up, score of 2 or better). Honest return is positive: +21.9% on 6 (0 confirmed by prints, 6 outcomes, t 1.15). Buy-and-hold at the ask, so the honest figure is the page figure.",
+    "why": "small trial in Production at the default small stake on a fresh live record (Olu, NBA review of 2026-12-21: move to production; told the samples are tiny, answered that he is aware). The paper record counts toward nothing and the live record starts at the first live bet"
+   }
+  },
+  "nba_qlines_v2_2H_under_value|nba_2hu": {
+   "checked_at": "2026-12-21T00:52:57+00:00",
+   "checks": {
+    "10+ outcomes": false,
+    "30+ bets": false,
+    "both halves up": false,
+    "t of 2+": false,
+    "up without its best outcome": false
+   },
+   "evidence": false,
+   "exit": "hold",
+   "honest": {
+    "confirmed": 0,
+    "halves": null,
+    "n": 7,
+    "outcomes": 7,
+    "roi": 0.2218,
+    "t": 1.25,
+    "without_best": null
+   },
+   "honest_positive": true,
+   "label": "2H under \u00b7 filtered \u00b7 value \u00b7 from Dec 21",
+   "note_touch": {
+    "n": 7,
+    "roi": 0.2218
+   },
+   "page": {
+    "n": 7,
+    "roi": 0.2218
+   },
+   "rules": "honest-v1",
+   "waiver": {
+    "by": "Olu",
+    "on": "2026-12-21",
+    "waives": "evidence test (30+ bets, 10+ outcomes, both halves up, score of 2 or better). Honest return is positive: +22.2% on 7 (0 confirmed by prints, 7 outcomes, t 1.25). Buy-and-hold at the ask, so the honest figure is the page figure.",
+    "why": "small trial in Production at the default small stake on a fresh live record (Olu, NBA review of 2026-12-21: move to production; told the samples are tiny, answered that he is aware). The paper record counts toward nothing and the live record starts at the first live bet"
+   }
+  },
   "nba_winmargin_live": {
    "checked_at": "2026-11-12T06:43:19+00:00",
    "checks": {
@@ -939,6 +1056,82 @@
     "on": "2026-12-12",
     "waives": "evidence test (30+ bets, 10+ outcomes, both halves up, score of 2 or better). Honest return is positive: +15.2% on 5 (0 confirmed by prints, 5 outcomes, t 0.87). Buy-and-hold at the ask, so the honest figure is the page figure.",
     "why": "small trial in Production at the default small stake, under the 10-settled floor, on a fresh live record (Olu, 2026-12-12: move to production, keep 2H under filtered; confirmed by Olu in the Production Moves session). Thin evidence: 5 bets, all Charlotte games; the paper record counts toward nothing and the live record starts at the first live bet"
+   }
+  },
+  "qlines_fade_nba_qlines_v2_1Q_over_value|nba_1qu": {
+   "checked_at": "2026-12-21T00:53:52+00:00",
+   "checks": {
+    "10+ outcomes": false,
+    "30+ bets": false,
+    "both halves up": false,
+    "t of 2+": false,
+    "up without its best outcome": false
+   },
+   "evidence": false,
+   "exit": "hold",
+   "honest": {
+    "confirmed": 5,
+    "halves": null,
+    "n": 7,
+    "outcomes": 6,
+    "roi": 0.1987,
+    "t": 0.25,
+    "without_best": null
+   },
+   "honest_positive": true,
+   "label": "Fade \u00b7 1Q over \u00b7 filtered \u00b7 value \u00b7 from Dec 21",
+   "note_touch": {
+    "n": 7,
+    "roi": 0.1987
+   },
+   "page": {
+    "n": 7,
+    "roi": 0.1987
+   },
+   "rules": "honest-v1",
+   "waiver": {
+    "by": "Olu",
+    "on": "2026-12-21",
+    "waives": "evidence test (30+ bets, 10+ outcomes, both halves up, score of 2 or better). Honest return is positive: +19.9% on 7 (5 confirmed by prints, 6 outcomes, t 0.25). Buy-and-hold at the ask, so the honest figure is the page figure.",
+    "why": "small trial in Production at the default small stake on a fresh live record (Olu, NBA review of 2026-12-21: move to production; told the samples are tiny, answered that he is aware). The paper record counts toward nothing and the live record starts at the first live bet"
+   }
+  },
+  "qlines_fade_qlines_4Q_over|nba_4qu": {
+   "checked_at": "2026-12-21T00:53:48+00:00",
+   "checks": {
+    "10+ outcomes": false,
+    "30+ bets": false,
+    "both halves up": false,
+    "t of 2+": false,
+    "up without its best outcome": false
+   },
+   "evidence": false,
+   "exit": "hold",
+   "honest": {
+    "confirmed": 1,
+    "halves": null,
+    "n": 8,
+    "outcomes": 7,
+    "roi": 0.487,
+    "t": 0.66,
+    "without_best": null
+   },
+   "honest_positive": true,
+   "label": "Fade \u00b7 4Q over \u00b7 filtered \u00b7 from Dec 21",
+   "note_touch": {
+    "n": 8,
+    "roi": 0.487
+   },
+   "page": {
+    "n": 8,
+    "roi": 0.487
+   },
+   "rules": "honest-v1",
+   "waiver": {
+    "by": "Olu",
+    "on": "2026-12-21",
+    "waives": "evidence test (30+ bets, 10+ outcomes, both halves up, score of 2 or better). Honest return is positive: +48.7% on 8 (1 confirmed by prints, 7 outcomes, t 0.66). Buy-and-hold at the ask, so the honest figure is the page figure.",
+    "why": "small trial in Production at the default small stake on a fresh live record (Olu, NBA review of 2026-12-21: move to production; told the samples are tiny, answered that he is aware). The paper record counts toward nothing and the live record starts at the first live bet"
    }
   },
   "spotter_fade_reb|nba_reb": {

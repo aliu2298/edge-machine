@@ -42,7 +42,7 @@ print("\nEcon Daily: one basis for the Production lane")
 state = D.load()
 html = daily_build.build("econ_daily", state, dt.datetime.now(dt.timezone.utc))
 row = re.search(r'data-source="econ_nc_yes".*?<span class="sp-cell num" data-l="Record">(.*?)</span>', html, re.S)
-tile = re.search(r"<b>(\d+–\d+)</b><span>since Production", html)
+tile = re.search(r"<b>(\d+–\d+|—)</b><span>since Production", html)          # 2026-12-21: "—" on both right after a stake raise restarts the record
 check("the row's record and the header tile's are the same W–L", (row is not None and re.sub(r"<[^>]+>", "", row.group(1)).strip()) == (tile.group(1) if tile else None), True)
 check("the row says what frozen means and what the record counts", ("the rule itself was frozen the day it was registered" in html, "Counted since Production" in html), (True, True))
 

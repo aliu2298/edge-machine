@@ -255,6 +255,10 @@ def build(live_blob, pairs, now=None):
         if key == "qlines_2H_under|nba_2hu":
             import nba_qlines_2h_under_production as _N2U
             notes.append(_N2U.DISCLOSURE)
+        for _mod in ("nba_qlines_2h_under_cushion_production", "nba_qlines_2h_under_value_production", "nba_qlines_2h_over_value_production", "nba_qlines_fade_4q_production", "nba_qlines_fade_1q_value_production"):          # 2026-12-21: the three 2H lanes moved in the NBA review
+            _m = __import__(_mod)
+            if key == _m.PAIR:
+                notes.append(_m.DISCLOSURE)
         if key == "qlines_1H_under_blind|nba_1h":
             import nba_qlines_1h_production as _N1H
             notes.append(_N1H.DISCLOSURE)          # 2026-12-12: the plain disclosure sits on the lane until it has a live record
