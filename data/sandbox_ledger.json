@@ -8,13 +8,13 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 295,
-    "picked": 295
+    "offered": 230,
+    "picked": 230
    },
-   "kalshi_venue": 295
+   "kalshi_venue": 230
   },
   "commodities_fav": {
-   "kalshi_venue": 290
+   "kalshi_venue": 180
   },
   "cricket": {
    "kalshi_venue": 15,
@@ -27,13 +27,13 @@
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 200,
+    "offered": 100,
     "picked": 0
    },
-   "kalshi_venue": 200
+   "kalshi_venue": 100
   },
   "economics": {
-   "kalshi_venue": 38
+   "kalshi_venue": 36
   },
   "finance": {
    "kalshi_venue": 15
@@ -57,7 +57,7 @@
    "kalshi_venue": 11
   },
   "soccer": {
-   "kalshi_venue": 47,
+   "kalshi_venue": 28,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -295,7 +295,7 @@
    "kalshi_venue": 0,
    "polymarket_us": 40,
    "polymarket_us_listed": 120,
-   "polymarket_us_priced": 46
+   "polymarket_us_priced": 50
   },
   "tennis_combo": {
    "combo": 0,
@@ -310,31 +310,31 @@
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-22T20:06:13+00:00",
-   "commodities": "2026-12-22T20:06:13+00:00",
-   "commodities_fav": "2026-12-22T20:06:13+00:00",
-   "cricket": "2026-12-22T20:06:13+00:00",
-   "crypto": "2026-12-22T20:06:13+00:00",
-   "crypto_fav": "2026-12-22T20:06:13+00:00",
-   "economics": "2026-12-22T20:06:13+00:00",
-   "finance": "2026-12-22T20:06:13+00:00",
+   "boxing": "2026-12-22T20:14:37+00:00",
+   "commodities": "2026-12-22T20:14:37+00:00",
+   "commodities_fav": "2026-12-22T20:14:37+00:00",
+   "cricket": "2026-12-22T20:14:37+00:00",
+   "crypto": "2026-12-22T20:14:37+00:00",
+   "crypto_fav": "2026-12-22T20:14:37+00:00",
+   "economics": "2026-12-22T20:14:37+00:00",
+   "finance": "2026-12-22T20:14:37+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-22T20:06:13+00:00",
-   "nhl_pl": "2026-12-22T20:06:13+00:00",
-   "nhl_rest": "2026-12-22T20:06:13+00:00",
-   "soccer": "2026-12-22T20:06:13+00:00",
-   "soccer_btts": "2026-12-22T20:06:13+00:00",
+   "nfl": "2026-12-22T20:14:37+00:00",
+   "nhl_pl": "2026-12-22T20:14:37+00:00",
+   "nhl_rest": "2026-12-22T20:14:37+00:00",
+   "soccer": "2026-12-22T20:14:37+00:00",
+   "soccer_btts": "2026-12-22T20:14:37+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-22T20:06:13+00:00",
+   "soccer_corners": "2026-12-22T20:14:37+00:00",
    "soccer_ftts": "2026-12-21T20:02:44+00:00",
-   "soccer_o15": "2026-12-22T20:06:13+00:00",
+   "soccer_o15": "2026-12-22T20:14:37+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-22T20:06:13+00:00",
+   "soccer_o25": "2026-12-22T20:14:37+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-22T20:06:13+00:00",
+   "soccer_p05": "2026-12-22T20:14:37+00:00",
    "soccer_p05_cup": "2026-12-20T19:54:04+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
    "soccer_team1": "2026-12-21T19:43:41+00:00",
@@ -343,10 +343,10 @@
    "soccer_team2": "2026-12-21T19:43:41+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-22T20:06:13+00:00",
+   "soccer_u35": "2026-12-22T20:14:37+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-22T20:06:13+00:00",
+   "tennis": "2026-12-22T20:14:37+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1436,7 +1436,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-22T20:06:13+00:00",
+   "at": "2026-12-22T20:14:37+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1457,7 +1457,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5455,
+  "runs": 5456,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1469,7 +1469,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-22T20:06:16+00:00"
+  "updated": "2026-12-22T20:14:40+00:00"
  },
  "quotes": [
   {
@@ -216622,40 +216622,6 @@
    "bet": false,
    "date": "2026-12-15",
    "edge": -0.005,
-   "id": "polymarket_us:aec-wta-annfri-tamkor-2026-12-14",
-   "label": "Anna-Lena Friedsam vs Tamara Korpatsch",
-   "liquidity": null,
-   "logged": "2026-12-15T16:33:53+00:00",
-   "market_id": "aec-wta-annfri-tamkor-2026-12-14",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.48,
-   "price_b": 0.53,
-   "price_draw": null,
-   "prob_a": 0.475,
-   "result": "a",
-   "settled": "2026-12-15T20:14:23+00:00",
-   "side_a": "Anna-Lena Friedsam",
-   "side_b": "Tamara Korpatsch",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-15T17:55:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "wta",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/wta-annfri-tamkor-2026-12-14",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-15",
-   "edge": -0.005,
    "id": "polymarket_us:aec-itfme-valgar-thopic-2026-12-15",
    "label": "Valentin Garay vs Thomas Enrique Menzel Piccioli",
    "liquidity": null,
@@ -216951,72 +216917,6 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/utr-hanbra-stadan-2026-12-15",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-15",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-atp-radtur-alamag-2026-12-14",
-   "label": "Radu David Turcanu vs Alan Magadan",
-   "liquidity": null,
-   "logged": "2026-12-15T16:56:17+00:00",
-   "market_id": "aec-atp-radtur-alamag-2026-12-14",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.51,
-   "price_b": 0.5,
-   "price_draw": null,
-   "prob_a": 0.505,
-   "result": "b",
-   "settled": "2026-12-15T20:14:30+00:00",
-   "side_a": "Radu David Turcanu",
-   "side_b": "Alan Magadan",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-15T18:10:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/atp-radtur-alamag-2026-12-14",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-15",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-atp-valabo-ryadic-2026-12-14",
-   "label": "Valerio Aboian vs Ryan Dickerson",
-   "liquidity": null,
-   "logged": "2026-12-15T16:56:17+00:00",
-   "market_id": "aec-atp-valabo-ryadic-2026-12-14",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.88,
-   "price_b": 0.13,
-   "price_draw": null,
-   "prob_a": 0.875,
-   "result": "a",
-   "settled": "2026-12-15T20:14:30+00:00",
-   "side_a": "Valerio Aboian",
-   "side_b": "Ryan Dickerson",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-15T18:10:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/atp-valabo-ryadic-2026-12-14",
    "venue": "polymarket_us",
    "venue_start": null
   },
@@ -381463,6 +381363,73 @@
    "url": "https://polymarket.us/event/itfme-aripal-remdug-2026-12-23",
    "venue": "polymarket_us",
    "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-23",
+   "edge": -0.025,
+   "id": "polymarket_us:aec-itfwo-amaban-mincho-2026-12-23",
+   "label": "Amarni Banks vs Min Young Choi",
+   "liquidity": null,
+   "logged": "2026-12-22T20:14:37+00:00",
+   "market_id": "aec-itfwo-amaban-mincho-2026-12-23",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.95,
+   "price_b": 0.1,
+   "price_draw": null,
+   "prob_a": 0.925,
+   "result": null,
+   "settled": null,
+   "side_a": "Amarni Banks",
+   "side_b": "Min Young Choi",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.05,
+   "stake": 0.0,
+   "start": "2026-12-23T08:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "itfwo",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/itfwo-amaban-mincho-2026-12-23",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-23",
+   "edge": 0.0,
+   "id": "cmd_market:KXAAAGASCDMS-26DEC23-SI",
+   "label": "Will gas prices show a small increase?",
+   "liquidity": null,
+   "logged": "2026-12-22T20:14:37+00:00",
+   "market_id": "KXAAAGASCDMS-26DEC23-SI",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.41,
+   "price_b": 0.69,
+   "price_draw": null,
+   "prob_a": 0.41,
+   "result": null,
+   "settled": null,
+   "side_a": "Small increase",
+   "side_b": "No",
+   "source": "cmd_market",
+   "sport": "commodities",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2026-12-23T15:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxaaagascdms",
+   "venue": "kalshi_binary",
+   "venue_start": null
   }
  ],
  "retired": {
@@ -381978,10 +381945,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 28297,
-   "brier_sum": 5139.5064868297695,
+   "brier_n": 28300,
+   "brier_sum": 5140.05276182977,
    "pnl": 0.0,
-   "quotes": 29009,
+   "quotes": 29012,
    "settled": 0,
    "staked": 0.0,
    "won": 0
