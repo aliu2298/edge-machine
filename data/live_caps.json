@@ -59,18 +59,18 @@
   },
   "nba_qlines_v2_2H_over_value|nba_2h": {
    "band": null,
-   "cap": 0.85,
-   "max_ask": 0.84
+   "cap": 0.95,
+   "max_ask": 0.94
   },
   "nba_qlines_v2_2H_under_cushion|nba_2hu": {
    "band": null,
-   "cap": 0.85,
-   "max_ask": 0.84
+   "cap": 0.97,
+   "max_ask": 0.96
   },
   "nba_qlines_v2_2H_under_value|nba_2hu": {
    "band": null,
-   "cap": 0.85,
-   "max_ask": 0.84
+   "cap": 0.97,
+   "max_ask": 0.96
   },
   "o15_ranked|soccer_o15_intl": {
    "band": null,
@@ -151,5 +151,5 @@
    "raised_at": "2026-11-08T08:07:13+00:00"
   }
  },
- "generated": "2026-12-22T22:07Z"
+ "generated": "2026-12-22T23:07Z"
 }
