@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-21",
  "error": null,
- "last_run": "2026-12-22T01:45:38.734881+00:00",
+ "last_run": "2026-12-22T02:00:47.201722+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -22838,6 +22838,7 @@
      "bid": 0.51,
      "edge": 0.0624,
      "entered": "2026-12-21T22:45:40.933274+00:00",
+     "fee_in": 0.0175,
      "game": "SAC @ ORL",
      "game_id": "401910161",
      "id": "spotter_hold:KXNBA3PT-26DEC21SACORL-ORLDBANE3-4",
@@ -22847,14 +22848,19 @@
       "Franz Wagner"
      ],
      "p": 0.5824,
+     "payout": 1.0,
      "pid": "4066320",
      "player": "Desmond Bane",
      "price": 0.52,
+     "profit": 0.4625,
+     "ret": 0.8605,
      "rule": "spotter_hold",
      "rung": 4,
+     "settled": "2026-12-22T02:00:47.201722+00:00",
+     "sold": false,
      "start": "2026-12-22T00:00:00+00:00",
      "stat": "m3",
-     "status": "open",
+     "status": "won",
      "team": "ORL",
      "ticker": "KXNBA3PT-26DEC21SACORL-ORLDBANE3-4",
      "unit": "threes",
@@ -28837,6 +28843,7 @@
     {
      "bid": 0.42,
      "entered": "2026-12-21T22:45:40.933274+00:00",
+     "fee_in": 0.0172,
      "game": "NY @ CLE",
      "game_id": "401910160",
      "id": "spotter_hold_blind:KXNBAAST-26DEC21NYKCLE-CLEJALLEN31-2",
@@ -28844,14 +28851,19 @@
      "matches": "spotter_hold:KXNBAREB-26DEC21NYKCLE-NYKOANUNOBY8-6",
      "night": "2026-12-21",
      "p": null,
+     "payout": 1.0,
      "pid": "4066328",
      "player": "Jarrett Allen",
      "price": 0.43,
+     "profit": 0.5528,
+     "ret": 1.2361,
      "rule": "spotter_hold_blind",
      "rung": 2,
+     "settled": "2026-12-22T02:00:47.201722+00:00",
+     "sold": false,
      "start": "2026-12-22T00:00:00+00:00",
      "stat": "ast",
-     "status": "open",
+     "status": "won",
      "team": "CLE",
      "ticker": "KXNBAAST-26DEC21NYKCLE-CLEJALLEN31-2",
      "unit": "assists",
@@ -28958,6 +28970,7 @@
     {
      "bid": 0.57,
      "entered": "2026-12-21T22:45:40.933274+00:00",
+     "fee_in": 0.0171,
      "game": "SAC @ ORL",
      "game_id": "401910161",
      "id": "spotter_hold_blind:KXNBAPTS-26DEC21SACORL-ORLNVUCEVIC9-10",
@@ -28968,14 +28981,19 @@
       "Franz Wagner"
      ],
      "p": null,
+     "payout": 1.0,
      "pid": "6478",
      "player": "Nikola Vu\u010devi\u0107",
      "price": 0.58,
+     "profit": 0.4029,
+     "ret": 0.6748,
      "rule": "spotter_hold_blind",
      "rung": 10,
+     "settled": "2026-12-22T02:00:47.201722+00:00",
+     "sold": false,
      "start": "2026-12-22T00:00:00+00:00",
      "stat": "pts",
-     "status": "open",
+     "status": "won",
      "team": "ORL",
      "ticker": "KXNBAPTS-26DEC21SACORL-ORLNVUCEVIC9-10",
      "unit": "points",
@@ -40668,12 +40686,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-18T22:25:17.748383+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-18T22:30:41.112389+00:00",
    "box": 0,
    "due": 0,
@@ -40971,6 +40983,12 @@
    "at": "2026-12-22T01:45:38.734881+00:00",
    "box": 0,
    "due": 1,
+   "new": 0
+  },
+  {
+   "at": "2026-12-22T02:00:47.201722+00:00",
+   "box": 0,
+   "due": 0,
    "new": 0
   }
  ],
