@@ -1,5 +1,5 @@
 {
- "board_built_at": "2026-12-22T23:11:35+00:00",
+ "board_built_at": "2026-12-22T23:35:15+00:00",
  "corners_selections": {
   "kalshi:26NOV24RMAPSV": "2026-11-24|Real Madrid|PSV Eindhoven|10+ corners \u00b7 Corners total fade, Champions League",
   "kalshi:26NOV25SPOMUN": "2026-11-25|Sporting CP|Manchester United|7+ corners \u00b7 Corners total fade, Champions League",
@@ -44,6 +44,31 @@
  "late_publication_skipped": 0,
  "leads": {},
  "pairs": {
+  "corners_fav_fade|soccer_corners": {
+   "by_hand": "2026-12-22",
+   "entered_at": "2026-12-22T23:35:15+00:00",
+   "promoted_at": "2026-12-22T23:35:15+00:00",
+   "ready_at": "2026-12-22T23:35:15+00:00",
+   "route": "moved by hand on 2026-12-22",
+   "routing": {
+    "leads": 0,
+    "problem": null,
+    "routed": 0,
+    "unlisted": 0,
+    "unrouted": 0,
+    "unverified": 0,
+    "why": []
+   },
+   "sandbox_clv": null,
+   "sandbox_n": 0,
+   "sandbox_roi": null,
+   "sandbox_roi_fee": null,
+   "timing": {
+    "late": [],
+    "timed": 0,
+    "under_target": 0
+   }
+  },
   "ere_o15|soccer_o15": {
    "by_hand": "2026-11-22",
    "entered_at": "2026-11-22T19:19:22+00:00",
@@ -174,5 +199,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-22T23:11:35+00:00"
+ "updated_at": "2026-12-22T23:35:15+00:00"
 }

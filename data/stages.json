@@ -2160,6 +2160,42 @@
    "pair": "crypto_fav_band_below|crypto_fav",
    "reason": "taken off the Production list by hand, record kept",
    "to": "sandbox"
+  },
+  {
+   "at": "2026-12-22T23:35:15+00:00",
+   "evidence": {
+    "base_roi": -0.0682,
+    "clv": 0.011,
+    "clv_n": 20,
+    "n": 20,
+    "own_roi": 0.478,
+    "roi": 0.478,
+    "roi_fee": 0.4158,
+    "span_days": 15.2083,
+    "weeks": 2,
+    "z": 1.531
+   },
+   "pair": "corners_fav_fade|soccer_corners",
+   "reason": "moved to Production by hand on 2026-12-22",
+   "to": "production"
+  },
+  {
+   "at": "2026-12-22T23:35:15+00:00",
+   "evidence": {
+    "base_roi": -0.0682,
+    "clv": 0.011,
+    "clv_n": 20,
+    "n": 20,
+    "own_roi": 0.478,
+    "roi": 0.478,
+    "roi_fee": 0.4158,
+    "span_days": 15.2083,
+    "weeks": 2,
+    "z": 1.531
+   },
+   "pair": "corners_fav_fade|soccer_corners",
+   "reason": "moved by hand \u2014 ready from this run",
+   "to": "ready"
   }
  ],
  "pairs": {
@@ -2177,6 +2213,26 @@
    "demoted_at": "2026-11-21T04:04:42+00:00",
    "since": "2026-11-21T04:04:42+00:00",
    "stage": "sandbox"
+  },
+  "corners_fav_fade|soccer_corners": {
+   "by_hand": "2026-12-22",
+   "entry": {
+    "base_roi": -0.0682,
+    "clv": 0.011,
+    "clv_n": 20,
+    "n": 20,
+    "own_roi": 0.478,
+    "roi": 0.478,
+    "roi_fee": 0.4158,
+    "span_days": 15.2083,
+    "weeks": 2,
+    "z": 1.531
+   },
+   "entry_since": null,
+   "promoted_at": "2026-12-22T23:35:15+00:00",
+   "ready_at": "2026-12-22T23:35:15+00:00",
+   "ready_since": "2026-12-22T23:35:15+00:00",
+   "stage": "production"
   },
   "corners_team_fade|soccer_corners": {
    "demoted_at": "2026-10-20T16:42:42+00:00",
@@ -2488,5 +2544,5 @@
    "stage": "production"
   }
  },
- "updated": "2026-12-22T23:11:35+00:00"
+ "updated": "2026-12-22T23:35:15+00:00"
 }
