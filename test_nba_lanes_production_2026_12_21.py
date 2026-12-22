@@ -21,7 +21,7 @@ import sandbox_sources as S
 import sandbox_track as T
 
 FAILS = []
-NOW = dt.datetime(2026, 12, 21, 23, 45, tzinfo=dt.timezone.utc)
+NOW = dt.datetime(2026, 12, 22, 23, 45, tzinfo=dt.timezone.utc)
 ROOT = os.path.dirname(os.path.abspath(__file__))
 GATE = json.load(open(os.path.join(ROOT, "data", "promotion_gate.json")))
 
@@ -33,13 +33,13 @@ def check(label, got, want):
         FAILS.append(label)
 
 
-def row(m, prefix, side, rung, price, tip="2026-12-22T00:15:00+00:00", entered="2026-12-21T23:30:00+00:00", status="open", **kw):
+def row(m, prefix, side, rung, price, tip="2026-12-23T00:15:00+00:00", entered="2026-12-22T23:30:00+00:00", status="open", **kw):
     t = f"{prefix}26DEC21CHANYK-{int(rung + 0.5)}"
     return dict(id=f"{m.LANE}:{t}", rule=m.LANE, game="NY @ CHA", game_id="401909999", side=side, rung=rung, line=rung, price=price,
                 start=tip, entered=entered, status=status, ticker=t, **kw)
 
 
-def state(m, picks, last="2026-12-21T23:40:00+00:00"):
+def state(m, picks, last="2026-12-22T23:40:00+00:00"):
     return {"rules": {m.LANE: {"picks": list(picks)}}, "last_run": last, "last_live_read": last, "error": None}
 
 
@@ -55,7 +55,11 @@ for m, prefix, side, kind, headline, pair in CASES:
     print(m.NAME)
     new = row(m, prefix, side, 100.5, 0.6)
     old = row(m, prefix, side, 100.5, 0.6, tip="2026-12-20T00:00:00+00:00", entered="2026-12-19T23:30:00+00:00", status="won", ret=0.6, payout=1.0)
-    st = state(m, [old, new])
+    # 2026-12-22: the switch went on at 22:51:40Z; a Dec 21 slate row, logged before anything could bet, is history too
+    dec21 = row(m, prefix, side, 100.5, 0.6, tip="2026-12-22T00:15:00+00:00", entered="2026-12-21T23:30:00+00:00", status="won", ret=0.6, payout=1.0)
+    check("name and record start: from Dec 22, the switch-on time; the id label stays Dec 21 rules",
+          (m.NAME.endswith(" · from Dec 22"), m.GO_LIVE, m.ID_LABEL.endswith(" · Dec 21 rules")), (True, "2026-12-22T22:51:40+00:00", True))
+    st = state(m, [old, dec21, new])
     check("pair, listed, tile name, one label", (m.PAIR, list(m.pairs()), m.names(NOW), S.OWN_LEDGER_LABELS[m.LANE]), (pair, [pair], [m.NAME], m.NAME))
     qs = m.quotes(st)
     check("fresh record: the row before GO_LIVE is history", len(qs), 1)
@@ -68,7 +72,7 @@ for m, prefix, side, kind, headline, pair in CASES:
     check("id carries the frozen label", lead["id"].endswith(headline + " · " + m.ID_LABEL), True)
     check("timing 8 and 12", (PR.late_min(m.PAIR), PR.first_publish_min(m.PAIR)), (8, 12))
     check("the other side is not a quote", m.quotes(state(m, [dict(new, side="yes" if side == "no" else "no")])), [])
-    check("a stale read publishes no open lead", [l for l in m.feed(state(m, [new], last="2026-12-21T12:00:00+00:00"), now=NOW)["leads"].values() if l["status"] == "pending"], [])
+    check("a stale read publishes no open lead", [l for l in m.feed(state(m, [new], last="2026-12-22T12:00:00+00:00"), now=NOW)["leads"].values() if l["status"] == "pending"], [])
     rec = GATE["lanes"][m.PAIR]
     check("gate: positive, evidence test waived by Olu", (rec["honest_positive"], rec["waiver"]["by"], rec["waiver"]["on"]), (True, "Olu", "2026-12-21"))
     text = m.NAME + " " + m.NOTE + " " + m.DISCLOSURE

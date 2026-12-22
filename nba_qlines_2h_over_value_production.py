@@ -21,10 +21,11 @@ SPORT = "nba_2h"
 PAIR = f"{LANE}|{SPORT}"
 # Olu, 2026-12-21 (NBA review): "move to production". The lead id is date|market|headline · label and the follower keys orders on it, so ID_LABEL is
 # FROZEN at the name the lane goes live under: renaming NAME must never change an id, or an order already placed would be issued again.
-NAME = "2H over · filtered · value · from Dec 21"
+NAME = "2H over · filtered · value · from Dec 22"
 ID_LABEL = "2H over · filtered · value · Dec 21 rules"
 REGISTERED = "2026-12-21"
-GO_LIVE = "2026-12-21T12:00:00+00:00"        # before the Dec 21 slate; rows entered before it are history, not Production record
+GO_LIVE = "2026-12-22T22:51:40+00:00"        # 2026-12-22: the switch went on (follower #147 deployed 22:51:07Z); rows entered before it are history,
+#                                              not Production record. Was 2026-12-21T12:00Z, before anything could bet. ID_LABEL keeps "Dec 21 rules".
 ENDED_ON = ""                                # set when the lane is pulled back to the Sandbox; empty = listed
 HEALTHY_HOURS = 3
 PAIRS = {LANE: NAME}
