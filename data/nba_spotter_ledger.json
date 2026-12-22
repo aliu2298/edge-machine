@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-22",
  "error": null,
- "last_run": "2026-12-22T23:30:45.787749+00:00",
+ "last_run": "2026-12-22T23:45:39.058093+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -3830,6 +3830,26 @@
    "spread": -1.5,
    "usable": 154
   },
+  "401910170": {
+   "at": "2026-12-22T23:45:39.058093+00:00",
+   "batch": 1,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 4,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "DET @ OKC",
+   "night": "2026-12-22",
+   "out": 65,
+   "skipped": {
+    "no quote": 8,
+    "outside 5-60c": 102
+   },
+   "spread": -1.5,
+   "usable": 187
+  },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
    "batch": 2,
@@ -6612,7 +6632,7 @@
     "players": []
    },
    "spotter_hold": {
-    "n": 3,
+    "n": 7,
     "players": [
      [
       "5149115",
@@ -6625,6 +6645,22 @@
      [
       "4432241",
       "m3"
+     ],
+     [
+      "4278073",
+      "m3"
+     ],
+     [
+      "5241364",
+      "m3"
+     ],
+     [
+      "4278073",
+      "ast"
+     ],
+     [
+      "4278073",
+      "pts"
      ]
     ]
    },
@@ -23150,6 +23186,110 @@
      "ticker": "KXNBA3PT-26DEC22TORWAS-TORJSHEAD1-2",
      "unit": "threes",
      "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.54,
+     "edge": 0.121,
+     "entered": "2026-12-22T23:45:39.058093+00:00",
+     "game": "DET @ OKC",
+     "game_id": "401910170",
+     "id": "spotter_hold:KXNBA3PT-26DEC22DETOKC-OKCSGILGEOUSALEXANDER2-2",
+     "lead_min": 74.3,
+     "night": "2026-12-22",
+     "outs": [
+      "Ajay Mitchell"
+     ],
+     "p": 0.671,
+     "pid": "4278073",
+     "player": "Shai Gilgeous-Alexander",
+     "price": 0.55,
+     "rule": "spotter_hold",
+     "rung": 2,
+     "start": "2026-12-23T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "OKC",
+     "ticker": "KXNBA3PT-26DEC22DETOKC-OKCSGILGEOUSALEXANDER2-2",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.36,
+     "edge": 0.1004,
+     "entered": "2026-12-22T23:45:39.058093+00:00",
+     "game": "DET @ OKC",
+     "game_id": "401910170",
+     "id": "spotter_hold:KXNBA3PT-26DEC22DETOKC-OKCBSTIRTZ14-3",
+     "lead_min": 74.3,
+     "night": "2026-12-22",
+     "outs": [
+      "Ajay Mitchell"
+     ],
+     "p": 0.4704,
+     "pid": "5241364",
+     "player": "Bennett Stirtz",
+     "price": 0.37,
+     "rule": "spotter_hold",
+     "rung": 3,
+     "start": "2026-12-23T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "OKC",
+     "ticker": "KXNBA3PT-26DEC22DETOKC-OKCBSTIRTZ14-3",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.43,
+     "edge": 0.0982,
+     "entered": "2026-12-22T23:45:39.058093+00:00",
+     "game": "DET @ OKC",
+     "game_id": "401910170",
+     "id": "spotter_hold:KXNBAAST-26DEC22DETOKC-OKCSGILGEOUSALEXANDER2-6",
+     "lead_min": 74.3,
+     "night": "2026-12-22",
+     "outs": [
+      "Ajay Mitchell"
+     ],
+     "p": 0.5382,
+     "pid": "4278073",
+     "player": "Shai Gilgeous-Alexander",
+     "price": 0.44,
+     "rule": "spotter_hold",
+     "rung": 6,
+     "start": "2026-12-23T01:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "OKC",
+     "ticker": "KXNBAAST-26DEC22DETOKC-OKCSGILGEOUSALEXANDER2-6",
+     "unit": "assists",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.37,
+     "edge": 0.0927,
+     "entered": "2026-12-22T23:45:39.058093+00:00",
+     "game": "DET @ OKC",
+     "game_id": "401910170",
+     "id": "spotter_hold:KXNBAPTS-26DEC22DETOKC-OKCSGILGEOUSALEXANDER2-35",
+     "lead_min": 74.3,
+     "night": "2026-12-22",
+     "outs": [
+      "Ajay Mitchell"
+     ],
+     "p": 0.4727,
+     "pid": "4278073",
+     "player": "Shai Gilgeous-Alexander",
+     "price": 0.38,
+     "rule": "spotter_hold",
+     "rung": 35,
+     "start": "2026-12-23T01:00:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "OKC",
+     "ticker": "KXNBAPTS-26DEC22DETOKC-OKCSGILGEOUSALEXANDER2-35",
+     "unit": "points",
+     "why": "a top scorer on his team is out"
     }
    ]
   },
@@ -29338,6 +29478,110 @@
      "team": "TOR",
      "ticker": "KXNBAAST-26DEC22TORWAS-TORRBARRETT9-6",
      "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.56,
+     "entered": "2026-12-22T23:45:39.058093+00:00",
+     "game": "DET @ OKC",
+     "game_id": "401910170",
+     "id": "spotter_hold_blind:KXNBAAST-26DEC22DETOKC-OKCAMARA15-2",
+     "lead_min": 74.3,
+     "matches": "spotter_hold:KXNBA3PT-26DEC22DETOKC-OKCSGILGEOUSALEXANDER2-2",
+     "night": "2026-12-22",
+     "outs": [
+      "Ajay Mitchell"
+     ],
+     "p": null,
+     "pid": "5174983",
+     "player": "Aday Mara",
+     "price": 0.57,
+     "rule": "spotter_hold_blind",
+     "rung": 2,
+     "start": "2026-12-23T01:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "OKC",
+     "ticker": "KXNBAAST-26DEC22DETOKC-OKCAMARA15-2",
+     "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.34,
+     "entered": "2026-12-22T23:45:39.058093+00:00",
+     "game": "DET @ OKC",
+     "game_id": "401910170",
+     "id": "spotter_hold_blind:KXNBAAST-26DEC22DETOKC-OKCNCLIFFORD10-2",
+     "lead_min": 74.3,
+     "matches": "spotter_hold:KXNBA3PT-26DEC22DETOKC-OKCBSTIRTZ14-3",
+     "night": "2026-12-22",
+     "outs": [
+      "Ajay Mitchell"
+     ],
+     "p": null,
+     "pid": "4702384",
+     "player": "Nique Clifford",
+     "price": 0.37,
+     "rule": "spotter_hold_blind",
+     "rung": 2,
+     "start": "2026-12-23T01:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "OKC",
+     "ticker": "KXNBAAST-26DEC22DETOKC-OKCNCLIFFORD10-2",
+     "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.4,
+     "entered": "2026-12-22T23:45:39.058093+00:00",
+     "game": "DET @ OKC",
+     "game_id": "401910170",
+     "id": "spotter_hold_blind:KXNBAREB-26DEC22DETOKC-OKCKWILLIAMSSF-6",
+     "lead_min": 74.3,
+     "matches": "spotter_hold:KXNBAAST-26DEC22DETOKC-OKCSGILGEOUSALEXANDER2-6",
+     "night": "2026-12-22",
+     "outs": [
+      "Ajay Mitchell"
+     ],
+     "p": null,
+     "pid": "3133626",
+     "player": "Kenrich Williams",
+     "price": 0.41,
+     "rule": "spotter_hold_blind",
+     "rung": 6,
+     "start": "2026-12-23T01:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "OKC",
+     "ticker": "KXNBAREB-26DEC22DETOKC-OKCKWILLIAMSSF-6",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.39,
+     "entered": "2026-12-22T23:45:39.058093+00:00",
+     "game": "DET @ OKC",
+     "game_id": "401910170",
+     "id": "spotter_hold_blind:KXNBA3PT-26DEC22DETOKC-DETIJOESF-4",
+     "lead_min": 74.3,
+     "matches": "spotter_hold:KXNBAPTS-26DEC22DETOKC-OKCSGILGEOUSALEXANDER2-35",
+     "night": "2026-12-22",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": null,
+     "pid": "4395702",
+     "player": "Isaiah Joe",
+     "price": 0.41,
+     "rule": "spotter_hold_blind",
+     "rung": 4,
+     "start": "2026-12-23T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBA3PT-26DEC22DETOKC-DETIJOESF-4",
+     "unit": "threes",
      "why": "drawn at random from this game's rungs at about the pick's price"
     }
    ]
@@ -41027,12 +41271,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-19T06:58:05.031723+00:00",
-   "box": 12,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-19T13:33:50.018435+00:00",
    "box": 0,
    "due": 0,
@@ -41331,6 +41569,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-22T23:45:39.058093+00:00",
+   "box": 0,
+   "due": 1,
+   "new": 8
   }
  ],
  "schedule": [
