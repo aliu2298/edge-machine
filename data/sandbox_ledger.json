@@ -8,13 +8,13 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 239,
-    "picked": 239
+    "offered": 256,
+    "picked": 256
    },
-   "kalshi_venue": 239
+   "kalshi_venue": 256
   },
   "commodities_fav": {
-   "kalshi_venue": 120
+   "kalshi_venue": 190
   },
   "cricket": {
    "kalshi_venue": 10,
@@ -27,16 +27,16 @@
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 425,
+    "offered": 385,
     "picked": 0
    },
-   "kalshi_venue": 425
+   "kalshi_venue": 385
   },
   "economics": {
    "kalshi_venue": 30
   },
   "finance": {
-   "kalshi_venue": 44
+   "kalshi_venue": 30
   },
   "mma": {
    "kalshi_venue": 0,
@@ -57,7 +57,7 @@
    "kalshi_venue": 13
   },
   "soccer": {
-   "kalshi_venue": 30,
+   "kalshi_venue": 26,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -294,47 +294,47 @@
   "tennis": {
    "kalshi_venue": 0,
    "polymarket_us": 40,
-   "polymarket_us_listed": 129,
-   "polymarket_us_priced": 41
+   "polymarket_us_listed": 120,
+   "polymarket_us_priced": 39
   },
   "tennis_combo": {
    "combo": 0,
    "legs": 0
   },
   "tennis_pmcombo": {
-   "combo": 2,
-   "legs": 3
+   "combo": 1,
+   "legs": 2
   }
  },
  "feed_status": {},
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-22T01:05:01+00:00",
-   "commodities": "2026-12-22T01:05:01+00:00",
-   "commodities_fav": "2026-12-22T01:05:01+00:00",
-   "cricket": "2026-12-22T01:05:01+00:00",
-   "crypto": "2026-12-22T01:05:01+00:00",
-   "crypto_fav": "2026-12-22T01:05:01+00:00",
-   "economics": "2026-12-22T01:05:01+00:00",
-   "finance": "2026-12-22T01:05:01+00:00",
+   "boxing": "2026-12-22T01:13:14+00:00",
+   "commodities": "2026-12-22T01:13:14+00:00",
+   "commodities_fav": "2026-12-22T01:13:14+00:00",
+   "cricket": "2026-12-22T01:13:14+00:00",
+   "crypto": "2026-12-22T01:13:14+00:00",
+   "crypto_fav": "2026-12-22T01:13:14+00:00",
+   "economics": "2026-12-22T01:13:14+00:00",
+   "finance": "2026-12-22T01:13:14+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-22T01:05:01+00:00",
-   "nhl_pl": "2026-12-22T01:05:01+00:00",
-   "nhl_rest": "2026-12-22T01:05:01+00:00",
-   "soccer": "2026-12-22T01:05:01+00:00",
-   "soccer_btts": "2026-12-22T01:05:01+00:00",
+   "nfl": "2026-12-22T01:13:14+00:00",
+   "nhl_pl": "2026-12-22T01:13:14+00:00",
+   "nhl_rest": "2026-12-22T01:13:14+00:00",
+   "soccer": "2026-12-22T01:13:14+00:00",
+   "soccer_btts": "2026-12-22T01:13:14+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
    "soccer_corners": "2026-12-21T19:43:41+00:00",
    "soccer_ftts": "2026-12-21T20:02:44+00:00",
-   "soccer_o15": "2026-12-22T01:05:01+00:00",
+   "soccer_o15": "2026-12-22T01:13:14+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-22T01:05:01+00:00",
+   "soccer_o25": "2026-12-22T01:13:14+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-22T01:05:01+00:00",
+   "soccer_p05": "2026-12-22T01:13:14+00:00",
    "soccer_p05_cup": "2026-12-20T19:54:04+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
    "soccer_team1": "2026-12-21T19:43:41+00:00",
@@ -343,10 +343,10 @@
    "soccer_team2": "2026-12-21T19:43:41+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-22T01:05:01+00:00",
+   "soccer_u35": "2026-12-22T01:13:14+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-22T01:05:01+00:00",
+   "tennis": "2026-12-22T01:13:14+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1436,7 +1436,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-22T01:05:01+00:00",
+   "at": "2026-12-22T01:13:14+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1457,7 +1457,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5387,
+  "runs": 5388,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1469,7 +1469,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-22T01:05:02+00:00"
+  "updated": "2026-12-22T01:13:16+00:00"
  },
  "quotes": [
   {
@@ -201665,40 +201665,6 @@
    "bet": false,
    "date": "2026-12-14",
    "edge": -0.005,
-   "id": "polymarket_us:aec-itfwo-naoeto-torrus-2026-12-14",
-   "label": "Naoko Eto vs Tori Russell",
-   "liquidity": null,
-   "logged": "2026-12-14T19:12:29+00:00",
-   "market_id": "aec-itfwo-naoeto-torrus-2026-12-14",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.05,
-   "price_b": 0.96,
-   "price_draw": null,
-   "prob_a": 0.045,
-   "result": "b",
-   "settled": "2026-12-15T01:12:53+00:00",
-   "side_a": "Naoko Eto",
-   "side_b": "Tori Russell",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-14T22:00:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "itfwo",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/itfwo-naoeto-torrus-2026-12-14",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-14",
-   "edge": -0.005,
    "id": "polymarket_us:aec-itfwo-chimur-natara-2026-12-14",
    "label": "Chihiro Muramatsu vs Natsuho Arakawa",
    "liquidity": null,
@@ -373717,6 +373683,40 @@
    "url": "https://kalshi.com/markets/kxbrentd",
    "venue": "kalshi_binary",
    "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-22",
+   "edge": -0.015,
+   "id": "polymarket_us:aec-itfwo-matcar-saschi-2026-12-22",
+   "label": "Mathilde Ngijol Carre vs Sasha Natalie Chimedza",
+   "liquidity": null,
+   "logged": "2026-12-22T01:13:14+00:00",
+   "market_id": "aec-itfwo-matcar-saschi-2026-12-22",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.93,
+   "price_b": 0.1,
+   "price_draw": null,
+   "prob_a": 0.915,
+   "result": null,
+   "settled": null,
+   "side_a": "Mathilde Ngijol Carre",
+   "side_b": "Sasha Natalie Chimedza",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.03,
+   "stake": 0.0,
+   "start": "2026-12-22T11:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "itfwo",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/itfwo-matcar-saschi-2026-12-22",
+   "venue": "polymarket_us",
+   "venue_start": null
   }
  ],
  "retired": {
@@ -374232,10 +374232,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 28060,
-   "brier_sum": 5103.039012389779,
+   "brier_n": 28061,
+   "brier_sum": 5103.0410373897785,
    "pnl": 0.0,
-   "quotes": 28771,
+   "quotes": 28772,
    "settled": 0,
    "staked": 0.0,
    "won": 0
