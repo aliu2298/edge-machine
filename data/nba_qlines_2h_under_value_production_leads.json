@@ -1,49 +1,11 @@
 {
- "board_built_at": "2026-12-21T23:30:52+00:00",
+ "board_built_at": "2026-12-22T00:01:01+00:00",
  "collector_error": null,
  "collector_healthy": true,
  "corners_selections": {},
  "first_publish_min": 45,
  "late_publication_skipped": 0,
- "leads": {
-  "2026-12-22|KXNBA2HTOTAL-26DEC21PHICHA-116|2nd half under 115.5 points \u00b7 2H under \u00b7 filtered \u00b7 value \u00b7 Dec 21 rules": {
-   "away": null,
-   "bet": {
-    "kind": "nba_2h_under",
-    "n": 115.5
-   },
-   "date": "2026-12-22",
-   "edge_at_log": null,
-   "first_seen": "2026-12-21",
-   "headline": "2nd half under 115.5 points",
-   "home": null,
-   "id": "2026-12-22|KXNBA2HTOTAL-26DEC21PHICHA-116|2nd half under 115.5 points \u00b7 2H under \u00b7 filtered \u00b7 value \u00b7 Dec 21 rules",
-   "kickoff": "2026-12-22T00:00Z",
-   "lane": "production",
-   "last_seen": "2026-12-21",
-   "last_seen_at": "2026-12-21T23:30:52+00:00",
-   "league": "NBA",
-   "match": "PHI @ CHA",
-   "pair": "nba_qlines_v2_2H_under_value|nba_2hu",
-   "price_at_log": 0.8,
-   "published_at": "2026-12-21T23:30:52+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 29,
-   "route": {
-    "claim": "2nd half under 115.5 points",
-    "event": "401910159",
-    "market": "KXNBA2HTOTAL-26DEC21PHICHA-116",
-    "outcome": "2nd half over 115.5 points",
-    "outcome_side": "no",
-    "price_at_log": 0.8,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "nba_qlines_v2_2H_under_value:KXNBA2HTOTAL-26DEC21PHICHA-116",
-   "source": "nba_qlines_v2_2H_under_value",
-   "sport": "nba_2hu",
-   "status": "pending"
-  }
- },
+ "leads": {},
  "pairs": {
   "nba_qlines_v2_2H_under_value|nba_2hu": {
    "by_hand": "2026-12-21",
@@ -52,9 +14,9 @@
    "ready_at": "2026-12-21T12:00:00+00:00",
    "route": "moved by hand on 2026-12-21",
    "routing": {
-    "leads": 1,
+    "leads": 0,
     "problem": null,
-    "routed": 1,
+    "routed": 0,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -66,8 +28,8 @@
    "sandbox_roi_fee": null,
    "timing": {
     "late": [],
-    "timed": 1,
-    "under_target": 1
+    "timed": 0,
+    "under_target": 0
    }
   }
  },
@@ -75,5 +37,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-21T23:30:52+00:00"
+ "updated_at": "2026-12-22T00:01:01+00:00"
 }
