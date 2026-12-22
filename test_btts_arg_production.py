@@ -41,7 +41,7 @@ old = row("Boca Juniors v Racing Club", "2026-12-20T23:00:00+00:00", 0.5, logged
 bra = row("Santos v Flamengo", "2026-12-23T00:30:00+00:00", 0.5, league_key="BRA", ticker="KXBRASILEIROBTTS-26DEC23SANFLA-BTTS")
 st = state([old, new, bra])
 check("own pair, soccer BTTS domain", (N.PAIR, T.FEED_BETS[N.SPORT]), ("btts_sa_arg|soccer_btts", {"kind": "btts"}))
-check("name carries the go-live day, as the Production page dates its lanes", (N.NAME, S.OWN_LEDGER_LABELS[N.LANE]), ("Argentina · BTTS YES · every match · from Dec 21",) * 2)
+check("name carries the go-live day, as the Production page dates its lanes", (N.NAME, S.OWN_LEDGER_LABELS[N.LANE]), ("Argentina · BTTS YES · every match · from Dec 22",) * 2)
 check("listed, tile names it", (list(N.pairs()), N.names(NOW)), ([N.PAIR], [N.NAME]))
 qs = N.quotes(st)
 check("fresh record: the earlier row is history, Brazil is never listed", [q["label"] for q in qs], ["Rosario Central v River Plate"])

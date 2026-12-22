@@ -437,8 +437,8 @@ HISTORY_NAMES = {"afq_dog_score|soccer_team1_intl": "African qualifiers · under
 # The reason a history pair's Retired line carries, dated (2026-12-06). Crypto favourite band, No 70–80: pulled from Production on Dec 3 (back to the Sandbox).
 HISTORY_NOTES = {"crypto_fav_band_below|crypto_fav": "Pulled from Production on Dec 3 and back in the Sandbox, where it runs on paper and is read at 50 settled bets. "
                  "This is its final live record.",
-                 "gas_week_cheap_no|gas_week": "Pulled from Production on Dec 20 and back in the Sandbox, where the paper lane keeps running. One live bet is still open and runs "
-                 "to settlement, so this record is not final: it closes when that bet settles.",
+                 "gas_week_cheap_no|gas_week": "Pulled from Production on Dec 20 and back in the Sandbox, where the paper lane keeps running. Its last live bet has settled, so this live "
+                 "record is final.",
                  "qlines_2H_over_blind|nba_2h": "Pulled from Production on Dec 6 and back in the Sandbox, where the every-game control keeps running on paper. "
                  "This is its final live record."}
 # Lanes pulled from Production before their first live bet: no live record to keep, so no Retired line; the Production page lists them here with the dated reason.

@@ -361,7 +361,7 @@ PAIR_OVERRIDES = {
     # a match with a de-vigged favourite of 0.55 or more (a new version of the retired corners_fav_no, "Corners total · favourite-side NO (v2)": the other side of
     # the same selection, nothing retuned). Small trial stake, a FRESH live record from the first live bet; its Sandbox paper (20 settled) keeps running as the
     # comparison. Gate: honest +41.6% on 20 bets, 9 matches, t 1.39 (promotion_gate); Olu's waiver of the evidence test is on the lane's gate record.
-    "corners_fav_fade|soccer_corners": dict(moved_on="2026-12-20", production_at=None),
+    "corners_fav_fade|soccer_corners": dict(moved_on="2026-12-22", production_at=None),
     # (team2_form_l10|soccer_team2_intl: listed 2026-11-06, OUT 2026-11-16, as asked (Olu); see PAIR_REMOVALS. Its listing is removed here, as every
     # by-hand removal's is: left in, the tracker never demoted it and the Production page showed a lane the follower refuses by name as "waiting".)
     #   OLBG boxing — listed 2026-09-22, OUT 2026-09-27, as asked. It went 8-0 on the US

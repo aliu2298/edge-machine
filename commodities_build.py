@@ -418,8 +418,8 @@ def _cheap_row(cfg, st, retired=False):
         if cfg.get("lane") == "gas_week_cheap_no" and _GWP.ENDED_ON:       # 2026-12-20: pulled back to the Sandbox; the paper record carries on
             params = params.replace(
                 '<dt>Liquidity</dt>',
-                '<dt>Production</dt><dd>Ran live at the standard trial stake from 2026-11-22 to 2026-12-20, then pulled back to the Sandbox; its live record is on the '
-                'Production page (one bet is still open). This paper record keeps running</dd><dt>Liquidity</dt>')
+                '<dt>Production</dt><dd>Ran live at the standard trial stake from 2026-11-22 to 2026-12-20, then pulled back to the Sandbox; its final live record is on the '
+                'Production page. This paper record keeps running</dd><dt>Liquidity</dt>')
         if live:
             params = params.replace(
                 '<dt>Liquidity</dt>',

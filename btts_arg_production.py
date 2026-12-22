@@ -21,10 +21,10 @@ LANE = "btts_sa_arg"
 SPORT = "soccer_btts"
 PAIR = f"{LANE}|{SPORT}"
 # The lead id is date|market|headline · label and the follower keys orders on it, so ID_LABEL is FROZEN at the name the lane goes live under.
-NAME = "Argentina · BTTS YES · every match · from Dec 21"
-ID_LABEL = "Argentina · BTTS YES · every match · Dec 21 rules"
+NAME = "Argentina · BTTS YES · every match · from Dec 22"
+ID_LABEL = "Argentina · BTTS YES · every match · Dec 22 rules"
 REGISTERED = "2026-12-20"
-GO_LIVE = "2026-12-21T12:00:00+00:00"        # the go-live minute; rows entered before it are history, not Production record
+GO_LIVE = "2026-12-22T22:51:40+00:00"        # the go-live minute (the follower's switch went on then, nothing could bet before); rows entered before it are history, not Production record
 ENDED_ON = ""                                # set when the lane is pulled back to the Sandbox; empty = listed
 HEALTHY_HOURS = 3
 PAIRS = {LANE: NAME}
