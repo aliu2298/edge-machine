@@ -249,6 +249,8 @@ def build(live_blob, pairs, now=None):
         paper = meta.get("paper") or {}
         rows = list((lp.get(key) or {}).get("orders") or [])
         notes = [meta["note"]] if meta.get("note") else []
+        if key in PL.LISTING_NOTES:
+            notes.append(PL.LISTING_NOTES[key])
         if key == "spotter_fade_reb|nba_reb":
             import nba_spotter_reb_production as _NSR
             notes.append(_NSR.DISCLOSURE)

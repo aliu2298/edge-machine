@@ -437,8 +437,8 @@ HISTORY_NAMES = {"afq_dog_score|soccer_team1_intl": "African qualifiers · under
 # The reason a history pair's Retired line carries, dated (2026-12-06). Crypto favourite band, No 70–80: pulled from Production on Dec 3 (back to the Sandbox).
 HISTORY_NOTES = {"crypto_fav_band_below|crypto_fav": "Pulled from Production on Dec 3 and back in the Sandbox, where it runs on paper and is read at 50 settled bets. "
                  "This is its final live record.",
-                 "gas_week_cheap_no|gas_week": "Pulled from Production on Dec 20 and back in the Sandbox, where the paper lane keeps running. One live bet is still open and runs "
-                 "to settlement, so this record is not final: it closes when that bet settles.",
+                 "gas_week_cheap_no|gas_week": "Pulled from Production on Dec 20 and back in the Sandbox, where the paper lane keeps running. Its last live bet has settled, so this live "
+                 "record is final.",
                  "qlines_2H_over_blind|nba_2h": "Pulled from Production on Dec 6 and back in the Sandbox, where the every-game control keeps running on paper. "
                  "This is its final live record."}
 # Lanes pulled from Production before their first live bet: no live record to keep, so no Retired line; the Production page lists them here with the dated reason.
@@ -446,6 +446,13 @@ HISTORY_NOTES = {"crypto_fav_band_below|crypto_fav": "Pulled from Production on 
 PULLED_UNPLACED = (("NBA Spotter · fade · rebounds · from Dec 13", "2026-12-18",
                     "Pulled from Production on Dec 18 and back in the Sandbox, before it placed a live bet. Its paper record turned negative: 14–12, −7.3% after fees at 26 settled, "
                     "down from +36.0% when it was approved at 5. It has no live record. The paper lane keeps running on the NBA page."),)
+# Production listings made from an earlier lane, and the plain evidence on each (2026-12-20). Shown on the lane's row until it has a live record.
+LISTING_NOTES = {"btts_sa_arg|soccer_btts": "A new Production listing of the Argentina row of the paper lane Brazil and Argentina BTTS YES. "
+                 +__import__("btts_arg_production").DISCLOSURE,
+                 "corners_fav_fade|soccer_corners":
+                 "A new version of the retired Corners total · favourite-side NO (v2): the other side of the same selection, nothing retuned (the YES on the same "
+                 "rung, a match with a favourite of 55% or better). Very thin evidence: 20 paper bets on 9 matches, +42% after fees, up in both halves; the "
+                 "every-match control is +16% on 59 bets but on only 11 matches. Small stake; review at 10 settled live bets, decision at 30."}
 ENDED_LANES = {"o35_cheap_no": "Nov 6", "top5_dip": "Nov 16", "nba_wm_yes": "Nov 28", "nba_wm_nofade": "Nov 28"}      # own-state lanes back in the Sandbox: their live fills stay as history
 
 

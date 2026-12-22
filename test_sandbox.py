@@ -3445,7 +3445,7 @@ T.PAIR_OVERRIDES.clear(); T.PAIR_OVERRIDES.update(_live_ov)
 # What the live board is actually set to, stated once so a change here is a deliberate edit
 # and not a surprise. These are judgement calls; the test only pins that they were made.
 eq(sorted(T.PAIR_OVERRIDES),
-   ["ere_o15|soccer_o15",
+   ["corners_fav_fade|soccer_corners", "ere_o15|soccer_o15",
     "o15_ranked|soccer_o15_intl", "team1_form_l5|soccer_team1_intl",
     "u35_low_scoring|soccer_u35_cup", "u35_low_scoring|soccer_u35_intl"],
    "the Production list is exactly the pairs moved there by hand, and nothing else (the crypto favourite band No 70-80 back to the Sandbox 2026-12-03; MLS fade the home side back to the Sandbox 2026-11-28; the Champions League corners fade back to the Sandbox 2026-11-28; team 2+ ranked (Clubs) and first to score NO 0.70-0.80 back to the Sandbox 2026-11-25; the commodities favourite band back in 2026-11-12; the Internationals over 1.5 and the Eredivisie over 1.5 in 2026-11-22; corners_ucl_fade out 2026-10-21; four soccer lanes out, crypto_fav_band swapped for three crypto angle lanes, 2026-10-20) "
