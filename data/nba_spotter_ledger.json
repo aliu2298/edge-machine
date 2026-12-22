@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-21",
  "error": null,
- "last_run": "2026-12-22T02:00:47.201722+00:00",
+ "last_run": "2026-12-22T02:15:38.357309+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -3787,6 +3787,27 @@
    },
    "spread": -9.5,
    "usable": 168
+  },
+  "401910168": {
+   "at": "2026-12-22T02:15:38.357309+00:00",
+   "batch": 1,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "DEN @ LAC",
+   "night": "2026-12-21",
+   "out": 73,
+   "skipped": {
+    "no quote": 4,
+    "outside 5-60c": 92,
+    "wide": 23
+   },
+   "spread": 10.5,
+   "usable": 184
   },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
@@ -16590,6 +16611,7 @@
     {
      "bid": 0.34,
      "entered": "2026-12-21T22:45:40.933274+00:00",
+     "fee_in": 0.0158,
      "game": "PHI @ CHA",
      "game_id": "401910159",
      "id": "spotter_fade_reb_blind:KXNBAREB-26DEC21PHICHA-CHANREID0-10",
@@ -16597,15 +16619,20 @@
      "matches": "spotter_fade_reb:KXNBAREB-26DEC21PHICHA-CHAGWILLIAMS2-4",
      "night": "2026-12-21",
      "p": null,
+     "payout": 0.0,
      "pid": "4396971",
      "player": "Naz Reid",
      "price": 0.66,
+     "profit": -0.6758,
+     "ret": -1.0,
      "rule": "spotter_fade_reb_blind",
      "rung": 10,
+     "settled": "2026-12-22T02:15:38.357309+00:00",
      "side": "no",
+     "sold": false,
      "start": "2026-12-22T00:00:00+00:00",
      "stat": "reb",
-     "status": "open",
+     "status": "lost",
      "team": "CHA",
      "ticker": "KXNBAREB-26DEC21PHICHA-CHANREID0-10",
      "unit": "rebounds",
@@ -40686,12 +40713,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-18T22:30:41.112389+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-18T22:45:57.189101+00:00",
    "box": 0,
    "due": 3,
@@ -40989,6 +41010,12 @@
    "at": "2026-12-22T02:00:47.201722+00:00",
    "box": 0,
    "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-22T02:15:38.357309+00:00",
+   "box": 0,
+   "due": 1,
    "new": 0
   }
  ],
