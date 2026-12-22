@@ -8,32 +8,32 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 240,
-    "picked": 240
+    "offered": 255,
+    "picked": 255
    },
-   "kalshi_venue": 240
+   "kalshi_venue": 255
   },
   "commodities_fav": {
-   "kalshi_venue": 230
+   "kalshi_venue": 240
   },
   "cricket": {
-   "kalshi_venue": 4,
+   "kalshi_venue": 15,
    "polymarket_us": 4,
    "polymarket_us_listed": 4,
    "polymarket_us_priced": 4
   },
   "crypto": {
-   "kalshi_venue": 115
+   "kalshi_venue": 87
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 305,
+    "offered": 227,
     "picked": 0
    },
-   "kalshi_venue": 305
+   "kalshi_venue": 227
   },
   "economics": {
-   "kalshi_venue": 36
+   "kalshi_venue": 32
   },
   "finance": {
    "kalshi_venue": 0
@@ -57,7 +57,7 @@
    "kalshi_venue": 11
   },
   "soccer": {
-   "kalshi_venue": 32,
+   "kalshi_venue": 42,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -85,18 +85,18 @@
   },
   "soccer_corners": {
    "corners_fav_fade": {
-    "offered": 21,
+    "offered": 35,
     "picked": 0
    },
    "corners_fav_fade_all": {
-    "offered": 21,
+    "offered": 35,
     "picked": 0
    },
    "corners_market": {
-    "offered": 21,
-    "picked": 21
+    "offered": 35,
+    "picked": 35
    },
-   "kalshi_venue": 21
+   "kalshi_venue": 35
   },
   "soccer_ftts": {
    "ftts_lineup_lag": {
@@ -295,7 +295,7 @@
    "kalshi_venue": 0,
    "polymarket_us": 40,
    "polymarket_us_listed": 84,
-   "polymarket_us_priced": 27
+   "polymarket_us_priced": 28
   },
   "tennis_combo": {
    "combo": 0,
@@ -310,31 +310,31 @@
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-22T17:05:41+00:00",
-   "commodities": "2026-12-22T17:05:41+00:00",
-   "commodities_fav": "2026-12-22T17:05:41+00:00",
-   "cricket": "2026-12-22T17:05:41+00:00",
-   "crypto": "2026-12-22T17:05:41+00:00",
-   "crypto_fav": "2026-12-22T17:05:41+00:00",
-   "economics": "2026-12-22T17:05:41+00:00",
+   "boxing": "2026-12-22T17:15:03+00:00",
+   "commodities": "2026-12-22T17:15:03+00:00",
+   "commodities_fav": "2026-12-22T17:15:03+00:00",
+   "cricket": "2026-12-22T17:15:03+00:00",
+   "crypto": "2026-12-22T17:15:03+00:00",
+   "crypto_fav": "2026-12-22T17:15:03+00:00",
+   "economics": "2026-12-22T17:15:03+00:00",
    "finance": "2026-12-22T16:58:19+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-22T17:05:41+00:00",
-   "nhl_pl": "2026-12-22T17:05:41+00:00",
-   "nhl_rest": "2026-12-22T17:05:41+00:00",
-   "soccer": "2026-12-22T17:05:41+00:00",
-   "soccer_btts": "2026-12-22T17:05:41+00:00",
+   "nfl": "2026-12-22T17:15:03+00:00",
+   "nhl_pl": "2026-12-22T17:15:03+00:00",
+   "nhl_rest": "2026-12-22T17:15:03+00:00",
+   "soccer": "2026-12-22T17:15:03+00:00",
+   "soccer_btts": "2026-12-22T17:15:03+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-22T17:05:41+00:00",
+   "soccer_corners": "2026-12-22T17:15:03+00:00",
    "soccer_ftts": "2026-12-21T20:02:44+00:00",
-   "soccer_o15": "2026-12-22T17:05:41+00:00",
+   "soccer_o15": "2026-12-22T17:15:03+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-22T17:05:41+00:00",
+   "soccer_o25": "2026-12-22T17:15:03+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-22T17:05:41+00:00",
+   "soccer_p05": "2026-12-22T17:15:03+00:00",
    "soccer_p05_cup": "2026-12-20T19:54:04+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
    "soccer_team1": "2026-12-21T19:43:41+00:00",
@@ -343,10 +343,10 @@
    "soccer_team2": "2026-12-21T19:43:41+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-22T17:05:41+00:00",
+   "soccer_u35": "2026-12-22T17:15:03+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-22T17:05:41+00:00",
+   "tennis": "2026-12-22T17:15:03+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1436,7 +1436,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-22T17:05:41+00:00",
+   "at": "2026-12-22T17:15:03+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1457,7 +1457,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5443,
+  "runs": 5444,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1469,7 +1469,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-22T17:05:55+00:00"
+  "updated": "2026-12-22T17:15:09+00:00"
  },
  "quotes": [
   {
@@ -206491,40 +206491,6 @@
   },
   {
    "bet": false,
-   "date": "2026-12-15",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-itfme-valgri-andsou-2026-12-15",
-   "label": "Valentino Grippo vs Andre Souza",
-   "liquidity": null,
-   "logged": "2026-12-15T13:33:45+00:00",
-   "market_id": "aec-itfme-valgri-andsou-2026-12-15",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.81,
-   "price_b": 0.2,
-   "price_draw": null,
-   "prob_a": 0.805,
-   "result": "a",
-   "settled": "2026-12-15T17:13:42+00:00",
-   "side_a": "Valentino Grippo",
-   "side_b": "Andre Souza",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-15T15:00:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "itfme",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/itfme-valgri-andsou-2026-12-15",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
    "date": "2026-12-16",
    "edge": 0.0,
    "id": "cmd_market:KXAAAGASCDTN-26DEC16-SI",
@@ -380713,10 +380679,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 28251,
-   "brier_sum": 5131.01093682977,
+   "brier_n": 28252,
+   "brier_sum": 5131.04896182977,
    "pnl": 0.0,
-   "quotes": 28962,
+   "quotes": 28963,
    "settled": 0,
    "staked": 0.0,
    "won": 0
