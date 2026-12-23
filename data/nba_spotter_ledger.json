@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-23",
  "error": null,
- "last_run": "2026-12-23T23:30:42.342454+00:00",
+ "last_run": "2026-12-23T23:45:40.981722+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -4032,6 +4032,68 @@
    },
    "spread": 5.5,
    "usable": 139
+  },
+  "401910180": {
+   "at": "2026-12-23T23:45:40.981722+00:00",
+   "batch": 3,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "TOR @ MEM",
+   "night": "2026-12-23",
+   "out": 77,
+   "skipped": {
+    "no quote": 1,
+    "outside 5-60c": 59,
+    "wide": 18
+   },
+   "spread": -6.5,
+   "usable": 126
+  },
+  "401910181": {
+   "at": "2026-12-23T23:45:40.981722+00:00",
+   "batch": 3,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "MIN @ MIL",
+   "night": "2026-12-23",
+   "out": 77,
+   "skipped": {
+    "outside 5-60c": 85,
+    "wide": 1
+   },
+   "spread": 11.5,
+   "usable": 133
+  },
+  "401910182": {
+   "at": "2026-12-23T23:45:40.981722+00:00",
+   "batch": 3,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "OKC @ NO",
+   "night": "2026-12-23",
+   "out": 77,
+   "skipped": {
+    "no quote": 1,
+    "outside 5-60c": 78,
+    "wide": 13
+   },
+   "spread": 2.5,
+   "usable": 129
   },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
@@ -42237,12 +42299,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-20T00:45:35.929790+00:00",
-   "box": 0,
-   "due": 1,
-   "new": 0
-  },
-  {
    "at": "2026-12-20T05:37:43.252550+00:00",
    "box": 4,
    "due": 0,
@@ -42540,6 +42596,12 @@
    "at": "2026-12-23T23:30:42.342454+00:00",
    "box": 0,
    "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-23T23:45:40.981722+00:00",
+   "box": 0,
+   "due": 3,
    "new": 0
   }
  ],
