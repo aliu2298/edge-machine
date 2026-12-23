@@ -8,13 +8,13 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 330,
-    "picked": 330
+    "offered": 220,
+    "picked": 220
    },
-   "kalshi_venue": 330
+   "kalshi_venue": 220
   },
   "commodities_fav": {
-   "kalshi_venue": 380
+   "kalshi_venue": 260
   },
   "cricket": {
    "kalshi_venue": 9,
@@ -27,16 +27,16 @@
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 525,
+    "offered": 260,
     "picked": 0
    },
-   "kalshi_venue": 525
+   "kalshi_venue": 260
   },
   "economics": {
-   "kalshi_venue": 31
+   "kalshi_venue": 30
   },
   "finance": {
-   "kalshi_venue": 0
+   "kalshi_venue": 15
   },
   "mma": {
    "kalshi_venue": 0,
@@ -57,7 +57,7 @@
    "kalshi_venue": 11
   },
   "soccer": {
-   "kalshi_venue": 54,
+   "kalshi_venue": 35,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -310,31 +310,31 @@
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-23T18:35:50+00:00",
-   "commodities": "2026-12-23T18:35:50+00:00",
-   "commodities_fav": "2026-12-23T18:35:50+00:00",
-   "cricket": "2026-12-23T18:35:50+00:00",
-   "crypto": "2026-12-23T18:35:50+00:00",
-   "crypto_fav": "2026-12-23T18:35:50+00:00",
-   "economics": "2026-12-23T18:35:50+00:00",
-   "finance": "2026-12-23T18:28:07+00:00",
+   "boxing": "2026-12-23T18:50:33+00:00",
+   "commodities": "2026-12-23T18:50:33+00:00",
+   "commodities_fav": "2026-12-23T18:50:33+00:00",
+   "cricket": "2026-12-23T18:50:33+00:00",
+   "crypto": "2026-12-23T18:50:33+00:00",
+   "crypto_fav": "2026-12-23T18:50:33+00:00",
+   "economics": "2026-12-23T18:50:33+00:00",
+   "finance": "2026-12-23T18:50:33+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-23T18:35:50+00:00",
+   "nfl": "2026-12-23T18:50:33+00:00",
    "nhl_pl": "2026-12-23T02:33:42+00:00",
-   "nhl_rest": "2026-12-23T18:35:50+00:00",
-   "soccer": "2026-12-23T18:35:50+00:00",
-   "soccer_btts": "2026-12-23T18:35:50+00:00",
+   "nhl_rest": "2026-12-23T18:50:33+00:00",
+   "soccer": "2026-12-23T18:50:33+00:00",
+   "soccer_btts": "2026-12-23T18:50:33+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-23T18:35:50+00:00",
+   "soccer_corners": "2026-12-23T18:50:33+00:00",
    "soccer_ftts": "2026-12-21T20:02:44+00:00",
-   "soccer_o15": "2026-12-23T18:35:50+00:00",
+   "soccer_o15": "2026-12-23T18:50:33+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-23T18:35:50+00:00",
+   "soccer_o25": "2026-12-23T18:50:33+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-23T18:35:50+00:00",
+   "soccer_p05": "2026-12-23T18:50:33+00:00",
    "soccer_p05_cup": "2026-12-20T19:54:04+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
    "soccer_team1": "2026-12-21T19:43:41+00:00",
@@ -343,10 +343,10 @@
    "soccer_team2": "2026-12-21T19:43:41+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-23T18:35:50+00:00",
+   "soccer_u35": "2026-12-23T18:50:33+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-23T18:35:50+00:00",
+   "tennis": "2026-12-23T18:50:33+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1436,7 +1436,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-23T18:35:50+00:00",
+   "at": "2026-12-23T18:50:33+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1457,7 +1457,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5543,
+  "runs": 5544,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1469,7 +1469,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-23T18:36:20+00:00"
+  "updated": "2026-12-23T18:51:04+00:00"
  },
  "quotes": [
   {
@@ -168288,46 +168288,6 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-08T16:07:27+00:00",
-   "close_price": 0.72,
-   "date": "2026-11-08",
-   "edge": null,
-   "espn_away": "Lorient",
-   "espn_home": "Le Havre AC",
-   "event": "KXLIGUE1TOTAL-26NOV08HACFCL",
-   "id": "u35_low_o15:KXLIGUE1TOTAL-26NOV08HACFCL-2",
-   "kalshi_title": "Over 1.5 goals scored",
-   "label": "Le Havre AC v Lorient: over 1.5 goals",
-   "league": "Ligue 1",
-   "liquidity": null,
-   "logged": "2026-11-04T16:29:15+00:00",
-   "market_id": "KXLIGUE1TOTAL-26NOV08HACFCL-2",
-   "pick": "a",
-   "pnl": 36.99,
-   "price": 0.73,
-   "price_a": 0.73,
-   "price_b": 0.29,
-   "price_draw": null,
-   "prob_a": null,
-   "result": "a",
-   "settled": "2026-11-08T18:47:55+00:00",
-   "side_a": "Yes",
-   "side_b": "No",
-   "source": "u35_low_o15",
-   "sport": "soccer_o15",
-   "spread": null,
-   "stake": 100.0,
-   "start": "2026-11-08T16:15:00+00:00",
-   "start_source": "espn",
-   "status": "won",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://kalshi.com/markets/kxligue1total",
-   "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
-   "bet": true,
    "close_at": "2026-11-08T17:22:09+00:00",
    "close_price": 0.55,
    "date": "2026-11-08",
@@ -168445,48 +168405,6 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://kalshi.com/markets/kxlaligacorners",
-   "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
-   "bet": true,
-   "close_at": "2026-11-08T16:07:27+00:00",
-   "close_price": 0.38,
-   "date": "2026-11-08",
-   "edge": null,
-   "espn_away": "Lorient",
-   "espn_home": "Le Havre AC",
-   "event": "KXLIGUE1TEAMTOTAL-26NOV08HACFCL",
-   "id": "team2_ranked:KXLIGUE1TEAMTOTAL-26NOV08HACFCL-FCL2",
-   "kalshi_title": "Lorient over 1.5 goals",
-   "label": "Le Havre AC v Lorient: Lorient to score 2+",
-   "league": "Ligue 1",
-   "liquidity": null,
-   "logged": "2026-11-08T15:35:34+00:00",
-   "market_id": "KXLIGUE1TEAMTOTAL-26NOV08HACFCL-FCL2",
-   "opponent": "Le Havre AC",
-   "pick": "a",
-   "pnl": 156.41,
-   "price": 0.39,
-   "price_a": 0.39,
-   "price_b": 0.63,
-   "price_draw": null,
-   "prob_a": null,
-   "result": "a",
-   "settled": "2026-11-08T18:48:32+00:00",
-   "side_a": "Yes",
-   "side_b": "No",
-   "source": "team2_ranked",
-   "sport": "soccer_team2",
-   "spread": null,
-   "stake": 100.0,
-   "start": "2026-11-08T16:15:00+00:00",
-   "start_source": "espn",
-   "status": "won",
-   "team": "Lorient",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://kalshi.com/markets/kxligue1teamtotal",
    "venue": "kalshi_binary",
    "venue_start": null
   },
@@ -218030,39 +217948,6 @@
   {
    "bet": false,
    "date": "2026-12-16",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-atp-tommar-frarib-2026-12-15",
-   "label": "Tomas Martinez vs Franco Ribero",
-   "liquidity": null,
-   "logged": "2026-12-16T14:04:10+00:00",
-   "market_id": "aec-atp-tommar-frarib-2026-12-15",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.57,
-   "price_b": 0.44,
-   "price_draw": null,
-   "prob_a": 0.565,
-   "result": "b",
-   "settled": "2026-12-16T18:49:29+00:00",
-   "side_a": "Tomas Martinez",
-   "side_b": "Franco Ribero",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-16T15:10:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/atp-tommar-frarib-2026-12-15",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-16",
    "edge": 0.0,
    "id": "cmd_market:KXNATGASD-26DEC1617-T3.445",
    "label": "Will the natural gas close price be above 3.445 USD/MMBtu on December 16, 2026 at 5:00 PM ",
@@ -220200,74 +220085,6 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/itfwo-julnie-kaifu-2026-12-16",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-16",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-utr-kossgeo-patpab-2026-12-14",
-   "label": "Kosseifi, George vs Paternostro, Pablo",
-   "liquidity": null,
-   "logged": "2026-12-16T14:45:42+00:00",
-   "market_id": "aec-utr-kossgeo-patpab-2026-12-14",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.43,
-   "price_b": 0.58,
-   "price_draw": null,
-   "prob_a": 0.425,
-   "result": "b",
-   "settled": "2026-12-16T18:49:40+00:00",
-   "side_a": "Kosseifi, George",
-   "side_b": "Paternostro, Pablo",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-16T16:00:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "utr",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/utr-kossgeo-patpab-2026-12-14",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-16",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-atpdb-dutsilvillan-bragabraga-2026-12-14",
-   "label": "Dutra Da Silva D / Villanueva G vs Braga B / Braga V",
-   "liquidity": null,
-   "logged": "2026-12-16T14:45:43+00:00",
-   "market_id": "aec-atpdb-dutsilvillan-bragabraga-2026-12-14",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.91,
-   "price_b": 0.1,
-   "price_draw": null,
-   "prob_a": 0.905,
-   "result": "a",
-   "settled": "2026-12-16T18:49:40+00:00",
-   "side_a": "Dutra Da Silva D / Villanueva G",
-   "side_b": "Braga B / Braga V",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-16T16:25:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "atpdb",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/atpdb-dutsilvillan-bragabraga-2026-12-14",
    "venue": "polymarket_us",
    "venue_start": null
   },
@@ -377243,10 +377060,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 28583,
-   "brier_sum": 5183.685311829766,
+   "brier_n": 28586,
+   "brier_sum": 5184.194186829766,
    "pnl": 0.0,
-   "quotes": 29295,
+   "quotes": 29298,
    "settled": 0,
    "staked": 0.0,
    "won": 0
@@ -377282,14 +377099,14 @@
    "won": 18
   },
   "team2_ranked": {
-   "bets": 60,
+   "bets": 61,
    "brier_n": 0,
    "brier_sum": 0.0,
-   "pnl": -683.5800000000003,
-   "quotes": 60,
-   "settled": 60,
-   "staked": 6000.0,
-   "won": 28
+   "pnl": -527.1700000000003,
+   "quotes": 61,
+   "settled": 61,
+   "staked": 6100.0,
+   "won": 29
   },
   "tennis_combo2": {
    "bets": 64,
@@ -377382,14 +377199,14 @@
    "won": 4
   },
   "u35_low_o15": {
-   "bets": 22,
+   "bets": 23,
    "brier_n": 0,
    "brier_sum": 0.0,
-   "pnl": -155.44,
-   "quotes": 22,
-   "settled": 22,
-   "staked": 2200.0,
-   "won": 16
+   "pnl": -118.44999999999999,
+   "quotes": 23,
+   "settled": 23,
+   "staked": 2300.0,
+   "won": 17
   },
   "u35_low_scoring": {
    "bets": 65,
