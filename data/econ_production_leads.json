@@ -1,5 +1,5 @@
 {
- "board_built_at": "2026-12-23T17:27:06+00:00",
+ "board_built_at": "2026-12-23T17:31:10+00:00",
  "collector_error": null,
  "collector_healthy": true,
  "corners_selections": {},
@@ -390,6 +390,43 @@
    "source": "econ_nc_yes",
    "sport": "econ_daily",
    "status": "hit"
+  },
+  "2026-12-23|KXINXU-26DEC23H1600-T7354.9999|Below 7,355 at the close \u00b7 finance_spx_nc_no": {
+   "away": null,
+   "bet": {
+    "kind": "ladder",
+    "side": "no"
+   },
+   "date": "2026-12-23",
+   "edge_at_log": null,
+   "first_seen": "2026-12-23",
+   "headline": "Below 7,355 at the close",
+   "home": null,
+   "id": "2026-12-23|KXINXU-26DEC23H1600-T7354.9999|Below 7,355 at the close \u00b7 finance_spx_nc_no",
+   "kickoff": "2026-12-23T21:00Z",
+   "lane": "production",
+   "last_seen": "2026-12-23",
+   "last_seen_at": "2026-12-23T17:31:10+00:00",
+   "league": null,
+   "match": "S&P 500 above/below",
+   "pair": "finance_spx_nc_no|finance_daily",
+   "price_at_log": 0.9,
+   "published_at": "2026-12-23T17:31:10+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 208,
+   "route": {
+    "claim": "Below 7,355 at the close",
+    "event": "KXINXU-26DEC23H1600",
+    "market": "KXINXU-26DEC23H1600-T7354.9999",
+    "outcome": "7,355 or above",
+    "outcome_side": "no",
+    "price_at_log": 0.9,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "finance_spx_nc_no:KXINXU-26DEC23H1600-T7354.9999",
+   "source": "finance_spx_nc_no",
+   "sport": "finance_daily",
+   "status": "pending"
   }
  },
  "pairs": {
@@ -425,9 +462,9 @@
    "ready_at": "2026-11-08T06:00:00+00:00",
    "route": "moved by hand on 2026-11-08",
    "routing": {
-    "leads": 5,
+    "leads": 6,
     "problem": null,
-    "routed": 5,
+    "routed": 6,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -439,7 +476,7 @@
    "sandbox_roi_fee": 0.0319,
    "timing": {
     "late": [],
-    "timed": 0,
+    "timed": 1,
     "under_target": 0
    }
   }
@@ -448,5 +485,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-23T17:27:06+00:00"
+ "updated_at": "2026-12-23T17:31:10+00:00"
 }
