@@ -6346,8 +6346,12 @@ ok('echo "track_rc=$?" >> "$GITHUB_OUTPUT"' in _tracker_wf
    and 'echo "build_rc=$?" >> "$GITHUB_OUTPUT"' in _tracker_wf,
    "the tracker and the page build record their exit codes")
 _install = _tracker_wf.split("- name: Install headless browser", 1)[-1].split("- name: Logic tests", 1)[0]
-ok("continue-on-error" not in _tracker_wf,
-   "no tracker step uses continue-on-error")
+import re as _re_coe
+# The one exception (2026-12-23, same pattern as test_pr_ci._PAGES_RETRY_COE): tries 1 and 2 of the Pages deploy. Any other step, the tests, the
+# ledger checks and the live-ledger checks above all, still may not; try 3 has none, so the job goes red when every try failed.
+_coe_ok = _re_coe.findall(r"id: pages_try_[12]\n\s+if: [^\n]*\n\s+continue-on-error: true\n\s+uses: actions/deploy-pages@", _tracker_wf)
+ok(_tracker_wf.count("continue-on-error") == len(_coe_ok) == 2,
+   "no tracker step uses continue-on-error, except tries 1 and 2 of the Pages deploy")
 ok("::warning::headless browser install failed — browser column degraded" in _install
    and "set +e" not in _install and "exit 0" not in _install,
    "a missing browser warns and does not hide the failure with set +e and exit 0")

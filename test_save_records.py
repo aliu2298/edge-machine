@@ -213,8 +213,10 @@ with tempfile.TemporaryDirectory() as root:
     S.SLEEP = sleeps.append
     rc = S.save("obs", ["data/ledger.json"], DERIVED, cwd=b, log=msgs.append)
     S.SLEEP = lambda *_: None
-    check("a remote that always refuses: 4 attempts, a pause before each retry, then exit 1",
-          (rc, S.ATTEMPTS, len(sleeps), all(S.BACKOFF_S[0] <= x <= S.BACKOFF_S[1] for x in sleeps)), (1, 4, 4, True))
+    check("a remote that always refuses: 8 attempts, a growing random pause before each retry, then exit 1",
+          (rc, S.ATTEMPTS, len(sleeps), all(S.BACKOFF_S[0] * min(2 ** i, S.BACKOFF_CAP) <= x <= S.BACKOFF_S[1] * min(2 ** i, S.BACKOFF_CAP) for i, x in enumerate(sleeps))), (1, 8, 8, True))
+    check("the pauses add up to well under the heartbeat job's 8 minutes, even at the top of every range",
+          sum(S.BACKOFF_S[1] * min(2 ** i, S.BACKOFF_CAP) for i in range(S.ATTEMPTS)) < 240, True)
 
 print("\na genuine ledger conflict with --regenerate: the job is rerun on top of main, no side taken")
 RERUN = r"""
