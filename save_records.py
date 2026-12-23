@@ -12,7 +12,7 @@ Here, when the push is rejected:
      on main changed and nothing taken from either side.
   2. every derived file is REBUILT, not picked: main's copy is put back as the builder's previous feed (it
      carries each lead's first-publication stamp), then the builder reruns on the merged ledgers.
-  3. the result is amended into the commit and pushed again (4 attempts, a short random pause before each retry).
+  3. the result is amended into the commit and pushed again (8 attempts, a random pause before each retry that grows with the attempt).
 
 A rebuild that leaves nothing to push (another job's identical or newer write already covers this run: the
 heartbeat's restamp, say) ends the run green with nothing pushed.
@@ -37,8 +37,15 @@ import random
 import sys
 import time
 
-ATTEMPTS = 4
-BACKOFF_S = (1.0, 4.0)        # a random pause in this range before a retry, so two racing jobs do not collide again
+ATTEMPTS = 8
+BACKOFF_S = (1.0, 4.0)        # a random pause in this range before the first retry, so two racing jobs do not collide again
+BACKOFF_CAP = 8               # the range doubles each retry up to this multiple: at most ~3 minutes of waiting in all (the heartbeat job has 8 minutes)
+
+
+def backoff(attempt):
+    """The pause after a rejected push on `attempt` (1-based): random, and growing, so a pile of jobs pushing just after the top of the hour spreads out (2026-12-23)."""
+    return random.uniform(*BACKOFF_S) * min(2 ** (attempt - 1), BACKOFF_CAP)
+
 SLEEP = time.sleep           # patched by the tests
 
 
@@ -141,7 +148,7 @@ def save(message, add, derived, cwd=None, log=print, remote="origin", branch="ma
     for attempt in range(1, ATTEMPTS + 1):
         if git("push", remote, f"HEAD:{branch}", check=False, cwd=cwd).returncode == 0:
             return landed(attempt)
-        SLEEP(random.uniform(*BACKOFF_S))
+        SLEEP(backoff(attempt))
         git("fetch", remote, branch, cwd=cwd)
         if not integrate(derived, cwd, log, add):
             if not regenerate:

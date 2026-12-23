@@ -702,6 +702,9 @@ ok(_persist_faults(
     + ", with: {persist-credentials: false}}]") == [],
    "a flow-style checkout with persist-credentials: false passes")
 
+# The one continue-on-error allowed (2026-12-23): tries 1 and 2 of the tracker's Pages deploy, so a deploy-pages flake is retried.
+# Try 3 has none, so the job still goes red when every try failed (checked below).
+_PAGES_RETRY_COE = re.compile(r"id: pages_try_[12]\n\s+if: [^\n]*\n\s+continue-on-error: true\n\s+uses: actions/deploy-pages@")
 _SITE_ROOT_OK = "steps.site_root.outcome == 'success'"
 _PAGES_USES = (
     "actions/configure-pages@",
@@ -810,7 +813,8 @@ for _path in _wf_paths:
             _pin_bad.append(f"{_rel}: {_spec}")
     for _fault in _push_swallow_faults(_stripped):
         _swallow_bad.append(f"{_rel}: {_fault}")
-    if _CONTINUE_ON_ERROR.search(_stripped):
+    _coe = len(_CONTINUE_ON_ERROR.findall(_stripped))
+    if _coe and not (_rel.endswith("sandbox-tracker.yml") and _coe == len(_PAGES_RETRY_COE.findall(_stripped)) == 2):
         _coe_bad.append(_rel)
     for _fault in _set_plus_e_exit_faults(_stripped):
         _exit0_bad.append(f"{_rel}: {_fault}")
@@ -851,11 +855,18 @@ for _wf in ("sandbox-tracker.yml", "refresh-boards.yml"):
     ok(_uploads == ["github-pages-${{ github.run_attempt }}"],
        f"{_wf}: upload-pages-artifact names the artifact per attempt ({_uploads})")
     _deploys = re.findall(r"uses: actions/deploy-pages@[0-9a-f]{40}[^\n]*\n[ \t]+with:\n[ \t]+artifact_name: ([^\n]+)", _text)
-    ok(_deploys == ["github-pages-${{ github.run_attempt }}"],
+    ok(_deploys == ["github-pages-${{ github.run_attempt }}"] * (3 if _wf == "sandbox-tracker.yml" else 1),
        f"{_wf}: deploy-pages asks for that same name ({_deploys})")
     ok("artifacts?name=github-pages-${GITHUB_RUN_ATTEMPT}" in _text
        and 'artifacts?name=github-pages"' not in _text,
        f"{_wf}: the wait step lists the per-attempt name")
+
+_trk = open(os.path.join(WF_DIR, "sandbox-tracker.yml"), encoding="utf-8").read()
+_try3 = _trk.split("id: pages_try_3", 1)[-1].split("uses: actions/deploy-pages@", 1)[0]
+ok("continue-on-error" not in _try3 and "steps.pages_try_2.outcome == 'failure'" in _try3,
+   "sandbox-tracker.yml: the third Pages try runs only after the second failed and may fail the job, so it goes red only when every try failed")
+ok("steps.pages_try_1.outcome == 'failure'" in _trk.split("id: pages_try_2", 1)[-1].split("uses: actions/deploy-pages@", 1)[0],
+   "sandbox-tracker.yml: the second Pages try runs only after the first failed")
 
 _GATE_DOC = """
 jobs:

@@ -17,6 +17,10 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        # 2026-12-23: the latest main, not the commit that queued this run. A run that waited in the concurrency group checked out its
+        # trigger commit, from before the previous run's save, and its own save hit a conflict in the ledgers it writes (club82, 2026-12-19).
+        with:
+          ref: main
       - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
         with:
           python-version: '3.12'

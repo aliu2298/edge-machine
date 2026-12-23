@@ -22,7 +22,10 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        # 2026-12-23: the latest main, not the commit that queued this run. A run that waited in the concurrency group checked out its
+        # trigger commit, from before the previous run's save, and its own save hit a conflict in the ledgers it writes (club82, 2026-12-19).
         with:
+          ref: main
           fetch-depth: 2
       - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
         with:
@@ -30,7 +33,7 @@ jobs:
       - name: Settle-only mode
         # The settle stamp alone settles and adds no entries (settle_only.py); a manual run or an entry stamp does both.
         run: |
-          changed="$(git diff --name-only HEAD~1 HEAD 2>/dev/null || true)"
+          changed="$(git fetch -q --depth=2 origin "${{ github.sha }}" 2>/dev/null && git diff --name-only FETCH_HEAD~1 FETCH_HEAD 2>/dev/null || true)"   # the pushed commit, not main's tip
           if [ "${{ github.event_name }}" = "push" ] && printf '%s\n' "$changed" | grep -q '^data/club_eighty_two_settle_window/' \
              && ! printf '%s\n' "$changed" | grep -q '^data/club_eighty_two_window/'; then
             echo "EDGE_SETTLE_ONLY=1" >> "$GITHUB_ENV"
