@@ -6,8 +6,8 @@
   "rule": "LOW under the threshold set on the server"
  },
  "engine": {
-  "beat_age_s": 418,
-  "cycle": 33,
+  "beat_age_s": 362,
+  "cycle": 39,
   "last_error": null,
   "mode": "LIVE",
   "service_active": true,
@@ -35,9 +35,9 @@
    "status": "HTTP 304 (cached)"
   },
   "production_econ": {
-   "actionable": 2,
+   "actionable": 0,
    "age_min": 22,
-   "leads": 12,
+   "leads": 9,
    "problems": 0,
    "status": "HTTP 304 (cached)"
   },
@@ -123,17 +123,17 @@
   "today": "down",
   "yesterday": "up"
  },
- "published_at": "2026-12-23T04:23:03+00:00",
+ "published_at": "2026-12-23T05:23:03+00:00",
  "schema": 1,
  "security": {
-  "checked_age_min": 2,
+  "checked_age_min": 3,
   "reasons": [
    "new login source"
   ],
   "status": "red"
  },
  "server": {
-  "backup_age_h": 21.9,
+  "backup_age_h": 22.9,
   "disk_pct": 42,
   "jobs": {
    "bot-backup": {
@@ -149,6 +149,6 @@
     "timer": "active"
    }
   },
-  "mem_free_mb": 524
+  "mem_free_mb": 526
  }
 }
