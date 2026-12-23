@@ -15,9 +15,28 @@ def raised(pair):
     return LC.raised_at(pair) is not None
 
 
+# A SECOND raise of a pair already raised (2026-12-21, confirmed from the follower's stake config): the export keeps only the instant a pair was
+# FIRST seen raised, so a further step up is listed here with its instant until the export tracks tiers. {pair: [raise instants after the first]}. No amount.
+LATER_STEPS = {"finance_spx_nc_no|finance_daily": ["2026-12-21T01:02:00+00:00"]}
+
+
 def since(pair):
-    """The instant (ISO, UTC) the stake was first seen raised, or None."""
-    return LC.raised_at(pair)
+    """The instant (ISO, UTC) of the pair's LATEST stake raise, or None: the first raise the export saw, or a later step up (LATER_STEPS). Its fresh record starts there."""
+    first = LC.raised_at(pair)
+    if first is None:
+        return None
+    return max([first] + list(LATER_STEPS.get(pair) or []), key=lambda t: str(t)[:19])
+
+
+def tier(pair):
+    """0 not raised, 1 raised once, 2 raised again (a higher stake): the label a page prints, "Raised stake" or "Raised stake · tier 2"."""
+    return 0 if LC.raised_at(pair) is None else 1 + len(LATER_STEPS.get(pair) or [])
+
+
+def label(pair):
+    """The badge text for a raised pair ('' when not raised). No amount: public copy."""
+    t = tier(pair)
+    return "" if not t else "Raised stake" if t == 1 else f"Raised stake · tier {t}"
 
 
 def pairs():

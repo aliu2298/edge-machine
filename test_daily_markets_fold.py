@@ -87,11 +87,12 @@ label_of = {"Crypto": "crypto", "Commodities": "commodities", "Econ": "econ", "F
 for g in ("crypto", "econ", "finance"):
     word = [k for k, v in label_of.items() if v == g][0]
     mine = [m for m in re.findall(r'<summary class="sp-line is-board">.*?</summary>', board, re.S) if f'data-l="Section">{word}<' in m and "Live " in m]
-    lw = sum(int(x) for m in mine for x in [re.search(r"Live (\d+)–\d+", m).group(1)])
-    ll = sum(int(x) for m in mine for x in [re.search(r"Live \d+–(\d+)", m).group(1)])
+    # a lane on a fresh record with nothing settled yet (Econ near-certain, Yes: raised stake, 2026-12-21) reads "Live 0 settled": a 0–0
+    lw = sum(int(x) for m in mine for x in [(re.search(r"Live (\d+)–\d+", m) or re.search(r"Live (0) settled", m)).group(1)])
+    ll = sum(int(x) for m in mine for x in [(re.search(r"Live \d+–(\d+)", m) or re.search(r"Live (0) settled", m)).group(1)])
     tile = [t for t in tiles if t[0] == g][0]
     # A section with no Production row left (Crypto, 2026-12-03) has no live record to add up: its tile reads the Sandbox count.
-    check(f"{g}: the tile's live record is its Production rows' live records added up ({lw}–{ll})", (tile[3].startswith(f"{lw}–{ll}") and tile[2].endswith("live")) or not mine, True)
+    check(f"{g}: the tile's live record is its Production rows' live records added up ({lw}–{ll})", (tile[3].startswith(f"{lw}–{ll}") and tile[2].endswith("live")) or not mine or (lw == ll == 0 and "live: none settled yet" in tile[3]), True)
 check("the page says what a tile counts, in a few words", "adds up the section" in main and "Production and Sandbox" in main, True)
 
 print("\nthe scoreboard (2026-11-28): every running lane in one table, every retired lane in one closed block")
@@ -158,11 +159,17 @@ for stage, tag in (("production", "In Production"), ("sandbox", "Sandbox")):
     check(f"{tag}: the lanes above the divider have 10 or more settled", all(x[1] >= 10 for x in a_), True)
 # Production ranks on the LIVE record, not paper. The two lanes' live returns move with the data (Econ +4.5% v Crypto +3.6% when this was
 # written; Crypto +4.5% v Econ +4.4% on 2026-11-29), so the check reads each row's own live figure and asks the order to follow it.
-_live = lambda name: float(re.search(r"Live ([+−-]\d+\.\d)%", board[board.index(name):board.index(name) + 3000]).group(1).replace("−", "-"))  # noqa: E731
-# Crypto No 70–80 left Production on 2026-12-03, so Econ is compared with the S&P opening sweep, the other Production lane with 10 or more settled.
-_e, _c = _live("Econ near-certain, Yes last hour"), _live("S&amp;P 500 opening sweep")
-check("Production ranks on its live record: of Econ and the S&P opening sweep (both past 10 settled), the higher live return sits higher (ties left to the settled count)",
-      _e == _c or (board.index("Econ near-certain, Yes last hour") < board.index("S&amp;P 500 opening sweep")) == (_e > _c), True)
+def _live(name):
+    seg = board[board.index(name):board.index(name) + 3000]
+    m = re.search(r"Live ([+−-]\d+\.\d)%", seg)
+    n = re.search(r'data-l="Settled / read at"><span class="lp"><b>Live (\d+)', seg)
+    return float(m.group(1).replace("−", "-")) if m and n and int(n.group(1)) >= 10 else None      # ranked among the lanes past 10 settled; the rest sit under the divider
+# Both near-certain lanes started fresh live records at their stake raises (2026-12-21), so the S&P opening sweep is the one Production lane with a live return to rank;
+# the check asks the order to follow the live return of any two Production rows with a live return on 10 or more settled bets.
+_pairs = [(n, _live(n)) for n in ("S&amp;P 500 opening sweep", "S&amp;P near-certain, No 90–98¢ 3h", "Econ near-certain, Yes last hour")]
+_pairs = [(n, v) for n, v in _pairs if v is not None]
+check("Production ranks on its live record: among Production rows with a live return, the higher live return sits higher",
+      all((board.index(a_[0]) < board.index(b_[0])) == (a_[1] > b_[1]) for i, a_ in enumerate(_pairs) for b_ in _pairs[i + 1:] if a_[1] != b_[1]), True)
 
 print("\none plain verdict per row")
 verdicts = re.findall(r'data-l="Verdict"><span class="sig [a-z]" data-verdict="([a-z-]+)">', board)

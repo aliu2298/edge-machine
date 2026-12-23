@@ -136,9 +136,11 @@ def live_pair(key, blob):
         return None
     t = PO.lane_live(key, blob)
     pair = (blob.get("pairs") or {}).get(key) or {}
-    days = sorted(str(o.get("ko") or "")[:10] for o in (pair.get("orders") or []) if o.get("st") in PL.SETTLED and o.get("ko"))
+    rows = PO.lane_rows(key, blob) if key in PO.FRESH else (pair.get("orders") or [])      # a fresh record (a stake raise, a relaunch) spans only its own orders
+    days = sorted(str(o.get("ko") or "")[:10] for o in rows if o.get("st") in PL.SETTLED and o.get("ko"))
+    since = str(PO.FRESH[key])[:10] if key in PO.FRESH else str(pair.get("entered") or "")[:10] or None
     return dict(won=t["won"], lost=t["lost"], n=t["n"], roi=t["roi"], num=t["num"], den=t["den"], flat=t["flat"], first=days[0] if days else None,
-                last=days[-1] if days else None, since=str(pair.get("entered") or "")[:10] or None)
+                last=days[-1] if days else None, since=since)
 
 
 def live_of(row, blob):
@@ -295,11 +297,40 @@ def _rec_cells(row, live):
     return rec, row["roi_html"], f'{row["n"]}{read}'
 
 
+def _raised_key(r):
+    """The pair key when this row's lane started a fresh live record at a stake raise (production_overview.RAISED_FRESH), else None."""
+    import lane_names
+    import production_overview as PO
+    key = lane_names.PAIRS.get(r["source"]) or f'{r["source"]}|{r["sport"]}'
+    return key if r["prod"] and key in PO.RAISED_FRESH else None
+
+
+def _raised_history(r):
+    """Under a raised-stake lane: each earlier period of its live record, dated and with its own record, kept as history (the live record above starts again at
+    the latest raise). A lane raised twice shows two. No amount."""
+    import production_live as PL
+    import production_overview as PO
+    key = _raised_key(r)
+    runs = PO.lane_runs(key, PL.load()) if key else []
+    if not runs:
+        return ""
+    bits = []
+    for name, rec, first, last, _lo, _hi in runs:
+        roi = f', {_fmt_roi(rec["roi"] * 100)}' if rec.get("roi") is not None else ""
+        bits.append(f'{esc(name.capitalize())} ({esc(PO._day(first))} – {esc(PO._day(last))}): {rec["won"]}–{rec["lost"]}{roi} live')
+    import raised_stakes as RS
+    return (f'<p class="sm mut sp-raised-history"><b>{esc(RS.label(key) or "Raised stake")} from {esc(PO._day(PO.FRESH[key]))}.</b> The live record starts again there. '
+            f'Earlier, kept as history: {"; ".join(bits)}.</p>')
+
+
 def _summary(r, section, live):
     rec, roi, settled = _rec_cells(r, live)
+    import raised_stakes as RS
+    rk = _raised_key(r)
+    badge = (f'<span class="badge stage raised" title="The live follower trades this rule at a raised stake">{esc(RS.label(rk) or "Raised stake")}</span>' if rk else "")
     ctrl = r["control"] or '<span class="mut">—</span>'
     return (f'<summary class="sp-line is-board"><span class="sp-cell sp-c-name"><span class="sp-chev" aria-hidden="true">›</span>'
-            f'<b class="sp-name" title="{esc(r["name"])}">{esc(r["name"])}</b><span class="sr-only"> · Rule details</span></span>'
+            f'<b class="sp-name" title="{esc(r["name"])}">{esc(r["name"])}</b>{badge}<span class="sr-only"> · Rule details</span></span>'
             f'<span class="sp-cell sp-c-market" data-l="Section">{esc(section)}</span>'
             f'<span class="sp-cell sp-c-stage" data-l="Stage">{esc(STAGE_WORD[classify(r)])}</span>'
             f'<span class="sp-cell num" data-l="Record">{rec}</span>'
@@ -316,6 +347,9 @@ def row_html(r, section, live=None):
     if "Frozen" in r["badges"]:
         frozen = '<p class="sm mut">Frozen: the rule was fixed the day it was registered and has not changed.</p>'
     body = r["body"].replace('<div class="sp-details-body">', f'<div class="sp-details-body">{frozen}', 1) if frozen else r["body"]
+    hist = _raised_history(r)
+    if hist:
+        body = body.replace('<div class="sp-details-body">', f'<div class="sp-details-body">{hist}', 1)
     return (f'<details class="{cls}"{attrs} data-source="{esc(r["source"])}" data-stage="{esc(classify(r))}">'
             f'{_summary(r, section, live)}{body}{r["why"]}')
 
