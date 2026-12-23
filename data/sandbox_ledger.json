@@ -8,13 +8,13 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 283,
-    "picked": 283
+    "offered": 234,
+    "picked": 234
    },
-   "kalshi_venue": 283
+   "kalshi_venue": 234
   },
   "commodities_fav": {
-   "kalshi_venue": 150
+   "kalshi_venue": 110
   },
   "cricket": {
    "kalshi_venue": 9,
@@ -27,16 +27,16 @@
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 295,
+    "offered": 425,
     "picked": 0
    },
-   "kalshi_venue": 295
+   "kalshi_venue": 425
   },
   "economics": {
    "kalshi_venue": 34
   },
   "finance": {
-   "kalshi_venue": 38
+   "kalshi_venue": 43
   },
   "mma": {
    "kalshi_venue": 0,
@@ -51,13 +51,13 @@
    "polymarket_us_priced": 14
   },
   "nhl_pl": {
-   "kalshi_venue": 0
+   "kalshi_venue": 1
   },
   "nhl_rest": {
    "kalshi_venue": 14
   },
   "soccer": {
-   "kalshi_venue": 27,
+   "kalshi_venue": 34,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -295,7 +295,7 @@
    "kalshi_venue": 0,
    "polymarket_us": 40,
    "polymarket_us_listed": 69,
-   "polymarket_us_priced": 49
+   "polymarket_us_priced": 47
   },
   "tennis_combo": {
    "combo": 0,
@@ -310,31 +310,31 @@
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-23T23:07:21+00:00",
-   "commodities": "2026-12-23T23:07:21+00:00",
-   "commodities_fav": "2026-12-23T23:07:21+00:00",
-   "cricket": "2026-12-23T23:07:21+00:00",
-   "crypto": "2026-12-23T23:07:21+00:00",
-   "crypto_fav": "2026-12-23T23:07:21+00:00",
-   "economics": "2026-12-23T23:07:21+00:00",
-   "finance": "2026-12-23T23:07:21+00:00",
+   "boxing": "2026-12-23T23:16:04+00:00",
+   "commodities": "2026-12-23T23:16:04+00:00",
+   "commodities_fav": "2026-12-23T23:16:04+00:00",
+   "cricket": "2026-12-23T23:16:04+00:00",
+   "crypto": "2026-12-23T23:16:04+00:00",
+   "crypto_fav": "2026-12-23T23:16:04+00:00",
+   "economics": "2026-12-23T23:16:04+00:00",
+   "finance": "2026-12-23T23:16:04+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-23T23:07:21+00:00",
-   "nhl_pl": "2026-12-23T02:33:42+00:00",
-   "nhl_rest": "2026-12-23T23:07:21+00:00",
-   "soccer": "2026-12-23T23:07:21+00:00",
-   "soccer_btts": "2026-12-23T23:07:21+00:00",
+   "nfl": "2026-12-23T23:16:04+00:00",
+   "nhl_pl": "2026-12-23T23:16:04+00:00",
+   "nhl_rest": "2026-12-23T23:16:04+00:00",
+   "soccer": "2026-12-23T23:16:04+00:00",
+   "soccer_btts": "2026-12-23T23:16:04+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-23T23:07:21+00:00",
+   "soccer_corners": "2026-12-23T23:16:04+00:00",
    "soccer_ftts": "2026-12-21T20:02:44+00:00",
-   "soccer_o15": "2026-12-23T23:07:21+00:00",
+   "soccer_o15": "2026-12-23T23:16:04+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-23T23:07:21+00:00",
+   "soccer_o25": "2026-12-23T23:16:04+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-23T23:07:21+00:00",
+   "soccer_p05": "2026-12-23T23:16:04+00:00",
    "soccer_p05_cup": "2026-12-20T19:54:04+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
    "soccer_team1": "2026-12-21T19:43:41+00:00",
@@ -343,10 +343,10 @@
    "soccer_team2": "2026-12-21T19:43:41+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-23T23:07:21+00:00",
+   "soccer_u35": "2026-12-23T23:16:04+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-23T23:07:21+00:00",
+   "tennis": "2026-12-23T23:16:04+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1436,7 +1436,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-23T23:07:21+00:00",
+   "at": "2026-12-23T23:16:04+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1457,7 +1457,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5563,
+  "runs": 5564,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1469,7 +1469,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-23T23:07:50+00:00"
+  "updated": "2026-12-23T23:16:34+00:00"
  },
  "quotes": [
   {
@@ -227729,40 +227729,6 @@
    "venue_start": null
   },
   {
-   "bet": false,
-   "date": "2026-12-16",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-itfme-isabec-stesto-2026-12-16",
-   "label": "Isaac Becroft vs Stefan Storch",
-   "liquidity": null,
-   "logged": "2026-12-16T18:33:48+00:00",
-   "market_id": "aec-itfme-isabec-stesto-2026-12-16",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.96,
-   "price_b": 0.05,
-   "price_draw": null,
-   "prob_a": 0.955,
-   "result": "a",
-   "settled": "2026-12-16T23:07:58+00:00",
-   "side_a": "Isaac Becroft",
-   "side_b": "Stefan Storch",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-16T21:00:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "itfme",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/itfme-isabec-stesto-2026-12-16",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
    "bet": true,
    "close_at": "2026-12-16T20:04:04+00:00",
    "close_price": 0.05,
@@ -373272,10 +373238,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 28641,
-   "brier_sum": 5194.067011829766,
+   "brier_n": 28642,
+   "brier_sum": 5194.0690368297655,
    "pnl": 0.0,
-   "quotes": 29356,
+   "quotes": 29357,
    "settled": 0,
    "staked": 0.0,
    "won": 0
