@@ -42,5 +42,13 @@ for src in ("econ_nc_yes", "finance_spx_nc_no"):
     check(f"{src}: the Daily Markets row says Raised stake and keeps the earlier run as history", (("Raised stake" in seg[:1500]), "sp-raised-history" in seg), (True, True))
 check("no dollar amount in the history lines", re.search(r"\$\d", " ".join(re.findall(r'sp-raised-history">.*?</p>', html))), None)
 
+print("\na stake raise restarts the live record, never the paper one (2026-12-23)")
+import re as _re
+for _src, _since in (("econ_nc_yes", "Oct 20"), ("finance_spx_nc_no", "Nov 8")):
+    _seg = html[html.index(f'data-source="{_src}"'):][:2500]
+    _m = _re.search(r"Paper (\d+)–(\d+)</small>", _seg)
+    check(f'{_src}: the paper record keeps its full count and true start ("since {_since}"), not just the bets since the raise',
+          (bool(_m) and int(_m.group(1)) + int(_m.group(2)) >= 20, f"since {_since}" in _seg), (True, True))
+
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)
