@@ -37,7 +37,7 @@ LANES = {
     "swing15_s3": ("15-minute favourite at 5 minutes left", "2026-11-09", "15-Minute"),
 }
 # A lane that went LIVE later than its paper rule started (2026-11-29): its name carries the live date, its paper record keeps `start`.
-LIVE_FROM = {"sw15c2_10": "2026-11-18"}
+LIVE_FROM = {}                                   # the S&P 500 opening sweep (live Nov 18 – Dec 22) is back in the Sandbox: named from its rule start again
 # A lane whose live record is an own-state lane read from its executor's public decisions (production_live), not an order-placing pair.
 OWN_LIVE = {"sw15c2_10": "sp_sweep"}
 # The Production pair a lane's live record is read under, where it is not "<source>|<the row's sport>".

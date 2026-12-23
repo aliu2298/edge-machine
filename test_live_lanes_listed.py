@@ -43,8 +43,8 @@ for f, lanes in sorted(PL.LIVE_FEEDS.items()):
 print("\nthe S&P 500 opening sweep")
 rows = PL.sp_sweep_rows()
 check("its live rows are the executor's entered windows", len(rows) > 0, True)
-check("it runs as an own-state lane, counted in the shared Production count",
-      ("sp_sweep" in PO.OWN_RUNNING, production.LAST_COUNT.get("total", 0) >= 1), (True, True))
+check("it is a Retired own-state lane since Dec 22 (back in the Sandbox), not a running one",
+      ("sp_sweep" in PO.OWN_RUNNING, "sp_sweep" in PO.OWN_RETIRED, PL.ENDED_LANES.get("sp_sweep")), (False, True, "Dec 22"))
 t = PO.tally(rows, True)
 check("its line on the page carries its live record", f'{t["won"]}–{t["lost"]}' in text, True)
 fake = os.path.join(ROOT, "data", "_tmp_sweep_test.json")
@@ -68,9 +68,9 @@ print("\nDaily Markets: one live row, the paper record beside it")
 import swing15_build as S
 cards, _note = S.c2_block(None)
 row = next((c for c in cards if 'id="sw15-c2_10"' in c), "")
-check("the 10c row is the live lane, stage Production, named from Nov 18, its paper from Nov 14 beside it",
-      ('data-stage="production"' in row, "10c sell 3x · from Nov 18" in row, "Production · live" in row, "paper " in row, "· paper ·" in row.split("sp-details-body")[1][:400]),
-      (True, True, True, True, False))
+check("the 10c row is a Sandbox row again (2026-12-22), named from Nov 14, its live run kept inside it as history, no stop line",
+      ('data-stage="sandbox"' in row, "10c sell 3x · from Nov 14" in row, "Production · live" in row, "Live run, Nov 18 – Dec 22" in row, "Stop line" in row),
+      (True, True, False, True, False))
 check("no guarded phrase", __import__("sandbox_audit").COPY_RE.search(row + html), None)
 
 print("\n" + ("ALL PASS" if not FAILS else f"{len(FAILS)} FAILED"))

@@ -49,9 +49,9 @@ dec = {"decisions": {
 f = tempfile.mktemp(suffix=".json")
 json.dump(dec, open(f, "w"))
 html = WB.live_trial_html(C2, led, f)
-check("three windows, two live fills, the first +233.3% and the second -100%: mean +66.7%", ("<td data-l=\"Windows\" class=\"num\">3</td>" in html, "+66.7%" in html), (True, True))
+check("three windows, two live fills, the first +233.3% and the second -100%: stake-weighted +57.9% (not the +66.7% plain mean)", ("<td data-l=\"Windows\" class=\"num\">3</td>" in html, "+57.9%" in html, "+66.7%" in html), (True, True, False))
 check("both rows are shown, the paper row on the same windows", ("<td data-l=\"Row\">Live</td>" in html, "Paper, the same windows" in html), (True, True))
-check("rest time and review rule on the page", ("Median time from the open to both bids resting: 1.4 s" in html, "Review at 10 live fills, decide at 30" in html), (True, True))
+check("rest time and review rule on the page", ("Median time from the open to both bids resting: 1.4 s" in html, "pulled by decision" in html), (True, True))
 check("public copy: no dollar amount, no guarded phrase", ("$" in html, sandbox_audit.COPY_RE.findall(html)), (False, []))
 check("the 10c row carries it, the retired rows do not", ("Live trial" in WB.section(__import__("swing15").load()).split('id="sw15-archive"')[0]), True)
 

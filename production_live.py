@@ -18,7 +18,7 @@ GAP_BETS = 1.0              # a gap beyond about one bet is explained
 SETTLED = ("won", "lost")
 LANE_NAMES = {"o35_cheap_no": "Over 3.5 cheap NO", "nba_wm_yes": "NBA margin YES · all live since Nov 3 (pooled rules)", "nba_wm_nofade": "NBA margin NO · all live since Nov 3 (pooled rules)",
               "top5_dip": "Top-5 goalless dip", "arg_dip": "Argentina goalless dip",
-              "sp_sweep": "S&P 500 opening sweep, 10c sell 3x · from Nov 18",
+              "sp_sweep": "S&P 500 opening sweep, 10c sell 3x · from Nov 14",
               "momentum_k5": "Momentum 30-day · Kalshi 5 · Nov 30 rules"}
 MOMENTUM = "momentum_k5"            # a book of holdings, not single bets: it has its own row with its paper twin and SPY beside it (momentum_table)
 CLUSTERED = ("commodities_fav", "crypto_fav")    # the paper record counts one result per market-day (a day's rungs grade together)
@@ -479,7 +479,7 @@ LISTING_NOTES = {"btts_sa_arg|soccer_btts": "A new Production listing of the Arg
                  "A new version of the retired Corners total · favourite-side NO (v2): the other side of the same selection, nothing retuned (the YES on the same "
                  "rung, a match with a favourite of 55% or better). Very thin evidence: 20 paper bets on 9 matches, +42% after fees, up in both halves; the "
                  "every-match control is +16% on 59 bets but on only 11 matches. Small stake; review at 10 settled live bets, decision at 30."}
-ENDED_LANES = {"o35_cheap_no": "Nov 6", "top5_dip": "Nov 16", "nba_wm_yes": "Nov 28", "nba_wm_nofade": "Nov 28"}      # own-state lanes back in the Sandbox: their live fills stay as history
+ENDED_LANES = {"o35_cheap_no": "Nov 6", "top5_dip": "Nov 16", "nba_wm_yes": "Nov 28", "nba_wm_nofade": "Nov 28", "sp_sweep": "Dec 22"}      # own-state lanes back in the Sandbox: their live fills stay as history
 
 
 def pulled_table(live_blob, name):
