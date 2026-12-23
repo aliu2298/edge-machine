@@ -46,6 +46,9 @@ RULE = ("Whenever an active lane (Production or Sandbox, the set on the leaderbo
 WEAKNESS = ("The board's own week-to-week test is 2 of 6 (last week's top quarter of names has not beaten the bottom "
             "quarter the next week), and the spike board's is 1 of 2: hot names have not stayed hot. This lane is that "
             "test with prices attached.")
+# Dated note (2026-12-23): the past picks and record stand as logged; nothing is re-chosen.
+DATA_NOTE = ("Note, Dec 23, 2026: until this date the board left out bets settled more than 45 days earlier, so some past "
+             "top-10 lists were built on incomplete data. Past entries and the record stay as logged; new entries use the full data.")
 LISTS = ("entries", "mirror", "pool")    # Superpack (top 10), baseline (b) bottom 10, baseline (a) every active-lane bet
 
 

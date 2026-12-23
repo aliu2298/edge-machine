@@ -693,6 +693,22 @@ def load_archive(path=None):
     return out
 
 
+def load_with_archive(data_dir=None):
+    """The ledger file with every archived bet back among its quotes: THE loader for a reader outside the tracker (2026-12-23).
+
+    prune() moves a settled bet out of data/sandbox_ledger.json after RETAIN_DAYS, so a reader of that file alone loses a
+    lane's older bets without a word. One row per id, the live row first. The compact price rows stay in `_archive`; they
+    are not bets. Read-only: never pass the result to save(). A missing or malformed ledger raises, as a plain read does."""
+    data_dir = data_dir or os.path.dirname(LEDGER)
+    with open(os.path.join(data_dir, "sandbox_ledger.json")) as f:
+        d = json.load(f)
+    archive = load_archive(os.path.join(data_dir, "sandbox_archive"))
+    quotes = d.get("quotes") or []
+    live = {q.get("id") for q in quotes}
+    old = [q for q in bet_rows({"quotes": [], "_archive": archive}) if q.get("id") not in live]
+    return dict(d, quotes=quotes + old, _archive=[q for q in archive if not q.get("bet")])
+
+
 def all_bets(d):
     """Ledger rows plus archived settled bets — everything a judgement may read.
 
