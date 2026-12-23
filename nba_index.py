@@ -232,7 +232,8 @@ def fade_rows(state):
             ctl = dict(n=c["n"], won=c["won"], ret=c["roi"], label=f"every game {sec} over")
         elif kind != "control":
             cl = Q.fade_lane(Q.lane(sec, d, True))
-            c = B.live_stats(B._picks(state, cl))
+            end = Q.LATE_ON.get(fl, "9999")                               # 2026-12-22: a retired fade's control stops on its retired night
+            c = B.live_stats([p for p in B._picks(state, cl) if p.get("night", "") < end])
             frozen = cl in Q.FADE_RETIRED                          # 2026-12-10: that fade retired; its record is frozen, not computed on
             ctl = dict(n=c["n"], won=c["won"], ret=c["roi"],
                        label=f"every game fade · frozen at its {Q.LATE_ON[cl]} retirement" if frozen else "every game fade")
