@@ -2,12 +2,12 @@
  "balances": {
   "kalshi": "OK",
   "polymarket": "unknown",
-  "read_at": "2026-12-22T00:06",
+  "read_at": "2026-12-23T00:02",
   "rule": "LOW under the threshold set on the server"
  },
  "engine": {
-  "beat_age_s": 89,
-  "cycle": 4,
+  "beat_age_s": 29,
+  "cycle": 10,
   "last_error": null,
   "mode": "LIVE",
   "service_active": true,
@@ -22,17 +22,17 @@
  "feeds": {
   "production": {
    "actionable": 0,
-   "age_min": 11,
+   "age_min": 9,
    "leads": 0,
    "problems": 0,
    "status": "HTTP 200"
   },
   "production_btts_arg": {
    "actionable": 0,
-   "age_min": null,
+   "age_min": 32,
    "leads": 0,
    "problems": 0,
-   "status": "unavailable (FeedUnauthorised)"
+   "status": "HTTP 304 (cached)"
   },
   "production_econ": {
    "actionable": 0,
@@ -51,7 +51,7 @@
   "production_nba_qlines_2h_over_value": {
    "actionable": 0,
    "age_min": 22,
-   "leads": 3,
+   "leads": 0,
    "problems": 0,
    "status": "HTTP 304 (cached)"
   },
@@ -65,14 +65,14 @@
   "production_nba_qlines_2h_under_cushion": {
    "actionable": 0,
    "age_min": 22,
-   "leads": 1,
+   "leads": 0,
    "problems": 0,
    "status": "HTTP 304 (cached)"
   },
   "production_nba_qlines_2h_under_value": {
    "actionable": 0,
    "age_min": 22,
-   "leads": 1,
+   "leads": 0,
    "problems": 0,
    "status": "HTTP 304 (cached)"
   },
@@ -86,7 +86,7 @@
   "production_nba_qlines_fade_4q": {
    "actionable": 0,
    "age_min": 22,
-   "leads": 1,
+   "leads": 0,
    "problems": 0,
    "status": "HTTP 304 (cached)"
   },
@@ -117,13 +117,13 @@
   "state": "ok"
  },
  "orders_24h": {
-  "kalshi": 1
+  "kalshi": 2
  },
  "pnl_sign": {
   "today": "down",
-  "yesterday": "unknown"
+  "yesterday": "up"
  },
- "published_at": "2026-12-22T23:23:03+00:00",
+ "published_at": "2026-12-23T00:23:02+00:00",
  "schema": 1,
  "security": {
   "checked_age_min": 3,
@@ -133,7 +133,7 @@
   "status": "red"
  },
  "server": {
-  "backup_age_h": 16.9,
+  "backup_age_h": 17.9,
   "disk_pct": 42,
   "jobs": {
    "bot-backup": {
@@ -149,6 +149,6 @@
     "timer": "active"
    }
   },
-  "mem_free_mb": 550
+  "mem_free_mb": 547
  }
 }
