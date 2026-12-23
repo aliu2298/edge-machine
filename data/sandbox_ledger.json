@@ -4,14 +4,14 @@
    "kalshi_venue": 5,
    "polymarket_us": 9,
    "polymarket_us_listed": 9,
-   "polymarket_us_priced": 7
+   "polymarket_us_priced": 8
   },
   "commodities": {
    "cmd_market": {
-    "offered": 270,
-    "picked": 270
+    "offered": 330,
+    "picked": 330
    },
-   "kalshi_venue": 270
+   "kalshi_venue": 330
   },
   "commodities_fav": {
    "kalshi_venue": 380
@@ -36,7 +36,7 @@
    "kalshi_venue": 31
   },
   "finance": {
-   "kalshi_venue": 15
+   "kalshi_venue": 0
   },
   "mma": {
    "kalshi_venue": 0,
@@ -57,7 +57,7 @@
    "kalshi_venue": 11
   },
   "soccer": {
-   "kalshi_venue": 43,
+   "kalshi_venue": 54,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -295,7 +295,7 @@
    "kalshi_venue": 0,
    "polymarket_us": 40,
    "polymarket_us_listed": 69,
-   "polymarket_us_priced": 33
+   "polymarket_us_priced": 35
   },
   "tennis_combo": {
    "combo": 0,
@@ -310,31 +310,31 @@
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-23T18:28:07+00:00",
-   "commodities": "2026-12-23T18:28:07+00:00",
-   "commodities_fav": "2026-12-23T18:28:07+00:00",
-   "cricket": "2026-12-23T18:28:07+00:00",
-   "crypto": "2026-12-23T18:28:07+00:00",
-   "crypto_fav": "2026-12-23T18:28:07+00:00",
-   "economics": "2026-12-23T18:28:07+00:00",
+   "boxing": "2026-12-23T18:35:50+00:00",
+   "commodities": "2026-12-23T18:35:50+00:00",
+   "commodities_fav": "2026-12-23T18:35:50+00:00",
+   "cricket": "2026-12-23T18:35:50+00:00",
+   "crypto": "2026-12-23T18:35:50+00:00",
+   "crypto_fav": "2026-12-23T18:35:50+00:00",
+   "economics": "2026-12-23T18:35:50+00:00",
    "finance": "2026-12-23T18:28:07+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-23T18:28:07+00:00",
+   "nfl": "2026-12-23T18:35:50+00:00",
    "nhl_pl": "2026-12-23T02:33:42+00:00",
-   "nhl_rest": "2026-12-23T18:28:07+00:00",
-   "soccer": "2026-12-23T18:28:07+00:00",
-   "soccer_btts": "2026-12-23T18:28:07+00:00",
+   "nhl_rest": "2026-12-23T18:35:50+00:00",
+   "soccer": "2026-12-23T18:35:50+00:00",
+   "soccer_btts": "2026-12-23T18:35:50+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-23T18:28:07+00:00",
+   "soccer_corners": "2026-12-23T18:35:50+00:00",
    "soccer_ftts": "2026-12-21T20:02:44+00:00",
-   "soccer_o15": "2026-12-23T18:28:07+00:00",
+   "soccer_o15": "2026-12-23T18:35:50+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-23T18:28:07+00:00",
+   "soccer_o25": "2026-12-23T18:35:50+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-23T18:28:07+00:00",
+   "soccer_p05": "2026-12-23T18:35:50+00:00",
    "soccer_p05_cup": "2026-12-20T19:54:04+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
    "soccer_team1": "2026-12-21T19:43:41+00:00",
@@ -343,10 +343,10 @@
    "soccer_team2": "2026-12-21T19:43:41+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-23T18:28:07+00:00",
+   "soccer_u35": "2026-12-23T18:35:50+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-23T18:28:07+00:00",
+   "tennis": "2026-12-23T18:35:50+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1436,7 +1436,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-23T18:28:07+00:00",
+   "at": "2026-12-23T18:35:50+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1457,7 +1457,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5542,
+  "runs": 5543,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1469,7 +1469,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-23T18:28:37+00:00"
+  "updated": "2026-12-23T18:36:20+00:00"
  },
  "quotes": [
   {
@@ -214626,40 +214626,6 @@
   {
    "bet": false,
    "date": "2026-12-16",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-atpdb-kravchkrutyk-arnabomarman-2026-12-13",
-   "label": "Kravchenko G / Krutykh O vs Arnaboldi F / Martin Manzano J C",
-   "liquidity": null,
-   "logged": "2026-12-16T13:25:30+00:00",
-   "market_id": "aec-atpdb-kravchkrutyk-arnabomarman-2026-12-13",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.64,
-   "price_b": 0.37,
-   "price_draw": null,
-   "prob_a": 0.635,
-   "result": "a",
-   "settled": "2026-12-16T18:34:21+00:00",
-   "side_a": "Kravchenko G / Krutykh O",
-   "side_b": "Arnaboldi F / Martin Manzano J C",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-16T14:40:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "atpdb",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/atpdb-kravchkrutyk-arnabomarman-2026-12-13",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-16",
    "edge": 0.0,
    "id": "cmd_market:KXBRENTD-26DEC1617-T87",
    "label": "Will the brent crude oil close price be above 87 USD/Bbl on December 16, 2026 at 5:00 PM E",
@@ -218024,40 +217990,6 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/itfme-jamcon-criroj-2026-12-16",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-16",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-itfwo-avarod-frabun-2026-12-16",
-   "label": "Ava Rodriguez vs Francesca Maguina Bunikowska",
-   "liquidity": null,
-   "logged": "2026-12-16T14:04:10+00:00",
-   "market_id": "aec-itfwo-avarod-frabun-2026-12-16",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.6,
-   "price_b": 0.41,
-   "price_draw": null,
-   "prob_a": 0.595,
-   "result": "a",
-   "settled": "2026-12-16T18:34:25+00:00",
-   "side_a": "Ava Rodriguez",
-   "side_b": "Francesca Maguina Bunikowska",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-16T15:08:32+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "itfwo",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/itfwo-avarod-frabun-2026-12-16",
    "venue": "polymarket_us",
    "venue_start": null
   },
@@ -376752,6 +376684,40 @@
    "url": "https://polymarket.us/event/itfme-roajon-sydzic-2026-12-24",
    "venue": "polymarket_us",
    "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-24",
+   "edge": -0.025,
+   "id": "polymarket_us:aec-itfwo-adelac-ekaagu-2026-12-24",
+   "label": "Adelina Lacinova vs Ekaterina Agureeva",
+   "liquidity": null,
+   "logged": "2026-12-23T18:35:49+00:00",
+   "market_id": "aec-itfwo-adelac-ekaagu-2026-12-24",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.86,
+   "price_b": 0.19,
+   "price_draw": null,
+   "prob_a": 0.835,
+   "result": null,
+   "settled": null,
+   "side_a": "Adelina Lacinova",
+   "side_b": "Ekaterina Agureeva",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.05,
+   "stake": 0.0,
+   "start": "2026-12-24T07:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "itfwo",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/itfwo-adelac-ekaagu-2026-12-24",
+   "venue": "polymarket_us",
+   "venue_start": null
   }
  ],
  "retired": {
@@ -377277,10 +377243,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 28581,
-   "brier_sum": 5183.388061829766,
+   "brier_n": 28583,
+   "brier_sum": 5183.685311829766,
    "pnl": 0.0,
-   "quotes": 29293,
+   "quotes": 29295,
    "settled": 0,
    "staked": 0.0,
    "won": 0
