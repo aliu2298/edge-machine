@@ -8,13 +8,13 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 184,
-    "picked": 184
+    "offered": 278,
+    "picked": 278
    },
-   "kalshi_venue": 184
+   "kalshi_venue": 278
   },
   "commodities_fav": {
-   "kalshi_venue": 120
+   "kalshi_venue": 170
   },
   "cricket": {
    "kalshi_venue": 12,
@@ -27,16 +27,16 @@
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 310,
+    "offered": 475,
     "picked": 0
    },
-   "kalshi_venue": 310
+   "kalshi_venue": 475
   },
   "economics": {
    "kalshi_venue": 30
   },
   "finance": {
-   "kalshi_venue": 49
+   "kalshi_venue": 39
   },
   "mma": {
    "kalshi_venue": 0,
@@ -57,7 +57,7 @@
    "kalshi_venue": 11
   },
   "soccer": {
-   "kalshi_venue": 42,
+   "kalshi_venue": 29,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -294,8 +294,8 @@
   "tennis": {
    "kalshi_venue": 0,
    "polymarket_us": 40,
-   "polymarket_us_listed": 61,
-   "polymarket_us_priced": 51
+   "polymarket_us_listed": 69,
+   "polymarket_us_priced": 57
   },
   "tennis_combo": {
    "combo": 0,
@@ -310,31 +310,31 @@
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-23T07:59:52+00:00",
-   "commodities": "2026-12-23T07:59:52+00:00",
-   "commodities_fav": "2026-12-23T07:59:52+00:00",
-   "cricket": "2026-12-23T07:59:52+00:00",
-   "crypto": "2026-12-23T07:59:52+00:00",
-   "crypto_fav": "2026-12-23T07:59:52+00:00",
-   "economics": "2026-12-23T07:59:52+00:00",
-   "finance": "2026-12-23T07:59:52+00:00",
+   "boxing": "2026-12-23T08:08:30+00:00",
+   "commodities": "2026-12-23T08:08:30+00:00",
+   "commodities_fav": "2026-12-23T08:08:30+00:00",
+   "cricket": "2026-12-23T08:08:30+00:00",
+   "crypto": "2026-12-23T08:08:30+00:00",
+   "crypto_fav": "2026-12-23T08:08:30+00:00",
+   "economics": "2026-12-23T08:08:30+00:00",
+   "finance": "2026-12-23T08:08:30+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-23T07:59:52+00:00",
+   "nfl": "2026-12-23T08:08:30+00:00",
    "nhl_pl": "2026-12-23T02:33:42+00:00",
-   "nhl_rest": "2026-12-23T07:59:52+00:00",
-   "soccer": "2026-12-23T07:59:52+00:00",
-   "soccer_btts": "2026-12-23T07:59:52+00:00",
+   "nhl_rest": "2026-12-23T08:08:30+00:00",
+   "soccer": "2026-12-23T08:08:30+00:00",
+   "soccer_btts": "2026-12-23T08:08:30+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-23T07:59:52+00:00",
+   "soccer_corners": "2026-12-23T08:08:30+00:00",
    "soccer_ftts": "2026-12-21T20:02:44+00:00",
-   "soccer_o15": "2026-12-23T07:59:52+00:00",
+   "soccer_o15": "2026-12-23T08:08:30+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-23T07:59:52+00:00",
+   "soccer_o25": "2026-12-23T08:08:30+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-23T07:59:52+00:00",
+   "soccer_p05": "2026-12-23T08:08:30+00:00",
    "soccer_p05_cup": "2026-12-20T19:54:04+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
    "soccer_team1": "2026-12-21T19:43:41+00:00",
@@ -343,10 +343,10 @@
    "soccer_team2": "2026-12-21T19:43:41+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-23T07:59:52+00:00",
+   "soccer_u35": "2026-12-23T08:08:30+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-23T07:59:52+00:00",
+   "tennis": "2026-12-23T08:08:30+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1436,7 +1436,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-23T07:59:52+00:00",
+   "at": "2026-12-23T08:08:30+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1457,7 +1457,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5504,
+  "runs": 5505,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1469,7 +1469,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-23T08:00:10+00:00"
+  "updated": "2026-12-23T08:08:49+00:00"
  },
  "quotes": [
   {
@@ -217109,40 +217109,6 @@
   },
   {
    "bet": false,
-   "date": "2026-12-16",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-itfwo-merhoe-ksemes-2026-12-16",
-   "label": "Merel Hoedt vs Ksenia Meshcheryakova",
-   "liquidity": null,
-   "logged": "2026-12-16T01:28:24+00:00",
-   "market_id": "aec-itfwo-merhoe-ksemes-2026-12-16",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.84,
-   "price_b": 0.17,
-   "price_draw": null,
-   "prob_a": 0.835,
-   "result": "a",
-   "settled": "2026-12-16T08:03:09+00:00",
-   "side_a": "Merel Hoedt",
-   "side_b": "Ksenia Meshcheryakova",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-16T04:00:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "itfwo",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/itfwo-merhoe-ksemes-2026-12-16",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
    "date": "2026-12-20",
    "edge": -0.0012,
    "id": "polymarket_us:aec-nfl-chi-buf-2026-12-19",
@@ -217568,74 +217534,6 @@
    "untraded": false,
    "url": "https://kalshi.com/markets/kxwti",
    "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-16",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-utr-djoale-muzhel-2026-12-14",
-   "label": "Djokic, Aleksandra vs Muzinic, Helena",
-   "liquidity": null,
-   "logged": "2026-12-16T01:46:12+00:00",
-   "market_id": "aec-utr-djoale-muzhel-2026-12-14",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.71,
-   "price_b": 0.3,
-   "price_draw": null,
-   "prob_a": 0.705,
-   "result": "b",
-   "settled": "2026-12-16T08:03:09+00:00",
-   "side_a": "Djokic, Aleksandra",
-   "side_b": "Muzinic, Helena",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-16T04:00:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "utr",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/utr-djoale-muzhel-2026-12-14",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-16",
-   "edge": -0.01,
-   "id": "polymarket_us:aec-utr-bremat-poumal-2026-12-14",
-   "label": "Bredschneijder, Mats vs Poulesquen, Malo",
-   "liquidity": null,
-   "logged": "2026-12-16T01:46:12+00:00",
-   "market_id": "aec-utr-bremat-poumal-2026-12-14",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.85,
-   "price_b": 0.17,
-   "price_draw": null,
-   "prob_a": 0.84,
-   "result": "a",
-   "settled": "2026-12-16T08:03:09+00:00",
-   "side_a": "Bredschneijder, Mats",
-   "side_b": "Poulesquen, Malo",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.02,
-   "stake": 0.0,
-   "start": "2026-12-16T04:00:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "utr",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/utr-bremat-poumal-2026-12-14",
-   "venue": "polymarket_us",
    "venue_start": null
   },
   {
@@ -218670,40 +218568,6 @@
    "bet": false,
    "date": "2026-12-16",
    "edge": -0.005,
-   "id": "polymarket_us:aec-itfwo-yinzha-jiaqwan-2026-12-16",
-   "label": "Ying Zhang vs Jiaqi Wang",
-   "liquidity": null,
-   "logged": "2026-12-16T02:49:07+00:00",
-   "market_id": "aec-itfwo-yinzha-jiaqwan-2026-12-16",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.34,
-   "price_b": 0.67,
-   "price_draw": null,
-   "prob_a": 0.335,
-   "result": "b",
-   "settled": "2026-12-16T08:03:13+00:00",
-   "side_a": "Ying Zhang",
-   "side_b": "Jiaqi Wang",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-16T05:30:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "itfwo",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/itfwo-yinzha-jiaqwan-2026-12-16",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-16",
-   "edge": -0.005,
    "id": "polymarket_us:aec-itfwo-yukmat-zeedes-2026-12-16",
    "label": "Yuka Matsumoto vs Zeel Desai",
    "liquidity": null,
@@ -218731,40 +218595,6 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/itfwo-yukmat-zeedes-2026-12-16",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-16",
-   "edge": -0.025,
-   "id": "polymarket_us:aec-utr-dilsam-tumkri-2026-12-14",
-   "label": "Dillon, Cooper Samuel vs Tumbas Kajgo, Kristian",
-   "liquidity": null,
-   "logged": "2026-12-16T02:49:07+00:00",
-   "market_id": "aec-utr-dilsam-tumkri-2026-12-14",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.44,
-   "price_b": 0.61,
-   "price_draw": null,
-   "prob_a": 0.415,
-   "result": "a",
-   "settled": "2026-12-16T08:03:15+00:00",
-   "side_a": "Dillon, Cooper Samuel",
-   "side_b": "Tumbas Kajgo, Kristian",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.05,
-   "stake": 0.0,
-   "start": "2026-12-16T05:30:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "utr",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/utr-dilsam-tumkri-2026-12-14",
    "venue": "polymarket_us",
    "venue_start": null
   },
@@ -218799,40 +218629,6 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/atpdb-loofsamrej-delanepadgha-2026-12-12",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-16",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-atpdb-baxdelage-bouzigsach-2026-12-12",
-   "label": "Bax F / Delage P vs Bouzige M / Sach T L",
-   "liquidity": null,
-   "logged": "2026-12-16T02:49:07+00:00",
-   "market_id": "aec-atpdb-baxdelage-bouzigsach-2026-12-12",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.55,
-   "price_b": 0.46,
-   "price_draw": null,
-   "prob_a": 0.545,
-   "result": "a",
-   "settled": "2026-12-16T08:03:16+00:00",
-   "side_a": "Bax F / Delage P",
-   "side_b": "Bouzige M / Sach T L",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-16T06:00:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "atpdb",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/atpdb-baxdelage-bouzigsach-2026-12-12",
    "venue": "polymarket_us",
    "venue_start": null
   },
@@ -371931,10 +371727,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 28426,
-   "brier_sum": 5158.537236829769,
+   "brier_n": 28432,
+   "brier_sum": 5159.748561829769,
    "pnl": 0.0,
-   "quotes": 29138,
+   "quotes": 29144,
    "settled": 0,
    "staked": 0.0,
    "won": 0
