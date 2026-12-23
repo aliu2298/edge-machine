@@ -31,7 +31,7 @@ check("and the Nov 17 run stays under Retired as history, 7-6, with a unique nam
       [("African qualifiers · underdog to score · Nov 16 rules (Nov 17 – Nov 17)", 7, 6)])
 check("the names are different", len({"African qualifiers · underdog to score · Nov 16 rules", "African qualifiers · underdog to score · Dec 3 rules"}), 2)
 check("its fills are in the pulled-pairs fold's reading too", K in PL.HISTORY_PAIRS, True)
-check("the African feed carries the underdog beside the NO on over 3.5", (f"{AFP.PAIRS['DOG'][0]}|{AFP.PAIRS['DOG'][1]}" in AFP._feed_pairs(), "afq_u35_80|soccer_u35_intl" in AFP._feed_pairs()), (True, True))
+check("the African feed carries the underdog; the NO on over 3.5 has no gate record (2026-12-23), so it is not named", (f"{AFP.PAIRS['DOG'][0]}|{AFP.PAIRS['DOG'][1]}" in AFP._feed_pairs(), "afq_u35_80|soccer_u35_intl" in AFP._feed_pairs()), (True, False))
 check("until the pair is switched on the page lists no African Production pair", AFP.pairs() if AFP.ENDED_ON else "running", {})
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 raise SystemExit(1 if FAILS else 0)
