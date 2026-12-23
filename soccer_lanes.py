@@ -542,8 +542,11 @@ def btts_sa_rows(state=None):
              f"A lead, not a tested rule: {BS.EVIDENCE}"),
             ("Record", "Paper at the Kalshi price, 7% fee. A fresh record from the first entry"),
         ])
-        r = row(f"btts_sa_{key}", "soccer_btts", f"{label} · BTTS {'NO' if control else 'YES'} · every match",
-                "BTTS", pick_record(picks), details, open_n=sum(p.get("status") == "open" for p in picks),
+        # 2026-12-22: the Argentina row is in Production on its own feed (btts_arg_production), no live bet yet; the paper record above is unchanged
+        import btts_arg_production as BAP
+        prod = key == "arg" and BAP.PAIR in BAP.pairs()
+        r = row(f"btts_sa_{key}", "soccer_btts", BAP.NAME if prod else f"{label} · BTTS {'NO' if control else 'YES'} · every match",
+                "BTTS", pick_record(picks), details, prod=prod, pair=BAP.PAIR if prod else None, open_n=sum(p.get("status") == "open" for p in picks),
                 gone=(f"Retired {gone['on']}: {gone['reason']}" if gone else None),
                 entries=entries_table(picks, [KICK, MATCH, PRICE, pct]))
         if gone:
