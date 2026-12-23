@@ -30,7 +30,7 @@ HEALTHY_HOURS = 3
 PAIRS = {LANE: NAME}
 NOTE = "The NO of the rung the 1Q over · filtered · value rule would buy; spread of 5c or less"
 # Plain disclosure, on the NBA page and the Production page (percentages only). Pre-registered in docs/prereg_nba_2h_lanes_production_2026-12-21.md.
-DISCLOSURE = ("Very thin evidence: 7 paper bets, 2 won, +24% after fees. It buys a cheap NO, so it loses more often than it wins and the return rests on a few big payouts; one bet either way changes its sign. Its sister lane on the plain rung is 2 won of 10, -21%. Books are thin, so the price read can be better than what fills, and the stake stays small. Review at 10 settled live bets; decision at 30.")
+DISCLOSURE = ("Very thin evidence: 7 paper bets, 2 won, +24% after fees. It buys a cheap NO, so it loses more often than it wins and the return rests on a few big payouts; one bet either way changes its sign. Its sister lane on the plain rung is 2 won of 10, -21%, and was retired on Dec 22. Books are thin, so the price read can be better than what fills, and the stake stays small. Review at 10 settled live bets; decision at 30.")
 
 
 def live(now=None):

@@ -115,9 +115,13 @@ DEC12_DECIDED_AT = {"qlines_1Q_under_cheap": 13}
 DEC18_RETIRED_ON = "2026-12-18"
 DEC18_DECIDED_AT = {"qlines_1H_under_cheap": 10, f"qlines_fade_{lane_v2('1H', 'over', 'cushion')}": 15, lane_v2("4Q", "over", "value"): 16,
                     lane_v2("4Q", "over", "cushion"): 15}                                                           # settled when decided
+# 2026-12-22 (Olu via the coordinator: "Retire 1Q over"): the plain 1Q over fade at 10 settled and below zero after fees. No entry from
+# DEC22_RETIRED_ON. Its value and cushion sisters (their own source rules, their own rows) and the every-game 1Q fade keep running.
+DEC22_RETIRED_ON = "2026-12-22"
+DEC22_DECIDED_AT = {f"qlines_fade_{lane('1Q', 'over')}": 10}                                                    # settled when decided
 LATE_DECIDED = {**{x: DEC11_RETIRED_ON for x in DEC11_DECIDED_AT}, **{x: DEC12_RETIRED_ON for x in DEC12_DECIDED_AT},
-                **{x: DEC18_RETIRED_ON for x in DEC18_DECIDED_AT}}
-LATE_DECIDED_AT = {**DEC11_DECIDED_AT, **DEC12_DECIDED_AT, **DEC18_DECIDED_AT}
+                **{x: DEC18_RETIRED_ON for x in DEC18_DECIDED_AT}, **{x: DEC22_RETIRED_ON for x in DEC22_DECIDED_AT}}
+LATE_DECIDED_AT = {**DEC11_DECIDED_AT, **DEC12_DECIDED_AT, **DEC18_DECIDED_AT, **DEC22_DECIDED_AT}
 LATE_ON = {**{x: DEC10_RETIRED_ON for x in DEC10_AT}, **LATE_DECIDED}    # lane -> first night with no entry
 DEC10_RULES = {x for x in LATE_ON if x in ALL_LANES or x in V2_LANES}          # the filtered rules among the Dec 10 and Dec 11 retirements
 FADE_RETIRED = {x for x in LATE_ON if x.startswith("qlines_fade_")}
