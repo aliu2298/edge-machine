@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T23:07Z",
+ "generated": "2026-12-23T00:07Z",
  "lane_note": "own-state lanes: each entry as a trade after fees (the lane's own fill, the sells it logged, the unsold remainder at the market's settled result); a bet is flat when exited at cost (within +-2% before or after fees), won above +2% after fees, else lost. Entries with a tip before 2026-11-06 18:07Z are reconstructed from the exchange order list; later ones use the sell fills the follower logged",
  "lanes": {
   "arg_dip": [
@@ -7039,6 +7039,11 @@
    "orders": [],
    "refused": {}
   },
+  "btts_sa_arg|soccer_btts": {
+   "entered": "2026-12-22T22:51:40+00:00",
+   "orders": [],
+   "refused": {}
+  },
   "challenger_won_here|tennis": {
    "entered": "2026-11-21T00:00:00+00:00",
    "orders": [
@@ -7115,6 +7120,11 @@
      "w": 1.02
     }
    ],
+   "refused": {}
+  },
+  "corners_fav_fade|soccer_corners": {
+   "entered": "2026-12-22T23:35:15+00:00",
+   "orders": [],
    "refused": {}
   },
   "econ_nc_yes|econ_daily": {
@@ -7624,17 +7634,27 @@
    "refused": {}
   },
   "nba_qlines_v2_2H_over_value|nba_2h": {
-   "entered": "2026-12-21T12:00:00+00:00",
-   "orders": [],
+   "entered": "2026-12-22T22:51:40+00:00",
+   "orders": [
+    {
+     "at": "2026-12-22",
+     "id": "nba_qlines_v2_2H_over_value:KXNBA2HTOTAL-26DEC22TORWAS-102",
+     "ko": "2026-12-23T00:00",
+     "r": null,
+     "side": "yes",
+     "st": "open",
+     "w": 1.0
+    }
+   ],
    "refused": {}
   },
   "nba_qlines_v2_2H_under_cushion|nba_2hu": {
-   "entered": "2026-12-21T12:00:00+00:00",
+   "entered": "2026-12-22T22:51:40+00:00",
    "orders": [],
    "refused": {}
   },
   "nba_qlines_v2_2H_under_value|nba_2hu": {
-   "entered": "2026-12-21T12:00:00+00:00",
+   "entered": "2026-12-22T22:51:40+00:00",
    "orders": [],
    "refused": {}
   },
@@ -7715,12 +7735,12 @@
    }
   },
   "qlines_fade_nba_qlines_v2_1Q_over_value|nba_1qu": {
-   "entered": "2026-12-21T12:00:00+00:00",
+   "entered": "2026-12-22T22:51:40+00:00",
    "orders": [],
    "refused": {}
   },
   "qlines_fade_qlines_4Q_over|nba_4qu": {
-   "entered": "2026-12-21T12:00:00+00:00",
+   "entered": "2026-12-22T22:51:40+00:00",
    "orders": [],
    "refused": {}
   },
