@@ -50,8 +50,8 @@ check("control: the favourite to score at 85c or more, the favourite only", sort
 check("no entry is added or changed: the pooled rules' counts stand", {k: len(v["picks"]) for k, v in state["rules"].items()}, {"T1": 5, "U35": 2, "O15": 3, "BTTS": 2})
 
 print("\nthe Production feed: two pairs, the follower's bands, no third leg")
-check("no Production pair since 2026-11-17 (Olu: back in the Sandbox); the feed still names the two legs, which the live book grades its held positions off",
-      (AFP.ENDED_ON, AFP.pairs(), sorted(AFP._feed_pairs())), ("2026-11-17", {}, ["afq_btts|soccer_btts_intl", "afq_dog_score|soccer_team1_intl", "afq_u35_80|soccer_u35_intl"]))
+check("no Production pair since 2026-11-17 (Olu: back in the Sandbox); the feed still names the two legs, which the live book grades its held positions off; the third has no gate record (2026-12-23), so it is not named",
+      (AFP.ENDED_ON, AFP.pairs(), sorted(AFP._feed_pairs())), ("2026-11-17", {}, ["afq_btts|soccer_btts_intl", "afq_dog_score|soccer_team1_intl"]))
 check("the Production page inputs add the quotes to the Sandbox side and nothing to the stage or the feed read",
       (len(AFP.page_inputs({"quotes": []}, {"pairs": {}}, {"leads": {}, "pairs": {}}, state, now=NOW)[0]["quotes"]) > 0,
        AFP.page_inputs({"quotes": []}, {"pairs": {}}, {"leads": {}, "pairs": {}}, state, now=NOW)[1:]), (True, ({"pairs": {}}, {"leads": {}, "pairs": {}})))
@@ -67,7 +67,7 @@ check("one BTTS lead, the Yes of the BTTS contract (kind btts)", [(l["bet"]["kin
 stale = AFP.feed(dict(state, last_run=(NOW - dt.timedelta(hours=6)).isoformat()), now=NOW)
 check("an unhealthy collector publishes no open lead", [l for l in stale["leads"].values() if l.get("status") == "pending"], [])
 empty = AFP.feed({"last_run": NOW.isoformat(), "error": None, "rules": {}}, now=NOW)
-check("idle between windows: a valid feed that names no match", (empty["leads"], sorted(empty["pairs"])), ({}, ["afq_btts|soccer_btts_intl", "afq_dog_score|soccer_team1_intl", "afq_u35_80|soccer_u35_intl"]))
+check("idle between windows: a valid feed that names no match", (empty["leads"], sorted(empty["pairs"])), ({}, ["afq_btts|soccer_btts_intl", "afq_dog_score|soccer_team1_intl"]))
 
 print("\nthe Soccer page: all of it under Internationals, the old rows retired, percentages only")
 rows = L.africa_rows(state)

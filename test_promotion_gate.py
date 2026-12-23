@@ -84,12 +84,31 @@ g = PG.grade("sr_c3|soccer_o25", lambda tk: [])
 check("with no prints at all a logged quote still counts, unconfirmed", (g["honest"]["n"] > 0, g["honest"]["confirmed"]), (True, 0))
 check("its figure after the exchange's fee is the gate's figure", g["honest_positive"], g["honest"]["roi"] > 0)
 
+print("a feed names only the pairs the gate has cleared (2026-12-23)")
+import datetime as dt
+import africa_goals_production as AFP
+import club82_production as C82
+check("cleared: a passing record", PG.cleared("x|y", dict(lanes={"x|y": rec()})), True)
+check("cleared: a failing record is not", PG.cleared("x|y", dict(lanes={"x|y": rec(roi=-0.2)})), False)
+check("cleared: no record is not", PG.cleared("x|y", dict(lanes={})), False)
+check("cleared: a grandfathered lane is", PG.cleared(sorted(PG.GRANDFATHERED)[0], dict(lanes={})), True)
+check("only_cleared drops the pair with no record", sorted(PG.only_cleared({"a|b": 1, "c|d": 2}, dict(lanes={"a|b": rec()}))), ["a|b"])
+real = PG.load()
+check("Club 82 has no gate record, so its feed names no pair", (C82.PAIR in real["lanes"], C82._feed_pairs()), (False, {}))
+check("Africa: the third leg has no record and is not named", "afq_u35_80|soccer_u35_intl" in AFP._feed_pairs(), False)
+check("Africa: the two legs with a waiver record are still named", sorted(AFP._feed_pairs()), sorted(AF[:2]))
+blob = C82.feed({"last_run": "2026-12-23T12:00:00+00:00", "rules": {C82.LANE: {"picks": []}}}, now=dt.datetime(2026, 12, 23, 12, 5, tzinfo=dt.timezone.utc))
+check("the Club 82 feed publishes no Production pair", blob.get("pairs"), {})
+for mod in (C82, AFP):
+    check(f"{mod.__name__}: every pair its feed names is cleared by the record", [k for k in mod._feed_pairs() if not PG.cleared(k, real)], [])
+
 print("pages do not read the gate record")
 root = os.path.dirname(os.path.abspath(__file__))
 readers = sorted(os.path.basename(p) for p in glob.glob(os.path.join(root, "*.py"))
                  if os.path.basename(p) != "promotion_gate.py" and not os.path.basename(p).startswith("test_")
                  and any(x in open(p).read() for x in ("import promotion_gate", "promotion_gate.json", "from promotion_gate")))
-check("no page builder or other module imports it", readers, [])
+FEEDS_THAT_ASK = ["africa_goals_production.py", "club82_production.py"]    # feeds ask the gate before naming a pair; pages never do
+check("no page builder or other module imports it (the two feeds that ask the gate excepted)", [r for r in readers if r not in FEEDS_THAT_ASK], [])
 
 print()
 if FAILS:

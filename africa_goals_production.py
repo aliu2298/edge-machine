@@ -48,8 +48,9 @@ LABELS = {src: name for src, _s, name in PAIRS.values()}
 
 def _feed_pairs():
     """The two legs as the feed still publishes them: the live book GRADES positions it already holds off this file (2026-11-17), though it refuses new ones."""
-    return {f"{src}|{sport}": dict(stage="production", ready_at=PROMOTED, promoted_at=PROMOTED, by_hand=MOVED_ON)
-            for src, sport, _n in PAIRS.values()}
+    import promotion_gate as PG                # 2026-12-23: a leg with no passing gate record is not named (the third leg has none)
+    return PG.only_cleared({f"{src}|{sport}": dict(stage="production", ready_at=PROMOTED, promoted_at=PROMOTED, by_hand=MOVED_ON)
+                            for src, sport, _n in PAIRS.values()})
 
 
 def pairs():

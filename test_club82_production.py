@@ -5,6 +5,8 @@ import re
 import sys
 
 import club82_production as C
+import fillsim as F
+import promotion_gate as PG
 import sandbox_audit
 
 FAILS = []
@@ -33,7 +35,11 @@ def state(picks, last="2026-12-03T13:16:00+00:00", error=None):
 
 
 check("the pair is team 2+ on the soccer_team2 claim", (C.PAIR, C.SPORT, C.RUNG), ("club82_v2_tt15_value|soccer_team2", "soccer_team2", 1.5))
-check("the page lists nothing until GO_LIVE; the feed names the pair always", (C.pairs(), list(C._feed_pairs())), ({}, [C.PAIR]))
+check("the page lists nothing until GO_LIVE; the feed names no pair while the gate has no record (2026-12-23)", (C.pairs(), C._feed_pairs()), ({}, {}))
+check("... and an entry then publishes no lead", C.feed(state([row()]), now=NOW)["leads"], {})
+REAL_LOAD = PG.load
+PG.load = lambda: {"lanes": {C.PAIR: dict(rules=F.VERSION, honest_positive=True, evidence=True)}}      # a passing gate record, for the rest of the file
+check("with a passing record the feed names the pair", list(C._feed_pairs()), [C.PAIR])
 f = C.feed(state([row()]), now=NOW)
 leads = list(f["leads"].values())
 check("an open entry from the feed start is one lead on the pair", (len(leads), leads[0]["pair"] if leads and "pair" in leads[0] else C.PAIR, f["lane"], f["version"]), (1, C.PAIR, C.LANE, "club82-v1"))
@@ -57,6 +63,7 @@ finally:
     C.GO_LIVE = ORIG
 text = C.NAME + " " + C.NOTE
 check("public text has no dollar figure, no owner name and passes the guarded phrases", (re.search(r"\$\d", text), re.search(r"\b(Olu|Aliu)\b", text), sandbox_audit.COPY_RE.search(text)), (None, None, None))
+PG.load = REAL_LOAD
 check("the committed ledger builds a feed", C.feed(C.load(), now=NOW)["pairs"] is not None, True)
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)
