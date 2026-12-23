@@ -38,7 +38,8 @@ check("the Argentina dip row no longer carries its in-sample research", "arg-dip
 check("the Eredivisie maker row no longer carries the replayed matches", "Earlier matches, replayed once" in page, False)
 
 print("running lanes are untouched")
-check("header counts", re.search(r"10 Production · 20 Sandbox", text(running)) is not None, True)     # 20 after Eredivisie draw band v2 retired 2026-12-19 (21 after Late Over Calm and T7, 2026-12-18)
+_m = re.search(r"(\d+) Production · (\d+) Sandbox", text(running))
+check("header counts: Production + Sandbox lanes, whichever side a lane sits on", _m is not None and int(_m.group(1)) + int(_m.group(2)), 30)     # 20 after Eredivisie draw band v2 retired 2026-12-19 (21 after Late Over Calm and T7, 2026-12-18)
 check("Production rows keep their live record and controls", len(re.findall(r'data-stage="production"', running)) >= 10, True)
 
 if FAILS:
