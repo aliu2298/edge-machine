@@ -3,7 +3,7 @@
 Olu, 2026-12-21 (NBA review): the three unbeaten 2H under filtered lanes go to Production. Pre-registration: docs/prereg_nba_2h_lanes_production_2026-12-21.md.
 The lane: the 2H under · filtered gate (a team that clears the under at 90% or better), buying the NO at the hardest listed rung the team still clears
 at 90% over 10+ games, from the ask about 30 minutes before the tip, spread 5c or less, held to settlement. bet {kind nba_2h_under, n: rung}.
-On most nights it is the SAME contract as 2H under · filtered (6 of its 6 paper bets): the follower then holds it once per lane.
+On most nights it is the SAME contract as 2H under · filtered (6 of its 6 paper bets): the follower holds one contract once, so the second lane to arrive is refused.
 
 Shape: the same read-only adapter as nba_qlines_2h_under_production. It never writes the qlines ledger. The Production record starts fresh at GO_LIVE.
 Site side only: the follower must be told to accept the pair and its switch is Olu's own click, both through the server-side session.
@@ -31,7 +31,7 @@ HEALTHY_HOURS = 3
 PAIRS = {LANE: NAME}
 NOTE = "The 2H under · filtered gate, at the hardest rung the team still clears at 90%; spread of 5c or less"
 # Plain disclosure, on the NBA page and the Production page (percentages only). Pre-registered in docs/prereg_nba_2h_lanes_production_2026-12-21.md.
-DISCLOSURE = ("Very thin evidence: 6 paper bets, all in Charlotte games, all won, +21% after fees. Each was the same contract as 2H under · filtered took, so this lane adds stake to that bet more than it adds a new one. Books are thin, so the price read can be better than what fills, and the stake stays small. Review at 10 settled live bets; decision at 30.")
+DISCLOSURE = ("Very thin evidence: 6 paper bets, all in Charlotte games, all won, +21% after fees. Each was the same contract as 2H under · filtered took, and one contract is only ever bought once: when another lane already holds it, this lane skips it, so it adds a bet only on nights it picks a different contract. Books are thin, so the price read can be better than what fills, and the stake stays small. Review at 10 settled live bets; decision at 30.")
 
 
 def live(now=None):
