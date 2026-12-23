@@ -49,11 +49,22 @@ dec = {"decisions": {
 f = tempfile.mktemp(suffix=".json")
 json.dump(dec, open(f, "w"))
 html = WB.live_trial_html(C2, led, f)
-check("three windows, two live fills, the first +233.3% and the second -100%: mean +66.7%", ("<td data-l=\"Windows\" class=\"num\">3</td>" in html, "+66.7%" in html), (True, True))
+check("three windows, two live fills, the first +233.3% and the second -100%: stake-weighted +57.9% (not the +66.7% plain mean)", ("<td data-l=\"Windows\" class=\"num\">3</td>" in html, "+57.9%" in html, "+66.7%" in html), (True, True, False))
 check("both rows are shown, the paper row on the same windows", ("<td data-l=\"Row\">Live</td>" in html, "Paper, the same windows" in html), (True, True))
-check("rest time and review rule on the page", ("Median time from the open to both bids resting: 1.4 s" in html, "Review at 10 live fills, decide at 30" in html), (True, True))
+check("rest time and review rule on the page", ("Median time from the open to both bids resting: 1.4 s" in html, "pulled by decision" in html), (True, True))
 check("public copy: no dollar amount, no guarded phrase", ("$" in html, sandbox_audit.COPY_RE.findall(html)), (False, []))
 check("the 10c row carries it, the retired rows do not", ("Live trial" in WB.section(__import__("swing15").load()).split('id="sw15-archive"')[0]), True)
+
+print("\nthe exit fee (2026-12-22): a resting sell at its target pays none, a sale at the bid pays the taker fee")
+import production_live as _PL
+_base = dict(fill_side="yes", fill_price=0.10, qty=10.0, target=0.30, result="no")
+check("a sell resting at its 3x target pays no fee", _PL.sweep_exit_fee(dict(_base, sold=10.0, sold_price=0.30)), 0.0)
+check("a sale above the target (a marketable sale) pays the taker fee, per contract rounded up", _PL.sweep_exit_fee(dict(_base, sold=10.0, sold_price=0.40)), 0.168)
+check("a bet held to settlement pays no exit fee", _PL.sweep_exit_fee(dict(_base, sold=0, sold_price=None)), 0.0)
+check("the return after the fee is below the return before it only when a fee is charged",
+      (_PL.sweep_return(dict(_base, sold=10.0, sold_price=0.30)), _PL.sweep_return(dict(_base, sold=10.0, sold_price=0.40)) < _PL.sweep_return(dict(_base, sold=10.0, sold_price=0.40), after_fee=False)), (2.0, True))
+rows_ = _PL.sp_sweep_rows()
+check("every settled live row carries the return after the fee (r) and before it (g), r never above g", all(o["r"] <= o["g"] + 1e-9 for o in rows_ if o["r"] is not None), True)
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 raise SystemExit(1 if FAILS else 0)

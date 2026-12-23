@@ -18,7 +18,7 @@ GAP_BETS = 1.0              # a gap beyond about one bet is explained
 SETTLED = ("won", "lost")
 LANE_NAMES = {"o35_cheap_no": "Over 3.5 cheap NO", "nba_wm_yes": "NBA margin YES · all live since Nov 3 (pooled rules)", "nba_wm_nofade": "NBA margin NO · all live since Nov 3 (pooled rules)",
               "top5_dip": "Top-5 goalless dip", "arg_dip": "Argentina goalless dip",
-              "sp_sweep": "S&P 500 opening sweep, 10c sell 3x · from Nov 18",
+              "sp_sweep": "S&P 500 opening sweep, 10c sell 3x · from Nov 14",
               "momentum_k5": "Momentum 30-day · Kalshi 5 · Nov 30 rules"}
 MOMENTUM = "momentum_k5"            # a book of holdings, not single bets: it has its own row with its paper twin and SPY beside it (momentum_table)
 CLUSTERED = ("commodities_fav", "crypto_fav")    # the paper record counts one result per market-day (a day's rungs grade together)
@@ -153,10 +153,39 @@ SP_SWEEP_FROM = "2026-11-18"
 SP_SWEEP_LANE = "sp_sweep"
 
 
+def sweep_exit_fee(d):
+    """The exchange fee charged on a sweep bet's SALE, in dollars (2026-12-22). The decision rows carry the quantity sold and the price it sold at, not the fee, so the fee
+    follows the project's honest fill rule (fillsim honest-v1): a RESTING sell filled at its target pays no fee; any other sale (the bid taken at the exit, or a fill
+    through the target at a better price than it rested at, which is a marketable sale) pays the taker fee, per contract, on the sold quantity. A bet held to settlement
+    pays no exit fee, and the entry is a resting bid (no fee)."""
+    import fillsim as F
+    sold = float(d.get("sold") or 0)
+    sp = float(d.get("sold_price") or 0)
+    if sold <= 0 or sp <= 0:
+        return 0.0
+    tgt = d.get("target") or 3 * float(d.get("fill_price") or 0)          # the rule's own target is 3x the fill; the row carries it
+    resting = abs(sp - float(tgt)) < 1e-6
+    return 0.0 if resting else F.fee(sp, sold, taker=True)
+
+
+def sweep_return(d, after_fee=True):
+    """One settled sweep bet's return on its cost, after the exit fee by default (before it with after_fee=False); None when it is not settled or has no cost."""
+    q, px = float(d.get("qty") or 0), float(d.get("fill_price") or 0)
+    if q <= 0 or px <= 0 or not d.get("fill_side"):
+        return None
+    sold = float(d.get("sold") or 0)
+    if not (sold >= q - 1e-9 or d.get("result") in ("yes", "no")):
+        return None
+    held = max(0.0, q - sold)
+    pay = sold * float(d.get("sold_price") or 0) + held * (1.0 if d.get("result") == d["fill_side"] else 0.0)
+    if after_fee:
+        pay -= sweep_exit_fee(d)
+    return pay / (q * px) - 1.0
+
+
 def sp_sweep_rows(path=None, archive=None):
-    """The sweep's entered windows as own-state trade rows (id, ko, side, st, r, g, w): r = (sold x sold price + the rest paid at settlement)
-    / cost - 1, the executor's own figures. The entry is a resting bid (no fee); the exit fee is not in its rows, so r is before it.
-    A window not yet settled and not fully sold is open."""
+    """The sweep's entered windows as own-state trade rows (id, ko, side, st, r, g, w): r = the return on cost AFTER the exit fee (sweep_exit_fee), g = before it
+    (sold x sold price + the rest paid at settlement, over cost, less 1: the executor's own figures). A window not yet settled and not fully sold is open."""
     dec = sp_sweep_decisions(path, archive)
     out = []
     for key, d in sorted(dec.items(), key=lambda kv: str(kv[1].get("open") or "")):
@@ -165,16 +194,13 @@ def sp_sweep_rows(path=None, archive=None):
         q, px = float(d.get("qty") or 0), float(d.get("fill_price") or 0)
         if q <= 0 or px <= 0:
             continue
-        sold = float(d.get("sold") or 0)
-        done = sold >= q - 1e-9 or d.get("result") in ("yes", "no")
         row = dict(id=str(d.get("ticker") or key), ko=str(d.get("open") or "")[:16], side=d["fill_side"], w=round(q * px, 4), src="decisions")
-        if not done:
+        g = sweep_return(d, after_fee=False)
+        if g is None:
             out.append(dict(row, st="open", r=None, g=None))
             continue
-        held = max(0.0, q - sold)
-        pay = sold * float(d.get("sold_price") or 0) + held * (1.0 if d.get("result") == d["fill_side"] else 0.0)
-        r = pay / (q * px) - 1.0
-        out.append(dict(row, st="flat" if abs(r) <= 0.02 else "won" if r > 0 else "lost", r=round(r, 4), g=round(r, 4)))
+        r = sweep_return(d)
+        out.append(dict(row, st="flat" if abs(r) <= 0.02 else "won" if r > 0 else "lost", r=round(r, 4), g=round(g, 4)))
     return out
 
 
@@ -453,7 +479,7 @@ LISTING_NOTES = {"btts_sa_arg|soccer_btts": "A new Production listing of the Arg
                  "A new version of the retired Corners total · favourite-side NO (v2): the other side of the same selection, nothing retuned (the YES on the same "
                  "rung, a match with a favourite of 55% or better). Very thin evidence: 20 paper bets on 9 matches, +42% after fees, up in both halves; the "
                  "every-match control is +16% on 59 bets but on only 11 matches. Small stake; review at 10 settled live bets, decision at 30."}
-ENDED_LANES = {"o35_cheap_no": "Nov 6", "top5_dip": "Nov 16", "nba_wm_yes": "Nov 28", "nba_wm_nofade": "Nov 28"}      # own-state lanes back in the Sandbox: their live fills stay as history
+ENDED_LANES = {"o35_cheap_no": "Nov 6", "top5_dip": "Nov 16", "nba_wm_yes": "Nov 28", "nba_wm_nofade": "Nov 28", "sp_sweep": "Dec 22"}      # own-state lanes back in the Sandbox: their live fills stay as history
 
 
 def pulled_table(live_blob, name):

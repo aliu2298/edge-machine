@@ -122,7 +122,7 @@ import production_live as PL
 import production_overview as PO
 blob = PL.load()
 prod_rows = re.findall(r'<details class="sp-rule[^"]*"[^>]*data-stage="production".*?</summary>', board, re.S)
-check("the Production lanes are the three that run live (the S&P 500 opening sweep joined 2026-11-29; Crypto No 70–80 went back to the Sandbox 2026-12-03; AAA gas weekly 2026-12-20)", len(prod_rows), 3)
+check("the Production lanes are the two that run live (the S&P 500 opening sweep went back to the Sandbox 2026-12-22; Crypto No 70–80 on 2026-12-03; AAA gas weekly 2026-12-20)", len(prod_rows), 2)
 for m in prod_rows:
     src = re.search(r'data-source="([^"]+)"', m).group(1)
     row = SB.parse(m + "</details>")
@@ -164,9 +164,9 @@ def _live(name):
     m = re.search(r"Live ([+−-]\d+\.\d)%", seg)
     n = re.search(r'data-l="Settled / read at"><span class="lp"><b>Live (\d+)', seg)
     return float(m.group(1).replace("−", "-")) if m and n and int(n.group(1)) >= 10 else None      # ranked among the lanes past 10 settled; the rest sit under the divider
-# Both near-certain lanes started fresh live records at their stake raises (2026-12-21), so the S&P opening sweep is the one Production lane with a live return to rank;
+# Both near-certain lanes started fresh live records at their stake raises (2026-12-21), (the S&P opening sweep went back to the Sandbox 2026-12-22, so it is not a Production row here);
 # the check asks the order to follow the live return of any two Production rows with a live return on 10 or more settled bets.
-_pairs = [(n, _live(n)) for n in ("S&amp;P 500 opening sweep", "S&amp;P near-certain, No 90–98¢ 3h", "Econ near-certain, Yes last hour")]
+_pairs = [(n, _live(n)) for n in ("S&amp;P near-certain, No 90–98¢ 3h", "Econ near-certain, Yes last hour")]
 _pairs = [(n, v) for n, v in _pairs if v is not None]
 check("Production ranks on its live record: among Production rows with a live return, the higher live return sits higher",
       all((board.index(a_[0]) < board.index(b_[0])) == (a_[1] > b_[1]) for i, a_ in enumerate(_pairs) for b_ in _pairs[i + 1:] if a_[1] != b_[1]), True)

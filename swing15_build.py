@@ -754,7 +754,6 @@ def lsb2_card(state):
     return _card(row, split)
 
 
-LIVE_SWEEP_NAME = "S&P 500 opening sweep, 10c sell 3x · from Nov 18"
 
 
 def _live_sweep():
@@ -771,14 +770,15 @@ def _live_sweep():
 
 def live_trial_html(C2, led, path=None):
     """The 10c row's live trial (the live executor, Production from 2026-11-17): the executor's own decision rows against the paper row, same windows.
-    Percentages, cents and seconds only; the return is before the exit fee."""
+    Percentages, cents and seconds only; the return is after the exit fee."""
     import json as _json
     import statistics as _st
     import production_live as PL
     dec = PL.sp_sweep_decisions(path)                      # the archive plus the executor's rolling file (2026-12-03): a settled bet never drops out
     rows = [d for d in dec.values() if d.get("outcome") in ("entered", "no_fill")]
-    intro = ('<p class="sp-def"><b>Live trial</b> (Production, a small fixed stake, 10 contracts a side): the same rule with real orders, bids resting within about 5 seconds of '
-             'the open, one clock-aligned loop in the live executor. Review at 10 live fills, decide at 30. The live figures are before the exit fee.</p>')
+    intro = ('<p class="sp-def"><b>Live trial</b> (Production from Nov 18 to Dec 22, a small fixed stake, 10 contracts a side; pulled by decision, now back in the Sandbox): the same rule with real orders, '
+             'bids resting within about 5 seconds of the open, one clock-aligned loop in the live executor. The live figures are after the exit fee: a sell resting at its target pays none, '
+             'a sale at the bid pays the taker fee, and each return is weighted by its stake.</p>')
     if not rows:
         return intro + '<p class="sm mut">No live window yet.</p>'
     key = C2.cell_key("10", C2.HEADLINE)
@@ -786,14 +786,10 @@ def live_trial_html(C2, led, path=None):
     settled = [d for d in fills if d.get("result")]
 
     def roi(d):
-        q, px = d.get("qty") or 0.0, d.get("fill_price") or 0.0
-        if not q or not px:
-            return None
-        sold = d.get("sold") or 0.0
-        pay = sold * (d.get("sold_price") or 0.0) + max(0.0, q - sold) * (1.0 if d.get("result") == d["fill_side"] else 0.0)
-        return pay / (q * px) - 1.0
+        return PL.sweep_return(d)                                 # after the exit fee (production_live.sweep_exit_fee)
     med = lambda xs: (round(_st.median(xs), 2) if xs else None)       # noqa: E731
     lr = [roi(d) for d in settled if roi(d) is not None]
+    wts = [(d["qty"] or 0.0) * (d["fill_price"] or 0.0) for d in settled if roi(d) is not None]      # stake-weighted, the headline figure's basis (2026-12-22)
     pw = [led["windows"].get(d["ticker"]) for d in rows]
     pw = [w for w in pw if w]
     pf = [w["cells"].get(key) for w in pw if w["cells"].get(key)]
@@ -802,7 +798,7 @@ def live_trial_html(C2, led, path=None):
     f = lambda x, u="": "—" if x is None else f"{x:g}{u}"              # noqa: E731
     trs = [f'<tr><td>Live</td><td class="num">{len(rows)}</td><td class="num">{len(fills)}</td><td class="num">{f(med([d["fill_s"] for d in fills if d.get("fill_s") is not None]), " s")}</td>'
            f'<td class="num">{f(None if not fills else round(100 * med([d["fill_price"] for d in fills if d.get("fill_price")]), 1), "c")}</td>'
-           f'<td class="num">{pct(sum(lr) / len(lr)) if lr else "—"}</td></tr>',
+           f'<td class="num">{pct(sum(r * w for r, w in zip(lr, wts)) / sum(wts)) if lr and sum(wts) else "—"}</td></tr>',
            f'<tr><td>Paper, the same windows</td><td class="num">{len(pw)}</td><td class="num">{len(pf)}</td><td class="num">{f(med([x["fill_s"] for x in pf]), " s")}</td>'
            f'<td class="num">10c</td><td class="num">{pct(sum(pr) / len(pr)) if pr else "—"}</td></tr>']
     rest = med([d["rest_s"] for d in rows if d.get("rest_s") is not None])
@@ -844,35 +840,17 @@ def c2_block(state, parts=True):
                 f'"the opening has gone" if it gets fewer than one bet a trading day over any ten trading days.</p>{tbl}'
                 f'<p class="sm mut">Windows with a print through 10c or 90c in the first 5 minutes, by day: {esc(sweeps)}.</p>'
                 + (live_trial_html(C2, led) if lv == "10" else ""))
-        live = _live_sweep() if lv == "10" else None
-        if live is not None:
-            # 2026-11-29: the 10c level is LIVE in Production on Kalshi since Nov 18 (its own executor): ONE row, live first, the paper record
-            # from Nov 14 beside it as its comparison (not a separate row), stage Production.
-            ln = live["n"]
-            body = body.replace(f'<b>{esc(C2.LABELS[lv])}</b>', f'<b>{esc(LIVE_SWEEP_NAME)}</b>', 1)
-            # 2026-12-19 stop line, pre-registered: text only; the live lane is never stopped automatically.
-            stop = (f'<p class="sm"><b>Stop line (pre-registered 2026-12-19).</b> The lane is stopped if its live return after fees falls to zero or below, '
-                    f'read on the full live record since Nov 18 (currently {live["won"]}–{live["lost"]}, {pct(live["roi"]) if ln else "—"} on {ln}). '
-                    f'Stopping it is a decision made by hand, not automatic.</p>')
-            body = body.replace('.md.</p>', '.md.</p>' + stop, 1)
+        # 2026-12-22: the 10c level went back to the Sandbox by decision (before its stop line was reached). ONE row again: paper, from Nov 14, running on unchanged; its live
+        # record (Nov 18 – Dec 22) stays inside it as history, and on the Production page as a Retired line.
+        if lv == "10" and _live_sweep() is not None:
             body = body.replace(f' · Kalshi 15-minute windows · paper · {esc(C2.VERSION)}</p>',
-                                ' · Kalshi 15-minute windows · Production · live from Nov 18 · the paper record from Nov 14 is its comparison · '
+                                ' · Kalshi 15-minute windows · Sandbox, paper · back in the Sandbox Dec 22 after a live run from Nov 18 · '
                                 f'{esc(C2.VERSION)}</p>', 1)
-            row = (f'<details class="sp-rule{"" if ln >= 10 else " is-early"}" id="sw15-c2_{lv}" data-source="sw15c2_{lv}" data-sport="sw15c2" data-scope="clubs" data-stage="production">'
-                   f'<summary class="sp-line"><span class="sp-cell sp-c-name"><span class="sp-chev" aria-hidden="true">›</span><b class="sp-name" title="{esc(LIVE_SWEEP_NAME)}">{esc(LIVE_SWEEP_NAME)}</b>'
-                   f'<span class="sp-badge">Production · live</span><span class="sr-only"> · Rule details</span></span>'
-                   f'<span class="sp-cell sp-c-market" data-l="Paper from Nov 14"><span class="mut" title="The same rule on paper from Nov 14, bids up {C2.HEADLINE} seconds after the open">'
-                   f'paper {h["sold"]}–{n - h["sold"]} · {pct(h["roi"]) if n else "—"} on {n}</span></span>'
-                   f'<span class="sp-cell num" data-l="Live record">{live["won"]}–{live["lost"]}{f" · {live["flat"]} flat" if live["flat"] else ""}</span>'
-                   # the paper record (from Nov 14) in the cells the Daily Markets scoreboard reads as the paper side; the live side it reads itself
-                   f'<span class="sp-cell num" data-l="Record">{h["sold"]}–{n - h["sold"]}</span>'
-                   f'<span class="sp-cell num" data-l="Return after fees">{pct(h["roi"]) if n else "—"}</span>'
-                   f'<span class="sp-cell num" data-l="Live return"><span class="{"mut" if ln < 10 else "pos" if (live["roi"] or 0) > 0 else "neg"}">{pct(live["roi"]) if ln else "—"}</span></span>'
-                   f'<span class="sp-cell num" data-l="Won v priced">live, before the exit fee</span>'
-                   f'<span class="sp-cell num" data-l="Evidence">{min(ln, 30)}/30</span>'
-                   f'<span class="sp-cell sp-c-verdict" data-l="Status"><span class="sig y">Production · live</span></span></summary><div class="sp-details-body">{body}</div></details>')
-            cards.append(row)
-            continue
+            lv_ = _live_sweep()
+            hist = (f'<p class="sm"><b>Live run, Nov 18 – Dec 22 (pulled by decision, before its stop line was reached):</b> {lv_["won"]}–{lv_["lost"]} on {lv_["n"]} settled bets, '
+                    f'{pct(lv_["roi"]) if lv_["n"] else "—"} after the exit fee (a sell resting at its target pays none, any other sale the taker fee; the rows do not record which '
+                    f'sells rested, so a sale at the target price counts as resting and a sale above it as taker). The paper record below keeps running, same rule, no reset.</p>')
+            body = body.replace('.md.</p>', '.md.</p>' + hist, 1)
         row = (f'<details class="sp-rule{"" if n >= 10 else " is-early"}" id="sw15-c2_{lv}" data-source="sw15c2_{lv}" data-sport="sw15c2" data-scope="clubs" data-stage="sandbox">'
                f'<summary class="sp-line"><span class="sp-cell sp-c-name"><span class="sp-chev" aria-hidden="true">›</span><b class="sp-name" title="{esc(C2.LABELS[lv])}">{esc(C2.LABELS[lv])}</b>'
                f'<span class="sr-only"> · Rule details</span></span>'
@@ -1325,10 +1303,10 @@ def section(state=None):
         import sw15keep as K
         import leadswap_v2 as V2
         import sw15c2 as C2
-        # 2026-11-29: the 10c row is live in Production from Nov 18; its paper record (from Nov 14) is its comparison.
-        intro = (f'<p class="scope sw15-intro">' + ('Production · live from Nov 18 · ' if _live_sweep() else 'Paper · ')
-                 + f'one rule · C v2, the S&amp;P 500 opening sweep (10c row), paper from '
-                 f'{esc(_start(C2.FROM))} · paper read once at 40 settled bets (the registered rule) · live trial: review at 10, decide at 30 live fills · A, B and C v1 retired Nov 13; the 15c and 25c rows retired Nov 18</p>')
+        # 2026-12-22: the 10c row is back in the Sandbox (live Nov 18 – Dec 22, pulled by decision); its paper record from Nov 14 runs on unchanged.
+        intro = (f'<p class="scope sw15-intro">Paper · one rule · C v2, the S&amp;P 500 opening sweep (10c row), paper from '
+                 f'{esc(_start(C2.FROM))} · paper read once at 40 settled bets (the registered rule) · live run Nov 18 – Dec 22, pulled by decision, kept as history · '
+                 f'A, B and C v1 retired Nov 13; the 15c and 25c rows retired Nov 18</p>')
         how = ('<details class="fold sw15-how"><summary>How the record is kept</summary>'
                + "".join(n if n.startswith("<") else f'<p class="sm">{esc(n)}</p>' for n in notes)
                + f'<p class="sm mut">{SORT_LINE}</p></details>')

@@ -17,20 +17,29 @@ import production_live as PL
 GROUPS = ("NBA", "Soccer", "Crypto · Econ · S&P", "Commodities")
 EARLY_N = 10                         # under this many settled bets a return is grey ("too early")
 # The own-state lanes the follower runs from its own state files, and the lane a Production pair's live bets are read from.
-OWN_RUNNING = ("arg_dip", "sp_sweep", "momentum_k5")     # momentum_k5: switched on 2026-12-04, first buys at the Mon Dec 7 open; sp_sweep: the S&P 500 opening sweep, live on Kalshi since 2026-11-18 (its own executor)           # nba_wm_yes and nba_wm_nofade went back to the Sandbox 2026-11-28: their live fills are Retired lines
+OWN_RUNNING = ("arg_dip", "momentum_k5")     # momentum_k5: switched on 2026-12-04, first buys at the Mon Dec 7 open; sp_sweep: the S&P 500 opening sweep, live on Kalshi since 2026-11-18 (its own executor)           # nba_wm_yes and nba_wm_nofade went back to the Sandbox 2026-11-28: their live fills are Retired lines
 # Lanes Olu retired by decision whose pair is still in the published feed: the page shows them under Retired lanes with their final live record and the
 # dated reason (display only: the feed and the follower are not touched here). lane key -> reason shown on the line.
 DISPLAY_RETIRED = {"arg_dip": "Retired in the Soccer review of Dec 4; its live record stays here as its final record. Its last bet was on Nov 29."}
-OWN_RETIRED = ("o35_cheap_no", "top5_dip", "nba_wm_yes", "nba_wm_nofade")
+OWN_RETIRED = ("o35_cheap_no", "top5_dip", "nba_wm_yes", "nba_wm_nofade", "sp_sweep")
 # momentum_k5 (Kalshi stock perps) joined OWN_RUNNING and production_live.LIVE_FEEDS on 2026-12-04, when its switch went on. Until its first
 # live trade it is a lane waiting for a first bet, with OWN_WAITING_NOTE; no record is shown before one.
 OWN_WAITING_NOTE = {"momentum_k5": "Switched on Dec 4. The first buys are at the Mon Dec 7 open."}
+# A dated note under a Retired own-state lane (2026-12-22). The S&P 500 opening sweep went back to the Sandbox on Dec 22 (CT) by decision, before its stop line was reached.
+def _sweep_note(t):
+    roi = "—" if t["roi"] is None else f'{t["roi"] * 100:+.1f}%'
+    return (f"Pulled by decision on Dec 22, before the stop line was reached. Final live record {t['won']}–{t['lost']} on {t['n']} settled bets, {roi} after the exit fee: "
+            "a sell resting at its target pays none, any other sale the taker fee (the rows do not record which sells rested, so a sale at the target price counts as resting "
+            "and a sale above it as taker). The paper lane continues in the Sandbox.")
+
+
+OWN_RETIRED_NOTE = {"sp_sweep": _sweep_note}
 OWN_GROUP = {"momentum_k5": "Crypto · Econ · S&P", "sp_sweep": "Crypto · Econ · S&P", "nba_wm_yes": "NBA", "nba_wm_nofade": "NBA", "arg_dip": "Soccer", "o35_cheap_no": "Soccer", "top5_dip": "Soccer"}
 OWN_RULE = {
     "momentum_k5": ("Holds up to five S&P 500 stocks that are up over every window from three years to one week, as Kalshi stock perps; "
                     "checked each Friday close, sold when the 21-day return is 0 or below. Its paper twin and SPY sit in the same row."),
     "sp_sweep": ("Rests a 10c bid on both sides of each S&P 500 15-minute window at the open and sells a fill at 3x; the paper record "
-                 "from Nov 14 is its comparison on the Daily Markets page. The return is before the exit fee."),
+                 "from Nov 14 is its comparison on the Daily Markets page. The return is after the exit fee."),
     "nba_wm_yes": "Backs the Yes side of an NBA win-margin bracket and sells in two parts on the way up.",
     "nba_wm_nofade": "Backs No on an NBA win-margin bracket the market overrates.",
     "arg_dip": "Buys over 0.5 goals in an Argentine league match that stays goalless, at a price below its pre-match level, and sells back.",
@@ -363,8 +372,10 @@ def build(live_blob, pairs, now=None):
                                     rows=early, live=tally(early, True), paper=None, notes=[], rule=OWN_RULE.get(lane, ""), clv=None, market=None,
                                     since=sp[0], last=sp[1]))
             name += f" · from {_day(PL.OWN_FROM[lane])}"
-        retired.append(dict(key=lane, name=name, group=OWN_GROUP[lane], own=True, rows=rows, live=tally(rows, True),
-                            paper=None, notes=[], rule=OWN_RULE.get(lane, ""), clv=None, market=None, since=_span(rows)[0], last=_span(rows)[1]))
+        lt = tally(rows, True)
+        retired.append(dict(key=lane, name=name, group=OWN_GROUP[lane], own=True, rows=rows, live=lt,
+                            paper=None, notes=[OWN_RETIRED_NOTE[lane](lt)] if lane in OWN_RETIRED_NOTE and lt["n"] else [], rule=OWN_RULE.get(lane, ""), clv=None, market=None,
+                            since=_span(rows)[0], last=_span(rows)[1]))
     # A pair back in the Sandbox whose own feed still names it keeps its fills under `pairs` (not `pulled`): its record is a Retired line too.
     for key in PL.HISTORY_PAIRS:
         rows = list((lp.get(key) or {}).get("orders") or [])
