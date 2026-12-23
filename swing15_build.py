@@ -771,14 +771,14 @@ def _live_sweep():
 
 def live_trial_html(C2, led, path=None):
     """The 10c row's live trial (the live executor, Production from 2026-11-17): the executor's own decision rows against the paper row, same windows.
-    Percentages, cents and seconds only; the return is before the exit fee."""
+    Percentages, cents and seconds only; the return is after the exit fee."""
     import json as _json
     import statistics as _st
     import production_live as PL
     dec = PL.sp_sweep_decisions(path)                      # the archive plus the executor's rolling file (2026-12-03): a settled bet never drops out
     rows = [d for d in dec.values() if d.get("outcome") in ("entered", "no_fill")]
     intro = ('<p class="sp-def"><b>Live trial</b> (Production, a small fixed stake, 10 contracts a side): the same rule with real orders, bids resting within about 5 seconds of '
-             'the open, one clock-aligned loop in the live executor. Review at 10 live fills, decide at 30. The live figures are before the exit fee.</p>')
+             'the open, one clock-aligned loop in the live executor. Review at 10 live fills, decide at 30. The live figures are after the exit fee: a sell resting at its target pays none, a sale at the bid pays the taker fee.</p>')
     if not rows:
         return intro + '<p class="sm mut">No live window yet.</p>'
     key = C2.cell_key("10", C2.HEADLINE)
@@ -786,12 +786,7 @@ def live_trial_html(C2, led, path=None):
     settled = [d for d in fills if d.get("result")]
 
     def roi(d):
-        q, px = d.get("qty") or 0.0, d.get("fill_price") or 0.0
-        if not q or not px:
-            return None
-        sold = d.get("sold") or 0.0
-        pay = sold * (d.get("sold_price") or 0.0) + max(0.0, q - sold) * (1.0 if d.get("result") == d["fill_side"] else 0.0)
-        return pay / (q * px) - 1.0
+        return PL.sweep_return(d)                                 # after the exit fee (production_live.sweep_exit_fee)
     med = lambda xs: (round(_st.median(xs), 2) if xs else None)       # noqa: E731
     lr = [roi(d) for d in settled if roi(d) is not None]
     pw = [led["windows"].get(d["ticker"]) for d in rows]
@@ -852,7 +847,7 @@ def c2_block(state, parts=True):
             body = body.replace(f'<b>{esc(C2.LABELS[lv])}</b>', f'<b>{esc(LIVE_SWEEP_NAME)}</b>', 1)
             # 2026-12-19 stop line, pre-registered: text only; the live lane is never stopped automatically.
             stop = (f'<p class="sm"><b>Stop line (pre-registered 2026-12-19).</b> The lane is stopped if its live return after fees falls to zero or below, '
-                    f'read on the full live record since Nov 18 (currently {live["won"]}–{live["lost"]}, {pct(live["roi"]) if ln else "—"} on {ln}). '
+                    f'counting the exit fee (a sell resting at its target pays none, a sale at the bid pays the taker fee) and read on the full live record since Nov 18 (currently {live["won"]}–{live["lost"]}, {pct(live["roi"]) if ln else "—"} on {ln}). '
                     f'Stopping it is a decision made by hand, not automatic.</p>')
             body = body.replace('.md.</p>', '.md.</p>' + stop, 1)
             body = body.replace(f' · Kalshi 15-minute windows · paper · {esc(C2.VERSION)}</p>',
@@ -868,7 +863,7 @@ def c2_block(state, parts=True):
                    f'<span class="sp-cell num" data-l="Record">{h["sold"]}–{n - h["sold"]}</span>'
                    f'<span class="sp-cell num" data-l="Return after fees">{pct(h["roi"]) if n else "—"}</span>'
                    f'<span class="sp-cell num" data-l="Live return"><span class="{"mut" if ln < 10 else "pos" if (live["roi"] or 0) > 0 else "neg"}">{pct(live["roi"]) if ln else "—"}</span></span>'
-                   f'<span class="sp-cell num" data-l="Won v priced">live, before the exit fee</span>'
+                   f'<span class="sp-cell num" data-l="Won v priced">live, after the exit fee</span>'
                    f'<span class="sp-cell num" data-l="Evidence">{min(ln, 30)}/30</span>'
                    f'<span class="sp-cell sp-c-verdict" data-l="Status"><span class="sig y">Production · live</span></span></summary><div class="sp-details-body">{body}</div></details>')
             cards.append(row)

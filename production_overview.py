@@ -30,7 +30,7 @@ OWN_RULE = {
     "momentum_k5": ("Holds up to five S&P 500 stocks that are up over every window from three years to one week, as Kalshi stock perps; "
                     "checked each Friday close, sold when the 21-day return is 0 or below. Its paper twin and SPY sit in the same row."),
     "sp_sweep": ("Rests a 10c bid on both sides of each S&P 500 15-minute window at the open and sells a fill at 3x; the paper record "
-                 "from Nov 14 is its comparison on the Daily Markets page. The return is before the exit fee."),
+                 "from Nov 14 is its comparison on the Daily Markets page. The return is after the exit fee."),
     "nba_wm_yes": "Backs the Yes side of an NBA win-margin bracket and sells in two parts on the way up.",
     "nba_wm_nofade": "Backs No on an NBA win-margin bracket the market overrates.",
     "arg_dip": "Buys over 0.5 goals in an Argentine league match that stays goalless, at a price below its pre-match level, and sells back.",
