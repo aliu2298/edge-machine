@@ -79,6 +79,12 @@ for m, prefix, side, kind, headline, pair in CASES:
     check("copy: no dollar figure, passes the audit guard", (re.search(r"\$\d", text), sandbox_audit.COPY_RE.search(text)), (None, None))
     check("disclosure names the review points", all(w in m.DISCLOSURE for w in ("10 settled", "30")), True)
     check("its feed file is on disk and known to the gate", os.path.basename(m.PATH) in PG.KNOWN_FEEDS and os.path.exists(m.PATH), True)
+print("nba.html names each fade's Production lane exactly as the Production page does (2026-12-22)")
+import nba_index as NI
+import nba_qlines as NQ
+_rows = {r["name"]: r for r in NI.fade_rows(NQ.load())}
+for m in (F4, F1):
+    check(f"the {m.LANE} paper row carries the Production name, dated", m.NAME in _rows.get(m.LANE, {}).get("detail_html", ""), True)
 print("the gate and the 1H under")
 check("gate holds for every listed lane, no unknown feed", (PG.unknown_feeds(), PG.verify(GATE, PG.production_lanes(), feeds=[])), ([], []))
 check("1H under is back in the Sandbox: no pair, not called chosen for Production", (N1H.ENDED_ON, N1H.pairs(), ("1H", "under", "v1") in QB.PROD_CONTROL), ("2026-12-21", {}, False))

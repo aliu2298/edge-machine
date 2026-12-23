@@ -248,6 +248,23 @@ def fade_rows(state):
     return out
 
 
+# 2026-12-22: the two fades in Production (Olu, NBA review, Dec 21) name their Production lane in their paper row, as the three 2H rules do,
+# so the name with its "from" date is the same on this page as on the Production page.
+FADE_PROD = {"qlines_fade_qlines_4Q_over": "nba_qlines_fade_4q_production",
+             "qlines_fade_nba_qlines_v2_1Q_over_value": "nba_qlines_fade_1q_value_production"}
+
+
+def fade_prod_note(fl):
+    mod = FADE_PROD.get(fl)
+    if not mod:
+        return ""
+    m = __import__(mod)
+    if not m.pairs():
+        return ""
+    return (f'<p class="sm">This fade is in Production at a small trial stake, as {esc(m.NAME)}; the live record starts fresh and this row '
+            f'stays its paper record. {esc(m.DISCLOSURE)}</p>')
+
+
 def fade_detail(state, src, picks):
     sec, d, kind = B.src_parts(src)
     line = Q.LINES[sec][d]
@@ -272,4 +289,5 @@ def fade_detail(state, src, picks):
     return (f'<p class="sm mut">Lines {esc(B.rungs(state, sec, d, kind))} · from {B.day(start)}.</p>'
             f'<p class="sm">NO on {esc(who)}, at the NO ask (1 minus the YES bid where no NO ask is quoted), read 15 to 40 minutes before the tip, '
             f'spread 5c or less, held to settlement, taker fee. Paper only. Fresh record from {B.day(start)}; review at {Q.REVIEW_AT[0]} settled, '
-            f'read at {Q.REVIEW_AT[1]}.</p><p class="sm mut"><b>In-sample (not the record):</b> the same fade on the rule\'s past picks, {esc(ins_txt)}.</p>{bets}')
+            f'read at {Q.REVIEW_AT[1]}.</p>{fade_prod_note(Q.fade_lane(src))}'
+            f'<p class="sm mut"><b>In-sample (not the record):</b> the same fade on the rule\'s past picks, {esc(ins_txt)}.</p>{bets}')
