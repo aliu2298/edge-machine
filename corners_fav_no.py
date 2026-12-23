@@ -50,8 +50,10 @@ def load(path=PATH):
 
 
 def entries(d):
-    """The rule's logged bets, oldest first: one a match."""
-    rows = [q for q in d.get("quotes") or [] if q.get("source") == SOURCE and q.get("bet")]
+    """The rule's logged bets, oldest first: one a match. The ledger AND the archive (2026-12-23): the tracker archives a bet 45 days after it
+    settles, and a reader of the live rows alone loses it from the final record (this lane went from 5–8 to 5–7 that day)."""
+    import sandbox_track as T
+    rows = [q for q in T.bet_rows(dict(d, quotes=d.get("quotes") or [])) if q.get("source") == SOURCE]
     return sorted(rows, key=lambda q: q.get("logged") or "")
 
 

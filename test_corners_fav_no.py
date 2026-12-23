@@ -169,6 +169,9 @@ d = {"quotes": [dict(fav[0], status="won", result="b"), dict(fav[1], status="los
 st = {"bids": {fav[0]["id"]: dict(bid=0.64, filled=True), fav[1]["id"]: dict(bid=0.64, filled=True),
                fav[2]["id"]: dict(bid=0.64, filled=False)}}
 rec = C.records(d, st)
+_ent = C.entries(d)
+_arch = dict(d, quotes=[q for q in d["quotes"] if q["id"] != _ent[0]["id"]], _archive=[_ent[0]])
+check("a bet the tracker has archived (45 days) stays in the record (2026-12-23)", (C.records(_arch, st) == rec, len(C.entries(_arch))), (True, len(_ent)))
 m, t = rec["maker"], rec["taker"]
 check("maker: 3 bids placed, 2 filled, 1 unfilled, 1 waiting; 2 settled, 1 won", (m["placed"], m["filled"], m["unfilled"],
       m["waiting"], m["n"], m["won"]), (3, 2, 1, 1, 2, 1))

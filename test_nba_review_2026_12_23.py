@@ -45,6 +45,11 @@ for m in listed.values():
     check(f"{m.NAME}: tagged and staged Production, paper record kept", ('data-stage="production"' in seg[:200], "Live · Production" in seg,
           "Production · small trial stake" in seg, "Sandbox · paper" in seg, "<b>Paper record</b>" in seg, "Paper only" in seg, ">Live · W–L<" in seg),
           (True, True, True, False, True, False, False))
+import sandbox_build as SB
+as_built = {k: dict(name=m.NAME, group="NBA", live=PO.lane_live(k, live)) for k, m in listed.items()}
+for what, lanes in (("with the Production page's lanes", as_built), ("without them", {})):
+    es = SB._index_entries([], lanes).get("NBA") or []
+    check(f"the Sandbox index gives the same rules and in-Production numbers, {what}", (len(es), sum(1 for e in es if e["prod"])), (len(NP.running_rows()), n_prod))
 row = dict(name=U.LANE, sport="nba_qlines", meta=dict(label="x"), label="x", a=dict(n=1, won=1, roi_fee=0.1), prod=False, open=0)
 ended, U.ENDED_ON = U.ENDED_ON, "2026-12-24"
 check("a lane pulled back returns to its paper row", NP.production_rows([row], live)[0], row)
