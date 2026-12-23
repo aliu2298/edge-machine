@@ -25,6 +25,10 @@ r = rows[plain]
 check("retired with its dated reason, name unchanged", (r["v"], r["label"], r["gone"]), ("retired", "Fade · 1Q over · filtered",
       "Retired 2026-12-22, decided at 10 settled, negative after fees. Its record is kept; no new entries."))
 check("final record 2 won of 10, -21.2% after fees, nothing open", (r["a"]["won"], r["a"]["n"], round(r["a"]["roi_fee"] * 100, 1), r["open"]), (2, 10, -21.2, 0))
+import nba_qlines_build as B
+_before = B.live_stats([p for p in B._picks(st, every) if p.get("night", "") < "2026-12-22"])
+check("its control stops on Dec 22; the value sister's runs on", ((r["control"]["won"], r["control"]["n"]), rows[value]["control"]["n"]),
+      ((_before["won"], _before["n"]), B.live_stats(B._picks(st, every))["n"]))
 check("value, cushion and the every-game fade keep running", [rows[x]["v"] != "retired" for x in (value, cushion, every)], [True] * 3)
 
 base = dict(ticker="T", section="1Q", direction="over", rung=57.5, bid=0.3, ask=0.32, price=0.32, no_ask=None, status="open", game="g1")
