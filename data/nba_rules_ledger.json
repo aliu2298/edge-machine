@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-23T23:00:54.242879+00:00",
+ "last_run": "2026-12-23T23:30:47.580775+00:00",
  "rules": {
   "R1": {
    "picks": [
@@ -3234,6 +3234,50 @@
      "ticker": "KXNBATEAMTOTAL-26DEC23SASBKN-SAS108",
      "title": "San Antonio over 107.5 points",
      "why": "SA O-D- v BKN O-D- \u00b7 cheapest NO 0.29 at 107.5"
+    },
+    {
+     "game": "401910180",
+     "id": "R4:KXNBATEAMTOTAL-26DEC23TORMEM-MEM106",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-23T23:30:47.580775+00:00",
+     "match": "TOR @ MEM",
+     "price": 0.28,
+     "rule": "R4",
+     "side": "no",
+     "start": "2026-12-24T01:00Z",
+     "status": "open",
+     "strike": 105.5,
+     "team": "MEM",
+     "ticker": "KXNBATEAMTOTAL-26DEC23TORMEM-MEM106",
+     "title": "Memphis over 105.5 points",
+     "why": "MEM O-D- v TOR O-D- \u00b7 cheapest NO 0.28 at 105.5"
+    },
+    {
+     "game": "401910180",
+     "id": "R4:KXNBATEAMTOTAL-26DEC23TORMEM-TOR99",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-23T23:30:47.580775+00:00",
+     "match": "TOR @ MEM",
+     "price": 0.26,
+     "rule": "R4",
+     "side": "no",
+     "start": "2026-12-24T01:00Z",
+     "status": "open",
+     "strike": 98.5,
+     "team": "TOR",
+     "ticker": "KXNBATEAMTOTAL-26DEC23TORMEM-TOR99",
+     "title": "Toronto over 98.5 points",
+     "why": "TOR O-D- v MEM O-D- \u00b7 cheapest NO 0.26 at 98.5"
     }
    ]
   },
@@ -8143,16 +8187,33 @@
      "ticker": "KXNBATEAMTOTAL-26DEC23SASBKN-SAS114",
      "title": "San Antonio over 113.5 points",
      "why": "SA O-D- v BKN O-D- \u00b7 both D\u2212 \u00b7 115+ NO 0.49"
+    },
+    {
+     "game": "401910180",
+     "id": "R7:KXNBATEAMTOTAL-26DEC23TORMEM-MEM114",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-23T23:30:47.580775+00:00",
+     "match": "TOR @ MEM",
+     "price": 0.54,
+     "rule": "R7",
+     "side": "no",
+     "start": "2026-12-24T01:00Z",
+     "status": "open",
+     "strike": 113.5,
+     "team": "MEM",
+     "ticker": "KXNBATEAMTOTAL-26DEC23TORMEM-MEM114",
+     "title": "Memphis over 113.5 points",
+     "why": "MEM O-D- v TOR O-D- \u00b7 both D\u2212 \u00b7 115+ NO 0.54"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-12-20T20:57:36.276483+00:00",
-   "due": 0,
-   "new": 0
-  },
   {
    "at": "2026-12-20T21:00:39.082288+00:00",
    "due": 0,
@@ -8401,6 +8462,11 @@
   {
    "at": "2026-12-23T23:00:54.242879+00:00",
    "due": 8,
+   "new": 3
+  },
+  {
+   "at": "2026-12-23T23:30:47.580775+00:00",
+   "due": 11,
    "new": 3
   }
  ],
