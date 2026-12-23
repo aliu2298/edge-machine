@@ -1687,8 +1687,10 @@
     "book": 0,
     "first_quotes": false,
     "last_trade": 0.38,
+    "printed": 0.69,
+    "reason": "0.69 contracts traded at or through the ask within 60 minutes (under 10)",
     "source": "live",
-    "status": "checking"
+    "status": "unverified"
    },
    "bid": 0.29,
    "book": {
@@ -1748,16 +1750,16 @@
   "KXAAAGASW-26NOV30": "2026-11-23T17:01:19.963473+00:00"
  },
  "lane": "gas_week_cheap_no",
- "last_success": "2026-12-23T17:31:43.206565+00:00",
+ "last_success": "2026-12-23T17:57:36.479383+00:00",
  "observations": {
-  "at": "2026-12-23T17:31:43.206565+00:00",
-  "checking": 1,
+  "at": "2026-12-23T17:57:36.479383+00:00",
+  "checking": 0,
   "entered": 0,
   "events": 1,
   "filled": 0,
   "fills_moved": 0,
   "skipped": 0,
-  "unverified": 8,
+  "unverified": 9,
   "waiting": 3
  },
  "skips": {
