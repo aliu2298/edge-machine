@@ -1681,6 +1681,58 @@
    "status": "open",
    "traded_to_entry": 3954.77,
    "word": "Above 3.3200"
+  },
+  {
+   "ask_check": {
+    "book": 0,
+    "first_quotes": false,
+    "last_trade": 0.38,
+    "source": "live",
+    "status": "checking"
+   },
+   "bid": 0.29,
+   "book": {
+    "ask_depth": 33867.0,
+    "ask_levels": 21,
+    "ask_size": 1034.0,
+    "at": "2026-12-23T17:01:48.554893+00:00",
+    "at_or_under": 0,
+    "best_ask": 0.31,
+    "best_bid": 0.28,
+    "bid_depth": 18207.56,
+    "bid_levels": 16,
+    "bid_size": 1054.0
+   },
+   "book_at": "2026-12-23T17:01:48.554893+00:00",
+   "book_size": 0,
+   "entry_at": "2026-12-23T16:38:00+00:00",
+   "event": "KXAAAGASW-26DEC28",
+   "id": "KXAAAGASW-26DEC28-3.3300",
+   "last_trade": 0.38,
+   "last_trade_at": "2026-12-23T16:21:00+00:00",
+   "legs": [
+    {
+     "late_checked": true,
+     "multiple": 2.0,
+     "share": 0.5,
+     "target": 0.6
+    },
+    {
+     "late_checked": true,
+     "multiple": 3.0,
+     "share": 0.5,
+     "target": 0.9
+    }
+   ],
+   "logged": "2026-12-23T17:01:48.554893+00:00",
+   "payout": null,
+   "price": 0.3,
+   "side": "no",
+   "spread": 0.01,
+   "spread_cost": -0.08,
+   "status": "open",
+   "traded_to_entry": 116.86,
+   "word": "Above 3.3300"
   }
  ],
  "error": null,
@@ -1696,17 +1748,17 @@
   "KXAAAGASW-26NOV30": "2026-11-23T17:01:19.963473+00:00"
  },
  "lane": "gas_week_cheap_no",
- "last_success": "2026-12-23T10:19:25.943232+00:00",
+ "last_success": "2026-12-23T17:01:48.554893+00:00",
  "observations": {
-  "at": "2026-12-23T10:19:25.943232+00:00",
-  "checking": 0,
-  "entered": 0,
+  "at": "2026-12-23T17:01:48.554893+00:00",
+  "checking": 1,
+  "entered": 1,
   "events": 1,
   "filled": 0,
   "fills_moved": 0,
   "skipped": 0,
   "unverified": 8,
-  "waiting": 0
+  "waiting": 3
  },
  "skips": {
   "KXAAAGASW-26DEC07-3.2600": {
