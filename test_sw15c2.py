@@ -121,14 +121,14 @@ if FAILS:
 print("sw15c2 passed")
 
 
-def _stop_line_check():
+def _sandbox_again_check():
+    """2026-12-22: the live sweep went back to the Sandbox; its stop line came off with the live lane and its live run is history inside the paper row."""
     import swing15_build as b
     cards, _ = b.c2_block({})
-    live = [c for c in cards if 'data-stage="production"' in c]
-    assert live and all("Stop line (pre-registered 2026-12-19)" in c for c in live), "live sweep row lacks the stop line"
-    assert not any("Stop line" in c for c in cards if 'data-stage="sandbox"' in c), "stop line leaked onto a paper row"
-    print("  ok   live sweep rules carry the dated stop line; paper rows do not")
+    assert cards and all('data-stage="sandbox"' in c and "Stop line" not in c for c in cards), "a sweep row is not a Sandbox row, or still carries the stop line"
+    assert any("Live run, Nov 18 – Dec 22" in c for c in cards), "the live run is not kept as history in the paper row"
+    print("  ok   the sweep is a Sandbox row, no stop line, its live run kept as history")
 
 
 if __name__ == "__main__":
-    _stop_line_check()
+    _sandbox_again_check()
