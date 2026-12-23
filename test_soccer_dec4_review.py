@@ -41,7 +41,7 @@ def line_of(prefix):
 
 
 print("the eleven rules sit in the Retired section with their final records")
-for prefix, rec in (("Corners total · favourite-side NO (v2)", "5–8 −43.0%"),
+for prefix, rec in (("Corners total · favourite-side NO (v2)", "5–7 −38.3%"),
                     ("Over 3.5 when two attacking, tight sides meet Retired", "5–9 −36.1%"),
                     ("Over 3.5 when two attacking, tight sides meet, sold at 1.5x", "5–5 −30.4%"),
                     ("Before-kickoff dump bid · National teams", "9–5 −22.6%"),
