@@ -8,10 +8,10 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 200,
-    "picked": 200
+    "offered": 205,
+    "picked": 205
    },
-   "kalshi_venue": 200
+   "kalshi_venue": 205
   },
   "commodities_fav": {
    "kalshi_venue": 220
@@ -23,20 +23,20 @@
    "polymarket_us_priced": 2
   },
   "crypto": {
-   "kalshi_venue": 80
+   "kalshi_venue": 115
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 260,
+    "offered": 305,
     "picked": 0
    },
-   "kalshi_venue": 260
+   "kalshi_venue": 305
   },
   "economics": {
-   "kalshi_venue": 33
+   "kalshi_venue": 31
   },
   "finance": {
-   "kalshi_venue": 15
+   "kalshi_venue": 0
   },
   "mma": {
    "kalshi_venue": 0,
@@ -57,7 +57,7 @@
    "kalshi_venue": 11
   },
   "soccer": {
-   "kalshi_venue": 54,
+   "kalshi_venue": 47,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -295,7 +295,7 @@
    "kalshi_venue": 0,
    "polymarket_us": 40,
    "polymarket_us_listed": 67,
-   "polymarket_us_priced": 30
+   "polymarket_us_priced": 31
   },
   "tennis_combo": {
    "combo": 0,
@@ -310,31 +310,31 @@
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-23T17:13:44+00:00",
-   "commodities": "2026-12-23T17:13:44+00:00",
-   "commodities_fav": "2026-12-23T17:13:44+00:00",
-   "cricket": "2026-12-23T17:13:44+00:00",
-   "crypto": "2026-12-23T17:13:44+00:00",
-   "crypto_fav": "2026-12-23T17:13:44+00:00",
-   "economics": "2026-12-23T17:13:44+00:00",
+   "boxing": "2026-12-23T17:31:50+00:00",
+   "commodities": "2026-12-23T17:31:50+00:00",
+   "commodities_fav": "2026-12-23T17:31:50+00:00",
+   "cricket": "2026-12-23T17:31:50+00:00",
+   "crypto": "2026-12-23T17:31:50+00:00",
+   "crypto_fav": "2026-12-23T17:31:50+00:00",
+   "economics": "2026-12-23T17:31:50+00:00",
    "finance": "2026-12-23T17:13:44+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-23T17:13:44+00:00",
+   "nfl": "2026-12-23T17:31:50+00:00",
    "nhl_pl": "2026-12-23T02:33:42+00:00",
-   "nhl_rest": "2026-12-23T17:13:44+00:00",
-   "soccer": "2026-12-23T17:13:44+00:00",
-   "soccer_btts": "2026-12-23T17:13:44+00:00",
+   "nhl_rest": "2026-12-23T17:31:50+00:00",
+   "soccer": "2026-12-23T17:31:50+00:00",
+   "soccer_btts": "2026-12-23T17:31:50+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-23T17:13:44+00:00",
+   "soccer_corners": "2026-12-23T17:31:50+00:00",
    "soccer_ftts": "2026-12-21T20:02:44+00:00",
-   "soccer_o15": "2026-12-23T17:13:44+00:00",
+   "soccer_o15": "2026-12-23T17:31:50+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-23T17:13:44+00:00",
+   "soccer_o25": "2026-12-23T17:31:50+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-23T17:13:44+00:00",
+   "soccer_p05": "2026-12-23T17:31:50+00:00",
    "soccer_p05_cup": "2026-12-20T19:54:04+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
    "soccer_team1": "2026-12-21T19:43:41+00:00",
@@ -343,10 +343,10 @@
    "soccer_team2": "2026-12-21T19:43:41+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-23T17:13:44+00:00",
+   "soccer_u35": "2026-12-23T17:31:50+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-23T17:13:44+00:00",
+   "tennis": "2026-12-23T17:31:50+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1436,7 +1436,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-23T17:13:44+00:00",
+   "at": "2026-12-23T17:31:50+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1457,7 +1457,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5537,
+  "runs": 5538,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1469,7 +1469,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-23T17:14:13+00:00"
+  "updated": "2026-12-23T17:32:20+00:00"
  },
  "quotes": [
   {
@@ -168450,46 +168450,6 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://kalshi.com/markets/kxlaligateamtotal",
-   "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
-   "bet": true,
-   "close_at": "2026-11-08T15:14:33+00:00",
-   "close_price": 0.62,
-   "date": "2026-11-08",
-   "edge": null,
-   "espn_away": "Rayo Vallecano",
-   "espn_home": "Real Sociedad",
-   "event": "KXLALIGACORNERS-26NOV08RSORVC",
-   "id": "corners_fav_no:KXLALIGACORNERS-26NOV08RSORVC-12",
-   "kalshi_title": "12+ corners",
-   "label": "Real Sociedad v Rayo Vallecano: 12+ corners",
-   "league": "La Liga",
-   "liquidity": null,
-   "logged": "2026-11-08T13:57:25+00:00",
-   "market_id": "KXLALIGACORNERS-26NOV08RSORVC-12",
-   "pick": "b",
-   "pnl": -100.0,
-   "price": 0.65,
-   "price_a": 0.37,
-   "price_b": 0.65,
-   "price_draw": null,
-   "prob_a": null,
-   "result": "a",
-   "settled": "2026-11-08T17:17:43+00:00",
-   "side_a": "Yes",
-   "side_b": "No",
-   "source": "corners_fav_no",
-   "sport": "soccer_corners",
-   "spread": null,
-   "stake": 100.0,
-   "start": "2026-11-08T15:15:00+00:00",
-   "start_source": "espn",
-   "status": "lost",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://kalshi.com/markets/kxlaligacorners",
    "venue": "kalshi_binary",
    "venue_start": null
   },
@@ -376296,6 +376256,74 @@
    "url": "https://polymarket.us/event/itfme-amioma-remdug-2026-12-24",
    "venue": "polymarket_us",
    "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-24",
+   "edge": -0.02,
+   "id": "polymarket_us:aec-itfwo-lucpaw-lauboe-2026-12-24",
+   "label": "Lucie Pawlak vs Laura Boehner",
+   "liquidity": null,
+   "logged": "2026-12-23T17:31:50+00:00",
+   "market_id": "aec-itfwo-lucpaw-lauboe-2026-12-24",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.8,
+   "price_b": 0.24,
+   "price_draw": null,
+   "prob_a": 0.78,
+   "result": null,
+   "settled": null,
+   "side_a": "Lucie Pawlak",
+   "side_b": "Laura Boehner",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.04,
+   "stake": 0.0,
+   "start": "2026-12-24T07:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "itfwo",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/itfwo-lucpaw-lauboe-2026-12-24",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-24",
+   "edge": -0.02,
+   "id": "polymarket_us:aec-itfme-matmur-dramad-2026-12-24",
+   "label": "Matteo Mura vs Dragos Nicolae Madaras",
+   "liquidity": null,
+   "logged": "2026-12-23T17:31:50+00:00",
+   "market_id": "aec-itfme-matmur-dramad-2026-12-24",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.18,
+   "price_b": 0.86,
+   "price_draw": null,
+   "prob_a": 0.16,
+   "result": null,
+   "settled": null,
+   "side_a": "Matteo Mura",
+   "side_b": "Dragos Nicolae Madaras",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.04,
+   "stake": 0.0,
+   "start": "2026-12-24T08:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "itfme",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/itfme-matmur-dramad-2026-12-24",
+   "venue": "polymarket_us",
+   "venue_start": null
   }
  ],
  "retired": {
@@ -376398,6 +376426,16 @@
    "settled": 37,
    "staked": 3700.0,
    "won": 37
+  },
+  "corners_fav_no": {
+   "bets": 1,
+   "brier_n": 0,
+   "brier_sum": 0.0,
+   "pnl": -100.0,
+   "quotes": 1,
+   "settled": 1,
+   "staked": 100.0,
+   "won": 0
   },
   "corners_market": {
    "bets": 0,
