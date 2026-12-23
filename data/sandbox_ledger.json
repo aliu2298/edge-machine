@@ -4,17 +4,17 @@
    "kalshi_venue": 5,
    "polymarket_us": 9,
    "polymarket_us_listed": 9,
-   "polymarket_us_priced": 7
+   "polymarket_us_priced": 8
   },
   "commodities": {
    "cmd_market": {
-    "offered": 255,
-    "picked": 255
+    "offered": 205,
+    "picked": 205
    },
-   "kalshi_venue": 255
+   "kalshi_venue": 205
   },
   "commodities_fav": {
-   "kalshi_venue": 300
+   "kalshi_venue": 160
   },
   "cricket": {
    "kalshi_venue": 9,
@@ -27,16 +27,16 @@
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 250,
+    "offered": 100,
     "picked": 0
    },
-   "kalshi_venue": 250
+   "kalshi_venue": 100
   },
   "economics": {
-   "kalshi_venue": 33
+   "kalshi_venue": 36
   },
   "finance": {
-   "kalshi_venue": 0
+   "kalshi_venue": 15
   },
   "mma": {
    "kalshi_venue": 0,
@@ -57,7 +57,7 @@
    "kalshi_venue": 12
   },
   "soccer": {
-   "kalshi_venue": 30,
+   "kalshi_venue": 35,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -295,7 +295,7 @@
    "kalshi_venue": 0,
    "polymarket_us": 40,
    "polymarket_us_listed": 69,
-   "polymarket_us_priced": 45
+   "polymarket_us_priced": 46
   },
   "tennis_combo": {
    "combo": 0,
@@ -310,31 +310,31 @@
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-23T20:50:11+00:00",
-   "commodities": "2026-12-23T20:50:11+00:00",
-   "commodities_fav": "2026-12-23T20:50:11+00:00",
-   "cricket": "2026-12-23T20:50:11+00:00",
-   "crypto": "2026-12-23T20:50:11+00:00",
-   "crypto_fav": "2026-12-23T20:50:11+00:00",
-   "economics": "2026-12-23T20:50:11+00:00",
-   "finance": "2026-12-23T20:32:01+00:00",
+   "boxing": "2026-12-23T20:58:52+00:00",
+   "commodities": "2026-12-23T20:58:52+00:00",
+   "commodities_fav": "2026-12-23T20:58:52+00:00",
+   "cricket": "2026-12-23T20:58:52+00:00",
+   "crypto": "2026-12-23T20:58:52+00:00",
+   "crypto_fav": "2026-12-23T20:58:52+00:00",
+   "economics": "2026-12-23T20:58:52+00:00",
+   "finance": "2026-12-23T20:58:52+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-23T20:50:11+00:00",
+   "nfl": "2026-12-23T20:58:52+00:00",
    "nhl_pl": "2026-12-23T02:33:42+00:00",
-   "nhl_rest": "2026-12-23T20:50:11+00:00",
-   "soccer": "2026-12-23T20:50:11+00:00",
-   "soccer_btts": "2026-12-23T20:50:11+00:00",
+   "nhl_rest": "2026-12-23T20:58:52+00:00",
+   "soccer": "2026-12-23T20:58:52+00:00",
+   "soccer_btts": "2026-12-23T20:58:52+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-23T20:50:11+00:00",
+   "soccer_corners": "2026-12-23T20:58:52+00:00",
    "soccer_ftts": "2026-12-21T20:02:44+00:00",
-   "soccer_o15": "2026-12-23T20:50:11+00:00",
+   "soccer_o15": "2026-12-23T20:58:52+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-23T20:50:11+00:00",
+   "soccer_o25": "2026-12-23T20:58:52+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-23T20:50:11+00:00",
+   "soccer_p05": "2026-12-23T20:58:52+00:00",
    "soccer_p05_cup": "2026-12-20T19:54:04+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
    "soccer_team1": "2026-12-21T19:43:41+00:00",
@@ -343,10 +343,10 @@
    "soccer_team2": "2026-12-21T19:43:41+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-23T20:50:11+00:00",
+   "soccer_u35": "2026-12-23T20:58:52+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-23T20:50:11+00:00",
+   "tennis": "2026-12-23T20:58:52+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1436,7 +1436,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-23T20:50:11+00:00",
+   "at": "2026-12-23T20:58:52+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1457,7 +1457,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5552,
+  "runs": 5553,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1469,7 +1469,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-23T20:50:41+00:00"
+  "updated": "2026-12-23T20:59:21+00:00"
  },
  "quotes": [
   {
@@ -220714,40 +220714,6 @@
   },
   {
    "bet": false,
-   "date": "2026-12-16",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-utr-gaitim-frewil-2026-12-15",
-   "label": "Gaillard, Timeo vs Freshwater, William",
-   "liquidity": null,
-   "logged": "2026-12-16T15:47:15+00:00",
-   "market_id": "aec-utr-gaitim-frewil-2026-12-15",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.63,
-   "price_b": 0.38,
-   "price_draw": null,
-   "prob_a": 0.625,
-   "result": "a",
-   "settled": "2026-12-16T20:51:11+00:00",
-   "side_a": "Gaillard, Timeo",
-   "side_b": "Freshwater, William",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-16T17:05:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "utr",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/utr-gaitim-frewil-2026-12-15",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
    "date": "2026-12-17",
    "edge": 0.0,
    "id": "cmd_market:KXAAAGASCDCA-26DEC17-LD",
@@ -225580,40 +225546,6 @@
   },
   {
    "bet": false,
-   "date": "2026-12-16",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-itfwo-judmirmarroc-lanmianasan-2026-12-16",
-   "label": "Miranda - Rocca vs Mi - Sanchez",
-   "liquidity": null,
-   "logged": "2026-12-16T16:11:53+00:00",
-   "market_id": "aec-itfwo-judmirmarroc-lanmianasan-2026-12-16",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.08,
-   "price_b": 0.93,
-   "price_draw": null,
-   "prob_a": 0.075,
-   "result": "b",
-   "settled": "2026-12-16T20:51:17+00:00",
-   "side_a": "Miranda - Rocca",
-   "side_b": "Mi - Sanchez",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-16T17:30:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "itfwo",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/itfwo-judmirmarroc-lanmianasan-2026-12-16",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
    "date": "2026-12-17",
    "edge": 0.0,
    "id": "cmd_market:KXBRENTD-26DEC1717-T81.50",
@@ -227733,40 +227665,6 @@
   },
   {
    "bet": false,
-   "date": "2026-12-16",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-utr-hegthe-chenad-2026-12-15",
-   "label": "Hegarty, Theo vs Cheam, Nadaul",
-   "liquidity": null,
-   "logged": "2026-12-16T17:03:26+00:00",
-   "market_id": "aec-utr-hegthe-chenad-2026-12-15",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.61,
-   "price_b": 0.4,
-   "price_draw": null,
-   "prob_a": 0.605,
-   "result": "b",
-   "settled": "2026-12-16T20:51:20+00:00",
-   "side_a": "Hegarty, Theo",
-   "side_b": "Cheam, Nadaul",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-16T18:10:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "utr",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/utr-hegthe-chenad-2026-12-15",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
    "date": "2026-12-17",
    "edge": -0.025,
    "id": "polymarket_us:aec-odiwcr-nzw-bwa-2026-12-17",
@@ -227862,40 +227760,6 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/utr-butluk-olajac-2026-12-15",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-16",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-utr-deathe-kosgeo-2026-12-15",
-   "label": "Dean, Theodore vs Kosseifi, Geoff",
-   "liquidity": null,
-   "logged": "2026-12-16T17:12:48+00:00",
-   "market_id": "aec-utr-deathe-kosgeo-2026-12-15",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.93,
-   "price_b": 0.08,
-   "price_draw": null,
-   "prob_a": 0.925,
-   "result": "a",
-   "settled": "2026-12-16T20:51:21+00:00",
-   "side_a": "Dean, Theodore",
-   "side_b": "Kosseifi, Geoff",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-16T18:10:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "utr",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/utr-deathe-kosgeo-2026-12-15",
    "venue": "polymarket_us",
    "venue_start": null
   },
@@ -376020,10 +375884,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 28607,
-   "brier_sum": 5186.738511829764,
+   "brier_n": 28611,
+   "brier_sum": 5187.256411829764,
    "pnl": 0.0,
-   "quotes": 29319,
+   "quotes": 29323,
    "settled": 0,
    "staked": 0.0,
    "won": 0
