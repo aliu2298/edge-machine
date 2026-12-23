@@ -160,10 +160,12 @@ for stage, tag in (("production", "In Production"), ("sandbox", "Sandbox")):
 # Production ranks on the LIVE record, not paper. The two lanes' live returns move with the data (Econ +4.5% v Crypto +3.6% when this was
 # written; Crypto +4.5% v Econ +4.4% on 2026-11-29), so the check reads each row's own live figure and asks the order to follow it.
 def _live(name):
-    m = re.search(r"Live ([+−-]\d+\.\d)%", board[board.index(name):board.index(name) + 3000])
-    return float(m.group(1).replace("−", "-")) if m else None
+    seg = board[board.index(name):board.index(name) + 3000]
+    m = re.search(r"Live ([+−-]\d+\.\d)%", seg)
+    n = re.search(r'data-l="Settled / read at"><span class="lp"><b>Live (\d+)', seg)
+    return float(m.group(1).replace("−", "-")) if m and n and int(n.group(1)) >= 10 else None      # ranked among the lanes past 10 settled; the rest sit under the divider
 # Both near-certain lanes started fresh live records at their stake raises (2026-12-21), so the S&P opening sweep is the one Production lane with a live return to rank;
-# the check asks the order to follow the live return of any two Production rows that have one.
+# the check asks the order to follow the live return of any two Production rows with a live return on 10 or more settled bets.
 _pairs = [(n, _live(n)) for n in ("S&amp;P 500 opening sweep", "S&amp;P near-certain, No 90–98¢ 3h", "Econ near-certain, Yes last hour")]
 _pairs = [(n, v) for n, v in _pairs if v is not None]
 check("Production ranks on its live record: among Production rows with a live return, the higher live return sits higher",
