@@ -21,6 +21,11 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        # 2026-12-22: the latest main, not the commit that queued this run. A window-request run that waited in the
+        # concurrency group behind the hourly run checked out its trigger commit, from before that run's save, and its
+        # save hit a conflict in its own ledgers (as swing15.yml did on 2026-12-04).
+        with:
+          ref: main
       - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
         with:
           python-version: '3.12'
