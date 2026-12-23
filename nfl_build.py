@@ -27,7 +27,7 @@ def method(idle_html=""):
     def _method(d, rows, now):
         inner = ('<p class="sm">NFL picks are match winners, priced on Polymarket US or Kalshi. Every pick '
                  'is logged before kickoff at the price available then, settled on the real result at a '
-                 f'flat ${int(T.STAKE)} stake, and judged after fees against the price it paid.</p>'
+                 f'flat stake, and judged after fees against the price it paid.</p>'
                  '<p class="sm">ESPN FPI was paused on 2026-09-25 with every NFL lane and resumed by '
                  'the owner on 2026-10-16; its record counts from its 2026-09-21 reset. It was retired on '
                  '2026-11-02 (Retired rules, below).</p>'

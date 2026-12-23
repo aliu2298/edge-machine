@@ -7459,7 +7459,7 @@ eq(S.SOURCES["tennis_fav_band_3h"]["note"],
    'between them, and the idea that a deeper field prices better does not '
    'survive UTR. WTA Doubles rests on 9 contests, ROI +12.0% after fees: a '
    'direction, not a result, and the first of the three to be readable or to '
-   'fail. A flat $100 stake on the opposite side at its own price, after fees, '
+   'fail. A flat stake on the opposite side at its own price, after fees, '
    'returned -60.6% on those 9, -24.1% on the whole band (z -2.88 on the fade '
    'prices before fees) and -68.7% on the kept set (z -3.06 on the fade prices '
    'before fees). The units of P/L beside each tour (ATP +6.35, UTR +2.45, WTA '

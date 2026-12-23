@@ -821,8 +821,8 @@ def main():
     note = S.SOURCES["tennis_fav_band_3h"]["note"]
     ok("If faded" not in note and "If-faded" not in note,
        "the note does not label a figure as the page If-faded column")
-    ok("flat $100 stake on the opposite side at its own price, after fees" in note,
-       "the fade ROI is labeled as a flat $100 stake on the opposite side, after fees")
+    ok("flat stake on the opposite side at its own price, after fees" in note,
+       "the fade ROI is labeled as a flat stake on the opposite side, after fees")
     ok(note.count("on the fade prices before fees") >= 2,
        "the fade z is labeled as the fade prices before fees")
     ok("before fees" in note and "not a significance test" in note,

@@ -32,6 +32,11 @@ print("no dollar stake on the Daily Markets page")
 text = daily_build.FIN_PROMOTION_NOTE + " " + open(daily_build.__file__).read().split("'Record', '", 1)[1].split("')]", 1)[0]
 check("the S&P promotion note and its Record line carry no dollar figure", re.findall(r"\$\d", text), [])
 
+print("no flat dollar stake in the page builders' public text")
+import subprocess
+hits = subprocess.run(["git", "grep", "-nE", r"flat \$(\{int\(T\.STAKE\)\}|100)|\$\{int\(T\.STAKE\)\} a bet|\$2,138", "--", "commodities_build.py", "crypto_build.py", "cricket_cards.py", "nfl_build.py", "sandbox_build.py", "sandbox_sources.py"], capture_output=True, text=True).stdout
+check("no 'flat $100' / '$N a bet' / Oddspedia dollar note in the builders", hits, "")
+
 print("the Archives sweep keeps the Leaderboard")
 src = open("sandbox_build.py").read()
 check("the sweep's keep set names leaderboard.html", 'keep = {"index.html", "leaderboard.html"}' in src, True)

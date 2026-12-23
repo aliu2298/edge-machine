@@ -301,7 +301,7 @@ def method(idle_html=""):
             'record of its own, so it has no row in the rules table, and the counts are what the '
             'last run stored.</p>'
             f'<p class="sm">Every pick is logged before the start at the price available then, settled '
-            f'on the real result at a flat ${int(T.STAKE)} stake, and judged after fees against the '
+            f'on the real result at a flat stake, and judged after fees against the '
             f'price it paid.</p>'
             f'<p class="sm">Reset {B.esc(S.CRICKET_RESET_DECIDED)}: every cricket record counts from '
             f'{B.esc(S.CRICKET_RESET_SINCE)}. What each rule did before that is under its own '

@@ -1677,7 +1677,7 @@ def legend():
     return f"""<details class="sport"><summary><b>How to read this</b>
 <span class="mut"> · what the columns mean</span></summary>
 <div class="note sm"><b>Record</b> is settled bets won\u2013lost on the US exchanges, flat
-${int(T.STAKE)} a bet at the price available before the start. <b>Won v priced</b> is wins against
+stake at the price available before the start. <b>Won v priced</b> is wins against
 the wins the prices implied \u2014 beating that is the whole test, and the ranking sorts on it per
 bet rather than on ROI, which mostly reflects the prices a pair happened to be offered.
 <b>Verdict</b> is one ladder on every page. Under {EARLY_N} settled a pair is <i>Too early</i> and is

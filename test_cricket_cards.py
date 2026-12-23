@@ -242,7 +242,7 @@ print("\nmethod")
 method = _section(main, "method")
 ok("Polymarket US listing: 20 taken · 20 listed · 15 priced · no record" in method,
    "the venue listing is one line from the stored counts")
-ok("<details><summary>" in method and "<details open" not in method.split("</summary>", 1)[0] and "flat $" in method,
+ok("<details><summary>" in method and "<details open" not in method.split("</summary>", 1)[0] and "flat stake" in method,
    "folded closed with the venue and grading note")
 nocov = cricket_build.build({"quotes": d["quotes"]}, st, NOW)
 ok("Polymarket US listing: 0 taken · 0 listed · 0 priced · no record" in nocov,
