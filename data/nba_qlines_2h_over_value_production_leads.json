@@ -1,178 +1,35 @@
 {
- "board_built_at": "2026-12-22T23:31:01+00:00",
+ "board_built_at": "2026-12-23T00:01:08+00:00",
  "collector_error": null,
  "collector_healthy": true,
  "corners_selections": {},
  "first_publish_min": 45,
  "late_publication_skipped": 0,
- "leads": {
-  "2026-12-22|KXNBA2HTOTAL-26DEC21MEMNOP-104|2nd half over 103.5 points \u00b7 2H over \u00b7 filtered \u00b7 value \u00b7 Dec 21 rules": {
-   "away": null,
-   "bet": {
-    "kind": "nba_2h",
-    "n": 103.5
-   },
-   "date": "2026-12-22",
-   "edge_at_log": null,
-   "first_seen": "2026-12-22",
-   "headline": "2nd half over 103.5 points",
-   "home": null,
-   "id": "2026-12-22|KXNBA2HTOTAL-26DEC21MEMNOP-104|2nd half over 103.5 points \u00b7 2H over \u00b7 filtered \u00b7 value \u00b7 Dec 21 rules",
-   "kickoff": "2026-12-22T01:00Z",
-   "lane": "production",
-   "league": "NBA",
-   "match": "MEM @ NO",
-   "pair": "nba_qlines_v2_2H_over_value|nba_2h",
-   "price_at_log": 0.76,
-   "published_at": "2026-12-22T04:00:54+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "2nd half over 103.5 points",
-    "event": "401910165",
-    "market": "KXNBA2HTOTAL-26DEC21MEMNOP-104",
-    "outcome": "2nd half over 103.5 points",
-    "outcome_side": "yes",
-    "price_at_log": 0.76,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "nba_qlines_v2_2H_over_value:KXNBA2HTOTAL-26DEC21MEMNOP-104",
-   "source": "nba_qlines_v2_2H_over_value",
-   "sport": "nba_2h",
-   "status": "miss"
-  },
-  "2026-12-22|KXNBA2HTOTAL-26DEC21MILSAS-108|2nd half over 107.5 points \u00b7 2H over \u00b7 filtered \u00b7 value \u00b7 Dec 21 rules": {
-   "away": null,
-   "bet": {
-    "kind": "nba_2h",
-    "n": 107.5
-   },
-   "date": "2026-12-22",
-   "edge_at_log": null,
-   "first_seen": "2026-12-22",
-   "headline": "2nd half over 107.5 points",
-   "home": null,
-   "id": "2026-12-22|KXNBA2HTOTAL-26DEC21MILSAS-108|2nd half over 107.5 points \u00b7 2H over \u00b7 filtered \u00b7 value \u00b7 Dec 21 rules",
-   "kickoff": "2026-12-22T01:00Z",
-   "lane": "production",
-   "league": "NBA",
-   "match": "MIL @ SA",
-   "pair": "nba_qlines_v2_2H_over_value|nba_2h",
-   "price_at_log": 0.72,
-   "published_at": "2026-12-22T03:27:54+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "2nd half over 107.5 points",
-    "event": "401910166",
-    "market": "KXNBA2HTOTAL-26DEC21MILSAS-108",
-    "outcome": "2nd half over 107.5 points",
-    "outcome_side": "yes",
-    "price_at_log": 0.72,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "nba_qlines_v2_2H_over_value:KXNBA2HTOTAL-26DEC21MILSAS-108",
-   "source": "nba_qlines_v2_2H_over_value",
-   "sport": "nba_2h",
-   "status": "hit"
-  },
-  "2026-12-22|KXNBA2HTOTAL-26DEC21NYKCLE-101|2nd half over 100.5 points \u00b7 2H over \u00b7 filtered \u00b7 value \u00b7 Dec 21 rules": {
-   "away": null,
-   "bet": {
-    "kind": "nba_2h",
-    "n": 100.5
-   },
-   "date": "2026-12-22",
-   "edge_at_log": null,
-   "first_seen": "2026-12-21",
-   "headline": "2nd half over 100.5 points",
-   "home": null,
-   "id": "2026-12-22|KXNBA2HTOTAL-26DEC21NYKCLE-101|2nd half over 100.5 points \u00b7 2H over \u00b7 filtered \u00b7 value \u00b7 Dec 21 rules",
-   "kickoff": "2026-12-22T00:00Z",
-   "lane": "production",
-   "league": "NBA",
-   "match": "NY @ CLE",
-   "pair": "nba_qlines_v2_2H_over_value|nba_2h",
-   "price_at_log": 0.7,
-   "published_at": "2026-12-22T03:01:35+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": null,
-   "route": {
-    "claim": "2nd half over 100.5 points",
-    "event": "401910160",
-    "market": "KXNBA2HTOTAL-26DEC21NYKCLE-101",
-    "outcome": "2nd half over 100.5 points",
-    "outcome_side": "yes",
-    "price_at_log": 0.7,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "nba_qlines_v2_2H_over_value:KXNBA2HTOTAL-26DEC21NYKCLE-101",
-   "source": "nba_qlines_v2_2H_over_value",
-   "sport": "nba_2h",
-   "status": "hit"
-  },
-  "2026-12-23|KXNBA2HTOTAL-26DEC22TORWAS-102|2nd half over 101.5 points \u00b7 2H over \u00b7 filtered \u00b7 value \u00b7 Dec 21 rules": {
-   "away": null,
-   "bet": {
-    "kind": "nba_2h",
-    "n": 101.5
-   },
-   "date": "2026-12-23",
-   "edge_at_log": null,
-   "first_seen": "2026-12-22",
-   "headline": "2nd half over 101.5 points",
-   "home": null,
-   "id": "2026-12-23|KXNBA2HTOTAL-26DEC22TORWAS-102|2nd half over 101.5 points \u00b7 2H over \u00b7 filtered \u00b7 value \u00b7 Dec 21 rules",
-   "kickoff": "2026-12-23T00:00Z",
-   "lane": "production",
-   "last_seen": "2026-12-22",
-   "last_seen_at": "2026-12-22T23:31:01+00:00",
-   "league": "NBA",
-   "match": "TOR @ WSH",
-   "pair": "nba_qlines_v2_2H_over_value|nba_2h",
-   "price_at_log": 0.86,
-   "published_at": "2026-12-22T23:31:01+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 28,
-   "route": {
-    "claim": "2nd half over 101.5 points",
-    "event": "401910169",
-    "market": "KXNBA2HTOTAL-26DEC22TORWAS-102",
-    "outcome": "2nd half over 101.5 points",
-    "outcome_side": "yes",
-    "price_at_log": 0.86,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "nba_qlines_v2_2H_over_value:KXNBA2HTOTAL-26DEC22TORWAS-102",
-   "source": "nba_qlines_v2_2H_over_value",
-   "sport": "nba_2h",
-   "status": "pending"
-  }
- },
+ "leads": {},
  "pairs": {
   "nba_qlines_v2_2H_over_value|nba_2h": {
-   "by_hand": "2026-12-21",
-   "entered_at": "2026-12-21T12:00:00+00:00",
-   "promoted_at": "2026-12-21T12:00:00+00:00",
-   "ready_at": "2026-12-21T12:00:00+00:00",
-   "route": "moved by hand on 2026-12-21",
+   "by_hand": "2026-12-22",
+   "entered_at": "2026-12-22T22:51:40+00:00",
+   "promoted_at": "2026-12-22T22:51:40+00:00",
+   "ready_at": "2026-12-22T22:51:40+00:00",
+   "route": "moved by hand on 2026-12-22",
    "routing": {
-    "leads": 4,
+    "leads": 0,
     "problem": null,
-    "routed": 4,
+    "routed": 0,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
     "why": []
    },
    "sandbox_clv": null,
-   "sandbox_n": 3,
-   "sandbox_roi": -0.0796,
-   "sandbox_roi_fee": -0.0795,
+   "sandbox_n": 0,
+   "sandbox_roi": null,
+   "sandbox_roi_fee": null,
    "timing": {
     "late": [],
-    "timed": 1,
-    "under_target": 1
+    "timed": 0,
+    "under_target": 0
    }
   }
  },
@@ -180,5 +37,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-22T23:31:01+00:00"
+ "updated_at": "2026-12-23T00:01:08+00:00"
 }
