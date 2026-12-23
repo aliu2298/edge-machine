@@ -1,5 +1,7 @@
 """Offline regressions for Research Lab daily-v1's GitHub migration."""
 import copy
+import os
+import re
 import datetime as dt
 import daily_track as D
 import daily_build as B
@@ -80,3 +82,7 @@ cat=D.catalog([dict(ticker='KXINXU',title='S&P 500 above/below',category='Financ
                dict(ticker='KXSOMEHOURLY',title='x',category='Financials',frequency='hourly')])
 assert [c['series'] for c in cat]==['KXINXU','KXNASDAQ100U'] and all(c['lane']=='finance_daily' for c in cat)
 print('PASS: windows, exclusions, book depth, settlement, ranking, frozen entry, partial failure retention and pages')
+_wf=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'.github','workflows','daily-research.yml')).read()
+assert re.search(r"uses: actions/checkout@\S+\n(?:\s*#.*\n)*\s*with:\n\s*ref: main\n",_wf), \
+    'a queued run must check out the latest main, so its save does not conflict with the run before it (2026-12-22)'
+print('PASS: a queued run checks out the latest main')
