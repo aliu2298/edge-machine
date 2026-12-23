@@ -4,17 +4,17 @@
    "kalshi_venue": 5,
    "polymarket_us": 9,
    "polymarket_us_listed": 9,
-   "polymarket_us_priced": 8
+   "polymarket_us_priced": 9
   },
   "commodities": {
    "cmd_market": {
-    "offered": 320,
-    "picked": 320
+    "offered": 245,
+    "picked": 245
    },
-   "kalshi_venue": 320
+   "kalshi_venue": 245
   },
   "commodities_fav": {
-   "kalshi_venue": 360
+   "kalshi_venue": 200
   },
   "cricket": {
    "kalshi_venue": 9,
@@ -23,17 +23,17 @@
    "polymarket_us_priced": 2
   },
   "crypto": {
-   "kalshi_venue": 80
+   "kalshi_venue": 100
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 525,
+    "offered": 200,
     "picked": 0
    },
-   "kalshi_venue": 525
+   "kalshi_venue": 200
   },
   "economics": {
-   "kalshi_venue": 36
+   "kalshi_venue": 34
   },
   "finance": {
    "kalshi_venue": 15
@@ -57,7 +57,7 @@
    "kalshi_venue": 12
   },
   "soccer": {
-   "kalshi_venue": 57,
+   "kalshi_venue": 36,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -310,31 +310,31 @@
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-23T20:01:23+00:00",
-   "commodities": "2026-12-23T20:01:23+00:00",
-   "commodities_fav": "2026-12-23T20:01:23+00:00",
-   "cricket": "2026-12-23T20:01:23+00:00",
-   "crypto": "2026-12-23T20:01:23+00:00",
-   "crypto_fav": "2026-12-23T20:01:23+00:00",
-   "economics": "2026-12-23T20:01:23+00:00",
-   "finance": "2026-12-23T20:01:23+00:00",
+   "boxing": "2026-12-23T20:08:52+00:00",
+   "commodities": "2026-12-23T20:08:52+00:00",
+   "commodities_fav": "2026-12-23T20:08:52+00:00",
+   "cricket": "2026-12-23T20:08:52+00:00",
+   "crypto": "2026-12-23T20:08:52+00:00",
+   "crypto_fav": "2026-12-23T20:08:52+00:00",
+   "economics": "2026-12-23T20:08:52+00:00",
+   "finance": "2026-12-23T20:08:52+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-23T20:01:23+00:00",
+   "nfl": "2026-12-23T20:08:52+00:00",
    "nhl_pl": "2026-12-23T02:33:42+00:00",
-   "nhl_rest": "2026-12-23T20:01:23+00:00",
-   "soccer": "2026-12-23T20:01:23+00:00",
-   "soccer_btts": "2026-12-23T20:01:23+00:00",
+   "nhl_rest": "2026-12-23T20:08:52+00:00",
+   "soccer": "2026-12-23T20:08:52+00:00",
+   "soccer_btts": "2026-12-23T20:08:52+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-23T20:01:23+00:00",
+   "soccer_corners": "2026-12-23T20:08:52+00:00",
    "soccer_ftts": "2026-12-21T20:02:44+00:00",
-   "soccer_o15": "2026-12-23T20:01:23+00:00",
+   "soccer_o15": "2026-12-23T20:08:52+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-23T20:01:23+00:00",
+   "soccer_o25": "2026-12-23T20:08:52+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-23T20:01:23+00:00",
+   "soccer_p05": "2026-12-23T20:08:52+00:00",
    "soccer_p05_cup": "2026-12-20T19:54:04+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
    "soccer_team1": "2026-12-21T19:43:41+00:00",
@@ -343,10 +343,10 @@
    "soccer_team2": "2026-12-21T19:43:41+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-23T20:01:23+00:00",
+   "soccer_u35": "2026-12-23T20:08:52+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-23T20:01:23+00:00",
+   "tennis": "2026-12-23T20:08:52+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1436,7 +1436,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-23T20:01:23+00:00",
+   "at": "2026-12-23T20:08:52+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1457,7 +1457,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5548,
+  "runs": 5549,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1469,7 +1469,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-23T20:01:54+00:00"
+  "updated": "2026-12-23T20:09:21+00:00"
  },
  "quotes": [
   {
@@ -375564,6 +375564,73 @@
    "url": "https://polymarket.us/event/itfwo-valgar-annsni-2026-12-24",
    "venue": "polymarket_us",
    "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-24",
+   "edge": -0.025,
+   "id": "polymarket_us:aec-itfwo-sarbal-ustlek-2026-12-24",
+   "label": "Sara Victoria Balan vs Ustiniya Lekomtseva",
+   "liquidity": null,
+   "logged": "2026-12-23T20:08:51+00:00",
+   "market_id": "aec-itfwo-sarbal-ustlek-2026-12-24",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.86,
+   "price_b": 0.19,
+   "price_draw": null,
+   "prob_a": 0.835,
+   "result": null,
+   "settled": null,
+   "side_a": "Sara Victoria Balan",
+   "side_b": "Ustiniya Lekomtseva",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.05,
+   "stake": 0.0,
+   "start": "2026-12-24T07:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "itfwo",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/itfwo-sarbal-ustlek-2026-12-24",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-24",
+   "edge": -0.02,
+   "id": "polymarket_us:aec-boxing-aliove-errzim-2026-12-24",
+   "label": "Alistair Overeem vs Errol Zimmerman",
+   "liquidity": null,
+   "logged": "2026-12-23T20:08:51+00:00",
+   "market_id": "aec-boxing-aliove-errzim-2026-12-24",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.78,
+   "price_b": 0.26,
+   "price_draw": null,
+   "prob_a": 0.76,
+   "result": null,
+   "settled": null,
+   "side_a": "Alistair Overeem",
+   "side_b": "Errol Zimmerman",
+   "source": "polymarket_us",
+   "sport": "boxing",
+   "spread": 0.04,
+   "stake": 0.0,
+   "start": "2026-12-24T18:30:00+00:00",
+   "start_source": "pinnacle",
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/boxing-aliove-errzim-2026-12-24",
+   "venue": "polymarket_us",
+   "venue_start": "2026-12-24T20:00:00+00:00"
   }
  ],
  "retired": {
