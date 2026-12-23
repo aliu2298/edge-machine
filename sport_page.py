@@ -317,7 +317,11 @@ def since_production(d, st, rows, late=None):
         # mentions, the Econ Daily lanes) is staged under its feed's pair, not "<name>|<page key>",
         # and its builder passes that adapter's quotes and pairs as `d` and `st`.
         key = row.get("pair") or f'{row["name"]}|{row["sport"]}'
-        pair = production.fresh_view(key, pairs.get(key) or {})      # a raised stake restarts the record (2026-11-06)
+        import production_overview as PO
+        pair = pairs.get(key) or {}
+        if key not in PO.RAISED_FRESH:                                # a raised stake restarts the record (2026-11-06) ...
+            pair = production.fresh_view(key, pair)
+        # ... except the two near-certain lanes (2026-12-23): their LIVE record restarts at the raise, their paper record (what this tile counts) keeps its true start.
         if production.entered_at(pair) is None:
             continue
         # The legs the follower can take (2026-11-06): the tile counts what the follower could trade, as the rows' headlines do.
