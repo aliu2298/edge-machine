@@ -76,7 +76,7 @@ check("the Rules header retired count is the number of rows the Retired section 
 
 print("\nthe fade runs on a fresh record, with its control inside the row")
 fade = line_of("Fade · corners total · favourite side")
-check("the fade is a Sandbox row", bool(fade) and "Sandbox" in fade and "Retired" not in fade, True)
+check("the fade is a live row (Sandbox, or Production since 2026-12-22), not a retired one", bool(fade) and ("Sandbox" in fade or "Production" in fade) and "Retired" not in fade, True)
 text = H.unescape(re.sub(r"<[^>]+>", " ", page))
 check("its control is the Yes on the same rung with no favourite filter, inside the row", "Yes on the same rung, every match (no favourite filter)" in text, True)
 check("the control has no row of its own", line_of("Control · corners total"), None)
