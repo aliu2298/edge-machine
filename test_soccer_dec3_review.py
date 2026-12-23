@@ -38,7 +38,7 @@ for prefix, rec in (("Top-5 soccer · buy the goalless dip (over 1.5)", "37–32
 
 print("\nArgentina BTTS keeps running, alone, with a control on its own matches")
 arg = line_of("Argentina · BTTS YES · every match")
-check("Argentina BTTS is a Sandbox row, not Retired", bool(arg) and "Sandbox" in arg and "Retired" not in arg, True)
+check("Argentina BTTS is a running row (Sandbox, or Production from 2026-12-22), not Retired", bool(arg) and ("Sandbox" in arg or "Production" in arg) and "Retired" not in arg, True)
 check("its control is the NO side on Argentina's matches", "BTTS NO on Argentina's matches" in text, True)
 check("no pooled row is running", line_of("Brazil and Argentina · BTTS YES · every match · pooled"), None)
 
