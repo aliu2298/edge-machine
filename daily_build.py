@@ -52,7 +52,7 @@ def _record(picks):
     return a, days
 
 
-FIN_PROMOTION_NOTE = ('Amendment 2026-11-08 (Olu): to Production at $1 on a fresh record from 2026-11-08, the way Econ '
+FIN_PROMOTION_NOTE = ('Amendment 2026-11-08 (Olu): to Production, as a small trial, on a fresh record from 2026-11-08, the way Econ '
                       'near-certain YES was on 2026-10-20; the paper ledger and its terms are unchanged.')
 
 
@@ -125,7 +125,7 @@ def build(key, state=None, now=None, nc=None):
             params = [('Entry', 'NO at 90–98¢ (1 − yes bid), 2–3.5h before the 16:00 ET close'),
                       ('Selection', 'Cheapest in-band KXINXU rung, H1600 event only; one per day, ties by ticker'),
                       ('Liquidity', 'Two-sided quote, ≤3¢ spread, 25+ contracts at the NO ask'),
-                      ('Record', 'Production from 2026-11-08 at $1, a fresh record counted from then; the paper ledger '
+                      ('Record', 'Production from 2026-11-08 as a small trial, a fresh record counted from then; the paper ledger '
                                  'continues · official settlement · 7% fee · per market-day · read at 30')]
             return '<dl class="sp-params">'+''.join(f'<dt>{e(k)}</dt><dd>{e(v)}</dd>' for k,v in params)+'</dl>'+SP.definition_html(N.NOTE + ' ' + FIN_PROMOTION_NOTE)
         if r['name'] in D.NC_LANES:

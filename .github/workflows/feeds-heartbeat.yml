@@ -46,55 +46,82 @@ jobs:
       # Each producer rebuilds its feed at the real clock: a started lead is dropped, and open leads are
       # published only while the collector's last read is under 3h old, so nothing stale passes as fresh.
       # A feed restamped in the last 20 minutes is left alone, so a burst of triggers writes once.
+      # 2026-12-23: every step below runs unless the run was cancelled. They used to run only if all the steps before them passed, so one failing
+      # feed (a Kalshi read that timed out) skipped every later feed AND the save, and nothing was published that run. The job still goes red
+      # when any step fails: no continue-on-error, nothing is hidden.
       - name: Soccer rules feed
+        if: ${{ !cancelled() }}
         run: python3 soccer_rules_production.py --heartbeat
       - name: Soccer team rules feed
+        if: ${{ !cancelled() }}
         run: python3 soccer_team_rules_production.py --heartbeat
       - name: African qualifier legs feed
+        if: ${{ !cancelled() }}
         run: python3 africa_goals_production.py --heartbeat
       - name: NBA value feed (empty since the lanes left Production 2026-10-28)
+        if: ${{ !cancelled() }}
         run: python3 nba_value_production.py --heartbeat
       - name: NBA 2H over control feed (empty until it is listed in Production)
+        if: ${{ !cancelled() }}
         run: python3 nba_qlines_production.py --heartbeat
       - name: NBA 1H under feed (empty until it is listed in Production)
+        if: ${{ !cancelled() }}
         run: python3 nba_qlines_1h_production.py --heartbeat
       - name: NBA 2H under filtered feed (empty until it is listed in Production)
+        if: ${{ !cancelled() }}
         run: python3 nba_qlines_2h_under_production.py --heartbeat
       - name: NBA 2H under filtered cushion feed
+        if: ${{ !cancelled() }}
         run: python3 nba_qlines_2h_under_cushion_production.py --heartbeat
       - name: NBA 2H under filtered value feed
+        if: ${{ !cancelled() }}
         run: python3 nba_qlines_2h_under_value_production.py --heartbeat
       - name: NBA 2H over filtered value feed
+        if: ${{ !cancelled() }}
         run: python3 nba_qlines_2h_over_value_production.py --heartbeat
       - name: NBA Fade 4Q over filtered feed
+        if: ${{ !cancelled() }}
         run: python3 nba_qlines_fade_4q_production.py --heartbeat
       - name: NBA Fade 1Q over filtered value feed
+        if: ${{ !cancelled() }}
         run: python3 nba_qlines_fade_1q_value_production.py --heartbeat
       - name: NBA Spotter rebound fade feed (empty until it is listed in Production)
+        if: ${{ !cancelled() }}
         run: python3 nba_spotter_reb_production.py --heartbeat
       - name: Argentina BTTS YES feed (empty until it is listed in Production)
+        if: ${{ !cancelled() }}
         run: python3 btts_arg_production.py --heartbeat
       - name: Club 82 Team 2+ v2 value feed (follower switch off until the owner turns it on)
+        if: ${{ !cancelled() }}
         run: python3 club82_production.py --heartbeat
       - name: Econ feed
+        if: ${{ !cancelled() }}
         run: python3 daily_production.py --heartbeat
       - name: Over 3.5 cheap NO feed (live Kalshi read)
+        if: ${{ !cancelled() }}
         run: python3 o35_production.py --heartbeat
       - name: Top-5 goalless dip feed (live Kalshi read)
+        if: ${{ !cancelled() }}
         run: python3 top5_dip_production.py --heartbeat
       - name: Argentina goalless dip feed (live Kalshi read)
+        if: ${{ !cancelled() }}
         run: python3 arg_dip_production.py --heartbeat
       - name: Challenger underdog who has won here (live Kalshi read; scans, grades its ledger, writes its feed)
+        if: ${{ !cancelled() }}
         run: python3 challenger_production.py
       - name: AAA gas weekly cheap NO, live (reads the paper lane's ledger; lists fresh entries, grades its own, writes its feed)
+        if: ${{ !cancelled() }}
         run: python3 gas_week_production.py
       - name: NBA win margin feeds (live Kalshi read)
+        if: ${{ !cancelled() }}
         run: python3 nba_wm_production.py --heartbeat
       - name: Production feed build gap (status only; the daily health check reads data/feed_gap.json)
+        if: ${{ !cancelled() }}
         env:
           GH_AUTH: ${{ github.token }}
         run: python3 test_feed_gap.py && python3 feed_gap.py
       - name: Save the feeds
+        if: ${{ !cancelled() }}
         env:
           GH_AUTH: ${{ github.token }}
         run: |

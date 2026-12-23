@@ -1790,6 +1790,14 @@ def _prod_section(key, lane):
     return "Daily Markets" if any(k in key for k in ("gas", "econ", "finance", "crypto", "commod")) else None
 
 
+def nba_production_keys(prod_lanes=None):
+    """{rule name: Production lane key} for every NBA lane the Production page lists, from production.LAST_LANES: the ONE source of the NBA
+    in-Production count (2026-12-23). The Sandbox index counts these, and nba.html reads the same function. A Production key carries the market
+    (qlines_2H_under|nba_2hu); the rule's paper row carries the family (qlines_2H_under|nba_qlines), so the rule name is the join."""
+    prod_lanes = PROD_LANES if prod_lanes is None else prod_lanes
+    return {k.split("|", 1)[0]: k for k, lane in prod_lanes.items() if _prod_section(k, lane) == "NBA"}
+
+
 def index_name(r):
     """A Sandbox row's name in the index, from the shared name map (2026-12-01): lane_names for a daily-market lane, rule_names (via
     production_overview.dated_name) for a soccer rule, else the registered label, dated the same way the Production page dates it."""
@@ -1824,12 +1832,15 @@ def _index_entries(rows, prod_lanes=None):
         out.setdefault(INDEX_SECTION.get(f, f), []).append(dict(key=key, name=name, n=n, roi=roi, prod=bool(r["prod"]) or key in prod_lanes, live=kind == "live"))
     try:                                                         # NBA: exactly the rows the NBA page's "rules running" tile counts (2026-12-01)
         import nba_page as NP
+        nba_prod = nba_production_keys(prod_lanes)
         for r in NP.running_rows():
             key = f'{r["name"]}|{r.get("sport") or ""}'
             e = dict(key=key, name=r.get("label") or r["meta"]["label"], n=r["a"]["n"], roi=r["a"]["roi_fee"], prod=bool(r.get("prod")), live=bool(r.get("prod")))
-            if key in prod_lanes:
-                lv = prod_lanes[key].get("live") or {}
-                e.update(name=prod_lanes[key]["name"], n=lv.get("n") or 0, roi=lv.get("roi"), prod=True, live=True)
+            pkey = key if key in prod_lanes else nba_prod.get(r["name"])      # the Production lane of this rule: its key carries the market (nba_2hu), the paper row's carries nba_qlines
+            if pkey:
+                lv = prod_lanes[pkey].get("live") or {}
+                e.update(name=prod_lanes[pkey]["name"], n=lv.get("n") or 0, roi=lv.get("roi"), prod=True, live=True)
+                seen.add(pkey)
             seen.add(key)
             out.setdefault("NBA", []).append(e)
     except Exception:                                           # noqa: BLE001
@@ -1843,8 +1854,6 @@ def _index_entries(rows, prod_lanes=None):
     for key, lane in sorted(prod_lanes.items()):                # own-feed Production lanes (dips, soccer rules, Econ, gas, the S&P sweep, NBA 2H over)
         sec = _prod_section(key, lane)
         if key in seen or not sec or sec in from_page:
-            continue
-        if key in ("qlines_2H_under|nba_2hu", "spotter_fade_reb|nba_reb", "nba_qlines_v2_2H_under_cushion|nba_2hu", "nba_qlines_v2_2H_under_value|nba_2hu", "nba_qlines_v2_2H_over_value|nba_2h", "qlines_fade_qlines_4Q_over|nba_4qu", "qlines_fade_nba_qlines_v2_1Q_over_value|nba_1qu"):                    # 2026-12-12: its NBA row is the filtered rule's own paper row, already counted
             continue
         lv = lane.get("live") or {}
         out.setdefault(sec, []).append(dict(key=key, name=lane["name"], n=lv.get("n") or 0, roi=lv.get("roi"), prod=True, live=True))
@@ -2986,7 +2995,7 @@ def main():
     _write(os.path.join(os.path.dirname(OUT), "404.html"), not_found_page(now))
     archive_dir = os.path.join(os.path.dirname(OUT), "archive")
     os.makedirs(archive_dir, exist_ok=True)
-    keep = {"index.html"}
+    keep = {"index.html", "leaderboard.html"}      # leaderboard.html is written above: the sweep below deleted it on every build (404 on the live site, 2026-12-23)
     _write(os.path.join(archive_dir, "index.html"), label_cells(index))
     for slug, html in weeks.items():
         name = slug + ".html"

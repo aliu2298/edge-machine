@@ -289,6 +289,14 @@ eq(m["attention"][0]["area"], None, "a run is a system item, not an area's")
 ok(m["runs_read"], "the model knows the runs were read")
 eq(_model(_ledger([], lane_reads=read_now), runs=runs[1:])["attention"], [], "only the newest completed run per workflow counts, and PR tests are not watched")
 ok(not _model(_ledger([], lane_reads=read_now))["runs_read"], "runs=None means not read, not green")
+# A cancelled run is routine (a newer run took its place, or it was stopped): it is not a failure, and the next completed run decides (2026-12-23).
+cancelled = [{"name": "Sandbox Tracker", "conclusion": "cancelled", "url": "https://github.com/x/y/actions/runs/9", "at": ISO},
+             {"name": "Refresh boards", "conclusion": "cancelled", "url": "https://github.com/x/y/actions/runs/8", "at": ISO}]
+eq(_model(_ledger([], lane_reads=read_now), runs=cancelled)["attention"], [], "a cancelled run alone is not listed as needing attention")
+eq(_model(_ledger([], lane_reads=read_now), runs=cancelled + runs[1:2])["attention"], [], "a cancelled run over a successful one is not listed")
+eq([i["kind"] for i in _model(_ledger([], lane_reads=read_now), runs=cancelled[:1] + runs[:1])["attention"]], ["run"],
+   "a cancelled run over a failed one still lists the failure")
+eq(len(_model(_ledger([], lane_reads=read_now), runs=[dict(runs[0], conclusion="timed_out")])["attention"]), 1, "a timed-out run still counts as a failure")
 
 # A closing-price writer gone quiet. A writer rewrites its file only when it snapshots or prunes,
 # so it is listed only when a bet came due since its last write with no closing price from any

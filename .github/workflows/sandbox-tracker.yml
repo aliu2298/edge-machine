@@ -230,6 +230,11 @@ jobs:
           if [ -f data/status.json ]; then
             git add data/status.json
           fi
+          # The late-lead memory beside the feed (production.late_path), written when a lead was first published inside the follower's cutoff.
+          # It was never committed (2026-12-23), so the next checkout forgot which bets could not be followed. Added only when present.
+          if [ -f data/production_leads_late.json ]; then
+            git add data/production_leads_late.json
+          fi
           # Superpack's ledger (2026-11-05), written after the lanes log; added only when present.
           if [ -f data/superpack_ledger.json ]; then
             git add data/superpack_ledger.json
@@ -338,7 +343,9 @@ jobs:
           # rebase, find nothing new staged (the commit already held it), print "no changes"
           # and stop — so a run that lost the push race to the closing-price job reported
           # success and its ledger update never reached main (2026-09-13 21:26).
-          for attempt in 1 2 3; do
+          # 2026-12-23: eight tries with a growing, jittered pause between them (it was three, back to back: a push rejected three times in a
+          # few seconds failed the run while the other writer was still publishing). The pause is 2, 4, 8, 16, 30, 30, 30 seconds plus up to 4.
+          for attempt in 1 2 3 4 5 6 7 8; do
             if git push origin main; then
               echo "published on attempt $attempt"
               exit 0
@@ -356,6 +363,12 @@ jobs:
             # does not count them again, and it shares this concurrency group
             # so it is not pushing while this job holds the group.
             echo "push rejected — rebasing onto the newer main (attempt $attempt)"
+            if [ "$attempt" -lt 8 ]; then
+              pause=$(( (1 << attempt) )); [ "$pause" -gt 30 ] && pause=30
+              pause=$(( pause + RANDOM % 5 ))
+              echo "waiting ${pause}s before the rebase and the next push"
+              sleep "$pause"
+            fi
             # No strategy option on the rebase. Preferring the commit being
             # replayed keeps this run's copy of every conflicting hunk. That
             # used to let a hand-built page from a laptop through instead of
@@ -395,7 +408,7 @@ jobs:
               fi
             fi
           done
-          echo "::error::could not push the ledger after 3 attempts"
+          echo "::error::could not push the ledger after 8 attempts"
           exit 1
 
       # Publishes the whole site, so it carries the boards along with it. Safe because

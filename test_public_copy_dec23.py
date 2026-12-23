@@ -1,0 +1,43 @@
+#!/usr/bin/env python3
+"""Site-review fixes of 2026-12-23: home-page group names, the Production count note, dollar stakes on the Daily Markets page, the Archives sweep."""
+import re
+import sys
+
+import daily_build
+import production
+import shell_build
+
+FAILS = []
+
+
+def check(label, got, want):
+    ok = got == want
+    print(f"  {'ok  ' if ok else 'FAIL'} {label}" + ("" if ok else f" (got {got!r}, want {want!r})"))
+    if not ok:
+        FAILS.append(label)
+
+
+print("the home page names its sport groups like every other page")
+check("an NBA own-ledger key is NBA, never raw", [shell_build._sport_label(k) for k in ("nba_2h", "nba_2hu", "nba_1h", "nba_4qu", "nba_1qu", "nba_reb")], ["NBA"] * 6)
+check("finance_daily is Markets", shell_build._sport_label("finance_daily"), "Markets")
+check("a named sport is unchanged", shell_build._sport_label("soccer_btts"), "Soccer")
+check("an unknown key is title-cased, never printed with its underscore", shell_build._sport_label("some_new_key"), "Some New Key")
+
+print("what counts as in Production")
+note = production.COUNT_NOTE
+check("it no longer names the lanes that left Production", [w for w in ("dips", "AAA gas", "S&P 500 opening sweep") if w in note], [])
+check("and still says running v waiting", ("Running means" in note, "waiting means" in note), (True, True))
+
+print("no dollar stake on the Daily Markets page")
+text = daily_build.FIN_PROMOTION_NOTE + " " + open(daily_build.__file__).read().split("'Record', '", 1)[1].split("')]", 1)[0]
+check("the S&P promotion note and its Record line carry no dollar figure", re.findall(r"\$\d", text), [])
+
+print("the Archives sweep keeps the Leaderboard")
+src = open("sandbox_build.py").read()
+check("the sweep's keep set names leaderboard.html", 'keep = {"index.html", "leaderboard.html"}' in src, True)
+
+print()
+if FAILS:
+    print(f"{len(FAILS)} FAILED")
+    sys.exit(1)
+print("ALL PASS")

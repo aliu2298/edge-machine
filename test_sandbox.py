@@ -6375,8 +6375,13 @@ ok('DATA="data/sandbox_ledger.json data/stages.json data/sandbox_archive data/pr
    and 'SITE="public_site/sandbox.html public_site/production.html public_site/index.html"' in _tracker_wf
    and "git add $DATA\n" in _tracker_wf and "git add $DATA $SITE" in _tracker_wf,
    "a failed run commits the data files and not public_site")
-ok("could not push the ledger after 3 attempts" in _tracker_wf and "exit 1" in _tracker_wf,
+ok("could not push the ledger after 8 attempts" in _tracker_wf and "exit 1" in _tracker_wf,
    "the push retry still ends in exit 1")
+ok("git add data/production_leads_late.json" in _tracker_wf and "if [ -f data/production_leads_late.json ]; then" in _tracker_wf,
+   "the tracker commits the late-lead memory beside the Production feed when it exists (it was never committed)")
+ok("for attempt in 1 2 3 4 5 6 7 8; do" in _tracker_wf and "for attempt in 1 2 3; do" not in _tracker_wf
+   and 'sleep "$pause"' in _tracker_wf and _tracker_wf.find('sleep "$pause"') < _tracker_wf.find("git pull --rebase --autostash origin main"),
+   "the ledger push has eight tries with a growing pause before each rebase (it was three, back to back)")
 
 _commit_step = _tracker_wf.split("- name: Commit and push if changed", 1)[-1].split("\n      - ", 1)[0]
 _else = _commit_step.split("\n          else\n", 1)[-1].split("\n          fi\n", 1)[0]

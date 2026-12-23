@@ -174,12 +174,23 @@ def _running_filters(counts):
     return "".join(parts)
 
 
+# A sport key the Sandbox does not name (the NBA own-ledger markets, the daily-market lanes) used to print raw ("nba_2hu", "finance_daily")
+# as a group heading on the home page. 2026-12-23: they take the same family the other pages give them.
+_UNNAMED_FAMILY = {"finance_daily": "Markets", "econ_daily": "Markets", "gas_week": "Commodities"}
+
+
 def _sport_label(sport):
+    sport = sport or ""
     try:
-        return sandbox_build.family(sport or "")
+        label = sandbox_build.family(sport)
     except Exception:
         text = S.SPORTS.get(sport, sport or "Other")
-        return str(text).split(" · ")[0] or "Other"
+        label = str(text).split(" · ")[0] or "Other"
+    if sport and label == sport:                       # nothing names this key: never print it raw
+        if sport.startswith("nba"):
+            return "NBA"
+        return _UNNAMED_FAMILY.get(sport) or sport.replace("_", " ").title()
+    return label
 
 
 def _status_token(label):
