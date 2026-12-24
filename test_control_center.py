@@ -373,7 +373,33 @@ def _boom(req, timeout=None):
     raise OSError("offline")
 
 
-eq(CC.fetch_runs(_boom), None, "a failed read is None, never a verdict")
+eq(CC.fetch_runs(_boom, pause=lambda n: None), None, "a failed read is None, never a verdict")
+ok("offline" in (CC.LAST_RUNS_ERROR or ""), "and the reason is kept for the build log")
+
+
+def _flaky(n_fail):
+    calls = []
+
+    def opener(req, timeout=None):
+        calls.append(req)
+        if len(calls) <= n_fail:
+            raise OSError("HTTP 403")
+        return _Resp(json.dumps({"workflow_runs": []}).encode())
+    opener.calls = calls
+    return opener
+
+
+fl = _flaky(2)
+eq(CC.fetch_runs(fl, pause=lambda n: None), [], "a refused read is tried again: two refusals then success reads the runs")
+eq(len(fl.calls), 3, "three tries in all")
+eq(CC.fetch_runs(_flaky(3), pause=lambda n: None), None, "three refusals in a row is not read")
+_old = {k: os.environ.get(k) for k in ("GH_TOKEN", "GITHUB_TOKEN")}
+os.environ["GH_TOKEN"] = "tkn"
+fl = _flaky(0)
+CC.fetch_runs(fl, pause=lambda n: None)
+eq(fl.calls[0].get_header("Authorization"), "Bearer tkn", "with the workflow's token in the environment the call is authenticated")
+for k, v in _old.items():
+    os.environ.pop(k, None) if v is None else os.environ.__setitem__(k, v)
 eq(CC.inputs(runs=False)["runs"], None, "inputs() reads no runs unless asked")
 
 # ---------------------------------------------------------------------------
@@ -415,8 +441,8 @@ nav = re.search(r'<nav class="toc"[^>]*>(.*?)</nav>', html, re.S)
 eq(re.findall(r">([^<]+)</a>", nav.group(1)) if nav else None, ["Overview", "Areas", "Attention", "Live now", "Rules"],
    "the section nav is the five Control Center sections, the scorecard last")
 empty = CC.page(NOW, d=_ledger([]), st=STAGES_EMPTY, blob=blob, nba={}, market={}, closes={}, runs=None)
-ok("Nothing needs attention" in empty and "0 of 7" in empty and "Workflow run results were not read" in empty,
-   "an empty ledger renders every area Waiting, no attention, and says the runs were not read")
+ok("0 of 7" in empty and "Workflow run results were not read" in empty and "Job results are unknown" in empty and "Nothing needs attention" not in empty,
+   "an empty ledger renders every area Waiting, and with the runs unread there is NO all-clear: it says the job results are unknown")
 ok("Select a contest in Running." in empty, "the rule cards start empty")
 ok(shell_build.page(NOW, d=_ledger([]), st=STAGES_EMPTY, blob=blob, nba={}, market={}, closes={}) == empty,
    "shell_build.page is the same page: every old caller gets the Control Center")

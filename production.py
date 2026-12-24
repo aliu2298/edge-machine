@@ -1487,9 +1487,20 @@ def _bucket_priority_html(group, nba_wm):
 # the build passes a copy to the Home and Sandbox pages it renders after it (count_tile(count=...)). A page built alone shows its own count.
 LAST_COUNT = {}
 LAST_LANES = {}                 # the same build's Production lanes, key -> dict(name, group, live record): the Sandbox index reads their LIVE numbers
-COUNT_NOTE = ("A Production lane is one rule placing live bets: a pair from the main feed (a rule on one sport) or a lane with its own "
-              "feed (the NBA lines and margin lanes, Argentina BTTS, Econ Daily's near-certain bands, the soccer label rules). "
+COUNT_BASE = ("A Production lane is one rule placing live bets: a pair from the main feed (a rule on one sport) or a lane with its own feed. "
               "Running means it has a live bet on record; waiting means it is listed but has not bet yet.")
+COUNT_NOTE = COUNT_BASE
+
+
+def count_note():
+    """The note under the Production count, built from the Production lanes this build lists (LAST_LANES), so it never names a lane that left
+    (2026-12-23: it named the margin lanes after they were retired). With no lanes listed it is the generic sentence."""
+    groups = []
+    for lane in LAST_LANES.values():
+        g = str(lane.get("group") or "").strip()
+        if g and g not in groups:
+            groups.append(g)
+    return COUNT_BASE if not groups else f"{COUNT_BASE} In Production now: {', '.join(groups)}."
 
 
 def count_of(overview):

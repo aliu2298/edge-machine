@@ -13,7 +13,7 @@ import re
 NAME = r"(?:Olu|Aliu|Oluwarotimi)"
 GUARD_RE = re.compile(rf"\b{NAME}\b", re.I)
 
-STAKE_RE = re.compile(r"flat \$\d[\d,]* stake")                          # 2026-12-23: public pages carry percentages, not a dollar stake
+STAKE_RE = re.compile(r"flat \$\d[\d,]* stake|\$\d[\d,]* flat\b")                          # 2026-12-23: public pages carry percentages, not a dollar stake
 
 _RULES = [
     (STAKE_RE, "flat stake"),                                              # a frozen registered note keeps its text; the page drops the amount
