@@ -2325,6 +2325,11 @@
    "at": "2026-12-18T18:50:41.058056+00:00",
    "pool": "entered"
   },
+  "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXHYPED-26DEC2417-T68.9999\", \"b\"]]": {
+   "at": "2026-12-24T19:08:39.678445+00:00",
+   "mirror": "entered",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXHYPED-26NOV0617-T78.9999\", \"b\"]]": {
    "at": "2026-11-06T18:39:06.373180+00:00",
    "pool": "entered"
@@ -14673,7 +14678,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-24T18:59:19.799283+00:00",
+ "last_run": "2026-12-24T19:08:39.678445+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -20811,6 +20816,93 @@
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
    "status": "won"
+  },
+  {
+   "contract": "KXHYPED-26DEC2417-T68.9999",
+   "entered_at": "2026-12-24T19:08:39.678445+00:00",
+   "entities": [
+    "HYPE"
+   ],
+   "id": "superpack:[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXHYPED-26DEC2417-T68.9999\", \"b\"]]",
+   "lane": "crypto_fav_band_below",
+   "logged": "2026-12-24T19:08:30+00:00",
+   "matched": [
+    "HYPE"
+   ],
+   "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXHYPED-26DEC2417-T68.9999\", \"b\"]]",
+   "price": 0.8,
+   "profit": null,
+   "scope": "crypto_fav",
+   "settled": null,
+   "side": "b",
+   "snapshot": {
+    "as_of": "2026-12-24T19:08:30+00:00",
+    "names": [
+     {
+      "bets": 8,
+      "name": "Manchester United",
+      "profit": -6.0295,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 5,
+      "name": "Crystal Palace",
+      "profit": -5.0,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Werder Bremen",
+      "profit": -4.8966,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 10,
+      "name": "Osasuna",
+      "profit": -4.1088,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Napoli",
+      "profit": -4.0907,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 11,
+      "name": "Barcelona",
+      "profit": -3.806,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 10,
+      "name": "Everton",
+      "profit": -3.1172,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Newcastle United",
+      "profit": -2.5743,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 21,
+      "name": "HYPE",
+      "profit": -2.4901,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 7,
+      "name": "St. Louis CITY SC",
+      "profit": -2.4131,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Crypto",
+   "src": "sandbox",
+   "status": "open"
   }
  ],
  "pool": [
@@ -42830,6 +42922,29 @@
    ],
    "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXBTCD-26DEC2417-T48999.99\", \"b\"]]",
    "price": 0.77,
+   "profit": null,
+   "scope": "crypto_fav",
+   "settled": null,
+   "side": "b",
+   "snapshot": null,
+   "sport": "Crypto",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXHYPED-26DEC2417-T68.9999",
+   "entered_at": "2026-12-24T19:08:39.678445+00:00",
+   "entities": [
+    "HYPE"
+   ],
+   "id": "superpack:[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXHYPED-26DEC2417-T68.9999\", \"b\"]]",
+   "lane": "crypto_fav_band_below",
+   "logged": "2026-12-24T19:08:30+00:00",
+   "matched": [
+    "HYPE"
+   ],
+   "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXHYPED-26DEC2417-T68.9999\", \"b\"]]",
+   "price": 0.8,
    "profit": null,
    "scope": "crypto_fav",
    "settled": null,
