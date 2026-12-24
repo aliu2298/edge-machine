@@ -130,6 +130,20 @@ readers = sorted(os.path.basename(p) for p in glob.glob(os.path.join(root, "*.py
 FEEDS_THAT_ASK = ["africa_goals_production.py", "club82_production.py"]    # feeds ask the gate before naming a pair; pages never do
 check("no page builder or other module imports it (the two feeds that ask the gate excepted)", [r for r in readers if r not in FEEDS_THAT_ASK], [])
 
+# each African qualifier leg is graded on its OWN picks (2026-12-23: afq_u35_80 was graded on the BTTS picks)
+import africa_goals_production as _AFP
+_seen = []
+_orig = (_AFP.dog_picks, _AFP.btts_picks, _AFP.u35_picks)
+_AFP.dog_picks, _AFP.btts_picks, _AFP.u35_picks = (lambda s: _seen.append("dog") or []), (lambda s: _seen.append("btts") or []), (lambda s: _seen.append("u35") or [])
+try:
+    for _key in ("afq_dog_score|soccer_team1_intl", "afq_btts|soccer_btts_intl", "afq_u35_80|soccer_u35_intl"):
+        _seen.clear()
+        PG.grader(_key)[0]({})
+        _want = {"afq_dog_score": "dog", "afq_btts": "btts", "afq_u35_80": "u35"}[_key.split("|")[0]]
+        check(f"{_key} is graded on the {_want} picks", _want in _seen, True)
+finally:
+    _AFP.dog_picks, _AFP.btts_picks, _AFP.u35_picks = _orig
+
 print()
 if FAILS:
     print(f"{len(FAILS)} FAILED: " + "; ".join(FAILS))
