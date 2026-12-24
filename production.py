@@ -597,6 +597,30 @@ def late_path(path=None):
     return (path or FEED)[:-5] + "_late.json"
 
 
+def published_path(path=None):
+    return (path or FEED)[:-5] + "_published.json"
+
+
+PUBLISHED_KEEP_DAYS = 45                    # a lead's first-publication time is remembered this long after its kickoff
+
+
+def published_set(blob, now=None):
+    """{lead id: {published_at, kickoff, pair, minutes}} of every lead this feed has stamped, plus the ones remembered in the feed's
+    `_published.json` sidecar (load_feed attaches it as blob['published_memory']). 2026-12-24: a lead leaves the feed once it has started
+    and is pruned later, and a lead that vanished and came back was stamped with the later build time, so a late lead and a missed one
+    could not be told apart. The sidecar keeps when each lead FIRST reached the feed, and the feed itself keeps its shape."""
+    out = dict((blob or {}).get("published_memory") or {})
+    leads = (blob or {}).get("leads") or {}
+    if isinstance(leads, list):
+        leads = {l.get("id"): l for l in leads if isinstance(l, dict)}
+    for lid, lead in leads.items():
+        if isinstance(lead, dict) and lid and lead.get("published_at") and lid not in out:
+            out[lid] = {"published_at": lead["published_at"], "kickoff": lead.get("kickoff"), "pair": lead.get("pair"),
+                        "minutes": lead.get("published_min_before_kickoff")}
+    cut = (now or datetime.datetime.now(datetime.timezone.utc)) - datetime.timedelta(days=PUBLISHED_KEEP_DAYS)
+    return {lid: m for lid, m in out.items() if (_one_instant(m.get("kickoff")) or cut) >= cut}
+
+
 def _assess_since_kickoff(d, key, pair, late=None, until=None, tradeable=False):
     """US-exchange record for contests that kick off at or after this pair entered.
 
@@ -732,17 +756,21 @@ LATE_PUBLICATION_RESOLVED_BEFORE = "2026-10-15T05:16:01+00:00"
 def _published_at(lead_id, previous, logged, built):
     """When this lead first reached the feed.
 
-    The previous feed's stamp when it has one. A lead that was in the previous feed
+    The previous feed's stamp when it has one. A lead the feed has published before (remembered in the `_published.json` sidecar) keeps that
+    first time even if it dropped out of the feed and came back. A lead that was in the previous feed
     without a stamp (written before the stamp existed) takes its bet's logged time,
     which is when the run that published it began. A lead absent from a previous feed
     is new: this build. With no previous feed at all (a test, a first run) the logged
     time is the best evidence there is."""
+    remembered = ((previous or {}).get("published_memory") or {}).get(lead_id) or {}
     if previous is not None:
         prev = (previous.get("leads") or {}).get(lead_id)
         if prev is None:
-            return built
+            return str(remembered["published_at"]) if remembered.get("published_at") else built
         if prev.get("published_at"):
             return str(prev["published_at"])
+    if remembered.get("published_at"):
+        return str(remembered["published_at"])
     return logged or built
 
 
@@ -1025,6 +1053,9 @@ def save_feed(blob, path=None):
     late = late_set(dict(blob, late_leads=load_feed(path).get("late_leads")))
     if late:
         T.atomic_write_json(late_path(path), late, prefix=".late-")
+    memory = published_set(dict(blob, published_memory=load_feed(path).get("published_memory")))
+    if memory:
+        T.atomic_write_json(published_path(path), memory, prefix=".published-")
 
 
 def feed_age_min(path=None, now=None):
@@ -1051,6 +1082,13 @@ def load_feed(path=None):
             late = json.load(f)
         if isinstance(late, dict) and late:
             blob["late_leads"] = late          # in memory only: save_feed never writes it into the feed
+    except (OSError, ValueError):
+        pass
+    try:
+        with open(published_path(path)) as f:
+            memory = json.load(f)
+        if isinstance(memory, dict) and memory:
+            blob["published_memory"] = memory      # in memory only, like late_leads
     except (OSError, ValueError):
         pass
     return blob
