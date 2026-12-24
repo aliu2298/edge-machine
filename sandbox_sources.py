@@ -7481,7 +7481,7 @@ del _lane
 # ---------------------------------------------------------------------------
 # The 47-row audit found two Polymarket US entries, Amsterdam Flames at 7c on
 # Sep 16 and Belfast Wolves at 11c on Sep 19, whose prices were 48-64c by the
-# start and which made up $2,138 of Oddspedia's $2,354 gross, on top of the
+# start and which made up about 91% of Oddspedia's gross, on top of the
 # earlier side-swap voids. The record could not be trusted, so it restarts, the
 # way the tennis lanes did (TENNIS_COMBO_BAND_SINCE): every row stays on file,
 # no settled row changes, the two longshots are not voided, and nothing logged
@@ -7503,7 +7503,7 @@ LANE_RESETS = {
 CRICKET_RESET_WHY = (
     "the 47-row audit found two Polymarket US entries (Amsterdam Flames at 7c on Sep 16, "
     "Belfast Wolves at 11c on Sep 19) whose prices were 48-64c by the start and which made "
-    "up $2,138 of Oddspedia's $2,354 gross, plus the earlier side-swap voids; the record "
+    "up about 91% of Oddspedia's gross, plus the earlier side-swap voids; the record "
     "could not be trusted, so it restarts. Every row stays on file, no settled row changes "
     "and nothing is voided.")
 CRICKET_RESET_LINE = (

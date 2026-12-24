@@ -114,7 +114,7 @@ a, t, d = html.find('<section id="active"'), html.find('<section id="top"'), htm
 check("order: active, all lanes, spike detail", 0 < a < t < d, True)
 sec = html[a:t]
 check("the columns", re.findall(r"<th[^>]*>([^<]+)</th>", sec)[:9],
-      ["#", "Name", "Sport", "Bets", "Won", "Profit at $1 after fees", "ROI", "Profitable weeks", "Lanes"])
+      ["#", "Name", "Sport", "Bets", "Won", "Profit in bet units, after fees", "ROI", "Profitable weeks", "Lanes"])
 check("a top 20 and a bottom 10", ("<h2>Top 20</h2>" in sec, "<h2>Bottom 10</h2>" in sec), (True, True))
 check("an ROI under 10 bets is greyed, and one on 10+ is not",
       (any(s["n"] < 10 for s in ab["top"]) <= ('data-l="ROI"><span class="mut">' in sec),

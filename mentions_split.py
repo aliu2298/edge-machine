@@ -537,9 +537,25 @@ def counted(state):
 
 
 def settled_payout(m, side="yes"):
-    """1 or 0 for `side` once Kalshi has settled the market, else None."""
-    if m.get("status") in ("finalized", "settled") and m.get("result") in ("yes", "no"):
+    """1 or 0 for `side` once Kalshi has settled the market, else None.
+
+    Kalshi also finalizes a market as result 'scalar' with a fair price per Yes contract when no winner is declared the usual way
+    (2026-12-23: KXBOXING-26DEC10PANTERFLORES-FLORES paid 0.15 and KXBOXING-26DEC12NIKITIGULEVS-GULEVS 0.09, both open for 12 days because
+    only yes and no were read). That official value is the payout: `settlement_value_dollars` (or `settlement_value` in cents) for the
+    Yes side, its complement for the No side. A scalar with no usable value in 0..1 stays open."""
+    if m.get("status") not in ("finalized", "settled"):
+        return None
+    if m.get("result") in ("yes", "no"):
         return 1.0 if m["result"] == side else 0.0
+    if m.get("result") == "scalar":
+        try:
+            raw = m.get("settlement_value_dollars")
+            v = float(raw) if raw not in (None, "") else float(m["settlement_value"]) / 100.0
+        except (KeyError, TypeError, ValueError):
+            return None
+        if not 0.0 <= v <= 1.0:
+            return None
+        return round(v if side == "yes" else 1.0 - v, 4)
     return None
 
 

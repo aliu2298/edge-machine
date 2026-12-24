@@ -1488,8 +1488,8 @@ def _bucket_priority_html(group, nba_wm):
 LAST_COUNT = {}
 LAST_LANES = {}                 # the same build's Production lanes, key -> dict(name, group, live record): the Sandbox index reads their LIVE numbers
 COUNT_NOTE = ("A Production lane is one rule placing live bets: a pair from the main feed (a rule on one sport) or a lane with its own "
-              "feed (Econ Daily, the soccer label rules, the dips, AAA gas, the S&P 500 opening sweep). Running means it has a live bet on "
-              "record; waiting means it is listed but has not bet yet.")
+              "feed (the NBA lines and margin lanes, Argentina BTTS, Econ Daily's near-certain bands, the soccer label rules). "
+              "Running means it has a live bet on record; waiting means it is listed but has not bet yet.")
 
 
 def count_of(overview):

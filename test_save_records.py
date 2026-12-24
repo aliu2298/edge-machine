@@ -321,8 +321,22 @@ hb = open(".github/workflows/feeds-heartbeat.yml").read()
 check("the heartbeat has every feed it restamps as a derived file",
       all(f"--derived data/{f}.json" in hb for f in ("soccer_rules_production_leads", "soccer_team_rules_production_leads", "nba_value_production_leads", "econ_production_leads",
                                                     "production_o35_leads", "production_top5_dip_leads", "production_nba_wm_leads", "production_nba_wm_nofade_leads", "feed_gap")), True)
+_after = "      - name: Soccer rules feed" + hb.split("      - name: Soccer rules feed")[1]
+check("the heartbeat's steps all run unless cancelled, and none hides a failure",
+      (_after.count("      - name:") == _after.count("if: ${{ !cancelled() }}") > 20, "\n        continue-on-error" in hb), (True, False))
 nv = open(".github/workflows/nba-value.yml").read()
 check("nba-value no longer writes the feed the heartbeat owns", ("nba_value_production_leads" in nv.split("name: Save records")[1], "python3 nba_value_production.py" in nv), (False, False))
+
+print("\nthe late-lead memory beside a feed is saved with it (2026-12-23: it was never committed)")
+with tempfile.TemporaryDirectory() as root:
+    remote, a, b = setup(root)
+    collect(b, "m2", "10:31")
+    write(b, "data/feed_late.json", {"pair|m2": {"id": "m2", "minutes": 12}})            # the sidecar production.save_feed writes (feed path minus .json, plus _late.json)
+    os.environ["BUILD_AT"] = "10:32"
+    rc = S.save("Soccer label rules paper observations", ["data/ledger.json"], DERIVED, cwd=b, log=quiet)
+    check("the save lands and the sidecar is on main", (rc, on_main(remote, root, "data/feed_late.json")), (0, {"pair|m2": {"id": "m2", "minutes": 12}}))
+    check("no sidecar, no sidecar entry: a feed without one saves as before", S.late_sidecars([("data/nothing.json", "x")], cwd=b), [])
+    check("a derived path already listed is not listed twice", S.late_sidecars([("data/feed.json", "c"), ("data/feed_late.json", "c")], cwd=b), [])
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)

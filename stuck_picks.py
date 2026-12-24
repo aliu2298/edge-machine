@@ -20,7 +20,7 @@ STALE_RUN_H = 6.0                                  # a last_run older than this 
 # Lanes that no longer run: a old last_run is expected, so it is marked "retired" instead of STALE.
 RETIRED = {"nba_safe_card.json", "nfl_tt_ledger.json", "nfl_tt_main1_ledger.json", "nhl_goal_lanes_ledger.json",
            "gold_orb_ledger.json", "tennis_totals_ledger.json"}
-START_KEYS = ("start", "kickoff", "start_time", "game_start", "close_time")
+START_KEYS = ("start", "kickoff", "start_time", "game_start", "fight_start", "close_time")      # fight_start: the boxing and MMA entries (2026-12-23: two sat open 12 days, unseen)
 TICKER_KEYS = ("ticker", "market_id", "id", "event")
 
 

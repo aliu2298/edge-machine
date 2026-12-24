@@ -917,8 +917,9 @@ def africa_leg_rows(state, cols):
           ("Evidence", "Post hoc, on the Nov 12 to 14 window: 7 of 7. In the September window the same filter went 22 of 29 at 83c, about 10% under break-even"),
           ("Disagreement", "September disagreed with November (22 of 29 at 83c, about \u221210%). All the profit so far is in the 80 to 85c band (12\u20130); 85c and above is 4\u20131. "
                            "Read it as a small trial, not a proven edge"),
-          ("Stage", "Approved for Production as a small trial (Olu, Nov 20 and again Dec 3), waiting for the March 2027 window; the follower side is deployed and the feed "
-                    "switch is the only step left. Until then it stays Sandbox paper"), pre]),
+          ("Stage", "Approved for Production as a small trial (Olu, Nov 20 and again Dec 3), waiting for the March 2027 window; the follower side is deployed. The promotion check is "
+                    "outstanding: the lane has no passing gate record yet (honest figure +13.3% on 24 bets from 3 matches, short of the evidence test), so its feed "
+                    "publishes nothing until the owner decides on a record or a waiver. Until then it stays Sandbox paper"), pre]),
         ("O15_V2", "afq_o15_v2", "soccer_o15_intl", "African qualifiers · YES on over 1.5 when the favourite's to-score ask is 90c or more", "Over 1.5", False, None, "Rule",
          [("Bet", "YES on over 1.5 goals only when the favourite's to-score YES ask is 90c or more (a clear mismatch), at the ask, held to settlement"),
           ("In sample", "The same rule on the Nov 12 to 14 matches: see the second line below. Shown, never counted"),

@@ -140,7 +140,7 @@ def method_block(b, skipped, unmapped):
 
 
 def money(v):
-    return f"{'+' if v >= 0 else '-'}${abs(v):,.2f}"
+    return f"{'+' if v >= 0 else '-'}{abs(v):,.2f} units"      # 2026-12-23: bet units (one unit = one bet), never a dollar amount on a public page
 
 
 PROFIT_COLS = ("#", "Name", "Sport", "Bets", "Won", "Profit", "ROI", "Profitable weeks", "Lanes")
@@ -177,7 +177,7 @@ def persistence_line(p):
             f"not proven. {rule} Earlier work found hot teams do not stay hot.")
 
 
-ACTIVE_COLS = ("#", "Name", "Sport", "Bets", "Won", "Profit at $1 after fees", "ROI", "Profitable weeks", "Lanes")
+ACTIVE_COLS = ("#", "Name", "Sport", "Bets", "Won", "Profit in bet units, after fees", "ROI", "Profitable weeks", "Lanes")
 
 
 def marked_lanes(marks):
@@ -213,7 +213,7 @@ def active_section(ab):
         f'Production). Retired lanes, baselines, tipster and copy sources and tracker rows are left out ({ab["left_out"]:,} '
         f'bets); each lane\'s status is the one its page and the Sandbox stamp table show. A name needs {L.ACTIVE_MIN_BETS}+ '
         f'settled bets ({ab["qualified"]} of {ab["names"]} do), since active lanes are young; an ROI on fewer than '
-        f'{L.GREY_UNDER} is greyed. Profit is at $1 a bet, after fees. P marks a Production lane, S a Sandbox one.</p>'
+        f'{L.GREY_UNDER} is greyed. Profit is in bet units (one unit is one bet staked), after fees. P marks a Production lane, S a Sandbox one.</p>'
         f'<h2>Top {L.ACTIVE_TOP}</h2>'
         + active_table(ab["top"], f"No name has {L.ACTIVE_MIN_BETS} settled bets from active lanes yet.")
         + f'<h2>Bottom {L.ACTIVE_BOTTOM}</h2><p class="sm">The names the active lanes are losing on, from the names not in the '
@@ -266,11 +266,11 @@ def superpack_section(state=None, persistence=None):
         '(b) the bottom 10, a mirror test.</p>'
         f'<p class="sm"><b>Weakness.</b> {esc(SPK.WEAKNESS)}</p>'
         '<div class="tbl"><table class="superpack-record"><tr><th>Row</th><th class="num">Entries</th><th class="num">Open</th>'
-        '<th class="num">Settled</th><th class="num">Won</th><th class="num">Profit at $1 after fees</th><th class="num">ROI</th>'
+        '<th class="num">Settled</th><th class="num">Won</th><th class="num">Profit in bet units, after fees</th><th class="num">ROI</th>'
         f'<th>Status</th></tr>{rows}</table></div>{note}'
         f'<h3>Latest entries</h3>{entries}'
         f'<p class="sm mut">{len(state.get("skips") or [])} bets skipped because active lanes were on both sides of the same '
-        'contract. A copied bet settles on the copied lane\'s own per-$1 result, after its fees.</p></section>')
+        'contract. A copied bet settles on the copied lane\'s own per-unit result, after its fees.</p></section>')
 
 
 def superpack_index_row(state=None):
@@ -329,7 +329,7 @@ def build(bets=None, contracts=None, skipped=None, unmapped=None, now=None, bet_
         f'<p class="sm"><b>Edge Machine rules only.</b> Top {L.TOP_BETS} of {pb["qualified"]} names with {L.MIN_BETS}+ settled bets, from '
         f'every settled bet in every rule lane, Production and Sandbox, <b>retired lanes included</b> ({pb["bets"]:,} bets, '
         f'{pb["lanes"]} lanes). Tipster and copy sources are left out of this view ({esc(tipster_list())}); the second view adds '
-        'them. Profit is in dollars at $1 a bet, after fees, as each lane computes it. A match bet (an over, both teams to score) '
+        'them. Profit is in bet units (one unit is one bet staked), after fees, as each lane computes it. A match bet (an over, both teams to score) '
         'counts for both teams and is marked match. Tracker rows that are not bets are left out.</p>'
         + profit_table(pb["top"])
         + f'<p class="sm">{persistence_line(pb["persistence"])}</p>'

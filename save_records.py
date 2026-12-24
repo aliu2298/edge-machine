@@ -56,6 +56,20 @@ def git(*args, check=True, cwd=None):
     return r
 
 
+def late_sidecars(derived, cwd=None):
+    """[(path, command)] for the late-lead sidecar of each derived feed that has one (production.late_path: `<feed>_late.json`).
+
+    A feed that published a lead inside the follower's cutoff remembers it in that sidecar, and the memory outlives the feed's seven-day
+    pruning. It was never committed (2026-12-23), so every fresh checkout forgot it and the "published late" mark vanished. It is committed
+    with its feed, and rebuilt with it on a concurrent write: the feed's own command reads main's sidecar and writes the merged one."""
+    out = []
+    for path, cmd in derived:
+        side = path[:-5] + "_late.json" if path.endswith(".json") else None
+        if side and os.path.exists(os.path.join(cwd or ".", side)) and side not in {p for p, _ in derived}:
+            out.append((side, cmd))
+    return out
+
+
 def check_json(paths, cwd=None):
     for p in paths:
         with open(os.path.join(cwd or ".", p)) as f:
@@ -132,6 +146,7 @@ def regenerate_on_main(message, add, derived, regenerate, cwd=None, log=print):
 def save(message, add, derived, cwd=None, log=print, remote="origin", branch="main", optional=(), regenerate=None, after=None):
     """0 when the records are on main (or there was nothing to save), 1 otherwise."""
     add = list(add) + [p for p in optional if os.path.exists(os.path.join(cwd or ".", p))]
+    derived = list(derived) + late_sidecars(derived, cwd)
     check_json(list(add) + [p for p, _ in derived], cwd)
     git("add", *add, *[p for p, _ in derived], cwd=cwd)
     if git("diff", "--cached", "--quiet", check=False, cwd=cwd).returncode == 0:

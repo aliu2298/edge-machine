@@ -260,6 +260,7 @@ def evidence(a, floor=EVIDENCE_FLOOR):
 def public_copy(text):
     """A registered note as public copy: percentages, never a money amount, and no person's name."""
     text = re.sub(r"at \$\d[\d,]* a (bet|pick|contract)", r"on a flat stake a \1", text)
+    text = re.sub(r"flat \$\d[\d,]* stake", "flat stake", text)         # a registered note is frozen by hash, so the dollar goes at render
     text = re.sub(r" \(Olu\)", "", text)
     text = re.sub(r"\(Olu, ", "(", text)
     text = re.sub(r"\bby Olu\b", "by hand", text)

@@ -536,6 +536,8 @@ def _attention(d, st, pairs, now, closes, runs, status=None, status_note=None, b
             name = run.get("name")
             if name not in WORKFLOWS or name in seen:
                 continue
+            if run.get("conclusion") == "cancelled":
+                continue            # a cancelled run (a newer one took its place, or it was stopped) is not a failure: the next completed run decides
             seen.add(name)
             if run.get("conclusion") != "success":
                 at = _utc(run.get("at"))

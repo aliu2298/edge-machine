@@ -1018,6 +1018,9 @@ def _push_rejected(script, mode="reject"):
                 f"exec {real_git} \"$@\"\n"
             )
         os.chmod(os.path.join(bindir, "git"), 0o755)
+        with open(os.path.join(bindir, "sleep"), "w") as fh:          # the tracker's push retry now pauses between tries (2026-12-23); the harness does not wait
+            fh.write("#!/bin/sh\nexit 0\n")
+        os.chmod(os.path.join(bindir, "sleep"), 0o755)
         env = os.environ.copy()
         env.update({
             "GIT_AUTHOR_NAME": "T",
