@@ -4,17 +4,17 @@
    "kalshi_venue": 4,
    "polymarket_us": 9,
    "polymarket_us_listed": 9,
-   "polymarket_us_priced": 8
+   "polymarket_us_priced": 9
   },
   "commodities": {
    "cmd_market": {
-    "offered": 136,
-    "picked": 136
+    "offered": 129,
+    "picked": 129
    },
-   "kalshi_venue": 136
+   "kalshi_venue": 129
   },
   "commodities_fav": {
-   "kalshi_venue": 130
+   "kalshi_venue": 120
   },
   "cricket": {
    "kalshi_venue": 8,
@@ -23,17 +23,17 @@
    "polymarket_us_priced": 1
   },
   "crypto": {
-   "kalshi_venue": 80
+   "kalshi_venue": 92
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 255,
+    "offered": 192,
     "picked": 0
    },
-   "kalshi_venue": 255
+   "kalshi_venue": 192
   },
   "economics": {
-   "kalshi_venue": 0
+   "kalshi_venue": 15
   },
   "finance": {
    "kalshi_venue": 40
@@ -57,7 +57,7 @@
    "kalshi_venue": 18
   },
   "soccer": {
-   "kalshi_venue": 23,
+   "kalshi_venue": 32,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -100,14 +100,14 @@
   },
   "soccer_ftts": {
    "ftts_lineup_lag": {
-    "offered": 0,
+    "offered": 2,
     "picked": 0
    },
    "ftts_market": {
-    "offered": 0,
-    "picked": 0
+    "offered": 2,
+    "picked": 2
    },
-   "kalshi_venue": 0
+   "kalshi_venue": 2
   },
   "soccer_o05": {
    "kalshi_venue": 0,
@@ -293,9 +293,9 @@
   },
   "tennis": {
    "kalshi_venue": 0,
-   "polymarket_us": 40,
-   "polymarket_us_listed": 41,
-   "polymarket_us_priced": 10
+   "polymarket_us": 38,
+   "polymarket_us_listed": 38,
+   "polymarket_us_priced": 8
   },
   "tennis_combo": {
    "combo": 0,
@@ -310,31 +310,31 @@
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-24T12:08:37+00:00",
-   "commodities": "2026-12-24T12:08:37+00:00",
-   "commodities_fav": "2026-12-24T12:08:37+00:00",
-   "cricket": "2026-12-24T12:08:37+00:00",
-   "crypto": "2026-12-24T12:08:37+00:00",
-   "crypto_fav": "2026-12-24T12:08:37+00:00",
-   "economics": "2026-12-24T11:59:21+00:00",
-   "finance": "2026-12-24T12:08:37+00:00",
+   "boxing": "2026-12-24T12:45:27+00:00",
+   "commodities": "2026-12-24T12:45:27+00:00",
+   "commodities_fav": "2026-12-24T12:45:27+00:00",
+   "cricket": "2026-12-24T12:45:27+00:00",
+   "crypto": "2026-12-24T12:45:27+00:00",
+   "crypto_fav": "2026-12-24T12:45:27+00:00",
+   "economics": "2026-12-24T12:45:27+00:00",
+   "finance": "2026-12-24T12:45:27+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-24T12:08:37+00:00",
-   "nhl_pl": "2026-12-24T12:08:37+00:00",
-   "nhl_rest": "2026-12-24T12:08:37+00:00",
-   "soccer": "2026-12-24T12:08:37+00:00",
-   "soccer_btts": "2026-12-24T12:08:37+00:00",
+   "nfl": "2026-12-24T12:45:27+00:00",
+   "nhl_pl": "2026-12-24T12:45:27+00:00",
+   "nhl_rest": "2026-12-24T12:45:27+00:00",
+   "soccer": "2026-12-24T12:45:27+00:00",
+   "soccer_btts": "2026-12-24T12:45:27+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-24T12:08:37+00:00",
-   "soccer_ftts": "2026-12-21T20:02:44+00:00",
-   "soccer_o15": "2026-12-24T12:08:37+00:00",
+   "soccer_corners": "2026-12-24T12:45:27+00:00",
+   "soccer_ftts": "2026-12-24T12:45:27+00:00",
+   "soccer_o15": "2026-12-24T12:45:27+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-24T12:08:37+00:00",
+   "soccer_o25": "2026-12-24T12:45:27+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-24T12:08:37+00:00",
+   "soccer_p05": "2026-12-24T12:45:27+00:00",
    "soccer_p05_cup": "2026-12-20T19:54:04+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
    "soccer_team1": "2026-12-21T19:43:41+00:00",
@@ -343,10 +343,10 @@
    "soccer_team2": "2026-12-21T19:43:41+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-24T12:08:37+00:00",
+   "soccer_u35": "2026-12-24T12:45:27+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-24T12:08:37+00:00",
+   "tennis": "2026-12-24T12:45:27+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1436,7 +1436,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-24T12:08:37+00:00",
+   "at": "2026-12-24T12:45:27+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1457,7 +1457,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5614,
+  "runs": 5615,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1469,7 +1469,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-24T12:09:00+00:00"
+  "updated": "2026-12-24T12:45:53+00:00"
  },
  "quotes": [
   {
@@ -342750,8 +342750,8 @@
    "price_b": 0.07,
    "price_draw": null,
    "prob_a": 0.935,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-24T12:45:40+00:00",
    "side_a": "Pyotr Nesterov",
    "side_b": "Yannis Batsabaken",
    "source": "polymarket_us",
@@ -342760,7 +342760,7 @@
    "stake": 0.0,
    "start": "2026-12-23T11:04:53+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "itfme",
    "uncovered": null,
    "untraded": false,
@@ -342818,8 +342818,8 @@
    "price_b": 0.95,
    "price_draw": null,
    "prob_a": 0.055,
-   "result": null,
-   "settled": null,
+   "result": "b",
+   "settled": "2026-12-24T12:45:41+00:00",
    "side_a": "Tim Ritzer",
    "side_b": "Volodymyr Iakubenko",
    "source": "polymarket_us",
@@ -342828,7 +342828,7 @@
    "stake": 0.0,
    "start": "2026-12-23T11:13:04+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "itfme",
    "uncovered": null,
    "untraded": false,
@@ -361063,8 +361063,8 @@
    "price_b": 0.11,
    "price_draw": null,
    "prob_a": 0.91,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-24T12:45:45+00:00",
    "side_a": "Agureeva - Lekomtseva",
    "side_b": "kaynak - Shabanpour",
    "source": "polymarket_us",
@@ -361073,7 +361073,7 @@
    "stake": 0.0,
    "start": "2026-12-24T09:00:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "itfwo",
    "uncovered": null,
    "untraded": false,
@@ -362179,6 +362179,192 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/itfme-ryumat-mfit-2026-12-25",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-27",
+   "edge": -0.015,
+   "espn_away": "Hibernian",
+   "espn_home": "Heart of Midlothian",
+   "event": "KXSCOTTISHPREMBTTS-26DEC27HOMHIB",
+   "id": "btts_market:KXSCOTTISHPREMBTTS-26DEC27HOMHIB-BTTS",
+   "kalshi_title": "Both Teams To Score",
+   "label": "Heart of Midlothian v Hibernian: both teams to score",
+   "league": "Scottish Premiership",
+   "liquidity": null,
+   "logged": "2026-12-24T12:45:27+00:00",
+   "market_id": "KXSCOTTISHPREMBTTS-26DEC27HOMHIB-BTTS",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.59,
+   "price_b": 0.44,
+   "price_draw": null,
+   "prob_a": 0.575,
+   "result": null,
+   "settled": null,
+   "side_a": "Yes",
+   "side_b": "No",
+   "source": "btts_market",
+   "sport": "soccer_btts",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2026-12-27T12:00:00+00:00",
+   "start_source": "espn",
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxscottishprembtts",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-27",
+   "edge": -0.015,
+   "espn_away": "Hibernian",
+   "espn_home": "Heart of Midlothian",
+   "event": "KXSCOTTISHPREMTOTAL-26DEC27HOMHIB",
+   "id": "goals_market:KXSCOTTISHPREMTOTAL-26DEC27HOMHIB-2",
+   "kalshi_title": "Over 1.5 goals scored",
+   "label": "Heart of Midlothian v Hibernian: over 1.5 goals",
+   "league": "Scottish Premiership",
+   "liquidity": null,
+   "logged": "2026-12-24T12:45:27+00:00",
+   "market_id": "KXSCOTTISHPREMTOTAL-26DEC27HOMHIB-2",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.84,
+   "price_b": 0.19,
+   "price_draw": null,
+   "prob_a": 0.825,
+   "result": null,
+   "settled": null,
+   "side_a": "Yes",
+   "side_b": "No",
+   "source": "goals_market",
+   "sport": "soccer_o15",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2026-12-27T12:00:00+00:00",
+   "start_source": "espn",
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxscottishpremtotal",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-27",
+   "edge": -0.01,
+   "espn_away": "Hibernian",
+   "espn_home": "Heart of Midlothian",
+   "event": "KXSCOTTISHPREMTOTAL-26DEC27HOMHIB",
+   "id": "goals_market:KXSCOTTISHPREMTOTAL-26DEC27HOMHIB-3",
+   "kalshi_title": "Over 2.5 goals scored",
+   "label": "Heart of Midlothian v Hibernian: over 2.5 goals",
+   "league": "Scottish Premiership",
+   "liquidity": null,
+   "logged": "2026-12-24T12:45:27+00:00",
+   "market_id": "KXSCOTTISHPREMTOTAL-26DEC27HOMHIB-3",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.62,
+   "price_b": 0.4,
+   "price_draw": null,
+   "prob_a": 0.61,
+   "result": null,
+   "settled": null,
+   "side_a": "Yes",
+   "side_b": "No",
+   "source": "goals_market",
+   "sport": "soccer_o25",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2026-12-27T12:00:00+00:00",
+   "start_source": "espn",
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxscottishpremtotal",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-27",
+   "edge": -0.01,
+   "espn_away": "Hibernian",
+   "espn_home": "Heart of Midlothian",
+   "event": "KXSCOTTISHPREMTOTAL-26DEC27HOMHIB",
+   "id": "goals_market:KXSCOTTISHPREMTOTAL-26DEC27HOMHIB-4",
+   "kalshi_title": "Over 3.5 goals scored",
+   "label": "Heart of Midlothian v Hibernian: over 3.5 goals",
+   "league": "Scottish Premiership",
+   "liquidity": null,
+   "logged": "2026-12-24T12:45:27+00:00",
+   "market_id": "KXSCOTTISHPREMTOTAL-26DEC27HOMHIB-4",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.38,
+   "price_b": 0.64,
+   "price_draw": null,
+   "prob_a": 0.37,
+   "result": null,
+   "settled": null,
+   "side_a": "Yes",
+   "side_b": "No",
+   "source": "goals_market",
+   "sport": "soccer_u35",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2026-12-27T12:00:00+00:00",
+   "start_source": "espn",
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxscottishpremtotal",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-24",
+   "edge": -0.005,
+   "id": "polymarket_us:aec-itfwo-valart-capdou-2026-12-24",
+   "label": "Valeriia Artemeva vs Capucine DOURNES",
+   "liquidity": null,
+   "logged": "2026-12-24T12:45:27+00:00",
+   "market_id": "aec-itfwo-valart-capdou-2026-12-24",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.89,
+   "price_b": 0.12,
+   "price_draw": null,
+   "prob_a": 0.885,
+   "result": null,
+   "settled": null,
+   "side_a": "Valeriia Artemeva",
+   "side_b": "Capucine DOURNES",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.01,
+   "stake": 0.0,
+   "start": "2026-12-24T13:30:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "itfwo",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/itfwo-valart-capdou-2026-12-24",
    "venue": "polymarket_us",
    "venue_start": null
   }
