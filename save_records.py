@@ -56,17 +56,23 @@ def git(*args, check=True, cwd=None):
     return r
 
 
-def late_sidecars(derived, cwd=None):
-    """[(path, command)] for the late-lead sidecar of each derived feed that has one (production.late_path: `<feed>_late.json`).
+SIDECAR_SUFFIXES = ("_late.json", "_published.json")      # production.late_path and production.published_path
 
-    A feed that published a lead inside the follower's cutoff remembers it in that sidecar, and the memory outlives the feed's seven-day
-    pruning. It was never committed (2026-12-23), so every fresh checkout forgot it and the "published late" mark vanished. It is committed
-    with its feed, and rebuilt with it on a concurrent write: the feed's own command reads main's sidecar and writes the merged one."""
+
+def late_sidecars(derived, cwd=None):
+    """[(path, command)] for the sidecars of each derived feed that has them (`<feed>_late.json`, `<feed>_published.json`).
+
+    A feed remembers a lead published inside the follower's cutoff (`_late`) and when every lead FIRST reached the feed (`_published`, so a
+    late lead and a missed one can be told apart after the lead has started). The memory outlives the feed's seven-day pruning. Neither was
+    committed until 2026-12-23/24, so every fresh checkout forgot it. Each is committed with its feed, and rebuilt with it on a concurrent
+    write: the feed's own command reads main's sidecar and writes the merged one."""
     out = []
+    listed = {p for p, _ in derived}
     for path, cmd in derived:
-        side = path[:-5] + "_late.json" if path.endswith(".json") else None
-        if side and os.path.exists(os.path.join(cwd or ".", side)) and side not in {p for p, _ in derived}:
-            out.append((side, cmd))
+        for suffix in SIDECAR_SUFFIXES:
+            side = path[:-5] + suffix if path.endswith(".json") else None
+            if side and os.path.exists(os.path.join(cwd or ".", side)) and side not in listed:
+                out.append((side, cmd))
     return out
 
 

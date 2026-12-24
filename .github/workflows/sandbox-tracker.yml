@@ -239,6 +239,9 @@ jobs:
           if [ -f data/production_leads_late.json ]; then
             git add data/production_leads_late.json
           fi
+          if [ -f data/production_leads_published.json ]; then
+            git add data/production_leads_published.json
+          fi
           # Superpack's ledger (2026-11-05), written after the lanes log; added only when present.
           if [ -f data/superpack_ledger.json ]; then
             git add data/superpack_ledger.json

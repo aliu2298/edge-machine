@@ -336,7 +336,11 @@ with tempfile.TemporaryDirectory() as root:
     rc = S.save("Soccer label rules paper observations", ["data/ledger.json"], DERIVED, cwd=b, log=quiet)
     check("the save lands and the sidecar is on main", (rc, on_main(remote, root, "data/feed_late.json")), (0, {"pair|m2": {"id": "m2", "minutes": 12}}))
     check("no sidecar, no sidecar entry: a feed without one saves as before", S.late_sidecars([("data/nothing.json", "x")], cwd=b), [])
-    check("a derived path already listed is not listed twice", S.late_sidecars([("data/feed.json", "c"), ("data/feed_late.json", "c")], cwd=b), [])
+    write(b, "data/feed_published.json", {"L1": {"published_at": "2026-12-24T09:00:00+00:00"}})   # production.published_path
+    check("the first-published sidecar is listed too", sorted(p for p, _ in S.late_sidecars([("data/feed.json", "c")], cwd=b)),
+          ["data/feed_late.json", "data/feed_published.json"])
+    check("a derived path already listed is not listed twice", S.late_sidecars([("data/feed.json", "c"), ("data/feed_late.json", "c")], cwd=b),
+          [("data/feed_published.json", "c")])
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)
