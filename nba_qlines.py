@@ -774,18 +774,41 @@ def run(state, games_doc, now=None, get=S.espn_get, fetch=D.get):
             state["last_live_read"] = now.isoformat()           # live reads only: a backfill or a settle pass never moves it
         except Exception as e:                                       # noqa: BLE001
             errs.append(f"entries: {str(e)[:100]}")
-    errs += settle(state, now, fetch)
+    settle_errs = settle(state, now, fetch)
+    record_settle_errors(state, settle_errs, now)
     fill_actuals(state, games_doc)
     state["last_settle"] = now.isoformat()
     state["last_run"] = now.isoformat()
     state["games_through"] = max((g["day"] for g in games_doc["games"]), default=None)
     state["error"] = "; ".join(errs)[:1000] or None
     state["runs"] = (state.get("runs") or [])[-50:] + [dict(at=now.isoformat(), new=len(new), due=len(todo), games=nnew)]
-    return new, errs
+    return new, errs + settle_errs
+
+
+def record_settle_errors(state, errs, now):
+    """2026-12-23: a pick whose settlement could not be read stays open and is read again on the next pass. It is NOT the ledger's `error`:
+    that field marks the entry read as failed, and every Production feed built from this ledger then drops its open picks. The failures are
+    kept here instead, each with the time it was first seen, and raised by --status (the daily health check) and the Control Center."""
+    before = {e["id"]: e.get("since") for e in state.get("settle_errors") or []}
+    state["settle_errors"] = [dict(id=i, since=before.get(i) or now.isoformat(), error=msg)
+                              for i, _s, msg in (e.partition(": ") for e in errs)]
+
+
+def settle_status(state):
+    """(word, detail) for the health report: amber while any pick's settlement read is failing."""
+    bad = state.get("settle_errors") or []
+    if not bad:
+        return "green", "every due settlement was read on the last pass"
+    first = min(e["since"] for e in bad)[:16].replace("T", " ")
+    return "amber", (f"{len(bad)} pick{'s' if len(bad) != 1 else ''} could not be settled on the last pass (since {first}Z): "
+                     f"{bad[0]['error'][:80]}; other picks and the feeds are unaffected, retried every pass")
 
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
+    if "--status" in argv:                                # one line for the health report; reads only
+        print("- %s · NBA quarter lines settlement · %s" % settle_status(load()))
+        return 0
     now = dt.datetime.now(dt.timezone.utc)
     games_doc = load_games()
     state = load()
@@ -793,8 +816,9 @@ def main(argv=None):
         refresh_games(games_doc, now)
         new = backfill_slate(state, games_doc, now)
         errs = settle(state, now)
+        record_settle_errors(state, errs, now)
         state["last_settle"] = now.isoformat()
-        state["error"] = "; ".join(errs)[:1000] or None
+        state["error"] = None
         save(state)
         save_games(games_doc)
         print("nba_qlines backfill", state["backfill"], "new", len(new), "errors", errs)
@@ -803,6 +827,8 @@ def main(argv=None):
     save(state)
     save_games(games_doc)
     print("nba_qlines", state["runs"][-1], "new", new, "errors", errs)
+    if state.get("settle_errors"):
+        print("::warning title=NBA quarter lines settlement::" + settle_status(state)[1])
     return 0
 
 

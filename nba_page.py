@@ -306,6 +306,46 @@ def prod_rows(live, now=None, listing=None):
                               'after fees. Its paper record and the 90% filter beside it are the 2H over rows below and on the Production page.</p>'))]
 
 
+# 2026-12-23: the lanes whose own rule row IS the Production lane (one row a lane, never a second one). Each is read from its module's own
+# pairs(), so a lane pulled back to the Sandbox returns to its paper row by itself. This is the one source of the NBA Production count: the
+# page's header and the Sandbox index both count running_rows().
+OWN_ROW_PRODUCTION = ("nba_qlines_2h_under_production", "nba_qlines_2h_under_cushion_production", "nba_qlines_2h_under_value_production",
+                      "nba_qlines_2h_over_value_production", "nba_qlines_fade_4q_production", "nba_qlines_fade_1q_value_production",
+                      "nba_spotter_reb_production")
+
+
+def _paper_words(html_):
+    """A rule's paper details as shown under its Production row: nothing says the lane is paper only, and the paper figures are not headed Live."""
+    for a, b in ((" Paper only; the ask", " In the paper record the ask"), (" Paper only.", ""), ("Fresh record from", "Paper record from"),
+                 (">Live · W–L<", ">Paper · W–L<"), (">Live · ROI after fees<", ">Paper · ROI after fees<"), (">Live · settled<", ">Paper · settled<")):
+        html_ = html_.replace(a, b)
+    return html_
+
+
+def production_rows(rows_, live, now=None):
+    """`rows_` with every listed lane shown as Production: its Production name, its live record from GO_LIVE (as the Production page counts it),
+    its pair, and its paper record kept in the details. A retired row and an unlisted lane are untouched."""
+    import production_overview as PO
+    mods = {m.LANE: m for m in map(__import__, OWN_ROW_PRODUCTION) if m.PAIR in m.pairs(now)}
+    out = []
+    for r in rows_:
+        m = mods.get(r["name"])
+        if m is None or r.get("gone"):
+            out.append(r)
+            continue
+        lv = PO.lane_live(m.PAIR, live)
+        since = str(m.GO_LIVE)[:10]
+        p, c = r["a"], r.get("control") or {}
+        wl = lambda x: f'{x["won"]}–{x["n"] - x["won"]}, {NI.B._pct(x.get("roi_fee", x.get("ret")), True)} after fees on {x["n"]}' if x.get("n") else "none settled yet"   # noqa: E731
+        paper = (f'<p class="sm"><b>Paper record</b> {esc(wl(p))} settled' + (f' · its control ({esc(c.get("label") or "control")}) {esc(wl(c))}' if c else "") + ".</p>")
+        out.append(dict(r, prod=True, pair=m.PAIR, label=m.NAME, meta=dict(r["meta"], label=m.NAME), _paper=p, control=None, open=lv["open"], since=since,
+                        a=dict(n=lv["n"], won=lv["won"], n_price=0, roi_fee=lv["roi"], expected=None, unit="bet"), read_at=None,
+                        v="early" if lv["n"] < 10 else "promising" if (lv["roi"] or 0) > 0 else "behind", stage_text="Production · small trial stake",
+                        read=f'{lv["n"]} settled live since {since}' if lv["n"] else "waiting for the first settled live bet",
+                        detail_html=paper + _paper_words(r.get("detail_html", ""))))
+    return out
+
+
 import nba_qlines_1h_production as _N1H
 ONE_H_DISCLOSURE = _N1H.DISCLOSURE
 
@@ -757,6 +797,7 @@ def rules_section(chaos=None, nofade=None, v3=None, live=None, now=None, v4=None
             rows_ = rows_ + _SPB.rule_rows(now=now)
         except Exception:                                       # noqa: BLE001
             pass
+        rows_ = production_rows(rows_, live, now)
     if moved_out is not None:
         # 2026-11-28 (Olu): the version 3, 75% and version 5 paper rows are comparisons with no edge: they go to the page's Retired block, records and details intact.
         cmp_ids = {YES3P_ID, NO75_ID, YES5_ID, NO5_ID, YES_ID, NO_ID}       # + the two Nov 8 rules, retired 2026-11-29
