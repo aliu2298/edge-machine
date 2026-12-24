@@ -4,17 +4,17 @@
    "kalshi_venue": 4,
    "polymarket_us": 9,
    "polymarket_us_listed": 9,
-   "polymarket_us_priced": 7
+   "polymarket_us_priced": 8
   },
   "commodities": {
    "cmd_market": {
-    "offered": 259,
-    "picked": 259
+    "offered": 289,
+    "picked": 289
    },
-   "kalshi_venue": 259
+   "kalshi_venue": 289
   },
   "commodities_fav": {
-   "kalshi_venue": 110
+   "kalshi_venue": 140
   },
   "cricket": {
    "kalshi_venue": 9,
@@ -27,16 +27,16 @@
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 270,
+    "offered": 425,
     "picked": 0
    },
-   "kalshi_venue": 270
+   "kalshi_venue": 425
   },
   "economics": {
    "kalshi_venue": 30
   },
   "finance": {
-   "kalshi_venue": 50
+   "kalshi_venue": 35
   },
   "mma": {
    "kalshi_venue": 0,
@@ -57,7 +57,7 @@
    "kalshi_venue": 18
   },
   "soccer": {
-   "kalshi_venue": 27,
+   "kalshi_venue": 31,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -294,7 +294,7 @@
   "tennis": {
    "kalshi_venue": 0,
    "polymarket_us": 40,
-   "polymarket_us_listed": 66,
+   "polymarket_us_listed": 69,
    "polymarket_us_priced": 43
   },
   "tennis_combo": {
@@ -310,31 +310,31 @@
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-24T03:55:16+00:00",
-   "commodities": "2026-12-24T03:55:16+00:00",
-   "commodities_fav": "2026-12-24T03:55:16+00:00",
-   "cricket": "2026-12-24T03:55:16+00:00",
-   "crypto": "2026-12-24T03:55:16+00:00",
-   "crypto_fav": "2026-12-24T03:55:16+00:00",
-   "economics": "2026-12-24T03:55:16+00:00",
-   "finance": "2026-12-24T03:55:16+00:00",
+   "boxing": "2026-12-24T04:05:41+00:00",
+   "commodities": "2026-12-24T04:05:41+00:00",
+   "commodities_fav": "2026-12-24T04:05:41+00:00",
+   "cricket": "2026-12-24T04:05:41+00:00",
+   "crypto": "2026-12-24T04:05:41+00:00",
+   "crypto_fav": "2026-12-24T04:05:41+00:00",
+   "economics": "2026-12-24T04:05:41+00:00",
+   "finance": "2026-12-24T04:05:41+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-24T03:55:16+00:00",
-   "nhl_pl": "2026-12-24T03:55:16+00:00",
-   "nhl_rest": "2026-12-24T03:55:16+00:00",
-   "soccer": "2026-12-24T03:55:16+00:00",
-   "soccer_btts": "2026-12-24T03:55:16+00:00",
+   "nfl": "2026-12-24T04:05:41+00:00",
+   "nhl_pl": "2026-12-24T04:05:41+00:00",
+   "nhl_rest": "2026-12-24T04:05:41+00:00",
+   "soccer": "2026-12-24T04:05:41+00:00",
+   "soccer_btts": "2026-12-24T04:05:41+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-24T03:55:16+00:00",
+   "soccer_corners": "2026-12-24T04:05:41+00:00",
    "soccer_ftts": "2026-12-21T20:02:44+00:00",
-   "soccer_o15": "2026-12-24T03:55:16+00:00",
+   "soccer_o15": "2026-12-24T04:05:41+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-24T03:55:16+00:00",
+   "soccer_o25": "2026-12-24T04:05:41+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-24T03:55:16+00:00",
+   "soccer_p05": "2026-12-24T04:05:41+00:00",
    "soccer_p05_cup": "2026-12-20T19:54:04+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
    "soccer_team1": "2026-12-21T19:43:41+00:00",
@@ -343,10 +343,10 @@
    "soccer_team2": "2026-12-21T19:43:41+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-24T03:55:16+00:00",
+   "soccer_u35": "2026-12-24T04:05:41+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-24T03:55:16+00:00",
+   "tennis": "2026-12-24T04:05:41+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1436,7 +1436,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-24T03:55:16+00:00",
+   "at": "2026-12-24T04:05:41+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1457,7 +1457,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5590,
+  "runs": 5591,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1469,7 +1469,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-24T03:55:48+00:00"
+  "updated": "2026-12-24T04:06:13+00:00"
  },
  "quotes": [
   {
@@ -220285,40 +220285,6 @@
   {
    "bet": false,
    "date": "2026-12-17",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-utr-brucjac-baoden-2026-12-16",
-   "label": "Bruce-Smith, Jack vs Bao, Denny",
-   "liquidity": null,
-   "logged": "2026-12-16T19:16:28+00:00",
-   "market_id": "aec-utr-brucjac-baoden-2026-12-16",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.58,
-   "price_b": 0.43,
-   "price_draw": null,
-   "prob_a": 0.575,
-   "result": "b",
-   "settled": "2026-12-17T04:05:10+00:00",
-   "side_a": "Bruce-Smith, Jack",
-   "side_b": "Bao, Denny",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-17T00:15:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "utr",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/utr-brucjac-baoden-2026-12-16",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-17",
    "edge": -0.025,
    "id": "polymarket_us:aec-odiwcr-wiw-pwa-2026-12-17",
    "label": "West Indies Women vs Pakistan Women",
@@ -221617,40 +221583,6 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/itfme-alecha-calmue-2026-12-17",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-17",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-itfme-karlee-tyhos-2026-12-17",
-   "label": "Karl Kazuma Lee vs Ty Host",
-   "liquidity": null,
-   "logged": "2026-12-16T20:11:30+00:00",
-   "market_id": "aec-itfme-karlee-tyhos-2026-12-17",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.53,
-   "price_b": 0.48,
-   "price_draw": null,
-   "prob_a": 0.525,
-   "result": "a",
-   "settled": "2026-12-17T04:05:15+00:00",
-   "side_a": "Karl Kazuma Lee",
-   "side_b": "Ty Host",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-17T01:30:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "itfme",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/itfme-karlee-tyhos-2026-12-17",
    "venue": "polymarket_us",
    "venue_start": null
   },
@@ -342816,8 +342748,8 @@
    "price_b": 0.39,
    "price_draw": null,
    "prob_a": 0.635,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-24T04:05:44+00:00",
    "side_a": "Teso, Kaili Demi",
    "side_b": "Ito, Moka",
    "source": "polymarket_us",
@@ -342826,7 +342758,7 @@
    "stake": 0.0,
    "start": "2026-12-23T03:30:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "utr",
    "uncovered": null,
    "untraded": false,
@@ -365222,10 +365154,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 28673,
-   "brier_sum": 5199.174661829766,
+   "brier_n": 28675,
+   "brier_sum": 5199.730911829765,
    "pnl": 0.0,
-   "quotes": 29389,
+   "quotes": 29391,
    "settled": 0,
    "staked": 0.0,
    "won": 0
