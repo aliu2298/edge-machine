@@ -4512,6 +4512,9 @@
    "last_trade_at": "2026-12-24T12:11:00+00:00",
    "legs": [
     {
+     "fill_px": 0.16,
+     "fill_volume": 191.55,
+     "filled_at": "2026-12-24T13:22:00+00:00",
      "multiple": 2.0,
      "share": 0.5,
      "target": 0.16
@@ -4532,6 +4535,112 @@
    "status": "open",
    "traded_to_entry": 22.0,
    "word": "Helene Connart"
+  },
+  {
+   "ask_check": {
+    "book": 13923.42,
+    "first_quotes": false,
+    "how": "book",
+    "last_trade": 0.11,
+    "source": "live",
+    "status": "verified"
+   },
+   "bid": 0.09,
+   "book": {
+    "ask_depth": 32229.25,
+    "ask_levels": 84,
+    "ask_size": 1316.42,
+    "at": "2026-12-24T14:01:14.084955+00:00",
+    "at_or_under": 13923.42,
+    "best_ask": 0.05,
+    "best_bid": 0.04,
+    "bid_depth": 1645.0,
+    "bid_levels": 4,
+    "bid_size": 430.0
+   },
+   "book_at": "2026-12-24T14:01:14.084955+00:00",
+   "book_size": 13923.42,
+   "entry_at": "2026-12-24T13:06:00+00:00",
+   "event": "KXBOXING-26DEC24MEDEIRKOALY",
+   "fight_start": "2026-12-24T14:05:00+00:00",
+   "id": "KXBOXING-26DEC24MEDEIRKOALY-KOALY",
+   "last_trade": null,
+   "last_trade_at": null,
+   "legs": [
+    {
+     "multiple": 2.0,
+     "share": 0.5,
+     "target": 0.2
+    },
+    {
+     "multiple": 3.0,
+     "share": 0.5,
+     "target": 0.3
+    }
+   ],
+   "logged": "2026-12-24T14:01:14.084955+00:00",
+   "minutes_to_start": 59.0,
+   "payout": null,
+   "price": 0.1,
+   "side": "yes",
+   "spread": 0.01,
+   "spread_cost": null,
+   "status": "open",
+   "traded_to_entry": 0.0,
+   "word": "Keshan Jacoby Koaly"
+  },
+  {
+   "ask_check": {
+    "book": 6392.27,
+    "first_quotes": false,
+    "how": "book",
+    "last_trade": 0.07,
+    "source": "live",
+    "status": "verified"
+   },
+   "bid": 0.05,
+   "book": {
+    "ask_depth": 81616.96,
+    "ask_levels": 77,
+    "ask_size": 6392.27,
+    "at": "2026-12-24T14:01:14.084955+00:00",
+    "at_or_under": 6392.27,
+    "best_ask": 0.06,
+    "best_bid": 0.05,
+    "bid_depth": 6940.82,
+    "bid_levels": 5,
+    "bid_size": 103.82
+   },
+   "book_at": "2026-12-24T14:01:14.084955+00:00",
+   "book_size": 6392.27,
+   "entry_at": "2026-12-24T13:31:00+00:00",
+   "event": "KXBOXING-26DEC24GRIFFIUBARNE",
+   "fight_start": "2026-12-24T14:30:00+00:00",
+   "id": "KXBOXING-26DEC24GRIFFIUBARNE-UBARNE",
+   "last_trade": null,
+   "last_trade_at": null,
+   "legs": [
+    {
+     "multiple": 2.0,
+     "share": 0.5,
+     "target": 0.12
+    },
+    {
+     "multiple": 3.0,
+     "share": 0.5,
+     "target": 0.18
+    }
+   ],
+   "logged": "2026-12-24T14:01:14.084955+00:00",
+   "minutes_to_start": 59.0,
+   "payout": null,
+   "price": 0.06,
+   "side": "yes",
+   "spread": 0.01,
+   "spread_cost": null,
+   "status": "open",
+   "traded_to_entry": 0.0,
+   "word": "Jhan Carlos Ubarnes"
   }
  ],
  "error": null,
@@ -4684,6 +4793,8 @@
   "KXBOXING-26DEC20TETTEHAHORGA": "2026-12-20T22:01:00.956022+00:00",
   "KXBOXING-26DEC24AROYANFORTUI": "2026-12-24T12:01:17.323674+00:00",
   "KXBOXING-26DEC24CONCEIVILLAV": "2026-12-24T13:01:04.917698+00:00",
+  "KXBOXING-26DEC24GRIFFIUBARNE": "2026-12-24T14:01:14.084955+00:00",
+  "KXBOXING-26DEC24MEDEIRKOALY": "2026-12-24T14:01:14.084955+00:00",
   "KXBOXING-26DEC24MOLDAZCONNAR": "2026-12-24T13:01:04.917698+00:00",
   "KXBOXING-26NOV06AOKUSOKHAHRA": "2026-11-06T08:00:17.982079+00:00",
   "KXBOXING-26NOV06FADELKUMAR": "2026-11-06T06:00:20.435378+00:00",
@@ -4807,16 +4918,16 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-24T13:01:04.917698+00:00",
+ "last_success": "2026-12-24T14:01:14.084955+00:00",
  "observations": {
-  "at": "2026-12-24T13:01:04.917698+00:00",
+  "at": "2026-12-24T14:01:14.084955+00:00",
   "entered": 2,
-  "events": 2,
-  "filled": 0,
+  "events": 4,
+  "filled": 1,
   "no_start": 0,
   "skipped": 2,
   "unverified": 2,
-  "waiting": 12
+  "waiting": 10
  },
  "skips": {
   "KXBOXING-26DEC04ALIATKINS-ALI": {
@@ -6348,6 +6459,18 @@
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
    "start": "2026-12-24T12:50:00+00:00",
    "word": "Pedro Conceicao"
+  },
+  "KXBOXING-26DEC24GRIFFIUBARNE-GRIFFI": {
+   "event": "KXBOXING-26DEC24GRIFFIUBARNE",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-24T14:30:00+00:00",
+   "word": "Avious Griffin"
+  },
+  "KXBOXING-26DEC24MEDEIRKOALY-MEDEIR": {
+   "event": "KXBOXING-26DEC24MEDEIRKOALY",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-24T14:05:00+00:00",
+   "word": "Luan Medeiros"
   },
   "KXBOXING-26DEC24MOLDAZCONNAR-MOLDAZ": {
    "event": "KXBOXING-26DEC24MOLDAZCONNAR",
