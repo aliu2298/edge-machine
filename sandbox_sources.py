@@ -484,7 +484,7 @@ SOURCES = {
              'ATP is the deepest field here and UTR the shallowest, with four flatter tours between '
              'them, and the idea that a deeper field prices better does not survive UTR. WTA Doubles '
              'rests on 9 contests, ROI +12.0% after fees: a direction, not a result, and the first of '
-             'the three to be readable or to fail. A flat stake on the opposite side at its own '
+             'the three to be readable or to fail. A flat $100 stake on the opposite side at its own '
              'price, after fees, returned -60.6% on those 9, -24.1% on the whole band (z -2.88 on the '
              'fade prices before fees) and -68.7% on the kept set (z -3.06 on the fade prices before '
              'fees). The units of P/L beside each tour (ATP +6.35, UTR +2.45, WTA Doubles +0.96) and '
@@ -7481,7 +7481,7 @@ del _lane
 # ---------------------------------------------------------------------------
 # The 47-row audit found two Polymarket US entries, Amsterdam Flames at 7c on
 # Sep 16 and Belfast Wolves at 11c on Sep 19, whose prices were 48-64c by the
-# start and which made up most of Oddspedia's gross, on top of the
+# start and which made up about 91% of Oddspedia's gross, on top of the
 # earlier side-swap voids. The record could not be trusted, so it restarts, the
 # way the tennis lanes did (TENNIS_COMBO_BAND_SINCE): every row stays on file,
 # no settled row changes, the two longshots are not voided, and nothing logged
@@ -7503,7 +7503,7 @@ LANE_RESETS = {
 CRICKET_RESET_WHY = (
     "the 47-row audit found two Polymarket US entries (Amsterdam Flames at 7c on Sep 16, "
     "Belfast Wolves at 11c on Sep 19) whose prices were 48-64c by the start and which made "
-    "up most of Oddspedia's gross, plus the earlier side-swap voids; the record "
+    "up about 91% of Oddspedia's gross, plus the earlier side-swap voids; the record "
     "could not be trusted, so it restarts. Every row stays on file, no settled row changes "
     "and nothing is voided.")
 CRICKET_RESET_LINE = (

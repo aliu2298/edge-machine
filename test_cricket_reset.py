@@ -110,7 +110,7 @@ for src in ("oddspedia", "polymarket", "cricket_consensus"):
     ok(f"RESET {S.CRICKET_RESET_DECIDED}:" in note, f"{src}'s registration carries the dated RESET line")
     ok(CLOCK in note, f"{src}'s RESET line states the clock exactly")
     ok("Amsterdam Flames at 7c on Sep 16" in note and "Belfast Wolves at 11c on Sep 19" in note
-       and "$2,138 of Oddspedia's $2,354 gross" in note and "side-swap voids" in note,
+       and "about 91% of Oddspedia's gross" in note and "side-swap voids" in note,
        f"{src}'s RESET line says why: the two longshots, their share of the gross, the side-swap voids")
     ok(S.CRICKET_RESET_LINE in (S.SOURCES[src].get("changes") or []), f"{src}'s dated change entries carry it too")
 eq(S.source_reset_since("oddspedia"), CLOCK, "Oddspedia, cricket only, is reset as a source")

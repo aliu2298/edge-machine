@@ -34,7 +34,9 @@ check("the S&P promotion note and its Record line carry no dollar figure", re.fi
 
 print("no flat dollar stake in the page builders' public text")
 import subprocess
-hits = subprocess.run(["git", "grep", "-nE", r"flat \$(\{int\(T\.STAKE\)\}|100)|\$\{int\(T\.STAKE\)\} a bet|\$2,138", "--", "commodities_build.py", "crypto_build.py", "cricket_cards.py", "nfl_build.py", "sandbox_build.py", "sandbox_sources.py"], capture_output=True, text=True).stdout
+hits = subprocess.run(["git", "grep", "-nE", r"flat \$(\{int\(T\.STAKE\)\}|100)|\$\{int\(T\.STAKE\)\} a bet|\$2,138", "--", "commodities_build.py", "crypto_build.py", "cricket_cards.py", "nfl_build.py", "sandbox_build.py"], capture_output=True, text=True).stdout
+import sport_page
+check("a registered note's flat dollar stake is dropped at render (the note itself is frozen by hash)", sport_page.public_copy("A flat $100 stake on the opposite side"), "A flat stake on the opposite side")
 check("no 'flat $100' / '$N a bet' / Oddspedia dollar note in the builders", hits, "")
 
 print("the Archives sweep keeps the Leaderboard")

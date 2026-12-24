@@ -13,7 +13,10 @@ import re
 NAME = r"(?:Olu|Aliu|Oluwarotimi)"
 GUARD_RE = re.compile(rf"\b{NAME}\b", re.I)
 
+STAKE_RE = re.compile(r"flat \$\d[\d,]* stake")                          # 2026-12-23: public pages carry percentages, not a dollar stake
+
 _RULES = [
+    (STAKE_RE, "flat stake"),                                              # a frozen registered note keeps its text; the page drops the amount
     (re.compile(rf" by {NAME}\b"), ""),                                  # "Retired 2026-10-24 by Olu: x" -> "Retired 2026-10-24: x"
     (re.compile(rf"\s*\({NAME}\)"), ""),                                 # "from 2026-11-06 (Olu), as" -> "from 2026-11-06, as"
     (re.compile(rf"\({NAME}[:,]\s*"), "("),                              # "(Olu: close down Culture)" -> "(close down Culture)"
@@ -37,7 +40,7 @@ def scrub_site(folder):
                 text = f.read()
         except OSError:
             continue
-        if not GUARD_RE.search(text):
+        if not (GUARD_RE.search(text) or STAKE_RE.search(text)):
             continue
         with open(path, "w") as f:
             f.write(scrub(text))

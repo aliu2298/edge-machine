@@ -143,7 +143,7 @@ ok('Production rule' in html and 'No finance daily rule is in Production.' not i
 ok('Production · paper record' in html, 'with the Production verdict chip')
 ok('1/30 market-days' in html, 'the new lane counts its evidence in market-days')
 ok('since Production · S&amp;P near-certain' in html, 'the headline record tile is its Production record')
-ok('Amendment 2026-11-08 (Olu): to Production at $1' in html, 'and its details carry the dated amendment')
+ok('Amendment 2026-11-08 (Olu): to Production, as a small trial,' in html, 'and its details carry the dated amendment')
 ok('Retired 2026-10-20' in html and '54/78' in html, 'the retirement reason is in the old rule\'s details')
 ok('Pre-registered 2026-10-20' in html and '45/46' in html, 'the registration is in the new rule\'s details')
 empty_html = B.build('finance_daily', state, NOW, nc=N.empty())
