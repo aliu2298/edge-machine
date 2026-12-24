@@ -841,6 +841,15 @@ def _pct(x):
     return "—" if x is None else f"{x * 100:+.1f}%".replace("-", "−")
 
 
+def _settled_words(px):
+    """What an unfilled leg's settlement reads as. px is the official payout in dollars: 0 and 1 are a plain loss and win, anything between
+    is a PARTIAL payout (Kalshi's scalar result), shown in cents so it never reads as a normal win or loss (2026-12-24)."""
+    cents = round(float(px) * 100, 1)
+    if 0 < cents < 100:
+        return f"held, partial payout {cents:g}¢"
+    return f"held, settled {float(px):.0f}"          # 0 or 1, as the page has always read it
+
+
 def _headline(x, r):
     """A lane ROI shown as a headline: "pending" until the lane's first settled event (2026-10-30, Olu).
     Legs that fill before any event settles are not a record: on thin ladders they can be the split's
@@ -897,7 +906,7 @@ def section(state, esc, cfg=STRICT):
     leg = lambda l: (f'{l["target"]:.2f} filled {esc(l["filled_at"][:16].replace("T", " "))}Z'
                      + (f', {l["fill_volume"]:g} traded that minute' if l.get("fill_volume") is not None else "")
                      if l.get("filled_at")
-                     else f'{l["target"]:.2f} held, settled {l["settled_px"]:.0f}' if l.get("settled_px") is not None
+                     else f'{l["target"]:.2f} {_settled_words(l["settled_px"])}' if l.get("settled_px") is not None
                      else f'{l["target"]:.2f} resting')
     size = lambda e: (f'{e["traded_to_entry"]:g} traded to entry' if e.get("traded_to_entry") is not None else "") + (
         f' · {e["book_size"]:g} on the book' if e.get("book_size") is not None else "")
