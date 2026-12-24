@@ -4,8 +4,10 @@
 This test is the gate. It runs on every pull request, offline. A promotion is a code change (PAIR_OVERRIDES, a feed module's
 registry), so a pull request that promotes a lane fails here until data/promotion_gate.json holds that lane's passing record."""
 import glob
+import json
 import os
 import sys
+import tempfile
 
 import fillsim as F
 import promotion_gate as PG
@@ -75,6 +77,24 @@ check("every lane now in Production has its honest figure on record", missing, [
 check("each record carries the honest figure, the page figure, the checks and the touch note",
       all({"honest", "page", "checks", "note_touch", "honest_positive", "waiver"} <= set(r) for r in blob["lanes"].values()), True)
 check("the gate reads the strict figure, never the touch note", "note_touch" in PG.verdict.__code__.co_names + PG.verdict.__code__.co_consts, False)
+
+print("corrected records (2026-12-23)")
+fixed = {k: r for k, r in blob["lanes"].items() if r.get("corrected")}
+check("the three internationals graded without archived bets are corrected",
+      {"o15_ranked|soccer_o15_intl", "team1_form_l5|soccer_team1_intl", "u35_low_scoring|soccer_u35_intl"} <= set(fixed), True)
+check("each keeps its reason and its earlier figures", all(r["corrected"].get("why") and {"honest", "page", "checks", "checked_at"} <= set(r["corrected"]["earlier"])
+                                                           for r in fixed.values()), True)
+with tempfile.TemporaryDirectory() as tmp:
+    path, key = os.path.join(tmp, "gate.json"), "o15_ranked|soccer_o15_intl"
+    with open(path, "w") as f:
+        json.dump(dict(rules=F.VERSION, lanes={key: blob["lanes"][key]}), f)
+    keep = PG.production_lanes, PG.grade
+    PG.production_lanes, PG.grade = (lambda today=None: {}), (lambda k, tape, label=None, now=None: dict(rec(), page=dict(n=40, roi=0.12)))
+    try:
+        again = PG.check(tape=lambda tk: [], path=path, log=lambda *_: None)["lanes"][key]
+    finally:
+        PG.production_lanes, PG.grade = keep
+check("a later re-grade keeps the correction note and the waiver", (again["corrected"], again["waiver"]) == (blob["lanes"][key]["corrected"], blob["lanes"][key]["waiver"]), True)
 
 print("grading")
 check("a tracker rule, a rule-ledger lane, a daily lane and an own-engine lane can all be graded",

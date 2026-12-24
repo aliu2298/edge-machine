@@ -949,37 +949,73 @@
    "waiver": null
   },
   "o15_ranked|soccer_o15_intl": {
-   "checked_at": "2026-11-22T18:07:59+00:00",
+   "checked_at": "2026-12-24T01:23:49+00:00",
    "checks": {
-    "10+ outcomes": false,
-    "30+ bets": false,
-    "both halves up": false,
+    "10+ outcomes": true,
+    "30+ bets": true,
+    "both halves up": true,
     "t of 2+": false,
-    "up without its best outcome": false
+    "up without its best outcome": true
+   },
+   "corrected": {
+    "earlier": {
+     "checked_at": "2026-11-22T18:07:59+00:00",
+     "checks": {
+      "10+ outcomes": false,
+      "30+ bets": false,
+      "both halves up": false,
+      "t of 2+": false,
+      "up without its best outcome": false
+     },
+     "evidence": false,
+     "honest": {
+      "confirmed": 16,
+      "halves": [
+       -0.1109,
+       0.1888
+      ],
+      "n": 17,
+      "outcomes": 6,
+      "roi": 0.0654,
+      "t": 0.5,
+      "without_best": -0.0271
+     },
+     "honest_positive": true,
+     "note_touch": {
+      "n": 17,
+      "roi": 0.0654
+     },
+     "page": {
+      "n": 17,
+      "roi": 0.0654
+     }
+    },
+    "on": "2026-12-23",
+    "why": "The grader read only the live Sandbox ledger and missed bets already moved to the archive (45 days after they settle). All 19 bets added were missed that way. Figures only: no change to the lane's status, stake or waiver."
    },
    "evidence": false,
    "exit": "hold",
    "honest": {
-    "confirmed": 16,
+    "confirmed": 31,
     "halves": [
-     -0.1109,
-     0.1888
+     0.2039,
+     0.0113
     ],
-    "n": 17,
-    "outcomes": 6,
-    "roi": 0.0654,
-    "t": 0.5,
-    "without_best": -0.0271
+    "n": 36,
+    "outcomes": 19,
+    "roi": 0.0809,
+    "t": 0.89,
+    "without_best": 0.0453
    },
    "honest_positive": true,
    "label": null,
    "note_touch": {
-    "n": 17,
-    "roi": 0.0654
+    "n": 36,
+    "roi": 0.0809
    },
    "page": {
-    "n": 17,
-    "roi": 0.0654
+    "n": 36,
+    "roi": 0.0809
    },
    "rules": "honest-v1",
    "waiver": {
@@ -1602,34 +1638,70 @@
    "waiver": null
   },
   "team1_form_l5|soccer_team1_intl": {
-   "checked_at": "2026-11-12T06:43:20+00:00",
+   "checked_at": "2026-12-24T01:23:50+00:00",
    "checks": {
-    "10+ outcomes": false,
+    "10+ outcomes": true,
     "30+ bets": false,
-    "both halves up": false,
+    "both halves up": true,
     "t of 2+": false,
-    "up without its best outcome": false
+    "up without its best outcome": true
+   },
+   "corrected": {
+    "earlier": {
+     "checked_at": "2026-11-12T06:43:20+00:00",
+     "checks": {
+      "10+ outcomes": false,
+      "30+ bets": false,
+      "both halves up": false,
+      "t of 2+": false,
+      "up without its best outcome": false
+     },
+     "evidence": false,
+     "honest": {
+      "confirmed": 5,
+      "halves": null,
+      "n": 7,
+      "outcomes": 4,
+      "roi": 0.1973,
+      "t": 1.18,
+      "without_best": null
+     },
+     "honest_positive": true,
+     "note_touch": {
+      "n": 7,
+      "roi": 0.1973
+     },
+     "page": {
+      "n": 7,
+      "roi": 0.1974
+     }
+    },
+    "on": "2026-12-23",
+    "why": "The grader read only the live Sandbox ledger and missed bets already moved to the archive (45 days after they settle). Of the 10 bets added, 3 were missed that way and 7 are matches played since the earlier grading. Figures only: no change to the lane's status, stake or waiver."
    },
    "evidence": false,
    "exit": "hold",
    "honest": {
-    "confirmed": 5,
-    "halves": null,
-    "n": 7,
-    "outcomes": 4,
-    "roi": 0.1973,
-    "t": 1.18,
-    "without_best": null
+    "confirmed": 13,
+    "halves": [
+     0.1796,
+     0.1704
+    ],
+    "n": 17,
+    "outcomes": 12,
+    "roi": 0.1742,
+    "t": 1.72,
+    "without_best": 0.1687
    },
    "honest_positive": true,
    "label": "tracker rule",
    "note_touch": {
-    "n": 7,
-    "roi": 0.1973
+    "n": 17,
+    "roi": 0.1742
    },
    "page": {
-    "n": 7,
-    "roi": 0.1974
+    "n": 17,
+    "roi": 0.1743
    },
    "rules": "honest-v1",
    "waiver": null
@@ -1819,37 +1891,73 @@
    "waiver": null
   },
   "u35_low_scoring|soccer_u35_intl": {
-   "checked_at": "2026-11-12T06:43:20+00:00",
+   "checked_at": "2026-12-24T01:23:49+00:00",
    "checks": {
-    "10+ outcomes": false,
-    "30+ bets": false,
+    "10+ outcomes": true,
+    "30+ bets": true,
     "both halves up": true,
-    "t of 2+": false,
+    "t of 2+": true,
     "up without its best outcome": true
    },
-   "evidence": false,
+   "corrected": {
+    "earlier": {
+     "checked_at": "2026-11-12T06:43:20+00:00",
+     "checks": {
+      "10+ outcomes": false,
+      "30+ bets": false,
+      "both halves up": true,
+      "t of 2+": false,
+      "up without its best outcome": true
+     },
+     "evidence": false,
+     "honest": {
+      "confirmed": 10,
+      "halves": [
+       0.3588,
+       0.2359
+      ],
+      "n": 17,
+      "outcomes": 7,
+      "roi": 0.2721,
+      "t": 1.89,
+      "without_best": 0.2821
+     },
+     "honest_positive": true,
+     "note_touch": {
+      "n": 17,
+      "roi": 0.2721
+     },
+     "page": {
+      "n": 17,
+      "roi": 0.2722
+     }
+    },
+    "on": "2026-12-23",
+    "why": "The grader read only the live Sandbox ledger and missed bets already moved to the archive (45 days after they settle). Of the 24 bets added, 9 were missed that way and 15 are matches played since the earlier grading. Figures only: no change to the lane's status, stake or waiver."
+   },
+   "evidence": true,
    "exit": "hold",
    "honest": {
-    "confirmed": 10,
+    "confirmed": 32,
     "halves": [
-     0.3588,
-     0.2359
+     0.1826,
+     0.2042
     ],
-    "n": 17,
-    "outcomes": 7,
-    "roi": 0.2721,
-    "t": 1.89,
-    "without_best": 0.2821
+    "n": 41,
+    "outcomes": 15,
+    "roi": 0.1968,
+    "t": 2.34,
+    "without_best": 0.1871
    },
    "honest_positive": true,
    "label": "tracker rule",
    "note_touch": {
-    "n": 17,
-    "roi": 0.2721
+    "n": 41,
+    "roi": 0.1968
    },
    "page": {
-    "n": 17,
-    "roi": 0.2722
+    "n": 41,
+    "roi": 0.1969
    },
    "rules": "honest-v1",
    "waiver": null
