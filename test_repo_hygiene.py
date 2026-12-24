@@ -9,7 +9,7 @@ import subprocess
 import sys
 
 PATTERNS = {
-    "a server path": "/home/" + "bot\\b|/root/\\.ssh|/home/[a-z_]+/\\.ssh",
+    "a server path": "/home/" + "bo" + "t\\b|/root/\\.ssh|/home/[a-z_]+/\\.ssh",
     "ssh key material": "BEGIN (OPENSSH|RSA|EC|DSA) PRIVATE " + "KEY|ssh-(rsa|ed25519) AA" + "AA|authorized" + "_keys",
     "a server login": r"\b[a-z_]+@\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}",
 }
@@ -42,7 +42,7 @@ for f in files:
             found[(f, name)] = n
 
 print("the guard itself")
-check("catches a server path", bool(re.search(PATTERNS["a server path"], "ExecStart=/home/" + "bot/run.sh")), True)
+check("catches a server path", bool(re.search(PATTERNS["a server path"], "ExecStart=/home/" + "bo" + "t/run.sh")), True)
 check("catches a server login", bool(re.search(PATTERNS["a server login"], "deploy@10.1.2.3")), True)
 check("lets an ordinary path through", bool(re.search(PATTERNS["a server path"], "/usr/bin/python3")), False)
 
