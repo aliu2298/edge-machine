@@ -1,49 +1,11 @@
 {
- "board_built_at": "2026-12-24T00:31:22+00:00",
+ "board_built_at": "2026-12-24T01:01:36+00:00",
  "collector_error": null,
  "collector_healthy": true,
  "corners_selections": {},
  "first_publish_min": 45,
  "late_publication_skipped": 0,
- "leads": {
-  "2026-12-24|KXNBA4QTOTAL-26DEC23OKCNOP-49|4th quarter under 48.5 points \u00b7 Fade \u00b7 4Q over \u00b7 filtered \u00b7 Dec 21 rules": {
-   "away": null,
-   "bet": {
-    "kind": "nba_4q_under",
-    "n": 48.5
-   },
-   "date": "2026-12-24",
-   "edge_at_log": null,
-   "first_seen": "2026-12-24",
-   "headline": "4th quarter under 48.5 points",
-   "home": null,
-   "id": "2026-12-24|KXNBA4QTOTAL-26DEC23OKCNOP-49|4th quarter under 48.5 points \u00b7 Fade \u00b7 4Q over \u00b7 filtered \u00b7 Dec 21 rules",
-   "kickoff": "2026-12-24T01:00Z",
-   "lane": "production",
-   "last_seen": "2026-12-24",
-   "last_seen_at": "2026-12-24T00:31:22+00:00",
-   "league": "NBA",
-   "match": "OKC @ NO",
-   "pair": "qlines_fade_qlines_4Q_over|nba_4qu",
-   "price_at_log": 0.2,
-   "published_at": "2026-12-24T00:31:22+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 28,
-   "route": {
-    "claim": "4th quarter under 48.5 points",
-    "event": "401910182",
-    "market": "KXNBA4QTOTAL-26DEC23OKCNOP-49",
-    "outcome": "4th quarter over 48.5 points",
-    "outcome_side": "no",
-    "price_at_log": 0.2,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "qlines_fade_qlines_4Q_over:KXNBA4QTOTAL-26DEC23OKCNOP-49",
-   "source": "qlines_fade_qlines_4Q_over",
-   "sport": "nba_4qu",
-   "status": "pending"
-  }
- },
+ "leads": {},
  "pairs": {
   "qlines_fade_qlines_4Q_over|nba_4qu": {
    "by_hand": "2026-12-22",
@@ -52,9 +14,9 @@
    "ready_at": "2026-12-22T22:51:40+00:00",
    "route": "moved by hand on 2026-12-22",
    "routing": {
-    "leads": 1,
+    "leads": 0,
     "problem": null,
-    "routed": 1,
+    "routed": 0,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -66,8 +28,8 @@
    "sandbox_roi_fee": null,
    "timing": {
     "late": [],
-    "timed": 1,
-    "under_target": 1
+    "timed": 0,
+    "under_target": 0
    }
   }
  },
@@ -75,5 +37,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-24T00:31:22+00:00"
+ "updated_at": "2026-12-24T01:01:36+00:00"
 }
