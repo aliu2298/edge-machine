@@ -174,7 +174,7 @@ def grader(key):
     src, _, scope = key.partition("|")
     if src.startswith("afq_") and scope:                  # the African qualifier legs: a subset of africa_goals' own picks (2026-11-16)
         import africa_goals_production as AFP
-        pick = (lambda s: AFP.dog_picks(s)) if src == "afq_dog_score" else (lambda s: AFP.btts_picks(s))
+        pick = {"afq_dog_score": AFP.dog_picks, "afq_u35_80": AFP.u35_picks}.get(src, AFP.btts_picks)   # 2026-12-23: u35 was graded on the BTTS picks until now
         return (lambda tp: G.hold_lane(G.pick_bets([dict(p, logged=p.get("entry_at") or p["logged"]) for p in pick(G.load("africa_goals_ledger"))]), tp)), "hold"
     if src.startswith(("sr_", "st_")) and scope:
         ledger = "soccer_rules_ledger" if src.startswith("sr_") else "soccer_team_rules_ledger"
