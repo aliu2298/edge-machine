@@ -2,8 +2,8 @@
  "coverage": {
   "boxing": {
    "kalshi_venue": 0,
-   "polymarket_us": 5,
-   "polymarket_us_listed": 5,
+   "polymarket_us": 4,
+   "polymarket_us_listed": 4,
    "polymarket_us_priced": 3
   },
   "commodities": {
@@ -14,7 +14,7 @@
    "kalshi_venue": 95
   },
   "commodities_fav": {
-   "kalshi_venue": 100
+   "kalshi_venue": 0
   },
   "cricket": {
    "kalshi_venue": 8,
@@ -23,17 +23,17 @@
    "polymarket_us_priced": 2
   },
   "crypto": {
-   "kalshi_venue": 87
+   "kalshi_venue": 100
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 227,
+    "offered": 100,
     "picked": 0
    },
-   "kalshi_venue": 227
+   "kalshi_venue": 100
   },
   "economics": {
-   "kalshi_venue": 31
+   "kalshi_venue": 36
   },
   "finance": {
    "kalshi_venue": 0
@@ -51,7 +51,7 @@
    "polymarket_us_priced": 15
   },
   "nhl_pl": {
-   "kalshi_venue": 11
+   "kalshi_venue": 12
   },
   "nhl_rest": {
    "kalshi_venue": 19
@@ -204,10 +204,10 @@
   },
   "soccer_team1": {
    "goals_market": {
-    "offered": 12,
-    "picked": 12
+    "offered": 14,
+    "picked": 14
    },
-   "kalshi_venue": 12
+   "kalshi_venue": 14
   },
   "soccer_team1_cup": {
    "goals_market": {
@@ -229,10 +229,10 @@
   },
   "soccer_team2": {
    "goals_market": {
-    "offered": 12,
-    "picked": 12
+    "offered": 14,
+    "picked": 14
    },
-   "kalshi_venue": 12
+   "kalshi_venue": 14
   },
   "soccer_team2_cup": {
    "goals_market": {
@@ -295,7 +295,7 @@
    "kalshi_venue": 0,
    "polymarket_us": 40,
    "polymarket_us_listed": 58,
-   "polymarket_us_priced": 18
+   "polymarket_us_priced": 16
   },
   "tennis_combo": {
    "combo": 0,
@@ -310,43 +310,43 @@
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-24T20:01:50+00:00",
-   "commodities": "2026-12-24T20:01:50+00:00",
+   "boxing": "2026-12-24T20:09:22+00:00",
+   "commodities": "2026-12-24T20:09:22+00:00",
    "commodities_fav": "2026-12-24T20:01:50+00:00",
-   "cricket": "2026-12-24T20:01:50+00:00",
-   "crypto": "2026-12-24T20:01:50+00:00",
-   "crypto_fav": "2026-12-24T20:01:50+00:00",
-   "economics": "2026-12-24T20:01:50+00:00",
+   "cricket": "2026-12-24T20:09:22+00:00",
+   "crypto": "2026-12-24T20:09:22+00:00",
+   "crypto_fav": "2026-12-24T20:09:22+00:00",
+   "economics": "2026-12-24T20:09:22+00:00",
    "finance": "2026-12-24T15:59:27+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-24T20:01:50+00:00",
-   "nhl_pl": "2026-12-24T20:01:50+00:00",
-   "nhl_rest": "2026-12-24T20:01:50+00:00",
-   "soccer": "2026-12-24T20:01:50+00:00",
-   "soccer_btts": "2026-12-24T20:01:50+00:00",
+   "nfl": "2026-12-24T20:09:22+00:00",
+   "nhl_pl": "2026-12-24T20:09:22+00:00",
+   "nhl_rest": "2026-12-24T20:09:22+00:00",
+   "soccer": "2026-12-24T20:09:22+00:00",
+   "soccer_btts": "2026-12-24T20:09:22+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-24T20:01:50+00:00",
-   "soccer_ftts": "2026-12-24T20:01:50+00:00",
-   "soccer_o15": "2026-12-24T20:01:50+00:00",
+   "soccer_corners": "2026-12-24T20:09:22+00:00",
+   "soccer_ftts": "2026-12-24T20:09:22+00:00",
+   "soccer_o15": "2026-12-24T20:09:22+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-24T20:01:50+00:00",
+   "soccer_o25": "2026-12-24T20:09:22+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-24T20:01:50+00:00",
+   "soccer_p05": "2026-12-24T20:09:22+00:00",
    "soccer_p05_cup": "2026-12-20T19:54:04+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2026-12-24T20:01:50+00:00",
+   "soccer_team1": "2026-12-24T20:09:22+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-24T20:01:50+00:00",
+   "soccer_team2": "2026-12-24T20:09:22+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-24T20:01:50+00:00",
+   "soccer_u35": "2026-12-24T20:09:22+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-24T20:01:50+00:00",
+   "tennis": "2026-12-24T20:09:22+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1436,7 +1436,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-24T20:01:50+00:00",
+   "at": "2026-12-24T20:09:22+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1457,7 +1457,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5641,
+  "runs": 5642,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1469,7 +1469,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-24T20:01:52+00:00"
+  "updated": "2026-12-24T20:09:25+00:00"
  },
  "quotes": [
   {
@@ -362395,8 +362395,8 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-24T19:44:04+00:00",
-   "close_price": 0.93,
+   "close_at": "2026-12-24T19:59:09+00:00",
+   "close_price": 0.94,
    "date": "2026-12-24",
    "edge": null,
    "id": "crypto_fav_band_below:KXBTCD-26DEC2417-T48999.99",
@@ -362565,8 +362565,8 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-24T19:44:04+00:00",
-   "close_price": 0.76,
+   "close_at": "2026-12-24T19:59:09+00:00",
+   "close_price": 0.88,
    "date": "2026-12-24",
    "edge": null,
    "id": "crypto_fav_band_below:KXHYPED-26DEC2417-T68.9999",
@@ -362997,6 +362997,105 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://kalshi.com/markets/kxaaagascdnh",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-25",
+   "edge": 0.0,
+   "id": "cmd_market:KXAAAGASCDMO-26DEC25-LD",
+   "label": "Will gas prices show a large decrease?",
+   "liquidity": null,
+   "logged": "2026-12-24T20:09:22+00:00",
+   "market_id": "KXAAAGASCDMO-26DEC25-LD",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.11,
+   "price_b": 0.99,
+   "price_draw": null,
+   "prob_a": 0.11,
+   "result": null,
+   "settled": null,
+   "side_a": "Large decrease",
+   "side_b": "No",
+   "source": "cmd_market",
+   "sport": "commodities",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2026-12-25T15:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxaaagascdmo",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-25",
+   "edge": 0.0,
+   "id": "cmd_market:KXAAAGASCDKS-26DEC25-SD",
+   "label": "Will gas prices show a small decrease?",
+   "liquidity": null,
+   "logged": "2026-12-24T20:09:22+00:00",
+   "market_id": "KXAAAGASCDKS-26DEC25-SD",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.65,
+   "price_b": 0.45,
+   "price_draw": null,
+   "prob_a": 0.65,
+   "result": null,
+   "settled": null,
+   "side_a": "Small decrease",
+   "side_b": "No",
+   "source": "cmd_market",
+   "sport": "commodities",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2026-12-25T15:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxaaagascdks",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-25",
+   "edge": 0.0,
+   "id": "cmd_market:KXAAAGASCDAK-26DEC25-SI",
+   "label": "Will gas prices show a small increase?",
+   "liquidity": null,
+   "logged": "2026-12-24T20:09:22+00:00",
+   "market_id": "KXAAAGASCDAK-26DEC25-SI",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.25,
+   "price_b": 0.82,
+   "price_draw": null,
+   "prob_a": 0.25,
+   "result": null,
+   "settled": null,
+   "side_a": "Small increase",
+   "side_b": "No",
+   "source": "cmd_market",
+   "sport": "commodities",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2026-12-25T15:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxaaagascdak",
    "venue": "kalshi_binary",
    "venue_start": null
   }
