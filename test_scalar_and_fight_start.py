@@ -42,5 +42,9 @@ for leg in e["legs"]:
 M.grade(e)
 check("the entry settles with the official value as its held payout", (e["status"], e["payout"]), ("settled", 0.15))
 
+print("the page label on an unfilled leg")
+for px, want in ((0.15, "held, partial payout 15¢"), (0.09, "held, partial payout 9¢"), (0, "held, settled 0"), (1, "held, settled 1")):
+    check(f"a payout of {px} reads {want!r}", M._settled_words(px), want)
+
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)
