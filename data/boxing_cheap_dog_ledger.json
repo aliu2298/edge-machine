@@ -4663,15 +4663,17 @@
    ],
    "logged": "2026-12-24T14:01:14.084955+00:00",
    "minutes_to_start": 59.0,
-   "payout": null,
+   "payout": 1.0,
    "pnl": 0.0838,
    "price": 0.06,
    "roi": 1.311,
    "roi_2x": 0.8476,
+   "roi_held": 14.6377,
+   "settled": "2026-12-24T18:01:02.372489+00:00",
    "side": "yes",
    "spread": 0.01,
    "spread_cost": null,
-   "status": "filled",
+   "status": "settled",
    "traded_to_entry": 0.0,
    "word": "Jhan Carlos Ubarnes"
   }
@@ -4952,9 +4954,9 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-24T17:01:03.957699+00:00",
+ "last_success": "2026-12-24T18:01:02.372489+00:00",
  "observations": {
-  "at": "2026-12-24T17:01:03.957699+00:00",
+  "at": "2026-12-24T18:01:02.372489+00:00",
   "entered": 0,
   "events": 1,
   "filled": 0,
