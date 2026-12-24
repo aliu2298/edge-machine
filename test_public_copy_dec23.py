@@ -24,8 +24,13 @@ check("a named sport is unchanged", shell_build._sport_label("soccer_btts"), "So
 check("an unknown key with an underscore is title-cased; a plain unknown name stays as it is", (shell_build._sport_label("some_new_key"), shell_build._sport_label("curling"), shell_build._sport_label("NBA")), ("Some New Key", "curling", "NBA"))
 
 print("what counts as in Production")
-note = production.COUNT_NOTE
+production.LAST_LANES.clear()
+note = production.count_note()
 check("it no longer names the lanes that left Production", [w for w in ("dips", "AAA gas", "S&P 500 opening sweep") if w in note], [])
+production.LAST_LANES.update({"a|b": dict(group="NBA"), "c|d": dict(group="Soccer"), "e|f": dict(group="NBA")})
+check("with lanes listed the note names exactly their groups, once each", production.count_note().endswith("In Production now: NBA, Soccer."), True)
+check("and never the retired margin lanes", "margin" in production.count_note(), False)
+production.LAST_LANES.clear()
 check("and still says running v waiting", ("Running means" in note, "waiting means" in note), (True, True))
 
 print("no dollar stake on the Daily Markets page")
@@ -43,6 +48,9 @@ print("the Archives sweep keeps the Leaderboard")
 src = open("sandbox_build.py").read()
 check("the sweep's keep set names leaderboard.html", 'keep = {"index.html", "leaderboard.html"}' in src, True)
 
+import owner_scrub
+check("'$1 flat' on a page reads 'flat stake'", owner_scrub.scrub("logged it, $1 flat. The top 10"), "logged it, flat stake. The top 10")
+check("'flat $100 stake' too", owner_scrub.scrub("A flat $100 stake on"), "A flat stake on")
 print()
 if FAILS:
     print(f"{len(FAILS)} FAILED")

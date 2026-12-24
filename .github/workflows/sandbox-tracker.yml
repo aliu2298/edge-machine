@@ -172,6 +172,10 @@ jobs:
 
       - name: Build the tracker page
         id: build
+        env:
+          # The home page reads the last workflow runs from the Actions API. Unauthenticated, the runner's shared address was refused and every
+          # build said "not read" (2026-12-23); the workflow's own token (actions: read, below) is sent to api.github.com only.
+          GH_TOKEN: ${{ github.token }}
         run: |
           set +e
           python3 sandbox_build.py

@@ -61,7 +61,7 @@ MARKET_PATH = os.path.join(ROOT, "data", "market_ledger.json")
 CLOSES_DIR = T.CLOSES_DIR
 REPO = "aliu2298/edge-machine"
 RUNS_URL = f"https://api.github.com/repos/{REPO}/actions/runs?per_page=40&status=completed"
-RUNS_TIMEOUT = 8
+RUNS_TIMEOUT = 15
 
 AREAS = (
     ("soccer", "Soccer", "./soccer.html"),
@@ -212,20 +212,37 @@ def closes_updated(directory=None):
     return out
 
 
-def fetch_runs(opener=None, timeout=RUNS_TIMEOUT):
+LAST_RUNS_ERROR = None          # why the last fetch_runs returned None, for the build log
+
+
+def fetch_runs(opener=None, timeout=RUNS_TIMEOUT, tries=3, pause=None):
     """The last completed workflow runs on main, newest first, or None when unreadable.
 
-    Public repository, public endpoint, no token. Each entry: name, conclusion, url,
-    at. A failure to read is None, which the model reports as "not read", never as
-    a passing or failing run.
+    Public repository and endpoint. 2026-12-23: the call is made WITH the workflow's own token when one is in the environment (GH_TOKEN or
+    GITHUB_TOKEN, sent only to api.github.com): unauthenticated calls share the runner's address limit and came back refused, so every build
+    read nothing. It also tries `tries` times with a short pause. Each entry: name, conclusion, url, at. A failure to read is None, which the
+    model reports as "job results unknown", never as a passing or failing run; the reason is kept in LAST_RUNS_ERROR and printed by the build.
     """
+    global LAST_RUNS_ERROR
+    import time
     opener = opener or urllib.request.urlopen
-    req = urllib.request.Request(RUNS_URL, headers={"Accept": "application/vnd.github+json",
-                                                    "User-Agent": "edge-machine-control-center"})
-    try:
-        with opener(req, timeout=timeout) as resp:
-            blob = json.loads(resp.read().decode("utf-8"))
-    except Exception:
+    pause = (lambda n: time.sleep(2 * n)) if pause is None else pause
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": "edge-machine-control-center"}
+    token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    if token and RUNS_URL.startswith("https://api.github.com/"):
+        headers["Authorization"] = f"Bearer {token}"
+    blob = None
+    for attempt in range(1, tries + 1):
+        try:
+            with opener(urllib.request.Request(RUNS_URL, headers=headers), timeout=timeout) as resp:
+                blob = json.loads(resp.read().decode("utf-8"))
+            LAST_RUNS_ERROR = None
+            break
+        except Exception as exc:                                   # noqa: BLE001
+            LAST_RUNS_ERROR = f"{type(exc).__name__}: {str(exc)[:120]}"
+            if attempt < tries:
+                pause(attempt)
+    if blob is None:
         return None
     runs = []
     for run in (blob or {}).get("workflow_runs") or []:
@@ -852,7 +869,7 @@ def _count_note():
     """One closed fold under the tiles: what counts as in Production (pairs v own-feed lanes)."""
     import production
     return (f'<details class="fold cc-count-note"><summary class="sm">What counts as in Production</summary>'
-            f'<p class="sm mut">{esc(production.COUNT_NOTE)}</p></details>')
+            f'<p class="sm mut">{esc(production.count_note())}</p></details>')
 
 
 def _tile_agrees(n, count=None):
@@ -973,7 +990,10 @@ read floor of {SP.EVIDENCE_FLOOR}. The verdict reads <i>Too early</i> under {SP.
 {SP.EVIDENCE_FLOOR}, then <i>Working</i>, <i>No edge</i> or <i>Proven</i>.</p>"""
 
 
-def _attention_html(items):
+def _attention_html(items, runs_read=True):
+    if not items and not runs_read:     # 2026-12-23: no all-clear while the job results are unread: a failed run could be hiding
+        return ('<div class="note">Job results are unknown for this build: the workflow runs could not be read, so a failed run would not show here. '
+                'Nothing else needs attention.</div>')
     if not items:
         return '<div class="note">Nothing needs attention. Every open bet is inside its start, every feed read, every Production pair is logging.</div>'
     rows = []
@@ -1043,7 +1063,7 @@ def page(now, d=None, st=None, blob=None, nba=None, market=None, closes=None, ru
 
 <section id="attention" aria-labelledby="attention-title">
 <div class="pane-head"><h2 id="attention-title">Needs attention</h2> <span class="mut sm">· {tiles['attention']}</span></div>
-{_attention_html(m['attention'])}
+{_attention_html(m['attention'], m['runs_read'])}
 {runs_note}
 </section>
 

@@ -2772,7 +2772,7 @@ def _count_note():
     """What counts as in Production, one closed fold under the tiles (the same words as Home)."""
     import production
     return (f'<details class="fold"><summary class="sm">What counts as in Production</summary>'
-            f'<p class="sm mut">{esc(production.COUNT_NOTE)}</p></details>')
+            f'<p class="sm mut">{esc(production.count_note(PROD_LANES))}</p></details>')
 
 
 # Set by main() around the Sandbox render only (it builds Production first); a Sandbox built any other way shows its own count.
@@ -2869,6 +2869,8 @@ def main():
     prod_html, index_html = production_and_index(
         now, T.load(), T.load_stages(), production.load_feed(),
         extra=control_center.inputs(runs=os.environ.get("EDGE_SKIP_RUNS") != "1"))
+    if os.environ.get("EDGE_SKIP_RUNS") != "1" and control_center.LAST_RUNS_ERROR:
+        print(f"::warning::workflow runs not read for the home page ({control_center.LAST_RUNS_ERROR})")
     PROD_COUNT.update(production.LAST_COUNT)          # the Sandbox tile shows the Production page's own count, for this render only
     PROD_LANES.update(production.LAST_LANES)          # and its index reads the Production lanes' live records
     try:
