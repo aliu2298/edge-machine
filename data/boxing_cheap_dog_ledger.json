@@ -4460,23 +4460,30 @@
    "legs": [
     {
      "multiple": 2.0,
+     "settled_px": 0.0,
      "share": 0.5,
      "target": 0.16
     },
     {
      "multiple": 3.0,
+     "settled_px": 0.0,
      "share": 0.5,
      "target": 0.24
     }
    ],
    "logged": "2026-12-24T13:01:04.917698+00:00",
    "minutes_to_start": 59.0,
-   "payout": null,
+   "payout": 0.0,
+   "pnl": -0.0852,
    "price": 0.08,
+   "roi": -1.0,
+   "roi_2x": -1.0,
+   "roi_held": -1.0,
+   "settled": "2026-12-24T16:01:02.667207+00:00",
    "side": "yes",
    "spread": 0.01,
    "spread_cost": null,
-   "status": "open",
+   "status": "settled",
    "traded_to_entry": 0.0,
    "word": "Noah Villaverde"
   },
@@ -4521,18 +4528,24 @@
     },
     {
      "multiple": 3.0,
+     "settled_px": 0.0,
      "share": 0.5,
      "target": 0.24
     }
    ],
    "logged": "2026-12-24T13:01:04.917698+00:00",
    "minutes_to_start": 59.0,
-   "payout": null,
+   "payout": 0.0,
+   "pnl": -0.0063,
    "price": 0.08,
+   "roi": -0.0743,
+   "roi_2x": 0.8514,
+   "roi_held": -1.0,
+   "settled": "2026-12-24T16:01:02.667207+00:00",
    "side": "yes",
    "spread": 0.01,
    "spread_cost": 0.0,
-   "status": "open",
+   "status": "settled",
    "traded_to_entry": 22.0,
    "word": "Helene Connart"
   },
@@ -4586,15 +4599,17 @@
    ],
    "logged": "2026-12-24T14:01:14.084955+00:00",
    "minutes_to_start": 59.0,
-   "payout": null,
+   "payout": 0.0,
    "pnl": 0.1405,
    "price": 0.1,
    "roi": 1.3214,
    "roi_2x": 0.8551,
+   "roi_held": -1.0,
+   "settled": "2026-12-24T16:01:02.667207+00:00",
    "side": "yes",
    "spread": 0.01,
    "spread_cost": null,
-   "status": "filled",
+   "status": "settled",
    "traded_to_entry": 0.0,
    "word": "Keshan Jacoby Koaly"
   },
@@ -4630,11 +4645,17 @@
    "last_trade_at": null,
    "legs": [
     {
+     "fill_px": 0.12,
+     "fill_volume": 39.23,
+     "filled_at": "2026-12-24T15:16:00+00:00",
      "multiple": 2.0,
      "share": 0.5,
      "target": 0.12
     },
     {
+     "fill_px": 0.18,
+     "fill_volume": 572.92,
+     "filled_at": "2026-12-24T15:17:00+00:00",
      "multiple": 3.0,
      "share": 0.5,
      "target": 0.18
@@ -4643,11 +4664,14 @@
    "logged": "2026-12-24T14:01:14.084955+00:00",
    "minutes_to_start": 59.0,
    "payout": null,
+   "pnl": 0.0838,
    "price": 0.06,
+   "roi": 1.311,
+   "roi_2x": 0.8476,
    "side": "yes",
    "spread": 0.01,
    "spread_cost": null,
-   "status": "open",
+   "status": "filled",
    "traded_to_entry": 0.0,
    "word": "Jhan Carlos Ubarnes"
   }
@@ -4928,16 +4952,16 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-24T15:01:03.615846+00:00",
+ "last_success": "2026-12-24T16:01:02.667207+00:00",
  "observations": {
-  "at": "2026-12-24T15:01:03.615846+00:00",
+  "at": "2026-12-24T16:01:02.667207+00:00",
   "entered": 0,
   "events": 5,
   "filled": 2,
   "no_start": 0,
-  "skipped": 0,
+  "skipped": 2,
   "unverified": 2,
-  "waiting": 11
+  "waiting": 9
  },
  "skips": {
   "KXBOXING-26DEC04ALIATKINS-ALI": {
@@ -6487,6 +6511,18 @@
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
    "start": "2026-12-24T13:10:00+00:00",
    "word": "Albina Moldazhanova"
+  },
+  "KXBOXING-26DEC24TIAFACSALAMI-SALAMI": {
+   "event": "KXBOXING-26DEC24TIAFACSALAMI",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-24T14:50:00+00:00",
+   "word": "Seun Salami"
+  },
+  "KXBOXING-26DEC24TIAFACSALAMI-TIAFAC": {
+   "event": "KXBOXING-26DEC24TIAFACSALAMI",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-24T14:50:00+00:00",
+   "word": "Nelvie Tiafack"
   },
   "KXBOXING-26NOV06AOKUSOKHAHRA-AOKUSO": {
    "event": "KXBOXING-26NOV06AOKUSOKHAHRA",
