@@ -3,7 +3,7 @@
 The rule is the Sandbox paper lane gas_week_cheap_no (mentions_split.GAS_WEEK), unchanged: on the weekly KXAAAGASW ladder ("US gas prices this
 week"), for each rung, the first minute quote inside 6h of the rung's open with a spread of 10c or less and a NO ask of 0.15-0.30 (the NO ask
 is 1 - the YES bid); buy the NO at that ask and HOLD it to settlement. The ask check (the print or the book confirms the quoted ask was real)
-must have verified the entry. About 3 entries a week, all on one weekly event. $1 a bet. The 2x/3x split stays a secondary shadow line on
+must have verified the entry. About 3 entries a week, all on one weekly event. A small trial stake. The 2x/3x split stays a secondary shadow line on
 the paper lane's own page; nothing here sells.
 
 What this file does: every run it reads the paper lane's ledger (read only), lists each NEW verified entry logged since PROMOTED, keeps its own

@@ -411,7 +411,7 @@ def _cheap_row(cfg, st, retired=False):
             f'<dt>Record</dt><dd>Sandbox, paper, hold to the end, judged by weeks · stage from {e(cfg["stage_from"])}, '
             f'entries kept · review at {cfg["review_weeks"]} settled weeks, decide at {cfg["decide_weeks"]}+</dd>')
         early = " is-early" if n < cfg["review_weeks"] else ""
-        # In Production since 2026-11-22 (gas_week_production): the same rule, $1 a bet, on a fresh live record that is read on the Production page.
+        # In Production since 2026-11-22 (gas_week_production): the same rule, a small trial stake, on a fresh live record that is read on the Production page.
         import gas_week_production as _GWP
         live = cfg.get("lane") == "gas_week_cheap_no" and not _GWP.ENDED_ON
         badges = '<span class="sp-badges"><span class="badge stage">Production</span></span>' if live else ""

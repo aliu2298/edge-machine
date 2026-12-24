@@ -1,6 +1,6 @@
 """Publish four soccer label/league rules as Production pairs, from their own ledgers (2026-10-21).
 
-Moved to Production by hand by Olu on 2026-10-21, on small samples, with live $1 bets:
+Moved to Production by hand by Olu on 2026-10-21, on small samples, with live trial bets:
   A7   Champions League, either team O+D-      over 3.5 YES <=55c    4/7,   +$0.74 per $1
   A6   Premier League, O-D- team v O+ opponent  under 2.5 NO <=55c    2/2,   +$0.95
   D3   O-D- v O+D-, 14 BTTS leagues             BTTS YES 40-70c       11/15, +$2.01
@@ -33,7 +33,7 @@ HEALTHY_HOURS = 3
 # rule key -> (Production source id, the soccer claim domain it publishes on, display name)
 PAIRS = {
     "A6": ("sr_a6", "soccer_o25", "EPL O−D− v an O+ opponent · under 2.5"),
-    # Moved by hand 2026-10-28 (Olu), on small samples, with live $1 bets: MLS over 3.5 YES <=50c (2/2),
+    # Moved by hand 2026-10-28 (Olu), on small samples, with live trial bets: MLS over 3.5 YES <=50c (2/2),
     # Serie A O+D− v O+D+ over 2.5 YES <=60c (2/2), Serie A O−D− v O+D− over 2.5 YES <=55c (3/4).
     "C3": ("sr_c3", "soccer_o25", "Serie A O+D− v O+D+ · over 2.5"),
     "C4": ("sr_c4", "soccer_o25", "Serie A O−D− v O+D− · over 2.5"),

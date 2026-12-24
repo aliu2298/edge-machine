@@ -1,4 +1,4 @@
-"""Club 82 · Team 2+ · v2 value · Nov 25 rules, as a Production feed (2026-12-03). Approved by the owner on a 10-settled floor: a small $1 trial.
+"""Club 82 · Team 2+ · v2 value · Nov 25 rules, as a Production feed (2026-12-03). Approved by the owner on a 10-settled floor: a small trial stake.
 
 The lane (docs/club_v2_2026-11-25.md, club82.py rule club82_v2_tt15_value): a team at 82%+ for "scored 2+" this season, the rung with the biggest hit
 rate minus cost (5 points or more), bought YES at the ask 30-60 minutes before kickoff, spread 5c or less, held to settlement. Only the 1.5 rung

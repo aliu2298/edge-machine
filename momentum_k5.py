@@ -4,7 +4,7 @@ beyond the read-only market-data key the Trading lane already uses on the VPS.
 
 PRE-REGISTERED 2026-11-30 (docs/prereg_momentum_kalshi_2026-11-30.md), before the first check. Frozen: a change is a new version
 with a fresh record. It is momentum_rot_30 (momrot-v1) with three changes: 5 holdings, a universe of the S&P 500 members that have
-an ACTIVE stock perp on Kalshi at the check, and $10 live slots. Everything else is momentum_rot's own code, called from here:
+an ACTIVE stock perp on Kalshi at the check, and small live slots. Everything else is momentum_rot's own code, called from here:
 eligibility, the 21-day exit, the 63-day ranking, the Friday check, next-open fills at 10 bp, the SPY book and the stats.
 
   Universe  data/sp500.json members whose Kalshi stock perp is listed active (GET /trade-api/v2/margin/markets, public; BRK-B is

@@ -1,6 +1,6 @@
 """Publish the two NBA team-total value lanes as Production pairs, from their own ledger (2026-10-24).
 
-Moved to Production by hand by Olu on 2026-10-24, with live $1 bets (Kalshi only):
+Moved to Production by hand by Olu on 2026-10-24, with live trial bets (Kalshi only):
 
   nba_tt_value_24h   the best-EV KXNBATEAMTOTAL rung per team, read 18-26 hours before tip
                      9/15 settled, average price 35c, +64% after fees (mostly NO, 8/11)

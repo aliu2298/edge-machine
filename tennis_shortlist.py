@@ -58,7 +58,7 @@ def read_book(payload, side, now):
     # price, enough for the full $100 PAPER stake, and live UTR books hold 4-17 there with the
     # size a few cents behind, so the rule logged nothing after Oct 14. No other sport's rule
     # gates on depth: the record is kept at the posted price, and execution checks the book it
-    # actually trades ($1 a bet) itself. A quoted ask with any size is enough.
+    # actually trades (a small trial stake) itself. A quoted ask with any size is enough.
     if not .70 <= price < .75 or size <= 0:
         return None
     return dict(price=round(price, 6), cost=round(cost, 6), ask_size=size,
