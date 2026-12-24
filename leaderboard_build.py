@@ -265,6 +265,7 @@ def superpack_section(state=None, persistence=None):
         'bet, every name, the main comparison, so Superpack counts only if the top-10 names beat the lanes\' own average; '
         '(b) the bottom 10, a mirror test.</p>'
         f'<p class="sm"><b>Weakness.</b> {esc(SPK.WEAKNESS)}</p>'
+        f'<p class="sm">{esc(SPK.DATA_NOTE)}</p>'
         '<div class="tbl"><table class="superpack-record"><tr><th>Row</th><th class="num">Entries</th><th class="num">Open</th>'
         '<th class="num">Settled</th><th class="num">Won</th><th class="num">Profit in bet units, after fees</th><th class="num">ROI</th>'
         f'<th>Status</th></tr>{rows}</table></div>{note}'

@@ -118,6 +118,9 @@ LEDGERS = (
 
 def load(name):
     try:
+        if name == "sandbox_ledger.json":                       # with the bets the tracker archives after 45 days
+            import sandbox_track as T
+            return T.load_with_archive(DATA)
         with open(os.path.join(DATA, name)) as f:
             return json.load(f)
     except (OSError, ValueError):

@@ -241,12 +241,12 @@ def hold_lane(bets, tape):
 
 
 def tracker_bets(source, scope):
-    """The Sandbox ledger's settled Kalshi bets of one rule and scope. A binary market's pick a is its YES and b its NO; a draw on a
+    """The settled Kalshi bets of one rule and scope, from the Sandbox ledger and its archive. A binary market's pick a is its YES and b its NO; a draw on a
     three-way match is the YES of its TIE market. Anything else (another venue, a team side of a three-way match) cannot be read
     against Kalshi prints and is left out."""
     import sandbox_track as T
     out = []
-    for q in load("sandbox_ledger")["quotes"]:
+    for q in T.load_with_archive()["quotes"]:
         if q.get("source") != source or q.get("sport") != scope or not q.get("bet") or q.get("status") not in ("won", "lost"):
             continue
         mid, venue, pick = str(q.get("market_id") or ""), q.get("venue"), q.get("pick")

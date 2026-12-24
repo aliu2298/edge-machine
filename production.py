@@ -1328,6 +1328,19 @@ def _pending_to_come(lead, now_str):
     return lead.get("kickoff") >= now_str
 
 
+def _rows_since(d, source, sport, since):
+    """One pair's rows with a kickoff at or after `since`: its bets from the ledger AND the archive (2026-12-23: the tracker
+    archives a bet after 45 days, and the note and the gap list must not lose it), then its price-only rows from the ledger."""
+    out = []
+    for q in T.bet_rows(d) + [q for q in d["quotes"] if not q.get("bet")]:
+        if q.get("source") != source or q.get("sport") != sport:
+            continue
+        ko = _kickoff(q)
+        if ko is not None and since is not None and ko.isoformat() >= since:
+            out.append(q)
+    return out
+
+
 def _without_weather(d):
     """Page copy. Stored quotes stay in the ledger file."""
     if not d:
@@ -1680,13 +1693,7 @@ def page(d, st, blob, style, now=None, daily=None, culture=None, soccer_rules=No
             # column has to tell them apart.
             # Same inclusive kickoff test as _assess_since_kickoff. Open and priced-out
             # rows never enter the settled record, and the note under it counts the contest.
-            mine_since = []
-            for q in (raw.get("quotes") or []):
-                if q.get("source") != source or q.get("sport") != sport:
-                    continue
-                ko = _kickoff(q)
-                if ko is not None and since is not None and ko.isoformat() >= since:
-                    mine_since.append(q)
+            mine_since = _rows_since(raw, source, sport, since)
             open_since = sum(1 for q in mine_since if q.get("bet") and q.get("status") == "open")
             # PICKED BUT NOT BACKED is its own state, and the first version of this cell missed
             # it. team1_form_l5 on the internationals read "nothing in 2d" while it had picked

@@ -271,8 +271,8 @@ def trade_rows(entries, early=False, field="bids"):
 def form_rule_events(path=SOURCE_LEDGER):
     """Events the over 1.5 form rule (o15_form_l10) fired on: read-only."""
     try:
-        with open(path) as f:
-            q = json.load(f).get("quotes") or []
+        import sandbox_track as T
+        q = T.load_with_archive(os.path.dirname(path)).get("quotes") or []
     except (OSError, ValueError):
         return set()
     return {x["market_id"].rsplit("-", 1)[0] for x in q if x.get("source") == "o15_form_l10" and x.get("market_id")}

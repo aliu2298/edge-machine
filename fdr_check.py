@@ -191,10 +191,10 @@ def iso_week(day):
 
 
 def sandbox_records():
-    """{(source, scope): [(return, day)]} for every settled bet in the Sandbox ledger, after the venue's taker fee."""
+    """{(source, scope): [(return, day)]} for every settled bet in the Sandbox ledger and its archive, after the venue's taker fee."""
     import sandbox_track as T
     out = {}
-    for q in load("sandbox_ledger")["quotes"]:
+    for q in T.load_with_archive()["quotes"]:
         if not q.get("bet") or q.get("status") not in ("won", "lost", "settled") or not isinstance(q.get("price"), (int, float)):
             continue
         day = str(q.get("start") or q.get("date") or q.get("logged"))[:10]
