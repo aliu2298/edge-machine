@@ -4831,6 +4831,7 @@
   "KXBOXING-26DEC24GRIFFIUBARNE": "2026-12-24T14:01:14.084955+00:00",
   "KXBOXING-26DEC24MEDEIRKOALY": "2026-12-24T14:01:14.084955+00:00",
   "KXBOXING-26DEC24MOLDAZCONNAR": "2026-12-24T13:01:04.917698+00:00",
+  "KXBOXING-26DEC24OVEREEZIMMER": "2026-12-24T18:58:46.988952+00:00",
   "KXBOXING-26DEC24TIAFACSALAMI": "2026-12-24T15:01:03.615846+00:00",
   "KXBOXING-26NOV06AOKUSOKHAHRA": "2026-11-06T08:00:17.982079+00:00",
   "KXBOXING-26NOV06FADELKUMAR": "2026-11-06T06:00:20.435378+00:00",
@@ -4954,16 +4955,16 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-24T18:01:02.372489+00:00",
+ "last_success": "2026-12-24T18:58:46.988952+00:00",
  "observations": {
-  "at": "2026-12-24T18:01:02.372489+00:00",
+  "at": "2026-12-24T18:58:46.988952+00:00",
   "entered": 0,
   "events": 1,
   "filled": 0,
   "no_start": 0,
-  "skipped": 0,
+  "skipped": 2,
   "unverified": 2,
-  "waiting": 9
+  "waiting": 8
  },
  "skips": {
   "KXBOXING-26DEC04ALIATKINS-ALI": {
@@ -6513,6 +6514,18 @@
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
    "start": "2026-12-24T13:10:00+00:00",
    "word": "Albina Moldazhanova"
+  },
+  "KXBOXING-26DEC24OVEREEZIMMER-OVEREE": {
+   "event": "KXBOXING-26DEC24OVEREEZIMMER",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-24T19:40:00+00:00",
+   "word": "Alistair Overeem"
+  },
+  "KXBOXING-26DEC24OVEREEZIMMER-ZIMMER": {
+   "event": "KXBOXING-26DEC24OVEREEZIMMER",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-24T19:40:00+00:00",
+   "word": "Errol Zimmerman"
   },
   "KXBOXING-26DEC24TIAFACSALAMI-SALAMI": {
    "event": "KXBOXING-26DEC24TIAFACSALAMI",
