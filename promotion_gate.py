@@ -20,7 +20,8 @@ adapters). A buy-and-hold lane: every bet at its logged ask and the exchange's r
 (fillsim.QUOTED); `confirmed` counts the bets whose ask the prints or a book read positively confirmed.
 
 THE RECORD (data/promotion_gate.json) holds, per lane: the honest figure (bets, outcomes, return, score, halves), the page figure,
-the "if touches fill" figure as a note (never the gate, never on a page), the checks, and any waiver. It is written by
+the "if touches fill" figure as a note (never the gate, never on a page), the checks, any waiver,
+and `corrected` (the earlier figures and the reason) where a record was corrected. It is written by
 `python3 promotion_gate.py check [lane ...]`, which reads Kalshi's public trade prints. Pages do not read this file.
 
   python3 promotion_gate.py check                     re-grade every Production lane and every lane already on record
@@ -272,7 +273,10 @@ def check(keys=(), tape=None, path=PATH, now=None, log=print):
         if rec is None:
             log(f"{key}: no grader")
             continue
-        rec["waiver"] = (blob["lanes"].get(key) or {}).get("waiver")
+        was = blob["lanes"].get(key) or {}
+        rec["waiver"] = was.get("waiver")
+        if was.get("corrected"):                                # the figures a correction replaced, and why, stay on record
+            rec["corrected"] = was["corrected"]
         blob["lanes"][key] = rec
         log(line(key, rec, key in live))
     blob.update(rules=F.VERSION, built=BUILT, updated=(now or dt.datetime.now(dt.timezone.utc)).isoformat(timespec="seconds"))
