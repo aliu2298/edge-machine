@@ -187,9 +187,12 @@ def _sport_label(sport):
         text = S.SPORTS.get(sport, sport or "Other")
         label = str(text).split(" · ")[0] or "Other"
     if sport and label == sport:                       # nothing names this key: never print it raw
-        if sport.startswith("nba"):
+        if sport.lower().startswith("nba_"):
             return "NBA"
-        return _UNNAMED_FAMILY.get(sport) or sport.replace("_", " ").title()
+        if sport in _UNNAMED_FAMILY:
+            return _UNNAMED_FAMILY[sport]
+        if "_" in sport:                               # a key with an underscore is never a name
+            return sport.replace("_", " ").title()
     return label
 
 

@@ -21,7 +21,7 @@ print("the home page names its sport groups like every other page")
 check("an NBA own-ledger key is NBA, never raw", [shell_build._sport_label(k) for k in ("nba_2h", "nba_2hu", "nba_1h", "nba_4qu", "nba_1qu", "nba_reb")], ["NBA"] * 6)
 check("finance_daily is Markets", shell_build._sport_label("finance_daily"), "Markets")
 check("a named sport is unchanged", shell_build._sport_label("soccer_btts"), "Soccer")
-check("an unknown key is title-cased, never printed with its underscore", shell_build._sport_label("some_new_key"), "Some New Key")
+check("an unknown key with an underscore is title-cased; a plain unknown name stays as it is", (shell_build._sport_label("some_new_key"), shell_build._sport_label("curling"), shell_build._sport_label("NBA")), ("Some New Key", "curling", "NBA"))
 
 print("what counts as in Production")
 note = production.COUNT_NOTE
