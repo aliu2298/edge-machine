@@ -42,9 +42,10 @@ def pairs(now=None):
 
 
 def _feed_pairs():
-    """The pair as the FEED names it: always, so the follower's engine side reads a real file before the switch."""
+    """The pair as the FEED names it, once the promotion gate has cleared it (2026-12-23): no passing gate record, no pair, so no lead."""
+    import promotion_gate as PG
     at = GO_LIVE or FEED_FROM
-    return {PAIR: dict(stage="production", ready_at=at, promoted_at=at, by_hand=str(at)[:10])}
+    return PG.only_cleared({PAIR: dict(stage="production", ready_at=at, promoted_at=at, by_hand=str(at)[:10])})
 
 
 def _quote(r):

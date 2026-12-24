@@ -316,6 +316,23 @@ def verify(blob=None, lanes=None, feeds=None):
     return out
 
 
+def cleared(key, blob=None):
+    """True when a feed may name this pair as Production: grandfathered, or a passing record (evidence test or a written waiver).
+
+    The feeds call this before they publish a pair (2026-12-23), so a feed cannot put a lane in front of the follower on the strength of its
+    own switch alone: no record, no pair, and a feed with no pair publishes no lead."""
+    if key in GRANDFATHERED:
+        return True
+    blob = load() if blob is None else blob
+    return verdict((blob.get("lanes") or {}).get(key))[0]
+
+
+def only_cleared(pairs, blob=None):
+    """The pairs a feed may publish: `pairs` ({lane key: spec}) minus every pair the gate has not cleared."""
+    blob = load() if blob is None else blob
+    return {k: v for k, v in pairs.items() if cleared(k, blob)}
+
+
 def _pc(x):
     return "-" if x is None else f"{x * 100:+.1f}%"
 
