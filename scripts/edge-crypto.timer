@@ -1,6 +1,6 @@
 # NOT WHAT IS LIVE. edge-vps runs this schedule as a USER CRONTAB instead:
 #
-#   */15 17-20 * * * /home/bot/edge-machine-closes/scripts/vps_crypto_window.sh >> ~/edge-crypto.log 2>&1
+#   */15 17-20 * * * __EDGE_HOME__/edge-machine-closes/scripts/vps_crypto_window.sh >> ~/edge-crypto.log 2>&1
 #
 # because installing a systemd unit needs root and `bot`'s sudoers is scoped to a handful
 # of named polymarket-bot commands. A user crontab needs no root, cron is active there, and
