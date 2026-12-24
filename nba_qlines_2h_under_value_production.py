@@ -31,7 +31,7 @@ HEALTHY_HOURS = 3
 PAIRS = {LANE: NAME}
 NOTE = "The 2H under · filtered gate, at the rung with the biggest hit rate minus cost; spread of 5c or less"
 # Plain disclosure, on the NBA page and the Production page (percentages only). Pre-registered in docs/prereg_nba_2h_lanes_production_2026-12-21.md.
-DISCLOSURE = ("Very thin evidence: 7 paper bets, all in Charlotte games, all won, +21% after fees. 5 of the 7 were the same contract as 2H under · filtered took, so this lane mostly adds stake to that bet. Books are thin, so the price read can be better than what fills, and the stake stays small. Review at 10 settled live bets; decision at 30.")
+DISCLOSURE = ("Very thin evidence: 7 paper bets, all in Charlotte games, all won, +21% after fees. 5 of the 7 were the same contract as 2H under · filtered took, and one contract is only ever bought once: when another lane already holds it, this lane skips it, so it adds a bet only on nights it picks a different contract. Books are thin, so the price read can be better than what fills, and the stake stays small. Review at 10 settled live bets; decision at 30.")
 
 
 def live(now=None):

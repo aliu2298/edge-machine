@@ -15,7 +15,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15          # the longest wait on a rate limit is about 6 minutes a read (nba_potm.patient)
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         # 2026-12-23: the latest main, not the commit that queued this run. A run that waited in the concurrency group checked out its
@@ -30,6 +30,7 @@ jobs:
       - name: Snapshot
         run: python3 nba_potm.py
       - name: Save records
+        if: ${{ !cancelled() }}          # a snapshot taken before a failed settled read is still saved; the run stays red
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
