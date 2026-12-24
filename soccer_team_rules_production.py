@@ -1,6 +1,6 @@
 """Publish soccer team-scoring rule T1 as a Production pair, from its own ledger (2026-10-24).
 
-Moved to Production by hand by Olu on 2026-10-24, with live $1 bets on Kalshi:
+Moved to Production by hand by Olu on 2026-10-24, with live trial bets on Kalshi:
   T1   O+D− v O+D−, team 2+ goals, YES      Serie A, UCL, EPL, Bundesliga, Ligue 1
        Sandbox 11/18 settled, +22.3% after fees · research 38/56, +36%, z 3.17
 The other seven team rules (T2-T8) stay Sandbox paper.
@@ -35,14 +35,14 @@ HEALTHY_HOURS = SRP.HEALTHY_HOURS
 # T1 (st_t1, O+D− v O+D− · team 2+ goals) was a pair from 2026-10-24 to 2026-10-28; it is back in the
 # Sandbox as paper on its whole record (Olu), still logged by soccer_team_rules.py.
 PULLED_ON = "2026-10-28"
-# Moved by hand 2026-10-28 (Olu), on small samples, with live $1 bets:
+# Moved by hand 2026-10-28 (Olu), on small samples, with live trial bets:
 #   T5  MLS, Serie A, Ligue 1, UEL · O+D− v O+D+ · team 2+ goals YES      8/11, +25.8%
 #   T7  MLS, La Liga, Bundesliga, EPL · O+D+ v O+D+ · team 3+ goals NO    4/4,  +35.7%
 # T5 (st_t5, O+D− v O+D+ · team 2+ goals) was a pair from 2026-10-28 to 2026-11-02; it is back in the Sandbox
 # as paper on its whole record (Olu: research it later), still logged by soccer_team_rules.py.
 T5_PULLED = ("2026-10-28", "2026-11-02")
 # T4 (O+D− v O−D+ · team 2+ goals YES · MLS, La Liga, EPL; Sandbox 8–3 on 11, +10.6%) moved by hand
-# 2026-11-04 (Olu), live $1 bets, only for fixtures after the promotion time.
+# 2026-11-04 (Olu), live trial bets, only for fixtures after the promotion time.
 # T4 went back to the Sandbox 2026-11-08 (Olu): paper 8-4, +1.4% on 12, the price the label rule is worth; still logged by soccer_team_rules.py.
 T4_PULLED = ("2026-11-04", "2026-11-08")
 # T1's two paper siblings moved to Production 2026-11-08 (Olu: "promote all four"), $1, on 1 settled bet each. They are read from the same ledger

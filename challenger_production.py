@@ -2,7 +2,7 @@
 
 The rule is the Sandbox paper lane challenger_won_here_hold (challenger_form.py), unchanged in its idea: back the Challenger player
 priced 15-30c (spread 5c or less) about an hour before the match who has ALREADY WON a match at this tournament (qualifying counts),
-against an opponent who has not played one there, held to settlement, $1 a bet. What changes is where the tournament comes from.
+against an opponent who has not played one there, held to settlement, a small trial stake. What changes is where the tournament comes from.
 Kalshi stopped naming it in product_metadata.competition on 2026-11-11, so challenger_tournament.py reads it from the market rules
 text, which still names it. The replay over the named era (events through 2026-11-10) matched the named field on every event and
 reproduced every paper pick (data in docs/prereg_challenger_won_here_live_2026-11-20.md). The paper lane keeps its own reading as

@@ -12,10 +12,24 @@ PATTERNS = {
     "a server path": "/home/" + "bo" + "t\\b|/root/\\.ssh|/home/[a-z_]+/\\.ssh",
     "ssh key material": "BEGIN (OPENSSH|RSA|EC|DSA) PRIVATE " + "KEY|ssh-(rsa|ed25519) AA" + "AA|authorized" + "_keys",
     "a server login": r"\b[a-z_]+@\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}",
+    # A live stake in dollars (2026-12-24): say "trial" or "raised" in a code file. Paper-method text ("per $1 staked", a modeled $100 entry,
+    # "+20.4% at $100 a bet") is the baseline below, and may only go down. Tests, docs, data and the archived weeks are not counted.
+    "a live stake in dollars": r"\$\d[\d,]*\s*(?:a bet|a pick|per bet|live\b|trial|slots?|stake)|(?:trial|live|slots?|stake)[^.\n<>]{0,20}\$\d",
 }
+STAKE_SCOPE = (".py", ".yml", ".service", ".sh", ".html")
 BASELINE = {
     ("test_bot_health.py", "a server path"): 1,
     ("test_bot_health.py", "ssh key material"): 1,
+    ("daily_track.py", "a live stake in dollars"): 1,
+    ("fillsim_regrade.py", "a live stake in dollars"): 1,
+    ("leaderboard.py", "a live stake in dollars"): 1,
+    ("live_record_publish.py", "a live stake in dollars"): 1,
+    ("production_live.py", "a live stake in dollars"): 1,
+    ("sandbox_sources.py", "a live stake in dollars"): 6,
+    ("soccer_lanes.py", "a live stake in dollars"): 1,
+    ("soccer_p4_lanes.py", "a live stake in dollars"): 2,
+    ("superpack.py", "a live stake in dollars"): 1,
+    ("t1m_sell15.py", "a live stake in dollars"): 1,
 }
 SELF = "test_repo_hygiene.py"
 FAILS = []
@@ -37,6 +51,8 @@ for f in files:
     except OSError:
         continue
     for name, pat in PATTERNS.items():
+        if name == "a live stake in dollars" and (not f.endswith(STAKE_SCOPE) or f.startswith(("test_", "public_site/archive/"))):
+            continue
         n = len(re.findall(pat, text))
         if n:
             found[(f, name)] = n

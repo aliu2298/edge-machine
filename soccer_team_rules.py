@@ -18,7 +18,7 @@ Unlike the match-total rules the pair is ORDERED: `own` is the team the contract
 
 Paper, at the Kalshi price with the 7% fee, settled on Kalshi's own result. Nothing here places
 an order. T1 alone moved to Production by hand on 2026-10-24 (soccer_team_rules_production
-publishes its entries from this ledger as live $1 leads); T2-T8 stay Sandbox paper. One frozen entry per rule, team and match, taken 90 to
+publishes its entries from this ledger as live trial leads); T2-T8 stay Sandbox paper. One frozen entry per rule, team and match, taken 90 to
 20 minutes before the ESPN kickoff, spread 5c or less, price 3-97c. YES pays the ask; NO pays
 1 - the YES bid.
 
