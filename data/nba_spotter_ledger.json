@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-23",
  "error": null,
- "last_run": "2026-12-24T01:45:43.127247+00:00",
+ "last_run": "2026-12-24T02:00:45.138776+00:00",
  "looks": {
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -30656,6 +30656,7 @@
     {
      "bid": 0.54,
      "entered": "2026-12-23T22:45:45.202834+00:00",
+     "fee_in": 0.0174,
      "game": "CHA @ ORL",
      "game_id": "401910173",
      "id": "spotter_hold_blind:KXNBAPTS-26DEC23CHAORL-ORLNVUCEVIC9-10",
@@ -30666,14 +30667,19 @@
       "Franz Wagner"
      ],
      "p": null,
+     "payout": 1.0,
      "pid": "6478",
      "player": "Nikola Vu\u010devi\u0107",
      "price": 0.55,
+     "profit": 0.4326,
+     "ret": 0.7624,
      "rule": "spotter_hold_blind",
      "rung": 10,
+     "settled": "2026-12-24T02:00:45.138776+00:00",
+     "sold": false,
      "start": "2026-12-24T00:00:00+00:00",
      "stat": "pts",
-     "status": "open",
+     "status": "won",
      "team": "ORL",
      "ticker": "KXNBAPTS-26DEC23CHAORL-ORLNVUCEVIC9-10",
      "unit": "points",
@@ -30705,6 +30711,7 @@
     {
      "bid": 0.54,
      "entered": "2026-12-23T22:45:45.202834+00:00",
+     "fee_in": 0.0174,
      "game": "CHA @ ORL",
      "game_id": "401910173",
      "id": "spotter_hold_blind:KXNBAPTS-26DEC23CHAORL-ORLNVUCEVIC9-10",
@@ -30715,14 +30722,19 @@
       "Franz Wagner"
      ],
      "p": null,
+     "payout": 1.0,
      "pid": "6478",
      "player": "Nikola Vu\u010devi\u0107",
      "price": 0.55,
+     "profit": 0.4326,
+     "ret": 0.7624,
      "rule": "spotter_hold_blind",
      "rung": 10,
+     "settled": "2026-12-24T02:00:45.138776+00:00",
+     "sold": false,
      "start": "2026-12-24T00:00:00+00:00",
      "stat": "pts",
-     "status": "open",
+     "status": "won",
      "team": "ORL",
      "ticker": "KXNBAPTS-26DEC23CHAORL-ORLNVUCEVIC9-10",
      "unit": "points",
@@ -42415,12 +42427,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-20T19:00:38.883542+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-20T19:15:38.857011+00:00",
    "box": 0,
    "due": 1,
@@ -42719,6 +42725,12 @@
    "box": 0,
    "due": 2,
    "new": 2
+  },
+  {
+   "at": "2026-12-24T02:00:45.138776+00:00",
+   "box": 0,
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
