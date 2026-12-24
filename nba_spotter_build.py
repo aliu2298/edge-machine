@@ -31,7 +31,7 @@ def _picks(state, lane):
 def records_html(state):
     rows = []
     for board in (b for b in S.BOARDS if S.running(b)):
-        a, b = S.stats(_picks(state, board)), S.stats(_picks(state, S.BLIND[board]))
+        a, b = S.stats(_picks(state, board)), S.stats(S.blind_picks(state, board))
         ex, tx, k = S.versus_blind(state, board)
         hit = "—" if not a["n"] else _pct(a["won"] / a["n"])
         sold = "" if board != "spotter_spike" or not a["n"] else f" · sold at 2x {a['sold']}/{a['n']}"
@@ -67,7 +67,7 @@ MARKET = {"spotter_hold": "Kalshi player props · YES where the model is 5+ poin
 def board_detail(state, board, now=None):
     """One board's details for its row: what it bets, its record against the blind control, its open and latest graded picks, the rules."""
     now = now or dt.datetime.now(dt.timezone.utc)
-    a, b = S.stats(_picks(state, board)), S.stats(_picks(state, S.BLIND[board]))
+    a, b = S.stats(_picks(state, board)), S.stats(S.blind_picks(state, board))
     ex, tx, k = S.versus_blind(state, board)
     hit = "—" if not a["n"] else _pct(a["won"] / a["n"])
     sold = f" · sold at 2x {a['sold']} of {a['n']}" if board == "spotter_spike" and a["n"] else ""
@@ -125,7 +125,7 @@ def rule_rows(state=None, now=None):
     state = state if state is not None else S.load()
     out = []
     for board in S.BOARDS:
-        a, b = S.stats(_picks(state, board)), S.stats(_picks(state, S.BLIND[board]))
+        a, b = S.stats(_picks(state, board)), S.stats(S.blind_picks(state, board))
         gone = None if S.running(board) else S.retired_line(state, board)
         out.append(dict(name=board, sport="nba_spotter", label=LABEL[board], meta=dict(label=LABEL[board], kind="Rule"),
                         a=dict(n=a["n"], won=a["won"], n_price=0, roi_fee=a["ret"], expected=None, unit="pick"), prod=False, open=a["open"],
@@ -173,7 +173,7 @@ def summary_line(state):
     """One line for the collapsed section: each board's return after fees against its blind control, and how far the 200-pick read is."""
     parts = []
     for board in (b for b in S.BOARDS if S.running(b)):
-        a, b = S.stats(_picks(state, board)), S.stats(_picks(state, S.BLIND[board]))
+        a, b = S.stats(_picks(state, board)), S.stats(S.blind_picks(state, board))
         name = S.NAMES[board].replace("NBA Spotter, ", "").split(" (")[0]
         parts.append(f"{name} {_pct(a['ret'], True, 1)} v blind {_pct(b['ret'], True, 1)} ({a['n']} graded)")
     gone = [S.NAMES[b].replace("NBA Spotter, ", "").split(" (")[0] for b in S.BOARDS if not S.running(b)]

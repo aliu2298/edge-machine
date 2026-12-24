@@ -666,6 +666,9 @@ def model(d, st, blob, now, nba=None, market=None, closes=None, runs=None, statu
     pair_rows = [r for r in B.pair_list(d, st) if not B.eliminated(r)]
     attention = _attention(d, st, pairs, now, closes, runs, status=status, status_note=status_note,
                            blob=blob)
+    if (qlines or {}).get("settle_errors"):          # 2026-12-23: a failed settlement read no longer stops the feeds, so it is raised here
+        import nba_qlines
+        attention.append(dict(kind="settle", area="nba", href="./nba.html", text="NBA quarter lines: " + nba_qlines.settle_status(qlines)[1]))
     flagged = {item["area"] for item in attention if item.get("area")}
     areas = []
     archived = site_chrome.archived_tabs()           # a tab with no active lane is archived (tab_activity); it leaves the areas too

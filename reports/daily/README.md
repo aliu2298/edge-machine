@@ -47,6 +47,13 @@ report as it is: `- green|red · Momentum Friday table · ...`.
 
 The line is status only: a date, never an amount or a name from the table.
 
+## NBA quarter lines settlement
+
+Every run of the health check runs `python3 nba_qlines.py --status` and copies its one printed line into the report as it is:
+`- green|amber · NBA quarter lines settlement · ...`. Amber means a pick's settlement could not be read on the last pass. That pick
+stays open and is retried on every pass; the other picks and the Production feeds carry on. It goes under "needs" only when the
+same failure is still there on the next report.
+
 ## Server watch
 
 `data/bot_health.json` carries a `security` block from a watch that runs on the server every 10 minutes. It compares the

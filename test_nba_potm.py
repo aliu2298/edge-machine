@@ -49,6 +49,38 @@ check("a fully settled window is recorded with its winner; one with an open mark
       (1, ["KXNBAPOTM-NOV26EAST"], "Alpha"))
 check("recorded once", P.settle(st, t, sget), 0)
 
+print("\na rate limit (2026-12-23)")
+import tempfile
+import urllib.error
+
+
+def refusing(times, code=429, only=""):
+    left = [times]
+
+    def g(path):
+        if only in path and left[0]:
+            left[0] -= 1
+            raise urllib.error.HTTPError(path, code, "x", None, None)
+        return get(path)
+    return g
+
+
+def raises(fn):
+    try:
+        fn()
+    except urllib.error.HTTPError as e:
+        return e.code
+    return None
+
+
+slept = []
+check("three 429s are waited out, 30, 60 then 120 seconds", (len(P.patient(refusing(3), slept.append)("a?status=open")["events"]), slept), (2, [30, 60, 120]))
+check("a fourth 429 is raised, and another error is raised at once", (raises(lambda: P.patient(refusing(4), lambda s: None)("x")), raises(lambda: P.patient(refusing(1, 404), lambda s: None)("x"))), (429, 404))
+with tempfile.TemporaryDirectory() as d:
+    p = d + "/potm.json"
+    code = raises(lambda: P.main(refusing(99, only="status=settled"), p))
+    check("a failed settled read still fails the run, with the day's snapshot already saved", (code, len(P.load(p)["snapshots"])), (429, 1))
+
 print("\nthe file and the copy")
 import tempfile, os
 with tempfile.TemporaryDirectory() as d:

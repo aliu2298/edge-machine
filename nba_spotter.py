@@ -90,7 +90,7 @@ def running(board):
 
 def retired_line(state, board):
     """The board's final record and reason, as one line for the Retired block."""
-    a, b = stats(state["rules"][board]["picks"]), stats(state["rules"][BLIND[board]]["picks"])
+    a, b = stats(state["rules"][board]["picks"]), stats(blind_picks(state, board))
     hit = f"{a['won'] / a['n'] * 100:.0f}% hit" if a["n"] else "no graded pick"
     sg = lambda v: v.replace("-", "\u2212")                                     # noqa: E731
     ret = "—" if a["ret"] is None else sg(f"{a['ret'] * 100:+.1f}%")
@@ -706,6 +706,15 @@ def settle(state, now, fetch=D.get):
 
 
 # ---------------------------------------------------------------- the record
+def blind_picks(state, board):
+    """The board's blind control, each contract counted once (2026-12-23). Two picks of one night can draw the same random rung; the ledger keeps
+    both rows, but it is one contract with one result. The first draw counts. The board's own picks never repeat and are read as they are."""
+    out = {}
+    for p in ((state.get("rules") or {}).get(BLIND[board]) or {}).get("picks") or []:
+        out.setdefault(p.get("id") or id(p), p)
+    return list(out.values())
+
+
 def stats(picks):
     """n, wins, hit rate, mean price, mean profit a contract (dollars), return on cost, t by night (mean of night means v their spread)."""
     done = [p for p in picks if p.get("profit") is not None]
@@ -732,7 +741,7 @@ def versus_blind(state, board):
     for p in state["rules"][board]["picks"]:
         if p.get("profit") is not None:
             a[p["night"]].append(p["profit"])
-    for p in state["rules"][BLIND[board]]["picks"]:
+    for p in blind_picks(state, board):
         if p.get("profit") is not None:
             b[p["night"]].append(p["profit"])
     nights = sorted(set(a) & set(b))

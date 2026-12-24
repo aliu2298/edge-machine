@@ -16,6 +16,8 @@ import datetime as dt
 import json
 import os
 import sys
+import time
+import urllib.error
 
 import daily_track as D
 
@@ -65,6 +67,24 @@ def rows(event):
              cents(m.get("last_price_dollars")), num(m.get("volume_fp")), num(m.get("open_interest_fp"))] for m in event.get("markets") or []]
 
 
+# 2026-12-23: daily_track.get already retries a 429 for about half a minute; that day Kalshi kept refusing for longer and the run failed.
+RATE_WAITS_S = (30, 60, 120)
+
+
+def patient(get=D.get, sleep=time.sleep):
+    """`get`, waiting 30, 60 then 120 seconds more while Kalshi answers 429. Any other error, or a fourth 429, is raised."""
+    def read(path):
+        for wait in RATE_WAITS_S:
+            try:
+                return get(path)
+            except urllib.error.HTTPError as e:
+                if e.code != 429:
+                    raise
+                sleep(wait)
+        return get(path)
+    return read
+
+
 def events_of(status, get=D.get):
     d = get(f"events?series_ticker={SERIES}&status={status}&with_nested_markets=true&limit=50") or {}
     return d.get("events") or []
@@ -100,13 +120,17 @@ def settle(state, now=None, get=D.get):
     return added
 
 
-def main():
-    state = load()
-    a = snapshot(state)
-    b = settle(state)
-    if a or b:
+def main(get=None, path=PATH):
+    get = get or patient()
+    state = load(path)
+    a = snapshot(state, get=get)
+    if a:                                       # saved before the settled read, so a failure there never loses the day's snapshot
         state["updated"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
-        save(state)
+        save(state, path)
+    b = settle(state, get=get)
+    if b:
+        state["updated"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+        save(state, path)
     print(VERSION, "snapshot", a, "settled added", b, "days", len(state["snapshots"]), "windows settled", len(state["settled"]))
     return 0
 

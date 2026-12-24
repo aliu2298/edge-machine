@@ -53,6 +53,9 @@ PROD_LIVE = QP.PAIR in (QP.pairs() or {})
 import nba_qlines_1h_production as Q1H
 PROD_1H = Q1H.PAIR in (Q1H.pairs() or {})         # 2026-12-12: the 1H under every game is the Production row; its paper twin stays a Sandbox row
 PROD_ANY = PROD_LIVE or PROD_1H
+import nba_page as _NP
+OWN_LISTED = sum(1 for _m in map(__import__, _NP.OWN_ROW_PRODUCTION) if _m.pairs())      # 2026-12-23: the lanes whose own row is the Production row
+N_PROD = OWN_LISTED + (1 if PROD_ANY else 0)
 check("three tiles: open bets, rules running, the live record (the 2H over line once it is listed, else the retired win margin history)",
       [re.sub(r"<[^>]+>", "", t) for t in re.findall(r'<div class="tile"><b[^>]*>.*?</b><span>(.*?)</span>', main)][:4],
       ["open bets", "rules running", "NBA 2H over · control · live" if PROD_LIVE else "win margin, retired · W–F–L"])
@@ -79,7 +82,7 @@ check("columns (2026-11-30, Olu: simple reads): rule, live W–L, live ROI, cont
       ["Rule", "W–L", "ROI", "Control W–L", "Control ROI", "Settled"])
 check("the Rules section is ONE open table, no fold: Club 90's 36 rules, the margin paper lanes, and the 2H over Production row on top once listed",
       ('data-list="rules"' in r_prod, r_prod[:r_prod.find('data-list="rules"')].count('<details'), len(re.findall(r'data-sport="nba_qlines"', r_prod)),
-       f"{1 if PROD_ANY else 0} in Production" in r_prod, len(re.findall(r'class="sp-rule nba-simple', r_prod)),
+       f"{N_PROD} in Production" in r_prod, len(re.findall(r'class="sp-rule nba-simple', r_prod)),
        re.search(r'class="sp-rule nba-simple[^"]*"(?: id="([^"]+)")?', r_prod).group(1) == ("qlines-2h-prod" if PROD_LIVE else "qlines-1h-prod"), 'class="badge stage">Live · Production' in r_prod),
       # 2026-12-03: 13 losing over rules and YES 6-10 retired, 18 fades added: 23 kept Club 90 rules + 18 fades = 41 nba_qlines rows; + the 85% NO lane
       # 2026-12-04: the three 4Q under filtered rules retired, one fade added: 20 kept + 19 fades = 39; the twelve every-game controls are rows
@@ -92,7 +95,7 @@ check("the Rules section is ONE open table, no fold: Club 90's 36 rules, the mar
       # 2026-12-12: 1Q under · every game · under 60c (13 settled, negative): 36 or 37, 41 in all
       # 2026-12-18: 1H under 60c, Fade · 1H over · filtered · cushion, 4Q over value and cushion, Spotter threes, the 85% NO lane: 32 or 33, 35 in all
       # 2026-12-22: Fade · 1Q over · filtered (10 settled, negative): 31 or 32, 34 in all
-      (True, 0, 31 if PROD_LIVE else 32, True, 34 + (1 if PROD_1H and not PROD_LIVE else 0), PROD_ANY, PROD_ANY))
+      (True, 0, 31 if PROD_LIVE else 32, True, 34 + (1 if PROD_1H and not PROD_LIVE else 0), PROD_ANY, N_PROD > 0))
 v3 = V3.load()
 _v4p = V4P.load()
 cur = _v4p if _v4p.get("since") else v3     # the record the page headlines: version 4 once it has a first night, else version 3
