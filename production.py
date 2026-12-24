@@ -1492,14 +1492,15 @@ COUNT_BASE = ("A Production lane is one rule placing live bets: a pair from the 
 COUNT_NOTE = COUNT_BASE
 
 
-def count_note():
+def count_note(lanes=None):
     """The note under the Production count, built from the Production lanes this build lists (LAST_LANES), so it never names a lane that left
     (2026-12-23: it named the margin lanes after they were retired). With no lanes listed it is the generic sentence."""
     groups = []
-    for lane in LAST_LANES.values():
+    for lane in (LAST_LANES if lanes is None else lanes).values():
         g = str(lane.get("group") or "").strip()
         if g and g not in groups:
             groups.append(g)
+    groups.sort()                       # the same words whatever order the build listed the lanes in
     return COUNT_BASE if not groups else f"{COUNT_BASE} In Production now: {', '.join(groups)}."
 
 

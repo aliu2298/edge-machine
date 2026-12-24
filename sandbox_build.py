@@ -2772,7 +2772,7 @@ def _count_note():
     """What counts as in Production, one closed fold under the tiles (the same words as Home)."""
     import production
     return (f'<details class="fold"><summary class="sm">What counts as in Production</summary>'
-            f'<p class="sm mut">{esc(production.count_note())}</p></details>')
+            f'<p class="sm mut">{esc(production.count_note(PROD_LANES))}</p></details>')
 
 
 # Set by main() around the Sandbox render only (it builds Production first); a Sandbox built any other way shows its own count.
