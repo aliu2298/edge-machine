@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-24T03:15:41.391084+00:00",
+ "last_run": "2026-12-24T04:00:49.500743+00:00",
  "rules": {
   "R1": {
    "picks": [
@@ -3252,11 +3252,14 @@
      },
      "logged": "2026-12-23T23:30:47.580775+00:00",
      "match": "TOR @ MEM",
+     "payout": 0.0,
      "price": 0.28,
+     "profit": -100.0,
      "rule": "R4",
+     "settled": "2026-12-24T04:00:49.500743+00:00",
      "side": "no",
      "start": "2026-12-24T01:00Z",
-     "status": "open",
+     "status": "lost",
      "strike": 105.5,
      "team": "MEM",
      "ticker": "KXNBATEAMTOTAL-26DEC23TORMEM-MEM106",
@@ -3274,11 +3277,14 @@
      },
      "logged": "2026-12-23T23:30:47.580775+00:00",
      "match": "TOR @ MEM",
+     "payout": 0.0,
      "price": 0.26,
+     "profit": -100.0,
      "rule": "R4",
+     "settled": "2026-12-24T04:00:49.500743+00:00",
      "side": "no",
      "start": "2026-12-24T01:00Z",
-     "status": "open",
+     "status": "lost",
      "strike": 98.5,
      "team": "TOR",
      "ticker": "KXNBATEAMTOTAL-26DEC23TORMEM-TOR99",
@@ -8208,11 +8214,14 @@
      },
      "logged": "2026-12-23T23:30:47.580775+00:00",
      "match": "TOR @ MEM",
+     "payout": 0.0,
      "price": 0.54,
+     "profit": -100.0,
      "rule": "R7",
+     "settled": "2026-12-24T04:00:49.500743+00:00",
      "side": "no",
      "start": "2026-12-24T01:00Z",
-     "status": "open",
+     "status": "lost",
      "strike": 113.5,
      "team": "MEM",
      "ticker": "KXNBATEAMTOTAL-26DEC23TORMEM-MEM114",
@@ -8289,11 +8298,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-21T00:45:35.513574+00:00",
-   "due": 0,
-   "new": 0
-  },
   {
    "at": "2026-12-21T01:00:38.492828+00:00",
    "due": 0,
@@ -8541,6 +8545,11 @@
   },
   {
    "at": "2026-12-24T03:15:41.391084+00:00",
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-24T04:00:49.500743+00:00",
    "due": 0,
    "new": 0
   }
