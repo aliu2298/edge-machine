@@ -37,9 +37,10 @@ PATH = os.path.join(ROOT, "data", "nba_spotter_ledger.json")
 VERSION = "nba-spotter-v1"
 REGISTERED = "2026-11-18"
 ET = ZoneInfo("America/New_York")
-BOARDS = ("spotter_hold", "spotter_spike", "spotter_fade", "spotter_hold_threes", "spotter_fade_reb")
+BOARDS = ("spotter_hold", "spotter_spike", "spotter_fade", "spotter_hold_threes", "spotter_fade_reb", "spotter_fade_minup")
 BLIND = {"spotter_hold": "spotter_hold_blind", "spotter_spike": "spotter_spike_blind", "spotter_fade": "spotter_fade_blind",
-         "spotter_hold_threes": "spotter_hold_threes_blind", "spotter_fade_reb": "spotter_fade_reb_blind"}
+         "spotter_hold_threes": "spotter_hold_threes_blind", "spotter_fade_reb": "spotter_fade_reb_blind",
+         "spotter_fade_minup": "spotter_fade_minup_control"}      # not a random rung: the same fade where the minutes are not up
 # 2026-12-04 (Olu via the coordinator: "Create a better version ... give it a unique name, and add it to the list"). A NEW paper lane; the parent
 # spotter_hold is unchanged. Pre-registration: docs/prereg_nba_spotter_hold_threes_2026-12-04.md. Made-threes rungs only, model chance minus ask 5
 # points or more AND under 10; everything else as the parent. Its blind control draws only made-threes rungs. Fresh record from THREES_FROM (no
@@ -51,7 +52,16 @@ THREES_READ = (10, 30)
 # rebound rungs only, its blind control rebound NO rungs only. Pre-registration: docs/prereg_nba_spotter_fade_reb_2026-12-04.md. Olu's choice to
 # test, not a found edge (the parent had only three rebound picks). Fresh record from REB_FROM, no backfill; read at 10, decide at 30.
 REB_FROM = "2026-12-05"
-NEW_LANES = {"spotter_hold_threes": THREES_FROM, "spotter_fade_reb": REB_FROM}
+# 2026-12-25 (Olu): spotter_fade_minup, a NEW version of the retired spotter_fade. Points+rebounds+assists rungs only, and only players whose
+# last-5 minutes are MORE than 2.0 above their season average, with 6+ games, from box scores before tonight. One rung a player, no game or night
+# cap. Its control is the same fade on every player whose difference is 2.0 or less. Pre-registration:
+# docs/prereg_nba_spotter_fade_minup_2026-12-25.md. Fresh record from MINUP_FROM, no backfill; check at 30 settled, decide at 100.
+MINUP = "spotter_fade_minup"
+MINUP_FROM = "2026-12-26"
+MINUP_OVER = 2.0
+MINUP_MIN_GAMES = 6
+NEW_LANES = {"spotter_hold_threes": THREES_FROM, "spotter_fade_reb": REB_FROM, MINUP: MINUP_FROM}
+READS = {"spotter_hold_threes": THREES_READ, "spotter_fade_reb": THREES_READ, MINUP: (30, 100)}      # (first read, decide)
 FADE_FROM = "2026-11-19"                   # the fade board starts with the first board night after it merged; no backfill
 FADE_MIN_GAP = 0.05                        # fade: YES ask minus the model chance
 FADE_MAX_NO_ASK = 0.90
@@ -59,7 +69,8 @@ NAMES = {"spotter_hold": "NBA Spotter, hold", "spotter_spike": "NBA Spotter, spi
          "spotter_hold_blind": "Blind control, hold", "spotter_spike_blind": "Blind control, spike (sell at 2x)",
          "spotter_fade": "NBA Spotter, fade (buy NO)", "spotter_fade_blind": "Blind control, fade (buy NO)",
          "spotter_hold_threes": "NBA Spotter, hold, threes, gap under 10", "spotter_hold_threes_blind": "Blind control, hold, threes",
-         "spotter_fade_reb": "NBA Spotter, fade, rebounds", "spotter_fade_reb_blind": "Blind control, fade, rebounds (buy NO)"}
+         "spotter_fade_reb": "NBA Spotter, fade, rebounds", "spotter_fade_reb_blind": "Blind control, fade, rebounds (buy NO)",
+         "spotter_fade_minup": "NBA Spotter, fade, minutes up", "spotter_fade_minup_control": "Control, same fade, minutes not up"}
 SERIES = {"KXNBAPTS": "pts", "KXNBA3PT": "m3", "KXNBAREB": "reb", "KXNBAAST": "ast", "KXNBAPRA": "pra"}
 UNIT = {"pts": "points", "m3": "threes", "reb": "rebounds", "ast": "assists", "pra": "points+rebounds+assists"}
 STATS = ("pts", "m3", "reb", "ast", "pra")
@@ -76,11 +87,14 @@ READ_AT = 200
 # blind control's) from this night; open picks still settle. The hold and fade boards run on unchanged to their read.
 # 2026-12-18 (Olu: "yes retire those eight"): the threes gap-under-10 lane at 46 settled, below zero after fees, re-checked on Dec 18. No entry
 # (nor its blind control's) from that night; open picks still settle.
-RETIRED = {"spotter_spike": "2026-12-04", "spotter_fade": "2026-12-04", "spotter_hold_threes": "2026-12-18"}
+# 2026-12-25 (Olu): the hold board did not pass its 200-pick read. No entry (nor its blind control's) from the Dec 26 board night.
+RETIRED = {"spotter_spike": "2026-12-04", "spotter_fade": "2026-12-04", "spotter_hold_threes": "2026-12-18", "spotter_hold": "2026-12-26"}
 RETIRED_WHY = {"spotter_spike": "early, before its 200-pick read, by decision on the record so far: it lost after fees while its blind "
                                 "control was about flat",
                "spotter_fade": "early, before its 200-pick read, by decision: about break-even after fees; its rebound rule runs on as a new "
                                "lane, NBA Spotter · fade · rebounds",
+               "spotter_hold": "it did not pass its 200-pick read (above zero after fees, but t under 2 by night); on the full prop board, "
+                               "Nov 17 to Dec 23, the same rule at one rung a player-stat went 1,181\u20131,502, \u22122.6% on 2,683",
                "spotter_hold_threes": "decided at 46 settled, negative after fees; its record is kept, no new entries"}
 
 
@@ -526,9 +540,29 @@ def read_game(W, g, markets, out_pids):
         if scored is None:
             skip[why] += len(rs)
             continue
+        up, games = minutes_up(W, pid, g["tip"]) if k == "pra" else (None, None)
         for r in scored:
-            rows.append(dict(r, pid=pid, stat=k, team=team))
+            rows.append(dict(r, pid=pid, stat=k, team=team, min_up=up, min_games=games))
     return rows, skip
+
+
+def minutes_up(W, pid, tip):
+    """(last-5 mean minutes less the season mean, games played), from box scores of the nights before tonight only."""
+    ts = tip.timestamp() if hasattr(tip, "timestamp") else float(tip)
+    night = lambda t: night_of(dt.datetime.fromtimestamp(t, dt.timezone.utc))                # noqa: E731
+    m = [x["min"] for x in W.P.get(pid, []) if x["t"] < ts and night(x["t"]) < night(ts)]
+    return (mean(m[-5:]) - mean(m), len(m)) if m else (0.0, 0)
+
+
+def is_minup(r):
+    """More than 2.0 minutes up (exactly 2.0 is out) on 6 or more games."""
+    return r["min_games"] >= MINUP_MIN_GAMES and r["min_up"] > MINUP_OVER + EPS
+
+
+def minup_fade(r):
+    """The fade rule on points+rebounds+assists, before the minutes split: the lane and its control are both cut from these."""
+    return (r["stat"] == "pra" and r.get("min_up") is not None and r.get("no_ask") is not None and r["no_ask"] <= FADE_MAX_NO_ASK + EPS
+            and r["gap"] >= FADE_MIN_GAP - EPS)
 
 
 def _rank(rows, key, flt, taken, cap):
@@ -586,6 +620,29 @@ def look(state, W, g, markets, out_pids, now):
     return look_many(state, W, [g], markets, out_pids, now)
 
 
+def _extra(board, r, key):
+    out = dict(edge=round(r[key], 4))
+    if board in (MINUP, BLIND[MINUP]):
+        out.update(min_up=round(r["min_up"], 2), min_games=r["min_games"])
+    return out
+
+
+def _minup_control(state, here, night, now):
+    """The minutes-up lane's control: the same fade, one rung a player (largest gap), on every player whose minutes difference is 2.0 or less."""
+    board = BLIND[MINUP]
+    picks = state["rules"].setdefault(board, {"picks": []})["picks"]
+    taken, new = {p["pid"] for p in picks if p["night"] == night}, []
+    cands = [(r, g) for g, rows, _s in here for r in rows if minup_fade(r) and r["min_up"] <= MINUP_OVER + EPS]
+    for r, g in sorted(cands, key=lambda c: (-c[0]["gap"], c[0]["tk"])):
+        if r["pid"] in taken:
+            continue
+        taken.add(r["pid"])
+        p = _pick(board, g, night, r, now, r["p_fade"], r["why_fade"], _extra(board, r, "gap"))
+        picks.append(p)
+        new.append(p["id"])
+    return new
+
+
 def look_many(state, W, games, markets, out_pids, now):
     """Enter the picks of every game read in this run. The games read TOGETHER are ranked together (largest edge first, one a player-stat a
     night, 4 a game, 8 a night per board), so a catch-up run is not decided by tip order. Returns the new pick ids."""
@@ -598,6 +655,7 @@ def look_many(state, W, games, markets, out_pids, now):
             "spotter_hold_threes": ("edge", lambda r: r["stat"] == "m3" and EDGE_MIN - EPS <= r["edge"] < THREES_GAP_MAX - EPS, "p_hold", "why_hold"),
             "spotter_fade_reb": ("gap", lambda r: r["stat"] == "reb" and r.get("no_ask") is not None and r["no_ask"] <= FADE_MAX_NO_ASK + EPS
                                  and r["gap"] >= FADE_MIN_GAP - EPS, "p_fade", "why_fade"),
+            MINUP: ("gap", lambda r: minup_fade(r) and is_minup(r), "p_fade", "why_fade"),
             "spotter_fade": ("gap", lambda r: r.get("no_ask") is not None and r["no_ask"] <= FADE_MAX_NO_ASK + EPS and r["gap"] >= FADE_MIN_GAP - EPS,
                              "p_fade", "why_fade")}
     new, entered = [], {gid: {b: 0 for b in BOARDS} for gid in read}
@@ -620,19 +678,22 @@ def look_many(state, W, games, markets, out_pids, now):
             per = collections.Counter()
             taken, chosen = set(used), []
             for r, g, rows in cands:
-                if nt[board]["n"] >= NIGHT_CAP:
+                if board != MINUP and nt[board]["n"] >= NIGHT_CAP:          # the minutes-up lane has no caps, as tested
                     break
-                if per[g["id"]] >= GAME_CAP or (r["pid"], r["stat"]) in taken:
+                if (board != MINUP and per[g["id"]] >= GAME_CAP) or (r["pid"], r["stat"]) in taken:
                     continue
                 per[g["id"]] += 1
                 taken.add((r["pid"], r["stat"]))
                 nt[board]["players"].append([r["pid"], r["stat"]])
                 nt[board]["n"] += 1
                 entered[g["id"]][board] += 1
-                p = _pick(board, g, night, r, now, r[pk], r[wk], dict(edge=round(r[key], 4)))   # the fade's edge is the gap, YES ask less the model chance
+                p = _pick(board, g, night, r, now, r[pk], r[wk], _extra(board, r, key))   # the fade's edge is the gap, YES ask less the model chance
                 state["rules"][board]["picks"].append(p)
                 new.append(p["id"])
                 chosen.append((p, g, rows, r))
+            if board == MINUP:                                # its control: every other player's same fade, never a random rung
+                new += _minup_control(state, here, night, now)
+                continue
             for p, g, rows, r in chosen:                      # blind rungs after the board is set: never one of the board's players
                 b = draw_blind(board, rows, r, taken)
                 if b:
@@ -754,17 +815,18 @@ def versus_blind(state, board):
 
 def read_text(state, board):
     if board in RETIRED:
-        return f"retired {RETIRED[board]}" + ("" if board in NEW_LANES else ", before its read")
+        return f"retired {RETIRED[board]}" + ("" if board in NEW_LANES or board == "spotter_hold" else ", before its read")
     s = stats(state["rules"][board]["picks"])
     n = s["n"]
     if board in NEW_LANES:
-        lo, hi = THREES_READ
+        lo, hi = READS[board]
         if n < lo:
             return f"too early ({n} of {lo} settled; read at {lo}, decide at {hi})"
         ex, _tx, _k = versus_blind(state, board)
         ok = s["profit"] > 0 and ex is not None and ex >= 0.02
+        over = "its control" if board == MINUP else "blind"
         return (f"{'decide now' if n >= hi else f'read at {lo}, decide at {hi}'}: "
-                + ("ahead (above zero after fees, 2+ points over blind)" if ok else "behind (not above zero after fees and 2+ points over blind)"))
+                + (f"ahead (above zero after fees, 2+ points over {over})" if ok else f"behind (not above zero after fees and 2+ points over {over})"))
     if n < READ_AT:
         return f"too early ({n} of {READ_AT} graded picks; read once at {READ_AT})"
     ex, tx, _k = versus_blind(state, board)

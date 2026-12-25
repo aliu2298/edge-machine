@@ -183,7 +183,7 @@ s = S.stats(stt["rules"]["spotter_hold"]["picks"])
 check("n, nights, mean profit", (s["n"], s["nights"], round(s["profit"], 4)), (8, 4, round((0.10 + 0.11 + 0.12 + 0.13 - 0.20) / 8, 4)))
 ex, tx, k = S.versus_blind(stt, "spotter_hold")
 check("over blind on the nights both have", (round(ex, 4), k, tx is not None), (round(((0.10 + 0.11 + 0.12 + 0.13) / 4 - 0.05) / 2 * 0 + (sum((0.10 + i * 0.01 - 0.05) / 2 + 0.02 for i in range(4)) / 4), 4), 4, True))
-check("the read waits for 200 graded picks", S.read_text(stt, "spotter_hold").startswith("too early (8 of 200"), True)
+check("the hold board is retired after its read, so its read says only that", S.read_text(stt, "spotter_hold"), "retired 2026-12-26")
 
 print("\nrun(): finals, the injury list, entries, settle")
 def ev(i, date, status, home, away, spread=None, typ=2):
@@ -243,9 +243,9 @@ check("a pick shows its price, model chance and reason", all(x in html for x in 
 check("an empty ledger still renders", "No open picks" in B.section(S.empty(), now2), True)
 
 print("\nthe spike board retired 2026-12-04 (Olu via the coordinator: retire the spike board)")
-check("spike and (same day, Olu: 'retire the rest and keep the rebound') fade retired Dec 4; hold keeps running",
+check("spike and (same day, Olu: 'retire the rest and keep the rebound') fade retired Dec 4, threes Dec 18, hold Dec 26",
       (S.RETIRED, S.running("spotter_hold"), S.running("spotter_fade"), S.running("spotter_spike")),
-      ({"spotter_spike": "2026-12-04", "spotter_fade": "2026-12-04", "spotter_hold_threes": "2026-12-18"}, True, False, False))   # threes: 2026-12-18
+      ({"spotter_spike": "2026-12-04", "spotter_fade": "2026-12-04", "spotter_hold_threes": "2026-12-18", "spotter_hold": "2026-12-26"}, False, False, False))
 st7 = S.empty()
 S.read_game = lambda W_, g_, m_, o_: (fake, {})
 try:
@@ -257,7 +257,7 @@ check("from Dec 4 no new spike pick (nor spike blind); hold still enters", (len(
       len(st7["rules"]["spotter_hold"]["picks"]) > 0), (0, 0, True))
 _live = S.load()
 check("the records table lists the running boards only; spike's final record sits under it and in the NBA Retired block",
-      ("spotter_spike" in B.records_html(_live), 'data-retired="spotter_spike"' in B.section(_live, now2), "retired: spike; fade; hold, threes, gap under 10" in B.summary_line(_live)), (False, True, True))
+      ("spotter_spike" in B.records_html(_live), 'data-retired="spotter_spike"' in B.section(_live, now2), "retired: hold; spike; fade; hold, threes, gap under 10" in B.summary_line(_live)), (False, True, True))
 import nba_pace_build as _PB
 _rr = {r["name"]: r for r in B.rule_rows(_live)}
 check("the NBA page's Retired rows carry the spike board with its date and record (a row, 2026-12-04)",
@@ -300,6 +300,82 @@ check("both are Rules rows, named by role, read at 10 then 30, fresh from Dec 5;
        "Not a found edge" in _rr2["spotter_fade_reb"]["detail_html"]),
       (["NBA Spotter · hold · threes · gap under 10", "NBA Spotter · fade · rebounds"], ["2026-12-05", "2026-12-05"], [None, None], True, True))
 check("both are pre-registered", all(os.path.exists(f"docs/prereg_nba_spotter_{x}_2026-12-04.md") for x in ("hold_threes", "fade_reb")), True)
+
+print("\nfade, minutes up (2026-12-25), its control, and the hold board retired")
+TIP9 = dt.datetime(2026, 12, 27, 0, 0, tzinfo=UTC)                                    # the Dec 26 board night (ET)
+def _world(mins, tonight=None):
+    """A World holding one player's minutes, one game every two days up to Dec 25, and optionally a box score from tonight."""
+    w = S.World.__new__(S.World)
+    w.P = {"p": [dict(t=(TIP9 - dt.timedelta(days=2 * (len(mins) - i))).timestamp(), min=m) for i, m in enumerate(mins)]}
+    if tonight is not None:
+        w.P["p"].append(dict(t=(TIP9 - dt.timedelta(hours=4)).timestamp(), min=tonight))
+    return w
+def _up(mins, tonight=None):
+    d, n = S.minutes_up(_world(mins, tonight), "p", TIP9)
+    return round(d, 6), n, S.is_minup(dict(min_up=d, min_games=n))
+check("last 5 less the season average, the last 5 included in both", _up([20, 32, 32, 32, 32, 32]), (2.0, 6, False))
+check("exactly 2.0 is out; just over is in", (_up([20, 32, 32, 32, 32, 32])[2], _up([19, 32, 32, 32, 32, 32])[2]), (False, True))
+check("exactly 2.0 stays out when the averages are not whole numbers", S.is_minup(dict(min_up=2.0 + 4e-16, min_games=9)), False)
+check("fewer than 6 games is out, whatever the jump", (_up([10, 10, 40, 40, 40])[1:], S.is_minup(dict(min_up=9.0, min_games=5)), S.is_minup(dict(min_up=9.0, min_games=6))), ((5, False), False, True))
+check("tonight's box score is never used", (_up([20, 20, 20, 20, 20, 20], tonight=48), _up([19, 32, 32, 32, 32, 32], tonight=0)), ((0.0, 6, False), _up([19, 32, 32, 32, 32, 32])))
+check("a player with no box score has no difference", S.minutes_up(_world([]), "nobody", TIP9), (0.0, 0))
+_reg = [r for s_ in FX["slate"] for r in S.read_game(W, game_of(s_), dict(MK, KXNBAPRA=MK["KXNBAPTS"]), OUT)[0]]      # the fixture has no P+R+A rung
+check("read_game puts the minutes on points+rebounds+assists rungs only", {(r["stat"] == "pra", r["min_up"] is not None) for r in _reg}, {(True, True), (False, False)})
+
+def _m(tk, pid, up, games=20, gap=0.10, no_ask=0.55, stat="pra"):
+    return dict(rung=25, bid=0.45, ask=0.47, tk=tk, name=pid, pid=pid, stat=stat, team="AAA", p_hold=0.47 - gap, edge=0.30, why_hold="w", outs=[], gap=gap,
+                no_ask=no_ask, p_fade=0.53 + gap, why_fade="w", min_up=up if stat == "pra" else None, min_games=games if stat == "pra" else None)
+rows9 = ([_m(f"UP{i}", f"u{i}", 3.0, gap=0.06 + i / 1000) for i in range(12)] + [_m("UP0-b", "u0", 3.0, gap=0.20)]
+         + [_m("C-two", "c-two", 2.0), _m("C-down", "c-down", -4.0, gap=0.07), _m("C-down-b", "c-down", -4.0, gap=0.09), _m("C-new", "c-new", 0.0, games=3)]
+         + [_m("X-gap", "x1", 3.0, gap=0.049), _m("X-no", "x2", 3.0, no_ask=0.91), _m("X-none", "x3", 3.0, no_ask=None), _m("X-gap-c", "x4", 0.0, gap=0.04),
+            _m("X-pts", "x5", 9.0, stat="pts")])
+def _night(tip, rs=rows9, state=None, gid="g9"):
+    stm = state or S.empty()
+    S.read_game = lambda W_, g_, m_, o_: (rs, {})
+    try:
+        S.look_many(stm, W, [dict(id=gid, tip=tip, home="H", away="A")], {}, set(), tip - dt.timedelta(minutes=60))
+    finally:
+        S.read_game = orig
+    return stm
+CTL = S.BLIND[S.MINUP]
+st9 = _night(TIP9)
+up9, ct9 = st9["rules"][S.MINUP]["picks"], st9["rules"][CTL]["picks"]
+check("no game or night cap: all 12 players enter from one game, one rung each, the largest gap", (len(up9), len({p["pid"] for p in up9}), up9[0]["ticker"], "UP0" in {p["ticker"] for p in up9}),
+      (12, 12, "UP0-b", False))
+check("NO at the real NO ask, on points+rebounds+assists, with the minutes on the pick", {(p["side"], p["price"], p["stat"], p["min_up"]) for p in up9}, {("no", 0.55, "pra", 3.0)})
+check("the control is the same fade on players 2.0 or less, exactly 2.0 included, one rung a player, the largest gap", sorted(p["ticker"] for p in ct9), ["C-down-b", "C-new", "C-two"])
+check("no player is on both sides, and nothing outside the screens is on either", ({p["pid"] for p in up9} & {p["pid"] for p in ct9}, [p for p in up9 + ct9 if p["ticker"].startswith("X")]), (set(), []))
+again = _night(TIP9 + dt.timedelta(hours=1), state=st9, gid="g10")
+check("a later read the same night adds no second rung for a player", (len(again["rules"][S.MINUP]["picks"]), len(again["rules"][CTL]["picks"])), (12, 3))
+check("control picks alone are still logged on a night with no minutes-up pick", [len(_night(TIP9, rs=[_m("C", "c", 0.0)])["rules"][k]["picks"]) for k in (S.MINUP, CTL)], [0, 1])
+eve = _night(TIP9 - dt.timedelta(days=1))
+check("nothing before the Dec 26 board night (no backfill); the hold board and its blind control stop on it",
+      ([len(eve["rules"][k]["picks"]) for k in (S.MINUP, CTL)], len(eve["rules"]["spotter_hold"]["picks"]) > 0, [len(st9["rules"][k]["picks"]) for k in ("spotter_hold", "spotter_hold_blind")]), ([0, 0], True, [0, 0]))
+_o = S.empty()
+_o["rules"]["spotter_hold"]["picks"].append(dict(id="o", rule="spotter_hold", price=0.4, ticker="T", start="2026-12-25T20:00:00+00:00", status="open", night="2026-12-25", entered="2026-12-25T19:00:00+00:00"))
+S.settle(_o, dt.datetime(2026, 12, 26, 12, tzinfo=UTC), lambda path, **_: {"market": {"status": "finalized", "result": "yes"}})
+check("an open hold pick still settles", _o["rules"]["spotter_hold"]["picks"][0]["status"], "won")
+
+def _rec(n, profit, ctl):
+    s_ = S.empty()
+    for i in range(n):
+        nt_ = f"2026-12-{26 + i % 5}"
+        s_["rules"][S.MINUP]["picks"].append(dict(pk(S.MINUP, nt_, 0.5, profit, "won" if profit > 0 else "lost"), start=nt_ + "T23:00:00+00:00", side="no",
+                                                  game="A @ B", player="P", rung=25, unit="points+rebounds+assists"))
+        s_["rules"][CTL]["picks"].append(pk(CTL, nt_, 0.5, ctl, "won" if ctl > 0 else "lost"))
+    return s_
+_row9 = lambda *a: next(r for r in B.rule_rows(_rec(*a)) if r["name"] == S.MINUP)                    # noqa: E731
+check("it is checked at 30 and decided at 100", [S.read_text(_rec(n, 0.05, 0.0), S.MINUP).split(":")[0].split(" (")[0] for n in (29, 30, 100)], ["too early", "read at 30, decide at 100", "decide now"])
+check("kept only if above zero and 2+ points over the control", [("ahead" in S.read_text(_rec(100, *x), S.MINUP)) for x in ((0.05, 0.0), (0.05, 0.04), (-0.01, -0.09))], [True, False, False])
+check("the Settled cell and the verdict follow the same read", [(_row9(*x)["read_at"], _row9(*x)["v"]) for x in ((29, 0.05, 0.0), (30, 0.05, 0.0), (30, 0.05, 0.04), (100, 0.05, 0.0), (100, 0.05, 0.04))],
+      [(30, "early"), (100, "promising"), (100, "behind"), (100, "working"), (100, "noedge")])
+r9 = {r["name"]: r for r in B.rule_rows(_live)}
+check("the row names its parent and its control, and discloses the research", (r9[S.MINUP]["label"], r9[S.MINUP]["since"], r9[S.MINUP]["prod"], r9[S.MINUP]["control"]["label"],
+      [x in r9[S.MINUP]["detail_html"] for x in ("A new version of the retired NBA Spotter · fade", "132–83", "386–303", "Not proven", "blind", "Not read Dec 7")]),
+      ("NBA Spotter · fade · minutes up", "2026-12-26", False, "same fade, minutes not up", [True, True, True, True, False, False]))
+check("the hold row is retired with its reason, not 'before its read'", (r9["spotter_hold"]["v"], "did not pass its 200-pick read" in r9["spotter_hold"]["gone"], r9["spotter_hold"]["read"]), ("retired", True, "retired 2026-12-26"))
+_doc = open("docs/prereg_nba_spotter_fade_minup_2026-12-25.md").read()
+check("pre-registered, with the parent, the filter and the start night", all(x in _doc for x in ("new version of the retired NBA Spotter · fade", "more than 2.0", S.MINUP_FROM, "decide at 100")), True)
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)

@@ -160,6 +160,8 @@ def unknown_feeds(root=ROOT):
     """Production feed files and modules the gate has not been told about."""
     feeds = {os.path.basename(p) for p in glob.glob(os.path.join(root, "data", "*leads*.json")) if "production" in os.path.basename(p)}
     mods = {os.path.basename(p) for p in glob.glob(os.path.join(root, "*production*.py")) if not os.path.basename(p).startswith("test_")}
+    # 2026-12-25: a KNOWN feed's own memory files (production.late_path, published_path) name no pair and are not feeds; an unknown feed's still are
+    feeds -= {f[:-5] + suffix for f in KNOWN_FEEDS for suffix in ("_late.json", "_published.json")}
     return sorted((feeds - KNOWN_FEEDS) | (mods - KNOWN_MODULES))
 
 

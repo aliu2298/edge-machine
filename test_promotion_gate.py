@@ -37,6 +37,14 @@ live = PG.production_lanes()
 check("the code's Production list is read", len(live) >= 1, True)
 check("no Production feed or module goes around the gate", PG.unknown_feeds(), [])
 
+with tempfile.TemporaryDirectory() as tmp:
+    os.mkdir(os.path.join(tmp, "data"))
+    known = sorted(PG.KNOWN_FEEDS)[0][:-5]
+    for name in (known + ".json", known + "_published.json", known + "_late.json", known + "_other.json", "new_production_leads.json", "new_production_leads_published.json"):
+        open(os.path.join(tmp, "data", name), "w").close()
+    check("a known feed's memory files are not feeds; anything else unknown is still refused", PG.unknown_feeds(tmp),
+          sorted([known + "_other.json", "new_production_leads.json", "new_production_leads_published.json"]))
+
 print("the rule")
 check("no record: refused", PG.verdict(None)[0], False)
 check("positive honest return and the evidence test: passes", PG.verdict(rec()), (True, []))

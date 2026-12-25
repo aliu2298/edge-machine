@@ -42,10 +42,10 @@ check("the read window is the registered one", S.WINDOW_MIN, (35, 80))
 
 print("\nthe page says the gap")
 rows = {r["name"]: r for r in SB.rule_rows()}
-running = [b for b in S.BOARDS if S.running(b)]
+running = [b for b in S.BOARDS if S.running(b) and b != S.MINUP]            # the minutes-up lane starts Dec 26, after the gap
 check("each running board says Dec 7-12 were not read, in its read cell and its details",
       [("not read Dec 7–12" in rows[b]["read"], "Not read Dec 7 to Dec 12 2026" in rows[b]["detail_html"]) for b in running], [(True, True)] * len(running))
-check("a retired board carries no gap note", [("not read" in rows[b]["read"]) for b in S.BOARDS if not S.running(b)], [False] * (len(S.BOARDS) - len(running)))
+check("a retired board carries no gap note", [("not read" in rows[b]["read"]) for b in S.BOARDS if not S.running(b)], [False] * sum(1 for b in S.BOARDS if not S.running(b)))
 
 print(f"\n{'ALL PASS' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)
