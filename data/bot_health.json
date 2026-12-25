@@ -6,8 +6,8 @@
   "rule": "LOW under the threshold set on the server"
  },
  "engine": {
-  "beat_age_s": 605,
-  "cycle": 29,
+  "beat_age_s": 551,
+  "cycle": 35,
   "last_error": null,
   "mode": "LIVE",
   "service_active": true,
@@ -121,7 +121,7 @@
   "today": "flat",
   "yesterday": "up"
  },
- "published_at": "2026-12-25T11:23:02+00:00",
+ "published_at": "2026-12-25T12:23:02+00:00",
  "schema": 1,
  "security": {
   "checked_age_min": 3,
@@ -129,7 +129,7 @@
   "status": "green"
  },
  "server": {
-  "backup_age_h": 4.9,
+  "backup_age_h": 5.9,
   "disk_pct": 43,
   "jobs": {
    "bot-backup": {
@@ -145,6 +145,6 @@
     "timer": "active"
    }
   },
-  "mem_free_mb": 539
+  "mem_free_mb": 553
  }
 }
