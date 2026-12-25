@@ -2474,6 +2474,10 @@
    "at": "2026-12-17T19:04:44.530595+00:00",
    "pool": "entered"
   },
+  "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXXRPD-26DEC2517-T0.8199\", \"b\"]]": {
+   "at": "2026-12-25T18:34:28.957031+00:00",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXXRPD-26NOV0517-T1.2399\", \"b\"]]": {
    "at": "2026-11-05T18:35:00.864249+00:00",
    "pool": "entered"
@@ -14678,7 +14682,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-25T18:21:30.626548+00:00",
+ "last_run": "2026-12-25T18:34:28.957031+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -42953,6 +42957,29 @@
    "sport": "Crypto",
    "src": "sandbox",
    "status": "lost"
+  },
+  {
+   "contract": "KXXRPD-26DEC2517-T0.8199",
+   "entered_at": "2026-12-25T18:34:28.957031+00:00",
+   "entities": [
+    "XRP"
+   ],
+   "id": "superpack:[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXXRPD-26DEC2517-T0.8199\", \"b\"]]",
+   "lane": "crypto_fav_band_below",
+   "logged": "2026-12-25T18:34:23+00:00",
+   "matched": [
+    "XRP"
+   ],
+   "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXXRPD-26DEC2517-T0.8199\", \"b\"]]",
+   "price": 0.72,
+   "profit": null,
+   "scope": "crypto_fav",
+   "settled": null,
+   "side": "b",
+   "snapshot": null,
+   "sport": "Crypto",
+   "src": "sandbox",
+   "status": "open"
   }
  ],
  "registered": "2026-11-05",
