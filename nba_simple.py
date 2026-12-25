@@ -173,7 +173,7 @@ def rules_html(sp, d, rows, now, _ev_list=()):
     return (f'<section id="rules" class="sp-section"><div class="sp-section-head"><h2>Rules</h2><span class="sm mut">{esc(count)}</span></div>'
             '<p class="sm mut">Paper records, logged as the games happen; only a row tagged Live · Production is traded live.<br>'
             'Club 90 lines are entered about 30 minutes before the tip; Control is the same line in every game (or the blind set) over the same nights.<br>'
-            'Read at 10 settled, decide at 30 (the Spotter hold board at 200). Click a rule for its market, record and bets.</p>'
+            'Read at 10 settled, decide at 30 (NBA Spotter · fade · minutes up: read at 30, decide at 100). Click a rule for its market, record and bets.</p>'
             f'<div class="sp-rules-list nba-simple-list" data-list="rules">{_head_line()}'
             f'{body or "<p class=\"sp-empty\">No NBA rule is running.</p>"}</div></section>')
 

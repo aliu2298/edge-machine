@@ -49,8 +49,8 @@ check("the retired filtered fade is skipped from Dec 18", (fcu in Q.FADE_RETIRED
 
 print("\nNBA Spotter · hold · threes · gap under 10")
 sp = S.load()
-check("retired on Dec 18; hold, fade rebounds keep running", (S.RETIRED.get("spotter_hold_threes"), S.running("spotter_hold"), S.running("spotter_fade_reb")),
-      ("2026-12-18", True, True))
+check("retired on Dec 18; fade rebounds keeps running (hold retired later, 2026-12-26)", (S.RETIRED.get("spotter_hold_threes"), S.running("spotter_hold"), S.running("spotter_fade_reb")),
+      ("2026-12-18", False, True))
 # The final count is not pinned: picks entered before the retirement went live (the Dec 18 slate, logged at 22:45Z) still settle into it.
 check("its line carries the dated reason", S.retired_line(sp, "spotter_hold_threes").startswith(
       "Retired 2026-12-18, decided at 46 settled, negative after fees; its record is kept, no new entries. Final record "), True)
