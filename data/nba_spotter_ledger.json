@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-25",
  "error": null,
- "last_run": "2026-12-25T23:30:44.368438+00:00",
+ "last_run": "2026-12-25T23:45:39.765940+00:00",
  "looks": {
   "401909097": {
    "at": "2026-12-25T15:45:41.062933+00:00",
@@ -62,6 +62,28 @@
    },
    "spread": -1.5,
    "usable": 175
+  },
+  "401909100": {
+   "at": "2026-12-25T23:45:39.765940+00:00",
+   "batch": 1,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_minup": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 4,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "OKC @ MIN",
+   "night": "2026-12-25",
+   "out": 73,
+   "skipped": {
+    "no quote": 1,
+    "outside 5-60c": 74,
+    "wide": 1
+   },
+   "spread": -4.5,
+   "usable": 140
   },
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -7164,11 +7186,27 @@
     ]
    },
    "spotter_hold": {
-    "n": 1,
+    "n": 5,
     "players": [
      [
       "4066457",
       "m3"
+     ],
+     [
+      "4278073",
+      "m3"
+     ],
+     [
+      "5241364",
+      "m3"
+     ],
+     [
+      "4431671",
+      "reb"
+     ],
+     [
+      "4278073",
+      "reb"
      ]
     ]
    },
@@ -24582,6 +24620,110 @@
      "ticker": "KXNBA3PT-26DEC25PHILAL-LALAREAVES15-3",
      "unit": "threes",
      "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.54,
+     "edge": 0.1113,
+     "entered": "2026-12-25T23:45:39.765940+00:00",
+     "game": "OKC @ MIN",
+     "game_id": "401909100",
+     "id": "spotter_hold:KXNBA3PT-26DEC25OKCMIN-OKCSGILGEOUSALEXANDER2-2",
+     "lead_min": 74.3,
+     "night": "2026-12-25",
+     "outs": [
+      "Ajay Mitchell"
+     ],
+     "p": 0.6613,
+     "pid": "4278073",
+     "player": "Shai Gilgeous-Alexander",
+     "price": 0.55,
+     "rule": "spotter_hold",
+     "rung": 2,
+     "start": "2026-12-26T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "OKC",
+     "ticker": "KXNBA3PT-26DEC25OKCMIN-OKCSGILGEOUSALEXANDER2-2",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.52,
+     "edge": 0.0991,
+     "entered": "2026-12-25T23:45:39.765940+00:00",
+     "game": "OKC @ MIN",
+     "game_id": "401909100",
+     "id": "spotter_hold:KXNBA3PT-26DEC25OKCMIN-OKCBSTIRTZ14-2",
+     "lead_min": 74.3,
+     "night": "2026-12-25",
+     "outs": [
+      "Ajay Mitchell"
+     ],
+     "p": 0.6291,
+     "pid": "5241364",
+     "player": "Bennett Stirtz",
+     "price": 0.53,
+     "rule": "spotter_hold",
+     "rung": 2,
+     "start": "2026-12-26T01:00:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "OKC",
+     "ticker": "KXNBA3PT-26DEC25OKCMIN-OKCBSTIRTZ14-2",
+     "unit": "threes",
+     "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.55,
+     "edge": 0.092,
+     "entered": "2026-12-25T23:45:39.765940+00:00",
+     "game": "OKC @ MIN",
+     "game_id": "401909100",
+     "id": "spotter_hold:KXNBAREB-26DEC25OKCMIN-MINJMCDANIELS3-6",
+     "lead_min": 74.3,
+     "night": "2026-12-25",
+     "outs": [
+      "Anthony Edwards"
+     ],
+     "p": 0.652,
+     "pid": "4431671",
+     "player": "Jaden McDaniels",
+     "price": 0.56,
+     "rule": "spotter_hold",
+     "rung": 6,
+     "start": "2026-12-26T01:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "MIN",
+     "ticker": "KXNBAREB-26DEC25OKCMIN-MINJMCDANIELS3-6",
+     "unit": "rebounds",
+     "why": "teammates out"
+    },
+    {
+     "bid": 0.57,
+     "edge": 0.0896,
+     "entered": "2026-12-25T23:45:39.765940+00:00",
+     "game": "OKC @ MIN",
+     "game_id": "401909100",
+     "id": "spotter_hold:KXNBAREB-26DEC25OKCMIN-OKCSGILGEOUSALEXANDER2-4",
+     "lead_min": 74.3,
+     "night": "2026-12-25",
+     "outs": [
+      "Ajay Mitchell"
+     ],
+     "p": 0.6696,
+     "pid": "4278073",
+     "player": "Shai Gilgeous-Alexander",
+     "price": 0.58,
+     "rule": "spotter_hold",
+     "rung": 4,
+     "start": "2026-12-26T01:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "OKC",
+     "ticker": "KXNBAREB-26DEC25OKCMIN-OKCSGILGEOUSALEXANDER2-4",
+     "unit": "rebounds",
+     "why": "a top scorer on his team is out"
     }
    ]
   },
@@ -31224,6 +31366,110 @@
      "team": "PHI",
      "ticker": "KXNBAPTS-26DEC25PHILAL-PHITMAXEY0-25",
      "unit": "points",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.51,
+     "entered": "2026-12-25T23:45:39.765940+00:00",
+     "game": "OKC @ MIN",
+     "game_id": "401909100",
+     "id": "spotter_hold_blind:KXNBAPRA-26DEC25OKCMIN-OKCIHARTENSTEIN55-25",
+     "lead_min": 74.3,
+     "matches": "spotter_hold:KXNBA3PT-26DEC25OKCMIN-OKCSGILGEOUSALEXANDER2-2",
+     "night": "2026-12-25",
+     "outs": [
+      "Ajay Mitchell"
+     ],
+     "p": null,
+     "pid": "4222252",
+     "player": "Isaiah Hartenstein",
+     "price": 0.53,
+     "rule": "spotter_hold_blind",
+     "rung": 25,
+     "start": "2026-12-26T01:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "OKC",
+     "ticker": "KXNBAPRA-26DEC25OKCMIN-OKCIHARTENSTEIN55-25",
+     "unit": "points+rebounds+assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.54,
+     "entered": "2026-12-25T23:45:39.765940+00:00",
+     "game": "OKC @ MIN",
+     "game_id": "401909100",
+     "id": "spotter_hold_blind:KXNBAAST-26DEC25OKCMIN-OKCIHARTENSTEIN55-4",
+     "lead_min": 74.3,
+     "matches": "spotter_hold:KXNBA3PT-26DEC25OKCMIN-OKCBSTIRTZ14-2",
+     "night": "2026-12-25",
+     "outs": [
+      "Ajay Mitchell"
+     ],
+     "p": null,
+     "pid": "4222252",
+     "player": "Isaiah Hartenstein",
+     "price": 0.55,
+     "rule": "spotter_hold_blind",
+     "rung": 4,
+     "start": "2026-12-26T01:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "OKC",
+     "ticker": "KXNBAAST-26DEC25OKCMIN-OKCIHARTENSTEIN55-4",
+     "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.53,
+     "entered": "2026-12-25T23:45:39.765940+00:00",
+     "game": "OKC @ MIN",
+     "game_id": "401909100",
+     "id": "spotter_hold_blind:KXNBAAST-26DEC25OKCMIN-MINADOSUNMU13-4",
+     "lead_min": 74.3,
+     "matches": "spotter_hold:KXNBAREB-26DEC25OKCMIN-MINJMCDANIELS3-6",
+     "night": "2026-12-25",
+     "outs": [
+      "Anthony Edwards"
+     ],
+     "p": null,
+     "pid": "4397002",
+     "player": "Ayo Dosunmu",
+     "price": 0.54,
+     "rule": "spotter_hold_blind",
+     "rung": 4,
+     "start": "2026-12-26T01:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "MIN",
+     "ticker": "KXNBAAST-26DEC25OKCMIN-MINADOSUNMU13-4",
+     "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.54,
+     "entered": "2026-12-25T23:45:39.765940+00:00",
+     "game": "OKC @ MIN",
+     "game_id": "401909100",
+     "id": "spotter_hold_blind:KXNBAAST-26DEC25OKCMIN-OKCIHARTENSTEIN55-4",
+     "lead_min": 74.3,
+     "matches": "spotter_hold:KXNBAREB-26DEC25OKCMIN-OKCSGILGEOUSALEXANDER2-4",
+     "night": "2026-12-25",
+     "outs": [
+      "Ajay Mitchell"
+     ],
+     "p": null,
+     "pid": "4222252",
+     "player": "Isaiah Hartenstein",
+     "price": 0.55,
+     "rule": "spotter_hold_blind",
+     "rung": 4,
+     "start": "2026-12-26T01:00:00+00:00",
+     "stat": "ast",
+     "status": "open",
+     "team": "OKC",
+     "ticker": "KXNBAAST-26DEC25OKCMIN-OKCIHARTENSTEIN55-4",
+     "unit": "assists",
      "why": "drawn at random from this game's rungs at about the pick's price"
     }
    ]
@@ -42913,12 +43159,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-21T22:30:43.538990+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-21T22:45:40.933274+00:00",
    "box": 0,
    "due": 3,
@@ -43217,6 +43457,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-25T23:45:39.765940+00:00",
+   "box": 0,
+   "due": 1,
+   "new": 8
   }
  ],
  "schedule": [
