@@ -1,8 +1,27 @@
 {
  "box_through": "2026-12-24",
  "error": null,
- "last_run": "2026-12-25T15:30:39.590608+00:00",
+ "last_run": "2026-12-25T15:45:41.062933+00:00",
  "looks": {
+  "401909097": {
+   "at": "2026-12-25T15:45:41.062933+00:00",
+   "batch": 1,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "SA @ NY",
+   "night": "2026-12-25",
+   "out": 82,
+   "skipped": {
+    "outside 5-60c": 84
+   },
+   "spread": 4.5,
+   "usable": 138
+  },
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
    "batch": 1,
@@ -7067,6 +7086,28 @@
       "reb"
      ]
     ]
+   },
+   "spotter_hold_threes": {
+    "n": 0,
+    "players": []
+   },
+   "spotter_spike": {
+    "n": 0,
+    "players": []
+   }
+  },
+  "2026-12-25": {
+   "spotter_fade": {
+    "n": 0,
+    "players": []
+   },
+   "spotter_fade_reb": {
+    "n": 0,
+    "players": []
+   },
+   "spotter_hold": {
+    "n": 0,
+    "players": []
    },
    "spotter_hold_threes": {
     "n": 0,
@@ -42580,12 +42621,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-20T22:45:36.645988+00:00",
-   "box": 1,
-   "due": 2,
-   "new": 4
-  },
-  {
    "at": "2026-12-20T23:30:36.981948+00:00",
    "box": 2,
    "due": 0,
@@ -42883,6 +42918,12 @@
    "at": "2026-12-25T15:30:39.590608+00:00",
    "box": 0,
    "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-25T15:45:41.062933+00:00",
+   "box": 0,
+   "due": 1,
    "new": 0
   }
  ],
