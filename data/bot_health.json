@@ -6,8 +6,8 @@
   "rule": "LOW under the threshold set on the server"
  },
  "engine": {
-  "beat_age_s": 88,
-  "cycle": 4,
+  "beat_age_s": 25,
+  "cycle": 10,
   "last_error": null,
   "mode": "LIVE",
   "service_active": true,
@@ -43,50 +43,50 @@
   },
   "production_nba_qlines": {
    "actionable": 0,
-   "age_min": 22,
+   "age_min": 21,
    "leads": 0,
    "problems": 0,
    "status": "HTTP 304 (cached)"
   },
   "production_nba_qlines_2h_over_value": {
    "actionable": 0,
-   "age_min": 22,
-   "leads": 3,
+   "age_min": 21,
+   "leads": 4,
    "problems": 0,
    "status": "HTTP 304 (cached)"
   },
   "production_nba_qlines_2h_under": {
    "actionable": 0,
-   "age_min": 22,
+   "age_min": 21,
    "leads": 3,
    "problems": 0,
    "status": "HTTP 304 (cached)"
   },
   "production_nba_qlines_2h_under_cushion": {
    "actionable": 0,
-   "age_min": 22,
+   "age_min": 21,
    "leads": 0,
    "problems": 0,
    "status": "HTTP 304 (cached)"
   },
   "production_nba_qlines_2h_under_value": {
    "actionable": 0,
-   "age_min": 22,
+   "age_min": 21,
    "leads": 0,
    "problems": 0,
    "status": "HTTP 304 (cached)"
   },
   "production_nba_qlines_fade_1q_value": {
    "actionable": 0,
-   "age_min": 22,
+   "age_min": 21,
    "leads": 0,
    "problems": 0,
    "status": "HTTP 304 (cached)"
   },
   "production_nba_qlines_fade_4q": {
    "actionable": 0,
-   "age_min": 22,
-   "leads": 1,
+   "age_min": 21,
+   "leads": 2,
    "problems": 0,
    "status": "HTTP 304 (cached)"
   },
@@ -116,12 +116,14 @@
   "blocked": false,
   "state": "ok"
  },
- "orders_24h": {},
+ "orders_24h": {
+  "kalshi": 2
+ },
  "pnl_sign": {
-  "today": "flat",
+  "today": "down",
   "yesterday": "up"
  },
- "published_at": "2026-12-25T18:23:02+00:00",
+ "published_at": "2026-12-25T19:23:03+00:00",
  "schema": 1,
  "security": {
   "checked_age_min": 3,
@@ -131,7 +133,7 @@
   "status": "red"
  },
  "server": {
-  "backup_age_h": 11.9,
+  "backup_age_h": 12.9,
   "disk_pct": 43,
   "jobs": {
    "bot-backup": {
@@ -147,6 +149,6 @@
     "timer": "active"
    }
   },
-  "mem_free_mb": 544
+  "mem_free_mb": 551
  }
 }
