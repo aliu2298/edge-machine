@@ -53,6 +53,8 @@ check("six pairs, all different", len({m.PAIR for m, *_ in CASES} | {U.PAIR}), 6
 check("six id labels, all different, so the same contract is one order per lane", len({m.ID_LABEL for m, *_ in CASES} | {U.ID_LABEL}), 6)
 for m, prefix, side, kind, headline, pair in CASES:
     print(m.NAME)
+    _ended = m.ENDED_ON
+    m.ENDED_ON = ""            # the running behaviour is checked here; the ended one for the 2H over value lane below
     new = row(m, prefix, side, 100.5, 0.6)
     old = row(m, prefix, side, 100.5, 0.6, tip="2026-12-20T00:00:00+00:00", entered="2026-12-19T23:30:00+00:00", status="won", ret=0.6, payout=1.0)
     # 2026-12-22: the switch went on at 22:51:40Z; a Dec 21 slate row, logged before anything could bet, is history too
@@ -73,6 +75,7 @@ for m, prefix, side, kind, headline, pair in CASES:
     check("timing 8 and 12", (PR.late_min(m.PAIR), PR.first_publish_min(m.PAIR)), (8, 12))
     check("the other side is not a quote", m.quotes(state(m, [dict(new, side="yes" if side == "no" else "no")])), [])
     check("a stale read publishes no open lead", [l for l in m.feed(state(m, [new], last="2026-12-22T12:00:00+00:00"), now=NOW)["leads"].values() if l["status"] == "pending"], [])
+    m.ENDED_ON = _ended
     rec = GATE["lanes"][m.PAIR]
     check("gate: positive, evidence test waived by Olu", (rec["honest_positive"], rec["waiver"]["by"], rec["waiver"]["on"]), (True, "Olu", "2026-12-21"))
     text = m.NAME + " " + m.NOTE + " " + m.DISCLOSURE
@@ -85,6 +88,13 @@ import nba_qlines as NQ
 _rows = {r["name"]: r for r in NI.fade_rows(NQ.load())}
 for m in (F4, F1):
     check(f"the {m.LANE} paper row carries the Production name, dated", m.NAME in _rows.get(m.LANE, {}).get("detail_html", ""), True)
+print("the 2H over value lane, pulled back to the Sandbox on Dec 25")
+_new = row(OV, "KXNBA2HTOTAL-", "yes", 100.5, 0.6)
+_st = state(OV, [_new])
+check("ended 2026-12-25 (Olu): no pair, no quote, no lead, no tile name",
+      (OV.ENDED_ON, OV.pairs(), OV.quotes(_st), OV.names(NOW), list(OV.feed(_st, now=NOW)["leads"])), ("2026-12-25", {}, [], [], []))
+import production_live as PL
+check("its live fills stay as a Retired line with the dated reason", (OV.PAIR in PL.HISTORY_PAIRS, "Dec 25" in PL.HISTORY_NOTES.get(OV.PAIR, "")), (True, True))
 print("the gate and the 1H under")
 check("gate holds for every listed lane, no unknown feed", (PG.unknown_feeds(), PG.verify(GATE, PG.production_lanes(), feeds=[])), ([], []))
 check("1H under is back in the Sandbox: no pair, not called chosen for Production", (N1H.ENDED_ON, N1H.pairs(), ("1H", "under", "v1") in QB.PROD_CONTROL), ("2026-12-21", {}, False))
