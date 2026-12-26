@@ -1,5 +1,34 @@
 {
  "lane": "safe_stakes",
- "updated_at": "2026-12-26T17:40:15Z",
- "leads": []
+ "updated_at": "2026-12-26T19:19:29Z",
+ "leads": [
+  {
+   "id": "DhbAPjGxuaH",
+   "type": "multi",
+   "posted_utc": "2026-12-26T18:34Z",
+   "first_kickoff_utc": "2026-12-27T14:00Z",
+   "quoted_odds": 2.11,
+   "legs": [
+    {
+     "league": "Premier League",
+     "home": "Crystal Palace",
+     "away": "Arsenal",
+     "kickoff": "2026-12-27T19:00Z",
+     "kind": "match_result",
+     "team": "Arsenal",
+     "text": "Arsenal win at Crystal Palace"
+    },
+    {
+     "league": "Premier League",
+     "home": "Coventry City",
+     "away": "Chelsea",
+     "kickoff": "2026-12-27T14:00Z",
+     "kind": "team_gte",
+     "team": "Chelsea",
+     "n": 2,
+     "text": "Chelsea over 1.5 team goals at Coventry"
+    }
+   ]
+  }
+ ]
 }
