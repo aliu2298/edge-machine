@@ -8,35 +8,35 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 230,
-    "picked": 230
+    "offered": 255,
+    "picked": 255
    },
-   "kalshi_venue": 230
+   "kalshi_venue": 255
   },
   "commodities_fav": {
-   "kalshi_venue": 130
+   "kalshi_venue": 120
   },
   "cricket": {
-   "kalshi_venue": 11,
+   "kalshi_venue": 13,
    "polymarket_us": 7,
    "polymarket_us_listed": 7,
-   "polymarket_us_priced": 4
+   "polymarket_us_priced": 3
   },
   "crypto": {
-   "kalshi_venue": 80
+   "kalshi_venue": 115
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 235,
+    "offered": 195,
     "picked": 0
    },
-   "kalshi_venue": 235
+   "kalshi_venue": 195
   },
   "economics": {
    "kalshi_venue": 30
   },
   "finance": {
-   "kalshi_venue": 4
+   "kalshi_venue": 3
   },
   "mma": {
    "kalshi_venue": 0,
@@ -57,7 +57,7 @@
    "kalshi_venue": 32
   },
   "soccer": {
-   "kalshi_venue": 108,
+   "kalshi_venue": 41,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -311,42 +311,42 @@
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
    "boxing": "2026-12-24T23:05:53+00:00",
-   "commodities": "2026-12-26T01:05:42+00:00",
-   "commodities_fav": "2026-12-26T01:05:42+00:00",
-   "cricket": "2026-12-26T01:05:42+00:00",
-   "crypto": "2026-12-26T01:05:42+00:00",
-   "crypto_fav": "2026-12-26T01:05:42+00:00",
-   "economics": "2026-12-26T01:05:42+00:00",
-   "finance": "2026-12-26T01:05:42+00:00",
+   "commodities": "2026-12-26T01:13:46+00:00",
+   "commodities_fav": "2026-12-26T01:13:46+00:00",
+   "cricket": "2026-12-26T01:13:46+00:00",
+   "crypto": "2026-12-26T01:13:46+00:00",
+   "crypto_fav": "2026-12-26T01:13:46+00:00",
+   "economics": "2026-12-26T01:13:46+00:00",
+   "finance": "2026-12-26T01:13:46+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-26T01:05:42+00:00",
-   "nhl_pl": "2026-12-26T01:05:42+00:00",
-   "nhl_rest": "2026-12-26T01:05:42+00:00",
-   "soccer": "2026-12-26T01:05:42+00:00",
-   "soccer_btts": "2026-12-26T01:05:42+00:00",
+   "nfl": "2026-12-26T01:13:46+00:00",
+   "nhl_pl": "2026-12-26T01:13:46+00:00",
+   "nhl_rest": "2026-12-26T01:13:46+00:00",
+   "soccer": "2026-12-26T01:13:46+00:00",
+   "soccer_btts": "2026-12-26T01:13:46+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-26T01:05:42+00:00",
-   "soccer_ftts": "2026-12-26T01:05:42+00:00",
-   "soccer_o15": "2026-12-26T01:05:42+00:00",
+   "soccer_corners": "2026-12-26T01:13:46+00:00",
+   "soccer_ftts": "2026-12-26T01:13:46+00:00",
+   "soccer_o15": "2026-12-26T01:13:46+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-26T01:05:42+00:00",
+   "soccer_o25": "2026-12-26T01:13:46+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-26T01:05:42+00:00",
+   "soccer_p05": "2026-12-26T01:13:46+00:00",
    "soccer_p05_cup": "2026-12-20T19:54:04+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2026-12-26T01:05:42+00:00",
+   "soccer_team1": "2026-12-26T01:13:46+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-26T01:05:42+00:00",
+   "soccer_team2": "2026-12-26T01:13:46+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-26T01:05:42+00:00",
+   "soccer_u35": "2026-12-26T01:13:46+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-26T01:05:42+00:00",
+   "tennis": "2026-12-26T01:13:46+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1436,7 +1436,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-26T01:05:42+00:00",
+   "at": "2026-12-26T01:13:46+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1457,7 +1457,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5752,
+  "runs": 5753,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1469,7 +1469,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-26T01:05:46+00:00"
+  "updated": "2026-12-26T01:13:50+00:00"
  },
  "quotes": [
   {
@@ -219475,40 +219475,6 @@
    "bet": false,
    "date": "2026-12-18",
    "edge": -0.005,
-   "id": "polymarket_us:aec-itfwo-yuknai-jialu-2026-12-18",
-   "label": "Yuki Naito vs Jia-Jing Lu",
-   "liquidity": null,
-   "logged": "2026-12-18T15:54:13+00:00",
-   "market_id": "aec-itfwo-yuknai-jialu-2026-12-18",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.64,
-   "price_b": 0.37,
-   "price_draw": null,
-   "prob_a": 0.635,
-   "result": "a",
-   "settled": "2026-12-19T01:07:46+00:00",
-   "side_a": "Yuki Naito",
-   "side_b": "Jia-Jing Lu",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-18T23:00:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "itfwo",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/itfwo-yuknai-jialu-2026-12-18",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-18",
-   "edge": -0.005,
    "id": "polymarket_us:aec-itfwo-valiva-aoiito-2026-12-18",
    "label": "Valentina Ivanov vs Aoi Ito",
    "liquidity": null,
@@ -224411,40 +224377,6 @@
   {
    "bet": false,
    "date": "2026-12-18",
-   "edge": -0.02,
-   "id": "polymarket_us:aec-utr-braale-conluc-2026-12-17",
-   "label": "Braund, Alec vs Connaughton, Luca",
-   "liquidity": null,
-   "logged": "2026-12-18T17:03:36+00:00",
-   "market_id": "aec-utr-braale-conluc-2026-12-17",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.6,
-   "price_b": 0.44,
-   "price_draw": null,
-   "prob_a": 0.58,
-   "result": "a",
-   "settled": "2026-12-19T01:07:46+00:00",
-   "side_a": "Braund, Alec",
-   "side_b": "Connaughton, Luca",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.04,
-   "stake": 0.0,
-   "start": "2026-12-18T23:00:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "utr",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/utr-braale-conluc-2026-12-17",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-18",
    "edge": -0.015,
    "id": "polymarket_us:aec-utr-valemm-andosc-2026-12-18",
    "label": "Valsamis, Emmanuel vs Andrews, Oscar",
@@ -224473,40 +224405,6 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/utr-valemm-andosc-2026-12-18",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-18",
-   "edge": -0.015,
-   "id": "polymarket_us:aec-utr-bulale-schboy-2026-12-18",
-   "label": "Bulte, Alex vs Schreiber, Boyd",
-   "liquidity": null,
-   "logged": "2026-12-18T17:03:36+00:00",
-   "market_id": "aec-utr-bulale-schboy-2026-12-18",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.81,
-   "price_b": 0.22,
-   "price_draw": null,
-   "prob_a": 0.795,
-   "result": "a",
-   "settled": "2026-12-19T01:07:47+00:00",
-   "side_a": "Bulte, Alex",
-   "side_b": "Schreiber, Boyd",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.03,
-   "stake": 0.0,
-   "start": "2026-12-18T23:00:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "utr",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/utr-bulale-schboy-2026-12-18",
    "venue": "polymarket_us",
    "venue_start": null
   },
@@ -228676,40 +228574,6 @@
    "untraded": false,
    "url": "https://kalshi.com/markets/kxbundesligateamtotal",
    "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-18",
-   "edge": -0.01,
-   "id": "polymarket_us:aec-itfwo-julsil-solgui-2026-12-18",
-   "label": "Julia Konishi Camargo Silva vs Sol Ailin Larraya Guidi",
-   "liquidity": null,
-   "logged": "2026-12-18T19:24:58+00:00",
-   "market_id": "aec-itfwo-julsil-solgui-2026-12-18",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.32,
-   "price_b": 0.7,
-   "price_draw": null,
-   "prob_a": 0.31,
-   "result": "b",
-   "settled": "2026-12-19T01:07:47+00:00",
-   "side_a": "Julia Konishi Camargo Silva",
-   "side_b": "Sol Ailin Larraya Guidi",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.02,
-   "stake": 0.0,
-   "start": "2026-12-18T20:30:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "itfwo",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/itfwo-julsil-solgui-2026-12-18",
-   "venue": "polymarket_us",
    "venue_start": null
   },
   {
@@ -348250,10 +348114,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 29079,
-   "brier_sum": 5267.942925269762,
+   "brier_n": 29083,
+   "brier_sum": 5268.390675269761,
    "pnl": 0.0,
-   "quotes": 29807,
+   "quotes": 29811,
    "settled": 0,
    "staked": 0.0,
    "won": 0
