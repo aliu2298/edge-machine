@@ -9,8 +9,8 @@
  "error": null,
  "games_through": "2026-12-25",
  "last_live_read": "2026-12-26T00:24:04.549283+00:00",
- "last_run": "2026-12-26T00:30:39.290983+00:00",
- "last_settle": "2026-12-26T00:30:39.290983+00:00",
+ "last_run": "2026-12-26T01:00:49.547716+00:00",
+ "last_settle": "2026-12-26T01:00:49.547716+00:00",
  "looks": {
   "401909097": {
    "at": "2026-12-25T16:30:41.850592+00:00",
@@ -45086,6 +45086,7 @@
      "bid": 0.64,
      "direction": "over",
      "entered": "2026-12-25T21:30:43.507412+00:00",
+     "fee_in": 0.0158,
      "game": "PHI @ LAL",
      "game_id": "401909099",
      "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC25PHILAL-101",
@@ -45094,13 +45095,17 @@
      "night": "2026-12-25",
      "no_ask": 0.36,
      "offset": 0,
+     "payout": 1.0,
      "price": 0.66,
+     "profit": 0.3242,
+     "ret": 0.4797,
      "rule": "qlines_2H_over_blind",
      "rung": 100.5,
      "section": "2H",
+     "settled": "2026-12-26T01:00:49.547716+00:00",
      "side": "yes",
      "start": "2026-12-25T22:00:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "LAL": "25/30",
       "PHI": "19/30"
@@ -50061,6 +50066,7 @@
      "bid": 0.24,
      "direction": "under",
      "entered": "2026-12-25T21:30:43.507412+00:00",
+     "fee_in": 0.0128,
      "game": "PHI @ LAL",
      "game_id": "401909099",
      "id": "qlines_2H_under_blind:KXNBA2HTOTAL-26DEC25PHILAL-115",
@@ -50069,13 +50075,17 @@
      "night": "2026-12-25",
      "no_ask": 0.76,
      "offset": 1,
+     "payout": 1.0,
      "price": 0.76,
+     "profit": 0.2272,
+     "ret": 0.294,
      "rule": "qlines_2H_under_blind",
      "rung": 114.5,
      "section": "2H",
+     "settled": "2026-12-26T01:00:49.547716+00:00",
      "side": "no",
      "start": "2026-12-25T22:00:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "LAL": "22/30",
       "PHI": "24/30"
@@ -81315,6 +81325,7 @@
      "bid": 0.57,
      "direction": "over",
      "entered": "2026-12-25T21:30:43.507412+00:00",
+     "fee_in": 0.0168,
      "game": "PHI @ LAL",
      "game_id": "401909099",
      "id": "qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC25PHILAL-50",
@@ -81323,13 +81334,17 @@
      "night": "2026-12-25",
      "no_ask": 0.43,
      "offset": 1,
+     "payout": 0.0,
      "price": 0.6,
+     "profit": -0.6168,
+     "ret": -1.0,
      "rule": "qlines_4Q_over_blind",
      "rung": 49.5,
      "section": "4Q",
+     "settled": "2026-12-26T01:00:49.547716+00:00",
      "side": "yes",
      "start": "2026-12-25T22:00:00+00:00",
-     "status": "open",
+     "status": "lost",
      "teams": {
       "LAL": "25/30",
       "PHI": "17/30"
@@ -87773,6 +87788,7 @@
      "bid": 0.12,
      "direction": "under",
      "entered": "2026-12-25T21:30:43.507412+00:00",
+     "fee_in": 0.0074,
      "game": "PHI @ LAL",
      "game_id": "401909099",
      "id": "qlines_4Q_under_blind:KXNBA4QTOTAL-26DEC25PHILAL-62",
@@ -87781,13 +87797,17 @@
      "night": "2026-12-25",
      "no_ask": 0.88,
      "offset": 1,
+     "payout": 1.0,
      "price": 0.88,
+     "profit": 0.1126,
+     "ret": 0.1269,
      "rule": "qlines_4Q_under_blind",
      "rung": 61.5,
      "section": "4Q",
+     "settled": "2026-12-26T01:00:49.547716+00:00",
      "side": "no",
      "start": "2026-12-25T22:00:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "LAL": "25/30",
       "PHI": "27/30"
@@ -101700,12 +101720,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-22T10:39:01.881903+00:00",
-   "due": 0,
-   "games": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-22T16:59:21.250438+00:00",
    "due": 0,
    "games": 0,
@@ -102003,6 +102017,12 @@
    "at": "2026-12-26T00:30:39.290983+00:00",
    "due": 0,
    "games": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-26T01:00:49.547716+00:00",
+   "due": 0,
+   "games": 1,
    "new": 0
   }
  ],
