@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-25",
  "error": null,
- "last_run": "2026-12-26T02:00:45.625431+00:00",
+ "last_run": "2026-12-26T02:15:38.295619+00:00",
  "looks": {
   "401909097": {
    "at": "2026-12-25T15:45:41.062933+00:00",
@@ -84,6 +84,29 @@
    },
    "spread": -4.5,
    "usable": 140
+  },
+  "401909101": {
+   "at": "2026-12-26T02:15:38.295619+00:00",
+   "batch": 1,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_minup": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 2,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "DEN @ GS",
+   "night": "2026-12-25",
+   "out": 75,
+   "skipped": {
+    "listed out": 9,
+    "no quote": 3,
+    "outside 5-60c": 97,
+    "wide": 2
+   },
+   "spread": 3.5,
+   "usable": 159
   },
   "401909305": {
    "at": "2026-11-20T22:45:25.302540+00:00",
@@ -7186,7 +7209,7 @@
     ]
    },
    "spotter_hold": {
-    "n": 5,
+    "n": 7,
     "players": [
      [
       "4066457",
@@ -7207,6 +7230,14 @@
      [
       "4278073",
       "reb"
+     ],
+     [
+      "3138196",
+      "reb"
+     ],
+     [
+      "3138196",
+      "m3"
      ]
     ]
    },
@@ -24742,6 +24773,52 @@
      "ticker": "KXNBAREB-26DEC25OKCMIN-OKCSGILGEOUSALEXANDER2-4",
      "unit": "rebounds",
      "why": "a top scorer on his team is out"
+    },
+    {
+     "bid": 0.49,
+     "edge": 0.0521,
+     "entered": "2026-12-26T02:15:38.295619+00:00",
+     "game": "DEN @ GS",
+     "game_id": "401909101",
+     "id": "spotter_hold:KXNBAREB-26DEC25DENGSW-DENCJOHNSON23-4",
+     "lead_min": 74.4,
+     "night": "2026-12-25",
+     "p": 0.5621,
+     "pid": "3138196",
+     "player": "Cameron Johnson",
+     "price": 0.51,
+     "rule": "spotter_hold",
+     "rung": 4,
+     "start": "2026-12-26T03:30:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "DEN",
+     "ticker": "KXNBAREB-26DEC25DENGSW-DENCJOHNSON23-4",
+     "unit": "rebounds",
+     "why": "teammates out"
+    },
+    {
+     "bid": 0.37,
+     "edge": 0.0513,
+     "entered": "2026-12-26T02:15:38.295619+00:00",
+     "game": "DEN @ GS",
+     "game_id": "401909101",
+     "id": "spotter_hold:KXNBA3PT-26DEC25DENGSW-DENCJOHNSON23-3",
+     "lead_min": 74.4,
+     "night": "2026-12-25",
+     "p": 0.4313,
+     "pid": "3138196",
+     "player": "Cameron Johnson",
+     "price": 0.38,
+     "rule": "spotter_hold",
+     "rung": 3,
+     "start": "2026-12-26T03:30:00+00:00",
+     "stat": "m3",
+     "status": "open",
+     "team": "DEN",
+     "ticker": "KXNBA3PT-26DEC25DENGSW-DENCJOHNSON23-3",
+     "unit": "threes",
+     "why": "teammates out"
     }
    ]
   },
@@ -31494,6 +31571,52 @@
      "team": "OKC",
      "ticker": "KXNBAAST-26DEC25OKCMIN-OKCIHARTENSTEIN55-4",
      "unit": "assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.49,
+     "entered": "2026-12-26T02:15:38.295619+00:00",
+     "game": "DEN @ GS",
+     "game_id": "401909101",
+     "id": "spotter_hold_blind:KXNBAPRA-26DEC25DENGSW-GSWBWILLIAMS10-15",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBAREB-26DEC25DENGSW-DENCJOHNSON23-4",
+     "night": "2026-12-25",
+     "p": null,
+     "pid": "4397040",
+     "player": "Brandon Williams",
+     "price": 0.5,
+     "rule": "spotter_hold_blind",
+     "rung": 15,
+     "start": "2026-12-26T03:30:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "GS",
+     "ticker": "KXNBAPRA-26DEC25DENGSW-GSWBWILLIAMS10-15",
+     "unit": "points+rebounds+assists",
+     "why": "drawn at random from this game's rungs at about the pick's price"
+    },
+    {
+     "bid": 0.39,
+     "entered": "2026-12-26T02:15:38.295619+00:00",
+     "game": "DEN @ GS",
+     "game_id": "401909101",
+     "id": "spotter_hold_blind:KXNBAPTS-26DEC25DENGSW-DENCJOHNSON23-15",
+     "lead_min": 74.4,
+     "matches": "spotter_hold:KXNBA3PT-26DEC25DENGSW-DENCJOHNSON23-3",
+     "night": "2026-12-25",
+     "p": null,
+     "pid": "3138196",
+     "player": "Cameron Johnson",
+     "price": 0.41,
+     "rule": "spotter_hold_blind",
+     "rung": 15,
+     "start": "2026-12-26T03:30:00+00:00",
+     "stat": "pts",
+     "status": "open",
+     "team": "DEN",
+     "ticker": "KXNBAPTS-26DEC25DENGSW-DENCJOHNSON23-15",
+     "unit": "points",
      "why": "drawn at random from this game's rungs at about the pick's price"
     }
    ]
@@ -43183,12 +43306,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-21T23:00:56.151227+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-21T23:14:57.848368+00:00",
    "box": 0,
    "due": 2,
@@ -43487,6 +43604,12 @@
    "box": 1,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-26T02:15:38.295619+00:00",
+   "box": 0,
+   "due": 1,
+   "new": 4
   }
  ],
  "schedule": [
