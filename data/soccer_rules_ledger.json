@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-26T16:46:58.351815+00:00",
+ "last_run": "2026-12-26T17:02:04.720464+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -1988,11 +1988,14 @@
      "line": 2.5,
      "logged": "2026-12-26T13:32:04.814970+00:00",
      "match": "Everton v Sunderland",
+     "payout": 1.0,
      "price": 0.55,
+     "profit": 76.27,
      "rule": "A6",
+     "settled": "2026-12-26T17:02:04.720464+00:00",
      "side": "no",
      "start": "2026-12-26T15:00Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXEPLTOTAL-26DEC26EVESUN-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Everton O+D+ v Sunderland O-D- \u00b7 Under 2.5 NO 0.55"
@@ -2011,11 +2014,14 @@
      "line": 2.5,
      "logged": "2026-12-26T13:32:04.814970+00:00",
      "match": "Fulham v Brighton & Hove Albion",
+     "payout": 0.0,
      "price": 0.5,
+     "profit": -100.0,
      "rule": "A6",
+     "settled": "2026-12-26T17:02:04.720464+00:00",
      "side": "no",
      "start": "2026-12-26T15:00Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXEPLTOTAL-26DEC26FULBRI-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Fulham O-D- v Brighton & Hove Albion O+D- \u00b7 Under 2.5 NO 0.50"
@@ -3682,6 +3688,29 @@
      "ticker": "KXEPLTOTAL-26DEC14HULTOT-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Hull City v Tottenham Hotspur \u00b7 Under 2.5 NO 0.52"
+    },
+    {
+     "ask": 0.64,
+     "bid": 0.63,
+     "event": "KXEPLTOTAL-26DEC26HULLFC",
+     "group": "B",
+     "id": "B5F:KXEPLTOTAL-26DEC26HULLFC",
+     "labels": {
+      "away": "O+D-",
+      "home": "O+D-"
+     },
+     "league": "Premier League",
+     "line": 2.5,
+     "logged": "2026-12-26T17:02:04.720464+00:00",
+     "match": "Hull City v Liverpool",
+     "price": 0.37,
+     "rule": "B5F",
+     "side": "no",
+     "start": "2026-12-26T17:30Z",
+     "status": "open",
+     "ticker": "KXEPLTOTAL-26DEC26HULLFC-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Hull City v Liverpool \u00b7 Under 2.5 NO 0.37"
     }
    ]
   },
@@ -4507,11 +4536,14 @@
      "line": 2.5,
      "logged": "2026-12-26T13:32:04.814970+00:00",
      "match": "Everton v Sunderland",
+     "payout": 1.0,
      "price": 0.55,
+     "profit": 76.27,
      "rule": "B5X",
+     "settled": "2026-12-26T17:02:04.720464+00:00",
      "side": "no",
      "start": "2026-12-26T15:00Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXEPLTOTAL-26DEC26EVESUN-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Everton v Sunderland \u00b7 Under 2.5 NO 0.55"
@@ -4530,11 +4562,14 @@
      "line": 2.5,
      "logged": "2026-12-26T13:32:04.814970+00:00",
      "match": "Fulham v Brighton & Hove Albion",
+     "payout": 0.0,
      "price": 0.5,
+     "profit": -100.0,
      "rule": "B5X",
+     "settled": "2026-12-26T17:02:04.720464+00:00",
      "side": "no",
      "start": "2026-12-26T15:00Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXEPLTOTAL-26DEC26FULBRI-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Fulham v Brighton & Hove Albion \u00b7 Under 2.5 NO 0.50"
@@ -4576,11 +4611,14 @@
      "line": 2.5,
      "logged": "2026-12-26T13:32:04.814970+00:00",
      "match": "Tottenham Hotspur v AFC Bournemouth",
+     "payout": 1.0,
      "price": 0.45,
+     "profit": 113.98,
      "rule": "B5X",
+     "settled": "2026-12-26T17:02:04.720464+00:00",
      "side": "no",
      "start": "2026-12-26T15:00Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXEPLTOTAL-26DEC26TOTBOU-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Tottenham Hotspur v AFC Bournemouth \u00b7 Under 2.5 NO 0.45"
@@ -12095,14 +12133,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-20T15:17:04.542799+00:00",
-   "candidates": 2,
-   "due": 4,
-   "labelled": 4,
-   "matched": 2,
-   "new": 0
-  },
-  {
    "at": "2026-12-20T15:32:03.546904+00:00",
    "candidates": 3,
    "due": 4,
@@ -12501,6 +12531,14 @@
    "labelled": 2,
    "matched": 1,
    "new": 0
+  },
+  {
+   "at": "2026-12-26T17:02:04.720464+00:00",
+   "candidates": 1,
+   "due": 2,
+   "labelled": 2,
+   "matched": 1,
+   "new": 1
   }
  ],
  "version": "soccer-rules-v1"
