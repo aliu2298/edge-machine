@@ -101,9 +101,9 @@
    },
    {
     "median": 0.5,
-    "n": 16,
+    "n": 17,
     "name": "Brighton & Hove Albion",
-    "rate": 0.5625,
+    "rate": 0.5882,
     "safe": null
    },
    {
@@ -262,22 +262,8 @@
    },
    {
     "median": 0.0,
-    "n": 16,
-    "name": "AFC Bournemouth",
-    "rate": 0.5,
-    "safe": null
-   },
-   {
-    "median": 0.0,
     "n": 14,
     "name": "AS Monaco",
-    "rate": 0.5,
-    "safe": 0.5
-   },
-   {
-    "median": 0.0,
-    "n": 16,
-    "name": "Brentford",
     "rate": 0.5,
     "safe": 0.5
    },
@@ -374,6 +360,13 @@
    },
    {
     "median": -0.5,
+    "n": 17,
+    "name": "AFC Bournemouth",
+    "rate": 0.4706,
+    "safe": null
+   },
+   {
+    "median": -0.5,
     "n": 14,
     "name": "AJ Auxerre",
     "rate": 0.2143,
@@ -413,6 +406,13 @@
     "name": "Borussia M\u00f6nchengladbach",
     "rate": 0.3571,
     "safe": null
+   },
+   {
+    "median": -0.5,
+    "n": 17,
+    "name": "Brentford",
+    "rate": 0.4706,
+    "safe": 0.5
    },
    {
     "median": -0.5,
@@ -458,9 +458,9 @@
    },
    {
     "median": -0.5,
-    "n": 16,
+    "n": 17,
     "name": "Everton",
-    "rate": 0.3125,
+    "rate": 0.2941,
     "safe": null
    },
    {
@@ -479,9 +479,9 @@
    },
    {
     "median": -0.5,
-    "n": 16,
+    "n": 17,
     "name": "Fulham",
-    "rate": 0.1875,
+    "rate": 0.1765,
     "safe": null
    },
    {
@@ -500,9 +500,9 @@
    },
    {
     "median": -0.5,
-    "n": 16,
+    "n": 17,
     "name": "Ipswich Town",
-    "rate": 0.4375,
+    "rate": 0.4118,
     "safe": null
    },
    {
@@ -675,9 +675,9 @@
    },
    {
     "median": -0.5,
-    "n": 16,
+    "n": 17,
     "name": "Sunderland",
-    "rate": 0.1875,
+    "rate": 0.2353,
     "safe": null
    },
    {
@@ -689,9 +689,9 @@
    },
    {
     "median": -0.5,
-    "n": 16,
+    "n": 17,
     "name": "Tottenham Hotspur",
-    "rate": 0.375,
+    "rate": 0.3529,
     "safe": null
    },
    {
@@ -797,16 +797,30 @@
    {
     "median": 1.5,
     "n": 17,
+    "name": "AFC Bournemouth",
+    "rate": 0.7647,
+    "safe": 4.5
+   },
+   {
+    "median": 1.5,
+    "n": 17,
     "name": "Athletic Club",
     "rate": 0.7059,
     "safe": 4.5
    },
    {
     "median": 1.5,
-    "n": 16,
+    "n": 17,
+    "name": "Brentford",
+    "rate": 0.7059,
+    "safe": 4.5
+   },
+   {
+    "median": 1.5,
+    "n": 17,
     "name": "Brighton & Hove Albion",
-    "rate": 0.6875,
-    "safe": 5.5
+    "rate": 0.6471,
+    "safe": 4.5
    },
    {
     "median": 1.5,
@@ -838,9 +852,16 @@
    },
    {
     "median": 1.5,
-    "n": 16,
+    "n": 17,
+    "name": "Everton",
+    "rate": 0.7059,
+    "safe": 4.5
+   },
+   {
+    "median": 1.5,
+    "n": 17,
     "name": "Fulham",
-    "rate": 0.8125,
+    "rate": 0.7647,
     "safe": 4.5
    },
    {
@@ -908,16 +929,16 @@
    },
    {
     "median": 1.5,
-    "n": 16,
+    "n": 17,
     "name": "Sunderland",
-    "rate": 0.75,
+    "rate": 0.7647,
     "safe": 4.5
    },
    {
     "median": 1.5,
-    "n": 16,
+    "n": 17,
     "name": "Tottenham Hotspur",
-    "rate": 0.875,
+    "rate": 0.8824,
     "safe": 3.5
    },
    {
@@ -947,13 +968,6 @@
     "name": "AC Milan",
     "rate": 0.6875,
     "safe": 5.5
-   },
-   {
-    "median": 1.0,
-    "n": 16,
-    "name": "AFC Bournemouth",
-    "rate": 0.75,
-    "safe": 4.5
    },
    {
     "median": 1.0,
@@ -992,13 +1006,6 @@
    },
    {
     "median": 1.0,
-    "n": 16,
-    "name": "Brentford",
-    "rate": 0.6875,
-    "safe": 4.5
-   },
-   {
-    "median": 1.0,
     "n": 14,
     "name": "Brest",
     "rate": 0.7143,
@@ -1010,13 +1017,6 @@
     "name": "Como",
     "rate": 0.6818,
     "safe": 5.5
-   },
-   {
-    "median": 1.0,
-    "n": 16,
-    "name": "Everton",
-    "rate": 0.6875,
-    "safe": 4.5
    },
    {
     "median": 1.0,
@@ -1153,10 +1153,10 @@
    },
    {
     "median": 0.5,
-    "n": 16,
+    "n": 17,
     "name": "Ipswich Town",
-    "rate": 0.625,
-    "safe": 5.5
+    "rate": 0.6471,
+    "safe": 4.5
    },
    {
     "median": 0.5,
@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-26",
- "last_run": "2026-12-26T16:45:40.189928+00:00",
+ "last_run": "2026-12-26T18:12:24.190043+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -14920,11 +14920,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-19T13:15:37.400452+00:00",
-   "due": 1,
-   "new": 0
-  },
-  {
    "at": "2026-12-19T13:45:55.792861+00:00",
    "due": 4,
    "new": 0
@@ -15173,10 +15168,14 @@
    "at": "2026-12-26T16:45:40.189928+00:00",
    "due": 1,
    "new": 0
+  },
+  {
+   "at": "2026-12-26T18:12:24.190043+00:00",
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
-  "2026-12-26T17:30Z",
   "2026-12-26T20:00Z",
   "2026-12-27T14:00Z",
   "2026-12-27T16:30Z",
@@ -15358,10 +15357,10 @@
    },
    {
     "hits": 5,
-    "n": 16,
+    "n": 17,
     "name": "Everton",
     "qualifies": false,
-    "rate": 0.3125,
+    "rate": 0.29411764705882354,
     "since": null
    },
    {
@@ -15374,18 +15373,18 @@
    },
    {
     "hits": 7,
-    "n": 16,
+    "n": 17,
     "name": "Ipswich Town",
     "qualifies": false,
-    "rate": 0.4375,
+    "rate": 0.4117647058823529,
     "since": null
    },
    {
-    "hits": 3,
-    "n": 16,
+    "hits": 4,
+    "n": 17,
     "name": "Sunderland",
     "qualifies": false,
-    "rate": 0.1875,
+    "rate": 0.23529411764705882,
     "since": null
    },
    {
@@ -15430,18 +15429,18 @@
    },
    {
     "hits": 8,
-    "n": 16,
+    "n": 17,
     "name": "Brentford",
     "qualifies": false,
-    "rate": 0.5,
+    "rate": 0.47058823529411764,
     "since": null
    },
    {
     "hits": 6,
-    "n": 16,
+    "n": 17,
     "name": "Tottenham Hotspur",
     "qualifies": false,
-    "rate": 0.375,
+    "rate": 0.35294117647058826,
     "since": null
    },
    {
@@ -15613,11 +15612,11 @@
     "since": null
    },
    {
-    "hits": 9,
-    "n": 16,
+    "hits": 10,
+    "n": 17,
     "name": "Brighton & Hove Albion",
     "qualifies": false,
-    "rate": 0.5625,
+    "rate": 0.5882352941176471,
     "since": null
    },
    {
@@ -15638,10 +15637,10 @@
    },
    {
     "hits": 8,
-    "n": 16,
+    "n": 17,
     "name": "AFC Bournemouth",
     "qualifies": false,
-    "rate": 0.5,
+    "rate": 0.47058823529411764,
     "since": null
    },
    {
@@ -15806,10 +15805,10 @@
    },
    {
     "hits": 3,
-    "n": 16,
+    "n": 17,
     "name": "Fulham",
     "qualifies": false,
-    "rate": 0.1875,
+    "rate": 0.17647058823529413,
     "since": null
    },
    {
@@ -16247,11 +16246,11 @@
     "since": null
    },
    {
-    "hits": 11,
-    "n": 16,
+    "hits": 12,
+    "n": 17,
     "name": "Everton",
     "qualifies": false,
-    "rate": 0.6875,
+    "rate": 0.7058823529411765,
     "since": null
    },
    {
@@ -16263,19 +16262,19 @@
     "since": null
    },
    {
-    "hits": 10,
-    "n": 16,
+    "hits": 11,
+    "n": 17,
     "name": "Ipswich Town",
     "qualifies": false,
-    "rate": 0.625,
+    "rate": 0.6470588235294118,
     "since": null
    },
    {
-    "hits": 12,
-    "n": 16,
+    "hits": 13,
+    "n": 17,
     "name": "Sunderland",
     "qualifies": false,
-    "rate": 0.75,
+    "rate": 0.7647058823529411,
     "since": null
    },
    {
@@ -16319,19 +16318,19 @@
     "since": null
    },
    {
-    "hits": 11,
-    "n": 16,
+    "hits": 12,
+    "n": 17,
     "name": "Brentford",
     "qualifies": false,
-    "rate": 0.6875,
+    "rate": 0.7058823529411765,
     "since": null
    },
    {
-    "hits": 14,
-    "n": 16,
+    "hits": 15,
+    "n": 17,
     "name": "Tottenham Hotspur",
     "qualifies": true,
-    "rate": 0.875,
+    "rate": 0.8823529411764706,
     "since": "2026-11-21"
    },
    {
@@ -16504,10 +16503,10 @@
    },
    {
     "hits": 11,
-    "n": 16,
+    "n": 17,
     "name": "Brighton & Hove Albion",
     "qualifies": false,
-    "rate": 0.6875,
+    "rate": 0.6470588235294118,
     "since": null
    },
    {
@@ -16527,11 +16526,11 @@
     "since": null
    },
    {
-    "hits": 12,
-    "n": 16,
+    "hits": 13,
+    "n": 17,
     "name": "AFC Bournemouth",
     "qualifies": false,
-    "rate": 0.75,
+    "rate": 0.7647058823529411,
     "since": null
    },
    {
@@ -16696,10 +16695,10 @@
    },
    {
     "hits": 13,
-    "n": 16,
+    "n": 17,
     "name": "Fulham",
     "qualifies": false,
-    "rate": 0.8125,
+    "rate": 0.7647058823529411,
     "since": null
    },
    {
