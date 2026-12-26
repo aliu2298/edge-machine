@@ -19081,14 +19081,14 @@
  ],
  "error": null,
  "lane": "o35_cheap_no_wave",
- "last_run": "2026-12-26T09:04:50.866735+00:00",
+ "last_run": "2026-12-26T15:54:14.571941+00:00",
  "observations": {
-  "at": "2026-12-26T09:04:50.866735+00:00",
+  "at": "2026-12-26T15:54:14.571941+00:00",
   "backfill_left": 0,
   "backfilled": 0,
   "errors": [],
   "new": 0,
-  "waiting": 3
+  "waiting": 2
  },
  "seen": {
   "KXBUNDESLIGATOTAL-26DEC04BMUPAD": "after the lane was retired",
@@ -19193,6 +19193,7 @@
   "KXEPLTOTAL-26DEC20NFOEVE": "after the lane was retired",
   "KXEPLTOTAL-26DEC20SUNCRY": "after the lane was retired",
   "KXEPLTOTAL-26DEC21CFCAVL": "after the lane was retired",
+  "KXEPLTOTAL-26DEC26AVLLEE": "after the lane was retired",
   "KXEPLTOTAL-26NOV01LFCARS": "2026-11-02T11:41:22.679309+00:00",
   "KXEPLTOTAL-26NOV02NEWEVE": "2026-11-03T03:04:22.325628+00:00",
   "KXEPLTOTAL-26NOV06EVECOV": "2026-11-07T01:12:21.026664+00:00",
@@ -19880,6 +19881,7 @@
  },
  "since": "2026-11-01",
  "skips": {
+  "KXSCOTTISHPREMTOTAL-26OCT31DUUHOM": "no over 3.5 market",
   "KXSCOTTISHPREMTOTAL-26OCT31HIBDUN": "no over 3.5 market",
   "KXSCOTTISHPREMTOTAL-26OCT31RFCABE": "no over 3.5 market"
  },
