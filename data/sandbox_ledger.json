@@ -8,13 +8,13 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 260,
-    "picked": 260
+    "offered": 205,
+    "picked": 205
    },
-   "kalshi_venue": 260
+   "kalshi_venue": 205
   },
   "commodities_fav": {
-   "kalshi_venue": 140
+   "kalshi_venue": 110
   },
   "cricket": {
    "kalshi_venue": 13,
@@ -36,7 +36,7 @@
    "kalshi_venue": 30
   },
   "finance": {
-   "kalshi_venue": 31
+   "kalshi_venue": 1
   },
   "mma": {
    "kalshi_venue": 0,
@@ -51,13 +51,13 @@
    "polymarket_us_priced": 12
   },
   "nhl_pl": {
-   "kalshi_venue": 24
+   "kalshi_venue": 25
   },
   "nhl_rest": {
    "kalshi_venue": 36
   },
   "soccer": {
-   "kalshi_venue": 77,
+   "kalshi_venue": 32,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -100,14 +100,14 @@
   },
   "soccer_ftts": {
    "ftts_lineup_lag": {
-    "offered": 20,
+    "offered": 0,
     "picked": 0
    },
    "ftts_market": {
-    "offered": 20,
-    "picked": 20
+    "offered": 0,
+    "picked": 0
    },
-   "kalshi_venue": 20
+   "kalshi_venue": 0
   },
   "soccer_o05": {
    "kalshi_venue": 0,
@@ -311,42 +311,42 @@
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
    "boxing": "2026-12-24T23:05:53+00:00",
-   "commodities": "2026-12-26T05:05:55+00:00",
-   "commodities_fav": "2026-12-26T05:05:55+00:00",
-   "cricket": "2026-12-26T05:05:55+00:00",
-   "crypto": "2026-12-26T05:05:55+00:00",
-   "crypto_fav": "2026-12-26T05:05:55+00:00",
-   "economics": "2026-12-26T05:05:55+00:00",
-   "finance": "2026-12-26T05:05:55+00:00",
+   "commodities": "2026-12-26T05:15:12+00:00",
+   "commodities_fav": "2026-12-26T05:15:12+00:00",
+   "cricket": "2026-12-26T05:15:12+00:00",
+   "crypto": "2026-12-26T05:15:12+00:00",
+   "crypto_fav": "2026-12-26T05:15:12+00:00",
+   "economics": "2026-12-26T05:15:12+00:00",
+   "finance": "2026-12-26T05:15:12+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-26T05:05:55+00:00",
-   "nhl_pl": "2026-12-26T05:05:55+00:00",
-   "nhl_rest": "2026-12-26T05:05:55+00:00",
-   "soccer": "2026-12-26T05:05:55+00:00",
-   "soccer_btts": "2026-12-26T05:05:55+00:00",
+   "nfl": "2026-12-26T05:15:12+00:00",
+   "nhl_pl": "2026-12-26T05:15:12+00:00",
+   "nhl_rest": "2026-12-26T05:15:12+00:00",
+   "soccer": "2026-12-26T05:15:12+00:00",
+   "soccer_btts": "2026-12-26T05:15:12+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-26T05:05:55+00:00",
+   "soccer_corners": "2026-12-26T05:15:12+00:00",
    "soccer_ftts": "2026-12-26T05:05:55+00:00",
-   "soccer_o15": "2026-12-26T05:05:55+00:00",
+   "soccer_o15": "2026-12-26T05:15:12+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-26T05:05:55+00:00",
+   "soccer_o25": "2026-12-26T05:15:12+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-26T05:05:55+00:00",
+   "soccer_p05": "2026-12-26T05:15:12+00:00",
    "soccer_p05_cup": "2026-12-20T19:54:04+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2026-12-26T05:05:55+00:00",
+   "soccer_team1": "2026-12-26T05:15:12+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-26T05:05:55+00:00",
+   "soccer_team2": "2026-12-26T05:15:12+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-26T05:05:55+00:00",
+   "soccer_u35": "2026-12-26T05:15:12+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-26T05:05:55+00:00",
+   "tennis": "2026-12-26T05:15:12+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1436,7 +1436,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-26T05:05:55+00:00",
+   "at": "2026-12-26T05:15:12+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1457,7 +1457,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5768,
+  "runs": 5769,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1469,7 +1469,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-26T05:06:09+00:00"
+  "updated": "2026-12-26T05:15:26+00:00"
  },
  "quotes": [
   {
@@ -228125,39 +228125,6 @@
    "bet": false,
    "date": "2026-12-19",
    "edge": -0.005,
-   "id": "polymarket_us:aec-lfa-brazur-damnel-2026-12-18-brazur-damnel",
-   "label": "Brahyam Zurcher vs Damion Nelson",
-   "liquidity": null,
-   "logged": "2026-12-18T21:57:37+00:00",
-   "market_id": "aec-lfa-brazur-damnel-2026-12-18-brazur-damnel",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.9,
-   "price_b": 0.11,
-   "price_draw": null,
-   "prob_a": 0.895,
-   "result": "b",
-   "settled": "2026-12-19T05:14:25+00:00",
-   "side_a": "Brahyam Zurcher",
-   "side_b": "Damion Nelson",
-   "source": "polymarket_us",
-   "sport": "mma",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-19T00:00:00+00:00",
-   "start_source": "pinnacle",
-   "status": "graded",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/lfa-brazur-damnel-2026-12-18",
-   "venue": "polymarket_us",
-   "venue_start": "2026-12-19T02:00:00+00:00"
-  },
-  {
-   "bet": false,
-   "date": "2026-12-19",
-   "edge": -0.005,
    "id": "polymarket_us:aec-t20icr-bhu-mald-2026-12-19",
    "label": "Bhutan vs Maldives",
    "liquidity": null,
@@ -346504,10 +346471,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 29102,
-   "brier_sum": 5270.820200269763,
+   "brier_n": 29103,
+   "brier_sum": 5271.621225269762,
    "pnl": 0.0,
-   "quotes": 29832,
+   "quotes": 29833,
    "settled": 0,
    "staked": 0.0,
    "won": 0
