@@ -8,9 +8,9 @@
  },
  "error": null,
  "games_through": "2026-12-26",
- "last_live_read": "2026-12-26T20:00:43.217752+00:00",
- "last_run": "2026-12-26T21:00:41.787666+00:00",
- "last_settle": "2026-12-26T21:00:41.787666+00:00",
+ "last_live_read": "2026-12-26T21:30:39.548176+00:00",
+ "last_run": "2026-12-26T21:30:39.548176+00:00",
+ "last_settle": "2026-12-26T21:30:39.548176+00:00",
  "looks": {
   "401909097": {
    "at": "2026-12-25T16:30:41.850592+00:00",
@@ -4502,6 +4502,30 @@
     "4Q under blind": 1
    },
    "game": "CHA @ ATL",
+   "lead_min": 29.3,
+   "night": "2026-12-26",
+   "priced": 12,
+   "skipped": {}
+  },
+  "401910189": {
+   "at": "2026-12-26T21:30:39.548176+00:00",
+   "entered": {
+    "1H over": 1,
+    "1H over blind": 1,
+    "1H under blind": 1,
+    "1Q over blind": 1,
+    "1Q under blind": 1,
+    "2H over": 1,
+    "2H over blind": 1,
+    "2H under blind": 1,
+    "2Q over blind": 1,
+    "2Q under blind": 1,
+    "3Q over blind": 1,
+    "3Q under blind": 1,
+    "4Q over blind": 1,
+    "4Q under blind": 1
+   },
+   "game": "IND @ UTAH",
    "lead_min": 29.3,
    "night": "2026-12-26",
    "priced": 12,
@@ -20004,6 +20028,32 @@
       "CHA": "19/29"
      },
      "ticker": "KXNBA1HTOTAL-26DEC26CHAATL-105"
+    },
+    {
+     "ask": 0.79,
+     "bid": 0.78,
+     "direction": "over",
+     "entered": "2026-12-26T21:30:39.548176+00:00",
+     "game": "IND @ UTAH",
+     "game_id": "401910189",
+     "id": "qlines_1H_over_blind:KXNBA1HTOTAL-26DEC26INDUTA-105",
+     "lead_min": 29.3,
+     "line": 104.5,
+     "night": "2026-12-26",
+     "no_ask": 0.22,
+     "offset": 0,
+     "price": 0.79,
+     "rule": "qlines_1H_over_blind",
+     "rung": 104.5,
+     "section": "1H",
+     "side": "yes",
+     "start": "2026-12-26T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "27/30",
+      "UTAH": "27/31"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC26INDUTA-105"
     }
    ]
   },
@@ -26778,6 +26828,32 @@
       "CHA": "24/29"
      },
      "ticker": "KXNBA1HTOTAL-26DEC26CHAATL-119"
+    },
+    {
+     "ask": 0.32,
+     "bid": 0.31,
+     "direction": "under",
+     "entered": "2026-12-26T21:30:39.548176+00:00",
+     "game": "IND @ UTAH",
+     "game_id": "401910189",
+     "id": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC26INDUTA-119",
+     "lead_min": 29.3,
+     "line": 119.5,
+     "night": "2026-12-26",
+     "no_ask": 0.69,
+     "offset": 1,
+     "price": 0.69,
+     "rule": "qlines_1H_under_blind",
+     "rung": 118.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-12-26T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "20/30",
+      "UTAH": "20/31"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC26INDUTA-119"
     }
    ]
   },
@@ -33831,6 +33907,32 @@
       "CHA": "16/29"
      },
      "ticker": "KXNBA1QTOTAL-26DEC26CHAATL-52"
+    },
+    {
+     "ask": 0.71,
+     "bid": 0.69,
+     "direction": "over",
+     "entered": "2026-12-26T21:30:39.548176+00:00",
+     "game": "IND @ UTAH",
+     "game_id": "401910189",
+     "id": "qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC26INDUTA-53",
+     "lead_min": 29.3,
+     "line": 51.5,
+     "night": "2026-12-26",
+     "no_ask": 0.31,
+     "offset": 1,
+     "price": 0.71,
+     "rule": "qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "yes",
+     "start": "2026-12-26T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "21/30",
+      "UTAH": "23/31"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC26INDUTA-53"
     }
    ]
   },
@@ -40570,6 +40672,32 @@
       "CHA": "19/29"
      },
      "ticker": "KXNBA1QTOTAL-26DEC26CHAATL-60"
+    },
+    {
+     "ask": 0.42,
+     "bid": 0.41,
+     "direction": "under",
+     "entered": "2026-12-26T21:30:39.548176+00:00",
+     "game": "IND @ UTAH",
+     "game_id": "401910189",
+     "id": "qlines_1Q_under_blind:KXNBA1QTOTAL-26DEC26INDUTA-59",
+     "lead_min": 29.3,
+     "line": 59.5,
+     "night": "2026-12-26",
+     "no_ask": 0.59,
+     "offset": 1,
+     "price": 0.59,
+     "rule": "qlines_1Q_under_blind",
+     "rung": 58.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-26T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "20/30",
+      "UTAH": "20/31"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC26INDUTA-59"
     }
    ]
   },
@@ -45641,6 +45769,32 @@
       "CHA": "19/29"
      },
      "ticker": "KXNBA2HTOTAL-26DEC26CHAATL-101"
+    },
+    {
+     "ask": 0.93,
+     "bid": 0.91,
+     "direction": "over",
+     "entered": "2026-12-26T21:30:39.548176+00:00",
+     "game": "IND @ UTAH",
+     "game_id": "401910189",
+     "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC26INDUTA-102",
+     "lead_min": 29.3,
+     "line": 100.5,
+     "night": "2026-12-26",
+     "no_ask": 0.09,
+     "offset": 1,
+     "price": 0.93,
+     "rule": "qlines_2H_over_blind",
+     "rung": 101.5,
+     "section": "2H",
+     "side": "yes",
+     "start": "2026-12-26T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "26/30",
+      "UTAH": "28/31"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC26INDUTA-102"
     }
    ]
   },
@@ -50683,6 +50837,32 @@
       "CHA": "26/29"
      },
      "ticker": "KXNBA2HTOTAL-26DEC26CHAATL-115"
+    },
+    {
+     "ask": 0.63,
+     "bid": 0.6,
+     "direction": "under",
+     "entered": "2026-12-26T21:30:39.548176+00:00",
+     "game": "IND @ UTAH",
+     "game_id": "401910189",
+     "id": "qlines_2H_under_blind:KXNBA2HTOTAL-26DEC26INDUTA-116",
+     "lead_min": 29.3,
+     "line": 115.5,
+     "night": "2026-12-26",
+     "no_ask": 0.4,
+     "offset": 0,
+     "price": 0.4,
+     "rule": "qlines_2H_under_blind",
+     "rung": 115.5,
+     "section": "2H",
+     "side": "no",
+     "start": "2026-12-26T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "20/30",
+      "UTAH": "18/31"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC26INDUTA-116"
     }
    ]
   },
@@ -57046,6 +57226,32 @@
       "CHA": "21/29"
      },
      "ticker": "KXNBA2QTOTAL-26DEC26CHAATL-52"
+    },
+    {
+     "ask": 0.77,
+     "bid": 0.73,
+     "direction": "over",
+     "entered": "2026-12-26T21:30:39.548176+00:00",
+     "game": "IND @ UTAH",
+     "game_id": "401910189",
+     "id": "qlines_2Q_over_blind:KXNBA2QTOTAL-26DEC26INDUTA-51",
+     "lead_min": 29.3,
+     "line": 50.5,
+     "night": "2026-12-26",
+     "no_ask": 0.27,
+     "offset": 0,
+     "price": 0.77,
+     "rule": "qlines_2Q_over_blind",
+     "rung": 50.5,
+     "section": "2Q",
+     "side": "yes",
+     "start": "2026-12-26T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "24/30",
+      "UTAH": "25/31"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC26INDUTA-51"
     }
    ]
   },
@@ -63770,6 +63976,32 @@
       "CHA": "26/29"
      },
      "ticker": "KXNBA2QTOTAL-26DEC26CHAATL-64"
+    },
+    {
+     "ask": 0.23,
+     "bid": 0.19,
+     "direction": "under",
+     "entered": "2026-12-26T21:30:39.548176+00:00",
+     "game": "IND @ UTAH",
+     "game_id": "401910189",
+     "id": "qlines_2Q_under_blind:KXNBA2QTOTAL-26DEC26INDUTA-63",
+     "lead_min": 29.3,
+     "line": 63.5,
+     "night": "2026-12-26",
+     "no_ask": 0.81,
+     "offset": 1,
+     "price": 0.81,
+     "rule": "qlines_2Q_under_blind",
+     "rung": 62.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-12-26T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "22/30",
+      "UTAH": "23/31"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC26INDUTA-63"
     }
    ]
   },
@@ -70149,6 +70381,32 @@
       "CHA": "9/29"
      },
      "ticker": "KXNBA3QTOTAL-26DEC26CHAATL-55"
+    },
+    {
+     "ask": 0.8,
+     "bid": 0.76,
+     "direction": "over",
+     "entered": "2026-12-26T21:30:39.548176+00:00",
+     "game": "IND @ UTAH",
+     "game_id": "401910189",
+     "id": "qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC26INDUTA-55",
+     "lead_min": 29.3,
+     "line": 53.5,
+     "night": "2026-12-26",
+     "no_ask": 0.24,
+     "offset": 1,
+     "price": 0.8,
+     "rule": "qlines_3Q_over_blind",
+     "rung": 54.5,
+     "section": "3Q",
+     "side": "yes",
+     "start": "2026-12-26T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "22/30",
+      "UTAH": "21/31"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC26INDUTA-55"
     }
    ]
   },
@@ -76432,6 +76690,32 @@
       "CHA": "25/29"
      },
      "ticker": "KXNBA3QTOTAL-26DEC26CHAATL-65"
+    },
+    {
+     "ask": 0.33,
+     "bid": 0.3,
+     "direction": "under",
+     "entered": "2026-12-26T21:30:39.548176+00:00",
+     "game": "IND @ UTAH",
+     "game_id": "401910189",
+     "id": "qlines_3Q_under_blind:KXNBA3QTOTAL-26DEC26INDUTA-65",
+     "lead_min": 29.3,
+     "line": 64.5,
+     "night": "2026-12-26",
+     "no_ask": 0.7,
+     "offset": 0,
+     "price": 0.7,
+     "rule": "qlines_3Q_under_blind",
+     "rung": 64.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-26T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "24/30",
+      "UTAH": "26/31"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC26INDUTA-65"
     }
    ]
   },
@@ -82407,6 +82691,32 @@
       "CHA": "18/29"
      },
      "ticker": "KXNBA4QTOTAL-26DEC26CHAATL-50"
+    },
+    {
+     "ask": 0.87,
+     "bid": 0.85,
+     "direction": "over",
+     "entered": "2026-12-26T21:30:39.548176+00:00",
+     "game": "IND @ UTAH",
+     "game_id": "401910189",
+     "id": "qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC26INDUTA-49",
+     "lead_min": 29.3,
+     "line": 48.5,
+     "night": "2026-12-26",
+     "no_ask": 0.15,
+     "offset": 0,
+     "price": 0.87,
+     "rule": "qlines_4Q_over_blind",
+     "rung": 48.5,
+     "section": "4Q",
+     "side": "yes",
+     "start": "2026-12-26T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "22/30",
+      "UTAH": "25/31"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC26INDUTA-49"
     }
    ]
   },
@@ -88963,6 +89273,32 @@
       "CHA": "27/29"
      },
      "ticker": "KXNBA4QTOTAL-26DEC26CHAATL-62"
+    },
+    {
+     "ask": 0.29,
+     "bid": 0.27,
+     "direction": "under",
+     "entered": "2026-12-26T21:30:39.548176+00:00",
+     "game": "IND @ UTAH",
+     "game_id": "401910189",
+     "id": "qlines_4Q_under_blind:KXNBA4QTOTAL-26DEC26INDUTA-63",
+     "lead_min": 29.3,
+     "line": 62.5,
+     "night": "2026-12-26",
+     "no_ask": 0.73,
+     "offset": 0,
+     "price": 0.73,
+     "rule": "qlines_4Q_under_blind",
+     "rung": 62.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2026-12-26T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "24/30",
+      "UTAH": "22/31"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC26INDUTA-63"
     }
    ]
   },
@@ -96622,6 +96958,33 @@
       "CHA": "16/29"
      },
      "ticker": "KXNBA1QTOTAL-26DEC26CHAATL-52"
+    },
+    {
+     "ask": 0.71,
+     "bid": 0.69,
+     "direction": "over",
+     "entered": "2026-12-26T21:30:39.548176+00:00",
+     "faded_from": "qlines_1Q_over_blind",
+     "game": "IND @ UTAH",
+     "game_id": "401910189",
+     "id": "qlines_fade_qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC26INDUTA-53",
+     "lead_min": 29.3,
+     "line": 51.5,
+     "night": "2026-12-26",
+     "no_ask": 0.31,
+     "offset": 1,
+     "price": 0.31,
+     "rule": "qlines_fade_qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-26T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "21/30",
+      "UTAH": "23/31"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC26INDUTA-53"
     }
    ]
   },
@@ -101925,6 +102288,33 @@
       "CHA": "9/29"
      },
      "ticker": "KXNBA3QTOTAL-26DEC26CHAATL-55"
+    },
+    {
+     "ask": 0.8,
+     "bid": 0.76,
+     "direction": "over",
+     "entered": "2026-12-26T21:30:39.548176+00:00",
+     "faded_from": "qlines_3Q_over_blind",
+     "game": "IND @ UTAH",
+     "game_id": "401910189",
+     "id": "qlines_fade_qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC26INDUTA-55",
+     "lead_min": 29.3,
+     "line": 53.5,
+     "night": "2026-12-26",
+     "no_ask": 0.24,
+     "offset": 1,
+     "price": 0.24,
+     "rule": "qlines_fade_qlines_3Q_over_blind",
+     "rung": 54.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-26T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "IND": "22/30",
+      "UTAH": "21/31"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC26INDUTA-55"
     }
    ]
   },
@@ -103036,12 +103426,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-23T20:27:42.434133+00:00",
-   "due": 0,
-   "games": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-23T23:30:40.617116+00:00",
    "due": 3,
    "games": 0,
@@ -103340,6 +103724,12 @@
    "due": 0,
    "games": 1,
    "new": 0
+  },
+  {
+   "at": "2026-12-26T21:30:39.548176+00:00",
+   "due": 1,
+   "games": 0,
+   "new": 14
   }
  ],
  "schedule": [
