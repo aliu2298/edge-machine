@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-26T21:01:02.643455+00:00",
+ "last_run": "2026-12-26T21:30:42.082272+00:00",
  "rules": {
   "R1": {
    "picks": [
@@ -3340,6 +3340,50 @@
      "ticker": "KXNBATEAMTOTAL-26DEC26PORWAS-POR106",
      "title": "Portland over 105.5 points",
      "why": "POR O-D- v WSH O-D- \u00b7 cheapest NO 0.26 at 105.5"
+    },
+    {
+     "game": "401910190",
+     "id": "R4:KXNBATEAMTOTAL-26DEC26NOPBKN-BKN105",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-26T21:30:42.082272+00:00",
+     "match": "NO @ BKN",
+     "price": 0.26,
+     "rule": "R4",
+     "side": "no",
+     "start": "2026-12-26T23:00Z",
+     "status": "open",
+     "strike": 104.5,
+     "team": "BKN",
+     "ticker": "KXNBATEAMTOTAL-26DEC26NOPBKN-BKN105",
+     "title": "Brooklyn over 104.5 points",
+     "why": "BKN O-D- v NO O-D- \u00b7 cheapest NO 0.26 at 104.5"
+    },
+    {
+     "game": "401910190",
+     "id": "R4:KXNBATEAMTOTAL-26DEC26NOPBKN-NOP105",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-26T21:30:42.082272+00:00",
+     "match": "NO @ BKN",
+     "price": 0.29,
+     "rule": "R4",
+     "side": "no",
+     "start": "2026-12-26T23:00Z",
+     "status": "open",
+     "strike": 104.5,
+     "team": "NO",
+     "ticker": "KXNBATEAMTOTAL-26DEC26NOPBKN-NOP105",
+     "title": "New Orleans over 104.5 points",
+     "why": "NO O-D- v BKN O-D- \u00b7 cheapest NO 0.29 at 104.5"
     }
    ]
   },
@@ -8424,16 +8468,55 @@
      "ticker": "KXNBATEAMTOTAL-26DEC26CHAATL-ATL109",
      "title": "Atlanta over 108.5 points",
      "why": "ATL O+D- v CHA O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.50"
+    },
+    {
+     "game": "401910190",
+     "id": "R7:KXNBATEAMTOTAL-26DEC26NOPBKN-BKN115",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-26T21:30:42.082272+00:00",
+     "match": "NO @ BKN",
+     "price": 0.57,
+     "rule": "R7",
+     "side": "no",
+     "start": "2026-12-26T23:00Z",
+     "status": "open",
+     "strike": 114.5,
+     "team": "BKN",
+     "ticker": "KXNBATEAMTOTAL-26DEC26NOPBKN-BKN115",
+     "title": "Brooklyn over 114.5 points",
+     "why": "BKN O-D- v NO O-D- \u00b7 both D\u2212 \u00b7 115+ NO 0.57"
+    },
+    {
+     "game": "401910190",
+     "id": "R7:KXNBATEAMTOTAL-26DEC26NOPBKN-NOP111",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D-",
+      "home": "O-D-",
+      "home_h1": "O-D-"
+     },
+     "logged": "2026-12-26T21:30:42.082272+00:00",
+     "match": "NO @ BKN",
+     "price": 0.48,
+     "rule": "R7",
+     "side": "no",
+     "start": "2026-12-26T23:00Z",
+     "status": "open",
+     "strike": 110.5,
+     "team": "NO",
+     "ticker": "KXNBATEAMTOTAL-26DEC26NOPBKN-NOP111",
+     "title": "New Orleans over 110.5 points",
+     "why": "NO O-D- v BKN O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.48"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-12-23T01:00:47.003876+00:00",
-   "due": 0,
-   "new": 0
-  },
   {
    "at": "2026-12-23T02:00:47.102947+00:00",
    "due": 1,
@@ -8683,6 +8766,11 @@
    "at": "2026-12-26T21:01:02.643455+00:00",
    "due": 1,
    "new": 0
+  },
+  {
+   "at": "2026-12-26T21:30:42.082272+00:00",
+   "due": 2,
+   "new": 4
   }
  ],
  "version": "nba-rules-v1"
