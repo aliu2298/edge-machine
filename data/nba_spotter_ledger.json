@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-26",
  "error": null,
- "last_run": "2026-12-26T16:30:40.313619+00:00",
+ "last_run": "2026-12-26T16:45:50.932264+00:00",
  "looks": {
   "401909097": {
    "at": "2026-12-25T15:45:41.062933+00:00",
@@ -4283,6 +4283,26 @@
    "spread": 4.5,
    "usable": 143
   },
+  "401910187": {
+   "at": "2026-12-26T16:45:50.932264+00:00",
+   "batch": 1,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_minup": 0,
+    "spotter_fade_reb": 1,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "POR @ WSH",
+   "night": "2026-12-26",
+   "out": 65,
+   "skipped": {
+    "outside 5-60c": 79
+   },
+   "spread": 5.5,
+   "usable": 119
+  },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
    "batch": 2,
@@ -7240,6 +7260,37 @@
       "m3"
      ]
     ]
+   },
+   "spotter_hold_threes": {
+    "n": 0,
+    "players": []
+   },
+   "spotter_spike": {
+    "n": 0,
+    "players": []
+   }
+  },
+  "2026-12-26": {
+   "spotter_fade": {
+    "n": 0,
+    "players": []
+   },
+   "spotter_fade_minup": {
+    "n": 0,
+    "players": []
+   },
+   "spotter_fade_reb": {
+    "n": 1,
+    "players": [
+     [
+      "5160992",
+      "reb"
+     ]
+    ]
+   },
+   "spotter_hold": {
+    "n": 0,
+    "players": []
    },
    "spotter_hold_threes": {
     "n": 0,
@@ -14680,7 +14731,62 @@
    "picks": []
   },
   "spotter_fade_minup_control": {
-   "picks": []
+   "picks": [
+    {
+     "bid": 0.45,
+     "edge": 0.1069,
+     "entered": "2026-12-26T16:45:50.932264+00:00",
+     "game": "POR @ WSH",
+     "game_id": "401910187",
+     "id": "spotter_fade_minup_control:KXNBAPRA-26DEC26PORWAS-WASASARR20-20",
+     "lead_min": 74.2,
+     "min_games": 30,
+     "min_up": 0.07,
+     "night": "2026-12-26",
+     "p": 0.6069,
+     "pid": "5160992",
+     "player": "Alex Sarr",
+     "price": 0.55,
+     "rule": "spotter_fade_minup_control",
+     "rung": 20,
+     "side": "no",
+     "start": "2026-12-26T18:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "WSH",
+     "ticker": "KXNBAPRA-26DEC26PORWAS-WASASARR20-20",
+     "unit": "points+rebounds+assists",
+     "why": "fewer shots than last season",
+     "yes_ask": 0.5
+    },
+    {
+     "bid": 0.57,
+     "edge": 0.0601,
+     "entered": "2026-12-26T16:45:50.932264+00:00",
+     "game": "POR @ WSH",
+     "game_id": "401910187",
+     "id": "spotter_fade_minup_control:KXNBAPRA-26DEC26PORWAS-WASADAVIS23-35",
+     "lead_min": 74.2,
+     "min_games": 26,
+     "min_up": -0.42,
+     "night": "2026-12-26",
+     "p": 0.4701,
+     "pid": "6583",
+     "player": "Anthony Davis",
+     "price": 0.43,
+     "rule": "spotter_fade_minup_control",
+     "rung": 35,
+     "side": "no",
+     "start": "2026-12-26T18:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "WSH",
+     "ticker": "KXNBAPRA-26DEC26PORWAS-WASADAVIS23-35",
+     "unit": "points+rebounds+assists",
+     "why": "minutes up on last season",
+     "yes_ask": 0.59
+    }
+   ]
   },
   "spotter_fade_reb": {
    "picks": [
@@ -16229,6 +16335,31 @@
      "unit": "rebounds",
      "why": "came off the bench last game",
      "yes_ask": 0.54
+    },
+    {
+     "bid": 0.56,
+     "edge": 0.0656,
+     "entered": "2026-12-26T16:45:50.932264+00:00",
+     "game": "POR @ WSH",
+     "game_id": "401910187",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC26PORWAS-WASASARR20-6",
+     "lead_min": 74.2,
+     "night": "2026-12-26",
+     "p": 0.4856,
+     "pid": "5160992",
+     "player": "Alex Sarr",
+     "price": 0.44,
+     "rule": "spotter_fade_reb",
+     "rung": 6,
+     "side": "no",
+     "start": "2026-12-26T18:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "WSH",
+     "ticker": "KXNBAREB-26DEC26PORWAS-WASASARR20-6",
+     "unit": "rebounds",
+     "why": "fewer shots than last season",
+     "yes_ask": 0.58
     }
    ]
   },
@@ -17802,6 +17933,34 @@
      "unit": "rebounds",
      "why": "drawn at random from this game's rungs at about the pick's price, NO side",
      "yes_ask": 0.5
+    },
+    {
+     "bid": 0.53,
+     "entered": "2026-12-26T16:45:50.932264+00:00",
+     "game": "POR @ WSH",
+     "game_id": "401910187",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC26PORWAS-PORJHOLIDAY5-4",
+     "lead_min": 74.2,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC26PORWAS-WASASARR20-6",
+     "night": "2026-12-26",
+     "outs": [
+      "Damian Lillard"
+     ],
+     "p": null,
+     "pid": "3995",
+     "player": "Jrue Holiday",
+     "price": 0.47,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-26T18:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "POR",
+     "ticker": "KXNBAREB-26DEC26PORWAS-PORJHOLIDAY5-4",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.54
     }
    ]
   },
@@ -43378,12 +43537,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-22T01:30:47.702121+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-22T01:45:38.734881+00:00",
    "box": 0,
    "due": 1,
@@ -43682,6 +43835,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-26T16:45:50.932264+00:00",
+   "box": 0,
+   "due": 1,
+   "new": 4
   }
  ],
  "schedule": [
