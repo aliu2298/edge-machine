@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-26",
  "error": null,
- "last_run": "2026-12-26T20:30:46.161027+00:00",
+ "last_run": "2026-12-26T20:45:41.747535+00:00",
  "looks": {
   "401909097": {
    "at": "2026-12-25T15:45:41.062933+00:00",
@@ -4322,6 +4322,27 @@
    },
    "spread": -5.5,
    "usable": 115
+  },
+  "401910189": {
+   "at": "2026-12-26T20:45:41.747535+00:00",
+   "batch": 1,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_minup": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "IND @ UTAH",
+   "night": "2026-12-26",
+   "out": 68,
+   "skipped": {
+    "no quote": 1,
+    "outside 5-60c": 74
+   },
+   "spread": 2.5,
+   "usable": 138
   },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
@@ -14813,6 +14834,60 @@
      "unit": "points+rebounds+assists",
      "why": "minutes up on last season",
      "yes_ask": 0.59
+    },
+    {
+     "bid": 0.57,
+     "edge": 0.0541,
+     "entered": "2026-12-26T20:45:41.747535+00:00",
+     "game": "IND @ UTAH",
+     "game_id": "401910189",
+     "id": "spotter_fade_minup_control:KXNBAPRA-26DEC26INDUTA-UTAABAILEY19-20",
+     "lead_min": 74.3,
+     "min_games": 31,
+     "min_up": 0.92,
+     "night": "2026-12-26",
+     "p": 0.4641,
+     "pid": "4873138",
+     "player": "Ace Bailey",
+     "price": 0.43,
+     "rule": "spotter_fade_minup_control",
+     "rung": 20,
+     "side": "no",
+     "start": "2026-12-26T22:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "UTAH",
+     "ticker": "KXNBAPRA-26DEC26INDUTA-UTAABAILEY19-20",
+     "unit": "points+rebounds+assists",
+     "why": "minutes up on last season",
+     "yes_ask": 0.59
+    },
+    {
+     "bid": 0.42,
+     "edge": 0.0538,
+     "entered": "2026-12-26T20:45:41.747535+00:00",
+     "game": "IND @ UTAH",
+     "game_id": "401910189",
+     "id": "spotter_fade_minup_control:KXNBAPRA-26DEC26INDUTA-UTALMARKKANEN23-30",
+     "lead_min": 74.3,
+     "min_games": 15,
+     "min_up": 1.8,
+     "night": "2026-12-26",
+     "p": 0.6238,
+     "pid": "4066336",
+     "player": "Lauri Markkanen",
+     "price": 0.58,
+     "rule": "spotter_fade_minup_control",
+     "rung": 30,
+     "side": "no",
+     "start": "2026-12-26T22:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "UTAH",
+     "ticker": "KXNBAPRA-26DEC26INDUTA-UTALMARKKANEN23-30",
+     "unit": "points+rebounds+assists",
+     "why": "fewer shots than last season",
+     "yes_ask": 0.43
     }
    ]
   },
@@ -17971,6 +18046,7 @@
     {
      "bid": 0.53,
      "entered": "2026-12-26T16:45:50.932264+00:00",
+     "fee_in": 0.0175,
      "game": "POR @ WSH",
      "game_id": "401910187",
      "id": "spotter_fade_reb_blind:KXNBAREB-26DEC26PORWAS-PORJHOLIDAY5-4",
@@ -17981,15 +18057,20 @@
       "Damian Lillard"
      ],
      "p": null,
+     "payout": 0.0,
      "pid": "3995",
      "player": "Jrue Holiday",
      "price": 0.47,
+     "profit": -0.4875,
+     "ret": -1.0,
      "rule": "spotter_fade_reb_blind",
      "rung": 4,
+     "settled": "2026-12-26T20:45:41.747535+00:00",
      "side": "no",
+     "sold": false,
      "start": "2026-12-26T18:00:00+00:00",
      "stat": "reb",
-     "status": "open",
+     "status": "lost",
      "team": "POR",
      "ticker": "KXNBAREB-26DEC26PORWAS-PORJHOLIDAY5-4",
      "unit": "rebounds",
@@ -43571,12 +43652,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-22T12:03:25.046339+00:00",
-   "box": 2,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-22T19:37:16.474353+00:00",
    "box": 0,
    "due": 0,
@@ -43875,10 +43950,15 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-26T20:45:41.747535+00:00",
+   "box": 1,
+   "due": 1,
+   "new": 2
   }
  ],
  "schedule": [
-  "2026-12-26T20:30:00+00:00",
   "2026-12-26T22:00:00+00:00",
   "2026-12-26T23:00:00+00:00",
   "2026-12-27T00:00:00+00:00",
