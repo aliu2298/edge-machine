@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T11:07Z",
+ "generated": "2026-12-26T12:07Z",
  "lane_note": "own-state lanes: each entry as a trade after fees (the lane's own fill, the sells it logged, the unsold remainder at the market's settled result); a bet is flat when exited at cost (within +-2% before or after fees), won above +2% after fees, else lost. Entries with a tip before 2026-11-06 18:07Z are reconstructed from the exchange order list; later ones use the sell fills the follower logged",
  "lanes": {
   "arg_dip": [
@@ -7119,7 +7119,17 @@
   },
   "corners_fav_fade|soccer_corners": {
    "entered": "2026-12-22T23:35:15+00:00",
-   "orders": [],
+   "orders": [
+    {
+     "at": "2026-12-26",
+     "id": "corners_fav_fade:KXEPLCORNERS-26DEC26IPSBRE-11",
+     "ko": "2026-12-26T15:00",
+     "r": null,
+     "side": "yes",
+     "st": "open",
+     "w": 1.0
+    }
+   ],
    "refused": {}
   },
   "econ_nc_yes|econ_daily": {
@@ -8813,7 +8823,7 @@
     "at": "2026-11-03",
     "id": "commod_fav_band:KXWTI-26NOV0314-T94.99",
     "ko": "2026-11-03T19:30",
-    "r": 0.294,
+    "r": 0.2942,
     "side": "yes",
     "st": "won"
    },
@@ -8821,7 +8831,7 @@
     "at": "2026-11-03",
     "id": "commod_fav_band:KXSILVERD-26NOV0317-T49.50",
     "ko": "2026-11-03T22:00",
-    "r": 0.3272,
+    "r": 0.3273,
     "side": "yes",
     "st": "won"
    },
