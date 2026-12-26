@@ -96,8 +96,8 @@
    "price": 0.41
   },
   "corners_fav_fade_all:KXEPLCORNERS-26DEC26NEWMCI-12": {
-   "at": "2026-12-26T19:03:07+00:00",
-   "lead_min": 56.9,
+   "at": "2026-12-26T19:18:12+00:00",
+   "lead_min": 41.8,
    "price": 0.38
   },
   "corners_fav_fade_all:KXEPLCORNERS-26DEC26TOTBOU-12": {
@@ -190,10 +190,20 @@
    "lead_min": 5.8,
    "price": 0.94
   },
+  "crypto_fav_band_below:KXBTCD-26DEC2617-T49749.99": {
+   "at": "2026-12-26T19:18:12+00:00",
+   "lead_min": 46.8,
+   "price": 0.84
+  },
   "crypto_fav_band_below:KXETHD-26DEC1617-T1349.99": {
    "at": "2026-12-16T20:04:04+00:00",
    "lead_min": 0.9,
    "price": 0.4
+  },
+  "crypto_fav_band_below:KXETHD-26DEC2617-T1589.99": {
+   "at": "2026-12-26T19:18:12+00:00",
+   "lead_min": 46.8,
+   "price": 0.9
   },
   "crypto_fav_band_below:KXHYPED-26DEC1817-T65.9999": {
    "at": "2026-12-18T19:51:04+00:00",
@@ -236,5 +246,5 @@
    "price": 0.25
   }
  },
- "updated": "2026-12-26T19:03:07+00:00"
+ "updated": "2026-12-26T19:18:12+00:00"
 }
