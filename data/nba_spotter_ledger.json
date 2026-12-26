@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-26",
  "error": null,
- "last_run": "2026-12-26T23:30:53.921969+00:00",
+ "last_run": "2026-12-26T23:45:40.008086+00:00",
  "looks": {
   "401909097": {
    "at": "2026-12-25T15:45:41.062933+00:00",
@@ -4385,6 +4385,48 @@
    },
    "spread": -3.5,
    "usable": 150
+  },
+  "401910192": {
+   "at": "2026-12-26T23:45:40.008086+00:00",
+   "batch": 2,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_minup": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "DET @ CHI",
+   "night": "2026-12-26",
+   "out": 68,
+   "skipped": {
+    "outside 5-60c": 81,
+    "wide": 2
+   },
+   "spread": 4.5,
+   "usable": 154
+  },
+  "401910193": {
+   "at": "2026-12-26T23:45:40.008086+00:00",
+   "batch": 2,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_minup": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "PHX @ DAL",
+   "night": "2026-12-26",
+   "out": 68,
+   "skipped": {
+    "no quote": 4,
+    "outside 5-60c": 73
+   },
+   "spread": -2.5,
+   "usable": 146
   },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
@@ -15253,6 +15295,66 @@
      "unit": "points+rebounds+assists",
      "why": "minutes up on last season",
      "yes_ask": 0.53
+    },
+    {
+     "bid": 0.44,
+     "edge": 0.0665,
+     "entered": "2026-12-26T23:45:40.008086+00:00",
+     "game": "DET @ CHI",
+     "game_id": "401910192",
+     "id": "spotter_fade_minup_control:KXNBAPRA-26DEC26DETCHI-DETPREED7-20",
+     "lead_min": 74.3,
+     "min_games": 24,
+     "min_up": -5.98,
+     "night": "2026-12-26",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": 0.5965,
+     "pid": "4278562",
+     "player": "Paul Reed",
+     "price": 0.56,
+     "rule": "spotter_fade_minup_control",
+     "rung": 20,
+     "side": "no",
+     "start": "2026-12-27T01:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBAPRA-26DEC26DETCHI-DETPREED7-20",
+     "unit": "points+rebounds+assists",
+     "why": "minutes up on last season",
+     "yes_ask": 0.47
+    },
+    {
+     "bid": 0.59,
+     "edge": 0.0614,
+     "entered": "2026-12-26T23:45:40.008086+00:00",
+     "game": "DET @ CHI",
+     "game_id": "401910192",
+     "id": "spotter_fade_minup_control:KXNBAPRA-26DEC26DETCHI-DETKHUERTERSF-15",
+     "lead_min": 74.3,
+     "min_games": 29,
+     "min_up": 0.07,
+     "night": "2026-12-26",
+     "outs": [
+      "Cade Cunningham"
+     ],
+     "p": 0.4614,
+     "pid": "4066372",
+     "player": "Kevin Huerter",
+     "price": 0.41,
+     "rule": "spotter_fade_minup_control",
+     "rung": 15,
+     "side": "no",
+     "start": "2026-12-27T01:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "DET",
+     "ticker": "KXNBAPRA-26DEC26DETCHI-DETKHUERTERSF-15",
+     "unit": "points+rebounds+assists",
+     "why": "minutes up on last season",
+     "yes_ask": 0.6
     }
    ]
   },
@@ -44067,12 +44169,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-22T23:57:24.664115+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-23T02:00:47.092398+00:00",
    "box": 0,
    "due": 0,
@@ -44371,6 +44467,12 @@
    "box": 1,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-26T23:45:40.008086+00:00",
+   "box": 0,
+   "due": 2,
+   "new": 2
   }
  ],
  "schedule": [
