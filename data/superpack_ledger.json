@@ -1506,6 +1506,10 @@
    "mirror": "entered",
    "pool": "entered"
   },
+  "[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXEPLCORNERS-26DEC26IPSBRE-11\", \"a\"]]": {
+   "at": "2026-12-26T11:06:07.913089+00:00",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXLALIGACORNERS-26DEC05BARRCC-11\", \"a\"]]": {
    "at": "2026-12-05T16:03:57.930676+00:00",
    "pool": "entered"
@@ -1664,6 +1668,20 @@
   },
   "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC26AVLLEE-11\", \"a\"]]": {
    "at": "2026-12-26T08:36:19.117635+00:00",
+   "pool": "entered"
+  },
+  "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC26EVESUN-11\", \"a\"]]": {
+   "at": "2026-12-26T11:06:07.913089+00:00",
+   "mirror": "entered",
+   "pool": "entered"
+  },
+  "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC26IPSBRE-11\", \"a\"]]": {
+   "at": "2026-12-26T11:06:07.913089+00:00",
+   "pool": "duplicate"
+  },
+  "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC26TOTBOU-12\", \"a\"]]": {
+   "at": "2026-12-26T11:06:07.913089+00:00",
+   "entries": "entered",
    "pool": "entered"
   },
   "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC05BARRCC-11\", \"a\"]]": {
@@ -14779,11 +14797,100 @@
    "sport": "Commodities",
    "src": "daily",
    "status": "open"
+  },
+  {
+   "contract": "KXEPLCORNERS-26DEC26TOTBOU-12",
+   "entered_at": "2026-12-26T11:06:07.913089+00:00",
+   "entities": [
+    "Tottenham Hotspur",
+    "AFC Bournemouth"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC26TOTBOU-12\", \"a\"]]",
+   "lane": "corners_fav_fade_all",
+   "logged": "2026-12-26T11:05:48+00:00",
+   "matched": [
+    "AFC Bournemouth",
+    "Tottenham Hotspur"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC26TOTBOU-12\", \"a\"]]",
+   "price": 0.38,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": {
+    "as_of": "2026-12-26T11:05:48+00:00",
+    "names": [
+     {
+      "bets": 12,
+      "name": "AFC Bournemouth",
+      "profit": 10.9474,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 14,
+      "name": "Hull City",
+      "profit": 10.2242,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Real Sociedad",
+      "profit": 8.9028,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 74,
+      "name": "AAA gas",
+      "profit": 7.738,
+      "sport": "Commodities"
+     },
+     {
+      "bets": 9,
+      "name": "Real Betis",
+      "profit": 6.8449,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 11,
+      "name": "Tottenham Hotspur",
+      "profit": 6.6156,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 20,
+      "name": "Ethereum",
+      "profit": 5.5851,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 9,
+      "name": "Rayo Vallecano",
+      "profit": 5.4646,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 63,
+      "name": "Bitcoin",
+      "profit": 5.0072,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 7,
+      "name": "Bayern Munich",
+      "profit": 4.9664,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
   }
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-26T10:51:08.094177+00:00",
+ "last_run": "2026-12-26T11:06:07.913089+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -21095,6 +21202,94 @@
    "sport": "Crypto",
    "src": "sandbox",
    "status": "won"
+  },
+  {
+   "contract": "KXEPLCORNERS-26DEC26EVESUN-11",
+   "entered_at": "2026-12-26T11:06:07.913089+00:00",
+   "entities": [
+    "Everton",
+    "Sunderland"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC26EVESUN-11\", \"a\"]]",
+   "lane": "corners_fav_fade_all",
+   "logged": "2026-12-26T11:05:48+00:00",
+   "matched": [
+    "Everton"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC26EVESUN-11\", \"a\"]]",
+   "price": 0.39,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": {
+    "as_of": "2026-12-26T11:05:48+00:00",
+    "names": [
+     {
+      "bets": 8,
+      "name": "Manchester United",
+      "profit": -6.0295,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 5,
+      "name": "Crystal Palace",
+      "profit": -5.0,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Werder Bremen",
+      "profit": -4.8966,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 10,
+      "name": "Osasuna",
+      "profit": -4.1088,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Napoli",
+      "profit": -4.0907,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 11,
+      "name": "Barcelona",
+      "profit": -3.806,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 23,
+      "name": "HYPE",
+      "profit": -3.2401,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 10,
+      "name": "Everton",
+      "profit": -3.1172,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Newcastle United",
+      "profit": -2.5743,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "St. Louis CITY SC",
+      "profit": -2.4131,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
   }
  ],
  "pool": [
@@ -43231,6 +43426,81 @@
    ],
    "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC26AVLLEE-11\", \"a\"]]",
    "price": 0.41,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLCORNERS-26DEC26IPSBRE-11",
+   "entered_at": "2026-12-26T11:06:07.913089+00:00",
+   "entities": [
+    "Ipswich Town",
+    "Brentford"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXEPLCORNERS-26DEC26IPSBRE-11\", \"a\"]]",
+   "lane": "corners_fav_fade",
+   "logged": "2026-12-26T11:05:48+00:00",
+   "matched": [
+    "Brentford",
+    "Ipswich Town"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXEPLCORNERS-26DEC26IPSBRE-11\", \"a\"]]",
+   "price": 0.41,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLCORNERS-26DEC26EVESUN-11",
+   "entered_at": "2026-12-26T11:06:07.913089+00:00",
+   "entities": [
+    "Everton",
+    "Sunderland"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC26EVESUN-11\", \"a\"]]",
+   "lane": "corners_fav_fade_all",
+   "logged": "2026-12-26T11:05:48+00:00",
+   "matched": [
+    "Everton",
+    "Sunderland"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC26EVESUN-11\", \"a\"]]",
+   "price": 0.39,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLCORNERS-26DEC26TOTBOU-12",
+   "entered_at": "2026-12-26T11:06:07.913089+00:00",
+   "entities": [
+    "Tottenham Hotspur",
+    "AFC Bournemouth"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC26TOTBOU-12\", \"a\"]]",
+   "lane": "corners_fav_fade_all",
+   "logged": "2026-12-26T11:05:48+00:00",
+   "matched": [
+    "AFC Bournemouth",
+    "Tottenham Hotspur"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC26TOTBOU-12\", \"a\"]]",
+   "price": 0.38,
    "profit": null,
    "scope": "soccer_corners",
    "settled": null,
