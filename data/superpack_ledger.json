@@ -14795,9 +14795,9 @@
    ],
    "pid": "[\"daily\", \"econ_nc_yes\", [\"KXAAAGASD-26DEC26-3.3500\", \"yes\"]]",
    "price": 0.94,
-   "profit": null,
+   "profit": 0.0594,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-26T19:27:49.263144+00:00",
    "side": "yes",
    "snapshot": {
     "as_of": "2026-12-26T04:01:27.302341+00:00",
@@ -14866,7 +14866,7 @@
    },
    "sport": "Commodities",
    "src": "daily",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXEPLCORNERS-26DEC26TOTBOU-12",
@@ -15311,7 +15311,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-26T19:29:56.976856+00:00",
+ "last_run": "2026-12-26T19:38:42.879831+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -44086,14 +44086,14 @@
    ],
    "pid": "[\"daily\", \"econ_nc_yes\", [\"KXAAAGASD-26DEC26-3.3500\", \"yes\"]]",
    "price": 0.94,
-   "profit": null,
+   "profit": 0.0594,
    "scope": null,
-   "settled": null,
+   "settled": "2026-12-26T19:27:49.263144+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Commodities",
    "src": "daily",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXEPLCORNERS-26DEC26AVLLEE-11",
