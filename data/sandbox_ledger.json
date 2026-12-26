@@ -8,29 +8,29 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 260,
-    "picked": 260
+    "offered": 270,
+    "picked": 270
    },
-   "kalshi_venue": 260
+   "kalshi_venue": 270
   },
   "commodities_fav": {
-   "kalshi_venue": 150
+   "kalshi_venue": 130
   },
   "cricket": {
    "kalshi_venue": 10,
    "polymarket_us": 6,
    "polymarket_us_listed": 6,
-   "polymarket_us_priced": 3
+   "polymarket_us_priced": 4
   },
   "crypto": {
    "kalshi_venue": 80
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 195,
+    "offered": 275,
     "picked": 0
    },
-   "kalshi_venue": 195
+   "kalshi_venue": 275
   },
   "economics": {
    "kalshi_venue": 30
@@ -57,7 +57,7 @@
    "kalshi_venue": 36
   },
   "soccer": {
-   "kalshi_venue": 61,
+   "kalshi_venue": 41,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -90,7 +90,7 @@
    },
    "corners_fav_fade_all": {
     "offered": 70,
-    "picked": 0
+    "picked": 1
    },
    "corners_market": {
     "offered": 70,
@@ -311,42 +311,42 @@
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
    "boxing": "2026-12-24T23:05:53+00:00",
-   "commodities": "2026-12-26T08:14:02+00:00",
-   "commodities_fav": "2026-12-26T08:14:02+00:00",
-   "cricket": "2026-12-26T08:14:02+00:00",
-   "crypto": "2026-12-26T08:14:02+00:00",
-   "crypto_fav": "2026-12-26T08:14:02+00:00",
-   "economics": "2026-12-26T08:14:02+00:00",
-   "finance": "2026-12-26T08:14:02+00:00",
+   "commodities": "2026-12-26T08:36:07+00:00",
+   "commodities_fav": "2026-12-26T08:36:07+00:00",
+   "cricket": "2026-12-26T08:36:07+00:00",
+   "crypto": "2026-12-26T08:36:07+00:00",
+   "crypto_fav": "2026-12-26T08:36:07+00:00",
+   "economics": "2026-12-26T08:36:07+00:00",
+   "finance": "2026-12-26T08:36:07+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-26T08:14:02+00:00",
-   "nhl_pl": "2026-12-26T08:14:02+00:00",
-   "nhl_rest": "2026-12-26T08:14:02+00:00",
-   "soccer": "2026-12-26T08:14:02+00:00",
-   "soccer_btts": "2026-12-26T08:14:02+00:00",
+   "nfl": "2026-12-26T08:36:07+00:00",
+   "nhl_pl": "2026-12-26T08:36:07+00:00",
+   "nhl_rest": "2026-12-26T08:36:07+00:00",
+   "soccer": "2026-12-26T08:36:07+00:00",
+   "soccer_btts": "2026-12-26T08:36:07+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-26T08:14:02+00:00",
-   "soccer_ftts": "2026-12-26T08:14:02+00:00",
-   "soccer_o15": "2026-12-26T08:14:02+00:00",
+   "soccer_corners": "2026-12-26T08:36:07+00:00",
+   "soccer_ftts": "2026-12-26T08:36:07+00:00",
+   "soccer_o15": "2026-12-26T08:36:07+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-26T08:14:02+00:00",
+   "soccer_o25": "2026-12-26T08:36:07+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-26T08:14:02+00:00",
+   "soccer_p05": "2026-12-26T08:36:07+00:00",
    "soccer_p05_cup": "2026-12-20T19:54:04+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2026-12-26T08:14:02+00:00",
+   "soccer_team1": "2026-12-26T08:36:07+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-26T08:14:02+00:00",
+   "soccer_team2": "2026-12-26T08:36:07+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-26T08:14:02+00:00",
+   "soccer_u35": "2026-12-26T08:36:07+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-26T08:14:02+00:00",
+   "tennis": "2026-12-26T08:36:07+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -784,6 +784,13 @@
      "league": "Premier League",
      "reason": "no clear favourite: 0.47 de-vigged, under 0.55",
      "start": "2026-12-21T20:00:00+00:00"
+    },
+    "kalshi:26DEC26AVLLEE": {
+     "at": "2026-12-26T08:36:07.102182+00:00",
+     "label": "Aston Villa v Leeds United",
+     "league": "Premier League",
+     "reason": "no clear favourite: 0.45 de-vigged, under 0.55",
+     "start": "2026-12-26T12:30:00+00:00"
     }
    },
    "corners_fav_fade_all": {
@@ -1436,7 +1443,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-26T08:14:02+00:00",
+   "at": "2026-12-26T08:36:07+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1457,7 +1464,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5779,
+  "runs": 5780,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1469,7 +1476,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-26T08:14:12+00:00"
+  "updated": "2026-12-26T08:36:18+00:00"
  },
  "quotes": [
   {
@@ -218379,39 +218386,6 @@
   {
    "bet": false,
    "date": "2026-12-19",
-   "edge": -0.01,
-   "id": "polymarket_us:aec-atp-marsha-jamtro-2026-12-18",
-   "label": "Marat Sharipov vs James Kent Trotter",
-   "liquidity": null,
-   "logged": "2026-12-18T15:54:13+00:00",
-   "market_id": "aec-atp-marsha-jamtro-2026-12-18",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.72,
-   "price_b": 0.3,
-   "price_draw": null,
-   "prob_a": 0.71,
-   "result": "a",
-   "settled": "2026-12-19T08:22:06+00:00",
-   "side_a": "Marat Sharipov",
-   "side_b": "James Kent Trotter",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.02,
-   "stake": 0.0,
-   "start": "2026-12-19T06:10:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/atp-marsha-jamtro-2026-12-18",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-19",
    "edge": -0.005,
    "id": "polymarket_us:aec-atp-giotab-gabdeb-2026-12-19",
    "label": "Giorgio Tabacco vs Gabriel Debru",
@@ -228282,40 +228256,6 @@
    "untraded": false,
    "url": "https://kalshi.com/markets/kxaaagascdmd",
    "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-19",
-   "edge": -0.025,
-   "id": "polymarket_us:aec-utr-yasnee-tumkri-2026-12-19",
-   "label": "Yashpaul, Neeraj vs Tumbas Kajgo, Kristian",
-   "liquidity": null,
-   "logged": "2026-12-19T00:04:46+00:00",
-   "market_id": "aec-utr-yasnee-tumkri-2026-12-19",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.42,
-   "price_b": 0.63,
-   "price_draw": null,
-   "prob_a": 0.395,
-   "result": "a",
-   "settled": "2026-12-19T08:29:50+00:00",
-   "side_a": "Yashpaul, Neeraj",
-   "side_b": "Tumbas Kajgo, Kristian",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.05,
-   "stake": 0.0,
-   "start": "2026-12-19T05:30:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "utr",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/utr-yasnee-tumkri-2026-12-19",
-   "venue": "polymarket_us",
    "venue_start": null
   },
   {
@@ -345438,6 +345378,46 @@
    "url": "https://polymarket.us/event/bblcr-sty-mre-2026-12-27",
    "venue": "polymarket_us",
    "venue_start": null
+  },
+  {
+   "bet": true,
+   "close_at": "2026-12-26T08:36:07+00:00",
+   "close_price": 0.41,
+   "date": "2026-12-26",
+   "edge": null,
+   "espn_away": "Leeds United",
+   "espn_home": "Aston Villa",
+   "event": "KXEPLCORNERS-26DEC26AVLLEE",
+   "id": "corners_fav_fade_all:KXEPLCORNERS-26DEC26AVLLEE-11",
+   "kalshi_title": "11+ corners",
+   "label": "Aston Villa v Leeds United: 11+ corners",
+   "league": "Premier League",
+   "liquidity": null,
+   "logged": "2026-12-26T08:36:07+00:00",
+   "market_id": "KXEPLCORNERS-26DEC26AVLLEE-11",
+   "pick": "a",
+   "pnl": 0.0,
+   "price": 0.41,
+   "price_a": 0.41,
+   "price_b": 0.6,
+   "price_draw": null,
+   "prob_a": null,
+   "result": null,
+   "settled": null,
+   "side_a": "Yes",
+   "side_b": "No",
+   "source": "corners_fav_fade_all",
+   "sport": "soccer_corners",
+   "spread": null,
+   "stake": 100.0,
+   "start": "2026-12-26T12:30:00+00:00",
+   "start_source": "espn",
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxeplcorners",
+   "venue": "kalshi_binary",
+   "venue_start": null
   }
  ],
  "retired": {
@@ -345963,10 +345943,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 29120,
-   "brier_sum": 5273.922725269763,
+   "brier_n": 29122,
+   "brier_sum": 5274.372850269763,
    "pnl": 0.0,
-   "quotes": 29850,
+   "quotes": 29852,
    "settled": 0,
    "staked": 0.0,
    "won": 0
