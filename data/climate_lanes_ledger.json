@@ -3,7 +3,7 @@
  "forecast_errors": {
   "KXHIGHTMIN-26DEC19": "[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:2581)"
  },
- "last_run": "2026-12-25T03:00:43.357133+00:00",
+ "last_run": "2026-12-26T03:00:57.729603+00:00",
  "nights": {
   "2026-11-15": {
    "errors": [],
@@ -249,6 +249,12 @@
    "errors": [],
    "first_run": "2026-12-25T03:00:43.357133+00:00",
    "lag_min": 0.7,
+   "rows": 0
+  },
+  "2026-12-26": {
+   "errors": [],
+   "first_run": "2026-12-26T03:00:57.729603+00:00",
+   "lag_min": 1.0,
    "rows": 0
   }
  },
