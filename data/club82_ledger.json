@@ -570,9 +570,9 @@
    },
    {
     "median": -0.5,
-    "n": 22,
+    "n": 23,
     "name": "Manchester United",
-    "rate": 0.3636,
+    "rate": 0.3913,
     "safe": null
    },
    {
@@ -591,9 +591,9 @@
    },
    {
     "median": -0.5,
-    "n": 16,
+    "n": 17,
     "name": "Nottingham Forest",
-    "rate": 0.375,
+    "rate": 0.3529,
     "safe": null
    },
    {
@@ -901,9 +901,9 @@
    },
    {
     "median": 1.5,
-    "n": 16,
+    "n": 17,
     "name": "Nottingham Forest",
-    "rate": 0.6875,
+    "rate": 0.7059,
     "safe": 4.5
    },
    {
@@ -1209,6 +1209,13 @@
    },
    {
     "median": 0.5,
+    "n": 23,
+    "name": "Manchester United",
+    "rate": 0.5217,
+    "safe": 5.5
+   },
+   {
+    "median": 0.5,
     "n": 14,
     "name": "Marseille",
     "rate": 0.6429,
@@ -1309,13 +1316,6 @@
     "median": 0.0,
     "n": 14,
     "name": "Hamburg SV",
-    "rate": 0.5,
-    "safe": 5.5
-   },
-   {
-    "median": 0.0,
-    "n": 22,
-    "name": "Manchester United",
     "rate": 0.5,
     "safe": 5.5
    },
@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2026-12-27",
- "last_run": "2026-12-27T18:15:43.692278+00:00",
+ "last_run": "2026-12-27T20:48:15.566973+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -14920,11 +14920,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-19T22:13:54.853389+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-20T01:04:19.962211+00:00",
    "due": 0,
    "new": 0
@@ -15173,11 +15168,14 @@
    "at": "2026-12-27T18:15:43.692278+00:00",
    "due": 1,
    "new": 0
+  },
+  {
+   "at": "2026-12-27T20:48:15.566973+00:00",
+   "due": 0,
+   "new": 0
   }
  ],
- "schedule": [
-  "2026-12-27T19:00Z"
- ],
+ "schedule": [],
  "skips": {
   "tt15:2026-12-05T14:30Z:RB Leipzig v Mainz:away": {
    "at": "2026-12-05T13:45:29.913813+00:00",
@@ -15345,11 +15343,11 @@
     "since": null
    },
    {
-    "hits": 8,
-    "n": 22,
+    "hits": 9,
+    "n": 23,
     "name": "Manchester United",
     "qualifies": false,
-    "rate": 0.36363636363636365,
+    "rate": 0.391304347826087,
     "since": null
    },
    {
@@ -15386,10 +15384,10 @@
    },
    {
     "hits": 6,
-    "n": 16,
+    "n": 17,
     "name": "Nottingham Forest",
     "qualifies": false,
-    "rate": 0.375,
+    "rate": 0.35294117647058826,
     "since": null
    },
    {
@@ -16235,11 +16233,11 @@
     "since": null
    },
    {
-    "hits": 11,
-    "n": 22,
+    "hits": 12,
+    "n": 23,
     "name": "Manchester United",
     "qualifies": false,
-    "rate": 0.5,
+    "rate": 0.5217391304347826,
     "since": null
    },
    {
@@ -16275,11 +16273,11 @@
     "since": null
    },
    {
-    "hits": 11,
-    "n": 16,
+    "hits": 12,
+    "n": 17,
     "name": "Nottingham Forest",
     "qualifies": false,
-    "rate": 0.6875,
+    "rate": 0.7058823529411765,
     "since": null
    },
    {
