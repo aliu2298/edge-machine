@@ -8,13 +8,13 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 200,
-    "picked": 200
+    "offered": 375,
+    "picked": 375
    },
-   "kalshi_venue": 200
+   "kalshi_venue": 375
   },
   "commodities_fav": {
-   "kalshi_venue": 100
+   "kalshi_venue": 270
   },
   "cricket": {
    "kalshi_venue": 5,
@@ -27,16 +27,16 @@
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 235,
+    "offered": 275,
     "picked": 0
    },
-   "kalshi_venue": 235
+   "kalshi_venue": 275
   },
   "economics": {
    "kalshi_venue": 30
   },
   "finance": {
-   "kalshi_venue": 31
+   "kalshi_venue": 30
   },
   "mma": {
    "kalshi_venue": 0,
@@ -46,9 +46,9 @@
   },
   "nfl": {
    "kalshi_venue": 1,
-   "polymarket_us": 11,
-   "polymarket_us_listed": 11,
-   "polymarket_us_priced": 11
+   "polymarket_us": 10,
+   "polymarket_us_listed": 10,
+   "polymarket_us_priced": 10
   },
   "nhl_pl": {
    "kalshi_venue": 17
@@ -57,7 +57,7 @@
    "kalshi_venue": 31
   },
   "soccer": {
-   "kalshi_venue": 42,
+   "kalshi_venue": 44,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -85,18 +85,18 @@
   },
   "soccer_corners": {
    "corners_fav_fade": {
-    "offered": 42,
+    "offered": 49,
     "picked": 0
    },
    "corners_fav_fade_all": {
-    "offered": 42,
+    "offered": 49,
     "picked": 0
    },
    "corners_market": {
-    "offered": 42,
-    "picked": 42
+    "offered": 49,
+    "picked": 49
    },
-   "kalshi_venue": 42
+   "kalshi_venue": 49
   },
   "soccer_ftts": {
    "ftts_lineup_lag": {
@@ -294,8 +294,8 @@
   "tennis": {
    "kalshi_venue": 0,
    "polymarket_us": 40,
-   "polymarket_us_listed": 120,
-   "polymarket_us_priced": 7
+   "polymarket_us_listed": 117,
+   "polymarket_us_priced": 9
   },
   "tennis_combo": {
    "combo": 0,
@@ -311,42 +311,42 @@
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
    "boxing": "2026-12-24T23:05:53+00:00",
-   "commodities": "2026-12-27T01:05:26+00:00",
-   "commodities_fav": "2026-12-27T01:05:26+00:00",
-   "cricket": "2026-12-27T01:05:26+00:00",
-   "crypto": "2026-12-27T01:05:26+00:00",
-   "crypto_fav": "2026-12-27T01:05:26+00:00",
-   "economics": "2026-12-27T01:05:26+00:00",
-   "finance": "2026-12-27T01:05:26+00:00",
+   "commodities": "2026-12-27T01:13:48+00:00",
+   "commodities_fav": "2026-12-27T01:13:48+00:00",
+   "cricket": "2026-12-27T01:13:48+00:00",
+   "crypto": "2026-12-27T01:13:48+00:00",
+   "crypto_fav": "2026-12-27T01:13:48+00:00",
+   "economics": "2026-12-27T01:13:48+00:00",
+   "finance": "2026-12-27T01:13:48+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-27T01:05:26+00:00",
-   "nhl_pl": "2026-12-27T01:05:26+00:00",
-   "nhl_rest": "2026-12-27T01:05:26+00:00",
-   "soccer": "2026-12-27T01:05:26+00:00",
-   "soccer_btts": "2026-12-27T01:05:26+00:00",
+   "nfl": "2026-12-27T01:13:48+00:00",
+   "nhl_pl": "2026-12-27T01:13:48+00:00",
+   "nhl_rest": "2026-12-27T01:13:48+00:00",
+   "soccer": "2026-12-27T01:13:48+00:00",
+   "soccer_btts": "2026-12-27T01:13:48+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-27T01:05:26+00:00",
-   "soccer_ftts": "2026-12-27T01:05:26+00:00",
-   "soccer_o15": "2026-12-27T01:05:26+00:00",
+   "soccer_corners": "2026-12-27T01:13:48+00:00",
+   "soccer_ftts": "2026-12-27T01:13:48+00:00",
+   "soccer_o15": "2026-12-27T01:13:48+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-27T01:05:26+00:00",
+   "soccer_o25": "2026-12-27T01:13:48+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-27T01:05:26+00:00",
+   "soccer_p05": "2026-12-27T01:13:48+00:00",
    "soccer_p05_cup": "2026-12-20T19:54:04+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2026-12-27T01:05:26+00:00",
+   "soccer_team1": "2026-12-27T01:13:48+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-27T01:05:26+00:00",
+   "soccer_team2": "2026-12-27T01:13:48+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-27T01:05:26+00:00",
+   "soccer_u35": "2026-12-27T01:13:48+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-27T01:05:26+00:00",
+   "tennis": "2026-12-27T01:13:48+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1492,7 +1492,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-27T01:05:26+00:00",
+   "at": "2026-12-27T01:13:48+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1513,7 +1513,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5849,
+  "runs": 5850,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1525,7 +1525,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-27T01:05:36+00:00"
+  "updated": "2026-12-27T01:13:58+00:00"
  },
  "quotes": [
   {
@@ -183279,39 +183279,6 @@
   {
    "bet": false,
    "date": "2026-12-19",
-   "edge": -0.02,
-   "id": "polymarket_us:aec-boxing-lewcro-owecoo-2026-12-19",
-   "label": "Lewis Crocker vs Owen Cooper",
-   "liquidity": null,
-   "logged": "2026-12-15T19:07:43+00:00",
-   "market_id": "aec-boxing-lewcro-owecoo-2026-12-19",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.86,
-   "price_b": 0.18,
-   "price_draw": null,
-   "prob_a": 0.84,
-   "result": "a",
-   "settled": "2026-12-20T01:12:39+00:00",
-   "side_a": "Lewis Crocker",
-   "side_b": "Owen Cooper",
-   "source": "polymarket_us",
-   "sport": "boxing",
-   "spread": 0.04,
-   "stake": 0.0,
-   "start": "2026-12-19T19:00:00+00:00",
-   "start_source": "venue",
-   "status": "graded",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/boxing-lewcro-owecoo-2026-12-19",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-19",
    "edge": -0.025,
    "id": "polymarket_us:aec-boxing-brinor-aberam-2026-12-19",
    "label": "Brian Norman Jr. vs Abel Ramos",
@@ -331909,6 +331876,74 @@
    "url": "https://kalshi.com/markets/kxaaagascdhi",
    "venue": "kalshi_binary",
    "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-27",
+   "edge": -0.01,
+   "id": "polymarket_us:aec-itfme-clalum-rafcos-2026-12-27",
+   "label": "Claudio Renardi Lumanau vs Rafalentino Ali Da Costa",
+   "liquidity": null,
+   "logged": "2026-12-27T01:13:48+00:00",
+   "market_id": "aec-itfme-clalum-rafcos-2026-12-27",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.13,
+   "price_b": 0.89,
+   "price_draw": null,
+   "prob_a": 0.12,
+   "result": null,
+   "settled": null,
+   "side_a": "Claudio Renardi Lumanau",
+   "side_b": "Rafalentino Ali Da Costa",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.02,
+   "stake": 0.0,
+   "start": "2026-12-27T02:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "itfme",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/itfme-clalum-rafcos-2026-12-27",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-27",
+   "edge": -0.005,
+   "id": "polymarket_us:aec-itfme-nichion-andgad-2026-12-27",
+   "label": "Nicholas David Ionel vs Andrei Corneliu Gadoiu",
+   "liquidity": null,
+   "logged": "2026-12-27T01:13:48+00:00",
+   "market_id": "aec-itfme-nichion-andgad-2026-12-27",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.93,
+   "price_b": 0.08,
+   "price_draw": null,
+   "prob_a": 0.925,
+   "result": null,
+   "settled": null,
+   "side_a": "Nicholas David Ionel",
+   "side_b": "Andrei Corneliu Gadoiu",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.01,
+   "stake": 0.0,
+   "start": "2026-12-27T03:03:58+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "itfme",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/itfme-nichion-andgad-2026-12-27",
+   "venue": "polymarket_us",
+   "venue_start": null
   }
  ],
  "retired": {
@@ -332434,10 +332469,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 29218,
-   "brier_sum": 5291.450154709766,
+   "brier_n": 29219,
+   "brier_sum": 5291.475754709766,
    "pnl": 0.0,
-   "quotes": 29956,
+   "quotes": 29957,
    "settled": 0,
    "staked": 0.0,
    "won": 0
