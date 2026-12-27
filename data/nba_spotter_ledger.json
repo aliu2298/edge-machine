@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-27",
  "error": null,
- "last_run": "2026-12-27T23:14:29.308138+00:00",
+ "last_run": "2026-12-27T23:30:41.704931+00:00",
  "looks": {
   "401909097": {
    "at": "2026-12-25T15:45:41.062933+00:00",
@@ -15939,6 +15939,7 @@
      "bid": 0.58,
      "edge": 0.0541,
      "entered": "2026-12-27T19:15:42.748677+00:00",
+     "fee_in": 0.0171,
      "game": "OKC @ HOU",
      "game_id": "401910195",
      "id": "spotter_fade_minup_control:KXNBAPRA-26DEC27OKCHOU-HOUJSMITH10-20",
@@ -15947,15 +15948,20 @@
      "min_up": -4.15,
      "night": "2026-12-27",
      "p": 0.4541,
+     "payout": 1.0,
      "pid": "4432639",
      "player": "Jabari Smith Jr.",
      "price": 0.42,
+     "profit": 0.5629,
+     "ret": 1.2878,
      "rule": "spotter_fade_minup_control",
      "rung": 20,
+     "settled": "2026-12-27T23:30:41.704931+00:00",
      "side": "no",
+     "sold": false,
      "start": "2026-12-27T20:30:00+00:00",
      "stat": "pra",
-     "status": "open",
+     "status": "won",
      "team": "HOU",
      "ticker": "KXNBAPRA-26DEC27OKCHOU-HOUJSMITH10-20",
      "unit": "points+rebounds+assists",
@@ -19562,6 +19568,7 @@
     {
      "bid": 0.48,
      "entered": "2026-12-27T19:15:42.748677+00:00",
+     "fee_in": 0.0175,
      "game": "OKC @ HOU",
      "game_id": "401910195",
      "id": "spotter_fade_reb_blind:KXNBAREB-26DEC27OKCHOU-OKCAMARA15-10",
@@ -19573,15 +19580,20 @@
       "Ajay Mitchell"
      ],
      "p": null,
+     "payout": 1.0,
      "pid": "5174983",
      "player": "Aday Mara",
      "price": 0.52,
+     "profit": 0.4625,
+     "ret": 0.8605,
      "rule": "spotter_fade_reb_blind",
      "rung": 10,
+     "settled": "2026-12-27T23:30:41.704931+00:00",
      "side": "no",
+     "sold": false,
      "start": "2026-12-27T20:30:00+00:00",
      "stat": "reb",
-     "status": "open",
+     "status": "won",
      "team": "OKC",
      "ticker": "KXNBAREB-26DEC27OKCHOU-OKCAMARA15-10",
      "unit": "rebounds",
@@ -45272,12 +45284,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-24T00:46:40.006161+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-24T01:30:43.668493+00:00",
    "box": 0,
    "due": 0,
@@ -45574,6 +45580,12 @@
   {
    "at": "2026-12-27T23:14:29.308138+00:00",
    "box": 1,
+   "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-27T23:30:41.704931+00:00",
+   "box": 0,
    "due": 0,
    "new": 0
   }
