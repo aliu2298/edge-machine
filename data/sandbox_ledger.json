@@ -8,10 +8,10 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 210,
-    "picked": 210
+    "offered": 250,
+    "picked": 250
    },
-   "kalshi_venue": 210
+   "kalshi_venue": 250
   },
   "commodities_fav": {
    "kalshi_venue": 110
@@ -23,20 +23,20 @@
    "polymarket_us_priced": 2
   },
   "crypto": {
-   "kalshi_venue": 92
+   "kalshi_venue": 80
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 92,
+    "offered": 200,
     "picked": 0
    },
-   "kalshi_venue": 92
+   "kalshi_venue": 200
   },
   "economics": {
-   "kalshi_venue": 36
+   "kalshi_venue": 33
   },
   "finance": {
-   "kalshi_venue": 30
+   "kalshi_venue": 1
   },
   "mma": {
    "kalshi_venue": 0,
@@ -57,7 +57,7 @@
    "kalshi_venue": 30
   },
   "soccer": {
-   "kalshi_venue": 49,
+   "kalshi_venue": 39,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -311,42 +311,42 @@
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
    "boxing": "2026-12-24T23:05:53+00:00",
-   "commodities": "2026-12-27T18:13:39+00:00",
-   "commodities_fav": "2026-12-27T18:13:39+00:00",
-   "cricket": "2026-12-27T18:13:39+00:00",
-   "crypto": "2026-12-27T18:13:39+00:00",
-   "crypto_fav": "2026-12-27T18:13:39+00:00",
-   "economics": "2026-12-27T18:13:39+00:00",
-   "finance": "2026-12-27T18:13:39+00:00",
+   "commodities": "2026-12-27T18:22:27+00:00",
+   "commodities_fav": "2026-12-27T18:22:27+00:00",
+   "cricket": "2026-12-27T18:22:27+00:00",
+   "crypto": "2026-12-27T18:22:27+00:00",
+   "crypto_fav": "2026-12-27T18:22:27+00:00",
+   "economics": "2026-12-27T18:22:27+00:00",
+   "finance": "2026-12-27T18:22:27+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-27T18:13:39+00:00",
-   "nhl_pl": "2026-12-27T18:13:39+00:00",
-   "nhl_rest": "2026-12-27T18:13:39+00:00",
-   "soccer": "2026-12-27T18:13:39+00:00",
-   "soccer_btts": "2026-12-27T18:13:39+00:00",
+   "nfl": "2026-12-27T18:22:27+00:00",
+   "nhl_pl": "2026-12-27T18:22:27+00:00",
+   "nhl_rest": "2026-12-27T18:22:27+00:00",
+   "soccer": "2026-12-27T18:22:27+00:00",
+   "soccer_btts": "2026-12-27T18:22:27+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-27T18:13:39+00:00",
-   "soccer_ftts": "2026-12-27T18:13:39+00:00",
-   "soccer_o15": "2026-12-27T18:13:39+00:00",
+   "soccer_corners": "2026-12-27T18:22:27+00:00",
+   "soccer_ftts": "2026-12-27T18:22:27+00:00",
+   "soccer_o15": "2026-12-27T18:22:27+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-27T18:13:39+00:00",
+   "soccer_o25": "2026-12-27T18:22:27+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-27T18:13:39+00:00",
-   "soccer_p05_cup": "2026-12-27T18:13:39+00:00",
+   "soccer_p05": "2026-12-27T18:22:27+00:00",
+   "soccer_p05_cup": "2026-12-27T18:22:27+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2026-12-27T18:13:39+00:00",
+   "soccer_team1": "2026-12-27T18:22:27+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-27T18:13:39+00:00",
+   "soccer_team2": "2026-12-27T18:22:27+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-27T18:13:39+00:00",
+   "soccer_u35": "2026-12-27T18:22:27+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-27T18:13:39+00:00",
+   "tennis": "2026-12-27T18:22:27+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -828,7 +828,7 @@
      "start": "2026-12-26T15:00:00+00:00"
     },
     "kalshi:26DEC27CRYARS": {
-     "at": "2026-12-27T18:13:39.358950+00:00",
+     "at": "2026-12-27T18:22:27.019660+00:00",
      "label": "Crystal Palace v Arsenal",
      "league": "Premier League",
      "reason": "no rung with a No ask of 0.60 or more and a No book 5c or tighter",
@@ -1019,7 +1019,7 @@
      "start": "2026-12-26T17:30:00+00:00"
     },
     "kalshi:26DEC27CRYARS": {
-     "at": "2026-12-27T18:13:39.359219+00:00",
+     "at": "2026-12-27T18:22:27.019971+00:00",
      "label": "Crystal Palace v Arsenal",
      "league": "Premier League",
      "reason": "no rung with a No ask of 0.60 or more and a No book 5c or tighter",
@@ -1513,7 +1513,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-27T18:13:39+00:00",
+   "at": "2026-12-27T18:22:27+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1534,7 +1534,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5907,
+  "runs": 5908,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1546,7 +1546,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-27T18:13:42+00:00"
+  "updated": "2026-12-27T18:22:31+00:00"
  },
  "quotes": [
   {
