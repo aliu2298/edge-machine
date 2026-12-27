@@ -1,7 +1,7 @@
 {
- "box_through": "2026-12-26",
+ "box_through": "2026-12-27",
  "error": null,
- "last_run": "2026-12-27T02:15:42.285108+00:00",
+ "last_run": "2026-12-27T06:30:55.138631+00:00",
  "looks": {
   "401909097": {
    "at": "2026-12-25T15:45:41.062933+00:00",
@@ -15400,6 +15400,7 @@
      "bid": 0.44,
      "edge": 0.0665,
      "entered": "2026-12-26T23:45:40.008086+00:00",
+     "fee_in": 0.0173,
      "game": "DET @ CHI",
      "game_id": "401910192",
      "id": "spotter_fade_minup_control:KXNBAPRA-26DEC26DETCHI-DETPREED7-20",
@@ -15411,15 +15412,20 @@
       "Cade Cunningham"
      ],
      "p": 0.5965,
+     "payout": 1.0,
      "pid": "4278562",
      "player": "Paul Reed",
      "price": 0.56,
+     "profit": 0.4227,
+     "ret": 0.7322,
      "rule": "spotter_fade_minup_control",
      "rung": 20,
+     "settled": "2026-12-27T06:30:55.138631+00:00",
      "side": "no",
+     "sold": false,
      "start": "2026-12-27T01:00:00+00:00",
      "stat": "pra",
-     "status": "open",
+     "status": "won",
      "team": "DET",
      "ticker": "KXNBAPRA-26DEC26DETCHI-DETPREED7-20",
      "unit": "points+rebounds+assists",
@@ -15430,6 +15436,7 @@
      "bid": 0.59,
      "edge": 0.0614,
      "entered": "2026-12-26T23:45:40.008086+00:00",
+     "fee_in": 0.017,
      "game": "DET @ CHI",
      "game_id": "401910192",
      "id": "spotter_fade_minup_control:KXNBAPRA-26DEC26DETCHI-DETKHUERTERSF-15",
@@ -15441,15 +15448,20 @@
       "Cade Cunningham"
      ],
      "p": 0.4614,
+     "payout": 1.0,
      "pid": "4066372",
      "player": "Kevin Huerter",
      "price": 0.41,
+     "profit": 0.573,
+     "ret": 1.3419,
      "rule": "spotter_fade_minup_control",
      "rung": 15,
+     "settled": "2026-12-27T06:30:55.138631+00:00",
      "side": "no",
+     "sold": false,
      "start": "2026-12-27T01:00:00+00:00",
      "stat": "pra",
-     "status": "open",
+     "status": "won",
      "team": "DET",
      "ticker": "KXNBAPRA-26DEC26DETCHI-DETKHUERTERSF-15",
      "unit": "points+rebounds+assists",
@@ -44281,12 +44293,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-23T14:18:52.175342+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-23T20:10:31.835693+00:00",
    "box": 0,
    "due": 0,
@@ -44585,10 +44591,15 @@
    "box": 0,
    "due": 1,
    "new": 0
+  },
+  {
+   "at": "2026-12-27T06:30:55.138631+00:00",
+   "box": 4,
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
-  "2026-12-27T03:30:00+00:00",
   "2026-12-27T20:30:00+00:00",
   "2026-12-27T23:00:00+00:00",
   "2026-12-27T23:00:00+00:00",
