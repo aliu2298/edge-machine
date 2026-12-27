@@ -8,13 +8,13 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 170,
-    "picked": 170
+    "offered": 140,
+    "picked": 140
    },
-   "kalshi_venue": 170
+   "kalshi_venue": 140
   },
   "commodities_fav": {
-   "kalshi_venue": 130
+   "kalshi_venue": 170
   },
   "cricket": {
    "kalshi_venue": 5,
@@ -27,13 +27,13 @@
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 160,
+    "offered": 120,
     "picked": 0
    },
-   "kalshi_venue": 160
+   "kalshi_venue": 120
   },
   "economics": {
-   "kalshi_venue": 9
+   "kalshi_venue": 28
   },
   "finance": {
    "kalshi_venue": 30
@@ -57,7 +57,7 @@
    "kalshi_venue": 30
   },
   "soccer": {
-   "kalshi_venue": 51,
+   "kalshi_venue": 54,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -295,7 +295,7 @@
    "kalshi_venue": 0,
    "polymarket_us": 40,
    "polymarket_us_listed": 112,
-   "polymarket_us_priced": 6
+   "polymarket_us_priced": 9
   },
   "tennis_combo": {
    "combo": 0,
@@ -311,42 +311,42 @@
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
    "boxing": "2026-12-24T23:05:53+00:00",
-   "commodities": "2026-12-27T11:06:01+00:00",
-   "commodities_fav": "2026-12-27T11:06:01+00:00",
-   "cricket": "2026-12-27T11:06:01+00:00",
-   "crypto": "2026-12-27T11:06:01+00:00",
-   "crypto_fav": "2026-12-27T11:06:01+00:00",
-   "economics": "2026-12-27T11:06:01+00:00",
-   "finance": "2026-12-27T11:06:01+00:00",
+   "commodities": "2026-12-27T11:14:40+00:00",
+   "commodities_fav": "2026-12-27T11:14:40+00:00",
+   "cricket": "2026-12-27T11:14:40+00:00",
+   "crypto": "2026-12-27T11:14:40+00:00",
+   "crypto_fav": "2026-12-27T11:14:40+00:00",
+   "economics": "2026-12-27T11:14:40+00:00",
+   "finance": "2026-12-27T11:14:40+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-27T11:06:01+00:00",
-   "nhl_pl": "2026-12-27T11:06:01+00:00",
-   "nhl_rest": "2026-12-27T11:06:01+00:00",
-   "soccer": "2026-12-27T11:06:01+00:00",
-   "soccer_btts": "2026-12-27T11:06:01+00:00",
+   "nfl": "2026-12-27T11:14:40+00:00",
+   "nhl_pl": "2026-12-27T11:14:40+00:00",
+   "nhl_rest": "2026-12-27T11:14:40+00:00",
+   "soccer": "2026-12-27T11:14:40+00:00",
+   "soccer_btts": "2026-12-27T11:14:40+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-27T11:06:01+00:00",
-   "soccer_ftts": "2026-12-27T11:06:01+00:00",
-   "soccer_o15": "2026-12-27T11:06:01+00:00",
+   "soccer_corners": "2026-12-27T11:14:40+00:00",
+   "soccer_ftts": "2026-12-27T11:14:40+00:00",
+   "soccer_o15": "2026-12-27T11:14:40+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-27T11:06:01+00:00",
+   "soccer_o25": "2026-12-27T11:14:40+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-27T11:06:01+00:00",
-   "soccer_p05_cup": "2026-12-27T11:06:01+00:00",
+   "soccer_p05": "2026-12-27T11:14:40+00:00",
+   "soccer_p05_cup": "2026-12-27T11:14:40+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2026-12-27T11:06:01+00:00",
+   "soccer_team1": "2026-12-27T11:14:40+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-27T11:06:01+00:00",
+   "soccer_team2": "2026-12-27T11:14:40+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-27T11:06:01+00:00",
+   "soccer_u35": "2026-12-27T11:14:40+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-27T11:06:01+00:00",
+   "tennis": "2026-12-27T11:14:40+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1492,7 +1492,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-27T11:06:01+00:00",
+   "at": "2026-12-27T11:14:40+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1513,7 +1513,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5882,
+  "runs": 5883,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1525,7 +1525,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-27T11:06:09+00:00"
+  "updated": "2026-12-27T11:14:47+00:00"
  },
  "quotes": [
   {
@@ -331924,7 +331924,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-27T11:06:01+00:00",
+   "close_at": "2026-12-27T11:14:40+00:00",
    "close_price": 0.33,
    "date": "2026-12-27",
    "edge": null,
@@ -331964,7 +331964,7 @@
   },
   {
    "bet": true,
-   "close_at": "2026-12-27T11:06:01+00:00",
+   "close_at": "2026-12-27T11:14:40+00:00",
    "close_price": 0.33,
    "date": "2026-12-27",
    "edge": null,
@@ -332038,6 +332038,108 @@
    "untraded": false,
    "url": "https://kalshi.com/markets/kxeplcorners",
    "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-27",
+   "edge": -0.005,
+   "id": "polymarket_us:aec-utr-smirac-fudmar-2026-12-27",
+   "label": "Smith, Rachael vs Fuduric, Marina",
+   "liquidity": null,
+   "logged": "2026-12-27T11:14:40+00:00",
+   "market_id": "aec-utr-smirac-fudmar-2026-12-27",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.91,
+   "price_b": 0.1,
+   "price_draw": null,
+   "prob_a": 0.905,
+   "result": null,
+   "settled": null,
+   "side_a": "Smith, Rachael",
+   "side_b": "Fuduric, Marina",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.01,
+   "stake": 0.0,
+   "start": "2026-12-27T17:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "utr",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/utr-smirac-fudmar-2026-12-27",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-28",
+   "edge": -0.025,
+   "id": "polymarket_us:aec-itfme-kritya-riktak-2026-12-28",
+   "label": "Kriish Tyagi vs Riku Takahata",
+   "liquidity": null,
+   "logged": "2026-12-27T11:14:40+00:00",
+   "market_id": "aec-itfme-kritya-riktak-2026-12-28",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.78,
+   "price_b": 0.27,
+   "price_draw": null,
+   "prob_a": 0.755,
+   "result": null,
+   "settled": null,
+   "side_a": "Kriish Tyagi",
+   "side_b": "Riku Takahata",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.05,
+   "stake": 0.0,
+   "start": "2026-12-28T00:30:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "itfme",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/itfme-kritya-riktak-2026-12-28",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-28",
+   "edge": -0.01,
+   "id": "polymarket_us:aec-itfme-nichion-ethzap-2026-12-28",
+   "label": "Nicholas David Ionel vs Ethan David Zapp",
+   "liquidity": null,
+   "logged": "2026-12-27T11:14:40+00:00",
+   "market_id": "aec-itfme-nichion-ethzap-2026-12-28",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.76,
+   "price_b": 0.26,
+   "price_draw": null,
+   "prob_a": 0.75,
+   "result": null,
+   "settled": null,
+   "side_a": "Nicholas David Ionel",
+   "side_b": "Ethan David Zapp",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.02,
+   "stake": 0.0,
+   "start": "2026-12-28T02:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "itfme",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/itfme-nichion-ethzap-2026-12-28",
+   "venue": "polymarket_us",
    "venue_start": null
   }
  ],
