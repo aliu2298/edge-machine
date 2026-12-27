@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-27T23:03:21.735607+00:00",
+ "last_run": "2026-12-27T23:30:43.081026+00:00",
  "rules": {
   "R1": {
    "picks": [
@@ -8637,16 +8637,33 @@
      "ticker": "KXNBATEAMTOTAL-26DEC27ATLSAS-SAS110",
      "title": "San Antonio over 109.5 points",
      "why": "SA O-D- v ATL O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.45"
+    },
+    {
+     "game": "401910203",
+     "id": "R7:KXNBATEAMTOTAL-26DEC27INDDEN-IND110",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O+D+",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-27T23:30:43.081026+00:00",
+     "match": "IND @ DEN",
+     "price": 0.51,
+     "rule": "R7",
+     "side": "no",
+     "start": "2026-12-28T01:00Z",
+     "status": "open",
+     "strike": 109.5,
+     "team": "IND",
+     "ticker": "KXNBATEAMTOTAL-26DEC27INDDEN-IND110",
+     "title": "Indiana over 109.5 points",
+     "why": "IND O+D- v DEN O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.51"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-12-24T07:52:10.944955+00:00",
-   "due": 0,
-   "new": 0
-  },
   {
    "at": "2026-12-24T15:16:08.763711+00:00",
    "due": 0,
@@ -8896,6 +8913,11 @@
    "at": "2026-12-27T23:03:21.735607+00:00",
    "due": 2,
    "new": 0
+  },
+  {
+   "at": "2026-12-27T23:30:43.081026+00:00",
+   "due": 3,
+   "new": 1
   }
  ],
  "version": "nba-rules-v1"
