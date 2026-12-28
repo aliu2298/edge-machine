@@ -8,13 +8,13 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 286,
-    "picked": 286
+    "offered": 166,
+    "picked": 166
    },
-   "kalshi_venue": 286
+   "kalshi_venue": 166
   },
   "commodities_fav": {
-   "kalshi_venue": 170
+   "kalshi_venue": 60
   },
   "cricket": {
    "kalshi_venue": 6,
@@ -27,16 +27,16 @@
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 275,
+    "offered": 235,
     "picked": 0
    },
-   "kalshi_venue": 275
+   "kalshi_venue": 235
   },
   "economics": {
-   "kalshi_venue": 34
+   "kalshi_venue": 30
   },
   "finance": {
-   "kalshi_venue": 34
+   "kalshi_venue": 31
   },
   "mma": {
    "kalshi_venue": 0,
@@ -57,17 +57,17 @@
    "kalshi_venue": 32
   },
   "soccer": {
-   "kalshi_venue": 61,
+   "kalshi_venue": 6,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
   },
   "soccer_btts": {
    "btts_market": {
-    "offered": 20,
-    "picked": 20
+    "offered": 10,
+    "picked": 10
    },
-   "kalshi_venue": 20
+   "kalshi_venue": 10
   },
   "soccer_btts_cup": {
    "btts_market": {
@@ -100,14 +100,14 @@
   },
   "soccer_ftts": {
    "ftts_lineup_lag": {
-    "offered": 6,
+    "offered": 0,
     "picked": 0
    },
    "ftts_market": {
-    "offered": 6,
-    "picked": 6
+    "offered": 0,
+    "picked": 0
    },
-   "kalshi_venue": 6
+   "kalshi_venue": 0
   },
   "soccer_o05": {
    "kalshi_venue": 0,
@@ -133,10 +133,10 @@
     "picked": 0
    },
    "goals_market": {
-    "offered": 20,
-    "picked": 20
+    "offered": 0,
+    "picked": 0
    },
-   "kalshi_venue": 20
+   "kalshi_venue": 0
   },
   "soccer_o15_cup": {
    "goals_market": {
@@ -158,10 +158,10 @@
   },
   "soccer_o25": {
    "goals_market": {
-    "offered": 20,
-    "picked": 20
+    "offered": 0,
+    "picked": 0
    },
-   "kalshi_venue": 20
+   "kalshi_venue": 0
   },
   "soccer_o25_cup": {
    "goals_market": {
@@ -179,10 +179,10 @@
   },
   "soccer_p05": {
    "goals_market": {
-    "offered": 42,
-    "picked": 42
+    "offered": 22,
+    "picked": 22
    },
-   "kalshi_venue": 42,
+   "kalshi_venue": 22,
    "mls_fade_home": {
     "offered": 0,
     "picked": 0
@@ -204,10 +204,10 @@
   },
   "soccer_team1": {
    "goals_market": {
-    "offered": 6,
-    "picked": 6
+    "offered": 0,
+    "picked": 0
    },
-   "kalshi_venue": 6
+   "kalshi_venue": 0
   },
   "soccer_team1_cup": {
    "goals_market": {
@@ -229,10 +229,10 @@
   },
   "soccer_team2": {
    "goals_market": {
-    "offered": 6,
-    "picked": 6
+    "offered": 0,
+    "picked": 0
    },
-   "kalshi_venue": 6
+   "kalshi_venue": 0
   },
   "soccer_team2_cup": {
    "goals_market": {
@@ -264,10 +264,10 @@
   },
   "soccer_u35": {
    "goals_market": {
-    "offered": 20,
-    "picked": 20
+    "offered": 0,
+    "picked": 0
    },
-   "kalshi_venue": 20
+   "kalshi_venue": 0
   },
   "soccer_u35_cup": {
    "goals_market": {
@@ -295,7 +295,7 @@
    "kalshi_venue": 0,
    "polymarket_us": 40,
    "polymarket_us_listed": 121,
-   "polymarket_us_priced": 26
+   "polymarket_us_priced": 27
   },
   "tennis_combo": {
    "combo": 0,
@@ -311,22 +311,22 @@
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
    "boxing": "2026-12-24T23:05:53+00:00",
-   "commodities": "2026-12-28T04:06:15+00:00",
-   "commodities_fav": "2026-12-28T04:06:15+00:00",
-   "cricket": "2026-12-28T04:06:15+00:00",
-   "crypto": "2026-12-28T04:06:15+00:00",
-   "crypto_fav": "2026-12-28T04:06:15+00:00",
-   "economics": "2026-12-28T04:06:15+00:00",
-   "finance": "2026-12-28T04:06:15+00:00",
+   "commodities": "2026-12-28T04:18:02+00:00",
+   "commodities_fav": "2026-12-28T04:18:02+00:00",
+   "cricket": "2026-12-28T04:18:02+00:00",
+   "crypto": "2026-12-28T04:18:02+00:00",
+   "crypto_fav": "2026-12-28T04:18:02+00:00",
+   "economics": "2026-12-28T04:18:02+00:00",
+   "finance": "2026-12-28T04:18:02+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-28T04:06:15+00:00",
-   "nhl_pl": "2026-12-28T04:06:15+00:00",
-   "nhl_rest": "2026-12-28T04:06:15+00:00",
-   "soccer": "2026-12-28T04:06:15+00:00",
-   "soccer_btts": "2026-12-28T04:06:15+00:00",
+   "nfl": "2026-12-28T04:18:02+00:00",
+   "nhl_pl": "2026-12-28T04:18:02+00:00",
+   "nhl_rest": "2026-12-28T04:18:02+00:00",
+   "soccer": "2026-12-28T04:18:02+00:00",
+   "soccer_btts": "2026-12-28T04:18:02+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-28T04:06:15+00:00",
+   "soccer_corners": "2026-12-28T04:18:02+00:00",
    "soccer_ftts": "2026-12-28T04:06:15+00:00",
    "soccer_o15": "2026-12-28T04:06:15+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
@@ -334,8 +334,8 @@
    "soccer_o25": "2026-12-28T04:06:15+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-28T04:06:15+00:00",
-   "soccer_p05_cup": "2026-12-28T04:06:15+00:00",
+   "soccer_p05": "2026-12-28T04:18:02+00:00",
+   "soccer_p05_cup": "2026-12-28T04:18:02+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
    "soccer_team1": "2026-12-28T04:06:15+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
@@ -346,7 +346,7 @@
    "soccer_u35": "2026-12-28T04:06:15+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-28T04:06:15+00:00",
+   "tennis": "2026-12-28T04:18:02+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1513,7 +1513,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-28T04:06:15+00:00",
+   "at": "2026-12-28T04:18:02+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1534,7 +1534,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5960,
+  "runs": 5961,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1546,7 +1546,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-28T04:06:32+00:00"
+  "updated": "2026-12-28T04:18:17+00:00"
  },
  "quotes": [
   {
@@ -201525,41 +201525,6 @@
   {
    "bet": false,
    "date": "2026-12-21",
-   "edge": -0.02,
-   "id": "polymarket_us:aec-utr-yankoy-nakkos-2026-12-22",
-   "label": "Yanagi, Koyu vs Nakanishi, Kosuke",
-   "liquidity": null,
-   "logged": "2026-12-20T20:29:03+00:00",
-   "market_id": "aec-utr-yankoy-nakkos-2026-12-22",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.45,
-   "price_b": 0.59,
-   "price_draw": null,
-   "prob_a": 0.43,
-   "result": "price",
-   "settle_px": 0.42,
-   "settled": "2026-12-21T04:14:15+00:00",
-   "side_a": "Yanagi, Koyu",
-   "side_b": "Nakanishi, Kosuke",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.04,
-   "stake": 0.0,
-   "start": "2026-12-21T02:10:00+00:00",
-   "start_source": null,
-   "status": "settled",
-   "tier": "utr",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/utr-yankoy-nakkos-2026-12-22",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-21",
    "edge": -0.005,
    "id": "polymarket_us:aec-itfme-evgtiu-guntri-2026-12-21",
    "label": "Evgenii Tiurnev vs Gunawan Trismuwantara",
@@ -320874,7 +320839,7 @@
    "brier_n": 29348,
    "brier_sum": 5315.991771349764,
    "pnl": 0.0,
-   "quotes": 30095,
+   "quotes": 30096,
    "settled": 0,
    "staked": 0.0,
    "won": 0
