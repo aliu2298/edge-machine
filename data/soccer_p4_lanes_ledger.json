@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-28T19:00:51.150701+00:00",
+ "last_run": "2026-12-28T20:00:53.415670+00:00",
  "matches": [
   {
    "day": "2026-11-19",
@@ -18564,6 +18564,50 @@
    "logged": "2026-12-27T21:00:48.475572+00:00",
    "timed": 0,
    "title": "Crystal Palace v Arsenal",
+   "version": "soccerp4-v1"
+  },
+  {
+   "day": "2026-12-28",
+   "entries": [
+    {
+     "ask": 0.4,
+     "bid": 0.39,
+     "kind": "GAME",
+     "maker": {
+      "cost": 0.395,
+      "filled": false,
+      "roi": null
+     },
+     "mom": "pre",
+     "name": "Braga",
+     "score": "0-0",
+     "side": "no",
+     "taker": {
+      "cost": 0.42,
+      "depth": 5746.07,
+      "filled": true,
+      "roi": -1.0
+     },
+     "team": "away",
+     "ticker": "KXLIGAPORTUGALGAME-26DEC28CSMBRA-BRA",
+     "ts": 1798477200,
+     "v2": true,
+     "won": false
+    }
+   ],
+   "espn_id": "401885354",
+   "event": "KXLIGAPORTUGALGAME-26DEC28CSMBRA",
+   "goals": 2,
+   "ht": 1798483487,
+   "ko": 1798480800,
+   "labels": {
+    "away": "O+D-",
+    "home": "O-D+"
+   },
+   "league": "LIGAPORTUGAL",
+   "logged": "2026-12-28T20:00:53.415670+00:00",
+   "timed": 2,
+   "title": "Maritimo v Braga",
    "version": "soccerp4-v1"
   }
  ],
