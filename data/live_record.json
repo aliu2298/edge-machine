@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T01:07Z",
+ "generated": "2026-12-28T02:07Z",
  "lane_note": "own-state lanes: each entry as a trade after fees (the lane's own fill, the sells it logged, the unsold remainder at the market's settled result); a bet is flat when exited at cost (within +-2% before or after fees), won above +2% after fees, else lost. Entries with a tip before 2026-11-06 18:07Z are reconstructed from the exchange order list; later ones use the sell fills the follower logged",
  "lanes": {
   "arg_dip": [
@@ -7670,12 +7670,16 @@
   "nba_qlines_v2_2H_under_cushion|nba_2hu": {
    "entered": "2026-12-22T22:51:40+00:00",
    "orders": [],
-   "refused": {}
+   "refused": {
+    "nba_qlines_v2_2H_under_cushion:KXNBA2HTOTAL-26DEC27CHAMIA-116": "already held by another lane"
+   }
   },
   "nba_qlines_v2_2H_under_value|nba_2hu": {
    "entered": "2026-12-22T22:51:40+00:00",
    "orders": [],
-   "refused": {}
+   "refused": {
+    "nba_qlines_v2_2H_under_value:KXNBA2HTOTAL-26DEC27CHAMIA-116": "already held by another lane"
+   }
   },
   "o15_ranked|soccer_o15_intl": {
    "entered": "2026-11-22T19:19:22+00:00",
@@ -7762,9 +7766,9 @@
      "at": "2026-12-27",
      "id": "qlines_2H_under:KXNBA2HTOTAL-26DEC27CHAMIA-116",
      "ko": "2026-12-27T23:00",
-     "r": null,
+     "r": -1.0,
      "side": "no",
-     "st": "open",
+     "st": "lost",
      "w": 0.92
     }
    ],
@@ -7821,9 +7825,9 @@
      "at": "2026-12-27",
      "id": "qlines_fade_qlines_4Q_over:KXNBA4QTOTAL-26DEC27CHAMIA-50",
      "ko": "2026-12-27T23:00",
-     "r": null,
+     "r": -1.0,
      "side": "no",
-     "st": "open",
+     "st": "lost",
      "w": 1.14
     }
    ],
