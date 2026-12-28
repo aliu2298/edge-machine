@@ -8,10 +8,10 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 280,
-    "picked": 280
+    "offered": 259,
+    "picked": 259
    },
-   "kalshi_venue": 280
+   "kalshi_venue": 259
   },
   "commodities_fav": {
    "kalshi_venue": 150
@@ -27,16 +27,16 @@
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 475,
+    "offered": 260,
     "picked": 0
    },
-   "kalshi_venue": 475
+   "kalshi_venue": 260
   },
   "economics": {
-   "kalshi_venue": 33
+   "kalshi_venue": 34
   },
   "finance": {
-   "kalshi_venue": 40
+   "kalshi_venue": 35
   },
   "mma": {
    "kalshi_venue": 0,
@@ -57,7 +57,7 @@
    "kalshi_venue": 36
   },
   "soccer": {
-   "kalshi_venue": 57,
+   "kalshi_venue": 38,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -311,42 +311,42 @@
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
    "boxing": "2026-12-24T23:05:53+00:00",
-   "commodities": "2026-12-28T23:22:22+00:00",
-   "commodities_fav": "2026-12-28T23:22:22+00:00",
-   "cricket": "2026-12-28T23:22:22+00:00",
-   "crypto": "2026-12-28T23:22:22+00:00",
-   "crypto_fav": "2026-12-28T23:22:22+00:00",
-   "economics": "2026-12-28T23:22:22+00:00",
-   "finance": "2026-12-28T23:22:22+00:00",
+   "commodities": "2026-12-28T23:35:56+00:00",
+   "commodities_fav": "2026-12-28T23:35:56+00:00",
+   "cricket": "2026-12-28T23:35:56+00:00",
+   "crypto": "2026-12-28T23:35:56+00:00",
+   "crypto_fav": "2026-12-28T23:35:56+00:00",
+   "economics": "2026-12-28T23:35:56+00:00",
+   "finance": "2026-12-28T23:35:56+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-28T23:22:22+00:00",
-   "nhl_pl": "2026-12-28T23:22:22+00:00",
-   "nhl_rest": "2026-12-28T23:22:22+00:00",
-   "soccer": "2026-12-28T23:22:22+00:00",
-   "soccer_btts": "2026-12-28T23:22:22+00:00",
+   "nfl": "2026-12-28T23:35:56+00:00",
+   "nhl_pl": "2026-12-28T23:35:56+00:00",
+   "nhl_rest": "2026-12-28T23:35:56+00:00",
+   "soccer": "2026-12-28T23:35:56+00:00",
+   "soccer_btts": "2026-12-28T23:35:56+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-28T23:22:22+00:00",
-   "soccer_ftts": "2026-12-28T23:22:22+00:00",
-   "soccer_o15": "2026-12-28T23:22:22+00:00",
+   "soccer_corners": "2026-12-28T23:35:56+00:00",
+   "soccer_ftts": "2026-12-28T23:35:56+00:00",
+   "soccer_o15": "2026-12-28T23:35:56+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-28T23:22:22+00:00",
+   "soccer_o25": "2026-12-28T23:35:56+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-28T23:22:22+00:00",
-   "soccer_p05_cup": "2026-12-28T23:22:22+00:00",
+   "soccer_p05": "2026-12-28T23:35:56+00:00",
+   "soccer_p05_cup": "2026-12-28T23:35:56+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2026-12-28T23:22:22+00:00",
+   "soccer_team1": "2026-12-28T23:35:56+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-28T23:22:22+00:00",
+   "soccer_team2": "2026-12-28T23:35:56+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-28T23:22:22+00:00",
+   "soccer_u35": "2026-12-28T23:35:56+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-28T23:22:22+00:00",
+   "tennis": "2026-12-28T23:35:56+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1513,7 +1513,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-28T23:22:22+00:00",
+   "at": "2026-12-28T23:35:56+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1534,7 +1534,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 6019,
+  "runs": 6020,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1546,7 +1546,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-28T23:22:30+00:00"
+  "updated": "2026-12-28T23:36:04+00:00"
  },
  "quotes": [
   {
@@ -168601,82 +168601,6 @@
    "venue_start": null
   },
   {
-   "ask": 0.72,
-   "ask_size": 157.68,
-   "bet": true,
-   "bid": 0.71,
-   "close_at": "2026-11-13T18:56:20+00:00",
-   "close_price": 0.81,
-   "date": "2026-11-13",
-   "edge": null,
-   "id": "commod_fav_band:KXWTI-26NOV1314-T88.49",
-   "label": "Will the WTI crude oil settlement price be above 88.49 USD/Bbl on Nov 13, 2026?",
-   "liquidity": null,
-   "logged": "2026-11-13T16:03:52+00:00",
-   "market_id": "KXWTI-26NOV1314-T88.49",
-   "pick": "a",
-   "pnl": 38.89,
-   "price": 0.72,
-   "price_a": 0.72,
-   "price_b": 0.29,
-   "price_draw": null,
-   "prob_a": null,
-   "result": "a",
-   "settled": "2026-11-13T23:32:48+00:00",
-   "side_a": "Above $88.49",
-   "side_b": "No",
-   "source": "commod_fav_band",
-   "sport": "commodities_fav",
-   "spread": null,
-   "stake": 100.0,
-   "start": "2026-11-13T19:30:00+00:00",
-   "start_source": null,
-   "status": "won",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://kalshi.com/markets/kxwti",
-   "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
-   "ask": 0.95,
-   "ask_size": 991.0,
-   "bet": true,
-   "bid": 0.94,
-   "close_at": "2026-11-13T18:56:20+00:00",
-   "close_price": 0.98,
-   "date": "2026-11-13",
-   "edge": null,
-   "id": "commod_nc_yes:KXWTI-26NOV1314-T87.99",
-   "label": "Will the WTI crude oil settlement price be above 87.99 USD/Bbl on Nov 13, 2026?",
-   "liquidity": null,
-   "logged": "2026-11-13T18:16:52+00:00",
-   "market_id": "KXWTI-26NOV1314-T87.99",
-   "pick": "a",
-   "pnl": 5.26,
-   "price": 0.95,
-   "price_a": 0.95,
-   "price_b": 0.06,
-   "price_draw": null,
-   "prob_a": null,
-   "result": "a",
-   "settled": "2026-11-13T23:32:57+00:00",
-   "side_a": "Above $87.99",
-   "side_b": "No",
-   "source": "commod_nc_yes",
-   "sport": "commodities_fav",
-   "spread": null,
-   "stake": 100.0,
-   "start": "2026-11-13T19:30:00+00:00",
-   "start_source": null,
-   "status": "won",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://kalshi.com/markets/kxwti",
-   "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
    "bet": true,
    "close_at": "2026-11-13T20:03:52+00:00",
    "close_price": 0.93,
@@ -327201,14 +327125,14 @@
    "won": 0
   },
   "commod_fav_band": {
-   "bets": 71,
+   "bets": 72,
    "brier_n": 0,
    "brier_sum": 0.0,
-   "pnl": 868.5100000000009,
-   "quotes": 84,
-   "settled": 71,
-   "staked": 7100.0,
-   "won": 60
+   "pnl": 907.4000000000009,
+   "quotes": 85,
+   "settled": 72,
+   "staked": 7200.0,
+   "won": 61
   },
   "commod_nc_no": {
    "bets": 43,
@@ -327221,14 +327145,14 @@
    "won": 42
   },
   "commod_nc_yes": {
-   "bets": 48,
+   "bets": 49,
    "brier_n": 0,
    "brier_sum": 0.0,
-   "pnl": 156.7699999999999,
-   "quotes": 48,
-   "settled": 48,
-   "staked": 4800.0,
-   "won": 47
+   "pnl": 162.0299999999999,
+   "quotes": 49,
+   "settled": 49,
+   "staked": 4900.0,
+   "won": 48
   },
   "corners_fav_no": {
    "bets": 2,
