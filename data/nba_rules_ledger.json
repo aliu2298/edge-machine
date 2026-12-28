@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-28T23:00:40.541742+00:00",
+ "last_run": "2026-12-28T23:30:41.884418+00:00",
  "rules": {
   "R1": {
    "picks": [
@@ -8677,16 +8677,33 @@
      "ticker": "KXNBATEAMTOTAL-26DEC27INDDEN-IND110",
      "title": "Indiana over 109.5 points",
      "why": "IND O+D- v DEN O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.51"
+    },
+    {
+     "game": "401910208",
+     "id": "R7:KXNBATEAMTOTAL-26DEC28CLEBOS-BOS115",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O+D+",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-28T23:30:41.884418+00:00",
+     "match": "CLE @ BOS",
+     "price": 0.44,
+     "rule": "R7",
+     "side": "no",
+     "start": "2026-12-29T01:00Z",
+     "status": "open",
+     "strike": 114.5,
+     "team": "BOS",
+     "ticker": "KXNBATEAMTOTAL-26DEC28CLEBOS-BOS115",
+     "title": "Boston over 114.5 points",
+     "why": "BOS O+D- v CLE O+D- \u00b7 both D\u2212 \u00b7 115+ NO 0.44"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-12-25T21:00:43.838189+00:00",
-   "due": 1,
-   "new": 0
-  },
   {
    "at": "2026-12-25T23:30:41.248128+00:00",
    "due": 1,
@@ -8936,6 +8953,11 @@
    "at": "2026-12-28T23:00:40.541742+00:00",
    "due": 1,
    "new": 0
+  },
+  {
+   "at": "2026-12-28T23:30:41.884418+00:00",
+   "due": 2,
+   "new": 1
   }
  ],
  "version": "nba-rules-v1"
