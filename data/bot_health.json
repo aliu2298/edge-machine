@@ -6,8 +6,8 @@
   "rule": "LOW under the threshold set on the server"
  },
  "engine": {
-  "beat_age_s": 467,
-  "cycle": 375,
+  "beat_age_s": 413,
+  "cycle": 381,
   "last_error": null,
   "mode": "LIVE",
   "service_active": true,
@@ -117,13 +117,13 @@
   "state": "ok"
  },
  "orders_24h": {
-  "kalshi": 6
+  "kalshi": 5
  },
  "pnl_sign": {
   "today": "up",
   "yesterday": "up"
  },
- "published_at": "2026-12-28T09:23:02+00:00",
+ "published_at": "2026-12-28T10:23:03+00:00",
  "schema": 1,
  "security": {
   "checked_age_min": 3,
@@ -133,8 +133,8 @@
   "status": "red"
  },
  "server": {
-  "backup_age_h": 2.9,
-  "disk_pct": 43,
+  "backup_age_h": 3.9,
+  "disk_pct": 44,
   "jobs": {
    "bot-backup": {
     "last": "ok",
@@ -149,6 +149,6 @@
     "timer": "active"
    }
   },
-  "mem_free_mb": 487
+  "mem_free_mb": 502
  }
 }
