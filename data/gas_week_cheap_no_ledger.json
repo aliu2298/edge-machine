@@ -1556,23 +1556,30 @@
     {
      "late_checked": true,
      "multiple": 2.0,
+     "settled_px": 0.0,
      "share": 0.5,
      "target": 0.3
     },
     {
      "late_checked": true,
      "multiple": 3.0,
+     "settled_px": 0.0,
      "share": 0.5,
      "target": 0.45
     }
    ],
    "logged": "2026-12-21T17:01:40.758485+00:00",
-   "payout": null,
+   "payout": 0.0,
+   "pnl": -0.1589,
    "price": 0.15,
+   "roi": -1.0,
+   "roi_2x": -1.0,
+   "roi_held": -1.0,
+   "settled": "2026-12-28T17:01:42.182195+00:00",
    "side": "no",
    "spread": 0.04,
    "spread_cost": null,
-   "status": "open",
+   "status": "settled",
    "traded_to_entry": 0.0,
    "word": "Above 3.2800"
   },
@@ -1609,23 +1616,30 @@
     {
      "late_checked": true,
      "multiple": 2.0,
+     "settled_px": 0.0,
      "share": 0.5,
      "target": 0.46
     },
     {
      "late_checked": true,
      "multiple": 3.0,
+     "settled_px": 0.0,
      "share": 0.5,
      "target": 0.69
     }
    ],
    "logged": "2026-12-21T17:01:40.758485+00:00",
-   "payout": null,
+   "payout": 0.0,
+   "pnl": -0.2424,
    "price": 0.23,
+   "roi": -1.0,
+   "roi_2x": -1.0,
+   "roi_held": -1.0,
+   "settled": "2026-12-28T17:01:42.182195+00:00",
    "side": "no",
    "spread": 0.03,
    "spread_cost": null,
-   "status": "open",
+   "status": "settled",
    "traded_to_entry": 0.0,
    "word": "Above 3.3000"
   },
@@ -1662,23 +1676,30 @@
     {
      "late_checked": true,
      "multiple": 2.0,
+     "settled_px": 0.0,
      "share": 0.5,
      "target": 0.52
     },
     {
      "late_checked": true,
      "multiple": 3.0,
+     "settled_px": 0.0,
      "share": 0.5,
      "target": 0.78
     }
    ],
    "logged": "2026-12-21T18:02:11.732342+00:00",
-   "payout": null,
+   "payout": 0.0,
+   "pnl": -0.2735,
    "price": 0.26,
+   "roi": -1.0,
+   "roi_2x": -1.0,
+   "roi_held": -1.0,
+   "settled": "2026-12-28T17:01:42.182195+00:00",
    "side": "no",
    "spread": 0.01,
    "spread_cost": -0.05,
-   "status": "open",
+   "status": "settled",
    "traded_to_entry": 3954.77,
    "word": "Above 3.3200"
   },
@@ -1724,19 +1745,238 @@
     {
      "late_checked": true,
      "multiple": 3.0,
+     "settled_px": 0.0,
      "share": 0.5,
      "target": 0.9
     }
    ],
    "logged": "2026-12-23T17:01:48.554893+00:00",
-   "payout": null,
+   "payout": 0.0,
+   "pnl": -0.0168,
    "price": 0.3,
+   "roi": -0.0534,
+   "roi_2x": 0.8932,
+   "roi_held": -1.0,
+   "settled": "2026-12-28T17:01:42.182195+00:00",
    "side": "no",
    "spread": 0.01,
    "spread_cost": -0.08,
-   "status": "open",
+   "status": "settled",
    "traded_to_entry": 116.86,
    "word": "Above 3.3300"
+  },
+  {
+   "ask_check": {
+    "book": 6511.0,
+    "first_quotes": true,
+    "how": "book",
+    "last_trade": 0.13,
+    "source": "live",
+    "status": "verified"
+   },
+   "bid": 0.13,
+   "book": {
+    "ask_depth": 40862.05,
+    "ask_levels": 23,
+    "ask_size": 1989.0,
+    "at": "2026-12-28T17:01:42.182195+00:00",
+    "at_or_under": 6511.0,
+    "best_ask": 0.01,
+    "best_bid": null,
+    "bid_depth": 0,
+    "bid_levels": 0,
+    "bid_size": null
+   },
+   "book_at": "2026-12-28T17:01:42.182195+00:00",
+   "book_size": 6511.0,
+   "entry_at": "2026-12-28T15:31:00+00:00",
+   "event": "KXAAAGASW-27JAN04",
+   "id": "KXAAAGASW-27JAN04-3.1800",
+   "last_trade": 0.13,
+   "last_trade_at": "2026-12-28T15:31:00+00:00",
+   "legs": [
+    {
+     "late_checked": true,
+     "multiple": 2.0,
+     "share": 0.5,
+     "target": 0.32
+    },
+    {
+     "late_checked": true,
+     "multiple": 3.0,
+     "share": 0.5,
+     "target": 0.48
+    }
+   ],
+   "logged": "2026-12-28T17:01:42.182195+00:00",
+   "payout": null,
+   "price": 0.16,
+   "side": "no",
+   "spread": 0.03,
+   "spread_cost": 0.03,
+   "status": "open",
+   "traded_to_entry": 149.0,
+   "word": "Above 3.1800"
+  },
+  {
+   "ask_check": {
+    "book": 4361.0,
+    "first_quotes": true,
+    "how": "book",
+    "last_trade": 0.14,
+    "source": "live",
+    "status": "verified"
+   },
+   "bid": 0.11,
+   "book": {
+    "ask_depth": 36563.62,
+    "ask_levels": 29,
+    "ask_size": 3024.0,
+    "at": "2026-12-28T17:01:42.182195+00:00",
+    "at_or_under": 4361.0,
+    "best_ask": 0.04,
+    "best_bid": 0.03,
+    "bid_depth": 4325.48,
+    "bid_levels": 3,
+    "bid_size": 1016.0
+   },
+   "book_at": "2026-12-28T17:01:42.182195+00:00",
+   "book_size": 4361.0,
+   "entry_at": "2026-12-28T15:31:00+00:00",
+   "event": "KXAAAGASW-27JAN04",
+   "id": "KXAAAGASW-27JAN04-3.2600",
+   "last_trade": 0.14,
+   "last_trade_at": "2026-12-28T15:31:00+00:00",
+   "legs": [
+    {
+     "late_checked": true,
+     "multiple": 2.0,
+     "share": 0.5,
+     "target": 0.3
+    },
+    {
+     "late_checked": true,
+     "multiple": 3.0,
+     "share": 0.5,
+     "target": 0.45
+    }
+   ],
+   "logged": "2026-12-28T17:01:42.182195+00:00",
+   "payout": null,
+   "price": 0.15,
+   "side": "no",
+   "spread": 0.04,
+   "spread_cost": 0.01,
+   "status": "open",
+   "traded_to_entry": 1.0,
+   "word": "Above 3.2600"
+  },
+  {
+   "ask_check": {
+    "book": 4440.0,
+    "first_quotes": true,
+    "how": "book",
+    "last_trade": 0.27,
+    "source": "live",
+    "status": "verified"
+   },
+   "bid": 0.22,
+   "book": {
+    "ask_depth": 20602.54,
+    "ask_levels": 25,
+    "ask_size": 1024.0,
+    "at": "2026-12-28T17:01:42.182195+00:00",
+    "at_or_under": 4440.0,
+    "best_ask": 0.15,
+    "best_bid": 0.14,
+    "bid_depth": 15346.84,
+    "bid_levels": 14,
+    "bid_size": 1003.0
+   },
+   "book_at": "2026-12-28T17:01:42.182195+00:00",
+   "book_size": 4440.0,
+   "entry_at": "2026-12-28T15:31:00+00:00",
+   "event": "KXAAAGASW-27JAN04",
+   "id": "KXAAAGASW-27JAN04-3.3000",
+   "last_trade": 0.27,
+   "last_trade_at": "2026-12-28T15:31:00+00:00",
+   "legs": [
+    {
+     "late_checked": true,
+     "multiple": 2.0,
+     "share": 0.5,
+     "target": 0.52
+    },
+    {
+     "late_checked": true,
+     "multiple": 3.0,
+     "share": 0.5,
+     "target": 0.78
+    }
+   ],
+   "logged": "2026-12-28T17:01:42.182195+00:00",
+   "payout": null,
+   "price": 0.26,
+   "side": "no",
+   "spread": 0.04,
+   "spread_cost": -0.01,
+   "status": "open",
+   "traded_to_entry": 17.0,
+   "word": "Above 3.3000"
+  },
+  {
+   "ask_check": {
+    "book": 0,
+    "first_quotes": true,
+    "last_trade": null,
+    "printed": 0,
+    "reason": "0 contracts traded at or through the ask within 60 minutes (under 10)",
+    "source": "live",
+    "status": "unverified"
+   },
+   "bid": 0.24,
+   "book": {
+    "ask_depth": 17858.58,
+    "ask_levels": 16,
+    "ask_size": 2000.0,
+    "at": "2026-12-28T17:01:42.182195+00:00",
+    "at_or_under": 0,
+    "best_ask": 0.32,
+    "best_bid": 0.3,
+    "bid_depth": 9831.0,
+    "bid_levels": 14,
+    "bid_size": 1041.0
+   },
+   "book_at": "2026-12-28T17:01:42.182195+00:00",
+   "book_size": 0,
+   "entry_at": "2026-12-28T15:31:00+00:00",
+   "event": "KXAAAGASW-27JAN04",
+   "id": "KXAAAGASW-27JAN04-3.3200",
+   "last_trade": null,
+   "last_trade_at": null,
+   "legs": [
+    {
+     "late_checked": true,
+     "multiple": 2.0,
+     "share": 0.5,
+     "target": 0.54
+    },
+    {
+     "late_checked": true,
+     "multiple": 3.0,
+     "share": 0.5,
+     "target": 0.81
+    }
+   ],
+   "logged": "2026-12-28T17:01:42.182195+00:00",
+   "payout": null,
+   "price": 0.27,
+   "side": "no",
+   "spread": 0.03,
+   "spread_cost": null,
+   "status": "open",
+   "traded_to_entry": 0.0,
+   "word": "Above 3.3200"
   }
  ],
  "error": null,
@@ -1749,20 +1989,21 @@
   "KXAAAGASW-26NOV09": "2026-11-02T17:00:37.093821+00:00",
   "KXAAAGASW-26NOV16": "2026-11-09T17:00:46.151988+00:00",
   "KXAAAGASW-26NOV23": "2026-11-16T17:01:08.375447+00:00",
-  "KXAAAGASW-26NOV30": "2026-11-23T17:01:19.963473+00:00"
+  "KXAAAGASW-26NOV30": "2026-11-23T17:01:19.963473+00:00",
+  "KXAAAGASW-27JAN04": "2026-12-28T17:01:42.182195+00:00"
  },
  "lane": "gas_week_cheap_no",
- "last_success": "2026-12-28T11:45:36.051253+00:00",
+ "last_success": "2026-12-28T17:01:42.182195+00:00",
  "observations": {
-  "at": "2026-12-28T11:45:36.051253+00:00",
+  "at": "2026-12-28T17:01:42.182195+00:00",
   "checking": 0,
-  "entered": 0,
-  "events": 1,
+  "entered": 4,
+  "events": 2,
   "filled": 0,
   "fills_moved": 0,
   "skipped": 0,
-  "unverified": 9,
-  "waiting": 0
+  "unverified": 10,
+  "waiting": 17
  },
  "skips": {
   "KXAAAGASW-26DEC07-3.2600": {
