@@ -3959,19 +3959,50 @@
       "status": "won",
       "title": "NO \u00b7 7,380 or above",
       "yes_bid": 0.04
+    },
+    {
+      "bid": 0.94,
+      "close": "2026-12-28T21:00:00Z",
+      "event": "KXINXU-26DEC28H1600",
+      "id": "KXINXU-26DEC28H1600-T7429.9999",
+      "logged": "2026-12-28T17:32:01.283092+00:00",
+      "name": "S&P 500 above/below",
+      "price": 0.96,
+      "series": "KXINXU",
+      "side": "no",
+      "size": 67.21,
+      "status": "open",
+      "title": "NO \u00b7 7,430 or above",
+      "yes_bid": 0.04
+    },
+    {
+      "bid": 0.91,
+      "close": "2026-12-28T21:00:00Z",
+      "event": "KXINXU-26DEC28H1600",
+      "id": "KXINXU-26DEC28H1600-T7424.9999",
+      "logged": "2026-12-28T17:32:01.283092+00:00",
+      "name": "S&P 500 above/below",
+      "price": 0.92,
+      "series": "KXINXU",
+      "side": "no",
+      "size": 107.0,
+      "status": "open",
+      "title": "NO \u00b7 7,425 or above",
+      "yes_bid": 0.08
     }
   ],
   "error": null,
   "key": "finance_spx_nc_no",
-  "last_run": "2026-12-28T17:01:41.798520+00:00",
-  "last_success": "2026-12-28T17:01:41.798520+00:00",
+  "last_run": "2026-12-28T17:32:01.283092+00:00",
+  "last_success": "2026-12-28T17:32:01.283092+00:00",
   "observation": {
-    "at": "2026-12-28T17:01:41.798520+00:00",
-    "eligible": 0,
+    "at": "2026-12-28T17:32:01.283092+00:00",
+    "eligible": 2,
     "listed": 240,
     "reasons": {
       "Not the 16:00 ET event": 180,
-      "Outside entry window": 60
+      "Order-book price, spread, depth or two-sided gate": 1,
+      "Price or spread gate": 57
     }
   },
   "picks": [
@@ -4712,6 +4743,21 @@
       "status": "lost",
       "title": "NO \u00b7 7,355 or above",
       "yes_bid": 0.1
+    },
+    {
+      "bid": 0.91,
+      "close": "2026-12-28T21:00:00Z",
+      "event": "KXINXU-26DEC28H1600",
+      "id": "KXINXU-26DEC28H1600-T7424.9999",
+      "logged": "2026-12-28T17:32:01.283092+00:00",
+      "name": "S&P 500 above/below",
+      "price": 0.92,
+      "series": "KXINXU",
+      "side": "no",
+      "size": 107.0,
+      "status": "open",
+      "title": "NO \u00b7 7,425 or above",
+      "yes_bid": 0.08
     }
   ],
   "registered": "2026-10-20",
