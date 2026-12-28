@@ -1956,6 +1956,8 @@
    "last_trade_at": null,
    "legs": [
     {
+     "fill_px": 0.54,
+     "filled_at": "2026-12-28T20:00:00+00:00",
      "late_checked": true,
      "multiple": 2.0,
      "share": 0.5,
@@ -1993,17 +1995,17 @@
   "KXAAAGASW-27JAN04": "2026-12-28T17:01:42.182195+00:00"
  },
  "lane": "gas_week_cheap_no",
- "last_success": "2026-12-28T18:31:59.435622+00:00",
+ "last_success": "2026-12-28T22:37:42.839929+00:00",
  "observations": {
-  "at": "2026-12-28T18:31:59.435622+00:00",
+  "at": "2026-12-28T22:37:42.839929+00:00",
   "checking": 0,
   "entered": 0,
   "events": 1,
-  "filled": 0,
+  "filled": 1,
   "fills_moved": 0,
-  "skipped": 0,
+  "skipped": 17,
   "unverified": 10,
-  "waiting": 17
+  "waiting": 0
  },
  "skips": {
   "KXAAAGASW-26DEC07-3.2600": {
@@ -2945,6 +2947,91 @@
    "event": "KXAAAGASW-26NOV30",
    "reason": "no quote with a 10c spread and a NO ask of 0.15-0.30 inside 6h",
    "word": "Above 3.8000"
+  },
+  "KXAAAGASW-27JAN04-3.1400": {
+   "event": "KXAAAGASW-27JAN04",
+   "reason": "no quote with a 10c spread and a NO ask of 0.15-0.30 inside 6h",
+   "word": "Above 3.1400"
+  },
+  "KXAAAGASW-27JAN04-3.1600": {
+   "event": "KXAAAGASW-27JAN04",
+   "reason": "no quote with a 10c spread and a NO ask of 0.15-0.30 inside 6h",
+   "word": "Above 3.1600"
+  },
+  "KXAAAGASW-27JAN04-3.2000": {
+   "event": "KXAAAGASW-27JAN04",
+   "reason": "no quote with a 10c spread and a NO ask of 0.15-0.30 inside 6h",
+   "word": "Above 3.2000"
+  },
+  "KXAAAGASW-27JAN04-3.2200": {
+   "event": "KXAAAGASW-27JAN04",
+   "reason": "no quote with a 10c spread and a NO ask of 0.15-0.30 inside 6h",
+   "word": "Above 3.2200"
+  },
+  "KXAAAGASW-27JAN04-3.2400": {
+   "event": "KXAAAGASW-27JAN04",
+   "reason": "no quote with a 10c spread and a NO ask of 0.15-0.30 inside 6h",
+   "word": "Above 3.2400"
+  },
+  "KXAAAGASW-27JAN04-3.2800": {
+   "event": "KXAAAGASW-27JAN04",
+   "reason": "no quote with a 10c spread and a NO ask of 0.15-0.30 inside 6h",
+   "word": "Above 3.2800"
+  },
+  "KXAAAGASW-27JAN04-3.3400": {
+   "event": "KXAAAGASW-27JAN04",
+   "reason": "no quote with a 10c spread and a NO ask of 0.15-0.30 inside 6h",
+   "word": "Above 3.3400"
+  },
+  "KXAAAGASW-27JAN04-3.3600": {
+   "event": "KXAAAGASW-27JAN04",
+   "reason": "no quote with a 10c spread and a NO ask of 0.15-0.30 inside 6h",
+   "word": "Above 3.3600"
+  },
+  "KXAAAGASW-27JAN04-3.3800": {
+   "event": "KXAAAGASW-27JAN04",
+   "reason": "no quote with a 10c spread and a NO ask of 0.15-0.30 inside 6h",
+   "word": "Above 3.3800"
+  },
+  "KXAAAGASW-27JAN04-3.4000": {
+   "event": "KXAAAGASW-27JAN04",
+   "reason": "no quote with a 10c spread and a NO ask of 0.15-0.30 inside 6h",
+   "word": "Above 3.4000"
+  },
+  "KXAAAGASW-27JAN04-3.4200": {
+   "event": "KXAAAGASW-27JAN04",
+   "reason": "no quote with a 10c spread and a NO ask of 0.15-0.30 inside 6h",
+   "word": "Above 3.4200"
+  },
+  "KXAAAGASW-27JAN04-3.4400": {
+   "event": "KXAAAGASW-27JAN04",
+   "reason": "no quote with a 10c spread and a NO ask of 0.15-0.30 inside 6h",
+   "word": "Above 3.4400"
+  },
+  "KXAAAGASW-27JAN04-3.4600": {
+   "event": "KXAAAGASW-27JAN04",
+   "reason": "no quote with a 10c spread and a NO ask of 0.15-0.30 inside 6h",
+   "word": "Above 3.4600"
+  },
+  "KXAAAGASW-27JAN04-3.4800": {
+   "event": "KXAAAGASW-27JAN04",
+   "reason": "no quote with a 10c spread and a NO ask of 0.15-0.30 inside 6h",
+   "word": "Above 3.4800"
+  },
+  "KXAAAGASW-27JAN04-3.5000": {
+   "event": "KXAAAGASW-27JAN04",
+   "reason": "no quote with a 10c spread and a NO ask of 0.15-0.30 inside 6h",
+   "word": "Above 3.5000"
+  },
+  "KXAAAGASW-27JAN04-3.5200": {
+   "event": "KXAAAGASW-27JAN04",
+   "reason": "no quote with a 10c spread and a NO ask of 0.15-0.30 inside 6h",
+   "word": "Above 3.5200"
+  },
+  "KXAAAGASW-27JAN04-3.5400": {
+   "event": "KXAAAGASW-27JAN04",
+   "reason": "no quote with a 10c spread and a NO ask of 0.15-0.30 inside 6h",
+   "word": "Above 3.5400"
   }
  },
  "voided": {
