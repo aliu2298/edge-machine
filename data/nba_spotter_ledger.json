@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-28",
  "error": null,
- "last_run": "2026-12-28T23:00:42.398325+00:00",
+ "last_run": "2026-12-28T23:15:40.625963+00:00",
  "looks": {
   "401909097": {
    "at": "2026-12-25T15:45:41.062933+00:00",
@@ -4696,6 +4696,26 @@
    "spread": 1.5,
    "usable": 134
   },
+  "401910207": {
+   "at": "2026-12-28T23:15:40.625963+00:00",
+   "batch": 1,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_minup": 3,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "NO @ TOR",
+   "night": "2026-12-28",
+   "out": 64,
+   "skipped": {
+    "outside 5-60c": 83
+   },
+   "spread": -4.5,
+   "usable": 146
+  },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
    "batch": 2,
@@ -7785,6 +7805,45 @@
       "reb"
      ]
     ]
+   },
+   "spotter_hold": {
+    "n": 0,
+    "players": []
+   },
+   "spotter_hold_threes": {
+    "n": 0,
+    "players": []
+   },
+   "spotter_spike": {
+    "n": 0,
+    "players": []
+   }
+  },
+  "2026-12-28": {
+   "spotter_fade": {
+    "n": 0,
+    "players": []
+   },
+   "spotter_fade_minup": {
+    "n": 3,
+    "players": [
+     [
+      "4437244",
+      "pra"
+     ],
+     [
+      "5144091",
+      "pra"
+     ],
+     [
+      "4395628",
+      "pra"
+     ]
+    ]
+   },
+   "spotter_fade_reb": {
+    "n": 0,
+    "players": []
    },
    "spotter_hold": {
     "n": 0,
@@ -15589,6 +15648,87 @@
      "unit": "points+rebounds+assists",
      "why": "blowout risk",
      "yes_ask": 0.56
+    },
+    {
+     "bid": 0.56,
+     "edge": 0.0941,
+     "entered": "2026-12-28T23:15:40.625963+00:00",
+     "game": "NO @ TOR",
+     "game_id": "401910207",
+     "id": "spotter_fade_minup:KXNBAPRA-26DEC28NOPTOR-NOPJGREEN4-20",
+     "lead_min": 74.3,
+     "min_games": 30,
+     "min_up": 2.63,
+     "night": "2026-12-28",
+     "p": 0.5141,
+     "pid": "4437244",
+     "player": "Jalen Green",
+     "price": 0.44,
+     "rule": "spotter_fade_minup",
+     "rung": 20,
+     "side": "no",
+     "start": "2026-12-29T00:30:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "NO",
+     "ticker": "KXNBAPRA-26DEC28NOPTOR-NOPJGREEN4-20",
+     "unit": "points+rebounds+assists",
+     "why": "fewer shots than last season",
+     "yes_ask": 0.58
+    },
+    {
+     "bid": 0.42,
+     "edge": 0.0554,
+     "entered": "2026-12-28T23:15:40.625963+00:00",
+     "game": "NO @ TOR",
+     "game_id": "401910207",
+     "id": "spotter_fade_minup:KXNBAPRA-26DEC28NOPTOR-NOPJFEARS0-25",
+     "lead_min": 74.3,
+     "min_games": 33,
+     "min_up": 4.39,
+     "night": "2026-12-28",
+     "p": 0.6254,
+     "pid": "5144091",
+     "player": "Jeremiah Fears",
+     "price": 0.58,
+     "rule": "spotter_fade_minup",
+     "rung": 25,
+     "side": "no",
+     "start": "2026-12-29T00:30:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "NO",
+     "ticker": "KXNBAPRA-26DEC28NOPTOR-NOPJFEARS0-25",
+     "unit": "points+rebounds+assists",
+     "why": "minutes up on last season",
+     "yes_ask": 0.43
+    },
+    {
+     "bid": 0.53,
+     "edge": 0.0521,
+     "entered": "2026-12-28T23:15:40.625963+00:00",
+     "game": "NO @ TOR",
+     "game_id": "401910207",
+     "id": "spotter_fade_minup:KXNBAPRA-26DEC28NOPTOR-NOPZWILLIAMSON1-30",
+     "lead_min": 74.3,
+     "min_games": 29,
+     "min_up": 2.1,
+     "night": "2026-12-28",
+     "p": 0.5121,
+     "pid": "4395628",
+     "player": "Zion Williamson",
+     "price": 0.47,
+     "rule": "spotter_fade_minup",
+     "rung": 30,
+     "side": "no",
+     "start": "2026-12-29T00:30:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "NO",
+     "ticker": "KXNBAPRA-26DEC28NOPTOR-NOPZWILLIAMSON1-30",
+     "unit": "points+rebounds+assists",
+     "why": "minutes up on last season",
+     "yes_ask": 0.54
     }
    ]
   },
@@ -16453,6 +16593,60 @@
      "unit": "points+rebounds+assists",
      "why": "fewer shots than last season",
      "yes_ask": 0.52
+    },
+    {
+     "bid": 0.56,
+     "edge": 0.0829,
+     "entered": "2026-12-28T23:15:40.625963+00:00",
+     "game": "NO @ TOR",
+     "game_id": "401910207",
+     "id": "spotter_fade_minup_control:KXNBAPRA-26DEC28NOPTOR-NOPMPORTER17-25",
+     "lead_min": 74.3,
+     "min_games": 30,
+     "min_up": -2.77,
+     "night": "2026-12-28",
+     "p": 0.4929,
+     "pid": "4278104",
+     "player": "Michael Porter Jr.",
+     "price": 0.44,
+     "rule": "spotter_fade_minup_control",
+     "rung": 25,
+     "side": "no",
+     "start": "2026-12-29T00:30:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "NO",
+     "ticker": "KXNBAPRA-26DEC28NOPTOR-NOPMPORTER17-25",
+     "unit": "points+rebounds+assists",
+     "why": "fewer shots than last season",
+     "yes_ask": 0.59
+    },
+    {
+     "bid": 0.53,
+     "edge": 0.0634,
+     "entered": "2026-12-28T23:15:40.625963+00:00",
+     "game": "NO @ TOR",
+     "game_id": "401910207",
+     "id": "spotter_fade_minup_control:KXNBAPRA-26DEC28NOPTOR-NOPDQUEEN22-15",
+     "lead_min": 74.3,
+     "min_games": 33,
+     "min_up": -2.38,
+     "night": "2026-12-28",
+     "p": 0.5034,
+     "pid": "4869780",
+     "player": "Derik Queen",
+     "price": 0.47,
+     "rule": "spotter_fade_minup_control",
+     "rung": 15,
+     "side": "no",
+     "start": "2026-12-29T00:30:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "NO",
+     "ticker": "KXNBAPRA-26DEC28NOPTOR-NOPDQUEEN22-15",
+     "unit": "points+rebounds+assists",
+     "why": "came off the bench last game",
+     "yes_ask": 0.56
     }
    ]
   },
@@ -45730,12 +45924,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-25T15:30:39.590608+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-25T15:45:41.062933+00:00",
    "box": 0,
    "due": 1,
@@ -46034,6 +46222,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-28T23:15:40.625963+00:00",
+   "box": 0,
+   "due": 1,
+   "new": 5
   }
  ],
  "schedule": [
