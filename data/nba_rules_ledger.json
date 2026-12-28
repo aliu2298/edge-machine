@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-28T01:00:40.588451+00:00",
+ "last_run": "2026-12-28T01:45:42.091777+00:00",
  "rules": {
   "R1": {
    "picks": [
@@ -3402,11 +3402,14 @@
      },
      "logged": "2026-12-27T21:30:47.871330+00:00",
      "match": "BKN @ NY",
+     "payout": 0.0,
      "price": 0.3,
+     "profit": -100.0,
      "rule": "R4",
+     "settled": "2026-12-28T01:45:42.091777+00:00",
      "side": "no",
      "start": "2026-12-27T23:00Z",
-     "status": "open",
+     "status": "lost",
      "strike": 105.5,
      "team": "NY",
      "ticker": "KXNBATEAMTOTAL-26DEC27BKNNYK-NYK106",
@@ -3424,11 +3427,14 @@
      },
      "logged": "2026-12-27T21:30:47.871330+00:00",
      "match": "BKN @ NY",
+     "payout": 0.0,
      "price": 0.41,
+     "profit": -100.0,
      "rule": "R4",
+     "settled": "2026-12-28T01:45:42.091777+00:00",
      "side": "no",
      "start": "2026-12-27T23:00Z",
-     "status": "open",
+     "status": "lost",
      "strike": 98.5,
      "team": "BKN",
      "ticker": "KXNBATEAMTOTAL-26DEC27BKNNYK-BKN99",
@@ -8583,11 +8589,14 @@
      },
      "logged": "2026-12-27T21:30:47.871330+00:00",
      "match": "WSH @ CLE",
+     "payout": 1.0,
      "price": 0.49,
+     "profit": 97.05,
      "rule": "R7",
+     "settled": "2026-12-28T01:45:42.091777+00:00",
      "side": "no",
      "start": "2026-12-27T23:00Z",
-     "status": "open",
+     "status": "won",
      "strike": 108.5,
      "team": "WSH",
      "ticker": "KXNBATEAMTOTAL-26DEC27WASCLE-WAS109",
@@ -8605,11 +8614,14 @@
      },
      "logged": "2026-12-27T21:30:47.871330+00:00",
      "match": "BKN @ NY",
+     "payout": 0.0,
      "price": 0.43,
+     "profit": -100.0,
      "rule": "R7",
+     "settled": "2026-12-28T01:45:42.091777+00:00",
      "side": "no",
      "start": "2026-12-27T23:00Z",
-     "status": "open",
+     "status": "lost",
      "strike": 109.5,
      "team": "NY",
      "ticker": "KXNBATEAMTOTAL-26DEC27BKNNYK-NYK110",
@@ -8664,11 +8676,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-12-25T07:14:06.411418+00:00",
-   "due": 0,
-   "new": 0
-  },
   {
    "at": "2026-12-25T14:47:00.862626+00:00",
    "due": 0,
@@ -8917,6 +8924,11 @@
   {
    "at": "2026-12-28T01:00:40.588451+00:00",
    "due": 3,
+   "new": 0
+  },
+  {
+   "at": "2026-12-28T01:45:42.091777+00:00",
+   "due": 0,
    "new": 0
   }
  ],
