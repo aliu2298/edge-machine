@@ -187,6 +187,8 @@ def retired_details(r):
              ("Final record", esc(f"{wl(won, n)} · {pct(roi) if n else '—'} after fees · {n} settled"))]
     if c:
         facts.append(("Control", esc(f'{c.get("label") or "control"}: {wl(int(c.get("won") or 0), int(c.get("n") or 0))} · {pct(c.get("ret"))} · {int(c.get("n") or 0)} settled')))
+    if r.get("final_live"):                                    # 2026-12-28: a rule that was once in Production keeps its live record here too
+        facts.append(("Final live record", esc(r["final_live"])))
     why = r.get("gone") if isinstance(r.get("gone"), str) else "Retired; its record is kept."
     facts.append(("Why retired", esc(why)))
     return ('<div class="sp-details-body"><dl class="sp-params nba-facts">' + "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in facts) + "</dl></div>")

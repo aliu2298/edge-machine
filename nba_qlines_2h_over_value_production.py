@@ -27,7 +27,8 @@ REGISTERED = "2026-12-21"
 GO_LIVE = "2026-12-22T22:51:40+00:00"        # 2026-12-22: the switch went on (follower #147 deployed 22:51:07Z); rows entered before it are history,
 #                                              not Production record. Was 2026-12-21T12:00Z, before anything could bet. ID_LABEL keeps "Dec 21 rules".
 # Olu, 2026-12-25: back to the Sandbox (on paper it was behind betting every game, +2.0% against +3.9%). Empty = listed. Once set the feed names no pair and
-# no lead, the follower's fills stay as a Retired line on the Production page (production_live.HISTORY_PAIRS), and the paper lane keeps running on the NBA page.
+# no lead, the follower's fills stay as a Retired line on the Production page (production_live.HISTORY_PAIRS), and the paper lane ran on until
+# it was retired on 2026-12-28 (nba_qlines.DEC28_RETIRED_ON).
 ENDED_ON = "2026-12-25"
 HEALTHY_HOURS = 3
 PAIRS = {LANE: NAME}

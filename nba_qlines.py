@@ -119,9 +119,15 @@ DEC18_DECIDED_AT = {"qlines_1H_under_cheap": 10, f"qlines_fade_{lane_v2('1H', 'o
 # DEC22_RETIRED_ON. Its value and cushion sisters (their own source rules, their own rows) and the every-game 1Q fade keep running.
 DEC22_RETIRED_ON = "2026-12-22"
 DEC22_DECIDED_AT = {f"qlines_fade_{lane('1Q', 'over')}": 10}                                                    # settled when decided
+# 2026-12-28 (Olu: "yes, retire 2H over filtered value"): the 2H over value rule, already off Production since Dec 25, at 44 settled. No entry from
+# DEC28_RETIRED_ON. The every-game 2H over control is its own row and keeps running.
+DEC28_RETIRED_ON = "2026-12-28"
+DEC28_DECIDED_AT = {lane_v2("2H", "over", "value"): 44}                                                          # settled when decided
+LATE_WHY = {lane_v2("2H", "over", "value"): "worse than betting every game, negative after 44"}                  # its own reason, in place of the usual line
 LATE_DECIDED = {**{x: DEC11_RETIRED_ON for x in DEC11_DECIDED_AT}, **{x: DEC12_RETIRED_ON for x in DEC12_DECIDED_AT},
-                **{x: DEC18_RETIRED_ON for x in DEC18_DECIDED_AT}, **{x: DEC22_RETIRED_ON for x in DEC22_DECIDED_AT}}
-LATE_DECIDED_AT = {**DEC11_DECIDED_AT, **DEC12_DECIDED_AT, **DEC18_DECIDED_AT, **DEC22_DECIDED_AT}
+                **{x: DEC18_RETIRED_ON for x in DEC18_DECIDED_AT}, **{x: DEC22_RETIRED_ON for x in DEC22_DECIDED_AT},
+                **{x: DEC28_RETIRED_ON for x in DEC28_DECIDED_AT}}
+LATE_DECIDED_AT = {**DEC11_DECIDED_AT, **DEC12_DECIDED_AT, **DEC18_DECIDED_AT, **DEC22_DECIDED_AT, **DEC28_DECIDED_AT}
 LATE_ON = {**{x: DEC10_RETIRED_ON for x in DEC10_AT}, **LATE_DECIDED}    # lane -> first night with no entry
 DEC10_RULES = {x for x in LATE_ON if x in ALL_LANES or x in V2_LANES}          # the filtered rules among the Dec 10 and Dec 11 retirements
 FADE_RETIRED = {x for x in LATE_ON if x.startswith("qlines_fade_")}
@@ -129,6 +135,8 @@ UNDER2Q_RETIRED = DEC10_RULES                                                   
 
 
 def dec10_why(ln):
+    if ln in LATE_WHY:
+        return f"Retired {LATE_ON[ln]}: {LATE_WHY[ln]}. Its record is kept; no new entries."
     if ln in LATE_DECIDED:
         return f"Retired {LATE_DECIDED[ln]}, decided at {LATE_DECIDED_AT[ln]} settled, negative after fees. Its record is kept; no new entries."
     if ln in DEC10_EARLY_AT:

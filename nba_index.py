@@ -63,10 +63,23 @@ def rows(state):
                 out.append(dict(
                     name=ids[kind], sport="nba_qlines", meta=dict(label=title, kind="Rule"), a=a, prod=False, open=s["open"], since=B.RULE_START[kind],
                     v="retired" if gone else verdict(s["n"], s["roi"]), gone=gone, label=title, market=f"{Q.NAMES[sec].capitalize()} total {d} {line:g}",
+                    final_live=final_live(sec, d, kind) if gone else None,
                     stage_text=stage_text(kind), read=read,
                     control=dict(n=c["n"], won=c["won"], ret=c["roi"], label=("every game · " + B.prod_note(sec, d, kind)) if B.PROD_CONTROL.get((sec, d, kind)) else "every game"),
                     detail_html=(f'<p class="sm retired-reason"><b>{esc(gone)}</b></p>' if gone else "") + detail(state, sec, d, kind, pr, games)))
     return out
+
+
+def final_live(sec, d, kind):
+    """The final live record of a retired rule that was once in Production and pulled ("2–2 · −40.0% on 4"), as the Production page's Retired
+    line counts it, or None."""
+    mod = {("2H", "over", "value"): "nba_qlines_2h_over_value_production"}.get((sec, d, kind))
+    if not mod:
+        return None
+    import production_live as PL
+    import production_overview as PO
+    t = PO.tally((PL.load().get("pulled") or {}).get(__import__(mod).PAIR) or [], False)
+    return f'{t["won"]}–{t["n"] - t["won"]} · {P.pct(t["roi"])} on {t["n"]} settled' if t["n"] else None
 
 
 def side_by_side(pr):

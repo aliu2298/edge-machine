@@ -25,9 +25,9 @@ def check(label, got, want):
 print("which rules retire and which are faded")
 check("13 over rules retire: v1 1H/1Q/2Q/3Q/4Q and both Nov 25 kinds of 1H/1Q/2Q/3Q", sorted(Q.OVER_RETIRED), sorted(
     [Q.lane(s, "over") for s in ("1H", "1Q", "2Q", "3Q", "4Q")] + [Q.lane_v2(s, "over", k) for s in ("1H", "1Q", "2Q", "3Q") for k in ("cushion", "value")]))
-check("kept: the 1Q under rule, the 2H over value lane (2H over filtered retired 2026-12-10, cushion 2026-12-11; the two 4Q over Nov 25 lanes 2026-12-18)",
+check("kept: the 1Q under rule (2H over filtered retired 2026-12-10, value 2026-12-28, cushion 2026-12-11; the two 4Q over Nov 25 lanes 2026-12-18)",
       [x in Q.RETIRED for x in (Q.lane_v2("4Q", "over", "cushion"), Q.lane_v2("4Q", "over", "value"), Q.lane("1Q", "under"), Q.lane("1Q", "under"),
-                                Q.lane_v2("2H", "over", "value"))], [True, True, False, False, False])
+                                Q.lane_v2("2H", "over", "value"))], [True, True, False, False, True])
 check("19 fades: the five every-game over controls (not 2H over, live in Production), the 13 retired over rules and (Dec 4) the 4Q under filtered rule",
       (len(Q.FADE_LANES), Q.fade_lane(Q.lane("2H", "over", True)) in Q.FADE_LANES, Q.FADE_FROM), (19, False, "2026-12-03"))
 
