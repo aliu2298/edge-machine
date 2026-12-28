@@ -1,11 +1,47 @@
 {
- "board_built_at": "2026-12-28T01:30:58+00:00",
+ "board_built_at": "2026-12-28T02:01:20+00:00",
  "collector_error": null,
  "collector_healthy": true,
  "corners_selections": {},
  "first_publish_min": 45,
  "late_publication_skipped": 0,
- "leads": {},
+ "leads": {
+  "2026-12-28|KXNBA1QTOTAL-26DEC27ATLSAS-51|1st quarter under 50.5 points \u00b7 Fade \u00b7 1Q over \u00b7 filtered \u00b7 value \u00b7 Dec 21 rules": {
+   "away": null,
+   "bet": {
+    "kind": "nba_1q_under",
+    "n": 50.5
+   },
+   "date": "2026-12-28",
+   "edge_at_log": null,
+   "first_seen": "2026-12-27",
+   "headline": "1st quarter under 50.5 points",
+   "home": null,
+   "id": "2026-12-28|KXNBA1QTOTAL-26DEC27ATLSAS-51|1st quarter under 50.5 points \u00b7 Fade \u00b7 1Q over \u00b7 filtered \u00b7 value \u00b7 Dec 21 rules",
+   "kickoff": "2026-12-28T00:00Z",
+   "lane": "production",
+   "league": "NBA",
+   "match": "ATL @ SA",
+   "pair": "qlines_fade_nba_qlines_v2_1Q_over_value|nba_1qu",
+   "price_at_log": 0.25,
+   "published_at": "2026-12-27T23:31:54+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 28,
+   "route": {
+    "claim": "1st quarter under 50.5 points",
+    "event": "401910202",
+    "market": "KXNBA1QTOTAL-26DEC27ATLSAS-51",
+    "outcome": "1st quarter over 50.5 points",
+    "outcome_side": "no",
+    "price_at_log": 0.25,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "qlines_fade_nba_qlines_v2_1Q_over_value:KXNBA1QTOTAL-26DEC27ATLSAS-51",
+   "source": "qlines_fade_nba_qlines_v2_1Q_over_value",
+   "sport": "nba_1qu",
+   "status": "hit"
+  }
+ },
  "pairs": {
   "qlines_fade_nba_qlines_v2_1Q_over_value|nba_1qu": {
    "by_hand": "2026-12-22",
@@ -14,22 +50,22 @@
    "ready_at": "2026-12-22T22:51:40+00:00",
    "route": "moved by hand on 2026-12-22",
    "routing": {
-    "leads": 0,
+    "leads": 1,
     "problem": null,
-    "routed": 0,
+    "routed": 1,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
     "why": []
    },
    "sandbox_clv": null,
-   "sandbox_n": 0,
-   "sandbox_roi": null,
-   "sandbox_roi_fee": null,
+   "sandbox_n": 1,
+   "sandbox_roi": 2.7994,
+   "sandbox_roi_fee": 2.8005,
    "timing": {
     "late": [],
-    "timed": 0,
-    "under_target": 0
+    "timed": 1,
+    "under_target": 1
    }
   }
  },
@@ -37,5 +73,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-28T01:30:58+00:00"
+ "updated_at": "2026-12-28T02:01:20+00:00"
 }
