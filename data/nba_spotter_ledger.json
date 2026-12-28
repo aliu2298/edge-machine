@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-28",
  "error": null,
- "last_run": "2026-12-28T23:30:48.302408+00:00",
+ "last_run": "2026-12-28T23:45:39.957688+00:00",
  "looks": {
   "401909097": {
    "at": "2026-12-25T15:45:41.062933+00:00",
@@ -4716,6 +4716,26 @@
    "spread": -4.5,
    "usable": 146
   },
+  "401910208": {
+   "at": "2026-12-28T23:45:39.957688+00:00",
+   "batch": 1,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_minup": 1,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "CLE @ BOS",
+   "night": "2026-12-28",
+   "out": 64,
+   "skipped": {
+    "outside 5-60c": 99
+   },
+   "spread": -9.5,
+   "usable": 166
+  },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
    "batch": 2,
@@ -7825,7 +7845,7 @@
     "players": []
    },
    "spotter_fade_minup": {
-    "n": 3,
+    "n": 4,
     "players": [
      [
       "4437244",
@@ -7837,6 +7857,10 @@
      ],
      [
       "4395628",
+      "pra"
+     ],
+     [
+      "4593841",
       "pra"
      ]
     ]
@@ -15729,6 +15753,33 @@
      "unit": "points+rebounds+assists",
      "why": "minutes up on last season",
      "yes_ask": 0.54
+    },
+    {
+     "bid": 0.36,
+     "edge": 0.0914,
+     "entered": "2026-12-28T23:45:39.957688+00:00",
+     "game": "CLE @ BOS",
+     "game_id": "401910208",
+     "id": "spotter_fade_minup:KXNBAPRA-26DEC28CLEBOS-BOSBSCHEIERMAN55-15",
+     "lead_min": 74.3,
+     "min_games": 31,
+     "min_up": 3.6,
+     "night": "2026-12-28",
+     "p": 0.7214,
+     "pid": "4593841",
+     "player": "Baylor Scheierman",
+     "price": 0.64,
+     "rule": "spotter_fade_minup",
+     "rung": 15,
+     "side": "no",
+     "start": "2026-12-29T01:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "BOS",
+     "ticker": "KXNBAPRA-26DEC28CLEBOS-BOSBSCHEIERMAN55-15",
+     "unit": "points+rebounds+assists",
+     "why": "came off the bench last game",
+     "yes_ask": 0.37
     }
    ]
   },
@@ -16647,6 +16698,141 @@
      "unit": "points+rebounds+assists",
      "why": "came off the bench last game",
      "yes_ask": 0.56
+    },
+    {
+     "bid": 0.35,
+     "edge": 0.0827,
+     "entered": "2026-12-28T23:45:39.957688+00:00",
+     "game": "CLE @ BOS",
+     "game_id": "401910208",
+     "id": "spotter_fade_minup_control:KXNBAPRA-26DEC28CLEBOS-BOSPPRITCHARD11-25",
+     "lead_min": 74.3,
+     "min_games": 29,
+     "min_up": 0.75,
+     "night": "2026-12-28",
+     "p": 0.7227,
+     "pid": "4066354",
+     "player": "Payton Pritchard",
+     "price": 0.65,
+     "rule": "spotter_fade_minup_control",
+     "rung": 25,
+     "side": "no",
+     "start": "2026-12-29T01:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "BOS",
+     "ticker": "KXNBAPRA-26DEC28CLEBOS-BOSPPRITCHARD11-25",
+     "unit": "points+rebounds+assists",
+     "why": "came off the bench last game",
+     "yes_ask": 0.36
+    },
+    {
+     "bid": 0.43,
+     "edge": 0.078,
+     "entered": "2026-12-28T23:45:39.957688+00:00",
+     "game": "CLE @ BOS",
+     "game_id": "401910208",
+     "id": "spotter_fade_minup_control:KXNBAPRA-26DEC28CLEBOS-BOSDWHITE9-25",
+     "lead_min": 74.3,
+     "min_games": 30,
+     "min_up": 0.43,
+     "night": "2026-12-28",
+     "p": 0.638,
+     "pid": "3078576",
+     "player": "Derrick White",
+     "price": 0.57,
+     "rule": "spotter_fade_minup_control",
+     "rung": 25,
+     "side": "no",
+     "start": "2026-12-29T01:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "BOS",
+     "ticker": "KXNBAPRA-26DEC28CLEBOS-BOSDWHITE9-25",
+     "unit": "points+rebounds+assists",
+     "why": "fewer shots than last season",
+     "yes_ask": 0.44
+    },
+    {
+     "bid": 0.59,
+     "edge": 0.0618,
+     "entered": "2026-12-28T23:45:39.957688+00:00",
+     "game": "CLE @ BOS",
+     "game_id": "401910208",
+     "id": "spotter_fade_minup_control:KXNBAPRA-26DEC28CLEBOS-BOSJTATUM0-40",
+     "lead_min": 74.3,
+     "min_games": 29,
+     "min_up": 0.16,
+     "night": "2026-12-28",
+     "p": 0.4618,
+     "pid": "4065648",
+     "player": "Jayson Tatum",
+     "price": 0.41,
+     "rule": "spotter_fade_minup_control",
+     "rung": 40,
+     "side": "no",
+     "start": "2026-12-29T01:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "BOS",
+     "ticker": "KXNBAPRA-26DEC28CLEBOS-BOSJTATUM0-40",
+     "unit": "points+rebounds+assists",
+     "why": "team at full strength",
+     "yes_ask": 0.6
+    },
+    {
+     "bid": 0.35,
+     "edge": 0.0585,
+     "entered": "2026-12-28T23:45:39.957688+00:00",
+     "game": "CLE @ BOS",
+     "game_id": "401910208",
+     "id": "spotter_fade_minup_control:KXNBAPRA-26DEC28CLEBOS-BOSNQUETA88-25",
+     "lead_min": 74.3,
+     "min_games": 29,
+     "min_up": 0.74,
+     "night": "2026-12-28",
+     "p": 0.6985,
+     "pid": "4397424",
+     "player": "Neemias Queta",
+     "price": 0.65,
+     "rule": "spotter_fade_minup_control",
+     "rung": 25,
+     "side": "no",
+     "start": "2026-12-29T01:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "BOS",
+     "ticker": "KXNBAPRA-26DEC28CLEBOS-BOSNQUETA88-25",
+     "unit": "points+rebounds+assists",
+     "why": "team at full strength",
+     "yes_ask": 0.36
+    },
+    {
+     "bid": 0.59,
+     "edge": 0.0563,
+     "entered": "2026-12-28T23:45:39.957688+00:00",
+     "game": "CLE @ BOS",
+     "game_id": "401910208",
+     "id": "spotter_fade_minup_control:KXNBAPRA-26DEC28CLEBOS-BOSPGEORGE13-25",
+     "lead_min": 74.3,
+     "min_games": 26,
+     "min_up": -1.18,
+     "night": "2026-12-28",
+     "p": 0.4563,
+     "pid": "4251",
+     "player": "Paul George",
+     "price": 0.41,
+     "rule": "spotter_fade_minup_control",
+     "rung": 25,
+     "side": "no",
+     "start": "2026-12-29T01:00:00+00:00",
+     "stat": "pra",
+     "status": "open",
+     "team": "BOS",
+     "ticker": "KXNBAPRA-26DEC28CLEBOS-BOSPGEORGE13-25",
+     "unit": "points+rebounds+assists",
+     "why": "team at full strength",
+     "yes_ask": 0.6
     }
    ]
   },
@@ -45924,12 +46110,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-25T16:50:41.737050+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-25T18:00:43.647686+00:00",
    "box": 0,
    "due": 0,
@@ -46228,6 +46408,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-28T23:45:39.957688+00:00",
+   "box": 0,
+   "due": 1,
+   "new": 6
   }
  ],
  "schedule": [
