@@ -15359,9 +15359,9 @@
    ],
    "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXBTCD-26DEC2717-T50249.99\", \"b\"]]",
    "price": 0.7,
-   "profit": null,
+   "profit": 0.4286,
    "scope": "crypto_fav",
-   "settled": null,
+   "settled": "2026-12-28T00:05:46+00:00",
    "side": "b",
    "snapshot": {
     "as_of": "2026-12-27T19:20:06+00:00",
@@ -15430,12 +15430,12 @@
    },
    "sport": "Crypto",
    "src": "sandbox",
-   "status": "open"
+   "status": "won"
   }
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-27T23:55:46.700533+00:00",
+ "last_run": "2026-12-28T00:05:47.820479+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -44968,14 +44968,14 @@
    ],
    "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXBTCD-26DEC2717-T50249.99\", \"b\"]]",
    "price": 0.7,
-   "profit": null,
+   "profit": 0.4286,
    "scope": "crypto_fav",
-   "settled": null,
+   "settled": "2026-12-28T00:05:46+00:00",
    "side": "b",
    "snapshot": null,
    "sport": "Crypto",
    "src": "sandbox",
-   "status": "open"
+   "status": "won"
   }
  ],
  "registered": "2026-11-05",
