@@ -8,13 +8,13 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 254,
-    "picked": 254
+    "offered": 286,
+    "picked": 286
    },
-   "kalshi_venue": 254
+   "kalshi_venue": 286
   },
   "commodities_fav": {
-   "kalshi_venue": 150
+   "kalshi_venue": 210
   },
   "cricket": {
    "kalshi_venue": 5,
@@ -36,7 +36,7 @@
    "kalshi_venue": 30
   },
   "finance": {
-   "kalshi_venue": 43
+   "kalshi_venue": 50
   },
   "mma": {
    "kalshi_venue": 0,
@@ -57,7 +57,7 @@
    "kalshi_venue": 32
   },
   "soccer": {
-   "kalshi_venue": 34,
+   "kalshi_venue": 48,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -294,16 +294,16 @@
   "tennis": {
    "kalshi_venue": 0,
    "polymarket_us": 40,
-   "polymarket_us_listed": 110,
-   "polymarket_us_priced": 21
+   "polymarket_us_listed": 105,
+   "polymarket_us_priced": 17
   },
   "tennis_combo": {
    "combo": 0,
    "legs": 0
   },
   "tennis_pmcombo": {
-   "combo": 4,
-   "legs": 4
+   "combo": 1,
+   "legs": 2
   }
  },
  "feed_status": {},
@@ -311,42 +311,42 @@
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
    "boxing": "2026-12-24T23:05:53+00:00",
-   "commodities": "2026-12-28T08:05:39+00:00",
-   "commodities_fav": "2026-12-28T08:05:39+00:00",
-   "cricket": "2026-12-28T08:05:39+00:00",
-   "crypto": "2026-12-28T08:05:39+00:00",
-   "crypto_fav": "2026-12-28T08:05:39+00:00",
-   "economics": "2026-12-28T08:05:39+00:00",
-   "finance": "2026-12-28T08:05:39+00:00",
+   "commodities": "2026-12-28T08:14:28+00:00",
+   "commodities_fav": "2026-12-28T08:14:28+00:00",
+   "cricket": "2026-12-28T08:14:28+00:00",
+   "crypto": "2026-12-28T08:14:28+00:00",
+   "crypto_fav": "2026-12-28T08:14:28+00:00",
+   "economics": "2026-12-28T08:14:28+00:00",
+   "finance": "2026-12-28T08:14:28+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-28T08:05:39+00:00",
-   "nhl_pl": "2026-12-28T08:05:39+00:00",
-   "nhl_rest": "2026-12-28T08:05:39+00:00",
-   "soccer": "2026-12-28T08:05:39+00:00",
-   "soccer_btts": "2026-12-28T08:05:39+00:00",
+   "nfl": "2026-12-28T08:14:28+00:00",
+   "nhl_pl": "2026-12-28T08:14:28+00:00",
+   "nhl_rest": "2026-12-28T08:14:28+00:00",
+   "soccer": "2026-12-28T08:14:28+00:00",
+   "soccer_btts": "2026-12-28T08:14:28+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-28T08:05:39+00:00",
-   "soccer_ftts": "2026-12-28T08:05:39+00:00",
-   "soccer_o15": "2026-12-28T08:05:39+00:00",
+   "soccer_corners": "2026-12-28T08:14:28+00:00",
+   "soccer_ftts": "2026-12-28T08:14:28+00:00",
+   "soccer_o15": "2026-12-28T08:14:28+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-28T08:05:39+00:00",
+   "soccer_o25": "2026-12-28T08:14:28+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-28T08:05:39+00:00",
-   "soccer_p05_cup": "2026-12-28T08:05:39+00:00",
+   "soccer_p05": "2026-12-28T08:14:28+00:00",
+   "soccer_p05_cup": "2026-12-28T08:14:28+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2026-12-28T08:05:39+00:00",
+   "soccer_team1": "2026-12-28T08:14:28+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-28T08:05:39+00:00",
+   "soccer_team2": "2026-12-28T08:14:28+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-28T08:05:39+00:00",
+   "soccer_u35": "2026-12-28T08:14:28+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-28T08:05:39+00:00",
+   "tennis": "2026-12-28T08:14:28+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1513,7 +1513,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-28T08:05:39+00:00",
+   "at": "2026-12-28T08:14:28+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1534,7 +1534,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 5968,
+  "runs": 5969,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1546,7 +1546,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-28T08:05:45+00:00"
+  "updated": "2026-12-28T08:14:34+00:00"
  },
  "quotes": [
   {
@@ -192751,40 +192751,6 @@
   },
   {
    "bet": false,
-   "date": "2026-12-20",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-itfme-nichion-eliwer-2026-12-20",
-   "label": "Nicholas David Ionel vs Elias Julian Werner",
-   "liquidity": null,
-   "logged": "2026-12-19T23:34:35+00:00",
-   "market_id": "aec-itfme-nichion-eliwer-2026-12-20",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.76,
-   "price_b": 0.25,
-   "price_draw": null,
-   "prob_a": 0.755,
-   "result": "a",
-   "settled": "2026-12-21T08:09:06+00:00",
-   "side_a": "Nicholas David Ionel",
-   "side_b": "Elias Julian Werner",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-20T05:30:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "itfme",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/itfme-nichion-eliwer-2026-12-20",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
    "date": "2026-12-21",
    "edge": 0.0,
    "id": "cmd_market:KXNATGASD-26DEC2117-T2.935",
@@ -320701,10 +320667,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 29363,
-   "brier_sum": 5318.251475789766,
+   "brier_n": 29364,
+   "brier_sum": 5318.311500789766,
    "pnl": 0.0,
-   "quotes": 30111,
+   "quotes": 30112,
    "settled": 0,
    "staked": 0.0,
    "won": 0
