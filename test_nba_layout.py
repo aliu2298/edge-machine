@@ -95,7 +95,8 @@ check("the Rules section is ONE open table, no fold: Club 90's 36 rules, the mar
       # 2026-12-12: 1Q under · every game · under 60c (13 settled, negative): 36 or 37, 41 in all
       # 2026-12-18: 1H under 60c, Fade · 1H over · filtered · cushion, 4Q over value and cushion, Spotter threes, the 85% NO lane: 32 or 33, 35 in all
       # 2026-12-22: Fade · 1Q over · filtered (10 settled, negative): 31 or 32, 34 in all
-      (True, 0, 31 if PROD_LIVE else 32, True, 34 + (1 if PROD_1H and not PROD_LIVE else 0), PROD_ANY, N_PROD > 0))
+      # 2026-12-28: 2H over · filtered · value (44 settled, behind its every-game control): 30 or 31, 33 in all
+      (True, 0, 30 if PROD_LIVE else 31, True, 33 + (1 if PROD_1H and not PROD_LIVE else 0), PROD_ANY, N_PROD > 0))
 v3 = V3.load()
 _v4p = V4P.load()
 cur = _v4p if _v4p.get("since") else v3     # the record the page headlines: version 4 once it has a first night, else version 3

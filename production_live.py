@@ -465,8 +465,8 @@ HISTORY_NOTES = {"crypto_fav_band_below|crypto_fav": "Pulled from Production on 
                  "This is its final live record.",
                  "gas_week_cheap_no|gas_week": "Pulled from Production on Dec 20 and back in the Sandbox, where the paper lane keeps running. Its last live bet has settled, so this live "
                  "record is final.",
-                 "nba_qlines_v2_2H_over_value|nba_2h": "Pulled from Production on Dec 25 and back in the Sandbox, where the paper lane keeps running with its full record "
-                 "and its every-game control beside it. Any bet still open settles and is counted; this is its final live record.",
+                 "nba_qlines_v2_2H_over_value|nba_2h": "Pulled from Production on Dec 25; its paper lane was retired on Dec 28 (worse than betting every game, negative after 44) "
+                 "and its full paper record is kept on the NBA page. This is its final live record.",
                  "qlines_2H_over_blind|nba_2h": "Pulled from Production on Dec 6 and back in the Sandbox, where the every-game control keeps running on paper. "
                  "This is its final live record."}
 # Lanes pulled from Production before their first live bet: no live record to keep, so no Retired line; the Production page lists them here with the dated reason.

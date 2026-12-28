@@ -68,8 +68,8 @@ check("retired with the dated reason, names unchanged", [(rows[x]["v"], rows[x][
       ("retired", "2H over · filtered · cushion", True)])
 check("the two fades keep their every-game fade frozen at its Dec 10 retirement", [rows[x]["control"]["label"] for x in d11[:2]],
       ["every game fade · frozen at its 2026-12-10 retirement"] * 2)
-check("2H over · filtered · value keeps running (Fade · 1H over · filtered · cushion ran on until its own Dec 18 retirement)",
-      [rows[x]["v"] != "retired" for x in (Q.fade_lane(Q.lane_v2("1H", "over", "cushion")), Q.lane_v2("2H", "over", "value"))], [False, True])
+check("2H over · filtered · value ran on until Dec 28 (Fade · 1H over · filtered · cushion ran on until its own Dec 18 retirement)",
+      [rows[x]["v"] != "retired" for x in (Q.fade_lane(Q.lane_v2("1H", "over", "cushion")), Q.lane_v2("2H", "over", "value"))], [False, False])
 st4 = {"rules": {k: {"picks": []} for k in Q.ALL_LANES + Q.V2_LANES + Q.FADE_LANES + Q.CHEAP_LANES}}
 for night in ("2026-12-10", "2026-12-11"):
     Q._place(st4, dict(base, id=f"h{night}", rule=Q.lane("1H", "over"), section="1H", direction="over", night=night), night, [])
