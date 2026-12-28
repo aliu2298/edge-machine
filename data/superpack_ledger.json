@@ -958,6 +958,10 @@
    "at": "2026-12-23T17:56:15.494069+00:00",
    "pool": "entered"
   },
+  "[\"finance_nc\", \"finance_nc\", [\"KXINXU-26DEC28H1600-T7424.9999\", \"no\"]]": {
+   "at": "2026-12-28T18:06:03.410888+00:00",
+   "pool": "entered"
+  },
   "[\"finance_nc\", \"finance_nc\", [\"KXINXU-26NOV05H1600-T7499.9999\", \"no\"]]": {
    "at": "2026-11-05T18:05:03.605874+00:00",
    "pool": "entered"
@@ -15711,7 +15715,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-28T17:13:39.066059+00:00",
+ "last_run": "2026-12-28T18:06:03.410888+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -45321,6 +45325,29 @@
    "sport": "Commodities",
    "src": "contract",
    "status": "lost"
+  },
+  {
+   "contract": "KXINXU-26DEC28H1600-T7424.9999",
+   "entered_at": "2026-12-28T18:06:03.410888+00:00",
+   "entities": [
+    "S&P 500"
+   ],
+   "id": "superpack:[\"finance_nc\", \"finance_nc\", [\"KXINXU-26DEC28H1600-T7424.9999\", \"no\"]]",
+   "lane": "finance_nc",
+   "logged": "2026-12-28T17:32:01.283092+00:00",
+   "matched": [
+    "S&P 500"
+   ],
+   "pid": "[\"finance_nc\", \"finance_nc\", [\"KXINXU-26DEC28H1600-T7424.9999\", \"no\"]]",
+   "price": 0.92,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Finance",
+   "src": "finance_nc",
+   "status": "open"
   }
  ],
  "registered": "2026-11-05",
