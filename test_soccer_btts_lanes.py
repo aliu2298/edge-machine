@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Offline checks for soccer_btts_lanes (2026-12-28): the three frozen setups, the trades and fees (BTTS YES sold +20c only when a trade prints
 1c above, held, BTTS NO at 1 - the bid), the quote five minutes before kickoff, the favourite, the skips, the fresh record (no match before
-REGISTERED), the control, the Soccer page rows, and that these lanes cannot reach the bot feed or Production."""
+REGISTERED), the control, the Soccer page rows, and that these lanes cannot reach any order feed or Production."""
 import datetime as dt
 import glob
 import json
@@ -163,13 +163,13 @@ check("each row carries its control, reading 'from Dec 30' until it has settled 
 filled = BB.rows(st)[0]
 check("with the synthetic match: one settled entry, its control empty", (filled["a"]["n"], filled["controls"][0]["a"]["n"]), (1, 0))
 
-print("\nPaper only: these lanes cannot reach the bot feed or Production")
+print("\nPaper only: these lanes cannot reach any order feed or Production")
 ids = [c["lane"] for c in B.LANES]
 text = lambda p: open(p, errors="ignore").read()        # noqa: E731
 approved = text(os.path.join(ROOT, "data", "approved_lanes.json"))
 check("no lane id is on the approved (Production) list", [i for i in ids if i in approved], [])
-feeds = [p for p in glob.glob(os.path.join(ROOT, "data", "*.json")) if re.search(r"production|leads|bot", os.path.basename(p))]
-check("no lane id is in any Production / leads / bot data file", [os.path.basename(p) for p in feeds if any(i in text(p) for i in ids)], [])
+feeds = [p for p in glob.glob(os.path.join(ROOT, "data", "*.json")) if re.search(r"production|leads|feed|follower", os.path.basename(p))]
+check("no lane id is in any Production / leads / feed data file", [os.path.basename(p) for p in feeds if any(i in text(p) for i in ids)], [])
 import sandbox_sources as S
 check("none is a tracker source, so none can be staged or promoted", [i for i in ids if i in S.SOURCES], [])
 allowed = {"soccer_btts_lanes.py", "soccer_btts_build.py", "soccer_lanes.py", "test_soccer_btts_lanes.py", "test_soccer_btts_isolation.py"}

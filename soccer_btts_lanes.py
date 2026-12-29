@@ -25,7 +25,7 @@ SHARED DEFINITIONS (the spec's, frozen)
 
 RECORD: fresh from REGISTERED: only matches that kick off at or after it count; nothing is replayed. One row per match, ROI per entry
 after fees, "won" = the entry returned money after fees. Review at 10 settled setup entries PER LANE. Backtest figures are research,
-never in the record. Paper only: no order is placed and nothing here feeds a Production list or the bot.
+never in the record. Paper only: no order is placed and nothing here feeds a Production list or any order feed.
 
 Own ledger data/soccer_btts_lanes_ledger.json plus the ESPN form cache data/soccer_btts_history.json, read hourly by
 .github/workflows/soccer-btts.yml.
