@@ -277,8 +277,8 @@ def replay(event, lg, fetch, now, hist, registered=None):
         lq = _quote(NG.compact(lc.get(m["ticker"]) or []), ko - QUOTE_BACK_S)
         if lq:
             mids[side] = (lq[0] + lq[1]) / 2
-    if q is None or len(mids) != 2:
-        return None, "no quote"
+    if q is None or len(mids) != 2:         # an empty candle read can be a rate limit or an archive not ready: retry until the match is stale
+        return (None, "no quote") if stale else (None, None)
     if q[1] - q[0] > MAX_SPREAD + 1e-9:
         return None, "spread over 5c"
     profs = dict(home=prof(team_games(hl, g["teams"]["home"]["id"]), ko, "h"), away=prof(team_games(hl, g["teams"]["away"]["id"]), ko, "a"))

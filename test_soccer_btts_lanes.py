@@ -136,6 +136,16 @@ check("a print at 73c is not 1c above the 73c sale: held to settlement", st2["ma
 st3 = B.run(B.empty(), hist, now, fetch=fetch, registered=KO + DAY, since="2027-01-01")
 check("a match that kicked off before the lanes were registered is skipped, never logged", (st3["matches"], list(st3["skips"].values())),
       ([], ["kicked off before the lanes were registered"]))
+_cand = cand
+cand = lambda tk, t: dict(end_period_ts=t, yes_bid=dict(), yes_ask=dict(), price=dict(), volume_fp="0") if tk == BT else _cand(tk, t)      # noqa: E731
+st6 = B.run(B.empty(), hist, now, fetch=fetch, registered=KO - DAY, since="2027-01-01")
+check("no BTTS quote read yet (empty candles): not skipped for good, retried on the next run", (st6["matches"], st6["skips"]), ([], {}))
+late = dt.datetime(2027, 1, 9, 12, tzinfo=UTC)
+st7 = B.run(B.empty(), hist, late, fetch=fetch, registered=KO - DAY, since="2027-01-01")
+check("still no quote once the match is stale (more than 3 days): skipped for good", (st7["matches"], list(st7["skips"].values())), ([], ["no quote"]))
+cand = _cand
+st8 = B.run(st6, hist, now, fetch=fetch, registered=KO - DAY, since="2027-01-01")
+check("the retry reads it once the candles are there", [x["event"] for x in st8["matches"]], [EV])
 PRICE["btts"] = (0.50, 0.57)
 st4 = B.run(B.empty(), hist, now, fetch=fetch, registered=KO - DAY, since="2027-01-01")
 check("a spread over 5c is a skip", (st4["matches"], list(st4["skips"].values())), ([], ["spread over 5c"]))
