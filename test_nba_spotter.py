@@ -245,7 +245,7 @@ check("an empty ledger still renders", "No open picks" in B.section(S.empty(), n
 print("\nthe spike board retired 2026-12-04 (Olu via the coordinator: retire the spike board)")
 check("spike and (same day, Olu: 'retire the rest and keep the rebound') fade retired Dec 4, threes Dec 18, hold Dec 26",
       (S.RETIRED, S.running("spotter_hold"), S.running("spotter_fade"), S.running("spotter_spike")),
-      ({"spotter_spike": "2026-12-04", "spotter_fade": "2026-12-04", "spotter_hold_threes": "2026-12-18", "spotter_hold": "2026-12-26"}, False, False, False))
+      ({"spotter_spike": "2026-12-04", "spotter_fade": "2026-12-04", "spotter_hold_threes": "2026-12-18", "spotter_hold": "2026-12-26", "spotter_fade_minup": "2026-12-29"}, False, False, False))
 st7 = S.empty()
 S.read_game = lambda W_, g_, m_, o_: (fake, {})
 try:
@@ -257,7 +257,7 @@ check("from Dec 4 no new spike pick (nor spike blind); hold still enters", (len(
       len(st7["rules"]["spotter_hold"]["picks"]) > 0), (0, 0, True))
 _live = S.load()
 check("the records table lists the running boards only; spike's final record sits under it and in the NBA Retired block",
-      ("spotter_spike" in B.records_html(_live), 'data-retired="spotter_spike"' in B.section(_live, now2), "retired: hold; spike; fade; hold, threes, gap under 10" in B.summary_line(_live)), (False, True, True))
+      ("spotter_spike" in B.records_html(_live), 'data-retired="spotter_spike"' in B.section(_live, now2), "retired: hold; spike; fade; hold, threes, gap under 10; fade, minutes up" in B.summary_line(_live)), (False, True, True))
 import nba_pace_build as _PB
 _rr = {r["name"]: r for r in B.rule_rows(_live)}
 check("the NBA page's Retired rows carry the spike board with its date and record (a row, 2026-12-04)",
@@ -365,14 +365,25 @@ def _rec(n, profit, ctl):
         s_["rules"][CTL]["picks"].append(pk(CTL, nt_, 0.5, ctl, "won" if ctl > 0 else "lost"))
     return s_
 _row9 = lambda *a: next(r for r in B.rule_rows(_rec(*a)) if r["name"] == S.MINUP)                    # noqa: E731
+_gone = S.RETIRED.pop(S.MINUP)                    # its read as registered, while it ran
 check("it is checked at 30 and decided at 100", [S.read_text(_rec(n, 0.05, 0.0), S.MINUP).split(":")[0].split(" (")[0] for n in (29, 30, 100)], ["too early", "read at 30, decide at 100", "decide now"])
 check("kept only if above zero and 2+ points over the control", [("ahead" in S.read_text(_rec(100, *x), S.MINUP)) for x in ((0.05, 0.0), (0.05, 0.04), (-0.01, -0.09))], [True, False, False])
 check("the Settled cell and the verdict follow the same read", [(_row9(*x)["read_at"], _row9(*x)["v"]) for x in ((29, 0.05, 0.0), (30, 0.05, 0.0), (30, 0.05, 0.04), (100, 0.05, 0.0), (100, 0.05, 0.04))],
       [(30, "early"), (100, "promising"), (100, "behind"), (100, "working"), (100, "noedge")])
+S.RETIRED[S.MINUP] = _gone
 r9 = {r["name"]: r for r in B.rule_rows(_live)}
 check("the row names its parent and its control, and discloses the research", (r9[S.MINUP]["label"], r9[S.MINUP]["since"], r9[S.MINUP]["prod"], r9[S.MINUP]["control"]["label"],
       [x in r9[S.MINUP]["detail_html"] for x in ("A new version of the retired NBA Spotter · fade", "132–83", "386–303", "Not proven", "blind", "Not read Dec 7")]),
       ("NBA Spotter · fade · minutes up", "2026-12-26", False, "same fade, minutes not up", [True, True, True, True, False, False]))
+_m9 = r9[S.MINUP]
+check("retired Dec 29 with its reason, record and control kept, against its own control and not a blind one",
+      (_m9["v"], _m9["gone"].startswith("Retired 2026-12-29, about break-even after 15, negative after fees. Final record "), "against its control's" in _m9["gone"], _m9["read"],
+       _m9["a"]["n"] >= 15, _m9["control"]["n"] >= 32), ("retired", True, True, "retired 2026-12-29", True, True))
+_last = _night(TIP9 + dt.timedelta(days=3))                                            # the Dec 29 board night, read after the retirement
+check("from Dec 29 neither the lane nor its control enters; the lane logged on Dec 28",
+      ([len(_last["rules"][k]["picks"]) for k in (S.MINUP, CTL)], len(_night(TIP9 + dt.timedelta(days=2))["rules"][S.MINUP]["picks"])), ([0, 0], 12))
+_reb = _night(TIP9 + dt.timedelta(days=3), rs=[_m("R1", "r1", None, stat="reb")])
+check("the rebounds fade still enters on Dec 29", ([p["ticker"] for p in _reb["rules"]["spotter_fade_reb"]["picks"]], S.running("spotter_fade_reb")), (["R1"], True))
 check("the hold row is retired with its reason, not 'before its read'", (r9["spotter_hold"]["v"], "did not pass its 200-pick read" in r9["spotter_hold"]["gone"], r9["spotter_hold"]["read"]), ("retired", True, "retired 2026-12-26"))
 _doc = open("docs/prereg_nba_spotter_fade_minup_2026-12-25.md").read()
 check("pre-registered, with the parent, the filter and the start night", all(x in _doc for x in ("new version of the retired NBA Spotter · fade", "more than 2.0", S.MINUP_FROM, "decide at 100")), True)

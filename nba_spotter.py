@@ -88,8 +88,11 @@ READ_AT = 200
 # 2026-12-18 (Olu: "yes retire those eight"): the threes gap-under-10 lane at 46 settled, below zero after fees, re-checked on Dec 18. No entry
 # (nor its blind control's) from that night; open picks still settle.
 # 2026-12-25 (Olu): the hold board did not pass its 200-pick read. No entry (nor its blind control's) from the Dec 26 board night.
-RETIRED = {"spotter_spike": "2026-12-04", "spotter_fade": "2026-12-04", "spotter_hold_threes": "2026-12-18", "spotter_hold": "2026-12-26"}
-RETIRED_WHY = {"spotter_spike": "early, before its 200-pick read, by decision on the record so far: it lost after fees while its blind "
+# 2026-12-29 (Olu, "Retire all these"): the minutes-up fade at 15 settled. No entry, nor its control's, once merged; entries already made settle.
+RETIRED = {"spotter_spike": "2026-12-04", "spotter_fade": "2026-12-04", "spotter_hold_threes": "2026-12-18", "spotter_hold": "2026-12-26",
+           "spotter_fade_minup": "2026-12-29"}
+RETIRED_WHY = {"spotter_fade_minup": "about break-even after 15, negative after fees",
+               "spotter_spike": "early, before its 200-pick read, by decision on the record so far: it lost after fees while its blind "
                                 "control was about flat",
                "spotter_fade": "early, before its 200-pick read, by decision: about break-even after fees; its rebound rule runs on as a new "
                                "lane, NBA Spotter · fade · rebounds",
@@ -110,7 +113,7 @@ def retired_line(state, board):
     ret = "—" if a["ret"] is None else sg(f"{a['ret'] * 100:+.1f}%")
     bret = "—" if b["ret"] is None else sg(f"{b['ret'] * 100:+.1f}%")
     t = "" if a["t"] is None else sg(f", t {a['t']:+.2f} over {a['nights']} nights")
-    return (f"Retired {RETIRED[board]}, {RETIRED_WHY[board]}. Final record {a['n']} graded, {hit}, {ret} after fees against the blind "
+    return (f"Retired {RETIRED[board]}, {RETIRED_WHY[board]}. Final record {a['n']} graded, {hit}, {ret} after fees against {'its' if board == MINUP else 'the blind'} "
             f"control's {bret}{t}. Open picks still settle.")
 EPS = 1e-9
 ESPN_SB = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=%s"
