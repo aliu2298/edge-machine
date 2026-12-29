@@ -1729,6 +1729,16 @@
    "mirror": "entered",
    "pool": "entered"
   },
+  "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC29HULLEE-11\", \"a\"]]": {
+   "at": "2026-12-29T16:05:12.010285+00:00",
+   "entries": "entered",
+   "pool": "entered"
+  },
+  "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC29TOTBRI-12\", \"a\"]]": {
+   "at": "2026-12-29T16:05:12.010285+00:00",
+   "entries": "entered",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC05BARRCC-11\", \"a\"]]": {
    "at": "2026-12-05T16:03:57.930676+00:00",
    "pool": "duplicate"
@@ -15903,11 +15913,187 @@
    "sport": "Crypto",
    "src": "sandbox",
    "status": "lost"
+  },
+  {
+   "contract": "KXEPLCORNERS-26DEC29HULLEE-11",
+   "entered_at": "2026-12-29T16:05:12.010285+00:00",
+   "entities": [
+    "Hull City",
+    "Leeds United"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC29HULLEE-11\", \"a\"]]",
+   "lane": "corners_fav_fade_all",
+   "logged": "2026-12-29T16:05:00+00:00",
+   "matched": [
+    "Hull City"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC29HULLEE-11\", \"a\"]]",
+   "price": 0.39,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": {
+    "as_of": "2026-12-29T16:05:00+00:00",
+    "names": [
+     {
+      "bets": 17,
+      "name": "Hull City",
+      "profit": 15.6017,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 14,
+      "name": "AFC Bournemouth",
+      "profit": 11.0872,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 13,
+      "name": "Liverpool",
+      "profit": 9.8175,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Real Sociedad",
+      "profit": 8.9028,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Real Betis",
+      "profit": 6.8449,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 13,
+      "name": "Tottenham Hotspur",
+      "profit": 6.7554,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 66,
+      "name": "Bitcoin",
+      "profit": 6.2332,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 9,
+      "name": "Rayo Vallecano",
+      "profit": 5.4646,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Bayern Munich",
+      "profit": 4.9664,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 22,
+      "name": "Ethereum",
+      "profit": 4.8838,
+      "sport": "Crypto"
+     }
+    ]
+   },
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLCORNERS-26DEC29TOTBRI-12",
+   "entered_at": "2026-12-29T16:05:12.010285+00:00",
+   "entities": [
+    "Tottenham Hotspur",
+    "Brighton & Hove Albion"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC29TOTBRI-12\", \"a\"]]",
+   "lane": "corners_fav_fade_all",
+   "logged": "2026-12-29T16:05:00+00:00",
+   "matched": [
+    "Tottenham Hotspur"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC29TOTBRI-12\", \"a\"]]",
+   "price": 0.35,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": {
+    "as_of": "2026-12-29T16:05:00+00:00",
+    "names": [
+     {
+      "bets": 17,
+      "name": "Hull City",
+      "profit": 15.6017,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 14,
+      "name": "AFC Bournemouth",
+      "profit": 11.0872,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 13,
+      "name": "Liverpool",
+      "profit": 9.8175,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Real Sociedad",
+      "profit": 8.9028,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Real Betis",
+      "profit": 6.8449,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 13,
+      "name": "Tottenham Hotspur",
+      "profit": 6.7554,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 66,
+      "name": "Bitcoin",
+      "profit": 6.2332,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 9,
+      "name": "Rayo Vallecano",
+      "profit": 5.4646,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Bayern Munich",
+      "profit": 4.9664,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 22,
+      "name": "Ethereum",
+      "profit": 4.8838,
+      "sport": "Crypto"
+     }
+    ]
+   },
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
   }
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-29T15:14:47.924665+00:00",
+ "last_run": "2026-12-29T16:05:12.010285+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -45631,6 +45817,56 @@
    "snapshot": null,
    "sport": "Commodities",
    "src": "daily",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLCORNERS-26DEC29HULLEE-11",
+   "entered_at": "2026-12-29T16:05:12.010285+00:00",
+   "entities": [
+    "Hull City",
+    "Leeds United"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC29HULLEE-11\", \"a\"]]",
+   "lane": "corners_fav_fade_all",
+   "logged": "2026-12-29T16:05:00+00:00",
+   "matched": [
+    "Hull City",
+    "Leeds United"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC29HULLEE-11\", \"a\"]]",
+   "price": 0.39,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLCORNERS-26DEC29TOTBRI-12",
+   "entered_at": "2026-12-29T16:05:12.010285+00:00",
+   "entities": [
+    "Tottenham Hotspur",
+    "Brighton & Hove Albion"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC29TOTBRI-12\", \"a\"]]",
+   "lane": "corners_fav_fade_all",
+   "logged": "2026-12-29T16:05:00+00:00",
+   "matched": [
+    "Brighton & Hove Albion",
+    "Tottenham Hotspur"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC29TOTBRI-12\", \"a\"]]",
+   "price": 0.35,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
    "status": "open"
   }
  ],
