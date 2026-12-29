@@ -29,7 +29,7 @@ for k in (SPX, ECON):
 runs = PO.lane_runs(SPX, blob)
 check("S&P near-certain No has two earlier runs: trial 6–0, first raised stake 12–0 (Nov 24 – Dec 18)", [(r[0], r[1]["won"], r[1]["lost"]) for r in runs], [("trial stake", 6, 0), ("raised stake", 12, 0)])
 check("Econ near-certain Yes has one: the trial run, 28–0", [(r[0], r[1]["won"], r[1]["lost"]) for r in PO.lane_runs(ECON, blob)], [("trial stake", 28, 0)])
-check("S&P near-certain No: the two runs add up to its settled orders before the second raise", sum(r[1]["n"] for r in runs) + PO.lane_live(SPX, blob)["n"], 18)
+check("S&P near-certain No: the two runs add up to its settled orders before the second raise", sum(r[1]["n"] for r in runs), 18)
 import raised_stakes as RS
 check("two distinct labels: tier 1 and tier 2, no amount", (RS.label(ECON), RS.label(SPX)), ("Raised stake", "Raised stake · tier 2"))
 
