@@ -758,6 +758,33 @@
     }
    ],
    "result": "L"
+  },
+  {
+   "id": "DhiBl6bR0xQ",
+   "type": "multi",
+   "posted_utc": "2026-12-29T12:00Z",
+   "first_kickoff_utc": "2026-12-29T19:30Z",
+   "quoted_odds": 2.0,
+   "legs": [
+    {
+     "league": "Premier League",
+     "home": "Tottenham Hotspur",
+     "away": "Brighton & Hove Albion",
+     "kickoff": "2026-12-29T19:30Z",
+     "kind": "btts",
+     "text": "Tottenham v Brighton both teams to score"
+    },
+    {
+     "league": "Premier League",
+     "home": "Tottenham Hotspur",
+     "away": "Brighton & Hove Albion",
+     "kickoff": "2026-12-29T19:30Z",
+     "kind": "total_gte",
+     "n": 3,
+     "text": "Tottenham v Brighton over 2 goals"
+    }
+   ],
+   "result": null
   }
  ]
 }
