@@ -63,7 +63,7 @@ check("flipped unders reads no fixture from 2026-12-10", FU.run({}, [dict(league
 print("the approval ends with the retirement")
 keys = [r["key"] for r in json.load(open("data/approved_lanes.json"))["lanes"]]
 check("Club 82 Team 2+ v2 value is not in the approved list", "club82_v2_tt15_value|soccer_team_rung" in keys, False)
-check("three lanes remain approved", len(keys), 3)
+check("two lanes remain approved (Safe Stakes multis retired 2026-12-29; three before)", len(keys), 2)
 print("the page")
 check("no running Club 82 section", 'id="club82"' in page, False)
 m = re.search(r"(\d+) Production · (\d+) Sandbox((?: · \d+ Club 82)?)", page)
