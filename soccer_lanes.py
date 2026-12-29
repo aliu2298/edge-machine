@@ -1272,6 +1272,11 @@ def rows_and_inputs(d, st, now):
     except Exception as exc:                                    # noqa: BLE001
         print(f"soccer_lanes: the phase-4 WATCH lanes failed: {type(exc).__name__}: {exc}")
     try:
+        import soccer_btts_build
+        live += soccer_btts_build.rows()
+    except Exception as exc:                                    # noqa: BLE001
+        print(f"soccer_lanes: the BTTS league lanes failed: {type(exc).__name__}: {exc}")
+    try:
         live.append(ere_draw_maker_row())
     except Exception as exc:                                    # noqa: BLE001
         print(f"soccer_lanes: the Eredivisie draw maker failed: {type(exc).__name__}: {exc}")

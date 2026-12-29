@@ -1,0 +1,39 @@
+name: Soccer BTTS league lanes paper research
+on:
+  schedule:
+    # Every settled Serie A, Premier League and La Liga match is read once, after the fact, from its 1-minute candles, so a late run
+    # only delays a row. GitHub's hourly cron can skip hours; nothing is lost, the next run reads what settled.
+    - cron: '17 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: soccer-btts
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.12'
+      - name: Tests
+        run: python3 test_soccer_btts_lanes.py && python3 test_save_records.py
+      - name: Serie A, EPL and La Liga BTTS lanes (Sandbox paper since 2026-12-30; paper only, no Production, no order feed)
+        # Refreshes the ESPN form cache (data/soccer_btts_history.json), then reads each newly settled match once.
+        run: python3 soccer_btts_lanes.py
+      - name: Save records
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name "aliu2298"
+          git config user.email "77032228+aliu2298@users.noreply.github.com"
+          python3 save_records.py --message "Soccer BTTS league lanes paper observations" \
+            --add data/soccer_btts_lanes_ledger.json data/soccer_btts_history.json \
+            --after "gh workflow run sandbox-tracker.yml --ref main"

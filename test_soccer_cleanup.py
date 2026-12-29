@@ -39,7 +39,7 @@ check("the Eredivisie maker row no longer carries the replayed matches", "Earlie
 
 print("running lanes are untouched")
 _m = re.search(r"(\d+) Production · (\d+) Sandbox", text(running))
-check("header counts: Production + Sandbox lanes, whichever side a lane sits on", _m is not None and int(_m.group(1)) + int(_m.group(2)), 30)     # 20 after Eredivisie draw band v2 retired 2026-12-19 (21 after Late Over Calm and T7, 2026-12-18)
+check("header counts: Production + Sandbox lanes, whichever side a lane sits on", _m is not None and int(_m.group(1)) + int(_m.group(2)), 33)     # 20 after Eredivisie draw band v2 retired 2026-12-19 (21 after Late Over Calm and T7, 2026-12-18)
 check("Production rows keep their live record and controls", len(re.findall(r'data-stage="production"', running)) >= 10, True)
 
 if FAILS:
