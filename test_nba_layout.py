@@ -65,9 +65,9 @@ print("\nthe Rules table")
 r_prod = main[main.find('<section id="rules"'):main.find('<section id="retired"')]
 ret_block = main[main.find('<section id="retired"'):main.find('<section id="qlines-teams"')]
 spot = lambda h, k: re.findall(r'data-source="(spotter_[a-z_]+)" data-sport="nba_spotter"', h)          # noqa: E731
-check("the Spotter boards are rows (2026-12-04): fade minutes up (2026-12-25) and fade rebounds in Rules under Player props; spike, fade, threes and (2026-12-25) hold under Retired",
+check("the Spotter boards are rows (2026-12-04): fade rebounds in Rules under Player props; spike, fade, threes, hold (2026-12-25) and fade minutes up (2026-12-29) under Retired",
       (spot(r_prod, 0), sorted(spot(ret_block, 0)), 'data-group="Player props"' in r_prod, "<section id=\"spotter\"" in main),
-      (["spotter_fade_minup", "spotter_fade_reb"], ["spotter_fade", "spotter_hold", "spotter_hold_threes", "spotter_spike"], True, False))
+      (["spotter_fade_reb"], ["spotter_fade", "spotter_fade_minup", "spotter_hold", "spotter_hold_threes", "spotter_spike"], True, False))
 r = r_prod + ret_block          # 2026-11-28: the version 3, 75% and version 5 paper rows moved from the Sandbox fold into the Retired block, records and details intact
 rule_rows = re.findall(r'<details class="sp-rule[^"]*" id="([^"]+)" data-source="([^"]+)"[^>]*data-stage="(\w+)"', r)
 check("the only Production row is the 2H over line in every game, once listed (the win margin lanes went back to the Sandbox 2026-11-28; their rows keep #wm-yes and #wm-no)",
@@ -96,7 +96,8 @@ check("the Rules section is ONE open table, no fold: Club 90's 36 rules, the mar
       # 2026-12-18: 1H under 60c, Fade · 1H over · filtered · cushion, 4Q over value and cushion, Spotter threes, the 85% NO lane: 32 or 33, 35 in all
       # 2026-12-22: Fade · 1Q over · filtered (10 settled, negative): 31 or 32, 34 in all
       # 2026-12-28: 2H over · filtered · value (44 settled, behind its every-game control): 30 or 31, 33 in all
-      (True, 0, 30 if PROD_LIVE else 31, True, 33 + (1 if PROD_1H and not PROD_LIVE else 0), PROD_ANY, N_PROD > 0))
+      # 2026-12-29: Spotter · fade · minutes up (15 settled, about break-even): 32 in all
+      (True, 0, 30 if PROD_LIVE else 31, True, 32 + (1 if PROD_1H and not PROD_LIVE else 0), PROD_ANY, N_PROD > 0))
 v3 = V3.load()
 _v4p = V4P.load()
 cur = _v4p if _v4p.get("since") else v3     # the record the page headlines: version 4 once it has a first night, else version 3
