@@ -28,6 +28,9 @@ NEEDS_TEAM = ("match_result", "double_chance", "team_gte")
 NEEDS_N = ("total_gte", "team_gte")
 LEG_KEYS = ("league", "home", "away", "kickoff", "kind", "text")
 REVIEW_AT, DECIDE_AT = 10, 30
+# RETIRED 2026-12-29 (Olu, "Retire all these"): negative after 21 settled multis. The feed publishes no pick from now on, and no new post can be added; a multi
+# already in the ledger is still graded when it settles and counts in the final record.
+RETIRED_ON = "2026-12-29"
 
 
 def load(path=LEDGER):
@@ -77,6 +80,8 @@ def add_post(ledger, post):
         raise ValueError(f'{post.get("id")}: ' + "; ".join(bad))
     if any(p["id"] == post["id"] for p in ledger["posts"]):
         return False
+    if RETIRED_ON:
+        return False            # retired: no new post is listed (the row is Retired, the feed is empty)
     ledger["posts"].append(dict(post, result=post.get("result")))
     return True
 
@@ -118,7 +123,7 @@ def feed(ledger, now=None):
     """The feed: the open multi posts that were posted before their first kickoff, in posting order (a graded or late post is not a lead)."""
     now = now or dt.datetime.now(dt.timezone.utc)
     leads = []
-    for p in sorted(posts_of(ledger, "multi"), key=lambda p: p["posted_utc"]):
+    for p in ([] if RETIRED_ON else sorted(posts_of(ledger, "multi"), key=lambda p: p["posted_utc"])):
         if p.get("result") in ("W", "L") or problems(p):
             continue
         ko, posted = _t(p["first_kickoff_utc"]), _t(p["posted_utc"])
@@ -144,7 +149,9 @@ def main(argv=None):
         with open(argv[1], encoding="utf-8") as fh:
             new = json.load(fh)
         for p in (new if isinstance(new, list) else [new]):
-            print(("added " if add_post(ledger, p) else "already there ") + p["id"])
+            known = any(q["id"] == p.get("id") for q in ledger["posts"])
+            added = add_post(ledger, p)
+            print(("added " if added else ("already there " if known else f"retired {RETIRED_ON}: not added ")) + str(p.get("id")))
         save(ledger)
     elif argv[:1] == ["--grade"]:
         grade(ledger, argv[1], argv[2])

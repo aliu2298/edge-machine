@@ -18,6 +18,8 @@ def check(label, got, want):
         FAILS.append(label)
 
 
+RETIRED = S.RETIRED_ON
+S.RETIRED_ON = None          # the mechanics below are checked as they were while the lane ran; the retirement itself is checked at the end
 live = S.load()
 # The live ledger grows as the scheduled track adds posts (2026-12-04), so no check pins its counts: the record checks read a frozen slice of it
 # (the posts made before 2026-11-30, which never change) and the live file is checked for shape and against its own figures.
@@ -80,6 +82,28 @@ import soccer_build
 import re
 page = soccer_build.build()
 check("the Soccer page carries it, with no dollar amount and no Kalshi routing", ('data-source="safe_stakes_multis"' in page, "Kalshi" in SB.rows(led)[0]["own"]["details"].replace("never Kalshi", "")), (True, False))
+
+print("\nretired 2026-12-29 (Olu): no new post, no lead, the open multis still settle")
+S.RETIRED_ON = RETIRED
+check("the lane is marked retired from 2026-12-29", RETIRED, "2026-12-29")
+l6 = copy.deepcopy(led)
+check("a new post is not listed (the same post that is added while the lane runs)", (S.add_post(l6, post), len(l6["posts"]) == len(led["posts"])), (False, True))
+check("the feed publishes no pick, even with a valid open multi in the ledger", S.feed(l2, dt.datetime(2026, 11, 30, 14, 0, tzinfo=dt.timezone.utc))["leads"], [])
+l7 = copy.deepcopy(l2)
+check("an open multi already in the ledger still grades and counts", (S.grade(l7, "ss-test", "W"), S.stats(S.posts_of(l7, "multi"))["n"]), (True, len(S.posts_of(led, "multi")) + 1))
+with open(S.FEED, encoding="utf-8") as fh:
+    check("the committed feed file lists no lead", json.load(fh)["leads"], [])
+import tempfile, subprocess
+with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as tf:
+    json.dump(dict(post, id="ss-new-after-retirement"), tf)
+out = subprocess.run([sys.executable, "safe_stakes.py", "--add", tf.name], capture_output=True, text=True, cwd=".").stdout
+check("safe_stakes.py --add says it was not added, and the ledger is unchanged", ("not added ss-new-after-retirement" in out, "ss-new-after-retirement" in open(S.LEDGER).read()), (True, False))
+import production_overview as _PO
+check("it is not on the Production approved list; the file records that the approval ended", (any(r["key"] == "safe_stakes_multis" for r in _PO.load_approved()),
+      json.load(open("data/approved_lanes.json"))["ended"][0]["key"]), (False, "safe_stakes_multis"))
+page = soccer_build.build()
+t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", page))
+check("the Soccer page says Retired 2026-12-29, negative after the row's own count", re.search(r"Retired 2026-12-29:? (?:\(Olu\):? )?negative after (\d+) \((\d+)–(\d+), ", t) is not None, True)
 
 if FAILS:
     print(f"\nFAILED {len(FAILS)}")
