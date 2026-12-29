@@ -395,7 +395,7 @@ def scoreboard(rows, blob=None):
             f'{"".join(out)}</section>')
 
 
-def retired_block(rows):
+def retired_block(rows, extra=""):
     """One closed block: every retired lane, its final record and its dated reason."""
     if not rows:
         return ""
@@ -403,4 +403,4 @@ def retired_block(rows):
     body = "".join(row_html(r, sec, None) for r, sec in items)
     return (f'<section id="retired" class="sp-section"><details class="fold sp-retired"><summary><h3>Retired</h3>'
             f'<span class="sm mut">· {len(rows)} lane{"s" if len(rows) != 1 else ""} · final records · no new entries</span></summary>'
-            f'<div class="sp-rules-list" data-list="retired">{head_line()}{body}</div></details></section>')
+            f'<div class="sp-rules-list" data-list="retired">{head_line()}{body}</div>{extra}</details></section>')

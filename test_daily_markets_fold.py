@@ -26,16 +26,16 @@ main = html[html.index("<main"):]
 
 print("the summary tiles")
 tiles = re.findall(r'<a class="tile" href="#(\w+)"><b>(.*?)</b><span>(.*?)</span><span class="sub sm">(.*?)</span></a>', main)
-check("one tile per section, in page order", [t[0] for t in tiles], ["swing15", "crypto", "commodities", "econ", "finance"])
+check("one tile per section, in page order", [t[0] for t in tiles], ["crypto", "commodities", "econ", "finance"])
 check("each tile is a win % (or a dash before a first settled bet)", all(re.fullmatch(r"\d+%|—", t[1]) for t in tiles), True)
 check("each tile's sub-line is a W–L and a return, in percentages", all(re.search(r"\d+–\d+(?: wks)? · [+−-]?\d+(\.\d+)?% return|no settled bets yet", t[3]) for t in tiles), True)
-check("the tile names are the section names, each saying live or paper", [re.sub(r" · (live|paper)$", "", t[2]) for t in tiles], ["15-Minute", "Crypto", "Commodities", "Econ", "Finance (S&amp;P)"])
+check("the tile names are the section names, each saying live or paper", [re.sub(r" · (live|paper)$", "", t[2]) for t in tiles], ["Crypto", "Commodities", "Econ", "Finance (S&amp;P)"])
 check("a tile never mixes live and paper without saying which", all(re.search(r" · (live|paper)$", t[2]) for t in tiles), True)
 
 print("\nevery section is a closed fold with its record on the line")
 secs = re.findall(r'<section id="(\w+)" class="dm-group" data-sp-group="\1">\s*<details class="fold sec dm-sec"( open)?><summary><h2 class="dm-title">(.*?)</h2><span class="mut sm">· (.*?)</span></summary>', main)
-check("five sections (Weather has no running lane and sits in Retired), each keeping its id and data-sp-group", [s[0] for s in secs], ["swing15", "crypto", "commodities", "econ", "finance"])
-check("none starts open", [s[1] for s in secs], [""] * 5)
+check("four sections (Weather and 15-Minute have no running lane and sit in Retired), each keeping its id and data-sp-group", [s[0] for s in secs], ["crypto", "commodities", "econ", "finance"])
+check("none starts open", [s[1] for s in secs], [""] * 4)
 check("the closed line carries the win % and the return (or says no settled bets)", all(("% won" in s[3] and "return" in s[3]) or "no settled bets" in s[3] for s in secs), True)
 check("the tile numbers are the sections' own numbers", all(t[3].split(" · ")[0].split(" ")[0] in s[3] or t[1] == "—" for t, s in zip(tiles, secs)), True)
 
@@ -105,7 +105,7 @@ check("its columns: lane, section, stage, record, return, v control, settled / r
 check("a row expands in place: each is a closed fold with its detail inside", all(m.count("sp-details-body") >= 1 for m in re.findall(r'<details class="sp-rule.*?</details>', board, re.S)), True)
 names = " ".join(r["name"] for r in lane_rows)
 check("the retired 15-minute baselines and every retired lane are off the scoreboard", [n for n in ("15-minute favourite at the start", "15-minute favourite at 5 minutes left", "WTI oil", "SOL favourite") if n in names], [])
-check("the S&P opening sweep still runs on it", "opening sweep" in names, True)
+check("the S&P opening sweep is retired, off the running scoreboard (2026-12-29)", "opening sweep" in names, False)
 ret = main[main.index('<section id="retired"'):]
 ret = ret[:D._close(ret, 0)]
 check("one Retired block, closed, holding S2 and S3 with their records", ('<details class="fold sp-retired">' in ret, "15-minute favourite at the start" in ret, "15-minute favourite at 5 minutes left" in ret), (True, True, True))

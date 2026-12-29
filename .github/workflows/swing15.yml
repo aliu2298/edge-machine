@@ -37,10 +37,7 @@ jobs:
         run: python3 swing15.py --budget 900
       - name: v2 records (sw15-v2 and flip-v2, filters over the v1 rows)
         if: ${{ !cancelled() && (steps.grade.outcome == 'success' || steps.grade.outcome == 'failure') }}
-        run: python3 swing15v2.py && python3 flipside_v2.py && python3 holdtoend.py && python3 leadswap.py && python3 leadswap_v2.py && python3 steadyfav.py && python3 lossreader.py && python3 sw15keep.py && python3 s3v2.py && python3 flipf1v2.py && python3 flipf2v2.py && python3 flipf3v2.py && python3 flipf4v2.py && python3 sw15c2.py
-      - name: Keep every live sweep decision (the executor's file is a rolling window)
-        if: ${{ !cancelled() }}
-        run: python3 sp_sweep_archive.py
+        run: python3 swing15v2.py && python3 flipside_v2.py && python3 holdtoend.py && python3 leadswap.py && python3 leadswap_v2.py && python3 steadyfav.py && python3 lossreader.py && python3 sw15keep.py && python3 s3v2.py && python3 flipf1v2.py && python3 flipf2v2.py && python3 flipf3v2.py && python3 flipf4v2.py
       - name: Save the ledger
         if: ${{ !cancelled() && (steps.grade.outcome == 'success' || steps.grade.outcome == 'failure') }}
         run: |

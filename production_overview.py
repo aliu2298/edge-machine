@@ -30,7 +30,7 @@ def _sweep_note(t):
     roi = "—" if t["roi"] is None else f'{t["roi"] * 100:+.1f}%'
     return (f"Pulled by decision on Dec 22, before the stop line was reached. Final live record {t['won']}–{t['lost']} on {t['n']} settled bets, {roi} after the exit fee: "
             "a sell resting at its target pays none, any other sale the taker fee (the rows do not record which sells rested, so a sale at the target price counts as resting "
-            "and a sale above it as taker). The paper lane continues in the Sandbox.")
+            "and a sale above it as taker). The paper lane was retired on Dec 29.")
 
 
 OWN_RETIRED_NOTE = {"sp_sweep": _sweep_note}

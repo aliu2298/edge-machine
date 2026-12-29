@@ -330,6 +330,11 @@ def swing15_html():
         inner = (f'<h2 class="dm-title">15-Minute Swing</h2>'
                  f'<p class="sm mut">This section could not be built ({esc(type(exc).__name__)}).</p>')
     stats = swing15_stats(inner)
+    try:
+        import sw15c2
+        swing15_html.empty = not sw15c2.live_levels()           # its last lane retired 2026-12-29: the section leaves the page, its records sit in Retired
+    except Exception:                                           # noqa: BLE001
+        swing15_html.empty = False
     m = re.match(r'\s*<h2 class="dm-title">(.*?)</h2>', inner, re.S)
     title = _text(m.group(1)) if m else "15-Minute"
     rest = inner[m.end():] if m else inner
@@ -389,6 +394,9 @@ def body_html(parts):
     wx_gone = getattr(weather_html, "empty", False)
     entries = ([] if wx_gone else [("temps", "Weather", getattr(weather_html, "stats", dict(won=None, lost=0, wl="", roi=None)))]) + [
                ("swing15", "15-Minute", getattr(swing15_html, "stats", dict(won=None, lost=0, wl="", roi=None)))]
+    sw_gone = getattr(swing15_html, "empty", False)
+    if sw_gone:
+        entries = [e for e in entries if e[0] != "swing15"]
     shells = []
     for g, label, _f in GROUPS:
         stats = group_stats(parts[g])
@@ -417,11 +425,16 @@ def body_html(parts):
     if wx_gone:
         wx = ""                                                 # nothing left in it but the heading and the method fold
     sw = _drop_v1(lift(sw, "15-Minute"))
+    sw_archive = ""
+    if sw_gone:                                                 # keep the earlier 15-minute lanes' final records, inside the Retired block
+        a = sw.find('<details class="fold sw15-archive"')
+        sw_archive = f'<div id="swing15">{sw[a:_close(sw, a, "details")]}</div>' if a >= 0 else '<div id="swing15"></div>'
+        sw = ""
     shells = [lift(h, label, g) for g, label, h in shells]
-    out = [f'<h1>{TITLE}</h1>\n<p class="lede">Kalshi daily-close ladders and the 15-minute and weather lanes: {links}. '
+    out = [f'<h1>{TITLE}</h1>\n<p class="lede">Kalshi daily-close ladders{"" if sw_gone else " and the 15-minute and weather lanes"}: {links}. '
            f'Each tile adds up the section\'s running rules, Production and Sandbox, as their rows count them (a market-day, an event or a week is one bet); '
            f'the return is the average per bet after fees. Paper unless a row says Production.</p>',
-           summary_tiles(entries), SB.scoreboard(running, blob), wx, sw] + shells + [SB.retired_block(retired)]
+           summary_tiles(entries), SB.scoreboard(running, blob), wx, sw] + shells + [SB.retired_block(retired, extra=sw_archive)]
     out.append(f"<footer>{esc(_foot())}</footer>")
     return "\n".join(out) + "\n"
 
@@ -448,7 +461,7 @@ def build(now=None, builders=None):
     html = C.document(
         f"{C.SITE_NAME} · {TITLE}",
         "Kalshi daily-close ladder lanes in one tab: crypto, commodities, econ and finance, each rule's record per market-day.",
-        KEY, ((() if getattr(weather_html, "empty", False) else (("temps", "Weather"),)) + (("swing15", "15-Minute"),)) + tuple((g, label) for g, label, _f in GROUPS), C.stamp(now), body,
+        KEY, ((() if getattr(weather_html, "empty", False) else (("temps", "Weather"),)) + (() if getattr(swing15_html, "empty", False) else (("swing15", "15-Minute"),))) + tuple((g, label) for g, label, _f in GROUPS), C.stamp(now), body,
         script_src="./site.js", scripts=("./tables.js",), sports=True)
     return B.label_cells(html)
 

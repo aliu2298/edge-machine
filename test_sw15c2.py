@@ -12,6 +12,8 @@ import sw15cuts as SC
 import swing15 as W
 
 ROUND6 = SC.RETIRED6
+ROUND7 = SC.RETIRED7
+SC.RETIRED7 = ()          # likewise round 7 (the 10c row retired 2026-12-29): its own section at the end
 SC.RETIRED6 = ()          # the rule tests below run on Nov 16+ windows; round 6 (the 15c and 25c cut) has its own section at the end
 
 FAILS = []
@@ -96,7 +98,7 @@ check("the score clusters by clock hour: 30 bets in 10 hours", C.records(st)["25
 
 print("\nthe workflow")
 yml = open(".github/workflows/swing15.yml").read()
-check("the hourly 15-Minute run tests it, reads it and saves its ledger", ("test_sw15c2.py" in yml, "python3 sw15c2.py" in yml, "data/sw15c2_ledger.json" in yml), (True, True, True))
+check("the hourly 15-Minute run tests it and keeps its ledger, and no longer reads it (retired 2026-12-29)", ("test_sw15c2.py" in yml, "python3 sw15c2.py" in yml, "data/sw15c2_ledger.json" in yml), (True, False, True))
 
 print("\nround 6: the 15c and 25c rows retired 2026-11-17 by Olu")
 SC.RETIRED6 = ROUND6
@@ -114,21 +116,24 @@ r = C.records(st)
 check("15c and 25c count the window before the cut and none from it (final); 10c counts all three",
       (r["15"]["headline"]["n"], r["25"]["headline"]["n"], r["10"]["headline"]["n"]), (1, 1, 3))
 
+print("\nround 7: the 10c row retired 2026-12-29")
+SC.RETIRED7 = ROUND7
+check("frozen (fingerprint), a window boundary after the cash close", (SC.fingerprint7() == SC.ROUND7_SHA256, W._ts(SC.CUT7_AT) % 900, SC.retire_at("sw15c2_10"), C.live_levels()),
+      (True, 0, SC.CUT7_AT, []))
+late = dt.datetime.fromisoformat(SC.CUT7_AT)
+st7 = C.empty()
+check("no window from the cut on is read", C.run(st7, [dict(series=C.MARKET, ticker="LATE", open=iso(late), result="yes")], tape=lambda tk: []), 0)
+import swing15_build as b
+cards, _ = b.c2_block({})
+html_ = "".join(cards)
+check("the row reads Retired with its dated reason, its paper and live records kept, no stop line",
+      ('data-verdict="retired"' in html_, "Retired 2026-12-29: negative after" in html_, "Live run, Nov 18 – Dec 22" in html_, "Stop line" in html_, "keeps running" in html_),
+      (True, True, True, False, False))
+check("the Sandbox index shows it in a closed Retired fold", ("Retired · 1" in b.index_html(), "daily_markets.html#retired" in b.index_html()), (True, True))
+
 print()
 if FAILS:
     print(f"{len(FAILS)} FAILED")
     sys.exit(1)
 print("sw15c2 passed")
 
-
-def _sandbox_again_check():
-    """2026-12-22: the live sweep went back to the Sandbox; its stop line came off with the live lane and its live run is history inside the paper row."""
-    import swing15_build as b
-    cards, _ = b.c2_block({})
-    assert cards and all('data-stage="sandbox"' in c and "Stop line" not in c for c in cards), "a sweep row is not a Sandbox row, or still carries the stop line"
-    assert any("Live run, Nov 18 – Dec 22" in c for c in cards), "the live run is not kept as history in the paper row"
-    print("  ok   the sweep is a Sandbox row, no stop line, its live run kept as history")
-
-
-if __name__ == "__main__":
-    _sandbox_again_check()

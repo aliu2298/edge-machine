@@ -135,6 +135,9 @@ def run(state, windows, now=None, tape=TP.settled_tape):
     start = W._ts(FROM)
     todo = sorted((w for w in windows if w.get("series") == MARKET and w.get("result") in ("yes", "no") and W._ts(w["open"]) >= start
                    and w["ticker"] not in state["windows"]), key=lambda w: w["open"])
+    if not live_levels():                                        # every level retired (round 7, 2026-12-29): only windows from before the last cut are still read
+        last = W._ts(max(C.retire_at(f"sw15c2_{lv}") for lv in LEVELS))
+        todo = [w for w in todo if W._ts(w["open"]) < last]
     done, errs = 0, []
     for w in todo[:MAX_PER_RUN]:
         try:
