@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-29",
  "error": null,
- "last_run": "2026-12-29T23:30:53.543391+00:00",
+ "last_run": "2026-12-29T23:45:42.200594+00:00",
  "looks": {
   "401909097": {
    "at": "2026-12-25T15:45:41.062933+00:00",
@@ -4838,6 +4838,69 @@
    },
    "spread": -9.5,
    "usable": 137
+  },
+  "401910214": {
+   "at": "2026-12-29T23:45:42.200594+00:00",
+   "batch": 3,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_minup": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "MIA @ DAL",
+   "night": "2026-12-29",
+   "out": 63,
+   "skipped": {
+    "no quote": 3,
+    "outside 5-60c": 95
+   },
+   "spread": 2.5,
+   "usable": 164
+  },
+  "401910215": {
+   "at": "2026-12-29T23:45:42.200594+00:00",
+   "batch": 3,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_minup": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "SA @ MEM",
+   "night": "2026-12-29",
+   "out": 63,
+   "skipped": {
+    "no quote": 4,
+    "outside 5-60c": 89,
+    "wide": 1
+   },
+   "spread": 4.5,
+   "usable": 154
+  },
+  "401910216": {
+   "at": "2026-12-29T23:45:42.200594+00:00",
+   "batch": 3,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_minup": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "MIL @ OKC",
+   "night": "2026-12-29",
+   "out": 63,
+   "skipped": {
+    "outside 5-60c": 85
+   },
+   "spread": -12.5,
+   "usable": 143
   },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
@@ -46418,12 +46481,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-26T09:02:17.494770+00:00",
-   "box": 2,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-26T15:53:07.206739+00:00",
    "box": 0,
    "due": 0,
@@ -46721,6 +46778,12 @@
    "at": "2026-12-29T23:30:53.543391+00:00",
    "box": 0,
    "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-29T23:45:42.200594+00:00",
+   "box": 0,
+   "due": 3,
    "new": 0
   }
  ],
