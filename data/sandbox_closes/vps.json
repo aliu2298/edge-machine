@@ -21,8 +21,8 @@
    "price": 0.34
   },
   "corners_fav_fade:KXEPLCORNERS-26DEC29EVEMCI-12": {
-   "at": "2026-12-29T19:44:04+00:00",
-   "lead_min": 30.9,
+   "at": "2026-12-29T19:59:05+00:00",
+   "lead_min": 15.9,
    "price": 0.37
   },
   "corners_fav_fade:KXLALIGACORNERS-26DEC20DEPRMA-12": {
@@ -96,8 +96,8 @@
    "price": 0.39
   },
   "corners_fav_fade_all:KXEPLCORNERS-26DEC29EVEMCI-12": {
-   "at": "2026-12-29T19:44:04+00:00",
-   "lead_min": 30.9,
+   "at": "2026-12-29T19:59:05+00:00",
+   "lead_min": 15.9,
    "price": 0.37
   },
   "corners_fav_fade_all:KXEPLCORNERS-26DEC29HULLEE-11": {
@@ -140,11 +140,6 @@
    "lead_min": 4.5,
    "price": 0.39
   },
-  "crypto_fav_band_below:KXBTCD-26DEC1917-T46999.99": {
-   "at": "2026-12-19T19:52:04+00:00",
-   "lead_min": 12.9,
-   "price": 0.51
-  },
   "crypto_fav_band_below:KXBTCD-26DEC2017-T46999.99": {
    "at": "2026-12-20T19:54:09+00:00",
    "lead_min": 10.8,
@@ -186,9 +181,9 @@
    "price": 0.69
   },
   "crypto_fav_band_below:KXBTCD-26DEC2917-T48249.99": {
-   "at": "2026-12-29T19:44:04+00:00",
-   "lead_min": 20.9,
-   "price": 0.93
+   "at": "2026-12-29T19:59:05+00:00",
+   "lead_min": 5.9,
+   "price": 0.91
   },
   "crypto_fav_band_below:KXETHD-26DEC2617-T1589.99": {
    "at": "2026-12-26T20:04:09+00:00",
@@ -201,9 +196,9 @@
    "price": 0.5
   },
   "crypto_fav_band_below:KXETHD-26DEC2917-T1539.99": {
-   "at": "2026-12-29T19:44:04+00:00",
-   "lead_min": 20.9,
-   "price": 0.91
+   "at": "2026-12-29T19:59:05+00:00",
+   "lead_min": 5.9,
+   "price": 0.83
   },
   "crypto_fav_band_below:KXHYPED-26DEC2417-T68.9999": {
    "at": "2026-12-24T19:59:09+00:00",
@@ -215,11 +210,16 @@
    "lead_min": 2.9,
    "price": 0.91
   },
+  "crypto_fav_band_below:KXSOLD-26DEC2917-T58.9999": {
+   "at": "2026-12-29T19:59:05+00:00",
+   "lead_min": 5.9,
+   "price": 0.56
+  },
   "crypto_fav_band_below:KXXRPD-26DEC2517-T0.8199": {
    "at": "2026-12-25T20:02:06+00:00",
    "lead_min": 2.9,
    "price": 0.77
   }
  },
- "updated": "2026-12-29T19:44:04+00:00"
+ "updated": "2026-12-29T19:59:05+00:00"
 }
