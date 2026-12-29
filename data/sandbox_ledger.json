@@ -8,19 +8,19 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 300,
-    "picked": 300
+    "offered": 200,
+    "picked": 200
    },
-   "kalshi_venue": 300
+   "kalshi_venue": 200
   },
   "commodities_fav": {
-   "kalshi_venue": 170
+   "kalshi_venue": 110
   },
   "cricket": {
-   "kalshi_venue": 6,
-   "polymarket_us": 0,
-   "polymarket_us_listed": 0,
-   "polymarket_us_priced": 0
+   "kalshi_venue": 4,
+   "polymarket_us": 5,
+   "polymarket_us_listed": 5,
+   "polymarket_us_priced": 3
   },
   "crypto": {
    "kalshi_venue": 80
@@ -33,10 +33,10 @@
    "kalshi_venue": 525
   },
   "economics": {
-   "kalshi_venue": 40
+   "kalshi_venue": 38
   },
   "finance": {
-   "kalshi_venue": 15
+   "kalshi_venue": 30
   },
   "mma": {
    "kalshi_venue": 0,
@@ -45,10 +45,10 @@
    "polymarket_us_priced": 0
   },
   "nfl": {
-   "kalshi_venue": 3,
-   "polymarket_us": 0,
-   "polymarket_us_listed": 0,
-   "polymarket_us_priced": 0
+   "kalshi_venue": 1,
+   "polymarket_us": 2,
+   "polymarket_us_listed": 2,
+   "polymarket_us_priced": 2
   },
   "nhl_pl": {
    "kalshi_venue": 26
@@ -57,7 +57,7 @@
    "kalshi_venue": 32
   },
   "soccer": {
-   "kalshi_venue": 63,
+   "kalshi_venue": 73,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -293,60 +293,60 @@
   },
   "tennis": {
    "kalshi_venue": 0,
-   "polymarket_us": 0,
-   "polymarket_us_listed": 0,
-   "polymarket_us_priced": 0
+   "polymarket_us": 40,
+   "polymarket_us_listed": 165,
+   "polymarket_us_priced": 78
   },
   "tennis_combo": {
    "combo": 0,
    "legs": 0
   },
   "tennis_pmcombo": {
-   "combo": 0,
-   "legs": 0
+   "combo": 10,
+   "legs": 11
   }
  },
  "feed_status": {},
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-29T21:46:40+00:00",
-   "commodities": "2026-12-29T21:46:40+00:00",
-   "commodities_fav": "2026-12-29T21:46:40+00:00",
-   "cricket": "2026-12-29T21:46:40+00:00",
-   "crypto": "2026-12-29T21:46:40+00:00",
-   "crypto_fav": "2026-12-29T21:46:40+00:00",
-   "economics": "2026-12-29T21:46:40+00:00",
-   "finance": "2026-12-29T21:46:40+00:00",
+   "boxing": "2026-12-29T21:55:13+00:00",
+   "commodities": "2026-12-29T21:55:13+00:00",
+   "commodities_fav": "2026-12-29T21:55:13+00:00",
+   "cricket": "2026-12-29T21:55:13+00:00",
+   "crypto": "2026-12-29T21:55:13+00:00",
+   "crypto_fav": "2026-12-29T21:55:13+00:00",
+   "economics": "2026-12-29T21:55:13+00:00",
+   "finance": "2026-12-29T21:55:13+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-29T21:46:40+00:00",
-   "nhl_pl": "2026-12-29T21:46:40+00:00",
-   "nhl_rest": "2026-12-29T21:46:40+00:00",
-   "soccer": "2026-12-29T21:46:40+00:00",
-   "soccer_btts": "2026-12-29T21:46:40+00:00",
+   "nfl": "2026-12-29T21:55:13+00:00",
+   "nhl_pl": "2026-12-29T21:55:13+00:00",
+   "nhl_rest": "2026-12-29T21:55:13+00:00",
+   "soccer": "2026-12-29T21:55:13+00:00",
+   "soccer_btts": "2026-12-29T21:55:13+00:00",
    "soccer_btts_cup": "2026-12-20T19:54:04+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-29T21:46:40+00:00",
-   "soccer_ftts": "2026-12-29T21:46:40+00:00",
-   "soccer_o15": "2026-12-29T21:46:40+00:00",
+   "soccer_corners": "2026-12-29T21:55:13+00:00",
+   "soccer_ftts": "2026-12-29T21:55:13+00:00",
+   "soccer_o15": "2026-12-29T21:55:13+00:00",
    "soccer_o15_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-29T21:46:40+00:00",
+   "soccer_o25": "2026-12-29T21:55:13+00:00",
    "soccer_o25_cup": "2026-12-20T19:54:04+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-29T21:46:40+00:00",
-   "soccer_p05_cup": "2026-12-29T21:46:40+00:00",
+   "soccer_p05": "2026-12-29T21:55:13+00:00",
+   "soccer_p05_cup": "2026-12-29T21:55:13+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2026-12-29T21:46:40+00:00",
+   "soccer_team1": "2026-12-29T21:55:13+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-29T21:46:40+00:00",
+   "soccer_team2": "2026-12-29T21:55:13+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-29T21:46:40+00:00",
+   "soccer_u35": "2026-12-29T21:55:13+00:00",
    "soccer_u35_cup": "2026-12-20T19:54:04+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-29T21:38:21+00:00",
+   "tennis": "2026-12-29T21:55:13+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1527,7 +1527,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-29T21:46:40+00:00",
+   "at": "2026-12-29T21:55:13+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1548,7 +1548,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 6101,
+  "runs": 6102,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1560,7 +1560,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-29T21:46:50+00:00"
+  "updated": "2026-12-29T21:55:23+00:00"
  },
  "quotes": [
   {
@@ -168334,46 +168334,6 @@
   },
   {
    "bet": true,
-   "close_at": "2026-11-14T19:41:43+00:00",
-   "close_price": 0.85,
-   "date": "2026-11-14",
-   "edge": null,
-   "espn_away": "Ukraine",
-   "espn_home": "Northern Ireland",
-   "event": "KXUEFANLTOTAL-26NOV14NIRUKR",
-   "id": "u35_low_scoring:KXUEFANLTOTAL-26NOV14NIRUKR-4",
-   "kalshi_title": "Over 3.5 goals scored",
-   "label": "Northern Ireland v Ukraine: over 3.5 goals",
-   "league": "UEFA Nations League",
-   "liquidity": null,
-   "logged": "2026-11-10T20:03:24+00:00",
-   "market_id": "KXUEFANLTOTAL-26NOV14NIRUKR-4",
-   "pick": "b",
-   "pnl": 17.65,
-   "price": 0.85,
-   "price_a": 0.2,
-   "price_b": 0.85,
-   "price_draw": null,
-   "prob_a": null,
-   "result": "b",
-   "settled": "2026-11-14T21:49:56+00:00",
-   "side_a": "Yes",
-   "side_b": "No",
-   "source": "u35_low_scoring",
-   "sport": "soccer_u35_intl",
-   "spread": null,
-   "stake": 100.0,
-   "start": "2026-11-14T19:45:00+00:00",
-   "start_source": "espn",
-   "status": "won",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://kalshi.com/markets/kxuefanltotal",
-   "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
-   "bet": true,
    "close_at": "2026-11-16T19:44:54+00:00",
    "close_price": 0.81,
    "date": "2026-11-16",
@@ -168409,48 +168369,6 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://kalshi.com/markets/kxuefanltotal",
-   "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
-   "bet": true,
-   "close_at": "2026-11-14T19:41:43+00:00",
-   "close_price": 0.72,
-   "date": "2026-11-14",
-   "edge": null,
-   "espn_away": "Ukraine",
-   "espn_home": "Northern Ireland",
-   "event": "KXUEFANLTEAMTOTAL-26NOV14NIRUKR",
-   "id": "team2_ranked_fade:KXUEFANLTEAMTOTAL-26NOV14NIRUKR-NIR2",
-   "kalshi_title": "Northern Ireland over 1.5 goals",
-   "label": "Northern Ireland v Ukraine: Northern Ireland to score 2+",
-   "league": "UEFA Nations League",
-   "liquidity": null,
-   "logged": "2026-11-13T20:03:52+00:00",
-   "market_id": "KXUEFANLTEAMTOTAL-26NOV14NIRUKR-NIR2",
-   "opponent": "Ukraine",
-   "pick": "b",
-   "pnl": 42.86,
-   "price": 0.7,
-   "price_a": 0.31,
-   "price_b": 0.7,
-   "price_draw": null,
-   "prob_a": null,
-   "result": "b",
-   "settled": "2026-11-14T21:50:03+00:00",
-   "side_a": "Yes",
-   "side_b": "No",
-   "source": "team2_ranked_fade",
-   "sport": "soccer_team2_intl",
-   "spread": null,
-   "stake": 100.0,
-   "start": "2026-11-14T19:45:00+00:00",
-   "start_source": "espn",
-   "status": "won",
-   "team": "Northern Ireland",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://kalshi.com/markets/kxuefanlteamtotal",
    "venue": "kalshi_binary",
    "venue_start": null
   },
@@ -330161,6 +330079,142 @@
    "url": "https://kalshi.com/markets/kxepltcorners",
    "venue": "kalshi_binary",
    "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-30",
+   "edge": -0.01,
+   "id": "polymarket_us:aec-utr-talbra-kalmak-2026-12-29",
+   "label": "Tallakson, Brayden vs Kalabishka, Maksym",
+   "liquidity": null,
+   "logged": "2026-12-29T21:55:13+00:00",
+   "market_id": "aec-utr-talbra-kalmak-2026-12-29",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.42,
+   "price_b": 0.6,
+   "price_draw": null,
+   "prob_a": 0.41,
+   "result": null,
+   "settled": null,
+   "side_a": "Tallakson, Brayden",
+   "side_b": "Kalabishka, Maksym",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.02,
+   "stake": 0.0,
+   "start": "2026-12-30T03:40:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "utr",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/utr-talbra-kalmak-2026-12-29",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-30",
+   "edge": -0.005,
+   "id": "polymarket_us:aec-utr-farmax-ledsan-2026-12-29",
+   "label": "Fardanesh, Max vs Ledesma, Santiago",
+   "liquidity": null,
+   "logged": "2026-12-29T21:55:13+00:00",
+   "market_id": "aec-utr-farmax-ledsan-2026-12-29",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.75,
+   "price_b": 0.26,
+   "price_draw": null,
+   "prob_a": 0.745,
+   "result": null,
+   "settled": null,
+   "side_a": "Fardanesh, Max",
+   "side_b": "Ledesma, Santiago",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.01,
+   "stake": 0.0,
+   "start": "2026-12-30T03:40:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "utr",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/utr-farmax-ledsan-2026-12-29",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-30",
+   "edge": -0.025,
+   "id": "polymarket_us:aec-utr-giekel-rodchr-2026-12-29",
+   "label": "Giese, Kelly vs Rodi, Christopher",
+   "liquidity": null,
+   "logged": "2026-12-29T21:55:13+00:00",
+   "market_id": "aec-utr-giekel-rodchr-2026-12-29",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.53,
+   "price_b": 0.52,
+   "price_draw": null,
+   "prob_a": 0.505,
+   "result": null,
+   "settled": null,
+   "side_a": "Giese, Kelly",
+   "side_b": "Rodi, Christopher",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.05,
+   "stake": 0.0,
+   "start": "2026-12-30T03:40:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "utr",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/utr-giekel-rodchr-2026-12-29",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-30",
+   "edge": -0.005,
+   "id": "polymarket_us:aec-utr-nekmak-brulor-2026-12-29",
+   "label": "Nekrasov, Maksim vs Brunkow, Lorenzo",
+   "liquidity": null,
+   "logged": "2026-12-29T21:55:13+00:00",
+   "market_id": "aec-utr-nekmak-brulor-2026-12-29",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.26,
+   "price_b": 0.75,
+   "price_draw": null,
+   "prob_a": 0.255,
+   "result": null,
+   "settled": null,
+   "side_a": "Nekrasov, Maksim",
+   "side_b": "Brunkow, Lorenzo",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.01,
+   "stake": 0.0,
+   "start": "2026-12-30T03:40:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "utr",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/utr-nekmak-brulor-2026-12-29",
+   "venue": "polymarket_us",
+   "venue_start": null
   }
  ],
  "retired": {
@@ -330745,14 +330799,14 @@
    "won": 30
   },
   "team2_ranked_fade": {
-   "bets": 6,
+   "bets": 7,
    "brier_n": 0,
    "brier_sum": 0.0,
-   "pnl": -53.09,
-   "quotes": 6,
-   "settled": 6,
-   "staked": 600.0,
-   "won": 3
+   "pnl": -10.230000000000004,
+   "quotes": 7,
+   "settled": 7,
+   "staked": 700.0,
+   "won": 4
   },
   "tennis_combo2": {
    "bets": 64,
@@ -330855,14 +330909,14 @@
    "won": 17
   },
   "u35_low_scoring": {
-   "bets": 73,
+   "bets": 74,
    "brier_n": 0,
    "brier_sum": 0.0,
-   "pnl": 875.57,
-   "quotes": 75,
-   "settled": 73,
-   "staked": 7300.0,
-   "won": 60
+   "pnl": 893.22,
+   "quotes": 76,
+   "settled": 74,
+   "staked": 7400.0,
+   "won": 61
   }
  }
 }
