@@ -1180,6 +1180,15 @@ def retire_dec4(live):
             r["v"] = "retired"
             out.append(r)
             continue
+        if r.get("name") == "ko_bid_club" and not r.get("gone"):       # Olu, 2026-12-29: the record is the row's own at the moment it retires
+            a = r.get("a") or {}
+            n, won, roi = int(a.get("n") or 0), int(a.get("won") or 0), a.get("roi_fee")
+            rec = f"{won}\u2013{n - won}, {'' if roi is None else f'{roi * 100:+.1f}%'.replace('-', chr(0x2212))} after fees on {n}"
+            r["gone"] = (f"Retired 2026-12-29 (Olu): negative after {n}: small wins, larger losses ({rec}). No new entries from 2026-12-29; "
+                         "its rows stay on file and its open entries still settle into the final record.")
+            r["v"] = "retired"
+            out.append(r)
+            continue
         rec10 = RETIRED_DEC10.get(r.get("name"))
         if rec10 and not r.get("gone"):
             how = "retired early on review at" if r.get("name") in RETIRED_DEC10_EARLY else "decided at"
