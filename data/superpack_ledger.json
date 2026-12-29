@@ -15979,9 +15979,9 @@
    ],
    "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC29HULLEE-11\", \"a\"]]",
    "price": 0.39,
-   "profit": null,
+   "profit": -1.0,
    "scope": "soccer_corners",
-   "settled": null,
+   "settled": "2026-12-29T21:38:33+00:00",
    "side": "a",
    "snapshot": {
     "as_of": "2026-12-29T16:05:00+00:00",
@@ -16050,7 +16050,7 @@
    },
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXEPLCORNERS-26DEC29TOTBRI-12",
@@ -16067,9 +16067,9 @@
    ],
    "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC29TOTBRI-12\", \"a\"]]",
    "price": 0.35,
-   "profit": null,
+   "profit": -1.0,
    "scope": "soccer_corners",
-   "settled": null,
+   "settled": "2026-12-29T21:38:33+00:00",
    "side": "a",
    "snapshot": {
     "as_of": "2026-12-29T16:05:00+00:00",
@@ -16138,7 +16138,7 @@
    },
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXEPLTOTAL-26DEC29HULLEE-3",
@@ -16493,7 +16493,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-29T21:29:10.117139+00:00",
+ "last_run": "2026-12-29T21:38:35.490360+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -46235,14 +46235,14 @@
    ],
    "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC29HULLEE-11\", \"a\"]]",
    "price": 0.39,
-   "profit": null,
+   "profit": -1.0,
    "scope": "soccer_corners",
-   "settled": null,
+   "settled": "2026-12-29T21:38:33+00:00",
    "side": "a",
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXEPLCORNERS-26DEC29TOTBRI-12",
@@ -46260,14 +46260,14 @@
    ],
    "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC29TOTBRI-12\", \"a\"]]",
    "price": 0.35,
-   "profit": null,
+   "profit": -1.0,
    "scope": "soccer_corners",
-   "settled": null,
+   "settled": "2026-12-29T21:38:33+00:00",
    "side": "a",
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "lost"
   },
   {
    "contract": "KXEPLCORNERS-26DEC29EVEMCI-12",
