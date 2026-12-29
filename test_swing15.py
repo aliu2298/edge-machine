@@ -184,7 +184,7 @@ check("seven columns: the Kalshi market column is gone, vs control and Status in
 check("too early under 10 windows a series", "Too early" in html, True)
 check("the scope says scanned / with windows", "scanned 1 / with windows 1" in html, True)
 check("no dollar sign, no guarded phrase", (re.search(r"\$\d", html), sandbox_audit.COPY_RE.findall(html + WB.index_html(state))), (None, []))
-check("the Sandbox index rows link to the section", 'href="./daily_markets.html#swing15"' in WB.index_html(state), True)
+check("the Sandbox index rows link to the section", 'href="./daily_markets.html#retired"' in WB.index_html(state), True)
 
 print("\nthe workflow")
 _wf = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".github", "workflows", "swing15.yml")).read()

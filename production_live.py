@@ -481,7 +481,7 @@ LISTING_NOTES = {"btts_sa_arg|soccer_btts": "A new Production listing of the Arg
                  "A new version of the retired Corners total · favourite-side NO (v2): the other side of the same selection, nothing retuned (the YES on the same "
                  "rung, a match with a favourite of 55% or better). Very thin evidence: 20 paper bets on 9 matches, +42% after fees, up in both halves; the "
                  "every-match control is +16% on 59 bets but on only 11 matches. Small stake; review at 10 settled live bets, decision at 30."}
-ENDED_LANES = {"o35_cheap_no": "Nov 6", "top5_dip": "Nov 16", "nba_wm_yes": "Nov 28", "nba_wm_nofade": "Nov 28", "sp_sweep": "Dec 22"}      # own-state lanes back in the Sandbox: their live fills stay as history
+ENDED_LANES = {"o35_cheap_no": "Nov 6", "top5_dip": "Nov 16", "nba_wm_yes": "Nov 28", "nba_wm_nofade": "Nov 28", "sp_sweep": "Dec 22; paper lane retired Dec 29"}      # own-state lanes back in the Sandbox: their live fills stay as history
 
 
 def pulled_table(live_blob, name):

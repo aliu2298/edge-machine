@@ -84,10 +84,22 @@ def fingerprint6():
     return allowgate.fingerprint(dict(cut_at=CUT6_AT, retired=list(RETIRED6)))
 
 
+# ROUND 7 (2026-12-29, "retire all these"): C v2's 10c row (sw15c2.py), the S&P 500 opening sweep's paper lane, stops entering at CUT7_AT, after that day's cash close
+# (no entry was open): negative after 67 paper bets. Its whole record stays. Its live run (Nov 18 – Dec 22) had already ended. No window opening at or after it counts.
+CUT7_AT = "2026-12-29T22:00:00+00:00"
+RETIRED7 = ("sw15c2_10",)
+ROUND7_SHA256 = "55f23010adc1616b8c4d8264d89aa93325b56a7be80526176d9d30cb719ff436"   # sha256 of fingerprint7(), set at registration
+
+
+def fingerprint7():
+    return allowgate.fingerprint(dict(cut_at=CUT7_AT, retired=list(RETIRED7)))
+
+
 def retire_at(lane):
-    """The cut time a retired lane stops entering at (round 1 to 6), or None for a live lane."""
+    """The cut time a retired lane stops entering at (round 1 to 7), or None for a live lane."""
     return (CUT_AT if lane in RETIRED else CUT2_AT if lane in RETIRED2 else CUT3_AT if lane in RETIRED3
-            else CUT4_AT if lane in RETIRED4 else CUT5_AT if lane in RETIRED5 else CUT6_AT if lane in RETIRED6 else None)
+            else CUT4_AT if lane in RETIRED4 else CUT5_AT if lane in RETIRED5 else CUT6_AT if lane in RETIRED6
+            else CUT7_AT if lane in RETIRED7 else None)
 
 
 def fingerprint():

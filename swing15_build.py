@@ -776,7 +776,7 @@ def live_trial_html(C2, led, path=None):
     import production_live as PL
     dec = PL.sp_sweep_decisions(path)                      # the archive plus the executor's rolling file (2026-12-03): a settled bet never drops out
     rows = [d for d in dec.values() if d.get("outcome") in ("entered", "no_fill")]
-    intro = ('<p class="sp-def"><b>Live trial</b> (Production from Nov 18 to Dec 22, a small fixed stake, 10 contracts a side; pulled by decision, now back in the Sandbox): the same rule with real orders, '
+    intro = ('<p class="sp-def"><b>Live trial</b> (Production from Nov 18 to Dec 22, a small fixed stake, 10 contracts a side; pulled by decision; the lane was retired on Dec 29): the same rule with real orders, '
              'bids resting within about 5 seconds of the open, one clock-aligned loop in the live executor. The live figures are after the exit fee: a sell resting at its target pays none, '
              'a sale at the bid pays the taker fee, and each return is weighted by its stake.</p>')
     if not rows:
@@ -813,12 +813,14 @@ def c2_block(state, parts=True):
     led = C2.load()
     rec = C2.records(led)
     cards = []
-    for lv in C2.live_levels():
+    for lv in ("10",):                                           # the one row this section shows, running or (round 7, 2026-12-29) retired
+        gone = lv not in C2.live_levels()
         c = C2.LEVELS[lv]
         r = rec[lv]
         h, c30 = r["headline"], r["compare"][30]
         n = h["n"]
-        status = ('<span class="sig w">Closed · the opening has gone</span>' if r["closed_on"] else
+        status = ('<span class="sig x" data-verdict="retired">Retired</span>' if gone else
+                  '<span class="sig w">Closed · the opening has gone</span>' if r["closed_on"] else
                   '<span class="sig w">Read due</span>' if r["read"].startswith("read now") else
                   f'<span class="sig n">Too early ({n}/{r["read_at"]})</span>')
         trs = []
@@ -836,7 +838,7 @@ def c2_block(state, parts=True):
                 f'sell at the bid (taker fee). Fills by the fill simulator\'s honest rule on trade prints: a buy only on a print strictly through the level, a sell only strictly '
                 f'through the target; no fee on a resting fill. One window is one bet; the score counts a clock hour as one outcome. Fresh record from {esc(_start(C2.FROM))}. '
                 f'Pre-registered in docs/prereg_sw15_c2_{esc(C2.REGISTERED)}.md.</p>'
-                f'<p class="sm">{esc(r["read"])}. Keep needs a return above zero, a score of 1.5 or more, and the 30-second row above zero. A level is closed as '
+                f'<p class="sm">{"Retired 2026-12-29: negative after paper bets; the record is final. " if gone else ""}{esc(r["read"]) if not gone else "Registered read"}. Keep needs a return above zero, a score of 1.5 or more, and the 30-second row above zero. A level is closed as '
                 f'"the opening has gone" if it gets fewer than one bet a trading day over any ten trading days.</p>{tbl}'
                 f'<p class="sm mut">Windows with a print through 10c or 90c in the first 5 minutes, by day: {esc(sweeps)}.</p>'
                 + (live_trial_html(C2, led) if lv == "10" else ""))
@@ -844,12 +846,14 @@ def c2_block(state, parts=True):
         # record (Nov 18 – Dec 22) stays inside it as history, and on the Production page as a Retired line.
         if lv == "10" and _live_sweep() is not None:
             body = body.replace(f' · Kalshi 15-minute windows · paper · {esc(C2.VERSION)}</p>',
-                                ' · Kalshi 15-minute windows · Sandbox, paper · back in the Sandbox Dec 22 after a live run from Nov 18 · '
+                                (' · Kalshi 15-minute windows · paper · retired Dec 29, after a live run Nov 18 – Dec 22 · ' if gone else
+                                 ' · Kalshi 15-minute windows · Sandbox, paper · back in the Sandbox Dec 22 after a live run from Nov 18 · ')
+                                + 
                                 f'{esc(C2.VERSION)}</p>', 1)
             lv_ = _live_sweep()
             hist = (f'<p class="sm"><b>Live run, Nov 18 – Dec 22 (pulled by decision, before its stop line was reached):</b> {lv_["won"]}–{lv_["lost"]} on {lv_["n"]} settled bets, '
                     f'{pct(lv_["roi"]) if lv_["n"] else "—"} after the exit fee (a sell resting at its target pays none, any other sale the taker fee; the rows do not record which '
-                    f'sells rested, so a sale at the target price counts as resting and a sale above it as taker). The paper record below keeps running, same rule, no reset.</p>')
+                    f'sells rested, so a sale at the target price counts as resting and a sale above it as taker). {"The paper lane was retired on Dec 29." if gone else "The paper record below keeps running, same rule, no reset."}</p>')
             body = body.replace('.md.</p>', '.md.</p>' + hist, 1)
         row = (f'<details class="sp-rule{"" if n >= 10 else " is-early"}" id="sw15-c2_{lv}" data-source="sw15c2_{lv}" data-sport="sw15c2" data-scope="clubs" data-stage="sandbox">'
                f'<summary class="sp-line"><span class="sp-cell sp-c-name"><span class="sp-chev" aria-hidden="true">›</span><b class="sp-name" title="{esc(C2.LABELS[lv])}">{esc(C2.LABELS[lv])}</b>'
@@ -860,6 +864,9 @@ def c2_block(state, parts=True):
                f'<span class="sp-cell num" data-l="Won v priced">sold {h["sold"]} of {n}</span>'
                f'<span class="sp-cell num" data-l="Evidence">{min(n, r["read_at"])}/{r["read_at"]}</span>'
                f'<span class="sp-cell sp-c-verdict" data-l="Status">{status}</span></summary><div class="sp-details-body">{body}</div></details>')
+        if gone:
+            row += (f'<p class="sm mut sp-retired-why" data-source="sw15c2_{lv}" data-sport="sw15c2">Retired 2026-12-29: negative after {n} paper bets. '
+                    f'Final paper record {h["sold"]}–{n - h["sold"]}, {pct(h["roi"]) if n else "—"} after fees. No new entries.</p>')
         cards.append(row)
     return cards, ("C v2 replaces rule C version 1 (retired Nov 13). Each row's figure is the headline fill (bids up 5 seconds after the open); the figure beside it, under 'vs control', is the "
                    "30-second comparison row. The 2-second row is inside each fold. The S&P 500 15-minute market opens only in US cash hours.")
@@ -1140,7 +1147,7 @@ def _archive(state, s1_final, v1=""):
         import sw15cuts as C
         rec = C2.records(C2.load())
         trs = []
-        for lv in C2.retired_levels():
+        for lv in [x for x in C2.retired_levels() if x != "10"]:       # round 6 only; the 10c row (round 7) is the section's own row
             r = rec[lv]
             for d in (C2.HEADLINE,) + C2.COMPARE:
                 x = r["headline"] if d == C2.HEADLINE else r["compare"][d]
@@ -1149,7 +1156,7 @@ def _archive(state, s1_final, v1=""):
                                f'<td class="num">{x["sold"]}</td><td class="num">{pct(x["roi"])}</td><td class="num">{_z(x["t"])}</td></tr>')
         if not trs:
             return ""
-        return (f'<details class="fold sw15-removed sw15-round6"><summary>Retired {esc(_start(C.CUT6_AT))} · C v2 15c and 25c rows · {len(C2.retired_levels())} rows, final records</summary>'
+        return (f'<details class="fold sw15-removed sw15-round6"><summary>Retired {esc(_start(C.CUT6_AT))} · C v2 15c and 25c rows · {len([x for x in C2.retired_levels() if x != "10"])} rows, final records</summary>'
                 f'<p class="sm">Retired 2026-11-17 by Olu (the 25c row was down about 40% on 35 bets, score about −2.6). No entries counted from {esc(_start(C.CUT6_AT))} on; '
                 f'the rows and their records stay. The 10c row runs on.</p>'
                 + _table(("Row", "Bets", "Sold at the target", "Return after fees", "Score"), trs) + '</details>')
@@ -1304,7 +1311,7 @@ def section(state=None):
         import leadswap_v2 as V2
         import sw15c2 as C2
         # 2026-12-22: the 10c row is back in the Sandbox (live Nov 18 – Dec 22, pulled by decision); its paper record from Nov 14 runs on unchanged.
-        intro = (f'<p class="scope sw15-intro">Paper · one rule · C v2, the S&amp;P 500 opening sweep (10c row), paper from '
+        intro = (f'<p class="scope sw15-intro">Paper · one rule, retired Dec 29 · C v2, the S&amp;P 500 opening sweep (10c row), paper from '
                  f'{esc(_start(C2.FROM))} · paper read once at 40 settled bets (the registered rule) · live run Nov 18 – Dec 22, pulled by decision, kept as history · '
                  f'A, B and C v1 retired Nov 13; the 15c and 25c rows retired Nov 18</p>')
         how = ('<details class="fold sw15-how"><summary>How the record is kept</summary>'
@@ -1464,7 +1471,19 @@ def index_rows(state=None):
 
 
 def index_html(state=None):
-    """The Sandbox's index rows, linking to the section on the Daily Markets tab."""
+    """The Sandbox's index rows, linking to the section on the Daily Markets tab. With no running 15-minute lane (round 7, 2026-12-29) the one row this index showed,
+    the S&P 500 opening sweep, sits in a closed Retired fold with its final record, linking to the Retired block."""
+    try:
+        import sw15c2 as C2
+        if not C2.live_levels():
+            r = C2.records(C2.load())["10"]["headline"]
+            return ('<section id="swing15-index"><h2>15-Minute Swing</h2><p class="shell-kicker">Every Kalshi 15-minute window · pre-registered strategies · paper · '
+                    'no running lane</p><details class="fold"><summary>Retired · 1</summary><div class="tbl"><table><tr><th>Strategy</th><th>Page</th><th class="num">Settled</th>'
+                    '<th class="num">Return after fees</th><th>Read</th></tr>'
+                    f'<tr data-lane="sw15c2_10"><td><b>{esc(C2.LABELS["10"])}</b></td><td><a href="./daily_markets.html#retired">Daily Markets</a></td><td class="num">{r["n"]}</td>'
+                    f'<td class="num">{pct(r["roi"]) if r["n"] else "—"}</td><td>Retired 2026-12-29: negative after {r["n"]} paper bets</td></tr></table></div></details></section>')
+    except Exception:                                           # noqa: BLE001  (never breaks the index)
+        pass
     try:
         rs = index_rows(state)
     except Exception:                                           # noqa: BLE001

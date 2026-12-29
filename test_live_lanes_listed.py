@@ -44,7 +44,7 @@ print("\nthe S&P 500 opening sweep")
 rows = PL.sp_sweep_rows()
 check("its live rows are the executor's entered windows", len(rows) > 0, True)
 check("it is a Retired own-state lane since Dec 22 (back in the Sandbox), not a running one",
-      ("sp_sweep" in PO.OWN_RUNNING, "sp_sweep" in PO.OWN_RETIRED, PL.ENDED_LANES.get("sp_sweep")), (False, True, "Dec 22"))
+      ("sp_sweep" in PO.OWN_RUNNING, "sp_sweep" in PO.OWN_RETIRED, PL.ENDED_LANES.get("sp_sweep")), (False, True, "Dec 22; paper lane retired Dec 29"))
 t = PO.tally(rows, True)
 check("its line on the page carries its live record", f'{t["won"]}–{t["lost"]}' in text, True)
 fake = os.path.join(ROOT, "data", "_tmp_sweep_test.json")
@@ -68,8 +68,8 @@ print("\nDaily Markets: one live row, the paper record beside it")
 import swing15_build as S
 cards, _note = S.c2_block(None)
 row = next((c for c in cards if 'id="sw15-c2_10"' in c), "")
-check("the 10c row is a Sandbox row again (2026-12-22), named from Nov 14, its live run kept inside it as history, no stop line",
-      ('data-stage="sandbox"' in row, "10c sell 3x · from Nov 14" in row, "Production · live" in row, "Live run, Nov 18 – Dec 22" in row, "Stop line" in row),
+check("the 10c row is retired (2026-12-29), named from Nov 14, its live run kept inside it as history, no stop line",
+      ('data-verdict="retired"' in row, "10c sell 3x · from Nov 14" in row, "Production · live" in row, "Live run, Nov 18 – Dec 22" in row, "Stop line" in row),
       (True, True, False, True, False))
 check("no guarded phrase", __import__("sandbox_audit").COPY_RE.search(row + html), None)
 
