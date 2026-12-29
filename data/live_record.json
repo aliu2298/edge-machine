@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T17:07Z",
+ "generated": "2026-12-29T18:07Z",
  "lane_note": "own-state lanes: each entry as a trade after fees (the lane's own fill, the sells it logged, the unsold remainder at the market's settled result); a bet is flat when exited at cost (within +-2% before or after fees), won above +2% after fees, else lost. Entries with a tip before 2026-11-06 18:07Z are reconstructed from the exchange order list; later ones use the sell fills the follower logged",
  "lanes": {
   "arg_dip": [
@@ -7661,6 +7661,15 @@
      "side": "no",
      "st": "won",
      "w": 1.55
+    },
+    {
+     "at": "2026-12-29",
+     "id": "finance_spx_nc_no:KXINXU-26DEC29H1600-T7409.9999",
+     "ko": "2026-12-29T21:00",
+     "r": null,
+     "side": "no",
+     "st": "open",
+     "w": 1.55
     }
    ],
    "refused": {
@@ -8167,6 +8176,24 @@
      "side": "no",
      "st": "won",
      "w": 1.02
+    },
+    {
+     "at": "2026-12-29",
+     "id": "sr_a6:KXEPLTOTAL-26DEC29HULLEE-3",
+     "ko": "2026-12-29T19:30",
+     "r": null,
+     "side": "no",
+     "st": "open",
+     "w": 1.02
+    },
+    {
+     "at": "2026-12-29",
+     "id": "sr_a6:KXEPLTOTAL-26DEC29TOTBRI-3",
+     "ko": "2026-12-29T19:30",
+     "r": null,
+     "side": "no",
+     "st": "open",
+     "w": 0.99
     }
    ],
    "refused": {}
