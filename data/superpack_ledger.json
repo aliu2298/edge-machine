@@ -3994,6 +3994,11 @@
    "entries": "duplicate",
    "pool": "duplicate"
   },
+  "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC30AVLLFC\", \"no\"]]": {
+   "at": "2026-12-30T19:00:44.551970+00:00",
+   "entries": "entered",
+   "pool": "entered"
+  },
   "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC30COVBRE\", \"no\"]]": {
    "at": "2026-12-30T18:12:22.222543+00:00",
    "pool": "entered"
@@ -4006,6 +4011,10 @@
   },
   "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC30FULARS\", \"no\"]]": {
    "at": "2026-12-30T18:12:22.222543+00:00",
+   "pool": "entered"
+  },
+  "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC30IPSCFC\", \"no\"]]": {
+   "at": "2026-12-30T19:00:44.551970+00:00",
    "pool": "entered"
   },
   "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC30MUNSUN\", \"no\"]]": {
@@ -16832,11 +16841,99 @@
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
    "status": "open"
+  },
+  {
+   "contract": "KXEPLTOTAL-26DEC30AVLLFC-3",
+   "entered_at": "2026-12-30T19:00:44.551970+00:00",
+   "entities": [
+    "Aston Villa",
+    "Liverpool"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC30AVLLFC\", \"no\"]]",
+   "lane": "B5X",
+   "logged": "2026-12-30T18:47:16.864402+00:00",
+   "matched": [
+    "Liverpool"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC30AVLLFC\", \"no\"]]",
+   "price": 0.32,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": {
+    "as_of": "2026-12-30T18:47:16.864402+00:00",
+    "names": [
+     {
+      "bets": 20,
+      "name": "Hull City",
+      "profit": 12.6017,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 14,
+      "name": "AFC Bournemouth",
+      "profit": 11.0872,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 13,
+      "name": "Liverpool",
+      "profit": 9.8175,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Real Sociedad",
+      "profit": 8.9028,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 16,
+      "name": "Tottenham Hotspur",
+      "profit": 7.9448,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Real Betis",
+      "profit": 6.8449,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 67,
+      "name": "Bitcoin",
+      "profit": 6.499,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 9,
+      "name": "Rayo Vallecano",
+      "profit": 5.4646,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 23,
+      "name": "Ethereum",
+      "profit": 5.2537,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 7,
+      "name": "Bayern Munich",
+      "profit": 4.9664,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
   }
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-30T18:52:09.142597+00:00",
+ "last_run": "2026-12-30T19:00:44.551970+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -47644,6 +47741,56 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC30NEWNFO\", \"no\"]]",
    "price": 0.46,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLTOTAL-26DEC30AVLLFC-3",
+   "entered_at": "2026-12-30T19:00:44.551970+00:00",
+   "entities": [
+    "Aston Villa",
+    "Liverpool"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC30AVLLFC\", \"no\"]]",
+   "lane": "B5X",
+   "logged": "2026-12-30T18:47:16.864402+00:00",
+   "matched": [
+    "Aston Villa",
+    "Liverpool"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC30AVLLFC\", \"no\"]]",
+   "price": 0.32,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLTOTAL-26DEC30IPSCFC-3",
+   "entered_at": "2026-12-30T19:00:44.551970+00:00",
+   "entities": [
+    "Ipswich Town",
+    "Chelsea"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC30IPSCFC\", \"no\"]]",
+   "lane": "B5X",
+   "logged": "2026-12-30T18:47:16.864402+00:00",
+   "matched": [
+    "Chelsea",
+    "Ipswich Town"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"B5X\", [\"B5X:KXEPLTOTAL-26DEC30IPSCFC\", \"no\"]]",
+   "price": 0.47,
    "profit": null,
    "scope": null,
    "settled": null,
