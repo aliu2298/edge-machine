@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-29",
  "error": null,
- "last_run": "2026-12-30T01:30:45.596215+00:00",
+ "last_run": "2026-12-30T01:45:56.382496+00:00",
  "looks": {
   "401909097": {
    "at": "2026-12-25T15:45:41.062933+00:00",
@@ -4902,6 +4902,49 @@
    "spread": -12.5,
    "usable": 143
   },
+  "401910217": {
+   "at": "2026-12-30T01:45:56.382496+00:00",
+   "batch": 2,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_minup": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "BKN @ POR",
+   "night": "2026-12-29",
+   "out": 66,
+   "skipped": {
+    "no quote": 1,
+    "outside 5-60c": 83
+   },
+   "spread": -9.5,
+   "usable": 153
+  },
+  "401910218": {
+   "at": "2026-12-30T01:45:56.382496+00:00",
+   "batch": 2,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_minup": 0,
+    "spotter_fade_reb": 1,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "PHI @ SAC",
+   "night": "2026-12-29",
+   "out": 66,
+   "skipped": {
+    "no quote": 1,
+    "outside 5-60c": 85,
+    "wide": 4
+   },
+   "spread": 8.5,
+   "usable": 145
+  },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
    "batch": 2,
@@ -8063,8 +8106,13 @@
     ]
    },
    "spotter_fade_reb": {
-    "n": 0,
-    "players": []
+    "n": 1,
+    "players": [
+     [
+      "3912848",
+      "reb"
+     ]
+    ]
    },
    "spotter_hold": {
     "n": 0,
@@ -19033,6 +19081,31 @@
      "unit": "rebounds",
      "why": "came off the bench last game",
      "yes_ask": 0.27
+    },
+    {
+     "bid": 0.57,
+     "edge": 0.0623,
+     "entered": "2026-12-30T01:45:56.382496+00:00",
+     "game": "PHI @ SAC",
+     "game_id": "401910218",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC29PHISAC-PHIDWADE45-4",
+     "lead_min": 74.1,
+     "night": "2026-12-29",
+     "p": 0.4623,
+     "pid": "3912848",
+     "player": "Dean Wade",
+     "price": 0.43,
+     "rule": "spotter_fade_reb",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-30T03:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBAREB-26DEC29PHISAC-PHIDWADE45-4",
+     "unit": "rebounds",
+     "why": "came off the bench last game",
+     "yes_ask": 0.6
     }
    ]
   },
@@ -20905,6 +20978,31 @@
      "unit": "rebounds",
      "why": "drawn at random from this game's rungs at about the pick's price, NO side",
      "yes_ask": 0.28
+    },
+    {
+     "bid": 0.56,
+     "entered": "2026-12-30T01:45:56.382496+00:00",
+     "game": "PHI @ SAC",
+     "game_id": "401910218",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC29PHISAC-PHIJEMBIID21-8",
+     "lead_min": 74.1,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC29PHISAC-PHIDWADE45-4",
+     "night": "2026-12-29",
+     "p": null,
+     "pid": "3059318",
+     "player": "Joel Embiid",
+     "price": 0.44,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 8,
+     "side": "no",
+     "start": "2026-12-30T03:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "PHI",
+     "ticker": "KXNBAREB-26DEC29PHISAC-PHIJEMBIID21-8",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.57
     }
    ]
   },
@@ -46481,12 +46579,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-26T16:30:40.313619+00:00",
-   "box": 0,
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-26T16:45:50.932264+00:00",
    "box": 0,
    "due": 1,
@@ -46785,6 +46877,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-30T01:45:56.382496+00:00",
+   "box": 0,
+   "due": 2,
+   "new": 2
   }
  ],
  "schedule": [
