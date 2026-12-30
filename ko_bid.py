@@ -44,7 +44,10 @@ REGISTERED = "2026-11-14"
 FROM_TS = int(dt.datetime(2026, 11, 14, 12, 0, tzinfo=dt.timezone.utc).timestamp())   # only bids from here on count
 FROM_DAY = "2026-11-14"
 # National teams retired 2026-12-04 (Olu, the Soccer review): no game day after the last one read (2026-12-03) is added; the ledger stays.
-GROUP_LAST_DAY = {"national": "2026-12-03"}
+# Club leagues retired 2026-12-29 (Olu, "yes, retire the dump bid lane"): no game day after 2026-12-29 is added; the ledger stays, a game already read or
+# still to settle counts.
+GROUP_LAST_DAY = {"national": "2026-12-03", "club": "2026-12-29"}
+RETIRED_ON = {"club": "2026-12-29"}      # the watch-index status of a retired row (national, retired 2026-12-04, keeps the status it always had)
 CUT_BEFORE_EXPIRY_S = 6 * 3600       # expected expiration minus 6 hours = 3 hours before the listed kickoff
 DEPTH = 0.15
 ROW = {"B15": dict(depth=DEPTH, ex="A")}

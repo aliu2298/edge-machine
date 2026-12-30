@@ -55,7 +55,7 @@ check("a new control reads 'from Dec 5' until it has a record",
       sorted(k for k, v in srs.items() if k != "sr_a6" and v != "from Dec 5" and not re.match(r"\d+–\d+", v or "")), [])
 check("the controls are never rows of their own", [k for k in SR.XCTRL if f'data-source="{k}"' in page[:cut]], [])
 _m = re.search(r"(\d+) Production · (\d+) Sandbox", text)
-check("header counts unchanged in total: Production + Sandbox lanes, whichever side a lane sits on", _m is not None and int(_m.group(1)) + int(_m.group(2)), 33)     # 20 after Eredivisie draw band v2 retired 2026-12-19 (21 after Late Over Calm and T7, 2026-12-18)
+check("header counts unchanged in total: Production + Sandbox lanes, whichever side a lane sits on", _m is not None and int(_m.group(1)) + int(_m.group(2)), 31)      # 31 after the dump bid and Safe Stakes retired 2026-12-29 (33 with the three BTTS lanes)     # 20 after Eredivisie draw band v2 retired 2026-12-19 (21 after Late Over Calm and T7, 2026-12-18)
 
 if FAILS:
     print(f"{len(FAILS)} FAILED")

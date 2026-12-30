@@ -33,12 +33,11 @@ for src, want in CASES.items():
 check("a page without the name is untouched", O.scrub("<p>Solution, volume, olive</p>") == "<p>Solution, volume, olive</p>")
 
 rows = PO.load_approved()
-check("approved lanes are read", len(rows) >= 3)
+check("approved lanes are read", len(rows) >= 2)
 for r in rows:
     check(f"approved row {r['key']} does not name the owner", not O.GUARD_RE.search(json.dumps(r)))
 check("Momentum Kalshi 5 left the approved list when it went live (2026-12-04)", not any(r["key"] == "momentum_k5" for r in rows))
-check("the Safe Stakes row's waiting-on is the agreed text", any(r["key"] == "safe_stakes_multis" and r["waiting_on"] ==
-      "a first real quote request, and a final go-ahead." for r in rows))
+check("Safe Stakes multis left the approved list when it was retired (2026-12-29)", not any(r["key"] == "safe_stakes_multis" for r in rows))
 
 html = PO.approved_html(rows)
 check("the Approved section renders and does not name the owner", "Approved" in html and not O.GUARD_RE.search(html))

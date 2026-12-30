@@ -49,6 +49,6 @@ check("T7's every-team control reads nothing once T7 is retired", TR.control_pic
 print("the page")
 page = soccer_build.build()
 m = re.search(r"<h2>Rules</h2><span class=\"sm mut\">(\d+) Production · (\d+) Sandbox", page)
-check("header: Production + Sandbox lanes in total (33 with the three BTTS league lanes, 30 after Eredivisie draw band v2 on 2026-12-19; a move between the two does not change it)", int(m.group(1)) + int(m.group(2)), 33)
+check("header: Production + Sandbox lanes in total (31 after the dump bid and Safe Stakes retired 2026-12-29, 33 with the three BTTS league lanes, 30 after Eredivisie draw band v2 on 2026-12-19; a move between the two does not change it)", int(m.group(1)) + int(m.group(2)), 31)
 print("\nFAILS:", FAILS)
 raise SystemExit(1 if FAILS else 0)

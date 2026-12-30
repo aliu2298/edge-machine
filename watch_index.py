@@ -52,7 +52,8 @@ def rows():
         for g, cfg in K.GROUPS.items():
             r = rec[g]
             out.append(_row(f"ko_bid_{g}", f"{cfg['label']} · before-kickoff bid · paper watch", f"./soccer.html#ko-bid-{g}", "Soccer", r["games"],
-                            r["headline"]["n"], r["headline"]["roi"], r["read"]))
+                            r["headline"]["n"], r["headline"]["roi"],
+                            f"Retired {K.RETIRED_ON[g]}: negative after {r['headline']['n']}, small wins, larger losses" if g in K.RETIRED_ON else r["read"]))
     except Exception:                                           # noqa: BLE001
         pass
     # The Mentions and the Attendance and performers dump-bid watches left this index on 2026-11-28 (Culture closed down, Olu);

@@ -120,7 +120,7 @@ check("T1-H and T1-M are retired from 2026-12-04, not before", (TR.retired("T1H"
 check("the T1 and A7 shadows stop on the day, not before", (shadows.LANE_ENDS, shadows.lane_ended("T1", d_now), shadows.lane_ended("A7", d_now), shadows.lane_ended("A7", d_before)), ({"T1": "2026-12-04", "A7": "2026-12-04"}, True, True, False))
 import soccer_rules as _SRL
 check("A7 is retired from 2026-12-04, not before", (_SRL.retired("A7", d_now), _SRL.retired("A7", d_before)), (True, False))
-check("the national-teams dump bid reads no game day after 2026-12-03; the club leagues keep reading", ko_bid.GROUP_LAST_DAY, {"national": "2026-12-03"})
+check("the national-teams dump bid reads no game day after 2026-12-03; the club leagues none after 2026-12-29 (retired, Olu)", ko_bid.GROUP_LAST_DAY, {"national": "2026-12-03", "club": "2026-12-29"})
 check("the MLS tie split reads no day after 2026-12-03", mls_tie_split.LAST_DAY, "2026-12-03")
 state = {"matches": [dict(event="E1", title="t", ko=1, day="2026-12-03", league="X", labels={}, entries=[]),
                      dict(event="E2", title="t", ko=2, day="2026-12-05", league="X", labels={}, entries=[])]}
