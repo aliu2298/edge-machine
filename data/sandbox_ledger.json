@@ -8,13 +8,13 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 73,
-    "picked": 73
+    "offered": 156,
+    "picked": 156
    },
-   "kalshi_venue": 73
+   "kalshi_venue": 156
   },
   "commodities_fav": {
-   "kalshi_venue": 130
+   "kalshi_venue": 220
   },
   "cricket": {
    "kalshi_venue": 1,
@@ -23,20 +23,20 @@
    "polymarket_us_priced": 2
   },
   "crypto": {
-   "kalshi_venue": 80
+   "kalshi_venue": 75
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 255,
+    "offered": 215,
     "picked": 0
    },
-   "kalshi_venue": 255
+   "kalshi_venue": 215
   },
   "economics": {
    "kalshi_venue": 19
   },
   "finance": {
-   "kalshi_venue": 30
+   "kalshi_venue": 31
   },
   "mma": {
    "kalshi_venue": 0,
@@ -57,7 +57,7 @@
    "kalshi_venue": 33
   },
   "soccer": {
-   "kalshi_venue": 90,
+   "kalshi_venue": 107,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -294,8 +294,8 @@
   "tennis": {
    "kalshi_venue": 0,
    "polymarket_us": 40,
-   "polymarket_us_listed": 137,
-   "polymarket_us_priced": 39
+   "polymarket_us_listed": 128,
+   "polymarket_us_priced": 33
   },
   "tennis_combo": {
    "combo": 0,
@@ -303,50 +303,50 @@
   },
   "tennis_pmcombo": {
    "combo": 4,
-   "legs": 4
+   "legs": 5
   }
  },
  "feed_status": {},
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-30T11:20:49+00:00",
-   "commodities": "2026-12-30T11:20:49+00:00",
-   "commodities_fav": "2026-12-30T11:20:49+00:00",
-   "cricket": "2026-12-30T11:20:49+00:00",
-   "crypto": "2026-12-30T11:20:49+00:00",
-   "crypto_fav": "2026-12-30T11:20:49+00:00",
-   "economics": "2026-12-30T11:20:49+00:00",
-   "finance": "2026-12-30T11:20:49+00:00",
+   "boxing": "2026-12-30T11:30:16+00:00",
+   "commodities": "2026-12-30T11:30:16+00:00",
+   "commodities_fav": "2026-12-30T11:30:16+00:00",
+   "cricket": "2026-12-30T11:30:16+00:00",
+   "crypto": "2026-12-30T11:30:16+00:00",
+   "crypto_fav": "2026-12-30T11:30:16+00:00",
+   "economics": "2026-12-30T11:30:16+00:00",
+   "finance": "2026-12-30T11:30:16+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-30T11:20:49+00:00",
-   "nhl_pl": "2026-12-30T11:20:49+00:00",
-   "nhl_rest": "2026-12-30T11:20:49+00:00",
-   "soccer": "2026-12-30T11:20:49+00:00",
-   "soccer_btts": "2026-12-30T11:20:49+00:00",
-   "soccer_btts_cup": "2026-12-30T11:20:49+00:00",
+   "nfl": "2026-12-30T11:30:16+00:00",
+   "nhl_pl": "2026-12-30T11:30:16+00:00",
+   "nhl_rest": "2026-12-30T11:30:16+00:00",
+   "soccer": "2026-12-30T11:30:16+00:00",
+   "soccer_btts": "2026-12-30T11:30:16+00:00",
+   "soccer_btts_cup": "2026-12-30T11:30:16+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-30T11:20:49+00:00",
-   "soccer_ftts": "2026-12-30T11:20:49+00:00",
-   "soccer_o15": "2026-12-30T11:20:49+00:00",
-   "soccer_o15_cup": "2026-12-30T11:20:49+00:00",
+   "soccer_corners": "2026-12-30T11:30:16+00:00",
+   "soccer_ftts": "2026-12-30T11:30:16+00:00",
+   "soccer_o15": "2026-12-30T11:30:16+00:00",
+   "soccer_o15_cup": "2026-12-30T11:30:16+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-30T11:20:49+00:00",
-   "soccer_o25_cup": "2026-12-30T11:20:49+00:00",
+   "soccer_o25": "2026-12-30T11:30:16+00:00",
+   "soccer_o25_cup": "2026-12-30T11:30:16+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-30T11:20:49+00:00",
-   "soccer_p05_cup": "2026-12-30T11:20:49+00:00",
+   "soccer_p05": "2026-12-30T11:30:16+00:00",
+   "soccer_p05_cup": "2026-12-30T11:30:16+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2026-12-30T11:20:49+00:00",
+   "soccer_team1": "2026-12-30T11:30:16+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-30T11:20:49+00:00",
+   "soccer_team2": "2026-12-30T11:30:16+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-30T11:20:49+00:00",
-   "soccer_u35_cup": "2026-12-30T11:20:49+00:00",
+   "soccer_u35": "2026-12-30T11:30:16+00:00",
+   "soccer_u35_cup": "2026-12-30T11:30:16+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-30T11:20:49+00:00",
+   "tennis": "2026-12-30T11:30:16+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1527,7 +1527,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-30T11:20:49+00:00",
+   "at": "2026-12-30T11:30:16+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1548,7 +1548,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 6154,
+  "runs": 6155,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1560,7 +1560,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-30T11:21:00+00:00"
+  "updated": "2026-12-30T11:30:37+00:00"
  },
  "quotes": [
   {
@@ -323943,8 +323943,8 @@
    "price_b": 0.28,
    "price_draw": null,
    "prob_a": 0.735,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-30T11:30:36+00:00",
    "side_a": "Hammes, Tim",
    "side_b": "Koenders, Rein",
    "source": "polymarket_us",
@@ -323953,7 +323953,7 @@
    "stake": 0.0,
    "start": "2026-12-30T09:10:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "utr",
    "uncovered": null,
    "untraded": false,
@@ -325873,6 +325873,154 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/utr-chuabh-lauluk-2026-12-28",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-31",
+   "edge": -0.025,
+   "espn_away": "Estrela",
+   "espn_home": "Felgueiras 1932",
+   "event": "KXTACAPORTTOTAL-26DEC31FELESA",
+   "id": "goals_market:KXTACAPORTTOTAL-26DEC31FELESA-2",
+   "kalshi_title": "Reg Time: Over 1.5 goals scored",
+   "label": "Felgueiras 1932 v Estrela: over 1.5 goals",
+   "league": "Ta\u00e7a de Portugal",
+   "liquidity": null,
+   "logged": "2026-12-30T11:30:15+00:00",
+   "market_id": "KXTACAPORTTOTAL-26DEC31FELESA-2",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.71,
+   "price_b": 0.34,
+   "price_draw": null,
+   "prob_a": 0.685,
+   "result": null,
+   "settled": null,
+   "side_a": "Yes",
+   "side_b": "No",
+   "source": "goals_market",
+   "sport": "soccer_o15_cup",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2026-12-31T11:00:00+00:00",
+   "start_source": "espn",
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxtacaporttotal",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-31",
+   "edge": -0.025,
+   "espn_away": "Estrela",
+   "espn_home": "Felgueiras 1932",
+   "event": "KXTACAPORTTOTAL-26DEC31FELESA",
+   "id": "goals_market:KXTACAPORTTOTAL-26DEC31FELESA-3",
+   "kalshi_title": "Reg Time: Over 2.5 goals scored",
+   "label": "Felgueiras 1932 v Estrela: over 2.5 goals",
+   "league": "Ta\u00e7a de Portugal",
+   "liquidity": null,
+   "logged": "2026-12-30T11:30:15+00:00",
+   "market_id": "KXTACAPORTTOTAL-26DEC31FELESA-3",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.44,
+   "price_b": 0.61,
+   "price_draw": null,
+   "prob_a": 0.415,
+   "result": null,
+   "settled": null,
+   "side_a": "Yes",
+   "side_b": "No",
+   "source": "goals_market",
+   "sport": "soccer_o25_cup",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2026-12-31T11:00:00+00:00",
+   "start_source": "espn",
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxtacaporttotal",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-31",
+   "edge": -0.03,
+   "espn_away": "Estrela",
+   "espn_home": "Felgueiras 1932",
+   "event": "KXTACAPORTTOTAL-26DEC31FELESA",
+   "id": "goals_market:KXTACAPORTTOTAL-26DEC31FELESA-4",
+   "kalshi_title": "Reg Time: Over 3.5 goals scored",
+   "label": "Felgueiras 1932 v Estrela: over 3.5 goals",
+   "league": "Ta\u00e7a de Portugal",
+   "liquidity": null,
+   "logged": "2026-12-30T11:30:15+00:00",
+   "market_id": "KXTACAPORTTOTAL-26DEC31FELESA-4",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.24,
+   "price_b": 0.82,
+   "price_draw": null,
+   "prob_a": 0.21,
+   "result": null,
+   "settled": null,
+   "side_a": "Yes",
+   "side_b": "No",
+   "source": "goals_market",
+   "sport": "soccer_u35_cup",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2026-12-31T11:00:00+00:00",
+   "start_source": "espn",
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxtacaporttotal",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-30",
+   "edge": -0.02,
+   "id": "polymarket_us:aec-utr-salcal-patdyl-2026-12-28",
+   "label": "Saltz, Caleb vs Paterson, Dylan",
+   "liquidity": null,
+   "logged": "2026-12-30T11:30:15+00:00",
+   "market_id": "aec-utr-salcal-patdyl-2026-12-28",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.52,
+   "price_b": 0.52,
+   "price_draw": null,
+   "prob_a": 0.5,
+   "result": null,
+   "settled": null,
+   "side_a": "Saltz, Caleb",
+   "side_b": "Paterson, Dylan",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.04,
+   "stake": 0.0,
+   "start": "2026-12-30T17:10:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "utr",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/utr-salcal-patdyl-2026-12-28",
    "venue": "polymarket_us",
    "venue_start": null
   }
