@@ -1,5 +1,5 @@
 {
- "board_built_at": "2026-12-30T00:31:23+00:00",
+ "board_built_at": "2026-12-30T01:01:27+00:00",
  "collector_error": null,
  "collector_healthy": true,
  "corners_selections": {},
@@ -145,43 +145,6 @@
    "source": "qlines_fade_qlines_4Q_over",
    "sport": "nba_4qu",
    "status": "miss"
-  },
-  "2026-12-30|KXNBA4QTOTAL-26DEC29MIADAL-49|4th quarter under 48.5 points \u00b7 Fade \u00b7 4Q over \u00b7 filtered \u00b7 Dec 21 rules": {
-   "away": null,
-   "bet": {
-    "kind": "nba_4q_under",
-    "n": 48.5
-   },
-   "date": "2026-12-30",
-   "edge_at_log": null,
-   "first_seen": "2026-12-30",
-   "headline": "4th quarter under 48.5 points",
-   "home": null,
-   "id": "2026-12-30|KXNBA4QTOTAL-26DEC29MIADAL-49|4th quarter under 48.5 points \u00b7 Fade \u00b7 4Q over \u00b7 filtered \u00b7 Dec 21 rules",
-   "kickoff": "2026-12-30T01:00Z",
-   "lane": "production",
-   "last_seen": "2026-12-30",
-   "last_seen_at": "2026-12-30T00:31:23+00:00",
-   "league": "NBA",
-   "match": "MIA @ DAL",
-   "pair": "qlines_fade_qlines_4Q_over|nba_4qu",
-   "price_at_log": 0.25,
-   "published_at": "2026-12-30T00:31:23+00:00",
-   "published_late": false,
-   "published_min_before_kickoff": 28,
-   "route": {
-    "claim": "4th quarter under 48.5 points",
-    "event": "401910214",
-    "market": "KXNBA4QTOTAL-26DEC29MIADAL-49",
-    "outcome": "4th quarter over 48.5 points",
-    "outcome_side": "no",
-    "price_at_log": 0.25,
-    "venue": "kalshi"
-   },
-   "sandbox_quote": "qlines_fade_qlines_4Q_over:KXNBA4QTOTAL-26DEC29MIADAL-49",
-   "source": "qlines_fade_qlines_4Q_over",
-   "sport": "nba_4qu",
-   "status": "pending"
   }
  },
  "pairs": {
@@ -192,9 +155,9 @@
    "ready_at": "2026-12-22T22:51:40+00:00",
    "route": "moved by hand on 2026-12-22",
    "routing": {
-    "leads": 5,
+    "leads": 4,
     "problem": null,
-    "routed": 5,
+    "routed": 4,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -206,8 +169,8 @@
    "sandbox_roi_fee": 0.1837,
    "timing": {
     "late": [],
-    "timed": 3,
-    "under_target": 3
+    "timed": 2,
+    "under_target": 2
    }
   }
  },
@@ -215,5 +178,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-30T00:31:23+00:00"
+ "updated_at": "2026-12-30T01:01:27+00:00"
 }
