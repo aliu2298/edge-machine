@@ -101,9 +101,9 @@
    },
    {
     "median": 0.5,
-    "n": 17,
+    "n": 18,
     "name": "Brighton & Hove Albion",
-    "rate": 0.5882,
+    "rate": 0.5556,
     "safe": null
    },
    {
@@ -164,9 +164,9 @@
    },
    {
     "median": 0.5,
-    "n": 23,
+    "n": 24,
     "name": "Manchester City",
-    "rate": 0.6522,
+    "rate": 0.625,
     "safe": 0.5
    },
    {
@@ -451,9 +451,9 @@
    },
    {
     "median": -0.5,
-    "n": 17,
+    "n": 18,
     "name": "Everton",
-    "rate": 0.2941,
+    "rate": 0.2778,
     "safe": null
    },
    {
@@ -493,10 +493,10 @@
    },
    {
     "median": -0.5,
-    "n": 17,
+    "n": 18,
     "name": "Hull City",
-    "rate": 0.4706,
-    "safe": 0.5
+    "rate": 0.4444,
+    "safe": null
    },
    {
     "median": -0.5,
@@ -528,9 +528,9 @@
    },
    {
     "median": -0.5,
-    "n": 17,
+    "n": 18,
     "name": "Leeds United",
-    "rate": 0.2941,
+    "rate": 0.3333,
     "safe": null
    },
    {
@@ -689,9 +689,9 @@
    },
    {
     "median": -0.5,
-    "n": 17,
+    "n": 18,
     "name": "Tottenham Hotspur",
-    "rate": 0.3529,
+    "rate": 0.3333,
     "safe": null
    },
    {
@@ -817,9 +817,9 @@
    },
    {
     "median": 1.5,
-    "n": 17,
+    "n": 18,
     "name": "Brighton & Hove Albion",
-    "rate": 0.6471,
+    "rate": 0.6667,
     "safe": 4.5
    },
    {
@@ -852,9 +852,9 @@
    },
    {
     "median": 1.5,
-    "n": 17,
+    "n": 18,
     "name": "Everton",
-    "rate": 0.7059,
+    "rate": 0.7222,
     "safe": 4.5
    },
    {
@@ -873,16 +873,16 @@
    },
    {
     "median": 1.5,
-    "n": 17,
+    "n": 18,
     "name": "Hull City",
-    "rate": 0.7647,
+    "rate": 0.7222,
     "safe": 4.5
    },
    {
     "median": 1.5,
-    "n": 17,
+    "n": 18,
     "name": "Leeds United",
-    "rate": 0.8824,
+    "rate": 0.8333,
     "safe": 3.5
    },
    {
@@ -936,9 +936,9 @@
    },
    {
     "median": 1.5,
-    "n": 17,
+    "n": 18,
     "name": "Tottenham Hotspur",
-    "rate": 0.8824,
+    "rate": 0.8889,
     "safe": 3.5
    },
    {
@@ -1202,9 +1202,9 @@
    },
    {
     "median": 0.5,
-    "n": 23,
+    "n": 24,
     "name": "Manchester City",
-    "rate": 0.5652,
+    "rate": 0.5833,
     "safe": 5.5
    },
    {
@@ -1560,8 +1560,8 @@
   ]
  },
  "error": null,
- "games_through": "2026-12-27",
- "last_run": "2026-12-29T19:30:45.170457+00:00",
+ "games_through": "2026-12-29",
+ "last_run": "2026-12-30T00:45:20.866905+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -14920,11 +14920,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-20T15:45:37.859468+00:00",
-   "due": 2,
-   "new": 0
-  },
-  {
    "at": "2026-12-20T16:15:35.916248+00:00",
    "due": 1,
    "new": 0
@@ -15173,11 +15168,14 @@
    "at": "2026-12-29T19:30:45.170457+00:00",
    "due": 1,
    "new": 0
+  },
+  {
+   "at": "2026-12-30T00:45:20.866905+00:00",
+   "due": 0,
+   "new": 0
   }
  ],
  "schedule": [
-  "2026-12-29T19:30Z",
-  "2026-12-29T20:15Z",
   "2026-12-30T19:30Z",
   "2026-12-30T20:15Z"
  ],
@@ -15341,10 +15339,10 @@
    },
    {
     "hits": 8,
-    "n": 17,
+    "n": 18,
     "name": "Hull City",
     "qualifies": false,
-    "rate": 0.47058823529411764,
+    "rate": 0.4444444444444444,
     "since": null
    },
    {
@@ -15357,10 +15355,10 @@
    },
    {
     "hits": 5,
-    "n": 17,
+    "n": 18,
     "name": "Everton",
     "qualifies": false,
-    "rate": 0.29411764705882354,
+    "rate": 0.2777777777777778,
     "since": null
    },
    {
@@ -15396,11 +15394,11 @@
     "since": null
    },
    {
-    "hits": 5,
-    "n": 17,
+    "hits": 6,
+    "n": 18,
     "name": "Leeds United",
     "qualifies": false,
-    "rate": 0.29411764705882354,
+    "rate": 0.3333333333333333,
     "since": null
    },
    {
@@ -15437,10 +15435,10 @@
    },
    {
     "hits": 6,
-    "n": 17,
+    "n": 18,
     "name": "Tottenham Hotspur",
     "qualifies": false,
-    "rate": 0.35294117647058826,
+    "rate": 0.3333333333333333,
     "since": null
    },
    {
@@ -15613,10 +15611,10 @@
    },
    {
     "hits": 10,
-    "n": 17,
+    "n": 18,
     "name": "Brighton & Hove Albion",
     "qualifies": false,
-    "rate": 0.5882352941176471,
+    "rate": 0.5555555555555556,
     "since": null
    },
    {
@@ -15629,10 +15627,10 @@
    },
    {
     "hits": 15,
-    "n": 23,
+    "n": 24,
     "name": "Manchester City",
     "qualifies": false,
-    "rate": 0.6521739130434783,
+    "rate": 0.625,
     "since": null
    },
    {
@@ -16231,10 +16229,10 @@
    },
    {
     "hits": 13,
-    "n": 17,
+    "n": 18,
     "name": "Hull City",
     "qualifies": false,
-    "rate": 0.7647058823529411,
+    "rate": 0.7222222222222222,
     "since": null
    },
    {
@@ -16246,11 +16244,11 @@
     "since": null
    },
    {
-    "hits": 12,
-    "n": 17,
+    "hits": 13,
+    "n": 18,
     "name": "Everton",
     "qualifies": false,
-    "rate": 0.7058823529411765,
+    "rate": 0.7222222222222222,
     "since": null
    },
    {
@@ -16287,10 +16285,10 @@
    },
    {
     "hits": 15,
-    "n": 17,
+    "n": 18,
     "name": "Leeds United",
     "qualifies": true,
-    "rate": 0.8823529411764706,
+    "rate": 0.8333333333333334,
     "since": "2026-10-25"
    },
    {
@@ -16326,11 +16324,11 @@
     "since": null
    },
    {
-    "hits": 15,
-    "n": 17,
+    "hits": 16,
+    "n": 18,
     "name": "Tottenham Hotspur",
     "qualifies": true,
-    "rate": 0.8823529411764706,
+    "rate": 0.8888888888888888,
     "since": "2026-11-21"
    },
    {
@@ -16502,11 +16500,11 @@
     "since": "2026-11-28"
    },
    {
-    "hits": 11,
-    "n": 17,
+    "hits": 12,
+    "n": 18,
     "name": "Brighton & Hove Albion",
     "qualifies": false,
-    "rate": 0.6470588235294118,
+    "rate": 0.6666666666666666,
     "since": null
    },
    {
@@ -16518,11 +16516,11 @@
     "since": null
    },
    {
-    "hits": 13,
-    "n": 23,
+    "hits": 14,
+    "n": 24,
     "name": "Manchester City",
     "qualifies": false,
-    "rate": 0.5652173913043478,
+    "rate": 0.5833333333333334,
     "since": null
    },
    {
