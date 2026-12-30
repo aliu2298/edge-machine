@@ -54,6 +54,13 @@ Every run of the health check runs `python3 nba_qlines.py --status` and copies i
 stays open and is retried on every pass; the other picks and the Production feeds carry on. It goes under "needs" only when the
 same failure is still there on the next report.
 
+## NBA point picks
+
+Every run of the health check runs `python3 nba_point_picks.py --status` and copies its one printed line into the report as it is:
+`- green|amber|red · NBA point picks · ...`. Red means the latest day with games locked no pick before a tip; amber means some games
+were missed. The workflow itself also ends red on such a day, so the GitHub workflows line shows it too. A missed game stays missed:
+never add a pick by hand.
+
 ## Server watch
 
 `data/bot_health.json` carries a `security` block from a watch that runs on the server every 10 minutes. It compares the

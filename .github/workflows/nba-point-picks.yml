@@ -1,0 +1,51 @@
+name: NBA point picks (training log)
+on:
+  schedule:
+    # A later chance to lock, and the grading of finished games. GitHub skips many scheduled runs, so the two triggers below are the real clock.
+    - cron: '8,23,38,53 * * * *'
+  workflow_dispatch:
+  # The same stamp the Spotter reads on, about 90 and 75 minutes before every NBA tip (lane_windows.nba_value_windows): no server change.
+  push:
+    branches: [main]
+    paths:
+      - "data/nba_value_window/**"
+  workflow_run:
+    workflows: ["Sandbox Tracker"]
+    types: [completed]
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: nba-point-picks
+  cancel-in-progress: false
+jobs:
+  picks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        # The latest main, not the commit that queued this run: a run that waited must see the previous run's locks.
+        with:
+          ref: main
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.12'
+      - name: Tests
+        run: python3 test_nba_point_picks.py
+      - name: Lock, then grade (paper only, no orders)
+        run: python3 nba_point_picks.py
+      # Also after a failed read: the run saves each finished step to disk first, so a pick locked before the failure is kept.
+      - name: Save records
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name "aliu2298"
+          git config user.email "77032228+aliu2298@users.noreply.github.com"
+          python3 save_records.py --message "NBA point picks: training log" \
+            --add data/nba_point_picks/picks.json data/nba_point_picks/games.json \
+            --after "gh workflow run sandbox-tracker.yml --ref main"
+      - name: A day with games must lock a pick
+        if: ${{ !cancelled() }}
+        run: python3 nba_point_picks.py --check

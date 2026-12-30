@@ -133,7 +133,7 @@ check("the NBA page lists nba_ml_dog_tp50 (retired 2026-11-01) and nba_tt_cheap_
       ('<tr data-lane="nba_ml_dog_tp50"' in pages["nba"], '<tr data-lane="nba_tt_cheap_tp30"' in pages["nba"],
        'id="baseline-nba_ml_dog_tp50"' in pages["nba"]), (True, True, False))
 rules = pages["nba"][pages["nba"].find('<section id="rules"'):pages["nba"].find('<section id="retired"')]
-_ids = re.findall(r'<details class="sp-rule[^"]*" id="([^"]+)"', rules)
+_ids = re.findall(r'<details class="sp-rule[^"]*" id="([^"]+)"(?![^>]*data-log=)', rules)      # not the point picks training log (2026-12-29): no rule
 _ret = pages["nba"][pages["nba"].find('<section id="retired"'):pages["nba"].find('<section id="qlines-teams"')]
 _cmp = ["wm-no-75-row", "wm-no-v5-row", "wm-yes-v3-paper-row", "wm-yes-v5-row"]
 _old = ["wm-no", "wm-yes"]                     # the two Nov 8 rules, retired 2026-11-29
