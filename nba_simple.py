@@ -175,7 +175,16 @@ def rules_html(sp, d, rows, now, _ev_list=()):
             'Club 90 lines are entered about 30 minutes before the tip; Control is the same line in every game (or the blind set) over the same nights.<br>'
             'Read at 10 settled, decide at 30. Click a rule for its market, record and bets.</p>'
             f'<div class="sp-rules-list nba-simple-list" data-list="rules">{_head_line()}'
-            f'{body or "<p class=\"sp-empty\">No NBA rule is running.</p>"}</div></section>')
+            f'{body or "<p class=\"sp-empty\">No NBA rule is running.</p>"}{_training_log(now)}</div></section>')
+
+
+def _training_log(now):
+    """The point picks row under the rules (2026-12-29): a training log, not a rule, so it is drawn here and never enters `rows`: no lane count, no ROI total."""
+    try:
+        import nba_point_picks_build as B
+        return B.block(now)
+    except Exception as exc:                                   # noqa: BLE001
+        return f'<p class="sm mut">NBA point picks could not be read ({esc(type(exc).__name__)}).</p>'
 
 
 def retired_details(r):

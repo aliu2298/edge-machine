@@ -82,7 +82,7 @@ check("columns (2026-11-30, Olu: simple reads): rule, live W–L, live ROI, cont
       ["Rule", "W–L", "ROI", "Control W–L", "Control ROI", "Settled"])
 check("the Rules section is ONE open table, no fold: Club 90's 36 rules, the margin paper lanes, and the 2H over Production row on top once listed",
       ('data-list="rules"' in r_prod, r_prod[:r_prod.find('data-list="rules"')].count('<details'), len(re.findall(r'data-sport="nba_qlines"', r_prod)),
-       f"{N_PROD} in Production" in r_prod, len(re.findall(r'class="sp-rule nba-simple', r_prod)),
+       f"{N_PROD} in Production" in r_prod, len(re.findall(r'class="sp-rule nba-simple(?![^>]*data-log=)', r_prod)),      # not the point picks training log (2026-12-29)
        re.search(r'class="sp-rule nba-simple[^"]*"(?: id="([^"]+)")?', r_prod).group(1) == ("qlines-2h-prod" if PROD_LIVE else "qlines-1h-prod"), 'class="badge stage">Live · Production' in r_prod),
       # 2026-12-03: 13 losing over rules and YES 6-10 retired, 18 fades added: 23 kept Club 90 rules + 18 fades = 41 nba_qlines rows; + the 85% NO lane
       # 2026-12-04: the three 4Q under filtered rules retired, one fade added: 20 kept + 19 fades = 39; the twelve every-game controls are rows
