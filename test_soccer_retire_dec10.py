@@ -67,6 +67,6 @@ check("two lanes remain approved (Safe Stakes multis retired 2026-12-29; three b
 print("the page")
 check("no running Club 82 section", 'id="club82"' in page, False)
 m = re.search(r"(\d+) Production · (\d+) Sandbox((?: · \d+ Club 82)?)", page)
-check("header: no Club 82 count, Production + Sandbox lanes in total (33 with the three BTTS league lanes, 2026-12-30; 33 before the 2026-12-18 and 2026-12-19 retirements; a move between the two does not change it)", (int(m.group(1)) + int(m.group(2)), m.group(3)), (33, ""))
+check("header: no Club 82 count, Production + Sandbox lanes in total (31 after the dump bid and Safe Stakes retired 2026-12-29; 33 with the three BTTS league lanes, 2026-12-30; 33 before the 2026-12-18 and 2026-12-19 retirements; a move between the two does not change it)", (int(m.group(1)) + int(m.group(2)), m.group(3)), (31, ""))
 print("\nFAILS:", FAILS)
 raise SystemExit(1 if FAILS else 0)

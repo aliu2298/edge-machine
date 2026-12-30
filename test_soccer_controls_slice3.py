@@ -51,6 +51,6 @@ f2 = dict(f, league="Serie A")
 check("a league T7 does not cover is not read", TR.control_picks(f2, ev, after), [])
 check("the control is not a rule", ("X-T7" in TR.RULES, "X-T7" in TR.LANES), (False, False))
 print("header counts unchanged")
-check("Production + Sandbox lanes in total (a move between the two does not change it)", soccer_build.LAST_COUNT["production"] + soccer_build.LAST_COUNT["sandbox"], 33)      # 21 after the 2026-12-18 retirements
+check("Production + Sandbox lanes in total (a move between the two does not change it)", soccer_build.LAST_COUNT["production"] + soccer_build.LAST_COUNT["sandbox"], 31)      # 31 after the 2026-12-29 retirements (33 with the BTTS lanes)      # 21 after the 2026-12-18 retirements
 print("\nFAILS:", FAILS)
 raise SystemExit(1 if FAILS else 0)
