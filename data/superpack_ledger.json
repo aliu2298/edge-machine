@@ -1553,6 +1553,15 @@
    "at": "2026-12-29T16:16:22.881899+00:00",
    "pool": "entered"
   },
+  "[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXEPLCORNERS-26DEC30FULARS-11\", \"a\"]]": {
+   "at": "2026-12-30T16:04:55.451656+00:00",
+   "pool": "entered"
+  },
+  "[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXEPLCORNERS-26DEC30MUNSUN-11\", \"a\"]]": {
+   "at": "2026-12-30T16:04:55.451656+00:00",
+   "mirror": "entered",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXLALIGACORNERS-26DEC05BARRCC-11\", \"a\"]]": {
    "at": "2026-12-05T16:03:57.930676+00:00",
    "pool": "entered"
@@ -1753,6 +1762,26 @@
   "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC29TOTBRI-12\", \"a\"]]": {
    "at": "2026-12-29T16:05:12.010285+00:00",
    "entries": "entered",
+   "pool": "entered"
+  },
+  "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC30CRYBOU-11\", \"a\"]]": {
+   "at": "2026-12-30T16:04:55.451656+00:00",
+   "entries": "entered",
+   "mirror": "entered",
+   "pool": "entered"
+  },
+  "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC30FULARS-11\", \"a\"]]": {
+   "at": "2026-12-30T16:04:55.451656+00:00",
+   "pool": "duplicate"
+  },
+  "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC30MUNSUN-11\", \"a\"]]": {
+   "at": "2026-12-30T16:04:55.451656+00:00",
+   "mirror": "duplicate",
+   "pool": "duplicate"
+  },
+  "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC30NEWNFO-11\", \"a\"]]": {
+   "at": "2026-12-30T16:04:55.451656+00:00",
+   "mirror": "entered",
    "pool": "entered"
   },
   "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXLALIGACORNERS-26DEC05BARRCC-11\", \"a\"]]": {
@@ -16493,11 +16522,99 @@
    "sport": "Crypto",
    "src": "sandbox",
    "status": "won"
+  },
+  {
+   "contract": "KXEPLCORNERS-26DEC30CRYBOU-11",
+   "entered_at": "2026-12-30T16:04:55.451656+00:00",
+   "entities": [
+    "Crystal Palace",
+    "AFC Bournemouth"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC30CRYBOU-11\", \"a\"]]",
+   "lane": "corners_fav_fade_all",
+   "logged": "2026-12-30T16:04:34+00:00",
+   "matched": [
+    "AFC Bournemouth"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC30CRYBOU-11\", \"a\"]]",
+   "price": 0.4,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": {
+    "as_of": "2026-12-30T16:04:34+00:00",
+    "names": [
+     {
+      "bets": 20,
+      "name": "Hull City",
+      "profit": 12.6017,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 14,
+      "name": "AFC Bournemouth",
+      "profit": 11.0872,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 13,
+      "name": "Liverpool",
+      "profit": 9.8175,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Real Sociedad",
+      "profit": 8.9028,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 16,
+      "name": "Tottenham Hotspur",
+      "profit": 7.9448,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Real Betis",
+      "profit": 6.8449,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 67,
+      "name": "Bitcoin",
+      "profit": 6.499,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 9,
+      "name": "Rayo Vallecano",
+      "profit": 5.4646,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 23,
+      "name": "Ethereum",
+      "profit": 5.2537,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 7,
+      "name": "Bayern Munich",
+      "profit": 4.9664,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
   }
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2026-12-30T15:24:58.352889+00:00",
+ "last_run": "2026-12-30T16:04:55.451656+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -23425,6 +23542,270 @@
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
    "status": "won"
+  },
+  {
+   "contract": "KXEPLCORNERS-26DEC30MUNSUN-11",
+   "entered_at": "2026-12-30T16:04:55.451656+00:00",
+   "entities": [
+    "Manchester United",
+    "Sunderland"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXEPLCORNERS-26DEC30MUNSUN-11\", \"a\"]]",
+   "lane": "corners_fav_fade",
+   "logged": "2026-12-30T16:04:34+00:00",
+   "matched": [
+    "Manchester United"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXEPLCORNERS-26DEC30MUNSUN-11\", \"a\"]]",
+   "price": 0.4,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": {
+    "as_of": "2026-12-30T16:04:34+00:00",
+    "names": [
+     {
+      "bets": 6,
+      "name": "Werder Bremen",
+      "profit": -4.8966,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Newcastle United",
+      "profit": -4.5743,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 11,
+      "name": "Manchester United",
+      "profit": -4.3449,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 10,
+      "name": "Osasuna",
+      "profit": -4.1088,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Napoli",
+      "profit": -4.0907,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 11,
+      "name": "Barcelona",
+      "profit": -3.806,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Crystal Palace",
+      "profit": -3.6008,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 23,
+      "name": "HYPE",
+      "profit": -3.2401,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 7,
+      "name": "St. Louis CITY SC",
+      "profit": -2.4131,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Alav\u00e9s",
+      "profit": -2.3731,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLCORNERS-26DEC30CRYBOU-11",
+   "entered_at": "2026-12-30T16:04:55.451656+00:00",
+   "entities": [
+    "Crystal Palace",
+    "AFC Bournemouth"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC30CRYBOU-11\", \"a\"]]",
+   "lane": "corners_fav_fade_all",
+   "logged": "2026-12-30T16:04:34+00:00",
+   "matched": [
+    "Crystal Palace"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC30CRYBOU-11\", \"a\"]]",
+   "price": 0.4,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": {
+    "as_of": "2026-12-30T16:04:34+00:00",
+    "names": [
+     {
+      "bets": 6,
+      "name": "Werder Bremen",
+      "profit": -4.8966,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Newcastle United",
+      "profit": -4.5743,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 11,
+      "name": "Manchester United",
+      "profit": -4.3449,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 10,
+      "name": "Osasuna",
+      "profit": -4.1088,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Napoli",
+      "profit": -4.0907,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 11,
+      "name": "Barcelona",
+      "profit": -3.806,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Crystal Palace",
+      "profit": -3.6008,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 23,
+      "name": "HYPE",
+      "profit": -3.2401,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 7,
+      "name": "St. Louis CITY SC",
+      "profit": -2.4131,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Alav\u00e9s",
+      "profit": -2.3731,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLCORNERS-26DEC30NEWNFO-11",
+   "entered_at": "2026-12-30T16:04:55.451656+00:00",
+   "entities": [
+    "Newcastle United",
+    "Nottingham Forest"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC30NEWNFO-11\", \"a\"]]",
+   "lane": "corners_fav_fade_all",
+   "logged": "2026-12-30T16:04:34+00:00",
+   "matched": [
+    "Newcastle United"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC30NEWNFO-11\", \"a\"]]",
+   "price": 0.42,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": {
+    "as_of": "2026-12-30T16:04:34+00:00",
+    "names": [
+     {
+      "bets": 6,
+      "name": "Werder Bremen",
+      "profit": -4.8966,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Newcastle United",
+      "profit": -4.5743,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 11,
+      "name": "Manchester United",
+      "profit": -4.3449,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 10,
+      "name": "Osasuna",
+      "profit": -4.1088,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Napoli",
+      "profit": -4.0907,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 11,
+      "name": "Barcelona",
+      "profit": -3.806,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Crystal Palace",
+      "profit": -3.6008,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 23,
+      "name": "HYPE",
+      "profit": -3.2401,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 7,
+      "name": "St. Louis CITY SC",
+      "profit": -2.4131,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Alav\u00e9s",
+      "profit": -2.3731,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
   }
  ],
  "pool": [
@@ -46486,6 +46867,106 @@
    "snapshot": null,
    "sport": "Commodities",
    "src": "daily",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLCORNERS-26DEC30FULARS-11",
+   "entered_at": "2026-12-30T16:04:55.451656+00:00",
+   "entities": [
+    "Fulham",
+    "Arsenal"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXEPLCORNERS-26DEC30FULARS-11\", \"a\"]]",
+   "lane": "corners_fav_fade",
+   "logged": "2026-12-30T16:04:34+00:00",
+   "matched": [
+    "Arsenal",
+    "Fulham"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXEPLCORNERS-26DEC30FULARS-11\", \"a\"]]",
+   "price": 0.39,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLCORNERS-26DEC30MUNSUN-11",
+   "entered_at": "2026-12-30T16:04:55.451656+00:00",
+   "entities": [
+    "Manchester United",
+    "Sunderland"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXEPLCORNERS-26DEC30MUNSUN-11\", \"a\"]]",
+   "lane": "corners_fav_fade",
+   "logged": "2026-12-30T16:04:34+00:00",
+   "matched": [
+    "Manchester United",
+    "Sunderland"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXEPLCORNERS-26DEC30MUNSUN-11\", \"a\"]]",
+   "price": 0.4,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLCORNERS-26DEC30CRYBOU-11",
+   "entered_at": "2026-12-30T16:04:55.451656+00:00",
+   "entities": [
+    "Crystal Palace",
+    "AFC Bournemouth"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC30CRYBOU-11\", \"a\"]]",
+   "lane": "corners_fav_fade_all",
+   "logged": "2026-12-30T16:04:34+00:00",
+   "matched": [
+    "AFC Bournemouth",
+    "Crystal Palace"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC30CRYBOU-11\", \"a\"]]",
+   "price": 0.4,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXEPLCORNERS-26DEC30NEWNFO-11",
+   "entered_at": "2026-12-30T16:04:55.451656+00:00",
+   "entities": [
+    "Newcastle United",
+    "Nottingham Forest"
+   ],
+   "id": "superpack:[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC30NEWNFO-11\", \"a\"]]",
+   "lane": "corners_fav_fade_all",
+   "logged": "2026-12-30T16:04:34+00:00",
+   "matched": [
+    "Newcastle United",
+    "Nottingham Forest"
+   ],
+   "pid": "[\"sandbox\", \"corners_fav_fade_all\", [\"corners_fav_fade_all:KXEPLCORNERS-26DEC30NEWNFO-11\", \"a\"]]",
+   "price": 0.42,
+   "profit": null,
+   "scope": "soccer_corners",
+   "settled": null,
+   "side": "a",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "sandbox",
    "status": "open"
   }
  ],

@@ -1,9 +1,11 @@
 {
- "board_built_at": "2026-12-30T15:24:58+00:00",
+ "board_built_at": "2026-12-30T16:04:55+00:00",
  "corners_selections": {
   "kalshi:26DEC26IPSBRE": "2026-12-26|Ipswich Town|Brentford|11+ corners \u00b7 Fade \u00b7 corners total \u00b7 favourite side",
   "kalshi:26DEC27COVCFC": "2026-12-27|Coventry City|Chelsea|12+ corners \u00b7 Fade \u00b7 corners total \u00b7 favourite side",
   "kalshi:26DEC29EVEMCI": "2026-12-29|Everton|Manchester City|12+ corners \u00b7 Fade \u00b7 corners total \u00b7 favourite side",
+  "kalshi:26DEC30FULARS": "2026-12-30|Fulham|Arsenal|11+ corners \u00b7 Fade \u00b7 corners total \u00b7 favourite side",
+  "kalshi:26DEC30MUNSUN": "2026-12-30|Manchester United|Sunderland|11+ corners \u00b7 Fade \u00b7 corners total \u00b7 favourite side",
   "kalshi:26NOV24RMAPSV": "2026-11-24|Real Madrid|PSV Eindhoven|10+ corners \u00b7 Corners total fade, Champions League",
   "kalshi:26NOV25SPOMUN": "2026-11-25|Sporting CP|Manchester United|7+ corners \u00b7 Corners total fade, Champions League",
   "kalshi:26OCT12COVNEW": "2026-10-12|Coventry City|Newcastle United|Under 10 corners \u00b7 Corners under form rule",
@@ -150,6 +152,80 @@
    "source": "corners_fav_fade",
    "sport": "soccer_corners",
    "status": "miss"
+  },
+  "2026-12-30|Fulham|Arsenal|11+ corners \u00b7 Fade \u00b7 corners total \u00b7 favourite side": {
+   "away": "Arsenal",
+   "bet": {
+    "kind": "corners_gte",
+    "n": 11
+   },
+   "date": "2026-12-30",
+   "edge_at_log": null,
+   "first_seen": "2026-12-30",
+   "headline": "11+ corners",
+   "home": "Fulham",
+   "id": "2026-12-30|Fulham|Arsenal|11+ corners \u00b7 Fade \u00b7 corners total \u00b7 favourite side",
+   "kickoff": "2026-12-30T19:30Z",
+   "lane": "production",
+   "last_seen": "2026-12-30",
+   "last_seen_at": "2026-12-30T16:04:55+00:00",
+   "league": "Premier League",
+   "match": "Fulham v Arsenal",
+   "pair": "corners_fav_fade|soccer_corners",
+   "price_at_log": 0.39,
+   "published_at": "2026-12-30T16:04:55+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 205,
+   "route": {
+    "claim": "11+ corners",
+    "event": "KXEPLCORNERS-26DEC30FULARS",
+    "market": "KXEPLCORNERS-26DEC30FULARS-11",
+    "outcome": "11+ corners",
+    "outcome_side": "yes",
+    "price_at_log": 0.39,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "corners_fav_fade:KXEPLCORNERS-26DEC30FULARS-11",
+   "source": "corners_fav_fade",
+   "sport": "soccer_corners",
+   "status": "pending"
+  },
+  "2026-12-30|Manchester United|Sunderland|11+ corners \u00b7 Fade \u00b7 corners total \u00b7 favourite side": {
+   "away": "Sunderland",
+   "bet": {
+    "kind": "corners_gte",
+    "n": 11
+   },
+   "date": "2026-12-30",
+   "edge_at_log": null,
+   "first_seen": "2026-12-30",
+   "headline": "11+ corners",
+   "home": "Manchester United",
+   "id": "2026-12-30|Manchester United|Sunderland|11+ corners \u00b7 Fade \u00b7 corners total \u00b7 favourite side",
+   "kickoff": "2026-12-30T19:30Z",
+   "lane": "production",
+   "last_seen": "2026-12-30",
+   "last_seen_at": "2026-12-30T16:04:55+00:00",
+   "league": "Premier League",
+   "match": "Manchester United v Sunderland",
+   "pair": "corners_fav_fade|soccer_corners",
+   "price_at_log": 0.4,
+   "published_at": "2026-12-30T16:04:55+00:00",
+   "published_late": false,
+   "published_min_before_kickoff": 205,
+   "route": {
+    "claim": "11+ corners",
+    "event": "KXEPLCORNERS-26DEC30MUNSUN",
+    "market": "KXEPLCORNERS-26DEC30MUNSUN-11",
+    "outcome": "11+ corners",
+    "outcome_side": "yes",
+    "price_at_log": 0.4,
+    "venue": "kalshi"
+   },
+   "sandbox_quote": "corners_fav_fade:KXEPLCORNERS-26DEC30MUNSUN-11",
+   "source": "corners_fav_fade",
+   "sport": "soccer_corners",
+   "status": "pending"
   }
  },
  "pairs": {
@@ -160,9 +236,9 @@
    "ready_at": "2026-12-22T23:35:15+00:00",
    "route": "moved by hand on 2026-12-22",
    "routing": {
-    "leads": 3,
+    "leads": 5,
     "problem": null,
-    "routed": 3,
+    "routed": 5,
     "unlisted": 0,
     "unrouted": 0,
     "unverified": 0,
@@ -174,7 +250,7 @@
    "sandbox_roi_fee": -1.0,
    "timing": {
     "late": [],
-    "timed": 3,
+    "timed": 5,
     "under_target": 0
    }
   },
@@ -308,5 +384,5 @@
  "stage": "production",
  "unlisted_skipped": 0,
  "unverified_kickoff_skipped": 0,
- "updated_at": "2026-12-30T15:24:58+00:00"
+ "updated_at": "2026-12-30T16:04:55+00:00"
 }
