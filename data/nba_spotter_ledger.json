@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-31",
  "error": null,
- "last_run": "2026-12-31T23:30:38.530689+00:00",
+ "last_run": "2026-12-31T23:45:38.193139+00:00",
  "looks": {
   "401909097": {
    "at": "2026-12-25T15:45:41.062933+00:00",
@@ -5216,6 +5216,50 @@
    },
    "spread": 5.5,
    "usable": 118
+  },
+  "401910232": {
+   "at": "2026-12-31T23:45:38.193139+00:00",
+   "batch": 2,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_minup": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "LAL @ NO",
+   "night": "2026-12-31",
+   "out": 68,
+   "skipped": {
+    "no quote": 1,
+    "outside 5-60c": 72,
+    "wide": 9
+   },
+   "spread": 10.5,
+   "usable": 128
+  },
+  "401910233": {
+   "at": "2026-12-31T23:45:38.193139+00:00",
+   "batch": 2,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_minup": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "MIA @ OKC",
+   "night": "2026-12-31",
+   "out": 68,
+   "skipped": {
+    "no quote": 1,
+    "outside 5-60c": 80,
+    "wide": 1
+   },
+   "spread": -2.5,
+   "usable": 149
   },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
@@ -47139,12 +47183,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-28T00:15:56.315499+00:00",
-   "box": 0,
-   "due": 1,
-   "new": 0
-  },
-  {
    "at": "2026-12-28T00:30:42.778283+00:00",
    "box": 0,
    "due": 0,
@@ -47442,6 +47480,12 @@
    "at": "2026-12-31T23:30:38.530689+00:00",
    "box": 3,
    "due": 0,
+   "new": 0
+  },
+  {
+   "at": "2026-12-31T23:45:38.193139+00:00",
+   "box": 1,
+   "due": 2,
    "new": 0
   }
  ],
