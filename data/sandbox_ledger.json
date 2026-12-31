@@ -8,13 +8,13 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 400,
-    "picked": 400
+    "offered": 326,
+    "picked": 326
    },
-   "kalshi_venue": 400
+   "kalshi_venue": 326
   },
   "commodities_fav": {
-   "kalshi_venue": 250
+   "kalshi_venue": 180
   },
   "cricket": {
    "kalshi_venue": 5,
@@ -27,16 +27,16 @@
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 385,
+    "offered": 400,
     "picked": 0
    },
-   "kalshi_venue": 385
+   "kalshi_venue": 400
   },
   "economics": {
-   "kalshi_venue": 30
+   "kalshi_venue": 34
   },
   "finance": {
-   "kalshi_venue": 35
+   "kalshi_venue": 43
   },
   "mma": {
    "kalshi_venue": 0,
@@ -57,7 +57,7 @@
    "kalshi_venue": 33
   },
   "soccer": {
-   "kalshi_venue": 81,
+   "kalshi_venue": 78,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -294,7 +294,7 @@
   "tennis": {
    "kalshi_venue": 2,
    "polymarket_us": 40,
-   "polymarket_us_listed": 140,
+   "polymarket_us_listed": 139,
    "polymarket_us_priced": 40
   },
   "tennis_combo": {
@@ -302,51 +302,51 @@
    "legs": 0
   },
   "tennis_pmcombo": {
-   "combo": 1,
-   "legs": 2
+   "combo": 0,
+   "legs": 1
   }
  },
  "feed_status": {},
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2026-12-31T03:52:42+00:00",
-   "commodities": "2026-12-31T03:52:42+00:00",
-   "commodities_fav": "2026-12-31T03:52:42+00:00",
-   "cricket": "2026-12-31T03:52:42+00:00",
-   "crypto": "2026-12-31T03:52:42+00:00",
-   "crypto_fav": "2026-12-31T03:52:42+00:00",
-   "economics": "2026-12-31T03:52:42+00:00",
-   "finance": "2026-12-31T03:52:42+00:00",
+   "boxing": "2026-12-31T04:06:03+00:00",
+   "commodities": "2026-12-31T04:06:03+00:00",
+   "commodities_fav": "2026-12-31T04:06:03+00:00",
+   "cricket": "2026-12-31T04:06:03+00:00",
+   "crypto": "2026-12-31T04:06:03+00:00",
+   "crypto_fav": "2026-12-31T04:06:03+00:00",
+   "economics": "2026-12-31T04:06:03+00:00",
+   "finance": "2026-12-31T04:06:03+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-31T03:52:42+00:00",
-   "nhl_pl": "2026-12-31T03:52:42+00:00",
-   "nhl_rest": "2026-12-31T03:52:42+00:00",
-   "soccer": "2026-12-31T03:52:42+00:00",
-   "soccer_btts": "2026-12-31T03:52:42+00:00",
-   "soccer_btts_cup": "2026-12-31T03:52:42+00:00",
+   "nfl": "2026-12-31T04:06:03+00:00",
+   "nhl_pl": "2026-12-31T04:06:03+00:00",
+   "nhl_rest": "2026-12-31T04:06:03+00:00",
+   "soccer": "2026-12-31T04:06:03+00:00",
+   "soccer_btts": "2026-12-31T04:06:03+00:00",
+   "soccer_btts_cup": "2026-12-31T04:06:03+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-31T03:52:42+00:00",
-   "soccer_ftts": "2026-12-31T03:52:42+00:00",
-   "soccer_o15": "2026-12-31T03:52:42+00:00",
-   "soccer_o15_cup": "2026-12-31T03:52:42+00:00",
+   "soccer_corners": "2026-12-31T04:06:03+00:00",
+   "soccer_ftts": "2026-12-31T04:06:03+00:00",
+   "soccer_o15": "2026-12-31T04:06:03+00:00",
+   "soccer_o15_cup": "2026-12-31T04:06:03+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-31T03:52:42+00:00",
-   "soccer_o25_cup": "2026-12-31T03:52:42+00:00",
+   "soccer_o25": "2026-12-31T04:06:03+00:00",
+   "soccer_o25_cup": "2026-12-31T04:06:03+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-31T03:52:42+00:00",
-   "soccer_p05_cup": "2026-12-31T03:52:42+00:00",
+   "soccer_p05": "2026-12-31T04:06:03+00:00",
+   "soccer_p05_cup": "2026-12-31T04:06:03+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2026-12-31T03:52:42+00:00",
+   "soccer_team1": "2026-12-31T04:06:03+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-31T03:52:42+00:00",
+   "soccer_team2": "2026-12-31T04:06:03+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-31T03:52:42+00:00",
-   "soccer_u35_cup": "2026-12-31T03:52:42+00:00",
+   "soccer_u35": "2026-12-31T04:06:03+00:00",
+   "soccer_u35_cup": "2026-12-31T04:06:03+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-31T03:52:42+00:00",
+   "tennis": "2026-12-31T04:06:03+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1583,7 +1583,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-31T03:52:42+00:00",
+   "at": "2026-12-31T04:06:03+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1604,7 +1604,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 6226,
+  "runs": 6227,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1616,7 +1616,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-31T03:53:11+00:00"
+  "updated": "2026-12-31T04:06:30+00:00"
  },
  "quotes": [
   {
@@ -187088,40 +187088,6 @@
   },
   {
    "bet": false,
-   "date": "2026-12-23",
-   "edge": -0.025,
-   "id": "polymarket_us:aec-utr-tesdem-itomok-2026-12-22",
-   "label": "Teso, Kaili Demi vs Ito, Moka",
-   "liquidity": null,
-   "logged": "2026-12-22T21:46:53+00:00",
-   "market_id": "aec-utr-tesdem-itomok-2026-12-22",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.66,
-   "price_b": 0.39,
-   "price_draw": null,
-   "prob_a": 0.635,
-   "result": "a",
-   "settled": "2026-12-24T04:05:44+00:00",
-   "side_a": "Teso, Kaili Demi",
-   "side_b": "Ito, Moka",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.05,
-   "stake": 0.0,
-   "start": "2026-12-23T03:30:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "utr",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/utr-tesdem-itomok-2026-12-22",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
    "date": "2026-12-26",
    "edge": -0.0012,
    "id": "polymarket_us:aec-nfl-cin-ind-2026-12-26",
@@ -308930,8 +308896,8 @@
    "price_b": 0.77,
    "price_draw": null,
    "prob_a": 0.25,
-   "result": null,
-   "settled": null,
+   "result": "b",
+   "settled": "2026-12-31T04:06:12+00:00",
    "side_a": "Alexander Chang",
    "side_b": "Aziz Dougaz",
    "source": "polymarket_us",
@@ -308940,7 +308906,7 @@
    "stake": 0.0,
    "start": "2026-12-31T00:30:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "itfme",
    "uncovered": null,
    "untraded": false,
@@ -310208,8 +310174,8 @@
    "price_b": 0.19,
    "price_draw": null,
    "prob_a": 0.835,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-31T04:06:19+00:00",
    "side_a": "Ryuki Matsuda",
    "side_b": "Gunawan Trismuwantara",
    "source": "polymarket_us",
@@ -310218,7 +310184,7 @@
    "stake": 0.0,
    "start": "2026-12-31T00:30:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "itfme",
    "uncovered": null,
    "untraded": false,
@@ -334325,6 +334291,73 @@
    "url": "https://kalshi.com/markets/kxcopperd",
    "venue": "kalshi_binary",
    "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-31",
+   "edge": -0.025,
+   "id": "polymarket_us:aec-utr-koerei-decas-2026-12-31",
+   "label": "Koenders, Rein vs De Ruiter, Cas",
+   "liquidity": null,
+   "logged": "2026-12-31T04:06:02+00:00",
+   "market_id": "aec-utr-koerei-decas-2026-12-31",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.52,
+   "price_b": 0.53,
+   "price_draw": null,
+   "prob_a": 0.495,
+   "result": null,
+   "settled": null,
+   "side_a": "Koenders, Rein",
+   "side_b": "De Ruiter, Cas",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.05,
+   "stake": 0.0,
+   "start": "2026-12-31T09:10:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "utr",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/utr-koerei-decas-2026-12-31",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2026-12-31",
+   "edge": 0.0,
+   "id": "cmd_market:KXGOLDD-26DEC3117-T3678",
+   "label": "Will the gold close price be above 3678 USD/t.oz on December 31, 2026 at 5:00 PM EST?",
+   "liquidity": null,
+   "logged": "2026-12-31T04:06:03+00:00",
+   "market_id": "KXGOLDD-26DEC3117-T3678",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.03,
+   "price_b": 0.99,
+   "price_draw": null,
+   "prob_a": 0.03,
+   "result": null,
+   "settled": null,
+   "side_a": "Above $3678",
+   "side_b": "No",
+   "source": "cmd_market",
+   "sport": "commodities",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2026-12-31T22:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxgoldd",
+   "venue": "kalshi_binary",
+   "venue_start": null
   }
  ],
  "retired": {
@@ -334860,10 +334893,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 29582,
-   "brier_sum": 5355.940543479768,
+   "brier_n": 29583,
+   "brier_sum": 5356.073768479768,
    "pnl": 0.0,
-   "quotes": 30342,
+   "quotes": 30343,
    "settled": 0,
    "staked": 0.0,
    "won": 0
