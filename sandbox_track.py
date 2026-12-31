@@ -361,7 +361,7 @@ PAIR_OVERRIDES = {
     # a match with a de-vigged favourite of 0.55 or more (a new version of the retired corners_fav_no, "Corners total · favourite-side NO (v2)": the other side of
     # the same selection, nothing retuned). Small trial stake, a FRESH live record from the first live bet; its Sandbox paper (20 settled) keeps running as the
     # comparison. Gate: honest +41.6% on 20 bets, 9 matches, t 1.39 (promotion_gate); Olu's waiver of the evidence test is on the lane's gate record.
-    "corners_fav_fade|soccer_corners": dict(moved_on="2026-12-22", production_at=None),
+    # (corners_fav_fade|soccer_corners: listed 2026-12-22, OUT 2026-12-30, as asked (Olu: "Okay take it off"); see PAIR_REMOVALS. Its live run Dec 26-Dec 30, 0-6, stays as history.)
     # (team2_form_l10|soccer_team2_intl: listed 2026-11-06, OUT 2026-11-16, as asked (Olu); see PAIR_REMOVALS. Its listing is removed here, as every
     # by-hand removal's is: left in, the tracker never demoted it and the Production page showed a lane the follower refuses by name as "waiting".)
     #   OLBG boxing — listed 2026-09-22, OUT 2026-09-27, as asked. It went 8-0 on the US
@@ -599,6 +599,10 @@ PAIR_REMOVALS = {
     # 2026-12-03, as asked (Olu, Daily Markets review: "move crypto back to sandbox"): the crypto favourite band, No 70-80, back to the Sandbox on its whole record (live 29-7, -2.4% stake-weighted), paper and still collecting.
     # Its live fills stay on the Production page as history; the follower refuses the pair by name and its open positions settle on their own.
     "crypto_fav_band_below|crypto_fav": dict(removed_on="2026-12-03", keep_record=True),
+    # 2026-12-30, as asked (Olu, in the Coordinator chat: "Okay take it off"): "Fade · corners total · favourite side" back to the Sandbox on its whole paper record (no
+    # rule change, no reset; its control corners_fav_fade_all stays as it is). Its live run, Dec 26 - Dec 30, 0-6, stays on the Production page as history; the published
+    # leads no longer list it; the follower refuses the pair by name once its switch is off (set by the session that owns the follower, not here).
+    "corners_fav_fade|soccer_corners": dict(removed_on="2026-12-30", keep_record=True),
 }
 
 

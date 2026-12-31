@@ -456,13 +456,15 @@ def gap_section(rows, paper_by_pair, in_feed=None, feed_from=None, horizon=None)
 
 # Non-soccer pairs whose live fills stay listed after the pair went back to the Sandbox (2026-11-08: the commodities favourite band).
 HISTORY_SPORTS = ("commodities_fav",)
-HISTORY_PAIRS = ("challenger_won_here|tennis", "afq_dog_score|soccer_team1_intl", "crypto_fav_band_below|crypto_fav", "qlines_2H_over_blind|nba_2h", "gas_week_cheap_no|gas_week", "nba_qlines_v2_2H_over_value|nba_2h")       # the tennis Challenger underdog, back in the Sandbox 2026-11-28: its live fills stay as history
+HISTORY_PAIRS = ("challenger_won_here|tennis", "afq_dog_score|soccer_team1_intl", "crypto_fav_band_below|crypto_fav", "qlines_2H_over_blind|nba_2h", "gas_week_cheap_no|gas_week", "nba_qlines_v2_2H_over_value|nba_2h", "corners_fav_fade|soccer_corners")       # the tennis Challenger underdog, back in the Sandbox 2026-11-28: its live fills stay as history
 # The one name a history pair's earlier run carries on the Retired lines, when the scoped rule name would clash with its next run's (2026-12-03: the African
 # underdog's Nov 16 - Nov 17 live run is "Nov 16 rules"; the run Olu approved on Dec 3 is "Dec 3 rules" and starts a fresh record).
 HISTORY_NAMES = {"afq_dog_score|soccer_team1_intl": "African qualifiers · underdog to score · Nov 16 rules"}
 # The reason a history pair's Retired line carries, dated (2026-12-06). Crypto favourite band, No 70–80: pulled from Production on Dec 3 (back to the Sandbox).
 HISTORY_NOTES = {"crypto_fav_band_below|crypto_fav": "Pulled from Production on Dec 3 and back in the Sandbox, where it runs on paper and is read at 50 settled bets. "
                  "This is its final live record.",
+                 "corners_fav_fade|soccer_corners": "Pulled from Production on Dec 30 and back in the Sandbox, where it runs on paper (no rule change, no reset) with its every-match "
+                 "control beside it. This is its live run, Dec 26 - Dec 30; a bet still open when the switch is off settles on its own and counts.",
                  "gas_week_cheap_no|gas_week": "Pulled from Production on Dec 20 and back in the Sandbox, where the paper lane keeps running. Its last live bet has settled, so this live "
                  "record is final.",
                  "nba_qlines_v2_2H_over_value|nba_2h": "Pulled from Production on Dec 25; its paper lane was retired on Dec 28 (worse than betting every game, negative after 44) "
