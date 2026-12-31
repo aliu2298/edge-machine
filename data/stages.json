@@ -2196,6 +2196,12 @@
    "pair": "corners_fav_fade|soccer_corners",
    "reason": "moved by hand \u2014 ready from this run",
    "to": "ready"
+  },
+  {
+   "at": "2026-12-30T00:00:00+00:00",
+   "pair": "corners_fav_fade|soccer_corners",
+   "reason": "taken off the Production list by hand, record kept",
+   "to": "sandbox"
   }
  ],
  "pairs": {
@@ -2215,24 +2221,9 @@
    "stage": "sandbox"
   },
   "corners_fav_fade|soccer_corners": {
-   "by_hand": "2026-12-22",
-   "entry": {
-    "base_roi": -0.0682,
-    "clv": 0.011,
-    "clv_n": 20,
-    "n": 20,
-    "own_roi": 0.478,
-    "roi": 0.478,
-    "roi_fee": 0.4158,
-    "span_days": 15.2083,
-    "weeks": 2,
-    "z": 1.531
-   },
-   "entry_since": null,
-   "promoted_at": "2026-12-22T23:35:15+00:00",
-   "ready_at": "2026-12-22T23:35:15+00:00",
-   "ready_since": "2026-12-22T23:35:15+00:00",
-   "stage": "production"
+   "demoted_at": "2026-12-30T00:00:00+00:00",
+   "since": null,
+   "stage": "sandbox"
   },
   "corners_team_fade|soccer_corners": {
    "demoted_at": "2026-10-20T16:42:42+00:00",
@@ -2544,5 +2535,5 @@
    "stage": "production"
   }
  },
- "updated": "2026-12-31T06:05:22+00:00"
+ "updated": "2026-12-31T06:14:49+00:00"
 }
