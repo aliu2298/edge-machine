@@ -1,7 +1,7 @@
 {
  "box_through": "2026-12-31",
  "error": null,
- "last_run": "2026-12-31T18:30:45.433447+00:00",
+ "last_run": "2026-12-31T18:45:39.675468+00:00",
  "looks": {
   "401909097": {
    "at": "2026-12-25T15:45:41.062933+00:00",
@@ -5112,6 +5112,70 @@
    "spread": 9.5,
    "usable": 154
   },
+  "401910227": {
+   "at": "2026-12-31T18:45:39.675468+00:00",
+   "batch": 3,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_minup": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "MIL @ ATL",
+   "night": "2026-12-31",
+   "out": 66,
+   "skipped": {
+    "no quote": 1,
+    "outside 5-60c": 91,
+    "wide": 1
+   },
+   "spread": -10.5,
+   "usable": 157
+  },
+  "401910228": {
+   "at": "2026-12-31T18:45:39.675468+00:00",
+   "batch": 3,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_minup": 0,
+    "spotter_fade_reb": 2,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "LAC @ CLE",
+   "night": "2026-12-31",
+   "out": 66,
+   "skipped": {
+    "listed out": 11,
+    "outside 5-60c": 83,
+    "wide": 1
+   },
+   "spread": -11.5,
+   "usable": 131
+  },
+  "401910229": {
+   "at": "2026-12-31T18:45:39.675468+00:00",
+   "batch": 3,
+   "entered": {
+    "spotter_fade": 0,
+    "spotter_fade_minup": 0,
+    "spotter_fade_reb": 0,
+    "spotter_hold": 0,
+    "spotter_hold_threes": 0,
+    "spotter_spike": 0
+   },
+   "game": "ORL @ IND",
+   "night": "2026-12-31",
+   "out": 66,
+   "skipped": {
+    "outside 5-60c": 87
+   },
+   "spread": -2.5,
+   "usable": 168
+  },
   "401937098": {
    "at": "2026-12-06T22:03:27.401506+00:00",
    "batch": 2,
@@ -8335,8 +8399,17 @@
     "players": []
    },
    "spotter_fade_reb": {
-    "n": 0,
-    "players": []
+    "n": 2,
+    "players": [
+     [
+      "4701233",
+      "reb"
+     ],
+     [
+      "4576087",
+      "reb"
+     ]
+    ]
    },
    "spotter_hold": {
     "n": 0,
@@ -19391,6 +19464,56 @@
      "unit": "rebounds",
      "why": "came off the bench last game",
      "yes_ask": 0.41
+    },
+    {
+     "bid": 0.42,
+     "edge": 0.0613,
+     "entered": "2026-12-31T18:45:39.675468+00:00",
+     "game": "LAC @ CLE",
+     "game_id": "401910228",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC31LACCLE-CLECPORTER9-4",
+     "lead_min": 74.3,
+     "night": "2026-12-31",
+     "p": 0.6313,
+     "pid": "4701233",
+     "player": "Craig Porter Jr.",
+     "price": 0.58,
+     "rule": "spotter_fade_reb",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-31T20:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "CLE",
+     "ticker": "KXNBAREB-26DEC31LACCLE-CLECPORTER9-4",
+     "unit": "rebounds",
+     "why": "came off the bench last game",
+     "yes_ask": 0.43
+    },
+    {
+     "bid": 0.56,
+     "edge": 0.0502,
+     "entered": "2026-12-31T18:45:39.675468+00:00",
+     "game": "LAC @ CLE",
+     "game_id": "401910228",
+     "id": "spotter_fade_reb:KXNBAREB-26DEC31LACCLE-CLEPWATSON8-4",
+     "lead_min": 74.3,
+     "night": "2026-12-31",
+     "p": 0.4802,
+     "pid": "4576087",
+     "player": "Peyton Watson",
+     "price": 0.44,
+     "rule": "spotter_fade_reb",
+     "rung": 4,
+     "side": "no",
+     "start": "2026-12-31T20:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "CLE",
+     "ticker": "KXNBAREB-26DEC31LACCLE-CLEPWATSON8-4",
+     "unit": "rebounds",
+     "why": "came off the bench last game",
+     "yes_ask": 0.57
     }
    ]
   },
@@ -21325,6 +21448,56 @@
      "unit": "rebounds",
      "why": "drawn at random from this game's rungs at about the pick's price, NO side",
      "yes_ask": 0.4
+    },
+    {
+     "bid": 0.38,
+     "entered": "2026-12-31T18:45:39.675468+00:00",
+     "game": "LAC @ CLE",
+     "game_id": "401910228",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC31LACCLE-CLEEMOBLEY4-10",
+     "lead_min": 74.3,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC31LACCLE-CLECPORTER9-4",
+     "night": "2026-12-31",
+     "p": null,
+     "pid": "4432158",
+     "player": "Evan Mobley",
+     "price": 0.62,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 10,
+     "side": "no",
+     "start": "2026-12-31T20:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "CLE",
+     "ticker": "KXNBAREB-26DEC31LACCLE-CLEEMOBLEY4-10",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.4
+    },
+    {
+     "bid": 0.58,
+     "entered": "2026-12-31T18:45:39.675468+00:00",
+     "game": "LAC @ CLE",
+     "game_id": "401910228",
+     "id": "spotter_fade_reb_blind:KXNBAREB-26DEC31LACCLE-CLEJALLEN31-8",
+     "lead_min": 74.3,
+     "matches": "spotter_fade_reb:KXNBAREB-26DEC31LACCLE-CLEPWATSON8-4",
+     "night": "2026-12-31",
+     "p": null,
+     "pid": "4066328",
+     "player": "Jarrett Allen",
+     "price": 0.42,
+     "rule": "spotter_fade_reb_blind",
+     "rung": 8,
+     "side": "no",
+     "start": "2026-12-31T20:00:00+00:00",
+     "stat": "reb",
+     "status": "open",
+     "team": "CLE",
+     "ticker": "KXNBAREB-26DEC31LACCLE-CLEJALLEN31-8",
+     "unit": "rebounds",
+     "why": "drawn at random from this game's rungs at about the pick's price, NO side",
+     "yes_ask": 0.59
     }
    ]
   },
@@ -46901,12 +47074,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-27T21:45:43.169036+00:00",
-   "box": 0,
-   "due": 5,
-   "new": 21
-  },
-  {
    "at": "2026-12-27T22:30:43.511234+00:00",
    "box": 0,
    "due": 0,
@@ -47205,6 +47372,12 @@
    "box": 0,
    "due": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-31T18:45:39.675468+00:00",
+   "box": 0,
+   "due": 3,
+   "new": 4
   }
  ],
  "schedule": [
