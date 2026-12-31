@@ -4904,15 +4904,17 @@
    ],
    "logged": "2026-12-31T05:00:58.472718+00:00",
    "minutes_to_start": 59.0,
-   "payout": null,
+   "payout": 0.0,
    "pnl": 0.169,
    "price": 0.12,
    "roi": 1.3266,
    "roi_2x": 0.8589,
+   "roi_held": -1.0,
+   "settled": "2026-12-31T15:00:54.997489+00:00",
    "side": "yes",
    "spread": 0.01,
    "spread_cost": 0.0,
-   "status": "filled",
+   "status": "settled",
    "traded_to_entry": 196.23,
    "word": "Jean Carlos Vargas"
   },
@@ -4958,18 +4960,24 @@
     },
     {
      "multiple": 3.0,
+     "settled_px": 0.0,
      "share": 0.5,
      "target": 0.21
     }
    ],
    "logged": "2026-12-31T06:00:55.374743+00:00",
    "minutes_to_start": 59.0,
-   "payout": null,
+   "payout": 0.0,
+   "pnl": -0.0056,
    "price": 0.07,
+   "roi": -0.0753,
+   "roi_2x": 0.8495,
+   "roi_held": -1.0,
+   "settled": "2026-12-31T15:00:54.997489+00:00",
    "side": "yes",
    "spread": 0.01,
    "spread_cost": 0.0,
-   "status": "open",
+   "status": "settled",
    "traded_to_entry": 28.83,
    "word": "Arvin Magramo"
   }
@@ -5263,9 +5271,9 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-31T14:01:02.606364+00:00",
+ "last_success": "2026-12-31T15:00:54.997489+00:00",
  "observations": {
-  "at": "2026-12-31T14:01:02.606364+00:00",
+  "at": "2026-12-31T15:00:54.997489+00:00",
   "entered": 0,
   "events": 2,
   "filled": 0,
