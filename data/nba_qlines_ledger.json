@@ -8,9 +8,9 @@
  },
  "error": null,
  "games_through": "2026-12-29",
- "last_live_read": "2026-12-31T00:00:48.002912+00:00",
- "last_run": "2026-12-31T00:16:04.760825+00:00",
- "last_settle": "2026-12-31T00:16:04.760825+00:00",
+ "last_live_read": "2026-12-31T00:30:44.972668+00:00",
+ "last_run": "2026-12-31T00:30:44.972668+00:00",
+ "last_settle": "2026-12-31T00:30:44.972668+00:00",
  "looks": {
   "401909097": {
    "at": "2026-12-25T16:30:41.850592+00:00",
@@ -5298,6 +5298,28 @@
    },
    "game": "WSH @ TOR",
    "lead_min": 29.2,
+   "night": "2026-12-30",
+   "priced": 12,
+   "skipped": {}
+  },
+  "401910222": {
+   "at": "2026-12-31T00:30:44.972668+00:00",
+   "entered": {
+    "1H over blind": 1,
+    "1H under blind": 1,
+    "1Q over blind": 1,
+    "1Q under blind": 1,
+    "2H over blind": 1,
+    "2H under blind": 1,
+    "2Q over blind": 1,
+    "2Q under blind": 1,
+    "3Q over blind": 1,
+    "3Q under blind": 1,
+    "4Q over blind": 1,
+    "4Q under blind": 1
+   },
+   "game": "BOS @ CHI",
+   "lead_min": 29.3,
    "night": "2026-12-30",
    "priced": 12,
    "skipped": {}
@@ -22132,6 +22154,32 @@
       "WSH": "27/33"
      },
      "ticker": "KXNBA1HTOTAL-26DEC30WASTOR-106"
+    },
+    {
+     "ask": 0.86,
+     "bid": 0.84,
+     "direction": "over",
+     "entered": "2026-12-31T00:30:44.972668+00:00",
+     "game": "BOS @ CHI",
+     "game_id": "401910222",
+     "id": "qlines_1H_over_blind:KXNBA1HTOTAL-26DEC30BOSCHI-105",
+     "lead_min": 29.3,
+     "line": 104.5,
+     "night": "2026-12-30",
+     "no_ask": 0.16,
+     "offset": 0,
+     "price": 0.86,
+     "rule": "qlines_1H_over_blind",
+     "rung": 104.5,
+     "section": "1H",
+     "side": "yes",
+     "start": "2026-12-31T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BOS": "19/33",
+      "CHI": "28/32"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC30BOSCHI-105"
     }
    ]
   },
@@ -29924,6 +29972,32 @@
       "WSH": "22/33"
      },
      "ticker": "KXNBA1HTOTAL-26DEC30WASTOR-120"
+    },
+    {
+     "ask": 0.44,
+     "bid": 0.42,
+     "direction": "under",
+     "entered": "2026-12-31T00:30:44.972668+00:00",
+     "game": "BOS @ CHI",
+     "game_id": "401910222",
+     "id": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC30BOSCHI-119",
+     "lead_min": 29.3,
+     "line": 119.5,
+     "night": "2026-12-30",
+     "no_ask": 0.58,
+     "offset": 1,
+     "price": 0.58,
+     "rule": "qlines_1H_under_blind",
+     "rung": 118.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-12-31T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BOS": "27/33",
+      "CHI": "18/32"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC30BOSCHI-119"
     }
    ]
   },
@@ -37995,6 +38069,32 @@
       "WSH": "24/33"
      },
      "ticker": "KXNBA1QTOTAL-26DEC30WASTOR-53"
+    },
+    {
+     "ask": 0.78,
+     "bid": 0.76,
+     "direction": "over",
+     "entered": "2026-12-31T00:30:44.972668+00:00",
+     "game": "BOS @ CHI",
+     "game_id": "401910222",
+     "id": "qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC30BOSCHI-53",
+     "lead_min": 29.3,
+     "line": 51.5,
+     "night": "2026-12-30",
+     "no_ask": 0.24,
+     "offset": 1,
+     "price": 0.78,
+     "rule": "qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "yes",
+     "start": "2026-12-31T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BOS": "24/33",
+      "CHI": "23/32"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC30BOSCHI-53"
     }
    ]
   },
@@ -45752,6 +45852,32 @@
       "WSH": "18/33"
      },
      "ticker": "KXNBA1QTOTAL-26DEC30WASTOR-59"
+    },
+    {
+     "ask": 0.51,
+     "bid": 0.5,
+     "direction": "under",
+     "entered": "2026-12-31T00:30:44.972668+00:00",
+     "game": "BOS @ CHI",
+     "game_id": "401910222",
+     "id": "qlines_1Q_under_blind:KXNBA1QTOTAL-26DEC30BOSCHI-59",
+     "lead_min": 29.3,
+     "line": 59.5,
+     "night": "2026-12-30",
+     "no_ask": 0.5,
+     "offset": 1,
+     "price": 0.5,
+     "rule": "qlines_1Q_under_blind",
+     "rung": 58.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-31T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BOS": "25/33",
+      "CHI": "19/32"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC30BOSCHI-59"
     }
    ]
   },
@@ -51779,6 +51905,32 @@
       "WSH": "26/33"
      },
      "ticker": "KXNBA2HTOTAL-26DEC30WASTOR-102"
+    },
+    {
+     "ask": 0.77,
+     "bid": 0.73,
+     "direction": "over",
+     "entered": "2026-12-31T00:30:44.972668+00:00",
+     "game": "BOS @ CHI",
+     "game_id": "401910222",
+     "id": "qlines_2H_over_blind:KXNBA2HTOTAL-26DEC30BOSCHI-102",
+     "lead_min": 29.3,
+     "line": 100.5,
+     "night": "2026-12-30",
+     "no_ask": 0.27,
+     "offset": 1,
+     "price": 0.77,
+     "rule": "qlines_2H_over_blind",
+     "rung": 101.5,
+     "section": "2H",
+     "side": "yes",
+     "start": "2026-12-31T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BOS": "24/33",
+      "CHI": "28/32"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC30BOSCHI-102"
     }
    ]
   },
@@ -57814,6 +57966,32 @@
       "WSH": "21/33"
      },
      "ticker": "KXNBA2HTOTAL-26DEC30WASTOR-116"
+    },
+    {
+     "ask": 0.33,
+     "bid": 0.3,
+     "direction": "under",
+     "entered": "2026-12-31T00:30:44.972668+00:00",
+     "game": "BOS @ CHI",
+     "game_id": "401910222",
+     "id": "qlines_2H_under_blind:KXNBA2HTOTAL-26DEC30BOSCHI-116",
+     "lead_min": 29.3,
+     "line": 115.5,
+     "night": "2026-12-30",
+     "no_ask": 0.7,
+     "offset": 0,
+     "price": 0.7,
+     "rule": "qlines_2H_under_blind",
+     "rung": 115.5,
+     "section": "2H",
+     "side": "no",
+     "start": "2026-12-31T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BOS": "22/33",
+      "CHI": "16/32"
+     },
+     "ticker": "KXNBA2HTOTAL-26DEC30BOSCHI-116"
     }
    ]
   },
@@ -65164,6 +65342,32 @@
       "WSH": "26/33"
      },
      "ticker": "KXNBA2QTOTAL-26DEC30WASTOR-51"
+    },
+    {
+     "ask": 0.79,
+     "bid": 0.76,
+     "direction": "over",
+     "entered": "2026-12-31T00:30:44.972668+00:00",
+     "game": "BOS @ CHI",
+     "game_id": "401910222",
+     "id": "qlines_2Q_over_blind:KXNBA2QTOTAL-26DEC30BOSCHI-52",
+     "lead_min": 29.3,
+     "line": 50.5,
+     "night": "2026-12-30",
+     "no_ask": 0.24,
+     "offset": 1,
+     "price": 0.79,
+     "rule": "qlines_2Q_over_blind",
+     "rung": 51.5,
+     "section": "2Q",
+     "side": "yes",
+     "start": "2026-12-31T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BOS": "20/33",
+      "CHI": "27/32"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC30BOSCHI-52"
     }
    ]
   },
@@ -72906,6 +73110,32 @@
       "WSH": "29/33"
      },
      "ticker": "KXNBA2QTOTAL-26DEC30WASTOR-63"
+    },
+    {
+     "ask": 0.26,
+     "bid": 0.23,
+     "direction": "under",
+     "entered": "2026-12-31T00:30:44.972668+00:00",
+     "game": "BOS @ CHI",
+     "game_id": "401910222",
+     "id": "qlines_2Q_under_blind:KXNBA2QTOTAL-26DEC30BOSCHI-64",
+     "lead_min": 29.3,
+     "line": 63.5,
+     "night": "2026-12-30",
+     "no_ask": 0.77,
+     "offset": 0,
+     "price": 0.77,
+     "rule": "qlines_2Q_under_blind",
+     "rung": 63.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-12-31T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BOS": "29/33",
+      "CHI": "22/32"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC30BOSCHI-64"
     }
    ]
   },
@@ -80303,6 +80533,32 @@
       "WSH": "20/33"
      },
      "ticker": "KXNBA3QTOTAL-26DEC30WASTOR-55"
+    },
+    {
+     "ask": 0.63,
+     "bid": 0.6,
+     "direction": "over",
+     "entered": "2026-12-31T00:30:44.972668+00:00",
+     "game": "BOS @ CHI",
+     "game_id": "401910222",
+     "id": "qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC30BOSCHI-54",
+     "lead_min": 29.3,
+     "line": 53.5,
+     "night": "2026-12-30",
+     "no_ask": 0.4,
+     "offset": 0,
+     "price": 0.63,
+     "rule": "qlines_3Q_over_blind",
+     "rung": 53.5,
+     "section": "3Q",
+     "side": "yes",
+     "start": "2026-12-31T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BOS": "19/33",
+      "CHI": "21/32"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC30BOSCHI-54"
     }
    ]
   },
@@ -87604,6 +87860,32 @@
       "WSH": "30/33"
      },
      "ticker": "KXNBA3QTOTAL-26DEC30WASTOR-65"
+    },
+    {
+     "ask": 0.19,
+     "bid": 0.16,
+     "direction": "under",
+     "entered": "2026-12-31T00:30:44.972668+00:00",
+     "game": "BOS @ CHI",
+     "game_id": "401910222",
+     "id": "qlines_3Q_under_blind:KXNBA3QTOTAL-26DEC30BOSCHI-64",
+     "lead_min": 29.3,
+     "line": 64.5,
+     "night": "2026-12-30",
+     "no_ask": 0.84,
+     "offset": 1,
+     "price": 0.84,
+     "rule": "qlines_3Q_under_blind",
+     "rung": 63.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-31T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BOS": "27/33",
+      "CHI": "28/32"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC30BOSCHI-64"
     }
    ]
   },
@@ -94597,6 +94879,32 @@
       "WSH": "23/33"
      },
      "ticker": "KXNBA4QTOTAL-26DEC30WASTOR-49"
+    },
+    {
+     "ask": 0.69,
+     "bid": 0.66,
+     "direction": "over",
+     "entered": "2026-12-31T00:30:44.972668+00:00",
+     "game": "BOS @ CHI",
+     "game_id": "401910222",
+     "id": "qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC30BOSCHI-50",
+     "lead_min": 29.3,
+     "line": 48.5,
+     "night": "2026-12-30",
+     "no_ask": 0.34,
+     "offset": 1,
+     "price": 0.69,
+     "rule": "qlines_4Q_over_blind",
+     "rung": 49.5,
+     "section": "4Q",
+     "side": "yes",
+     "start": "2026-12-31T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BOS": "23/33",
+      "CHI": "26/32"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC30BOSCHI-50"
     }
    ]
   },
@@ -102171,6 +102479,32 @@
       "WSH": "27/33"
      },
      "ticker": "KXNBA4QTOTAL-26DEC30WASTOR-63"
+    },
+    {
+     "ask": 0.19,
+     "bid": 0.16,
+     "direction": "under",
+     "entered": "2026-12-31T00:30:44.972668+00:00",
+     "game": "BOS @ CHI",
+     "game_id": "401910222",
+     "id": "qlines_4Q_under_blind:KXNBA4QTOTAL-26DEC30BOSCHI-62",
+     "lead_min": 29.3,
+     "line": 62.5,
+     "night": "2026-12-30",
+     "no_ask": 0.84,
+     "offset": 1,
+     "price": 0.84,
+     "rule": "qlines_4Q_under_blind",
+     "rung": 61.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2026-12-31T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BOS": "26/33",
+      "CHI": "20/32"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC30BOSCHI-62"
     }
    ]
   },
@@ -111085,6 +111419,33 @@
       "WSH": "24/33"
      },
      "ticker": "KXNBA1QTOTAL-26DEC30WASTOR-53"
+    },
+    {
+     "ask": 0.78,
+     "bid": 0.76,
+     "direction": "over",
+     "entered": "2026-12-31T00:30:44.972668+00:00",
+     "faded_from": "qlines_1Q_over_blind",
+     "game": "BOS @ CHI",
+     "game_id": "401910222",
+     "id": "qlines_fade_qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC30BOSCHI-53",
+     "lead_min": 29.3,
+     "line": 51.5,
+     "night": "2026-12-30",
+     "no_ask": 0.24,
+     "offset": 1,
+     "price": 0.24,
+     "rule": "qlines_fade_qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-31T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BOS": "24/33",
+      "CHI": "23/32"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC30BOSCHI-53"
     }
    ]
   },
@@ -117547,6 +117908,33 @@
       "WSH": "20/33"
      },
      "ticker": "KXNBA3QTOTAL-26DEC30WASTOR-55"
+    },
+    {
+     "ask": 0.63,
+     "bid": 0.6,
+     "direction": "over",
+     "entered": "2026-12-31T00:30:44.972668+00:00",
+     "faded_from": "qlines_3Q_over_blind",
+     "game": "BOS @ CHI",
+     "game_id": "401910222",
+     "id": "qlines_fade_qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC30BOSCHI-54",
+     "lead_min": 29.3,
+     "line": 53.5,
+     "night": "2026-12-30",
+     "no_ask": 0.4,
+     "offset": 0,
+     "price": 0.4,
+     "rule": "qlines_fade_qlines_3Q_over_blind",
+     "rung": 53.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-31T01:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "BOS": "19/33",
+      "CHI": "21/32"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC30BOSCHI-54"
     }
    ]
   },
@@ -118802,12 +119190,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-27T22:00:59.228005+00:00",
-   "due": 0,
-   "games": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-27T22:30:46.800773+00:00",
    "due": 5,
    "games": 0,
@@ -119106,6 +119488,12 @@
    "due": 0,
    "games": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-31T00:30:44.972668+00:00",
+   "due": 1,
+   "games": 0,
+   "new": 14
   }
  ],
  "schedule": [
