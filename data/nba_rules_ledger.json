@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2026-12-31T19:00:45.513967+00:00",
+ "last_run": "2026-12-31T19:30:38.996953+00:00",
  "rules": {
   "R1": {
    "picks": [
@@ -8968,16 +8968,55 @@
      "ticker": "KXNBATEAMTOTAL-26DEC31ORLIND-ORL109",
      "title": "Orlando over 108.5 points",
      "why": "ORL O-D- v IND O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.53"
+    },
+    {
+     "game": "401910230",
+     "id": "R7:KXNBATEAMTOTAL-26DEC31DENMIN-MIN116",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O+D-",
+      "home": "O-D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-31T19:30:38.996953+00:00",
+     "match": "DEN @ MIN",
+     "price": 0.54,
+     "rule": "R7",
+     "side": "no",
+     "start": "2026-12-31T21:00Z",
+     "status": "open",
+     "strike": 115.5,
+     "team": "MIN",
+     "ticker": "KXNBATEAMTOTAL-26DEC31DENMIN-MIN116",
+     "title": "Minnesota over 115.5 points",
+     "why": "MIN O-D- v DEN O+D- \u00b7 both D\u2212 \u00b7 115+ NO 0.54"
+    },
+    {
+     "game": "401910230",
+     "id": "R7:KXNBATEAMTOTAL-26DEC31DENMIN-DEN114",
+     "labels": {
+      "away": "O+D-",
+      "away_h1": "O+D-",
+      "home": "O-D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2026-12-31T19:30:38.996953+00:00",
+     "match": "DEN @ MIN",
+     "price": 0.43,
+     "rule": "R7",
+     "side": "no",
+     "start": "2026-12-31T21:00Z",
+     "status": "open",
+     "strike": 113.5,
+     "team": "DEN",
+     "ticker": "KXNBATEAMTOTAL-26DEC31DENMIN-DEN114",
+     "title": "Denver over 113.5 points",
+     "why": "DEN O+D- v MIN O-D- \u00b7 both D\u2212 \u00b7 115+ NO 0.43"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-12-28T10:38:09.159147+00:00",
-   "due": 0,
-   "new": 0
-  },
   {
    "at": "2026-12-28T21:08:53.466512+00:00",
    "due": 0,
@@ -9227,6 +9266,11 @@
    "at": "2026-12-31T19:00:45.513967+00:00",
    "due": 3,
    "new": 0
+  },
+  {
+   "at": "2026-12-31T19:30:38.996953+00:00",
+   "due": 4,
+   "new": 2
   }
  ],
  "version": "nba-rules-v1"
