@@ -8,9 +8,9 @@
  },
  "error": null,
  "games_through": "2026-12-29",
- "last_live_read": "2026-12-31T01:30:52.077624+00:00",
- "last_run": "2026-12-31T02:01:06.484172+00:00",
- "last_settle": "2026-12-31T02:01:06.484172+00:00",
+ "last_live_read": "2026-12-31T02:31:00.325214+00:00",
+ "last_run": "2026-12-31T02:31:00.325214+00:00",
+ "last_settle": "2026-12-31T02:31:00.325214+00:00",
  "looks": {
   "401909097": {
    "at": "2026-12-25T16:30:41.850592+00:00",
@@ -5370,6 +5370,31 @@
    "night": "2026-12-30",
    "priced": 12,
    "skipped": {}
+  },
+  "401910225": {
+   "at": "2026-12-31T02:31:00.325214+00:00",
+   "entered": {
+    "1H over blind": 1,
+    "1H under blind": 1,
+    "1Q over blind": 1,
+    "1Q under blind": 1,
+    "2Q under": 1,
+    "2Q under blind": 1,
+    "3Q over blind": 1,
+    "3Q under blind": 1,
+    "4Q over": 1,
+    "4Q over blind": 1,
+    "4Q under blind": 1
+   },
+   "game": "HOU @ GS",
+   "lead_min": 29.0,
+   "night": "2026-12-30",
+   "priced": 9,
+   "skipped": {
+    "2H over: wide": 1,
+    "2H under: wide": 1,
+    "2Q over: wide": 1
+   }
   },
   "401937079": {
    "at": "2026-12-08T23:30:32.838002+00:00",
@@ -22186,6 +22211,7 @@
      "bid": 0.7,
      "direction": "over",
      "entered": "2026-12-31T00:00:48.002912+00:00",
+     "fee_in": 0.0145,
      "game": "WSH @ TOR",
      "game_id": "401910221",
      "id": "qlines_1H_over_blind:KXNBA1HTOTAL-26DEC30WASTOR-106",
@@ -22194,13 +22220,17 @@
      "night": "2026-12-30",
      "no_ask": 0.3,
      "offset": 1,
+     "payout": 1.0,
      "price": 0.71,
+     "profit": 0.2755,
+     "ret": 0.3803,
      "rule": "qlines_1H_over_blind",
      "rung": 105.5,
      "section": "1H",
+     "settled": "2026-12-31T02:31:00.325214+00:00",
      "side": "yes",
      "start": "2026-12-31T00:30:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "TOR": "21/32",
       "WSH": "27/33"
@@ -22284,6 +22314,32 @@
       "UTAH": "29/33"
      },
      "ticker": "KXNBA1HTOTAL-26DEC30NYKUTA-105"
+    },
+    {
+     "ask": 0.59,
+     "bid": 0.58,
+     "direction": "over",
+     "entered": "2026-12-31T02:31:00.325214+00:00",
+     "game": "HOU @ GS",
+     "game_id": "401910225",
+     "id": "qlines_1H_over_blind:KXNBA1HTOTAL-26DEC30HOUGSW-106",
+     "lead_min": 29.0,
+     "line": 104.5,
+     "night": "2026-12-30",
+     "no_ask": 0.42,
+     "offset": 1,
+     "price": 0.59,
+     "rule": "qlines_1H_over_blind",
+     "rung": 105.5,
+     "section": "1H",
+     "side": "yes",
+     "start": "2026-12-31T03:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "24/33",
+      "HOU": "27/32"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC30HOUGSW-106"
     }
    ]
   },
@@ -30061,6 +30117,7 @@
      "bid": 0.24,
      "direction": "under",
      "entered": "2026-12-31T00:00:48.002912+00:00",
+     "fee_in": 0.0128,
      "game": "WSH @ TOR",
      "game_id": "401910221",
      "id": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC30WASTOR-120",
@@ -30069,13 +30126,17 @@
      "night": "2026-12-30",
      "no_ask": 0.76,
      "offset": 0,
+     "payout": 0.0,
      "price": 0.76,
+     "profit": -0.7728,
+     "ret": -1.0,
      "rule": "qlines_1H_under_blind",
      "rung": 119.5,
      "section": "1H",
+     "settled": "2026-12-31T02:31:00.325214+00:00",
      "side": "no",
      "start": "2026-12-31T00:30:00+00:00",
-     "status": "open",
+     "status": "lost",
      "teams": {
       "TOR": "27/32",
       "WSH": "22/33"
@@ -30159,6 +30220,32 @@
       "UTAH": "21/33"
      },
      "ticker": "KXNBA1HTOTAL-26DEC30NYKUTA-119"
+    },
+    {
+     "ask": 0.17,
+     "bid": 0.15,
+     "direction": "under",
+     "entered": "2026-12-31T02:31:00.325214+00:00",
+     "game": "HOU @ GS",
+     "game_id": "401910225",
+     "id": "qlines_1H_under_blind:KXNBA1HTOTAL-26DEC30HOUGSW-120",
+     "lead_min": 29.0,
+     "line": 119.5,
+     "night": "2026-12-30",
+     "no_ask": 0.85,
+     "offset": 0,
+     "price": 0.85,
+     "rule": "qlines_1H_under_blind",
+     "rung": 119.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2026-12-31T03:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "29/33",
+      "HOU": "25/32"
+     },
+     "ticker": "KXNBA1HTOTAL-26DEC30HOUGSW-120"
     }
    ]
   },
@@ -38215,6 +38302,7 @@
      "bid": 0.66,
      "direction": "over",
      "entered": "2026-12-31T00:00:48.002912+00:00",
+     "fee_in": 0.0155,
      "game": "WSH @ TOR",
      "game_id": "401910221",
      "id": "qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC30WASTOR-53",
@@ -38223,13 +38311,17 @@
      "night": "2026-12-30",
      "no_ask": 0.34,
      "offset": 1,
+     "payout": 1.0,
      "price": 0.67,
+     "profit": 0.3145,
+     "ret": 0.4588,
      "rule": "qlines_1Q_over_blind",
      "rung": 52.5,
      "section": "1Q",
+     "settled": "2026-12-31T02:31:00.325214+00:00",
      "side": "yes",
      "start": "2026-12-31T00:30:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "TOR": "24/32",
       "WSH": "24/33"
@@ -38313,6 +38405,32 @@
       "UTAH": "24/33"
      },
      "ticker": "KXNBA1QTOTAL-26DEC30NYKUTA-53"
+    },
+    {
+     "ask": 0.58,
+     "bid": 0.57,
+     "direction": "over",
+     "entered": "2026-12-31T02:31:00.325214+00:00",
+     "game": "HOU @ GS",
+     "game_id": "401910225",
+     "id": "qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC30HOUGSW-53",
+     "lead_min": 29.0,
+     "line": 51.5,
+     "night": "2026-12-30",
+     "no_ask": 0.43,
+     "offset": 1,
+     "price": 0.58,
+     "rule": "qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "yes",
+     "start": "2026-12-31T03:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "23/33",
+      "HOU": "27/32"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC30HOUGSW-53"
     }
    ]
   },
@@ -46055,6 +46173,7 @@
      "bid": 0.37,
      "direction": "under",
      "entered": "2026-12-31T00:00:48.002912+00:00",
+     "fee_in": 0.0164,
      "game": "WSH @ TOR",
      "game_id": "401910221",
      "id": "qlines_1Q_under_blind:KXNBA1QTOTAL-26DEC30WASTOR-59",
@@ -46063,13 +46182,17 @@
      "night": "2026-12-30",
      "no_ask": 0.63,
      "offset": 1,
+     "payout": 0.0,
      "price": 0.63,
+     "profit": -0.6464,
+     "ret": -1.0,
      "rule": "qlines_1Q_under_blind",
      "rung": 58.5,
      "section": "1Q",
+     "settled": "2026-12-31T02:31:00.325214+00:00",
      "side": "no",
      "start": "2026-12-31T00:30:00+00:00",
-     "status": "open",
+     "status": "lost",
      "teams": {
       "TOR": "26/32",
       "WSH": "18/33"
@@ -46153,6 +46276,32 @@
       "UTAH": "21/33"
      },
      "ticker": "KXNBA1QTOTAL-26DEC30NYKUTA-59"
+    },
+    {
+     "ask": 0.31,
+     "bid": 0.3,
+     "direction": "under",
+     "entered": "2026-12-31T02:31:00.325214+00:00",
+     "game": "HOU @ GS",
+     "game_id": "401910225",
+     "id": "qlines_1Q_under_blind:KXNBA1QTOTAL-26DEC30HOUGSW-59",
+     "lead_min": 29.0,
+     "line": 59.5,
+     "night": "2026-12-30",
+     "no_ask": 0.7,
+     "offset": 1,
+     "price": 0.7,
+     "rule": "qlines_1Q_under_blind",
+     "rung": 58.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-31T03:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "24/33",
+      "HOU": "20/32"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC30HOUGSW-59"
     }
    ]
   },
@@ -65706,6 +65855,7 @@
      "bid": 0.72,
      "direction": "over",
      "entered": "2026-12-31T00:00:48.002912+00:00",
+     "fee_in": 0.0135,
      "game": "WSH @ TOR",
      "game_id": "401910221",
      "id": "qlines_2Q_over_blind:KXNBA2QTOTAL-26DEC30WASTOR-51",
@@ -65714,13 +65864,17 @@
      "night": "2026-12-30",
      "no_ask": 0.28,
      "offset": 0,
+     "payout": 1.0,
      "price": 0.74,
+     "profit": 0.2465,
+     "ret": 0.3271,
      "rule": "qlines_2Q_over_blind",
      "rung": 50.5,
      "section": "2Q",
+     "settled": "2026-12-31T02:31:00.325214+00:00",
      "side": "yes",
      "start": "2026-12-31T00:30:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "TOR": "21/32",
       "WSH": "26/33"
@@ -73531,6 +73685,7 @@
      "bid": 0.18,
      "direction": "under",
      "entered": "2026-12-31T00:00:48.002912+00:00",
+     "fee_in": 0.0104,
      "game": "WSH @ TOR",
      "game_id": "401910221",
      "id": "qlines_2Q_under_blind:KXNBA2QTOTAL-26DEC30WASTOR-63",
@@ -73539,13 +73694,17 @@
      "night": "2026-12-30",
      "no_ask": 0.82,
      "offset": 1,
+     "payout": 1.0,
      "price": 0.82,
+     "profit": 0.1696,
+     "ret": 0.2042,
      "rule": "qlines_2Q_under_blind",
      "rung": 62.5,
      "section": "2Q",
+     "settled": "2026-12-31T02:31:00.325214+00:00",
      "side": "no",
      "start": "2026-12-31T00:30:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "TOR": "30/32",
       "WSH": "29/33"
@@ -73629,6 +73788,32 @@
       "UTAH": "23/33"
      },
      "ticker": "KXNBA2QTOTAL-26DEC30NYKUTA-64"
+    },
+    {
+     "ask": 0.15,
+     "bid": 0.14,
+     "direction": "under",
+     "entered": "2026-12-31T02:31:00.325214+00:00",
+     "game": "HOU @ GS",
+     "game_id": "401910225",
+     "id": "qlines_2Q_under_blind:KXNBA2QTOTAL-26DEC30HOUGSW-63",
+     "lead_min": 29.0,
+     "line": 63.5,
+     "night": "2026-12-30",
+     "no_ask": 0.86,
+     "offset": 1,
+     "price": 0.86,
+     "rule": "qlines_2Q_under_blind",
+     "rung": 62.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2026-12-31T03:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "31/33",
+      "HOU": "29/32"
+     },
+     "ticker": "KXNBA2QTOTAL-26DEC30HOUGSW-63"
     }
    ]
   },
@@ -80980,6 +81165,7 @@
      "bid": 0.42,
      "direction": "over",
      "entered": "2026-12-30T23:30:43.235407+00:00",
+     "fee_in": 0.0174,
      "game": "NO @ DET",
      "game_id": "401910220",
      "id": "qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC30NOPDET-55",
@@ -80988,13 +81174,17 @@
      "night": "2026-12-30",
      "no_ask": 0.58,
      "offset": 1,
+     "payout": 0.0,
      "price": 0.46,
+     "profit": -0.4774,
+     "ret": -1.0,
      "rule": "qlines_3Q_over_blind",
      "rung": 54.5,
      "section": "3Q",
+     "settled": "2026-12-31T02:31:00.325214+00:00",
      "side": "yes",
      "start": "2026-12-31T00:00:00+00:00",
-     "status": "open",
+     "status": "lost",
      "teams": {
       "DET": "18/32",
       "NO": "18/34"
@@ -81104,6 +81294,32 @@
       "UTAH": "23/33"
      },
      "ticker": "KXNBA3QTOTAL-26DEC30NYKUTA-54"
+    },
+    {
+     "ask": 0.67,
+     "bid": 0.63,
+     "direction": "over",
+     "entered": "2026-12-31T02:31:00.325214+00:00",
+     "game": "HOU @ GS",
+     "game_id": "401910225",
+     "id": "qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC30HOUGSW-54",
+     "lead_min": 29.0,
+     "line": 53.5,
+     "night": "2026-12-30",
+     "no_ask": 0.37,
+     "offset": 0,
+     "price": 0.67,
+     "rule": "qlines_3Q_over_blind",
+     "rung": 53.5,
+     "section": "3Q",
+     "side": "yes",
+     "start": "2026-12-31T03:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "28/33",
+      "HOU": "20/32"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC30HOUGSW-54"
     }
    ]
   },
@@ -88359,6 +88575,7 @@
      "bid": 0.08,
      "direction": "under",
      "entered": "2026-12-30T23:30:43.235407+00:00",
+     "fee_in": 0.0052,
      "game": "NO @ DET",
      "game_id": "401910220",
      "id": "qlines_3Q_under_blind:KXNBA3QTOTAL-26DEC30NOPDET-65",
@@ -88367,13 +88584,17 @@
      "night": "2026-12-30",
      "no_ask": 0.92,
      "offset": 0,
+     "payout": 1.0,
      "price": 0.92,
+     "profit": 0.0748,
+     "ret": 0.0808,
      "rule": "qlines_3Q_under_blind",
      "rung": 64.5,
      "section": "3Q",
+     "settled": "2026-12-31T02:31:00.325214+00:00",
      "side": "no",
      "start": "2026-12-31T00:00:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "DET": "27/32",
       "NO": "26/34"
@@ -88483,6 +88704,32 @@
       "UTAH": "27/33"
      },
      "ticker": "KXNBA3QTOTAL-26DEC30NYKUTA-64"
+    },
+    {
+     "ask": 0.21,
+     "bid": 0.19,
+     "direction": "under",
+     "entered": "2026-12-31T02:31:00.325214+00:00",
+     "game": "HOU @ GS",
+     "game_id": "401910225",
+     "id": "qlines_3Q_under_blind:KXNBA3QTOTAL-26DEC30HOUGSW-64",
+     "lead_min": 29.0,
+     "line": 64.5,
+     "night": "2026-12-30",
+     "no_ask": 0.81,
+     "offset": 1,
+     "price": 0.81,
+     "rule": "qlines_3Q_under_blind",
+     "rung": 63.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-31T03:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "24/33",
+      "HOU": "22/32"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC30HOUGSW-64"
     }
    ]
   },
@@ -95554,6 +95801,32 @@
       "UTAH": "27/33"
      },
      "ticker": "KXNBA4QTOTAL-26DEC30NYKUTA-50"
+    },
+    {
+     "ask": 0.75,
+     "bid": 0.71,
+     "direction": "over",
+     "entered": "2026-12-31T02:31:00.325214+00:00",
+     "game": "HOU @ GS",
+     "game_id": "401910225",
+     "id": "qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC30HOUGSW-50",
+     "lead_min": 29.0,
+     "line": 48.5,
+     "night": "2026-12-30",
+     "no_ask": 0.29,
+     "offset": 1,
+     "price": 0.75,
+     "rule": "qlines_4Q_over_blind",
+     "rung": 49.5,
+     "section": "4Q",
+     "side": "yes",
+     "start": "2026-12-31T03:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "23/33",
+      "HOU": "29/32"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC30HOUGSW-50"
     }
    ]
   },
@@ -103206,6 +103479,32 @@
       "UTAH": "24/33"
      },
      "ticker": "KXNBA4QTOTAL-26DEC30NYKUTA-62"
+    },
+    {
+     "ask": 0.2,
+     "bid": 0.18,
+     "direction": "under",
+     "entered": "2026-12-31T02:31:00.325214+00:00",
+     "game": "HOU @ GS",
+     "game_id": "401910225",
+     "id": "qlines_4Q_under_blind:KXNBA4QTOTAL-26DEC30HOUGSW-62",
+     "lead_min": 29.0,
+     "line": 62.5,
+     "night": "2026-12-30",
+     "no_ask": 0.82,
+     "offset": 1,
+     "price": 0.82,
+     "rule": "qlines_4Q_under_blind",
+     "rung": 61.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2026-12-31T03:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "27/33",
+      "HOU": "26/32"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC30HOUGSW-62"
     }
    ]
   },
@@ -112105,6 +112404,7 @@
      "direction": "over",
      "entered": "2026-12-31T00:00:48.002912+00:00",
      "faded_from": "qlines_1Q_over_blind",
+     "fee_in": 0.0158,
      "game": "WSH @ TOR",
      "game_id": "401910221",
      "id": "qlines_fade_qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC30WASTOR-53",
@@ -112113,13 +112413,17 @@
      "night": "2026-12-30",
      "no_ask": 0.34,
      "offset": 1,
+     "payout": 0.0,
      "price": 0.34,
+     "profit": -0.3558,
+     "ret": -1.0,
      "rule": "qlines_fade_qlines_1Q_over_blind",
      "rung": 52.5,
      "section": "1Q",
+     "settled": "2026-12-31T02:31:00.325214+00:00",
      "side": "no",
      "start": "2026-12-31T00:30:00+00:00",
-     "status": "open",
+     "status": "lost",
      "teams": {
       "TOR": "24/32",
       "WSH": "24/33"
@@ -112206,6 +112510,33 @@
       "UTAH": "24/33"
      },
      "ticker": "KXNBA1QTOTAL-26DEC30NYKUTA-53"
+    },
+    {
+     "ask": 0.58,
+     "bid": 0.57,
+     "direction": "over",
+     "entered": "2026-12-31T02:31:00.325214+00:00",
+     "faded_from": "qlines_1Q_over_blind",
+     "game": "HOU @ GS",
+     "game_id": "401910225",
+     "id": "qlines_fade_qlines_1Q_over_blind:KXNBA1QTOTAL-26DEC30HOUGSW-53",
+     "lead_min": 29.0,
+     "line": 51.5,
+     "night": "2026-12-30",
+     "no_ask": 0.43,
+     "offset": 1,
+     "price": 0.43,
+     "rule": "qlines_fade_qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2026-12-31T03:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "23/33",
+      "HOU": "27/32"
+     },
+     "ticker": "KXNBA1QTOTAL-26DEC30HOUGSW-53"
     }
    ]
   },
@@ -118621,6 +118952,7 @@
      "direction": "over",
      "entered": "2026-12-30T23:30:43.235407+00:00",
      "faded_from": "qlines_3Q_over_blind",
+     "fee_in": 0.0171,
      "game": "NO @ DET",
      "game_id": "401910220",
      "id": "qlines_fade_qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC30NOPDET-55",
@@ -118629,13 +118961,17 @@
      "night": "2026-12-30",
      "no_ask": 0.58,
      "offset": 1,
+     "payout": 1.0,
      "price": 0.58,
+     "profit": 0.4029,
+     "ret": 0.6748,
      "rule": "qlines_fade_qlines_3Q_over_blind",
      "rung": 54.5,
      "section": "3Q",
+     "settled": "2026-12-31T02:31:00.325214+00:00",
      "side": "no",
      "start": "2026-12-31T00:00:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "DET": "18/32",
       "NO": "18/34"
@@ -118749,6 +119085,33 @@
       "UTAH": "23/33"
      },
      "ticker": "KXNBA3QTOTAL-26DEC30NYKUTA-54"
+    },
+    {
+     "ask": 0.67,
+     "bid": 0.63,
+     "direction": "over",
+     "entered": "2026-12-31T02:31:00.325214+00:00",
+     "faded_from": "qlines_3Q_over_blind",
+     "game": "HOU @ GS",
+     "game_id": "401910225",
+     "id": "qlines_fade_qlines_3Q_over_blind:KXNBA3QTOTAL-26DEC30HOUGSW-54",
+     "lead_min": 29.0,
+     "line": 53.5,
+     "night": "2026-12-30",
+     "no_ask": 0.37,
+     "offset": 0,
+     "price": 0.37,
+     "rule": "qlines_fade_qlines_3Q_over_blind",
+     "rung": 53.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2026-12-31T03:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "28/33",
+      "HOU": "20/32"
+     },
+     "ticker": "KXNBA3QTOTAL-26DEC30HOUGSW-54"
     }
    ]
   },
@@ -119293,6 +119656,37 @@
       "LAL": "26/32"
      },
      "ticker": "KXNBA4QTOTAL-26DEC29HOULAL-49"
+    },
+    {
+     "ask": 0.75,
+     "bid": 0.71,
+     "direction": "over",
+     "entered": "2026-12-31T02:31:00.325214+00:00",
+     "faded_from": "qlines_4Q_over",
+     "game": "HOU @ GS",
+     "game_id": "401910225",
+     "id": "qlines_fade_qlines_4Q_over:KXNBA4QTOTAL-26DEC30HOUGSW-50",
+     "lead_min": 29.0,
+     "line": 48.5,
+     "matches": "qlines_4Q_over_blind:KXNBA4QTOTAL-26DEC30HOUGSW-50",
+     "night": "2026-12-30",
+     "no_ask": 0.29,
+     "offset": 1,
+     "price": 0.29,
+     "qualifying": [
+      "HOU"
+     ],
+     "rule": "qlines_fade_qlines_4Q_over",
+     "rung": 49.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2026-12-31T03:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "GS": "23/33",
+      "HOU": "29/32"
+     },
+     "ticker": "KXNBA4QTOTAL-26DEC30HOUGSW-50"
     }
    ]
   },
@@ -120004,12 +120398,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-28T00:00:45.682063+00:00",
-   "due": 0,
-   "games": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-28T00:30:43.447675+00:00",
    "due": 1,
    "games": 0,
@@ -120308,11 +120696,15 @@
    "due": 0,
    "games": 0,
    "new": 0
+  },
+  {
+   "at": "2026-12-31T02:31:00.325214+00:00",
+   "due": 1,
+   "games": 0,
+   "new": 12
   }
  ],
  "schedule": [
-  "2026-12-31T02:00:00+00:00",
-  "2026-12-31T02:00:00+00:00",
   "2026-12-31T03:00:00+00:00",
   "2026-12-31T18:00:00+00:00",
   "2026-12-31T20:00:00+00:00",
