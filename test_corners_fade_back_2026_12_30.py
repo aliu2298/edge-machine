@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """'Fade · corners total · favourite side' went back to the Sandbox on 2026-12-30 (Olu: "Okay take it off"): off the live list, removal dated and the record kept,
 its live run (Dec 26 - Dec 30, 0-6) a Retired line on the Production page, the Soccer row a Sandbox row with the paper record and its control inside, no new lead,
-and the control corners_fav_fade_all unchanged. No bot or server change here: the follower's switch is set in the Bot fix session."""
+and the control corners_fav_fade_all unchanged. No server change here: the follower's own switch is set by the session that owns it."""
 import json
 import os
 import re
