@@ -8,10 +8,10 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 106,
-    "picked": 106
+    "offered": 126,
+    "picked": 126
    },
-   "kalshi_venue": 106
+   "kalshi_venue": 126
   },
   "commodities_fav": {
    "kalshi_venue": 0
@@ -27,16 +27,16 @@
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 150,
+    "offered": 100,
     "picked": 0
    },
-   "kalshi_venue": 150
+   "kalshi_venue": 100
   },
   "economics": {
    "kalshi_venue": 34
   },
   "finance": {
-   "kalshi_venue": 0
+   "kalshi_venue": 3
   },
   "mma": {
    "kalshi_venue": 0,
@@ -51,13 +51,13 @@
    "polymarket_us_priced": 15
   },
   "nhl_pl": {
-   "kalshi_venue": 22
+   "kalshi_venue": 23
   },
   "nhl_rest": {
    "kalshi_venue": 27
   },
   "soccer": {
-   "kalshi_venue": 77,
+   "kalshi_venue": 78,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -294,8 +294,8 @@
   "tennis": {
    "kalshi_venue": 9,
    "polymarket_us": 40,
-   "polymarket_us_listed": 156,
-   "polymarket_us_priced": 56
+   "polymarket_us_listed": 157,
+   "polymarket_us_priced": 57
   },
   "tennis_combo": {
    "combo": 0,
@@ -311,42 +311,42 @@
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
    "boxing": "2026-12-31T14:14:44+00:00",
-   "commodities": "2026-12-31T23:06:35+00:00",
+   "commodities": "2026-12-31T23:35:59+00:00",
    "commodities_fav": "2026-12-31T22:57:20+00:00",
-   "cricket": "2026-12-31T23:06:35+00:00",
-   "crypto": "2026-12-31T23:06:35+00:00",
-   "crypto_fav": "2026-12-31T23:06:35+00:00",
-   "economics": "2026-12-31T23:06:35+00:00",
-   "finance": "2026-12-31T22:48:26+00:00",
+   "cricket": "2026-12-31T23:35:59+00:00",
+   "crypto": "2026-12-31T23:35:59+00:00",
+   "crypto_fav": "2026-12-31T23:35:59+00:00",
+   "economics": "2026-12-31T23:35:59+00:00",
+   "finance": "2026-12-31T23:35:59+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2026-12-31T23:06:35+00:00",
-   "nhl_pl": "2026-12-31T23:06:35+00:00",
-   "nhl_rest": "2026-12-31T23:06:35+00:00",
-   "soccer": "2026-12-31T23:06:35+00:00",
-   "soccer_btts": "2026-12-31T23:06:35+00:00",
+   "nfl": "2026-12-31T23:35:59+00:00",
+   "nhl_pl": "2026-12-31T23:35:59+00:00",
+   "nhl_rest": "2026-12-31T23:35:59+00:00",
+   "soccer": "2026-12-31T23:35:59+00:00",
+   "soccer_btts": "2026-12-31T23:35:59+00:00",
    "soccer_btts_cup": "2026-12-31T10:48:17+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2026-12-31T23:06:35+00:00",
-   "soccer_ftts": "2026-12-31T23:06:35+00:00",
-   "soccer_o15": "2026-12-31T23:06:35+00:00",
+   "soccer_corners": "2026-12-31T23:35:59+00:00",
+   "soccer_ftts": "2026-12-31T23:35:59+00:00",
+   "soccer_o15": "2026-12-31T23:35:59+00:00",
    "soccer_o15_cup": "2026-12-31T10:48:17+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2026-12-31T23:06:35+00:00",
+   "soccer_o25": "2026-12-31T23:35:59+00:00",
    "soccer_o25_cup": "2026-12-31T10:48:17+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2026-12-31T23:06:35+00:00",
-   "soccer_p05_cup": "2026-12-31T23:06:35+00:00",
+   "soccer_p05": "2026-12-31T23:35:59+00:00",
+   "soccer_p05_cup": "2026-12-31T23:35:59+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2026-12-31T23:06:35+00:00",
+   "soccer_team1": "2026-12-31T23:35:59+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2026-12-31T23:06:35+00:00",
+   "soccer_team2": "2026-12-31T23:35:59+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2026-12-31T23:06:35+00:00",
+   "soccer_u35": "2026-12-31T23:35:59+00:00",
    "soccer_u35_cup": "2026-12-31T10:48:17+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2026-12-31T23:06:35+00:00",
+   "tennis": "2026-12-31T23:35:59+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1583,7 +1583,7 @@
    }
   },
   "odds_api": {
-   "at": "2026-12-31T23:06:35+00:00",
+   "at": "2026-12-31T23:35:59+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1604,7 +1604,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 6302,
+  "runs": 6303,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1616,7 +1616,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2026-12-31T23:06:52+00:00"
+  "updated": "2026-12-31T23:36:16+00:00"
  },
  "quotes": [
   {
@@ -168633,82 +168633,6 @@
    "venue_start": null
   },
   {
-   "ask": 0.72,
-   "ask_size": 688.0,
-   "bet": true,
-   "bid": 0.71,
-   "close_at": "2026-11-16T18:58:16+00:00",
-   "close_price": 0.08,
-   "date": "2026-11-16",
-   "edge": null,
-   "id": "commod_fav_band:KXWTI-26NOV1614-T85.99",
-   "label": "Will the WTI crude oil settlement price be above 85.99 USD/Bbl on Nov 16, 2026?",
-   "liquidity": null,
-   "logged": "2026-11-16T17:03:07+00:00",
-   "market_id": "KXWTI-26NOV1614-T85.99",
-   "pick": "a",
-   "pnl": -100.0,
-   "price": 0.72,
-   "price_a": 0.72,
-   "price_b": 0.29,
-   "price_draw": null,
-   "prob_a": null,
-   "result": "b",
-   "settled": "2026-11-16T23:33:38+00:00",
-   "side_a": "Above $85.99",
-   "side_b": "No",
-   "source": "commod_fav_band",
-   "sport": "commodities_fav",
-   "spread": null,
-   "stake": 100.0,
-   "start": "2026-11-16T19:30:00+00:00",
-   "start_source": null,
-   "status": "lost",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://kalshi.com/markets/kxwti",
-   "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
-   "ask": 0.98,
-   "ask_size": 544.0,
-   "bet": true,
-   "bid": 0.96,
-   "close_at": "2026-11-16T18:58:16+00:00",
-   "close_price": 0.91,
-   "date": "2026-11-16",
-   "edge": null,
-   "id": "commod_nc_yes:KXWTI-26NOV1614-T84.99",
-   "label": "Will the WTI crude oil settlement price be above 84.99 USD/Bbl on Nov 16, 2026?",
-   "liquidity": null,
-   "logged": "2026-11-16T18:18:46+00:00",
-   "market_id": "KXWTI-26NOV1614-T84.99",
-   "pick": "a",
-   "pnl": 2.04,
-   "price": 0.98,
-   "price_a": 0.98,
-   "price_b": 0.04,
-   "price_draw": null,
-   "prob_a": null,
-   "result": "a",
-   "settled": "2026-11-16T23:33:39+00:00",
-   "side_a": "Above $84.99",
-   "side_b": "No",
-   "source": "commod_nc_yes",
-   "sport": "commodities_fav",
-   "spread": null,
-   "stake": 100.0,
-   "start": "2026-11-16T19:30:00+00:00",
-   "start_source": null,
-   "status": "won",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://kalshi.com/markets/kxwti",
-   "venue": "kalshi_binary",
-   "venue_start": null
-  },
-  {
    "bet": true,
    "close_at": "2026-11-16T20:04:16+00:00",
    "close_price": 0.87,
@@ -181955,39 +181879,6 @@
   },
   {
    "bet": false,
-   "date": "2026-12-24",
-   "edge": -0.005,
-   "id": "polymarket_us:aec-boxing-jakpau-ceddou-2026-12-25",
-   "label": "Jake Paul vs Cedric Doumbe",
-   "liquidity": null,
-   "logged": "2026-12-21T01:05:30+00:00",
-   "market_id": "aec-boxing-jakpau-ceddou-2026-12-25",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.71,
-   "price_b": 0.3,
-   "price_draw": null,
-   "prob_a": 0.705,
-   "result": "b",
-   "settled": "2026-12-24T23:14:33+00:00",
-   "side_a": "Jake Paul",
-   "side_b": "Cedric Doumbe",
-   "source": "polymarket_us",
-   "sport": "boxing",
-   "spread": 0.01,
-   "stake": 0.0,
-   "start": "2026-12-24T18:30:00+00:00",
-   "start_source": "pinnacle",
-   "status": "graded",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/boxing-jakpau-ceddou-2026-12-25",
-   "venue": "polymarket_us",
-   "venue_start": "2026-12-25T01:00:00+00:00"
-  },
-  {
-   "bet": false,
    "date": "2026-12-25",
    "edge": -0.0025,
    "id": "polymarket_us:aec-nfl-hou-phi-2026-12-24",
@@ -182018,39 +181909,6 @@
    "url": "https://polymarket.us/event/nfl-hou-phi-2026-12-24",
    "venue": "polymarket_us",
    "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-24",
-   "edge": -0.025,
-   "id": "polymarket_us:aec-boxing-chacam-mikmay-2026-12-24",
-   "label": "Chantelle Cameron vs Mikaela Mayer",
-   "liquidity": null,
-   "logged": "2026-12-21T05:05:18+00:00",
-   "market_id": "aec-boxing-chacam-mikmay-2026-12-24",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.68,
-   "price_b": 0.37,
-   "price_draw": null,
-   "prob_a": 0.655,
-   "result": "a",
-   "settled": "2026-12-24T23:35:46+00:00",
-   "side_a": "Chantelle Cameron",
-   "side_b": "Mikaela Mayer",
-   "source": "polymarket_us",
-   "sport": "boxing",
-   "spread": 0.05,
-   "stake": 0.0,
-   "start": "2026-12-24T21:30:00+00:00",
-   "start_source": "pinnacle",
-   "status": "graded",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/boxing-chacam-mikmay-2026-12-24",
-   "venue": "polymarket_us",
-   "venue_start": "2026-12-24T19:00:00+00:00"
   },
   {
    "bet": true,
@@ -322706,8 +322564,8 @@
    "price_b": 0.44,
    "price_draw": null,
    "prob_a": 0.565,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-31T23:36:10+00:00",
    "side_a": "Gerloff, Chase",
    "side_b": "Laughlin, Luke",
    "source": "polymarket_us",
@@ -322716,7 +322574,7 @@
    "stake": 0.0,
    "start": "2026-12-31T18:00:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "utr",
    "uncovered": null,
    "untraded": false,
@@ -326481,8 +326339,8 @@
    "price_b": 0.55,
    "price_draw": null,
    "prob_a": 0.455,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-31T23:36:12+00:00",
    "side_a": "Budko, Daria",
    "side_b": "Graham, Kinaa",
    "source": "polymarket_us",
@@ -326491,7 +326349,7 @@
    "stake": 0.0,
    "start": "2026-12-31T20:00:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "utr",
    "uncovered": null,
    "untraded": false,
@@ -329967,8 +329825,8 @@
    "price_b": 0.22,
    "price_draw": null,
    "prob_a": 0.785,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2026-12-31T23:36:13+00:00",
    "side_a": "Quattro, James",
    "side_b": "Ward, Micah",
    "source": "polymarket_us",
@@ -329977,7 +329835,7 @@
    "stake": 0.0,
    "start": "2026-12-31T21:10:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "utr",
    "uncovered": null,
    "untraded": false,
@@ -337728,13 +337586,13 @@
    "won": 0
   },
   "commod_fav_band": {
-   "bets": 72,
+   "bets": 73,
    "brier_n": 0,
    "brier_sum": 0.0,
-   "pnl": 907.4000000000009,
-   "quotes": 85,
-   "settled": 72,
-   "staked": 7200.0,
+   "pnl": 807.4000000000009,
+   "quotes": 86,
+   "settled": 73,
+   "staked": 7300.0,
    "won": 61
   },
   "commod_nc_no": {
@@ -337748,14 +337606,14 @@
    "won": 42
   },
   "commod_nc_yes": {
-   "bets": 49,
+   "bets": 50,
    "brier_n": 0,
    "brier_sum": 0.0,
-   "pnl": 162.0299999999999,
-   "quotes": 49,
-   "settled": 49,
-   "staked": 4900.0,
-   "won": 48
+   "pnl": 164.06999999999988,
+   "quotes": 50,
+   "settled": 50,
+   "staked": 5000.0,
+   "won": 49
   },
   "corners_fav_no": {
    "bets": 2,
@@ -338189,10 +338047,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 29661,
-   "brier_sum": 5369.5254684797665,
+   "brier_n": 29663,
+   "brier_sum": 5370.141518479766,
    "pnl": 0.0,
-   "quotes": 30422,
+   "quotes": 30424,
    "settled": 0,
    "staked": 0.0,
    "won": 0
