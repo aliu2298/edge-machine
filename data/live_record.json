@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T06:07Z",
+ "generated": "2026-12-31T07:07Z",
  "lane_note": "own-state lanes: each entry as a trade after fees (the lane's own fill, the sells it logged, the unsold remainder at the market's settled result); a bet is flat when exited at cost (within +-2% before or after fees), won above +2% after fees, else lost. Entries with a tip before 2026-11-06 18:07Z are reconstructed from the exchange order list; later ones use the sell fills the follower logged",
  "lanes": {
   "arg_dip": [
@@ -7117,66 +7117,6 @@
    ],
    "refused": {}
   },
-  "corners_fav_fade|soccer_corners": {
-   "entered": "2026-12-22T23:35:15+00:00",
-   "orders": [
-    {
-     "at": "2026-12-26",
-     "id": "corners_fav_fade:KXEPLCORNERS-26DEC26IPSBRE-11",
-     "ko": "2026-12-26T15:00",
-     "r": -1.0,
-     "side": "yes",
-     "st": "lost",
-     "w": 1.02
-    },
-    {
-     "at": "2026-12-27",
-     "id": "corners_fav_fade:KXEPLCORNERS-26DEC27COVCFC-12",
-     "ko": "2026-12-27T14:00",
-     "r": -1.0,
-     "side": "yes",
-     "st": "lost",
-     "w": 0.83
-    },
-    {
-     "at": "2026-12-29",
-     "id": "corners_fav_fade:KXEPLCORNERS-26DEC29EVEMCI-12",
-     "ko": "2026-12-29T20:15",
-     "r": -1.0,
-     "side": "yes",
-     "st": "lost",
-     "w": 0.93
-    },
-    {
-     "at": "2026-12-30",
-     "id": "corners_fav_fade:KXEPLCORNERS-26DEC30FULARS-11",
-     "ko": "2026-12-30T19:30",
-     "r": -1.0,
-     "side": "yes",
-     "st": "lost",
-     "w": 0.98
-    },
-    {
-     "at": "2026-12-30",
-     "id": "corners_fav_fade:KXEPLCORNERS-26DEC30MUNSUN-11",
-     "ko": "2026-12-30T19:30",
-     "r": -1.0,
-     "side": "yes",
-     "st": "lost",
-     "w": 1.0
-    },
-    {
-     "at": "2026-12-30",
-     "id": "corners_fav_fade:KXEPLCORNERS-26DEC30IPSCFC-11",
-     "ko": "2026-12-30T20:15",
-     "r": -1.0,
-     "side": "yes",
-     "st": "lost",
-     "w": 1.0
-    }
-   ],
-   "refused": {}
-  },
   "econ_nc_yes|econ_daily": {
    "entered": "2026-10-20T05:00:00+00:00",
    "orders": [
@@ -9141,6 +9081,56 @@
     "r": 0.3992,
     "side": "yes",
     "st": "won"
+   }
+  ],
+  "corners_fav_fade|soccer_corners": [
+   {
+    "at": "2026-12-26",
+    "id": "corners_fav_fade:KXEPLCORNERS-26DEC26IPSBRE-11",
+    "ko": "2026-12-26T15:00",
+    "r": -1.0,
+    "side": "yes",
+    "st": "lost"
+   },
+   {
+    "at": "2026-12-27",
+    "id": "corners_fav_fade:KXEPLCORNERS-26DEC27COVCFC-12",
+    "ko": "2026-12-27T14:00",
+    "r": -1.0,
+    "side": "yes",
+    "st": "lost"
+   },
+   {
+    "at": "2026-12-29",
+    "id": "corners_fav_fade:KXEPLCORNERS-26DEC29EVEMCI-12",
+    "ko": "2026-12-29T20:15",
+    "r": -1.0,
+    "side": "yes",
+    "st": "lost"
+   },
+   {
+    "at": "2026-12-30",
+    "id": "corners_fav_fade:KXEPLCORNERS-26DEC30FULARS-11",
+    "ko": "2026-12-30T19:30",
+    "r": -1.0,
+    "side": "yes",
+    "st": "lost"
+   },
+   {
+    "at": "2026-12-30",
+    "id": "corners_fav_fade:KXEPLCORNERS-26DEC30MUNSUN-11",
+    "ko": "2026-12-30T19:30",
+    "r": -1.0,
+    "side": "yes",
+    "st": "lost"
+   },
+   {
+    "at": "2026-12-30",
+    "id": "corners_fav_fade:KXEPLCORNERS-26DEC30IPSCFC-11",
+    "ko": "2026-12-30T20:15",
+    "r": -1.0,
+    "side": "yes",
+    "st": "lost"
    }
   ],
   "corners_team_fade|soccer_corners": [
