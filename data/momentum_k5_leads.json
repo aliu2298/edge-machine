@@ -1,674 +1,674 @@
 {
- "check": "2026-12-24",
+ "check": "2026-12-31",
  "lane": "momentum_k5",
  "names": [
   {
    "eligible": false,
    "exit": true,
-   "r63": 0.01426,
+   "r63": 0.021995,
    "symbol": "AAPL",
    "ticker": "KXAAPLPERP"
   },
   {
-   "eligible": false,
-   "exit": true,
-   "r63": 0.113767,
+   "eligible": true,
+   "exit": false,
+   "r63": 0.125571,
    "symbol": "ABBV",
    "ticker": "KXABBVPERP"
   },
   {
    "eligible": false,
    "exit": false,
-   "r63": 0.07311,
+   "r63": 0.144745,
    "symbol": "ABT",
    "ticker": "KXABTPERP"
   },
   {
    "eligible": false,
-   "exit": true,
-   "r63": 0.289615,
+   "exit": false,
+   "r63": 0.109037,
    "symbol": "ACN",
    "ticker": "KXACNPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": -0.111139,
+   "r63": -0.161969,
    "symbol": "ADBE",
    "ticker": "KXADBEPERP"
   },
   {
    "eligible": false,
-   "exit": false,
-   "r63": -0.084208,
+   "exit": true,
+   "r63": -0.130935,
    "symbol": "ADI",
    "ticker": "KXADIPERP"
   },
   {
    "eligible": true,
    "exit": false,
-   "r63": 0.211759,
+   "r63": 0.211114,
    "symbol": "ADP",
    "ticker": "KXADPPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": -0.385632,
+   "r63": -0.458392,
    "symbol": "AMAT",
    "ticker": "KXAMATPERP"
   },
   {
    "eligible": false,
    "exit": false,
-   "r63": -0.237112,
+   "r63": -0.242574,
    "symbol": "AMD",
    "ticker": "KXAMDPERP"
   },
   {
-   "eligible": true,
+   "eligible": false,
    "exit": false,
-   "r63": 0.155763,
+   "r63": 0.161509,
    "symbol": "AMGN",
    "ticker": "KXAMGNPERP"
   },
   {
-   "eligible": true,
+   "eligible": false,
    "exit": false,
-   "r63": 0.09829,
+   "r63": 0.087781,
    "symbol": "AMZN",
    "ticker": "KXAMZNPERP"
   },
   {
-   "eligible": true,
+   "eligible": false,
    "exit": false,
-   "r63": 0.135512,
+   "r63": 0.115067,
    "symbol": "ANET",
    "ticker": "KXANETPERP"
   },
   {
    "eligible": false,
-   "exit": false,
-   "r63": -0.065054,
+   "exit": true,
+   "r63": -0.110747,
    "symbol": "APH",
    "ticker": "KXAPHPERP"
   },
   {
    "eligible": false,
    "exit": false,
-   "r63": 0.627192,
+   "r63": 0.753368,
    "symbol": "APP",
    "ticker": "KXAPPPERP"
   },
   {
-   "eligible": true,
+   "eligible": false,
    "exit": false,
-   "r63": 0.131247,
+   "r63": 0.12781,
    "symbol": "AVGO",
    "ticker": "KXAVGOPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": -0.004157,
+   "r63": -0.00787,
    "symbol": "AXP",
    "ticker": "KXAXPPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": -0.180997,
+   "r63": -0.173185,
    "symbol": "BA",
    "ticker": "KXBAPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": -0.157493,
+   "r63": -0.128911,
    "symbol": "BAC",
    "ticker": "KXBACPERP"
   },
   {
    "eligible": false,
-   "exit": false,
-   "r63": -0.06422,
+   "exit": true,
+   "r63": -0.090778,
    "symbol": "BKNG",
    "ticker": "KXBKNGPERP"
   },
   {
-   "eligible": true,
-   "exit": false,
-   "r63": 0.056633,
+   "eligible": false,
+   "exit": true,
+   "r63": 0.04307,
    "symbol": "BLK",
    "ticker": "KXBLKPERP"
   },
   {
    "eligible": true,
    "exit": false,
-   "r63": 0.162934,
+   "r63": 0.172847,
    "symbol": "BRK-B",
    "ticker": "KXBRKBPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": -0.159715,
+   "r63": -0.131502,
    "symbol": "C",
    "ticker": "KXCPERP"
   },
   {
    "eligible": false,
-   "exit": false,
-   "r63": -0.281651,
+   "exit": true,
+   "r63": -0.311321,
    "symbol": "CAT",
    "ticker": "KXCATPERP"
   },
   {
-   "eligible": true,
-   "exit": false,
-   "r63": 0.077252,
+   "eligible": false,
+   "exit": true,
+   "r63": 0.104492,
    "symbol": "COP",
    "ticker": "KXCOPPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": 0.173594,
+   "r63": 0.183136,
    "symbol": "COST",
    "ticker": "KXCOSTPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": -0.328634,
+   "r63": -0.353769,
    "symbol": "CRM",
    "ticker": "KXCRMPERP"
   },
   {
    "eligible": true,
    "exit": false,
-   "r63": 0.029786,
+   "r63": 0.013078,
    "symbol": "CRWD",
    "ticker": "KXCRWDPERP"
   },
   {
    "eligible": true,
    "exit": false,
-   "r63": 0.253458,
+   "r63": 0.239708,
    "symbol": "CSCO",
    "ticker": "KXCSCOPERP"
   },
   {
    "eligible": true,
    "exit": false,
-   "r63": 0.034325,
+   "r63": 0.051025,
    "symbol": "CVX",
    "ticker": "KXCVXPERP"
   },
   {
    "eligible": false,
-   "exit": false,
-   "r63": -0.069075,
+   "exit": true,
+   "r63": -0.075047,
    "symbol": "DE",
    "ticker": "KXDEPERP"
   },
   {
    "eligible": false,
    "exit": false,
-   "r63": -0.342282,
+   "r63": -0.33899,
    "symbol": "DELL",
    "ticker": "KXDELLPERP"
   },
   {
-   "eligible": true,
+   "eligible": false,
    "exit": false,
-   "r63": 0.07049,
+   "r63": 0.117928,
    "symbol": "DHR",
    "ticker": "KXDHRPERP"
   },
   {
-   "eligible": true,
+   "eligible": false,
    "exit": false,
-   "r63": 0.293743,
+   "r63": 0.323918,
    "symbol": "DIS",
    "ticker": "KXDISPERP"
   },
   {
    "eligible": false,
-   "exit": false,
-   "r63": -0.236212,
+   "exit": true,
+   "r63": -0.256235,
    "symbol": "ETN",
    "ticker": "KXETNPERP"
   },
   {
    "eligible": false,
    "exit": false,
-   "r63": 0.102646,
+   "r63": 0.09454,
    "symbol": "GE",
    "ticker": "KXGEPERP"
   },
   {
    "eligible": false,
-   "exit": false,
-   "r63": -0.149759,
+   "exit": true,
+   "r63": -0.19272,
    "symbol": "GEV",
    "ticker": "KXGEVPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": 0.087779,
+   "r63": 0.116533,
    "symbol": "GILD",
    "ticker": "KXGILDPERP"
   },
   {
    "eligible": false,
-   "exit": false,
-   "r63": -0.14765,
+   "exit": true,
+   "r63": -0.168983,
    "symbol": "GOOGL",
    "ticker": "KXGOOGLPERP"
   },
   {
    "eligible": false,
-   "exit": false,
-   "r63": -0.119094,
+   "exit": true,
+   "r63": -0.105868,
    "symbol": "GS",
    "ticker": "KXGSPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": 0.14117,
+   "r63": 0.139874,
    "symbol": "HD",
    "ticker": "KXHDPERP"
   },
   {
    "eligible": false,
    "exit": false,
-   "r63": 0.27045,
+   "r63": 0.246128,
    "symbol": "IBM",
    "ticker": "KXIBMPERP"
   },
   {
    "eligible": false,
-   "exit": false,
-   "r63": -0.536016,
+   "exit": true,
+   "r63": -0.537333,
    "symbol": "INTC",
    "ticker": "KXINTCPERP"
   },
   {
    "eligible": false,
    "exit": false,
-   "r63": 0.081692,
+   "r63": 0.072774,
    "symbol": "ISRG",
    "ticker": "KXISRGPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": -0.044873,
+   "r63": -0.001127,
    "symbol": "JNJ",
    "ticker": "KXJNJPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": -0.087474,
+   "r63": -0.079148,
    "symbol": "JPM",
    "ticker": "KXJPMPERP"
   },
   {
    "eligible": false,
-   "exit": false,
-   "r63": -0.261352,
+   "exit": true,
+   "r63": -0.328901,
    "symbol": "KLAC",
    "ticker": "KXKLACPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": 0.077302,
+   "r63": 0.088998,
    "symbol": "KO",
    "ticker": "KXKOPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": 0.084961,
+   "r63": 0.066473,
    "symbol": "LIN",
    "ticker": "KXLINPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": 0.141942,
+   "r63": 0.155225,
    "symbol": "LLY",
    "ticker": "KXLLYPERP"
   },
   {
    "eligible": true,
    "exit": false,
-   "r63": 0.209661,
+   "r63": 0.251433,
    "symbol": "LMT",
    "ticker": "KXLMTPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": -0.431064,
+   "r63": -0.492608,
    "symbol": "LRCX",
    "ticker": "KXLRCXPERP"
   },
   {
-   "eligible": true,
+   "eligible": false,
    "exit": false,
-   "r63": 0.209425,
+   "r63": 0.208369,
    "symbol": "MA",
    "ticker": "KXMAPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": 0.148024,
+   "r63": 0.128833,
    "symbol": "MAR",
    "ticker": "KXMARPERP"
   },
   {
    "eligible": false,
    "exit": false,
-   "r63": 0.222132,
+   "r63": 0.253366,
    "symbol": "MCD",
    "ticker": "KXMCDPERP"
   },
   {
    "eligible": false,
    "exit": false,
-   "r63": -0.018906,
+   "r63": -0.030674,
    "symbol": "META",
    "ticker": "KXMETAPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": -0.060741,
+   "r63": -0.038558,
    "symbol": "MRK",
    "ticker": "KXMRKPERP"
   },
   {
    "eligible": true,
    "exit": false,
-   "r63": 0.261364,
+   "r63": 0.349688,
    "symbol": "MRNA",
    "ticker": "KXMRNAPERP"
   },
   {
    "eligible": false,
    "exit": false,
-   "r63": -0.386704,
+   "r63": -0.41967,
    "symbol": "MRVL",
    "ticker": "KXMRVLPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": -0.135609,
+   "r63": -0.125221,
    "symbol": "MS",
    "ticker": "KXMSPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": -0.094221,
+   "r63": -0.106485,
    "symbol": "MSFT",
    "ticker": "KXMSFTPERP"
   },
   {
    "eligible": false,
-   "exit": false,
-   "r63": -0.297495,
+   "exit": true,
+   "r63": -0.3801,
    "symbol": "MU",
    "ticker": "KXMUPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": 0.111626,
+   "r63": 0.085236,
    "symbol": "NEE",
    "ticker": "KXNEEPERP"
   },
   {
    "eligible": false,
-   "exit": false,
-   "r63": -0.102551,
+   "exit": true,
+   "r63": -0.073621,
    "symbol": "NEM",
    "ticker": "KXNEMPERP"
   },
   {
    "eligible": false,
    "exit": false,
-   "r63": -0.07808,
+   "r63": -0.081209,
    "symbol": "NFLX",
    "ticker": "KXNFLXPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": -0.368831,
+   "r63": -0.414942,
    "symbol": "NVDA",
    "ticker": "KXNVDAPERP"
   },
   {
    "eligible": false,
    "exit": false,
-   "r63": -0.121166,
+   "r63": -0.192789,
    "symbol": "ORCL",
    "ticker": "KXORCLPERP"
   },
   {
    "eligible": true,
    "exit": false,
-   "r63": 0.336794,
+   "r63": 0.29759,
    "symbol": "PANW",
    "ticker": "KXPANWPERP"
   },
   {
    "eligible": false,
-   "exit": false,
-   "r63": 0.115188,
+   "exit": true,
+   "r63": 0.120624,
    "symbol": "PEP",
    "ticker": "KXPEPPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": -0.054848,
+   "r63": -0.047258,
    "symbol": "PFE",
    "ticker": "KXPFEPERP"
   },
   {
-   "eligible": true,
+   "eligible": false,
    "exit": false,
-   "r63": 0.21491,
+   "r63": 0.207203,
    "symbol": "PG",
    "ticker": "KXPGPERP"
   },
   {
    "eligible": false,
    "exit": false,
-   "r63": 0.008414,
+   "r63": 0.005822,
    "symbol": "PLD",
    "ticker": "KXPLDPERP"
   },
   {
    "eligible": true,
    "exit": false,
-   "r63": 0.097485,
+   "r63": 0.107872,
    "symbol": "PLTR",
    "ticker": "KXPLTRPERP"
   },
   {
    "eligible": false,
    "exit": false,
-   "r63": -0.015223,
+   "r63": -0.006542,
    "symbol": "PM",
    "ticker": "KXPMPERP"
   },
   {
    "eligible": false,
-   "exit": false,
-   "r63": -0.179188,
+   "exit": true,
+   "r63": -0.125911,
    "symbol": "QCOM",
    "ticker": "KXQCOMPERP"
   },
   {
-   "eligible": true,
+   "eligible": false,
    "exit": false,
-   "r63": 0.12025,
+   "r63": 0.126689,
    "symbol": "RTX",
    "ticker": "KXRTXPERP"
   },
   {
-   "eligible": true,
-   "exit": false,
-   "r63": 0.131071,
+   "eligible": false,
+   "exit": true,
+   "r63": 0.120759,
    "symbol": "SBUX",
    "ticker": "KXSBUXPERP"
   },
   {
    "eligible": false,
-   "exit": false,
-   "r63": -0.03182,
+   "exit": true,
+   "r63": -0.058962,
    "symbol": "SCHW",
    "ticker": "KXSCHWPERP"
   },
   {
    "eligible": false,
-   "exit": false,
-   "r63": -0.606444,
+   "exit": true,
+   "r63": -0.625123,
    "symbol": "SNDK",
    "ticker": "KXSNDKPERP"
   },
   {
    "eligible": false,
    "exit": false,
-   "r63": -0.343603,
+   "r63": -0.364716,
    "symbol": "STX",
    "ticker": "KXSTXPERP"
   },
   {
-   "eligible": false,
+   "eligible": true,
    "exit": false,
-   "r63": -0.026295,
+   "r63": 0.009988,
    "symbol": "T",
    "ticker": "KXTPERP"
   },
   {
    "eligible": false,
-   "exit": true,
-   "r63": 0.077006,
+   "exit": false,
+   "r63": 0.039814,
    "symbol": "TJX",
    "ticker": "KXTJXPERP"
   },
   {
    "eligible": true,
    "exit": false,
-   "r63": 0.07967,
+   "r63": 0.104762,
    "symbol": "TMO",
    "ticker": "KXTMOPERP"
   },
   {
    "eligible": false,
-   "exit": false,
-   "r63": 0.052475,
+   "exit": true,
+   "r63": 0.051152,
    "symbol": "TMUS",
    "ticker": "KXTMUSPERP"
   },
   {
    "eligible": false,
-   "exit": false,
-   "r63": 0.057537,
+   "exit": true,
+   "r63": 0.101324,
    "symbol": "TSLA",
    "ticker": "KXTSLAPERP"
   },
   {
-   "eligible": true,
-   "exit": false,
-   "r63": 0.061326,
+   "eligible": false,
+   "exit": true,
+   "r63": 0.013146,
    "symbol": "TXN",
    "ticker": "KXTXNPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": -0.114191,
+   "r63": -0.1401,
    "symbol": "UBER",
    "ticker": "KXUBERPERP"
   },
   {
    "eligible": false,
    "exit": false,
-   "r63": -0.063686,
+   "r63": -0.035165,
    "symbol": "UNH",
    "ticker": "KXUNHPERP"
   },
   {
-   "eligible": true,
-   "exit": false,
-   "r63": 0.064587,
+   "eligible": false,
+   "exit": true,
+   "r63": 0.065022,
    "symbol": "UNP",
    "ticker": "KXUNPPERP"
   },
   {
-   "eligible": true,
+   "eligible": false,
    "exit": false,
-   "r63": 0.220098,
+   "r63": 0.208942,
    "symbol": "V",
    "ticker": "KXVPERP"
   },
   {
    "eligible": true,
    "exit": false,
-   "r63": 0.106342,
+   "r63": 0.129859,
    "symbol": "VZ",
    "ticker": "KXVZPERP"
   },
   {
    "eligible": false,
    "exit": false,
-   "r63": -0.212016,
+   "r63": -0.251476,
    "symbol": "WDC",
    "ticker": "KXWDCPERP"
   },
   {
-   "eligible": true,
+   "eligible": false,
    "exit": false,
-   "r63": 0.157176,
+   "r63": 0.136408,
    "symbol": "WELL",
    "ticker": "KXWELLPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": -0.032008,
+   "r63": -0.021559,
    "symbol": "WFC",
    "ticker": "KXWFCPERP"
   },
   {
    "eligible": false,
    "exit": true,
-   "r63": 0.157187,
+   "r63": 0.184142,
    "symbol": "WMT",
    "ticker": "KXWMTPERP"
   },
   {
    "eligible": true,
    "exit": false,
-   "r63": 0.003635,
+   "r63": 0.005774,
    "symbol": "XOM",
    "ticker": "KXXOMPERP"
   }
  ],
- "trade_date": "2026-12-28",
- "updated_at": "2026-12-28T21:13:31Z",
+ "trade_date": "2027-01-04",
+ "updated_at": "2026-12-31T21:12:24Z",
  "version": "momk5-v1"
 }
