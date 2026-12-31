@@ -4949,6 +4949,9 @@
    "last_trade_at": "2026-12-31T05:21:00+00:00",
    "legs": [
     {
+     "fill_px": 0.14,
+     "fill_volume": 36.82,
+     "filled_at": "2026-12-31T06:58:00+00:00",
      "multiple": 2.0,
      "share": 0.5,
      "target": 0.14
@@ -5134,6 +5137,7 @@
   "KXBOXING-26DEC24THIBEAWATPOO": "2026-12-24T21:01:03.403064+00:00",
   "KXBOXING-26DEC24TIAFACSALAMI": "2026-12-24T15:01:03.615846+00:00",
   "KXBOXING-26DEC24VALLESIBRIA": "2026-12-24T21:01:03.403064+00:00",
+  "KXBOXING-26DEC31IOKAGABALL": "2026-12-31T07:01:06.423319+00:00",
   "KXBOXING-26DEC31KIRAVARGAS": "2026-12-31T05:00:58.472718+00:00",
   "KXBOXING-26DEC31OGUNISANTIS": "2026-12-31T06:00:55.374743+00:00",
   "KXBOXING-26DEC31OZAKIMAGRAM": "2026-12-31T06:00:55.374743+00:00",
@@ -5259,16 +5263,16 @@
   "KXBOXING-26OCT31TSUTSUROJAS": "2026-10-31T20:06:27.383501+00:00"
  },
  "lane": "boxing_cheap_dog",
- "last_success": "2026-12-31T06:53:48.108611+00:00",
+ "last_success": "2026-12-31T07:01:06.423319+00:00",
  "observations": {
-  "at": "2026-12-31T06:53:48.108611+00:00",
+  "at": "2026-12-31T07:01:06.423319+00:00",
   "entered": 0,
-  "events": 2,
+  "events": 3,
   "filled": 1,
   "no_start": 0,
-  "skipped": 0,
+  "skipped": 2,
   "unverified": 2,
-  "waiting": 1
+  "waiting": 0
  },
  "skips": {
   "KXBOXING-26DEC04ALIATKINS-ALI": {
@@ -6914,6 +6918,18 @@
    "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
    "start": "2026-12-24T14:10:00+00:00",
    "word": "Yokasta Valle"
+  },
+  "KXBOXING-26DEC31IOKAGABALL-GABALL": {
+   "event": "KXBOXING-26DEC31IOKAGABALL",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-31T07:40:00+00:00",
+   "word": "Reymart Gaballo"
+  },
+  "KXBOXING-26DEC31IOKAGABALL-IOKA": {
+   "event": "KXBOXING-26DEC31IOKAGABALL",
+   "reason": "no quote with a 5c spread and a YES ask of 0.03-0.15 in the hour-before window",
+   "start": "2026-12-31T07:40:00+00:00",
+   "word": "Kazuto Ioka"
   },
   "KXBOXING-26DEC31KIRAVARGAS-KIRA": {
    "event": "KXBOXING-26DEC31KIRAVARGAS",
