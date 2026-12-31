@@ -4290,15 +4290,15 @@
   ],
   "error": null,
   "key": "finance_spx_nc_no",
-  "last_run": "2026-12-31T18:01:51.497396+00:00",
-  "last_success": "2026-12-31T18:01:51.497396+00:00",
+  "last_run": "2026-12-31T18:31:58.082736+00:00",
+  "last_success": "2026-12-31T18:31:58.082736+00:00",
   "observation": {
-    "at": "2026-12-31T18:01:51.497396+00:00",
-    "eligible": 2,
+    "at": "2026-12-31T18:31:58.082736+00:00",
+    "eligible": 4,
     "listed": 270,
     "reasons": {
       "Not the 16:00 ET event": 180,
-      "Order-book price, spread, depth or two-sided gate": 4,
+      "Order-book price, spread, depth or two-sided gate": 2,
       "Price or spread gate": 84
     }
   },
