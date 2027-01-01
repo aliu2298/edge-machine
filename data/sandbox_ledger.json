@@ -8,10 +8,10 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 111,
-    "picked": 111
+    "offered": 101,
+    "picked": 101
    },
-   "kalshi_venue": 111
+   "kalshi_venue": 101
   },
   "commodities_fav": {
    "kalshi_venue": 0
@@ -27,10 +27,10 @@
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 100,
+    "offered": 200,
     "picked": 0
    },
-   "kalshi_venue": 100
+   "kalshi_venue": 200
   },
   "economics": {
    "kalshi_venue": 30
@@ -57,7 +57,7 @@
    "kalshi_venue": 30
   },
   "soccer": {
-   "kalshi_venue": 92,
+   "kalshi_venue": 99,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -292,18 +292,18 @@
    }
   },
   "tennis": {
-   "kalshi_venue": 8,
+   "kalshi_venue": 9,
    "polymarket_us": 40,
-   "polymarket_us_listed": 159,
-   "polymarket_us_priced": 52
+   "polymarket_us_listed": 155,
+   "polymarket_us_priced": 62
   },
   "tennis_combo": {
    "combo": 0,
    "legs": 0
   },
   "tennis_pmcombo": {
-   "combo": 4,
-   "legs": 4
+   "combo": 8,
+   "legs": 8
   }
  },
  "feed_status": {},
@@ -311,42 +311,42 @@
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
    "boxing": "2026-12-31T14:14:44+00:00",
-   "commodities": "2027-01-01T00:48:13+00:00",
+   "commodities": "2027-01-01T00:55:56+00:00",
    "commodities_fav": "2027-01-01T00:39:02+00:00",
-   "cricket": "2027-01-01T00:48:13+00:00",
-   "crypto": "2027-01-01T00:48:13+00:00",
-   "crypto_fav": "2027-01-01T00:48:13+00:00",
-   "economics": "2027-01-01T00:48:13+00:00",
+   "cricket": "2027-01-01T00:55:56+00:00",
+   "crypto": "2027-01-01T00:55:56+00:00",
+   "crypto_fav": "2027-01-01T00:55:56+00:00",
+   "economics": "2027-01-01T00:55:56+00:00",
    "finance": "2027-01-01T00:05:36+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2027-01-01T00:48:13+00:00",
-   "nhl_pl": "2027-01-01T00:48:13+00:00",
-   "nhl_rest": "2027-01-01T00:48:13+00:00",
-   "soccer": "2027-01-01T00:48:13+00:00",
-   "soccer_btts": "2027-01-01T00:48:13+00:00",
+   "nfl": "2027-01-01T00:55:56+00:00",
+   "nhl_pl": "2027-01-01T00:55:56+00:00",
+   "nhl_rest": "2027-01-01T00:55:56+00:00",
+   "soccer": "2027-01-01T00:55:56+00:00",
+   "soccer_btts": "2027-01-01T00:55:56+00:00",
    "soccer_btts_cup": "2026-12-31T10:48:17+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2027-01-01T00:48:13+00:00",
-   "soccer_ftts": "2027-01-01T00:48:13+00:00",
-   "soccer_o15": "2027-01-01T00:48:13+00:00",
+   "soccer_corners": "2027-01-01T00:55:56+00:00",
+   "soccer_ftts": "2027-01-01T00:55:56+00:00",
+   "soccer_o15": "2027-01-01T00:55:56+00:00",
    "soccer_o15_cup": "2026-12-31T10:48:17+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2027-01-01T00:48:13+00:00",
+   "soccer_o25": "2027-01-01T00:55:56+00:00",
    "soccer_o25_cup": "2026-12-31T10:48:17+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2027-01-01T00:48:13+00:00",
-   "soccer_p05_cup": "2027-01-01T00:48:13+00:00",
+   "soccer_p05": "2027-01-01T00:55:56+00:00",
+   "soccer_p05_cup": "2027-01-01T00:55:56+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2027-01-01T00:48:13+00:00",
+   "soccer_team1": "2027-01-01T00:55:56+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2027-01-01T00:48:13+00:00",
+   "soccer_team2": "2027-01-01T00:55:56+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2027-01-01T00:48:13+00:00",
+   "soccer_u35": "2027-01-01T00:55:56+00:00",
    "soccer_u35_cup": "2026-12-31T10:48:17+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2027-01-01T00:48:13+00:00",
+   "tennis": "2027-01-01T00:55:56+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1583,7 +1583,7 @@
    }
   },
   "odds_api": {
-   "at": "2027-01-01T00:48:13+00:00",
+   "at": "2027-01-01T00:55:56+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1604,7 +1604,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 6310,
+  "runs": 6311,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1616,7 +1616,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2027-01-01T00:48:24+00:00"
+  "updated": "2027-01-01T00:56:07+00:00"
  },
  "quotes": [
   {
@@ -334881,6 +334881,176 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/utr-tamkur-pesali-2026-12-31",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2027-01-01",
+   "edge": -0.025,
+   "id": "polymarket_us:aec-utr-permat-winhug-2026-12-31",
+   "label": "Perchicot, Mathieu vs Winter, Hugh",
+   "liquidity": null,
+   "logged": "2027-01-01T00:55:56+00:00",
+   "market_id": "aec-utr-permat-winhug-2026-12-31",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.85,
+   "price_b": 0.2,
+   "price_draw": null,
+   "prob_a": 0.825,
+   "result": null,
+   "settled": null,
+   "side_a": "Perchicot, Mathieu",
+   "side_b": "Winter, Hugh",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.05,
+   "stake": 0.0,
+   "start": "2027-01-01T01:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "utr",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/utr-permat-winhug-2026-12-31",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2027-01-01",
+   "edge": -0.01,
+   "id": "polymarket_us:aec-utr-bagdim-beajer-2026-12-31",
+   "label": "Bagaric, Dimitri vs Beale, Jeremy",
+   "liquidity": null,
+   "logged": "2027-01-01T00:55:56+00:00",
+   "market_id": "aec-utr-bagdim-beajer-2026-12-31",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.16,
+   "price_b": 0.86,
+   "price_draw": null,
+   "prob_a": 0.15,
+   "result": null,
+   "settled": null,
+   "side_a": "Bagaric, Dimitri",
+   "side_b": "Beale, Jeremy",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.02,
+   "stake": 0.0,
+   "start": "2027-01-01T01:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "utr",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/utr-bagdim-beajer-2026-12-31",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2027-01-01",
+   "edge": -0.015,
+   "id": "polymarket_us:aec-utr-ozakan-naksei-2026-12-31",
+   "label": "Ozaki, Kanata vs Nakanishi, Seiya",
+   "liquidity": null,
+   "logged": "2027-01-01T00:55:56+00:00",
+   "market_id": "aec-utr-ozakan-naksei-2026-12-31",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.82,
+   "price_b": 0.21,
+   "price_draw": null,
+   "prob_a": 0.805,
+   "result": null,
+   "settled": null,
+   "side_a": "Ozaki, Kanata",
+   "side_b": "Nakanishi, Seiya",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.03,
+   "stake": 0.0,
+   "start": "2027-01-01T02:40:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "utr",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/utr-ozakan-naksei-2026-12-31",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2027-01-01",
+   "edge": -0.005,
+   "id": "polymarket_us:aec-utr-shimua-kawman-2026-12-31",
+   "label": "Shigeta, Mua vs Kawamura, Mana",
+   "liquidity": null,
+   "logged": "2027-01-01T00:55:56+00:00",
+   "market_id": "aec-utr-shimua-kawman-2026-12-31",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.21,
+   "price_b": 0.8,
+   "price_draw": null,
+   "prob_a": 0.205,
+   "result": null,
+   "settled": null,
+   "side_a": "Shigeta, Mua",
+   "side_b": "Kawamura, Mana",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.01,
+   "stake": 0.0,
+   "start": "2027-01-01T02:40:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "utr",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/utr-shimua-kawman-2026-12-31",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2027-01-01",
+   "edge": -0.005,
+   "id": "polymarket_us:aec-utr-sinjit-yamnat-2026-12-31",
+   "label": "Singh, Aryan Jit vs Yamamoto, Natsuki",
+   "liquidity": null,
+   "logged": "2027-01-01T00:55:56+00:00",
+   "market_id": "aec-utr-sinjit-yamnat-2026-12-31",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.42,
+   "price_b": 0.59,
+   "price_draw": null,
+   "prob_a": 0.415,
+   "result": null,
+   "settled": null,
+   "side_a": "Singh, Aryan Jit",
+   "side_b": "Yamamoto, Natsuki",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.01,
+   "stake": 0.0,
+   "start": "2027-01-01T05:40:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "utr",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/utr-sinjit-yamnat-2026-12-31",
    "venue": "polymarket_us",
    "venue_start": null
   }
