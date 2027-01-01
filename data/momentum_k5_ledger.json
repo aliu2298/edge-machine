@@ -362,10 +362,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-02T21:13:03+00:00",
-   "note": "waiting for the first check, Friday 2026-12-04"
-  },
-  {
    "at": "2026-12-03T21:12:08+00:00",
    "note": "waiting for the first check, Friday 2026-12-04"
   },
@@ -497,6 +493,13 @@
   },
   {
    "at": "2026-12-31T21:12:24+00:00",
+   "last_bar": "2026-12-31",
+   "symbols": 504,
+   "table": "2026-12-31",
+   "wrote_table": true
+  },
+  {
+   "at": "2027-01-01T21:12:16+00:00",
    "last_bar": "2026-12-31",
    "symbols": 504,
    "table": "2026-12-31",
