@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2027-01-01T12:01:52.538559+00:00",
+ "last_run": "2027-01-01T12:32:05.779469+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -11732,6 +11732,29 @@
      "ticker": "KXSAUDIPLTOTAL-27JAN01ABHFAT-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Abha v Al Fateh \u00b7 Over 2.5 YES 0.52"
+    },
+    {
+     "ask": 0.56,
+     "bid": 0.55,
+     "event": "KXSAUDIPLTOTAL-27JAN01NEOAAS",
+     "group": "B",
+     "id": "X-SaudiProLeague-2.5-yes:KXSAUDIPLTOTAL-27JAN01NEOAAS",
+     "labels": {
+      "away": "O+D-",
+      "home": "O-D-"
+     },
+     "league": "Saudi Pro League",
+     "line": 2.5,
+     "logged": "2027-01-01T12:32:05.779469+00:00",
+     "match": "Neom SC v Al Ahli",
+     "price": 0.56,
+     "rule": "X-SaudiProLeague-2.5-yes",
+     "side": "yes",
+     "start": "2027-01-01T14:00Z",
+     "status": "open",
+     "ticker": "KXSAUDIPLTOTAL-27JAN01NEOAAS-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Neom SC v Al Ahli \u00b7 Over 2.5 YES 0.56"
     }
    ]
   },
@@ -12662,14 +12685,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-26T21:01:59.174084+00:00",
-   "candidates": 0,
-   "due": 0,
-   "labelled": 0,
-   "matched": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-26T22:01:56.298161+00:00",
    "candidates": 0,
    "due": 0,
@@ -13068,6 +13083,14 @@
    "labelled": 1,
    "matched": 1,
    "new": 0
+  },
+  {
+   "at": "2027-01-01T12:32:05.779469+00:00",
+   "candidates": 1,
+   "due": 1,
+   "labelled": 1,
+   "matched": 1,
+   "new": 1
   }
  ],
  "version": "soccer-rules-v1"
