@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2027-01-01T14:02:18.769910+00:00",
+ "last_run": "2027-01-01T15:02:09.518405+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -691,6 +691,29 @@
      "ticker": "KXSAUDIPLTOTAL-26DEC21ITJSHA-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Al Ittihad O+D- v Al Shabab O+D- \u00b7 Over 2.5 YES 0.67"
+    },
+    {
+     "ask": 0.67,
+     "bid": 0.66,
+     "event": "KXSAUDIPLTOTAL-27JAN01ALNHIL",
+     "group": "A",
+     "id": "A4:KXSAUDIPLTOTAL-27JAN01ALNHIL",
+     "labels": {
+      "away": "O+D-",
+      "home": "O+D-"
+     },
+     "league": "Saudi Pro League",
+     "line": 2.5,
+     "logged": "2027-01-01T15:02:09.518405+00:00",
+     "match": "Al Nassr v Al Hilal",
+     "price": 0.67,
+     "rule": "A4",
+     "side": "yes",
+     "start": "2027-01-01T16:30Z",
+     "status": "open",
+     "ticker": "KXSAUDIPLTOTAL-27JAN01ALNHIL-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Al Nassr O+D- v Al Hilal O+D- \u00b7 Over 2.5 YES 0.67"
     }
    ]
   },
@@ -11724,11 +11747,14 @@
      "line": 2.5,
      "logged": "2027-01-01T11:32:12.064558+00:00",
      "match": "Abha v Al Fateh",
+     "payout": 0.0,
      "price": 0.52,
+     "profit": -100.0,
      "rule": "X-SaudiProLeague-2.5-yes",
+     "settled": "2027-01-01T15:02:09.518405+00:00",
      "side": "yes",
      "start": "2027-01-01T12:50Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXSAUDIPLTOTAL-27JAN01ABHFAT-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Abha v Al Fateh \u00b7 Over 2.5 YES 0.52"
@@ -11755,6 +11781,29 @@
      "ticker": "KXSAUDIPLTOTAL-27JAN01NEOAAS-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Neom SC v Al Ahli \u00b7 Over 2.5 YES 0.56"
+    },
+    {
+     "ask": 0.67,
+     "bid": 0.66,
+     "event": "KXSAUDIPLTOTAL-27JAN01ALNHIL",
+     "group": "B",
+     "id": "X-SaudiProLeague-2.5-yes:KXSAUDIPLTOTAL-27JAN01ALNHIL",
+     "labels": {
+      "away": "O+D-",
+      "home": "O+D-"
+     },
+     "league": "Saudi Pro League",
+     "line": 2.5,
+     "logged": "2027-01-01T15:02:09.518405+00:00",
+     "match": "Al Nassr v Al Hilal",
+     "price": 0.67,
+     "rule": "X-SaudiProLeague-2.5-yes",
+     "side": "yes",
+     "start": "2027-01-01T16:30Z",
+     "status": "open",
+     "ticker": "KXSAUDIPLTOTAL-27JAN01ALNHIL-3",
+     "title": "Will over 2.5 goals be scored?",
+     "why": "Al Nassr v Al Hilal \u00b7 Over 2.5 YES 0.67"
     }
    ]
   },
@@ -12685,14 +12734,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-27T11:02:22.583991+00:00",
-   "candidates": 0,
-   "due": 1,
-   "labelled": 1,
-   "matched": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-27T12:32:19.373963+00:00",
    "candidates": 1,
    "due": 1,
@@ -13091,6 +13132,14 @@
    "labelled": 0,
    "matched": 0,
    "new": 0
+  },
+  {
+   "at": "2027-01-01T15:02:09.518405+00:00",
+   "candidates": 1,
+   "due": 1,
+   "labelled": 1,
+   "matched": 1,
+   "new": 2
   }
  ],
  "version": "soccer-rules-v1"
