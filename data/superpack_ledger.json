@@ -2819,6 +2819,10 @@
    "at": "2026-11-28T19:34:07.171300+00:00",
    "pool": "entered"
   },
+  "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXXRPD-27JAN0217-T0.7199\", \"b\"]]": {
+   "at": "2027-01-02T19:31:31.741508+00:00",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"crypto_fav_band_v2\", [\"crypto_fav_band_v2:KXBTCD-26NOV1217-T71499.99\", \"a\"]]": {
    "at": "2026-11-12T18:34:28.396087+00:00",
    "entries": "entered",
@@ -17706,9 +17710,9 @@
    ],
    "pid": "[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXLALIGACORNERS-27JAN02RSOOSA-12\", \"a\"]]",
    "price": 0.37,
-   "profit": null,
+   "profit": 1.7027,
    "scope": "soccer_corners",
-   "settled": null,
+   "settled": "2027-01-02T19:31:30+00:00",
    "side": "a",
    "snapshot": {
     "as_of": "2027-01-02T13:34:56+00:00",
@@ -17777,7 +17781,7 @@
    },
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXEPLTOTAL-27JAN02LFCCOV-3",
@@ -18485,7 +18489,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2027-01-02T19:23:07.125811+00:00",
+ "last_run": "2027-01-02T19:31:31.741508+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -26309,9 +26313,9 @@
    ],
    "pid": "[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXLALIGACORNERS-27JAN02RSOOSA-12\", \"a\"]]",
    "price": 0.37,
-   "profit": null,
+   "profit": 1.7027,
    "scope": "soccer_corners",
-   "settled": null,
+   "settled": "2027-01-02T19:31:30+00:00",
    "side": "a",
    "snapshot": {
     "as_of": "2027-01-02T13:34:56+00:00",
@@ -26380,7 +26384,7 @@
    },
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXEPLTOTAL-27JAN02BRECRY-3",
@@ -50882,14 +50886,14 @@
    ],
    "pid": "[\"sandbox\", \"corners_fav_fade\", [\"corners_fav_fade:KXLALIGACORNERS-27JAN02RSOOSA-12\", \"a\"]]",
    "price": 0.37,
-   "profit": null,
+   "profit": 1.7027,
    "scope": "soccer_corners",
-   "settled": null,
+   "settled": "2027-01-02T19:31:30+00:00",
    "side": "a",
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXEPLTOTAL-27JAN02ARSIPS-3",
@@ -51303,6 +51307,29 @@
    ],
    "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-27JAN0217-T1519.99\", \"b\"]]",
    "price": 0.73,
+   "profit": null,
+   "scope": "crypto_fav",
+   "settled": null,
+   "side": "b",
+   "snapshot": null,
+   "sport": "Crypto",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXXRPD-27JAN0217-T0.7199",
+   "entered_at": "2027-01-02T19:31:31.741508+00:00",
+   "entities": [
+    "XRP"
+   ],
+   "id": "superpack:[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXXRPD-27JAN0217-T0.7199\", \"b\"]]",
+   "lane": "crypto_fav_band_below",
+   "logged": "2027-01-02T19:31:18+00:00",
+   "matched": [
+    "XRP"
+   ],
+   "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXXRPD-27JAN0217-T0.7199\", \"b\"]]",
+   "price": 0.72,
    "profit": null,
    "scope": "crypto_fav",
    "settled": null,
