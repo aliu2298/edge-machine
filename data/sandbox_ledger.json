@@ -8,13 +8,13 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 235,
-    "picked": 235
+    "offered": 280,
+    "picked": 280
    },
-   "kalshi_venue": 235
+   "kalshi_venue": 280
   },
   "commodities_fav": {
-   "kalshi_venue": 180
+   "kalshi_venue": 220
   },
   "cricket": {
    "kalshi_venue": 11,
@@ -27,16 +27,16 @@
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 195,
+    "offered": 275,
     "picked": 0
    },
-   "kalshi_venue": 195
+   "kalshi_venue": 275
   },
   "economics": {
    "kalshi_venue": 30
   },
   "finance": {
-   "kalshi_venue": 30
+   "kalshi_venue": 0
   },
   "mma": {
    "kalshi_venue": 0,
@@ -57,7 +57,7 @@
    "kalshi_venue": 34
   },
   "soccer": {
-   "kalshi_venue": 87,
+   "kalshi_venue": 84,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -294,16 +294,16 @@
   "tennis": {
    "kalshi_venue": 11,
    "polymarket_us": 40,
-   "polymarket_us_listed": 197,
-   "polymarket_us_priced": 47
+   "polymarket_us_listed": 196,
+   "polymarket_us_priced": 46
   },
   "tennis_combo": {
    "combo": 0,
    "legs": 0
   },
   "tennis_pmcombo": {
-   "combo": 5,
-   "legs": 7
+   "combo": 4,
+   "legs": 6
   }
  },
  "feed_status": {},
@@ -311,42 +311,42 @@
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
    "boxing": "2026-12-31T14:14:44+00:00",
-   "commodities": "2027-01-02T07:19:07+00:00",
-   "commodities_fav": "2027-01-02T07:19:07+00:00",
-   "cricket": "2027-01-02T07:19:07+00:00",
-   "crypto": "2027-01-02T07:19:07+00:00",
-   "crypto_fav": "2027-01-02T07:19:07+00:00",
-   "economics": "2027-01-02T07:19:07+00:00",
+   "commodities": "2027-01-02T07:28:03+00:00",
+   "commodities_fav": "2027-01-02T07:28:03+00:00",
+   "cricket": "2027-01-02T07:28:03+00:00",
+   "crypto": "2027-01-02T07:28:03+00:00",
+   "crypto_fav": "2027-01-02T07:28:03+00:00",
+   "economics": "2027-01-02T07:28:03+00:00",
    "finance": "2027-01-02T07:19:07+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2027-01-02T07:19:07+00:00",
-   "nhl_pl": "2027-01-02T07:19:07+00:00",
-   "nhl_rest": "2027-01-02T07:19:07+00:00",
-   "soccer": "2027-01-02T07:19:07+00:00",
-   "soccer_btts": "2027-01-02T07:19:07+00:00",
+   "nfl": "2027-01-02T07:28:03+00:00",
+   "nhl_pl": "2027-01-02T07:28:03+00:00",
+   "nhl_rest": "2027-01-02T07:28:03+00:00",
+   "soccer": "2027-01-02T07:28:03+00:00",
+   "soccer_btts": "2027-01-02T07:28:03+00:00",
    "soccer_btts_cup": "2026-12-31T10:48:17+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2027-01-02T07:19:07+00:00",
-   "soccer_ftts": "2027-01-02T07:19:07+00:00",
-   "soccer_o15": "2027-01-02T07:19:07+00:00",
+   "soccer_corners": "2027-01-02T07:28:03+00:00",
+   "soccer_ftts": "2027-01-02T07:28:03+00:00",
+   "soccer_o15": "2027-01-02T07:28:03+00:00",
    "soccer_o15_cup": "2026-12-31T10:48:17+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2027-01-02T07:19:07+00:00",
+   "soccer_o25": "2027-01-02T07:28:03+00:00",
    "soccer_o25_cup": "2026-12-31T10:48:17+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2027-01-02T07:19:07+00:00",
-   "soccer_p05_cup": "2027-01-02T07:19:07+00:00",
+   "soccer_p05": "2027-01-02T07:28:03+00:00",
+   "soccer_p05_cup": "2027-01-02T07:28:03+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2027-01-02T07:19:07+00:00",
+   "soccer_team1": "2027-01-02T07:28:03+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2027-01-02T07:19:07+00:00",
+   "soccer_team2": "2027-01-02T07:28:03+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2027-01-02T07:19:07+00:00",
+   "soccer_u35": "2027-01-02T07:28:03+00:00",
    "soccer_u35_cup": "2026-12-31T10:48:17+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2027-01-02T07:19:07+00:00",
+   "tennis": "2027-01-02T07:28:03+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1590,7 +1590,7 @@
    }
   },
   "odds_api": {
-   "at": "2027-01-02T07:19:07+00:00",
+   "at": "2027-01-02T07:28:03+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1611,7 +1611,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 6425,
+  "runs": 6426,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1623,7 +1623,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2027-01-02T07:19:22+00:00"
+  "updated": "2027-01-02T07:28:19+00:00"
  },
  "quotes": [
   {
@@ -344302,6 +344302,73 @@
    "untraded": false,
    "url": "https://polymarket.us/event/wta-maglin-xiywan-2027-01-03",
    "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2027-01-03",
+   "edge": -0.025,
+   "id": "polymarket_us:aec-wta-antruz-terval-2027-01-03",
+   "label": "Antonia Ruzic vs Tereza Valentova",
+   "liquidity": null,
+   "logged": "2027-01-02T07:28:02+00:00",
+   "market_id": "aec-wta-antruz-terval-2027-01-03",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.3,
+   "price_b": 0.75,
+   "price_draw": null,
+   "prob_a": 0.275,
+   "result": null,
+   "settled": null,
+   "side_a": "Antonia Ruzic",
+   "side_b": "Tereza Valentova",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.05,
+   "stake": 0.0,
+   "start": "2027-01-03T22:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "wta",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/wta-antruz-terval-2027-01-03",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2027-01-04",
+   "edge": 0.0,
+   "id": "cmd_market:KXWTI-27JAN0418-T94.49",
+   "label": "Will the WTI crude oil settlement price be above 94.49 USD/Bbl on Jan 4, 2027?",
+   "liquidity": null,
+   "logged": "2027-01-02T07:28:03+00:00",
+   "market_id": "KXWTI-27JAN0418-T94.49",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.24,
+   "price_b": 0.8,
+   "price_draw": null,
+   "prob_a": 0.24,
+   "result": null,
+   "settled": null,
+   "side_a": "Above $94.49",
+   "side_b": "No",
+   "source": "cmd_market",
+   "sport": "commodities",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2027-01-04T23:30:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxwti",
+   "venue": "kalshi_binary",
    "venue_start": null
   }
  ],
