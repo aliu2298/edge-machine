@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2027-01-02T20:30:40.981550+00:00",
+ "last_run": "2027-01-02T21:00:39.808303+00:00",
  "rules": {
   "R1": {
    "picks": [
@@ -9052,16 +9052,55 @@
      "ticker": "KXNBATEAMTOTAL-27JAN01ORLDET-DET111",
      "title": "Detroit over 110.5 points",
      "why": "DET O+D- v ORL O-D- \u00b7 both D\u2212 \u00b7 110+ NO 0.53"
+    },
+    {
+     "game": "401910242",
+     "id": "R7:KXNBATEAMTOTAL-27JAN02NYKDEN-DEN115",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D+",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2027-01-02T21:00:39.808303+00:00",
+     "match": "NY @ DEN",
+     "price": 0.51,
+     "rule": "R7",
+     "side": "no",
+     "start": "2027-01-02T22:00Z",
+     "status": "open",
+     "strike": 114.5,
+     "team": "DEN",
+     "ticker": "KXNBATEAMTOTAL-27JAN02NYKDEN-DEN115",
+     "title": "Denver over 114.5 points",
+     "why": "DEN O+D- v NY O-D- \u00b7 both D\u2212 \u00b7 115+ NO 0.51"
+    },
+    {
+     "game": "401910242",
+     "id": "R7:KXNBATEAMTOTAL-27JAN02NYKDEN-NYK111",
+     "labels": {
+      "away": "O-D-",
+      "away_h1": "O-D+",
+      "home": "O+D-",
+      "home_h1": "O+D-"
+     },
+     "logged": "2027-01-02T21:00:39.808303+00:00",
+     "match": "NY @ DEN",
+     "price": 0.46,
+     "rule": "R7",
+     "side": "no",
+     "start": "2027-01-02T22:00Z",
+     "status": "open",
+     "strike": 110.5,
+     "team": "NY",
+     "ticker": "KXNBATEAMTOTAL-27JAN02NYKDEN-NYK111",
+     "title": "New York over 110.5 points",
+     "why": "NY O-D- v DEN O+D- \u00b7 both D\u2212 \u00b7 110+ NO 0.46"
     }
    ]
   }
  },
  "runs": [
-  {
-   "at": "2026-12-31T00:00:45.177885+00:00",
-   "due": 2,
-   "new": 0
-  },
   {
    "at": "2026-12-31T00:30:42.541226+00:00",
    "due": 3,
@@ -9311,6 +9350,11 @@
    "at": "2027-01-02T20:30:40.981550+00:00",
    "due": 1,
    "new": 0
+  },
+  {
+   "at": "2027-01-02T21:00:39.808303+00:00",
+   "due": 1,
+   "new": 2
   }
  ],
  "version": "nba-rules-v1"
