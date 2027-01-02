@@ -8,13 +8,13 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 315,
-    "picked": 315
+    "offered": 295,
+    "picked": 295
    },
-   "kalshi_venue": 315
+   "kalshi_venue": 295
   },
   "commodities_fav": {
-   "kalshi_venue": 220
+   "kalshi_venue": 240
   },
   "cricket": {
    "kalshi_venue": 11,
@@ -27,16 +27,16 @@
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 275,
+    "offered": 160,
     "picked": 0
    },
-   "kalshi_venue": 275
+   "kalshi_venue": 160
   },
   "economics": {
-   "kalshi_venue": 38
+   "kalshi_venue": 32
   },
   "finance": {
-   "kalshi_venue": 17
+   "kalshi_venue": 46
   },
   "mma": {
    "kalshi_venue": 0,
@@ -57,7 +57,7 @@
    "kalshi_venue": 34
   },
   "soccer": {
-   "kalshi_venue": 74,
+   "kalshi_venue": 76,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -71,10 +71,10 @@
   },
   "soccer_btts_cup": {
    "btts_market": {
-    "offered": 0,
-    "picked": 0
+    "offered": 1,
+    "picked": 1
    },
-   "kalshi_venue": 0
+   "kalshi_venue": 1
   },
   "soccer_btts_intl": {
    "btts_market": {
@@ -100,14 +100,14 @@
   },
   "soccer_ftts": {
    "ftts_lineup_lag": {
-    "offered": 52,
+    "offered": 50,
     "picked": 0
    },
    "ftts_market": {
-    "offered": 52,
-    "picked": 52
+    "offered": 50,
+    "picked": 50
    },
-   "kalshi_venue": 52
+   "kalshi_venue": 50
   },
   "soccer_o05": {
    "kalshi_venue": 0,
@@ -140,10 +140,10 @@
   },
   "soccer_o15_cup": {
    "goals_market": {
-    "offered": 0,
-    "picked": 0
+    "offered": 1,
+    "picked": 1
    },
-   "kalshi_venue": 0
+   "kalshi_venue": 1
   },
   "soccer_o15_intl": {
    "goals_market": {
@@ -165,10 +165,10 @@
   },
   "soccer_o25_cup": {
    "goals_market": {
-    "offered": 0,
-    "picked": 0
+    "offered": 1,
+    "picked": 1
    },
-   "kalshi_venue": 0
+   "kalshi_venue": 1
   },
   "soccer_o25_intl": {
    "goals_market": {
@@ -271,12 +271,12 @@
   },
   "soccer_u35_cup": {
    "goals_market": {
-    "offered": 0,
-    "picked": 0
+    "offered": 1,
+    "picked": 1
    },
-   "kalshi_venue": 0,
+   "kalshi_venue": 1,
    "u35_low_scoring": {
-    "offered": 0,
+    "offered": 1,
     "picked": 0
    }
   },
@@ -292,10 +292,10 @@
    }
   },
   "tennis": {
-   "kalshi_venue": 60,
+   "kalshi_venue": 59,
    "polymarket_us": 40,
    "polymarket_us_listed": 311,
-   "polymarket_us_priced": 165
+   "polymarket_us_priced": 168
   },
   "tennis_combo": {
    "combo": 0,
@@ -310,43 +310,43 @@
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2027-01-02T16:02:26+00:00",
-   "commodities": "2027-01-02T16:02:26+00:00",
-   "commodities_fav": "2027-01-02T16:02:26+00:00",
-   "cricket": "2027-01-02T16:02:26+00:00",
-   "crypto": "2027-01-02T16:02:26+00:00",
-   "crypto_fav": "2027-01-02T16:02:26+00:00",
-   "economics": "2027-01-02T16:02:26+00:00",
-   "finance": "2027-01-02T16:02:26+00:00",
+   "boxing": "2027-01-02T16:10:07+00:00",
+   "commodities": "2027-01-02T16:10:07+00:00",
+   "commodities_fav": "2027-01-02T16:10:07+00:00",
+   "cricket": "2027-01-02T16:10:07+00:00",
+   "crypto": "2027-01-02T16:10:07+00:00",
+   "crypto_fav": "2027-01-02T16:10:07+00:00",
+   "economics": "2027-01-02T16:10:07+00:00",
+   "finance": "2027-01-02T16:10:07+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2027-01-02T16:02:26+00:00",
-   "nhl_pl": "2027-01-02T16:02:26+00:00",
-   "nhl_rest": "2027-01-02T16:02:26+00:00",
-   "soccer": "2027-01-02T16:02:26+00:00",
-   "soccer_btts": "2027-01-02T16:02:26+00:00",
-   "soccer_btts_cup": "2026-12-31T10:48:17+00:00",
+   "nfl": "2027-01-02T16:10:07+00:00",
+   "nhl_pl": "2027-01-02T16:10:07+00:00",
+   "nhl_rest": "2027-01-02T16:10:07+00:00",
+   "soccer": "2027-01-02T16:10:07+00:00",
+   "soccer_btts": "2027-01-02T16:10:07+00:00",
+   "soccer_btts_cup": "2027-01-02T16:10:07+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2027-01-02T16:02:26+00:00",
-   "soccer_ftts": "2027-01-02T16:02:26+00:00",
-   "soccer_o15": "2027-01-02T16:02:26+00:00",
-   "soccer_o15_cup": "2026-12-31T10:48:17+00:00",
+   "soccer_corners": "2027-01-02T16:10:07+00:00",
+   "soccer_ftts": "2027-01-02T16:10:07+00:00",
+   "soccer_o15": "2027-01-02T16:10:07+00:00",
+   "soccer_o15_cup": "2027-01-02T16:10:07+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2027-01-02T16:02:26+00:00",
-   "soccer_o25_cup": "2026-12-31T10:48:17+00:00",
+   "soccer_o25": "2027-01-02T16:10:07+00:00",
+   "soccer_o25_cup": "2027-01-02T16:10:07+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2027-01-02T16:02:26+00:00",
-   "soccer_p05_cup": "2027-01-02T16:02:26+00:00",
+   "soccer_p05": "2027-01-02T16:10:07+00:00",
+   "soccer_p05_cup": "2027-01-02T16:10:07+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2027-01-02T16:02:26+00:00",
+   "soccer_team1": "2027-01-02T16:10:07+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2027-01-02T16:02:26+00:00",
+   "soccer_team2": "2027-01-02T16:10:07+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2027-01-02T16:02:26+00:00",
-   "soccer_u35_cup": "2026-12-31T10:48:17+00:00",
+   "soccer_u35": "2027-01-02T16:10:07+00:00",
+   "soccer_u35_cup": "2027-01-02T16:10:07+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2027-01-02T16:02:26+00:00",
+   "tennis": "2027-01-02T16:10:07+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -919,10 +919,10 @@
      "start": "2027-01-02T15:00:00+00:00"
     },
     "kalshi:27JAN02BOUAVL": {
-     "at": "2027-01-02T16:02:26.547057+00:00",
+     "at": "2027-01-02T16:10:06.559353+00:00",
      "label": "AFC Bournemouth v Aston Villa",
      "league": "Premier League",
-     "reason": "no clear favourite: 0.45 de-vigged, under 0.55",
+     "reason": "no clear favourite: 0.44 de-vigged, under 0.55",
      "start": "2027-01-02T17:30:00+00:00"
     },
     "kalshi:27JAN02BRIMUN": {
@@ -1159,7 +1159,7 @@
      "start": "2027-01-02T15:00:00+00:00"
     },
     "kalshi:27JAN02BOUAVL": {
-     "at": "2027-01-02T16:02:26.547371+00:00",
+     "at": "2027-01-02T16:10:06.559761+00:00",
      "label": "AFC Bournemouth v Aston Villa",
      "league": "Premier League",
      "reason": "no rung with a No ask of 0.60 or more and a No book 5c or tighter",
@@ -1667,7 +1667,7 @@
    }
   },
   "odds_api": {
-   "at": "2027-01-02T16:02:26+00:00",
+   "at": "2027-01-02T16:10:07+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1688,7 +1688,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 6466,
+  "runs": 6467,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1700,7 +1700,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2027-01-02T16:02:40+00:00"
+  "updated": "2027-01-02T16:10:17+00:00"
  },
  "quotes": [
   {
@@ -348587,7 +348587,7 @@
   },
   {
    "bet": true,
-   "close_at": "2027-01-02T16:02:26+00:00",
+   "close_at": "2027-01-02T16:10:06+00:00",
    "close_price": 0.37,
    "date": "2027-01-02",
    "edge": null,
@@ -348627,7 +348627,7 @@
   },
   {
    "bet": true,
-   "close_at": "2027-01-02T16:02:26+00:00",
+   "close_at": "2027-01-02T16:10:06+00:00",
    "close_price": 0.37,
    "date": "2027-01-02",
    "edge": null,
@@ -351069,7 +351069,7 @@
   },
   {
    "bet": true,
-   "close_at": "2027-01-02T16:02:26+00:00",
+   "close_at": "2027-01-02T16:10:06+00:00",
    "close_price": 0.37,
    "date": "2027-01-02",
    "edge": null,
@@ -351109,7 +351109,7 @@
   },
   {
    "bet": true,
-   "close_at": "2027-01-02T16:02:26+00:00",
+   "close_at": "2027-01-02T16:10:06+00:00",
    "close_price": 0.37,
    "date": "2027-01-02",
    "edge": null,
@@ -351177,6 +351177,226 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://kalshi.com/markets/kxaaagascdoh",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2027-01-03",
+   "edge": -0.03,
+   "espn_away": "Acad\u00e9mica de Coimbra",
+   "espn_home": "SC Farense",
+   "event": "KXTACAPORTBTTS-27JAN03FARAAC",
+   "id": "btts_market:KXTACAPORTBTTS-27JAN03FARAAC-BTTS",
+   "kalshi_title": "Reg Time: Both Teams To Score",
+   "label": "SC Farense v Acad\u00e9mica de Coimbra: both teams to score",
+   "league": "Ta\u00e7a de Portugal",
+   "liquidity": null,
+   "logged": "2027-01-02T16:10:06+00:00",
+   "market_id": "KXTACAPORTBTTS-27JAN03FARAAC-BTTS",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.59,
+   "price_b": 0.47,
+   "price_draw": null,
+   "prob_a": 0.56,
+   "result": null,
+   "settled": null,
+   "side_a": "Yes",
+   "side_b": "No",
+   "source": "btts_market",
+   "sport": "soccer_btts_cup",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2027-01-03T15:30:00+00:00",
+   "start_source": "espn",
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxtacaportbtts",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2027-01-03",
+   "edge": -0.03,
+   "espn_away": "Acad\u00e9mica de Coimbra",
+   "espn_home": "SC Farense",
+   "event": "KXTACAPORTTOTAL-27JAN03FARAAC",
+   "id": "goals_market:KXTACAPORTTOTAL-27JAN03FARAAC-2",
+   "kalshi_title": "Reg Time: Over 1.5 goals scored",
+   "label": "SC Farense v Acad\u00e9mica de Coimbra: over 1.5 goals",
+   "league": "Ta\u00e7a de Portugal",
+   "liquidity": null,
+   "logged": "2027-01-02T16:10:06+00:00",
+   "market_id": "KXTACAPORTTOTAL-27JAN03FARAAC-2",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.79,
+   "price_b": 0.27,
+   "price_draw": null,
+   "prob_a": 0.76,
+   "result": null,
+   "settled": null,
+   "side_a": "Yes",
+   "side_b": "No",
+   "source": "goals_market",
+   "sport": "soccer_o15_cup",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2027-01-03T15:30:00+00:00",
+   "start_source": "espn",
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxtacaporttotal",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2027-01-03",
+   "edge": -0.03,
+   "espn_away": "Acad\u00e9mica de Coimbra",
+   "espn_home": "SC Farense",
+   "event": "KXTACAPORTTOTAL-27JAN03FARAAC",
+   "id": "goals_market:KXTACAPORTTOTAL-27JAN03FARAAC-3",
+   "kalshi_title": "Reg Time: Over 2.5 goals scored",
+   "label": "SC Farense v Acad\u00e9mica de Coimbra: over 2.5 goals",
+   "league": "Ta\u00e7a de Portugal",
+   "liquidity": null,
+   "logged": "2027-01-02T16:10:06+00:00",
+   "market_id": "KXTACAPORTTOTAL-27JAN03FARAAC-3",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.55,
+   "price_b": 0.51,
+   "price_draw": null,
+   "prob_a": 0.52,
+   "result": null,
+   "settled": null,
+   "side_a": "Yes",
+   "side_b": "No",
+   "source": "goals_market",
+   "sport": "soccer_o25_cup",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2027-01-03T15:30:00+00:00",
+   "start_source": "espn",
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxtacaporttotal",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2027-01-03",
+   "edge": -0.03,
+   "espn_away": "Acad\u00e9mica de Coimbra",
+   "espn_home": "SC Farense",
+   "event": "KXTACAPORTTOTAL-27JAN03FARAAC",
+   "id": "goals_market:KXTACAPORTTOTAL-27JAN03FARAAC-4",
+   "kalshi_title": "Reg Time: Over 3.5 goals scored",
+   "label": "SC Farense v Acad\u00e9mica de Coimbra: over 3.5 goals",
+   "league": "Ta\u00e7a de Portugal",
+   "liquidity": null,
+   "logged": "2027-01-02T16:10:06+00:00",
+   "market_id": "KXTACAPORTTOTAL-27JAN03FARAAC-4",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.33,
+   "price_b": 0.73,
+   "price_draw": null,
+   "prob_a": 0.3,
+   "result": null,
+   "settled": null,
+   "side_a": "Yes",
+   "side_b": "No",
+   "source": "goals_market",
+   "sport": "soccer_u35_cup",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2027-01-03T15:30:00+00:00",
+   "start_source": "espn",
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxtacaporttotal",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2027-01-03",
+   "edge": -0.01,
+   "id": "polymarket_us:aec-atp-jacbra-seiwat-2027-01-02",
+   "label": "Jacob Bradshaw vs Seita Watanabe",
+   "liquidity": null,
+   "logged": "2027-01-02T16:10:06+00:00",
+   "market_id": "aec-atp-jacbra-seiwat-2027-01-02",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.87,
+   "price_b": 0.15,
+   "price_draw": null,
+   "prob_a": 0.86,
+   "result": null,
+   "settled": null,
+   "side_a": "Jacob Bradshaw",
+   "side_b": "Seita Watanabe",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.02,
+   "stake": 0.0,
+   "start": "2027-01-03T01:50:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "atpch",
+   "tour": "atpch",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/atp-jacbra-seiwat-2027-01-02",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2027-01-03",
+   "edge": 0.0,
+   "id": "cmd_market:KXAAAGASCDWV-27JAN03-SD",
+   "label": "Will gas prices show a small decrease?",
+   "liquidity": null,
+   "logged": "2027-01-02T16:10:06+00:00",
+   "market_id": "KXAAAGASCDWV-27JAN03-SD",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.44,
+   "price_b": 0.65,
+   "price_draw": null,
+   "prob_a": 0.44,
+   "result": null,
+   "settled": null,
+   "side_a": "Small decrease",
+   "side_b": "No",
+   "source": "cmd_market",
+   "sport": "commodities",
+   "spread": null,
+   "stake": 0.0,
+   "start": "2027-01-03T15:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxaaagascdwv",
    "venue": "kalshi_binary",
    "venue_start": null
   }
