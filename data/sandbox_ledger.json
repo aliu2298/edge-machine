@@ -8,13 +8,13 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 160,
-    "picked": 160
+    "offered": 180,
+    "picked": 180
    },
-   "kalshi_venue": 160
+   "kalshi_venue": 180
   },
   "commodities_fav": {
-   "kalshi_venue": 120
+   "kalshi_venue": 180
   },
   "cricket": {
    "kalshi_venue": 11,
@@ -33,10 +33,10 @@
    "kalshi_venue": 275
   },
   "economics": {
-   "kalshi_venue": 9
+   "kalshi_venue": 19
   },
   "finance": {
-   "kalshi_venue": 18
+   "kalshi_venue": 31
   },
   "mma": {
    "kalshi_venue": 0,
@@ -57,7 +57,7 @@
    "kalshi_venue": 34
   },
   "soccer": {
-   "kalshi_venue": 77,
+   "kalshi_venue": 83,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -292,18 +292,18 @@
    }
   },
   "tennis": {
-   "kalshi_venue": 37,
+   "kalshi_venue": 42,
    "polymarket_us": 40,
-   "polymarket_us_listed": 269,
-   "polymarket_us_priced": 84
+   "polymarket_us_listed": 271,
+   "polymarket_us_priced": 104
   },
   "tennis_combo": {
    "combo": 0,
    "legs": 0
   },
   "tennis_pmcombo": {
-   "combo": 4,
-   "legs": 4
+   "combo": 2,
+   "legs": 3
   }
  },
  "feed_status": {},
@@ -311,42 +311,42 @@
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
    "boxing": "2026-12-31T14:14:44+00:00",
-   "commodities": "2027-01-02T09:41:06+00:00",
-   "commodities_fav": "2027-01-02T09:41:06+00:00",
-   "cricket": "2027-01-02T09:41:06+00:00",
-   "crypto": "2027-01-02T09:41:06+00:00",
-   "crypto_fav": "2027-01-02T09:41:06+00:00",
-   "economics": "2027-01-02T09:41:06+00:00",
-   "finance": "2027-01-02T09:41:06+00:00",
+   "commodities": "2027-01-02T10:05:28+00:00",
+   "commodities_fav": "2027-01-02T10:05:28+00:00",
+   "cricket": "2027-01-02T10:05:28+00:00",
+   "crypto": "2027-01-02T10:05:28+00:00",
+   "crypto_fav": "2027-01-02T10:05:28+00:00",
+   "economics": "2027-01-02T10:05:28+00:00",
+   "finance": "2027-01-02T10:05:28+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2027-01-02T09:41:06+00:00",
-   "nhl_pl": "2027-01-02T09:41:06+00:00",
-   "nhl_rest": "2027-01-02T09:41:06+00:00",
-   "soccer": "2027-01-02T09:41:06+00:00",
-   "soccer_btts": "2027-01-02T09:41:06+00:00",
+   "nfl": "2027-01-02T10:05:28+00:00",
+   "nhl_pl": "2027-01-02T10:05:28+00:00",
+   "nhl_rest": "2027-01-02T10:05:28+00:00",
+   "soccer": "2027-01-02T10:05:28+00:00",
+   "soccer_btts": "2027-01-02T10:05:28+00:00",
    "soccer_btts_cup": "2026-12-31T10:48:17+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2027-01-02T09:41:06+00:00",
-   "soccer_ftts": "2027-01-02T09:41:06+00:00",
-   "soccer_o15": "2027-01-02T09:41:06+00:00",
+   "soccer_corners": "2027-01-02T10:05:28+00:00",
+   "soccer_ftts": "2027-01-02T10:05:28+00:00",
+   "soccer_o15": "2027-01-02T10:05:28+00:00",
    "soccer_o15_cup": "2026-12-31T10:48:17+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2027-01-02T09:41:06+00:00",
+   "soccer_o25": "2027-01-02T10:05:28+00:00",
    "soccer_o25_cup": "2026-12-31T10:48:17+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2027-01-02T09:41:06+00:00",
-   "soccer_p05_cup": "2027-01-02T09:41:06+00:00",
+   "soccer_p05": "2027-01-02T10:05:28+00:00",
+   "soccer_p05_cup": "2027-01-02T10:05:28+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2027-01-02T09:41:06+00:00",
+   "soccer_team1": "2027-01-02T10:05:28+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2027-01-02T09:41:06+00:00",
+   "soccer_team2": "2027-01-02T10:05:28+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2027-01-02T09:41:06+00:00",
+   "soccer_u35": "2027-01-02T10:05:28+00:00",
    "soccer_u35_cup": "2026-12-31T10:48:17+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2027-01-02T09:41:06+00:00",
+   "tennis": "2027-01-02T10:05:28+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -912,7 +912,7 @@
      "start": "2027-01-01T20:00:00+00:00"
     },
     "kalshi:27JAN02BRIMUN": {
-     "at": "2027-01-02T09:41:06.622028+00:00",
+     "at": "2027-01-02T10:05:28.049691+00:00",
      "label": "Brighton & Hove Albion v Manchester United",
      "league": "Premier League",
      "reason": "no clear favourite: 0.54 de-vigged, under 0.55",
@@ -1110,7 +1110,7 @@
      "start": "2026-12-30T19:30:00+00:00"
     },
     "kalshi:27JAN02BRIMUN": {
-     "at": "2027-01-02T09:41:06.622397+00:00",
+     "at": "2027-01-02T10:05:28.050201+00:00",
      "label": "Brighton & Hove Albion v Manchester United",
      "league": "Premier League",
      "reason": "no rung with a No ask of 0.60 or more and a No book 5c or tighter",
@@ -1604,7 +1604,7 @@
    }
   },
   "odds_api": {
-   "at": "2027-01-02T09:41:06+00:00",
+   "at": "2027-01-02T10:05:28+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1625,7 +1625,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 6434,
+  "runs": 6435,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1637,7 +1637,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2027-01-02T09:41:19+00:00"
+  "updated": "2027-01-02T10:05:40+00:00"
  },
  "quotes": [
   {
@@ -343128,8 +343128,8 @@
    "price_b": 0.34,
    "price_draw": null,
    "prob_a": 0.68,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2027-01-02T10:05:39+00:00",
    "side_a": "Bol, Jurriaan",
    "side_b": "Schot, Jari",
    "source": "polymarket_us",
@@ -343138,7 +343138,7 @@
    "stake": 0.0,
    "start": "2027-01-02T08:00:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "utr",
    "uncovered": null,
    "untraded": false,
@@ -344388,7 +344388,7 @@
   },
   {
    "bet": true,
-   "close_at": "2027-01-02T09:41:06+00:00",
+   "close_at": "2027-01-02T10:05:28+00:00",
    "close_price": 0.43,
    "date": "2027-01-02",
    "edge": null,
@@ -344600,7 +344600,7 @@
   },
   {
    "bet": true,
-   "close_at": "2027-01-02T09:41:06+00:00",
+   "close_at": "2027-01-02T10:05:28+00:00",
    "close_price": 0.37,
    "date": "2027-01-02",
    "edge": null,
@@ -344640,7 +344640,7 @@
   },
   {
    "bet": true,
-   "close_at": "2027-01-02T09:41:06+00:00",
+   "close_at": "2027-01-02T10:05:28+00:00",
    "close_price": 0.37,
    "date": "2027-01-02",
    "edge": null,
@@ -345852,6 +345852,172 @@
    "uncovered": null,
    "untraded": false,
    "url": "https://polymarket.us/event/atp-sasgue-mussik-2027-01-02",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2027-01-02",
+   "edge": -0.025,
+   "id": "polymarket_us:aec-atp-chacam-phihen-2027-01-02",
+   "label": "Charlie Camus vs Philip Henning",
+   "liquidity": null,
+   "logged": "2027-01-02T10:05:28+00:00",
+   "market_id": "aec-atp-chacam-phihen-2027-01-02",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.13,
+   "price_b": 0.92,
+   "price_draw": null,
+   "prob_a": 0.105,
+   "result": null,
+   "settled": null,
+   "side_a": "Charlie Camus",
+   "side_b": "Philip Henning",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.05,
+   "stake": 0.0,
+   "start": "2027-01-02T23:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/atp-chacam-phihen-2027-01-02",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2027-01-02",
+   "edge": -0.025,
+   "id": "polymarket_us:aec-atp-kilfel-lacmcf-2027-01-02",
+   "label": "Kilian Feldbausch vs Lachlan James McFadzean",
+   "liquidity": null,
+   "logged": "2027-01-02T10:05:28+00:00",
+   "market_id": "aec-atp-kilfel-lacmcf-2027-01-02",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.91,
+   "price_b": 0.14,
+   "price_draw": null,
+   "prob_a": 0.885,
+   "result": null,
+   "settled": null,
+   "side_a": "Kilian Feldbausch",
+   "side_b": "Lachlan James McFadzean",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.05,
+   "stake": 0.0,
+   "start": "2027-01-02T23:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/atp-kilfel-lacmcf-2027-01-02",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2027-01-02",
+   "edge": -0.02,
+   "id": "polymarket_us:aec-atp-jalsal-fonsam-2027-01-02",
+   "label": "Jalane Salaun-Ouillemon vs Fons van Sambeek",
+   "liquidity": null,
+   "logged": "2027-01-02T10:05:28+00:00",
+   "market_id": "aec-atp-jalsal-fonsam-2027-01-02",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.33,
+   "price_b": 0.71,
+   "price_draw": null,
+   "prob_a": 0.31,
+   "result": null,
+   "settled": null,
+   "side_a": "Jalane Salaun-Ouillemon",
+   "side_b": "Fons van Sambeek",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.04,
+   "stake": 0.0,
+   "start": "2027-01-02T23:30:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/atp-jalsal-fonsam-2027-01-02",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2027-01-02",
+   "edge": -0.025,
+   "id": "polymarket_us:aec-atp-yamsue-adibal-2027-01-02",
+   "label": "Yamato Sueoka vs Aditya Balsekar",
+   "liquidity": null,
+   "logged": "2027-01-02T10:05:28+00:00",
+   "market_id": "aec-atp-yamsue-adibal-2027-01-02",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.33,
+   "price_b": 0.72,
+   "price_draw": null,
+   "prob_a": 0.305,
+   "result": null,
+   "settled": null,
+   "side_a": "Yamato Sueoka",
+   "side_b": "Aditya Balsekar",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.05,
+   "stake": 0.0,
+   "start": "2027-01-02T23:30:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/atp-yamsue-adibal-2027-01-02",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2027-01-02",
+   "edge": -0.02,
+   "id": "polymarket_us:aec-wta-venval-jizsib-2027-01-02",
+   "label": "Vendula Valdmannova vs Jizelle Sibai",
+   "liquidity": null,
+   "logged": "2027-01-02T10:05:28+00:00",
+   "market_id": "aec-wta-venval-jizsib-2027-01-02",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.85,
+   "price_b": 0.19,
+   "price_draw": null,
+   "prob_a": 0.83,
+   "result": null,
+   "settled": null,
+   "side_a": "Vendula Valdmannova",
+   "side_b": "Jizelle Sibai",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.04,
+   "stake": 0.0,
+   "start": "2027-01-02T23:30:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "wta",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/wta-venval-jizsib-2027-01-02",
    "venue": "polymarket_us",
    "venue_start": null
   }
