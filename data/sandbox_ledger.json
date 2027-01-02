@@ -27,16 +27,16 @@
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 80,
+    "offered": 160,
     "picked": 0
    },
-   "kalshi_venue": 80
+   "kalshi_venue": 160
   },
   "economics": {
-   "kalshi_venue": 9
+   "kalshi_venue": 28
   },
   "finance": {
-   "kalshi_venue": 20
+   "kalshi_venue": 4
   },
   "mma": {
    "kalshi_venue": 0,
@@ -57,7 +57,7 @@
    "kalshi_venue": 34
   },
   "soccer": {
-   "kalshi_venue": 81,
+   "kalshi_venue": 94,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -86,11 +86,11 @@
   "soccer_corners": {
    "corners_fav_fade": {
     "offered": 133,
-    "picked": 1
+    "picked": 2
    },
    "corners_fav_fade_all": {
     "offered": 133,
-    "picked": 1
+    "picked": 4
    },
    "corners_market": {
     "offered": 133,
@@ -294,8 +294,8 @@
   "tennis": {
    "kalshi_venue": 41,
    "polymarket_us": 40,
-   "polymarket_us_listed": 271,
-   "polymarket_us_priced": 131
+   "polymarket_us_listed": 270,
+   "polymarket_us_priced": 133
   },
   "tennis_combo": {
    "combo": 0,
@@ -310,43 +310,43 @@
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2027-01-02T10:51:28+00:00",
-   "commodities": "2027-01-02T10:51:28+00:00",
-   "commodities_fav": "2027-01-02T10:51:28+00:00",
-   "cricket": "2027-01-02T10:51:28+00:00",
-   "crypto": "2027-01-02T10:51:28+00:00",
-   "crypto_fav": "2027-01-02T10:51:28+00:00",
-   "economics": "2027-01-02T10:51:28+00:00",
-   "finance": "2027-01-02T10:51:28+00:00",
+   "boxing": "2027-01-02T11:01:04+00:00",
+   "commodities": "2027-01-02T11:01:04+00:00",
+   "commodities_fav": "2027-01-02T11:01:04+00:00",
+   "cricket": "2027-01-02T11:01:04+00:00",
+   "crypto": "2027-01-02T11:01:04+00:00",
+   "crypto_fav": "2027-01-02T11:01:04+00:00",
+   "economics": "2027-01-02T11:01:04+00:00",
+   "finance": "2027-01-02T11:01:04+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2027-01-02T10:51:28+00:00",
-   "nhl_pl": "2027-01-02T10:51:28+00:00",
-   "nhl_rest": "2027-01-02T10:51:28+00:00",
-   "soccer": "2027-01-02T10:51:28+00:00",
-   "soccer_btts": "2027-01-02T10:51:28+00:00",
+   "nfl": "2027-01-02T11:01:04+00:00",
+   "nhl_pl": "2027-01-02T11:01:04+00:00",
+   "nhl_rest": "2027-01-02T11:01:04+00:00",
+   "soccer": "2027-01-02T11:01:04+00:00",
+   "soccer_btts": "2027-01-02T11:01:04+00:00",
    "soccer_btts_cup": "2026-12-31T10:48:17+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2027-01-02T10:51:28+00:00",
-   "soccer_ftts": "2027-01-02T10:51:28+00:00",
-   "soccer_o15": "2027-01-02T10:51:28+00:00",
+   "soccer_corners": "2027-01-02T11:01:04+00:00",
+   "soccer_ftts": "2027-01-02T11:01:04+00:00",
+   "soccer_o15": "2027-01-02T11:01:04+00:00",
    "soccer_o15_cup": "2026-12-31T10:48:17+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2027-01-02T10:51:28+00:00",
+   "soccer_o25": "2027-01-02T11:01:04+00:00",
    "soccer_o25_cup": "2026-12-31T10:48:17+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2027-01-02T10:51:28+00:00",
-   "soccer_p05_cup": "2027-01-02T10:51:28+00:00",
+   "soccer_p05": "2027-01-02T11:01:04+00:00",
+   "soccer_p05_cup": "2027-01-02T11:01:04+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2027-01-02T10:51:28+00:00",
+   "soccer_team1": "2027-01-02T11:01:04+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2027-01-02T10:51:28+00:00",
+   "soccer_team2": "2027-01-02T11:01:04+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2027-01-02T10:51:28+00:00",
+   "soccer_u35": "2027-01-02T11:01:04+00:00",
    "soccer_u35_cup": "2026-12-31T10:48:17+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2027-01-02T10:51:28+00:00",
+   "tennis": "2027-01-02T11:01:04+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -911,12 +911,40 @@
      "reason": "no clear favourite: 0.52 de-vigged, under 0.55",
      "start": "2027-01-01T20:00:00+00:00"
     },
+    "kalshi:27JAN02ARSIPS": {
+     "at": "2027-01-02T11:01:04.348208+00:00",
+     "label": "Arsenal v Ipswich Town",
+     "league": "Premier League",
+     "reason": "no rung with a No ask of 0.60 or more and a No book 5c or tighter",
+     "start": "2027-01-02T15:00:00+00:00"
+    },
     "kalshi:27JAN02BRIMUN": {
-     "at": "2027-01-02T10:51:28.092863+00:00",
+     "at": "2027-01-02T11:01:04.348208+00:00",
      "label": "Brighton & Hove Albion v Manchester United",
      "league": "Premier League",
      "reason": "no clear favourite: 0.54 de-vigged, under 0.55",
      "start": "2027-01-02T12:30:00+00:00"
+    },
+    "kalshi:27JAN02LFCCOV": {
+     "at": "2027-01-02T11:01:04.348208+00:00",
+     "label": "Liverpool v Coventry City",
+     "league": "Premier League",
+     "reason": "no rung with a No ask of 0.60 or more and a No book 5c or tighter",
+     "start": "2027-01-02T15:00:00+00:00"
+    },
+    "kalshi:27JAN02NFOFUL": {
+     "at": "2027-01-02T11:01:04.348208+00:00",
+     "label": "Nottingham Forest v Fulham",
+     "league": "Premier League",
+     "reason": "no clear favourite: 0.51 de-vigged, under 0.55",
+     "start": "2027-01-02T15:00:00+00:00"
+    },
+    "kalshi:27JAN02SUNHUL": {
+     "at": "2027-01-02T11:01:04.348208+00:00",
+     "label": "Sunderland v Hull City",
+     "league": "Premier League",
+     "reason": "no clear favourite: 0.47 de-vigged, under 0.55",
+     "start": "2027-01-02T15:00:00+00:00"
     }
    },
    "corners_fav_fade_all": {
@@ -1109,12 +1137,26 @@
      "reason": "no rung with a No ask of 0.60 or more and a No book 5c or tighter",
      "start": "2026-12-30T19:30:00+00:00"
     },
+    "kalshi:27JAN02ARSIPS": {
+     "at": "2027-01-02T11:01:04.348747+00:00",
+     "label": "Arsenal v Ipswich Town",
+     "league": "Premier League",
+     "reason": "no rung with a No ask of 0.60 or more and a No book 5c or tighter",
+     "start": "2027-01-02T15:00:00+00:00"
+    },
     "kalshi:27JAN02BRIMUN": {
-     "at": "2027-01-02T10:51:28.093323+00:00",
+     "at": "2027-01-02T11:01:04.348747+00:00",
      "label": "Brighton & Hove Albion v Manchester United",
      "league": "Premier League",
      "reason": "no rung with a No ask of 0.60 or more and a No book 5c or tighter",
      "start": "2027-01-02T12:30:00+00:00"
+    },
+    "kalshi:27JAN02LFCCOV": {
+     "at": "2027-01-02T11:01:04.348747+00:00",
+     "label": "Liverpool v Coventry City",
+     "league": "Premier League",
+     "reason": "no rung with a No ask of 0.60 or more and a No book 5c or tighter",
+     "start": "2027-01-02T15:00:00+00:00"
     }
    },
    "corners_fav_no": {
@@ -1604,7 +1646,7 @@
    }
   },
   "odds_api": {
-   "at": "2027-01-02T10:51:28+00:00",
+   "at": "2027-01-02T11:01:04+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1625,7 +1667,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 6439,
+  "runs": 6440,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1637,7 +1679,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2027-01-02T10:51:40+00:00"
+  "updated": "2027-01-02T11:01:23+00:00"
  },
  "quotes": [
   {
@@ -323330,8 +323372,8 @@
    "price_b": 0.23,
    "price_draw": null,
    "prob_a": 0.79,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2027-01-02T11:01:12+00:00",
    "side_a": "Coco Gauff",
    "side_b": "Yulia Putintseva",
    "source": "polymarket_us",
@@ -323340,7 +323382,7 @@
    "stake": 0.0,
    "start": "2027-01-02T09:00:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "wta",
    "uncovered": null,
    "untraded": false,
@@ -344388,7 +344430,7 @@
   },
   {
    "bet": true,
-   "close_at": "2027-01-02T10:51:28+00:00",
+   "close_at": "2027-01-02T11:01:04+00:00",
    "close_price": 0.42,
    "date": "2027-01-02",
    "edge": null,
@@ -344600,7 +344642,7 @@
   },
   {
    "bet": true,
-   "close_at": "2027-01-02T10:51:28+00:00",
+   "close_at": "2027-01-02T11:01:04+00:00",
    "close_price": 0.37,
    "date": "2027-01-02",
    "edge": null,
@@ -344640,7 +344682,7 @@
   },
   {
    "bet": true,
-   "close_at": "2027-01-02T10:51:28+00:00",
+   "close_at": "2027-01-02T11:01:04+00:00",
    "close_price": 0.37,
    "date": "2027-01-02",
    "edge": null,
@@ -346555,6 +346597,166 @@
    "untraded": false,
    "url": "https://polymarket.us/event/atp-taisac-chrsou-2027-01-02",
    "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": true,
+   "close_at": "2027-01-02T11:01:04+00:00",
+   "close_price": 0.35,
+   "date": "2027-01-02",
+   "edge": null,
+   "espn_away": "Crystal Palace",
+   "espn_home": "Brentford",
+   "event": "KXEPLCORNERS-27JAN02BRECRY",
+   "id": "corners_fav_fade:KXEPLCORNERS-27JAN02BRECRY-12",
+   "kalshi_title": "12+ corners",
+   "label": "Brentford v Crystal Palace: 12+ corners",
+   "league": "Premier League",
+   "liquidity": null,
+   "logged": "2027-01-02T11:01:04+00:00",
+   "market_id": "KXEPLCORNERS-27JAN02BRECRY-12",
+   "pick": "a",
+   "pnl": 0.0,
+   "price": 0.35,
+   "price_a": 0.35,
+   "price_b": 0.67,
+   "price_draw": null,
+   "prob_a": null,
+   "result": null,
+   "settled": null,
+   "side_a": "Yes",
+   "side_b": "No",
+   "source": "corners_fav_fade",
+   "sport": "soccer_corners",
+   "spread": null,
+   "stake": 100.0,
+   "start": "2027-01-02T15:00:00+00:00",
+   "start_source": "espn",
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxeplcorners",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": true,
+   "close_at": "2027-01-02T11:01:04+00:00",
+   "close_price": 0.35,
+   "date": "2027-01-02",
+   "edge": null,
+   "espn_away": "Crystal Palace",
+   "espn_home": "Brentford",
+   "event": "KXEPLCORNERS-27JAN02BRECRY",
+   "id": "corners_fav_fade_all:KXEPLCORNERS-27JAN02BRECRY-12",
+   "kalshi_title": "12+ corners",
+   "label": "Brentford v Crystal Palace: 12+ corners",
+   "league": "Premier League",
+   "liquidity": null,
+   "logged": "2027-01-02T11:01:04+00:00",
+   "market_id": "KXEPLCORNERS-27JAN02BRECRY-12",
+   "pick": "a",
+   "pnl": 0.0,
+   "price": 0.35,
+   "price_a": 0.35,
+   "price_b": 0.67,
+   "price_draw": null,
+   "prob_a": null,
+   "result": null,
+   "settled": null,
+   "side_a": "Yes",
+   "side_b": "No",
+   "source": "corners_fav_fade_all",
+   "sport": "soccer_corners",
+   "spread": null,
+   "stake": 100.0,
+   "start": "2027-01-02T15:00:00+00:00",
+   "start_source": "espn",
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxeplcorners",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": true,
+   "close_at": "2027-01-02T11:01:04+00:00",
+   "close_price": 0.34,
+   "date": "2027-01-02",
+   "edge": null,
+   "espn_away": "Fulham",
+   "espn_home": "Nottingham Forest",
+   "event": "KXEPLCORNERS-27JAN02NFOFUL",
+   "id": "corners_fav_fade_all:KXEPLCORNERS-27JAN02NFOFUL-11",
+   "kalshi_title": "11+ corners",
+   "label": "Nottingham Forest v Fulham: 11+ corners",
+   "league": "Premier League",
+   "liquidity": null,
+   "logged": "2027-01-02T11:01:04+00:00",
+   "market_id": "KXEPLCORNERS-27JAN02NFOFUL-11",
+   "pick": "a",
+   "pnl": 0.0,
+   "price": 0.34,
+   "price_a": 0.34,
+   "price_b": 0.67,
+   "price_draw": null,
+   "prob_a": null,
+   "result": null,
+   "settled": null,
+   "side_a": "Yes",
+   "side_b": "No",
+   "source": "corners_fav_fade_all",
+   "sport": "soccer_corners",
+   "spread": null,
+   "stake": 100.0,
+   "start": "2027-01-02T15:00:00+00:00",
+   "start_source": "espn",
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxeplcorners",
+   "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": true,
+   "close_at": "2027-01-02T11:01:04+00:00",
+   "close_price": 0.37,
+   "date": "2027-01-02",
+   "edge": null,
+   "espn_away": "Hull City",
+   "espn_home": "Sunderland",
+   "event": "KXEPLCORNERS-27JAN02SUNHUL",
+   "id": "corners_fav_fade_all:KXEPLCORNERS-27JAN02SUNHUL-11",
+   "kalshi_title": "11+ corners",
+   "label": "Sunderland v Hull City: 11+ corners",
+   "league": "Premier League",
+   "liquidity": null,
+   "logged": "2027-01-02T11:01:04+00:00",
+   "market_id": "KXEPLCORNERS-27JAN02SUNHUL-11",
+   "pick": "a",
+   "pnl": 0.0,
+   "price": 0.37,
+   "price_a": 0.37,
+   "price_b": 0.65,
+   "price_draw": null,
+   "prob_a": null,
+   "result": null,
+   "settled": null,
+   "side_a": "Yes",
+   "side_b": "No",
+   "source": "corners_fav_fade_all",
+   "sport": "soccer_corners",
+   "spread": null,
+   "stake": 100.0,
+   "start": "2027-01-02T15:00:00+00:00",
+   "start_source": "espn",
+   "status": "open",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://kalshi.com/markets/kxeplcorners",
+   "venue": "kalshi_binary",
    "venue_start": null
   }
  ],
