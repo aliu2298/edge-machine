@@ -2471,6 +2471,11 @@
    "entries": "entered",
    "pool": "entered"
   },
+  "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXBTCD-27JAN0217-T47749.99\", \"b\"]]": {
+   "at": "2027-01-02T18:35:15.202123+00:00",
+   "entries": "entered",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-26DEC0417-T1579.99\", \"b\"]]": {
    "at": "2026-12-04T19:16:50.000334+00:00",
    "entries": "entered",
@@ -18291,11 +18296,98 @@
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
    "status": "open"
+  },
+  {
+   "contract": "KXBTCD-27JAN0217-T47749.99",
+   "entered_at": "2027-01-02T18:35:15.202123+00:00",
+   "entities": [
+    "Bitcoin"
+   ],
+   "id": "superpack:[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXBTCD-27JAN0217-T47749.99\", \"b\"]]",
+   "lane": "crypto_fav_band_below",
+   "logged": "2027-01-02T18:35:00+00:00",
+   "matched": [
+    "Bitcoin"
+   ],
+   "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXBTCD-27JAN0217-T47749.99\", \"b\"]]",
+   "price": 0.71,
+   "profit": null,
+   "scope": "crypto_fav",
+   "settled": null,
+   "side": "b",
+   "snapshot": {
+    "as_of": "2027-01-02T18:35:00+00:00",
+    "names": [
+     {
+      "bets": 18,
+      "name": "Liverpool",
+      "profit": 12.1955,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 22,
+      "name": "Hull City",
+      "profit": 12.1034,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 16,
+      "name": "AFC Bournemouth",
+      "profit": 11.0974,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Real Sociedad",
+      "profit": 8.9028,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 16,
+      "name": "Tottenham Hotspur",
+      "profit": 7.9448,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Real Betis",
+      "profit": 6.8449,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Bayern Munich",
+      "profit": 4.9664,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Espanyol",
+      "profit": 4.8744,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 13,
+      "name": "Getafe",
+      "profit": 4.8339,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 69,
+      "name": "Bitcoin",
+      "profit": 4.499,
+      "sport": "Crypto"
+     }
+    ]
+   },
+   "sport": "Crypto",
+   "src": "sandbox",
+   "status": "open"
   }
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2027-01-02T18:23:48.888655+00:00",
+ "last_run": "2027-01-02T18:35:15.202123+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -50961,6 +51053,29 @@
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXBTCD-27JAN0217-T47749.99",
+   "entered_at": "2027-01-02T18:35:15.202123+00:00",
+   "entities": [
+    "Bitcoin"
+   ],
+   "id": "superpack:[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXBTCD-27JAN0217-T47749.99\", \"b\"]]",
+   "lane": "crypto_fav_band_below",
+   "logged": "2027-01-02T18:35:00+00:00",
+   "matched": [
+    "Bitcoin"
+   ],
+   "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXBTCD-27JAN0217-T47749.99\", \"b\"]]",
+   "price": 0.71,
+   "profit": null,
+   "scope": "crypto_fav",
+   "settled": null,
+   "side": "b",
+   "snapshot": null,
+   "sport": "Crypto",
+   "src": "sandbox",
    "status": "open"
   }
  ],
