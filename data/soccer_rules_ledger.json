@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2027-01-02T16:32:12.182693+00:00",
+ "last_run": "2027-01-02T17:16:53.245832+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -5218,11 +5218,14 @@
      "line": 2.5,
      "logged": "2027-01-02T13:31:54.044430+00:00",
      "match": "Arsenal v Ipswich Town",
+     "payout": 1.0,
      "price": 0.37,
+     "profit": 158.85,
      "rule": "B5X",
+     "settled": "2027-01-02T17:16:53.245832+00:00",
      "side": "no",
      "start": "2027-01-02T15:00Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXEPLTOTAL-27JAN02ARSIPS-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Arsenal v Ipswich Town \u00b7 Under 2.5 NO 0.37"
@@ -5241,11 +5244,14 @@
      "line": 2.5,
      "logged": "2027-01-02T13:31:54.044430+00:00",
      "match": "Brentford v Crystal Palace",
+     "payout": 0.0,
      "price": 0.42,
+     "profit": -100.0,
      "rule": "B5X",
+     "settled": "2027-01-02T17:16:53.245832+00:00",
      "side": "no",
      "start": "2027-01-02T15:00Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXEPLTOTAL-27JAN02BRECRY-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Brentford v Crystal Palace \u00b7 Under 2.5 NO 0.42"
@@ -5264,11 +5270,14 @@
      "line": 2.5,
      "logged": "2027-01-02T13:31:54.044430+00:00",
      "match": "Liverpool v Coventry City",
+     "payout": 0.0,
      "price": 0.27,
+     "profit": -100.0,
      "rule": "B5X",
+     "settled": "2027-01-02T17:16:53.245832+00:00",
      "side": "no",
      "start": "2027-01-02T15:00Z",
-     "status": "open",
+     "status": "lost",
      "ticker": "KXEPLTOTAL-27JAN02LFCCOV-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Liverpool v Coventry City \u00b7 Under 2.5 NO 0.27"
@@ -5287,11 +5296,14 @@
      "line": 2.5,
      "logged": "2027-01-02T13:31:54.044430+00:00",
      "match": "Nottingham Forest v Fulham",
+     "payout": 1.0,
      "price": 0.56,
+     "profit": 73.24,
      "rule": "B5X",
+     "settled": "2027-01-02T17:16:53.245832+00:00",
      "side": "no",
      "start": "2027-01-02T15:00Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXEPLTOTAL-27JAN02NFOFUL-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Nottingham Forest v Fulham \u00b7 Under 2.5 NO 0.56"
@@ -5310,11 +5322,14 @@
      "line": 2.5,
      "logged": "2027-01-02T13:31:54.044430+00:00",
      "match": "Sunderland v Hull City",
+     "payout": 1.0,
      "price": 0.65,
+     "profit": 50.17,
      "rule": "B5X",
+     "settled": "2027-01-02T17:16:53.245832+00:00",
      "side": "no",
      "start": "2027-01-02T15:00Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXEPLTOTAL-27JAN02SUNHUL-3",
      "title": "Will over 2.5 goals be scored?",
      "why": "Sunderland v Hull City \u00b7 Under 2.5 NO 0.65"
@@ -10698,11 +10713,14 @@
      "line": 3.5,
      "logged": "2027-01-02T13:47:00.861516+00:00",
      "match": "Levante v Valencia",
+     "payout": 1.0,
      "price": 0.77,
+     "profit": 27.81,
      "rule": "X-LaLiga-3.5-no",
+     "settled": "2027-01-02T17:16:53.245832+00:00",
      "side": "no",
      "start": "2027-01-02T15:15Z",
-     "status": "open",
+     "status": "won",
      "ticker": "KXLALIGATOTAL-27JAN02LEVVCF-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Levante v Valencia \u00b7 Under 3.5 NO 0.77"
@@ -13178,14 +13196,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-29T21:02:18.547161+00:00",
-   "candidates": 0,
-   "due": 0,
-   "labelled": 0,
-   "matched": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-29T22:01:59.312550+00:00",
    "candidates": 0,
    "due": 0,
@@ -13583,6 +13593,14 @@
    "due": 3,
    "labelled": 3,
    "matched": 3,
+   "new": 0
+  },
+  {
+   "at": "2027-01-02T17:16:53.245832+00:00",
+   "candidates": 0,
+   "due": 0,
+   "labelled": 0,
+   "matched": 0,
    "new": 0
   }
  ],
