@@ -8,13 +8,13 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 220,
-    "picked": 220
+    "offered": 325,
+    "picked": 325
    },
-   "kalshi_venue": 220
+   "kalshi_venue": 325
   },
   "commodities_fav": {
-   "kalshi_venue": 120
+   "kalshi_venue": 240
   },
   "cricket": {
    "kalshi_venue": 11,
@@ -27,16 +27,16 @@
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 235,
-    "picked": 1
+    "offered": 275,
+    "picked": 0
    },
-   "kalshi_venue": 235
+   "kalshi_venue": 275
   },
   "economics": {
    "kalshi_venue": 34
   },
   "finance": {
-   "kalshi_venue": 30
+   "kalshi_venue": 15
   },
   "mma": {
    "kalshi_venue": 0,
@@ -57,7 +57,7 @@
    "kalshi_venue": 33
   },
   "soccer": {
-   "kalshi_venue": 78,
+   "kalshi_venue": 63,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -86,11 +86,11 @@
   "soccer_corners": {
    "corners_fav_fade": {
     "offered": 63,
-    "picked": 1
+    "picked": 0
    },
    "corners_fav_fade_all": {
     "offered": 63,
-    "picked": 1
+    "picked": 0
    },
    "corners_market": {
     "offered": 63,
@@ -295,7 +295,7 @@
    "kalshi_venue": 67,
    "polymarket_us": 40,
    "polymarket_us_listed": 339,
-   "polymarket_us_priced": 179
+   "polymarket_us_priced": 178
   },
   "tennis_combo": {
    "combo": 0,
@@ -310,43 +310,43 @@
  "meta": {
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
-   "boxing": "2027-01-02T19:48:52+00:00",
-   "commodities": "2027-01-02T19:48:52+00:00",
-   "commodities_fav": "2027-01-02T19:48:52+00:00",
-   "cricket": "2027-01-02T19:48:52+00:00",
-   "crypto": "2027-01-02T19:48:52+00:00",
-   "crypto_fav": "2027-01-02T19:48:52+00:00",
-   "economics": "2027-01-02T19:48:52+00:00",
-   "finance": "2027-01-02T19:48:52+00:00",
+   "boxing": "2027-01-02T20:00:24+00:00",
+   "commodities": "2027-01-02T20:00:24+00:00",
+   "commodities_fav": "2027-01-02T20:00:24+00:00",
+   "cricket": "2027-01-02T20:00:24+00:00",
+   "crypto": "2027-01-02T20:00:24+00:00",
+   "crypto_fav": "2027-01-02T20:00:24+00:00",
+   "economics": "2027-01-02T20:00:24+00:00",
+   "finance": "2027-01-02T20:00:24+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2027-01-02T19:48:52+00:00",
-   "nhl_pl": "2027-01-02T19:48:52+00:00",
-   "nhl_rest": "2027-01-02T19:48:52+00:00",
-   "soccer": "2027-01-02T19:48:52+00:00",
-   "soccer_btts": "2027-01-02T19:48:52+00:00",
-   "soccer_btts_cup": "2027-01-02T19:48:52+00:00",
+   "nfl": "2027-01-02T20:00:24+00:00",
+   "nhl_pl": "2027-01-02T20:00:24+00:00",
+   "nhl_rest": "2027-01-02T20:00:24+00:00",
+   "soccer": "2027-01-02T20:00:24+00:00",
+   "soccer_btts": "2027-01-02T20:00:24+00:00",
+   "soccer_btts_cup": "2027-01-02T20:00:24+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2027-01-02T19:48:52+00:00",
-   "soccer_ftts": "2027-01-02T19:48:52+00:00",
-   "soccer_o15": "2027-01-02T19:48:52+00:00",
-   "soccer_o15_cup": "2027-01-02T19:48:52+00:00",
+   "soccer_corners": "2027-01-02T20:00:24+00:00",
+   "soccer_ftts": "2027-01-02T20:00:24+00:00",
+   "soccer_o15": "2027-01-02T20:00:24+00:00",
+   "soccer_o15_cup": "2027-01-02T20:00:24+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2027-01-02T19:48:52+00:00",
-   "soccer_o25_cup": "2027-01-02T19:48:52+00:00",
+   "soccer_o25": "2027-01-02T20:00:24+00:00",
+   "soccer_o25_cup": "2027-01-02T20:00:24+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2027-01-02T19:48:52+00:00",
-   "soccer_p05_cup": "2027-01-02T19:48:52+00:00",
+   "soccer_p05": "2027-01-02T20:00:24+00:00",
+   "soccer_p05_cup": "2027-01-02T20:00:24+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2027-01-02T19:48:52+00:00",
+   "soccer_team1": "2027-01-02T20:00:24+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2027-01-02T19:48:52+00:00",
+   "soccer_team2": "2027-01-02T20:00:24+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2027-01-02T19:48:52+00:00",
-   "soccer_u35_cup": "2027-01-02T19:48:52+00:00",
+   "soccer_u35": "2027-01-02T20:00:24+00:00",
+   "soccer_u35_cup": "2027-01-02T20:00:24+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2027-01-02T19:48:52+00:00",
+   "tennis": "2027-01-02T20:00:24+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -1667,7 +1667,7 @@
    }
   },
   "odds_api": {
-   "at": "2027-01-02T19:48:52+00:00",
+   "at": "2027-01-02T20:00:24+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1688,7 +1688,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 6485,
+  "runs": 6486,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1700,7 +1700,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2027-01-02T19:49:03+00:00"
+  "updated": "2027-01-02T20:00:36+00:00"
  },
  "quotes": [
   {
@@ -337985,7 +337985,7 @@
   },
   {
    "bet": true,
-   "close_at": "2027-01-02T19:48:52+00:00",
+   "close_at": "2027-01-02T19:50:54+00:00",
    "close_price": 0.39,
    "date": "2027-01-02",
    "edge": null,
@@ -338025,7 +338025,7 @@
   },
   {
    "bet": true,
-   "close_at": "2027-01-02T19:48:52+00:00",
+   "close_at": "2027-01-02T19:50:54+00:00",
    "close_price": 0.39,
    "date": "2027-01-02",
    "edge": null,
@@ -339460,7 +339460,7 @@
   },
   {
    "bet": true,
-   "close_at": "2027-01-02T19:48:52+00:00",
+   "close_at": "2027-01-02T20:00:24+00:00",
    "close_price": 0.95,
    "date": "2027-01-02",
    "edge": null,
@@ -339528,8 +339528,8 @@
   },
   {
    "bet": true,
-   "close_at": "2027-01-02T19:48:52+00:00",
-   "close_price": 0.92,
+   "close_at": "2027-01-02T20:00:24+00:00",
+   "close_price": 0.9,
    "date": "2027-01-02",
    "edge": null,
    "id": "crypto_fav_band_below:KXETHD-27JAN0217-T1519.99",
@@ -339697,8 +339697,8 @@
   },
   {
    "bet": true,
-   "close_at": "2027-01-02T19:40:21+00:00",
-   "close_price": 0.64,
+   "close_at": "2027-01-02T20:00:24+00:00",
+   "close_price": 0.65,
    "date": "2027-01-02",
    "edge": null,
    "id": "crypto_fav_band_below:KXXRPD-27JAN0217-T0.7199",
