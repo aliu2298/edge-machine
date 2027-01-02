@@ -73,9 +73,9 @@
    },
    {
     "median": 0.5,
-    "n": 24,
+    "n": 25,
     "name": "Atl\u00e9tico Madrid",
-    "rate": 0.625,
+    "rate": 0.64,
     "safe": 0.5
    },
    {
@@ -626,9 +626,9 @@
    },
    {
     "median": -0.5,
-    "n": 17,
+    "n": 18,
     "name": "Rayo Vallecano",
-    "rate": 0.3529,
+    "rate": 0.3333,
     "safe": null
    },
    {
@@ -1111,9 +1111,9 @@
    },
    {
     "median": 0.5,
-    "n": 24,
+    "n": 25,
     "name": "Atl\u00e9tico Madrid",
-    "rate": 0.75,
+    "rate": 0.76,
     "safe": 4.5
    },
    {
@@ -1244,9 +1244,9 @@
    },
    {
     "median": 0.5,
-    "n": 17,
+    "n": 18,
     "name": "Rayo Vallecano",
-    "rate": 0.7059,
+    "rate": 0.7222,
     "safe": 5.5
    },
    {
@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2027-01-02",
- "last_run": "2027-01-02T14:36:05.674647+00:00",
+ "last_run": "2027-01-02T15:15:40.275864+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -14920,11 +14920,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-24T18:49:37.685027+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-24T23:30:15.647340+00:00",
    "due": 0,
    "new": 0
@@ -15173,10 +15168,14 @@
    "at": "2027-01-02T14:36:05.674647+00:00",
    "due": 1,
    "new": 0
+  },
+  {
+   "at": "2027-01-02T15:15:40.275864+00:00",
+   "due": 1,
+   "new": 0
   }
  ],
  "schedule": [
-  "2027-01-02T15:00Z",
   "2027-01-02T15:15Z",
   "2027-01-02T16:00Z",
   "2027-01-02T17:00Z",
@@ -15232,10 +15231,10 @@
    },
    {
     "hits": 6,
-    "n": 17,
+    "n": 18,
     "name": "Rayo Vallecano",
     "qualifies": false,
-    "rate": 0.35294117647058826,
+    "rate": 0.3333333333333333,
     "since": null
    },
    {
@@ -15287,11 +15286,11 @@
     "since": null
    },
    {
-    "hits": 15,
-    "n": 24,
+    "hits": 16,
+    "n": 25,
     "name": "Atl\u00e9tico Madrid",
     "qualifies": false,
-    "rate": 0.625,
+    "rate": 0.64,
     "since": null
    },
    {
@@ -16121,11 +16120,11 @@
     "since": null
    },
    {
-    "hits": 12,
-    "n": 17,
+    "hits": 13,
+    "n": 18,
     "name": "Rayo Vallecano",
     "qualifies": false,
-    "rate": 0.7058823529411765,
+    "rate": 0.7222222222222222,
     "since": null
    },
    {
@@ -16177,11 +16176,11 @@
     "since": null
    },
    {
-    "hits": 18,
-    "n": 24,
+    "hits": 19,
+    "n": 25,
     "name": "Atl\u00e9tico Madrid",
     "qualifies": false,
-    "rate": 0.75,
+    "rate": 0.76,
     "since": null
    },
    {
