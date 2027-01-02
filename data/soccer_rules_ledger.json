@@ -1,6 +1,6 @@
 {
  "error": null,
- "last_run": "2027-01-02T18:16:52.755373+00:00",
+ "last_run": "2027-01-02T18:32:08.394816+00:00",
  "rules": {
   "A1": {
    "picks": [
@@ -10770,6 +10770,29 @@
      "ticker": "KXLALIGATOTAL-27JAN02RSOOSA-4",
      "title": "Will over 3.5 goals be scored?",
      "why": "Real Sociedad v Osasuna \u00b7 Under 3.5 NO 0.64"
+    },
+    {
+     "ask": 0.6,
+     "bid": 0.59,
+     "event": "KXLALIGATOTAL-27JAN02ESPBAR",
+     "group": "B",
+     "id": "X-LaLiga-3.5-no:KXLALIGATOTAL-27JAN02ESPBAR",
+     "labels": {
+      "away": "O+D-",
+      "home": "O-D-"
+     },
+     "league": "La Liga",
+     "line": 3.5,
+     "logged": "2027-01-02T18:32:08.394816+00:00",
+     "match": "Espanyol v Barcelona",
+     "price": 0.41,
+     "rule": "X-LaLiga-3.5-no",
+     "side": "no",
+     "start": "2027-01-02T20:00Z",
+     "status": "open",
+     "ticker": "KXLALIGATOTAL-27JAN02ESPBAR-4",
+     "title": "Will over 3.5 goals be scored?",
+     "why": "Espanyol v Barcelona \u00b7 Under 3.5 NO 0.41"
     }
    ]
   },
@@ -13242,14 +13265,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-30T18:01:55.175325+00:00",
-   "candidates": 5,
-   "due": 5,
-   "labelled": 5,
-   "matched": 5,
-   "new": 6
-  },
-  {
    "at": "2026-12-30T18:17:10.215173+00:00",
    "candidates": 5,
    "due": 11,
@@ -13648,6 +13663,14 @@
    "labelled": 1,
    "matched": 1,
    "new": 2
+  },
+  {
+   "at": "2027-01-02T18:32:08.394816+00:00",
+   "candidates": 2,
+   "due": 6,
+   "labelled": 6,
+   "matched": 2,
+   "new": 1
   }
  ],
  "version": "soccer-rules-v1"
