@@ -2,12 +2,12 @@
  "balances": {
   "kalshi": "OK",
   "polymarket": "unknown",
-  "read_at": "2027-01-01T00:08",
+  "read_at": "2027-01-02T00:02",
   "rule": "LOW under the threshold set on the server"
  },
  "engine": {
-  "beat_age_s": 85,
-  "cycle": 153,
+  "beat_age_s": 32,
+  "cycle": 159,
   "last_error": null,
   "mode": "LIVE",
   "service_active": true,
@@ -112,17 +112,17 @@
  "orders_24h": {},
  "pnl_sign": {
   "today": "flat",
-  "yesterday": "up"
+  "yesterday": "unknown"
  },
- "published_at": "2027-01-01T23:23:01+00:00",
+ "published_at": "2027-01-02T00:23:02+00:00",
  "schema": 1,
  "security": {
-  "checked_age_min": 2,
+  "checked_age_min": 3,
   "reasons": [],
   "status": "green"
  },
  "server": {
-  "backup_age_h": 16.9,
+  "backup_age_h": 17.9,
   "disk_pct": 45,
   "jobs": {
    "bot-backup": {
@@ -138,6 +138,6 @@
     "timer": "active"
    }
   },
-  "mem_free_mb": 505
+  "mem_free_mb": 500
  }
 }
