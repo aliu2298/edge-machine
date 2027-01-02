@@ -8,13 +8,13 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 180,
-    "picked": 180
+    "offered": 160,
+    "picked": 160
    },
-   "kalshi_venue": 180
+   "kalshi_venue": 160
   },
   "commodities_fav": {
-   "kalshi_venue": 180
+   "kalshi_venue": 120
   },
   "cricket": {
    "kalshi_venue": 11,
@@ -27,16 +27,16 @@
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 195,
+    "offered": 275,
     "picked": 0
    },
-   "kalshi_venue": 195
+   "kalshi_venue": 275
   },
   "economics": {
    "kalshi_venue": 9
   },
   "finance": {
-   "kalshi_venue": 30
+   "kalshi_venue": 18
   },
   "mma": {
    "kalshi_venue": 0,
@@ -57,7 +57,7 @@
    "kalshi_venue": 34
   },
   "soccer": {
-   "kalshi_venue": 74,
+   "kalshi_venue": 77,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -292,10 +292,10 @@
    }
   },
   "tennis": {
-   "kalshi_venue": 39,
+   "kalshi_venue": 37,
    "polymarket_us": 40,
-   "polymarket_us_listed": 270,
-   "polymarket_us_priced": 92
+   "polymarket_us_listed": 269,
+   "polymarket_us_priced": 84
   },
   "tennis_combo": {
    "combo": 0,
@@ -303,7 +303,7 @@
   },
   "tennis_pmcombo": {
    "combo": 4,
-   "legs": 5
+   "legs": 4
   }
  },
  "feed_status": {},
@@ -311,42 +311,42 @@
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
    "boxing": "2026-12-31T14:14:44+00:00",
-   "commodities": "2027-01-02T09:32:28+00:00",
-   "commodities_fav": "2027-01-02T09:32:28+00:00",
-   "cricket": "2027-01-02T09:32:28+00:00",
-   "crypto": "2027-01-02T09:32:28+00:00",
-   "crypto_fav": "2027-01-02T09:32:28+00:00",
-   "economics": "2027-01-02T09:32:28+00:00",
-   "finance": "2027-01-02T09:32:28+00:00",
+   "commodities": "2027-01-02T09:41:06+00:00",
+   "commodities_fav": "2027-01-02T09:41:06+00:00",
+   "cricket": "2027-01-02T09:41:06+00:00",
+   "crypto": "2027-01-02T09:41:06+00:00",
+   "crypto_fav": "2027-01-02T09:41:06+00:00",
+   "economics": "2027-01-02T09:41:06+00:00",
+   "finance": "2027-01-02T09:41:06+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2027-01-02T09:32:28+00:00",
-   "nhl_pl": "2027-01-02T09:32:28+00:00",
-   "nhl_rest": "2027-01-02T09:32:28+00:00",
-   "soccer": "2027-01-02T09:32:28+00:00",
-   "soccer_btts": "2027-01-02T09:32:28+00:00",
+   "nfl": "2027-01-02T09:41:06+00:00",
+   "nhl_pl": "2027-01-02T09:41:06+00:00",
+   "nhl_rest": "2027-01-02T09:41:06+00:00",
+   "soccer": "2027-01-02T09:41:06+00:00",
+   "soccer_btts": "2027-01-02T09:41:06+00:00",
    "soccer_btts_cup": "2026-12-31T10:48:17+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2027-01-02T09:32:28+00:00",
-   "soccer_ftts": "2027-01-02T09:32:28+00:00",
-   "soccer_o15": "2027-01-02T09:32:28+00:00",
+   "soccer_corners": "2027-01-02T09:41:06+00:00",
+   "soccer_ftts": "2027-01-02T09:41:06+00:00",
+   "soccer_o15": "2027-01-02T09:41:06+00:00",
    "soccer_o15_cup": "2026-12-31T10:48:17+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2027-01-02T09:32:28+00:00",
+   "soccer_o25": "2027-01-02T09:41:06+00:00",
    "soccer_o25_cup": "2026-12-31T10:48:17+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2027-01-02T09:32:28+00:00",
-   "soccer_p05_cup": "2027-01-02T09:32:28+00:00",
+   "soccer_p05": "2027-01-02T09:41:06+00:00",
+   "soccer_p05_cup": "2027-01-02T09:41:06+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2027-01-02T09:32:28+00:00",
+   "soccer_team1": "2027-01-02T09:41:06+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2027-01-02T09:32:28+00:00",
+   "soccer_team2": "2027-01-02T09:41:06+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2027-01-02T09:32:28+00:00",
+   "soccer_u35": "2027-01-02T09:41:06+00:00",
    "soccer_u35_cup": "2026-12-31T10:48:17+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2027-01-02T09:32:28+00:00",
+   "tennis": "2027-01-02T09:41:06+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -912,7 +912,7 @@
      "start": "2027-01-01T20:00:00+00:00"
     },
     "kalshi:27JAN02BRIMUN": {
-     "at": "2027-01-02T09:32:27.804013+00:00",
+     "at": "2027-01-02T09:41:06.622028+00:00",
      "label": "Brighton & Hove Albion v Manchester United",
      "league": "Premier League",
      "reason": "no clear favourite: 0.54 de-vigged, under 0.55",
@@ -1110,7 +1110,7 @@
      "start": "2026-12-30T19:30:00+00:00"
     },
     "kalshi:27JAN02BRIMUN": {
-     "at": "2027-01-02T09:32:27.804421+00:00",
+     "at": "2027-01-02T09:41:06.622397+00:00",
      "label": "Brighton & Hove Albion v Manchester United",
      "league": "Premier League",
      "reason": "no rung with a No ask of 0.60 or more and a No book 5c or tighter",
@@ -1604,7 +1604,7 @@
    }
   },
   "odds_api": {
-   "at": "2027-01-02T09:32:28+00:00",
+   "at": "2027-01-02T09:41:06+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1625,7 +1625,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 6433,
+  "runs": 6434,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1637,7 +1637,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2027-01-02T09:32:40+00:00"
+  "updated": "2027-01-02T09:41:19+00:00"
  },
  "quotes": [
   {
@@ -200059,40 +200059,6 @@
   {
    "bet": false,
    "date": "2026-12-26",
-   "edge": -0.01,
-   "id": "polymarket_us:aec-itfme-heoshy-nikmas-2026-12-25",
-   "label": "Heorhii Shylov vs Nikita Mashtakov",
-   "liquidity": null,
-   "logged": "2026-12-25T15:00:51+00:00",
-   "market_id": "aec-itfme-heoshy-nikmas-2026-12-25",
-   "pick": null,
-   "pnl": 0.0,
-   "price": null,
-   "price_a": 0.2,
-   "price_b": 0.82,
-   "price_draw": null,
-   "prob_a": 0.19,
-   "result": "b",
-   "settled": "2026-12-26T09:35:49+00:00",
-   "side_a": "Heorhii Shylov",
-   "side_b": "Nikita Mashtakov",
-   "source": "polymarket_us",
-   "sport": "tennis",
-   "spread": 0.02,
-   "stake": 0.0,
-   "start": "2026-12-26T07:00:00+00:00",
-   "start_source": null,
-   "status": "graded",
-   "tier": "itfme",
-   "uncovered": null,
-   "untraded": false,
-   "url": "https://polymarket.us/event/itfme-heoshy-nikmas-2026-12-25",
-   "venue": "polymarket_us",
-   "venue_start": null
-  },
-  {
-   "bet": false,
-   "date": "2026-12-26",
    "edge": 0.0,
    "id": "cmd_market:KXAAAGASCDWI-26DEC26-SD",
    "label": "Will gas prices show a small decrease?",
@@ -344422,7 +344388,7 @@
   },
   {
    "bet": true,
-   "close_at": "2027-01-02T09:32:28+00:00",
+   "close_at": "2027-01-02T09:41:06+00:00",
    "close_price": 0.43,
    "date": "2027-01-02",
    "edge": null,
@@ -344634,7 +344600,7 @@
   },
   {
    "bet": true,
-   "close_at": "2027-01-02T09:32:28+00:00",
+   "close_at": "2027-01-02T09:41:06+00:00",
    "close_price": 0.37,
    "date": "2027-01-02",
    "edge": null,
@@ -344674,7 +344640,7 @@
   },
   {
    "bet": true,
-   "close_at": "2027-01-02T09:32:28+00:00",
+   "close_at": "2027-01-02T09:41:06+00:00",
    "close_price": 0.37,
    "date": "2027-01-02",
    "edge": null,
@@ -346423,10 +346389,10 @@
   },
   "polymarket_us": {
    "bets": 0,
-   "brier_n": 29709,
-   "brier_sum": 5377.741374299769,
+   "brier_n": 29710,
+   "brier_sum": 5377.777474299769,
    "pnl": 0.0,
-   "quotes": 30472,
+   "quotes": 30473,
    "settled": 0,
    "staked": 0.0,
    "won": 0
