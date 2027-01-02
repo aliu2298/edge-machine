@@ -4258,6 +4258,10 @@
    "entries": "entered",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"C3\", [\"C3:KXSERIEATOTAL-27JAN02MONACM\", \"yes\"]]": {
+   "at": "2027-01-02T18:23:48.888655+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_rules_ledger.json\", \"C4\", [\"C4:KXSERIEATOTAL-26DEC04BFCROM\", \"yes\"]]": {
    "at": "2026-12-04T18:20:58.789195+00:00",
    "entries": "entered",
@@ -4976,6 +4980,10 @@
   "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-27JAN02FIOLAZ\", \"yes\"]]": {
    "at": "2027-01-02T13:05:13.204781+00:00",
    "pool": "entered"
+  },
+  "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-27JAN02MONACM\", \"yes\"]]": {
+   "at": "2027-01-02T18:23:48.888655+00:00",
+   "pool": "duplicate"
   },
   "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-27JAN02ROMFRO\", \"yes\"]]": {
    "at": "2027-01-02T15:43:37.623462+00:00",
@@ -18287,7 +18295,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2027-01-02T18:14:43.322199+00:00",
+ "last_run": "2027-01-02T18:23:48.888655+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -50925,6 +50933,31 @@
    "scope": null,
    "settled": null,
    "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXSERIEATOTAL-27JAN02MONACM-3",
+   "entered_at": "2027-01-02T18:23:48.888655+00:00",
+   "entities": [
+    "Monza",
+    "AC Milan"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"C3\", [\"C3:KXSERIEATOTAL-27JAN02MONACM\", \"yes\"]]",
+   "lane": "C3",
+   "logged": "2027-01-02T18:16:52.755373+00:00",
+   "matched": [
+    "AC Milan",
+    "Monza"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"C3\", [\"C3:KXSERIEATOTAL-27JAN02MONACM\", \"yes\"]]",
+   "price": 0.53,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
