@@ -4850,6 +4850,10 @@
    "at": "2026-12-20T13:04:02.091717+00:00",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-27JAN02CAGGEN\", \"yes\"]]": {
+   "at": "2027-01-02T10:14:43.905424+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_team_rules_ledger.json\", \"T1\", [\"T1:KXBUNDESLIGATEAMTOTAL-26NOV07RBLFCA:away\", \"yes\"]]": {
    "at": "2026-11-07T14:03:40.378413+00:00",
    "pool": "entered"
@@ -17360,7 +17364,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2027-01-02T10:05:41.234303+00:00",
+ "last_run": "2027-01-02T10:14:43.905424+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -48697,6 +48701,31 @@
    "snapshot": null,
    "sport": "Soccer",
    "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXSERIEATOTAL-27JAN02CAGGEN-3",
+   "entered_at": "2027-01-02T10:14:43.905424+00:00",
+   "entities": [
+    "Cagliari",
+    "Genoa"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-27JAN02CAGGEN\", \"yes\"]]",
+   "lane": "X-SerieA-2.5-yes",
+   "logged": "2027-01-02T10:02:24.732207+00:00",
+   "matched": [
+    "Cagliari",
+    "Genoa"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-27JAN02CAGGEN\", \"yes\"]]",
+   "price": 0.39,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
    "status": "open"
   }
  ],
