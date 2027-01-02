@@ -2576,6 +2576,10 @@
    "entries": "entered",
    "pool": "entered"
   },
+  "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-27JAN0217-T1519.99\", \"b\"]]": {
+   "at": "2027-01-02T18:50:22.144314+00:00",
+   "pool": "entered"
+  },
   "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXHYPED-26DEC0117-T69.9999\", \"b\"]]": {
    "at": "2026-12-01T18:50:02.341339+00:00",
    "pool": "entered"
@@ -4600,6 +4604,12 @@
   "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-no\", [\"X-LaLiga-3.5-no:KXLALIGATOTAL-26DEC21ATHRBB\", \"no\"]]": {
    "at": "2026-12-21T18:37:59.126370+00:00",
    "entries": "entered",
+   "pool": "entered"
+  },
+  "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-no\", [\"X-LaLiga-3.5-no:KXLALIGATOTAL-27JAN02ESPBAR\", \"no\"]]": {
+   "at": "2027-01-02T18:50:22.144314+00:00",
+   "entries": "entered",
+   "mirror": "entered",
    "pool": "entered"
   },
   "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-no\", [\"X-LaLiga-3.5-no:KXLALIGATOTAL-27JAN02LEVVCF\", \"no\"]]": {
@@ -18383,11 +18393,99 @@
    "sport": "Crypto",
    "src": "sandbox",
    "status": "open"
+  },
+  {
+   "contract": "KXLALIGATOTAL-27JAN02ESPBAR-4",
+   "entered_at": "2027-01-02T18:50:22.144314+00:00",
+   "entities": [
+    "Espanyol",
+    "Barcelona"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-no\", [\"X-LaLiga-3.5-no:KXLALIGATOTAL-27JAN02ESPBAR\", \"no\"]]",
+   "lane": "X-LaLiga-3.5-no",
+   "logged": "2027-01-02T18:32:08.394816+00:00",
+   "matched": [
+    "Espanyol"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-no\", [\"X-LaLiga-3.5-no:KXLALIGATOTAL-27JAN02ESPBAR\", \"no\"]]",
+   "price": 0.41,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": {
+    "as_of": "2027-01-02T18:32:08.394816+00:00",
+    "names": [
+     {
+      "bets": 18,
+      "name": "Liverpool",
+      "profit": 12.1955,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 22,
+      "name": "Hull City",
+      "profit": 12.1034,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 16,
+      "name": "AFC Bournemouth",
+      "profit": 11.0974,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Real Sociedad",
+      "profit": 8.9028,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 16,
+      "name": "Tottenham Hotspur",
+      "profit": 7.9448,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 9,
+      "name": "Real Betis",
+      "profit": 6.8449,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "Bayern Munich",
+      "profit": 4.9664,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Espanyol",
+      "profit": 4.8744,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 13,
+      "name": "Getafe",
+      "profit": 4.8339,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 69,
+      "name": "Bitcoin",
+      "profit": 4.499,
+      "sport": "Crypto"
+     }
+    ]
+   },
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
   }
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2027-01-02T18:35:15.202123+00:00",
+ "last_run": "2027-01-02T18:50:22.144314+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -26628,6 +26726,94 @@
       "bets": 18,
       "name": "Everton",
       "profit": -2.6285,
+      "sport": "Soccer"
+     }
+    ]
+   },
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXLALIGATOTAL-27JAN02ESPBAR-4",
+   "entered_at": "2027-01-02T18:50:22.144314+00:00",
+   "entities": [
+    "Espanyol",
+    "Barcelona"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-no\", [\"X-LaLiga-3.5-no:KXLALIGATOTAL-27JAN02ESPBAR\", \"no\"]]",
+   "lane": "X-LaLiga-3.5-no",
+   "logged": "2027-01-02T18:32:08.394816+00:00",
+   "matched": [
+    "Barcelona"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-no\", [\"X-LaLiga-3.5-no:KXLALIGATOTAL-27JAN02ESPBAR\", \"no\"]]",
+   "price": 0.41,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": {
+    "as_of": "2027-01-02T18:32:08.394816+00:00",
+    "names": [
+     {
+      "bets": 17,
+      "name": "Manchester United",
+      "profit": -5.9709,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 6,
+      "name": "Werder Bremen",
+      "profit": -4.8966,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 17,
+      "name": "Fulham",
+      "profit": -4.7173,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 11,
+      "name": "Newcastle United",
+      "profit": -4.1933,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 10,
+      "name": "Osasuna",
+      "profit": -4.1088,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 8,
+      "name": "Napoli",
+      "profit": -4.0907,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 11,
+      "name": "Barcelona",
+      "profit": -3.806,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 23,
+      "name": "HYPE",
+      "profit": -3.2401,
+      "sport": "Crypto"
+     },
+     {
+      "bets": 18,
+      "name": "Everton",
+      "profit": -2.6285,
+      "sport": "Soccer"
+     },
+     {
+      "bets": 7,
+      "name": "St. Louis CITY SC",
+      "profit": -2.4131,
       "sport": "Soccer"
      }
     ]
@@ -51069,6 +51255,54 @@
    ],
    "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXBTCD-27JAN0217-T47749.99\", \"b\"]]",
    "price": 0.71,
+   "profit": null,
+   "scope": "crypto_fav",
+   "settled": null,
+   "side": "b",
+   "snapshot": null,
+   "sport": "Crypto",
+   "src": "sandbox",
+   "status": "open"
+  },
+  {
+   "contract": "KXLALIGATOTAL-27JAN02ESPBAR-4",
+   "entered_at": "2027-01-02T18:50:22.144314+00:00",
+   "entities": [
+    "Espanyol",
+    "Barcelona"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-no\", [\"X-LaLiga-3.5-no:KXLALIGATOTAL-27JAN02ESPBAR\", \"no\"]]",
+   "lane": "X-LaLiga-3.5-no",
+   "logged": "2027-01-02T18:32:08.394816+00:00",
+   "matched": [
+    "Barcelona",
+    "Espanyol"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"X-LaLiga-3.5-no\", [\"X-LaLiga-3.5-no:KXLALIGATOTAL-27JAN02ESPBAR\", \"no\"]]",
+   "price": 0.41,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "no",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXETHD-27JAN0217-T1519.99",
+   "entered_at": "2027-01-02T18:50:22.144314+00:00",
+   "entities": [
+    "Ethereum"
+   ],
+   "id": "superpack:[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-27JAN0217-T1519.99\", \"b\"]]",
+   "lane": "crypto_fav_band_below",
+   "logged": "2027-01-02T18:50:08+00:00",
+   "matched": [
+    "Ethereum"
+   ],
+   "pid": "[\"sandbox\", \"crypto_fav_band_below\", [\"crypto_fav_band_below:KXETHD-27JAN0217-T1519.99\", \"b\"]]",
+   "price": 0.73,
    "profit": null,
    "scope": "crypto_fav",
    "settled": null,
