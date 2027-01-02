@@ -4954,6 +4954,10 @@
    "at": "2027-01-02T13:05:13.204781+00:00",
    "pool": "entered"
   },
+  "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-27JAN02ROMFRO\", \"yes\"]]": {
+   "at": "2027-01-02T15:43:37.623462+00:00",
+   "pool": "entered"
+  },
   "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-27JAN02TORVEN\", \"yes\"]]": {
    "at": "2027-01-02T13:05:13.204781+00:00",
    "pool": "entered"
@@ -17996,7 +18000,7 @@
  ],
  "first_run": "2026-11-05T03:09:04.962721+00:00",
  "lane": "superpack",
- "last_run": "2027-01-02T15:35:01.912068+00:00",
+ "last_run": "2027-01-02T15:43:37.623462+00:00",
  "mirror": [
   {
    "contract": "KXAAAGASD-26NOV06-4.0700",
@@ -50054,14 +50058,14 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-SaudiProLeague-2.5-yes\", [\"X-SaudiProLeague-2.5-yes:KXSAUDIPLTOTAL-27JAN02FAIRIY\", \"yes\"]]",
    "price": 0.55,
-   "profit": null,
+   "profit": 0.7627,
    "scope": null,
-   "settled": null,
+   "settled": "2027-01-02T15:32:08.165331+00:00",
    "side": "yes",
    "snapshot": null,
    "sport": "Soccer",
    "src": "soccer_rules_ledger.json",
-   "status": "open"
+   "status": "won"
   },
   {
    "contract": "KXSERIEATOTAL-27JAN02FIOLAZ-3",
@@ -50354,6 +50358,31 @@
    ],
    "pid": "[\"soccer_rules_ledger.json\", \"X-SaudiProLeague-2.5-yes\", [\"X-SaudiProLeague-2.5-yes:KXSAUDIPLTOTAL-27JAN02QADKHA\", \"yes\"]]",
    "price": 0.71,
+   "profit": null,
+   "scope": null,
+   "settled": null,
+   "side": "yes",
+   "snapshot": null,
+   "sport": "Soccer",
+   "src": "soccer_rules_ledger.json",
+   "status": "open"
+  },
+  {
+   "contract": "KXSERIEATOTAL-27JAN02ROMFRO-3",
+   "entered_at": "2027-01-02T15:43:37.623462+00:00",
+   "entities": [
+    "AS Roma",
+    "Frosinone"
+   ],
+   "id": "superpack:[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-27JAN02ROMFRO\", \"yes\"]]",
+   "lane": "X-SerieA-2.5-yes",
+   "logged": "2027-01-02T15:32:08.165331+00:00",
+   "matched": [
+    "AS Roma",
+    "Frosinone"
+   ],
+   "pid": "[\"soccer_rules_ledger.json\", \"X-SerieA-2.5-yes\", [\"X-SerieA-2.5-yes:KXSERIEATOTAL-27JAN02ROMFRO\", \"yes\"]]",
+   "price": 0.82,
    "profit": null,
    "scope": null,
    "settled": null,
