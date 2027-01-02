@@ -8,9 +8,9 @@
  },
  "error": null,
  "games_through": "2027-01-02",
- "last_live_read": "2027-01-02T17:30:47.438995+00:00",
- "last_run": "2027-01-02T21:00:40.375482+00:00",
- "last_settle": "2027-01-02T21:00:40.375482+00:00",
+ "last_live_read": "2027-01-02T21:30:42.795018+00:00",
+ "last_run": "2027-01-02T21:30:42.795018+00:00",
+ "last_settle": "2027-01-02T21:30:42.795018+00:00",
  "looks": {
   "401909097": {
    "at": "2026-12-25T16:30:41.850592+00:00",
@@ -5770,6 +5770,28 @@
    "skipped": {
     "2H over: wide": 1
    }
+  },
+  "401910242": {
+   "at": "2027-01-02T21:30:42.795018+00:00",
+   "entered": {
+    "1H over blind": 1,
+    "1H under blind": 1,
+    "1Q over blind": 1,
+    "1Q under blind": 1,
+    "2H over blind": 1,
+    "2H under blind": 1,
+    "2Q over blind": 1,
+    "2Q under blind": 1,
+    "3Q over blind": 1,
+    "3Q under blind": 1,
+    "4Q over blind": 1,
+    "4Q under blind": 1
+   },
+   "game": "NY @ DEN",
+   "lead_min": 29.3,
+   "night": "2027-01-02",
+   "priced": 12,
+   "skipped": {}
   },
   "401937079": {
    "at": "2026-12-08T23:30:32.838002+00:00",
@@ -23231,6 +23253,32 @@
       "CLE": "30/34"
      },
      "ticker": "KXNBA1HTOTAL-27JAN02CLECHA-106"
+    },
+    {
+     "ask": 0.85,
+     "bid": 0.84,
+     "direction": "over",
+     "entered": "2027-01-02T21:30:42.795018+00:00",
+     "game": "NY @ DEN",
+     "game_id": "401910242",
+     "id": "qlines_1H_over_blind:KXNBA1HTOTAL-27JAN02NYKDEN-105",
+     "lead_min": 29.3,
+     "line": 104.5,
+     "night": "2027-01-02",
+     "no_ask": 0.16,
+     "offset": 0,
+     "price": 0.85,
+     "rule": "qlines_1H_over_blind",
+     "rung": 104.5,
+     "section": "1H",
+     "side": "yes",
+     "start": "2027-01-02T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DEN": "23/32",
+      "NY": "22/34"
+     },
+     "ticker": "KXNBA1HTOTAL-27JAN02NYKDEN-105"
     }
    ]
   },
@@ -31653,6 +31701,32 @@
       "CLE": "23/34"
      },
      "ticker": "KXNBA1HTOTAL-27JAN02CLECHA-120"
+    },
+    {
+     "ask": 0.43,
+     "bid": 0.42,
+     "direction": "under",
+     "entered": "2027-01-02T21:30:42.795018+00:00",
+     "game": "NY @ DEN",
+     "game_id": "401910242",
+     "id": "qlines_1H_under_blind:KXNBA1HTOTAL-27JAN02NYKDEN-119",
+     "lead_min": 29.3,
+     "line": 119.5,
+     "night": "2027-01-02",
+     "no_ask": 0.58,
+     "offset": 1,
+     "price": 0.58,
+     "rule": "qlines_1H_under_blind",
+     "rung": 118.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2027-01-02T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DEN": "22/32",
+      "NY": "28/34"
+     },
+     "ticker": "KXNBA1HTOTAL-27JAN02NYKDEN-119"
     }
    ]
   },
@@ -40354,6 +40428,32 @@
       "CLE": "29/34"
      },
      "ticker": "KXNBA1QTOTAL-27JAN02CLECHA-53"
+    },
+    {
+     "ask": 0.77,
+     "bid": 0.76,
+     "direction": "over",
+     "entered": "2027-01-02T21:30:42.795018+00:00",
+     "game": "NY @ DEN",
+     "game_id": "401910242",
+     "id": "qlines_1Q_over_blind:KXNBA1QTOTAL-27JAN02NYKDEN-53",
+     "lead_min": 29.3,
+     "line": 51.5,
+     "night": "2027-01-02",
+     "no_ask": 0.24,
+     "offset": 1,
+     "price": 0.77,
+     "rule": "qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "yes",
+     "start": "2027-01-02T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DEN": "25/32",
+      "NY": "26/34"
+     },
+     "ticker": "KXNBA1QTOTAL-27JAN02NYKDEN-53"
     }
    ]
   },
@@ -48741,6 +48841,32 @@
       "CLE": "27/34"
      },
      "ticker": "KXNBA1QTOTAL-27JAN02CLECHA-59"
+    },
+    {
+     "ask": 0.5,
+     "bid": 0.49,
+     "direction": "under",
+     "entered": "2027-01-02T21:30:42.795018+00:00",
+     "game": "NY @ DEN",
+     "game_id": "401910242",
+     "id": "qlines_1Q_under_blind:KXNBA1QTOTAL-27JAN02NYKDEN-59",
+     "lead_min": 29.3,
+     "line": 59.5,
+     "night": "2027-01-02",
+     "no_ask": 0.51,
+     "offset": 1,
+     "price": 0.51,
+     "rule": "qlines_1Q_under_blind",
+     "rung": 58.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2027-01-02T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DEN": "20/32",
+      "NY": "24/34"
+     },
+     "ticker": "KXNBA1QTOTAL-27JAN02NYKDEN-59"
     }
    ]
   },
@@ -55305,6 +55431,32 @@
       "UTAH": "31/34"
      },
      "ticker": "KXNBA2HTOTAL-27JAN01BOSUTA-102"
+    },
+    {
+     "ask": 0.76,
+     "bid": 0.71,
+     "direction": "over",
+     "entered": "2027-01-02T21:30:42.795018+00:00",
+     "game": "NY @ DEN",
+     "game_id": "401910242",
+     "id": "qlines_2H_over_blind:KXNBA2HTOTAL-27JAN02NYKDEN-102",
+     "lead_min": 29.3,
+     "line": 100.5,
+     "night": "2027-01-02",
+     "no_ask": 0.29,
+     "offset": 1,
+     "price": 0.76,
+     "rule": "qlines_2H_over_blind",
+     "rung": 101.5,
+     "section": "2H",
+     "side": "yes",
+     "start": "2027-01-02T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DEN": "27/32",
+      "NY": "26/34"
+     },
+     "ticker": "KXNBA2HTOTAL-27JAN02NYKDEN-102"
     }
    ]
   },
@@ -61908,6 +62060,32 @@
       "CLE": "17/34"
      },
      "ticker": "KXNBA2HTOTAL-27JAN02CLECHA-116"
+    },
+    {
+     "ask": 0.33,
+     "bid": 0.3,
+     "direction": "under",
+     "entered": "2027-01-02T21:30:42.795018+00:00",
+     "game": "NY @ DEN",
+     "game_id": "401910242",
+     "id": "qlines_2H_under_blind:KXNBA2HTOTAL-27JAN02NYKDEN-116",
+     "lead_min": 29.3,
+     "line": 115.5,
+     "night": "2027-01-02",
+     "no_ask": 0.7,
+     "offset": 0,
+     "price": 0.7,
+     "rule": "qlines_2H_under_blind",
+     "rung": 115.5,
+     "section": "2H",
+     "side": "no",
+     "start": "2027-01-02T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DEN": "16/32",
+      "NY": "28/34"
+     },
+     "ticker": "KXNBA2HTOTAL-27JAN02NYKDEN-116"
     }
    ]
   },
@@ -69857,6 +70035,32 @@
       "CLE": "28/34"
      },
      "ticker": "KXNBA2QTOTAL-27JAN02CLECHA-51"
+    },
+    {
+     "ask": 0.79,
+     "bid": 0.76,
+     "direction": "over",
+     "entered": "2027-01-02T21:30:42.795018+00:00",
+     "game": "NY @ DEN",
+     "game_id": "401910242",
+     "id": "qlines_2Q_over_blind:KXNBA2QTOTAL-27JAN02NYKDEN-52",
+     "lead_min": 29.3,
+     "line": 50.5,
+     "night": "2027-01-02",
+     "no_ask": 0.24,
+     "offset": 1,
+     "price": 0.79,
+     "rule": "qlines_2Q_over_blind",
+     "rung": 51.5,
+     "section": "2Q",
+     "side": "yes",
+     "start": "2027-01-02T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DEN": "24/32",
+      "NY": "22/34"
+     },
+     "ticker": "KXNBA2QTOTAL-27JAN02NYKDEN-52"
     }
    ]
   },
@@ -78229,6 +78433,32 @@
       "CLE": "25/34"
      },
      "ticker": "KXNBA2QTOTAL-27JAN02CLECHA-63"
+    },
+    {
+     "ask": 0.25,
+     "bid": 0.23,
+     "direction": "under",
+     "entered": "2027-01-02T21:30:42.795018+00:00",
+     "game": "NY @ DEN",
+     "game_id": "401910242",
+     "id": "qlines_2Q_under_blind:KXNBA2QTOTAL-27JAN02NYKDEN-64",
+     "lead_min": 29.3,
+     "line": 63.5,
+     "night": "2027-01-02",
+     "no_ask": 0.77,
+     "offset": 0,
+     "price": 0.77,
+     "rule": "qlines_2Q_under_blind",
+     "rung": 63.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2027-01-02T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DEN": "24/32",
+      "NY": "29/34"
+     },
+     "ticker": "KXNBA2QTOTAL-27JAN02NYKDEN-64"
     }
    ]
   },
@@ -86256,6 +86486,32 @@
       "CLE": "25/34"
      },
      "ticker": "KXNBA3QTOTAL-27JAN02CLECHA-55"
+    },
+    {
+     "ask": 0.56,
+     "bid": 0.52,
+     "direction": "over",
+     "entered": "2027-01-02T21:30:42.795018+00:00",
+     "game": "NY @ DEN",
+     "game_id": "401910242",
+     "id": "qlines_3Q_over_blind:KXNBA3QTOTAL-27JAN02NYKDEN-55",
+     "lead_min": 29.3,
+     "line": 53.5,
+     "night": "2027-01-02",
+     "no_ask": 0.48,
+     "offset": 1,
+     "price": 0.56,
+     "rule": "qlines_3Q_over_blind",
+     "rung": 54.5,
+     "section": "3Q",
+     "side": "yes",
+     "start": "2027-01-02T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DEN": "23/32",
+      "NY": "15/34"
+     },
+     "ticker": "KXNBA3QTOTAL-27JAN02NYKDEN-55"
     }
    ]
   },
@@ -94187,6 +94443,32 @@
       "CLE": "24/34"
      },
      "ticker": "KXNBA3QTOTAL-27JAN02CLECHA-65"
+    },
+    {
+     "ask": 0.14,
+     "bid": 0.13,
+     "direction": "under",
+     "entered": "2027-01-02T21:30:42.795018+00:00",
+     "game": "NY @ DEN",
+     "game_id": "401910242",
+     "id": "qlines_3Q_under_blind:KXNBA3QTOTAL-27JAN02NYKDEN-65",
+     "lead_min": 29.3,
+     "line": 64.5,
+     "night": "2027-01-02",
+     "no_ask": 0.87,
+     "offset": 0,
+     "price": 0.87,
+     "rule": "qlines_3Q_under_blind",
+     "rung": 64.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2027-01-02T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DEN": "24/32",
+      "NY": "30/34"
+     },
+     "ticker": "KXNBA3QTOTAL-27JAN02NYKDEN-65"
     }
    ]
   },
@@ -101810,6 +102092,32 @@
       "CLE": "27/34"
      },
      "ticker": "KXNBA4QTOTAL-27JAN02CLECHA-49"
+    },
+    {
+     "ask": 0.69,
+     "bid": 0.65,
+     "direction": "over",
+     "entered": "2027-01-02T21:30:42.795018+00:00",
+     "game": "NY @ DEN",
+     "game_id": "401910242",
+     "id": "qlines_4Q_over_blind:KXNBA4QTOTAL-27JAN02NYKDEN-50",
+     "lead_min": 29.3,
+     "line": 48.5,
+     "night": "2027-01-02",
+     "no_ask": 0.35,
+     "offset": 1,
+     "price": 0.69,
+     "rule": "qlines_4Q_over_blind",
+     "rung": 49.5,
+     "section": "4Q",
+     "side": "yes",
+     "start": "2027-01-02T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DEN": "26/32",
+      "NY": "20/34"
+     },
+     "ticker": "KXNBA4QTOTAL-27JAN02NYKDEN-50"
     }
    ]
   },
@@ -110014,6 +110322,32 @@
       "CLE": "22/34"
      },
      "ticker": "KXNBA4QTOTAL-27JAN02CLECHA-63"
+    },
+    {
+     "ask": 0.19,
+     "bid": 0.16,
+     "direction": "under",
+     "entered": "2027-01-02T21:30:42.795018+00:00",
+     "game": "NY @ DEN",
+     "game_id": "401910242",
+     "id": "qlines_4Q_under_blind:KXNBA4QTOTAL-27JAN02NYKDEN-62",
+     "lead_min": 29.3,
+     "line": 62.5,
+     "night": "2027-01-02",
+     "no_ask": 0.84,
+     "offset": 1,
+     "price": 0.84,
+     "rule": "qlines_4Q_under_blind",
+     "rung": 61.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2027-01-02T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DEN": "25/32",
+      "NY": "29/34"
+     },
+     "ticker": "KXNBA4QTOTAL-27JAN02NYKDEN-62"
     }
    ]
   },
@@ -119578,6 +119912,33 @@
       "CLE": "29/34"
      },
      "ticker": "KXNBA1QTOTAL-27JAN02CLECHA-53"
+    },
+    {
+     "ask": 0.77,
+     "bid": 0.76,
+     "direction": "over",
+     "entered": "2027-01-02T21:30:42.795018+00:00",
+     "faded_from": "qlines_1Q_over_blind",
+     "game": "NY @ DEN",
+     "game_id": "401910242",
+     "id": "qlines_fade_qlines_1Q_over_blind:KXNBA1QTOTAL-27JAN02NYKDEN-53",
+     "lead_min": 29.3,
+     "line": 51.5,
+     "night": "2027-01-02",
+     "no_ask": 0.24,
+     "offset": 1,
+     "price": 0.24,
+     "rule": "qlines_fade_qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2027-01-02T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DEN": "25/32",
+      "NY": "26/34"
+     },
+     "ticker": "KXNBA1QTOTAL-27JAN02NYKDEN-53"
     }
    ]
   },
@@ -126690,6 +127051,33 @@
       "CLE": "25/34"
      },
      "ticker": "KXNBA3QTOTAL-27JAN02CLECHA-55"
+    },
+    {
+     "ask": 0.56,
+     "bid": 0.52,
+     "direction": "over",
+     "entered": "2027-01-02T21:30:42.795018+00:00",
+     "faded_from": "qlines_3Q_over_blind",
+     "game": "NY @ DEN",
+     "game_id": "401910242",
+     "id": "qlines_fade_qlines_3Q_over_blind:KXNBA3QTOTAL-27JAN02NYKDEN-55",
+     "lead_min": 29.3,
+     "line": 53.5,
+     "night": "2027-01-02",
+     "no_ask": 0.48,
+     "offset": 1,
+     "price": 0.48,
+     "rule": "qlines_fade_qlines_3Q_over_blind",
+     "rung": 54.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2027-01-02T22:00:00+00:00",
+     "status": "open",
+     "teams": {
+      "DEN": "23/32",
+      "NY": "15/34"
+     },
+     "ticker": "KXNBA3QTOTAL-27JAN02NYKDEN-55"
     }
    ]
   },
@@ -127981,12 +128369,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-31T03:00:43.737585+00:00",
-   "due": 0,
-   "games": 1,
-   "new": 0
-  },
-  {
    "at": "2026-12-31T04:00:45.863677+00:00",
    "due": 0,
    "games": 2,
@@ -128285,6 +128667,12 @@
    "due": 0,
    "games": 1,
    "new": 0
+  },
+  {
+   "at": "2027-01-02T21:30:42.795018+00:00",
+   "due": 1,
+   "games": 0,
+   "new": 14
   }
  ],
  "schedule": [
