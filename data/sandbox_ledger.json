@@ -8,13 +8,13 @@
   },
   "commodities": {
    "cmd_market": {
-    "offered": 220,
-    "picked": 220
+    "offered": 120,
+    "picked": 120
    },
-   "kalshi_venue": 220
+   "kalshi_venue": 120
   },
   "commodities_fav": {
-   "kalshi_venue": 180
+   "kalshi_venue": 120
   },
   "cricket": {
    "kalshi_venue": 11,
@@ -27,16 +27,16 @@
   },
   "crypto_fav": {
    "crypto_fav_band_below": {
-    "offered": 235,
+    "offered": 275,
     "picked": 0
    },
-   "kalshi_venue": 235
+   "kalshi_venue": 275
   },
   "economics": {
    "kalshi_venue": 28
   },
   "finance": {
-   "kalshi_venue": 30
+   "kalshi_venue": 45
   },
   "mma": {
    "kalshi_venue": 0,
@@ -57,7 +57,7 @@
    "kalshi_venue": 34
   },
   "soccer": {
-   "kalshi_venue": 95,
+   "kalshi_venue": 80,
    "polymarket_us": 0,
    "polymarket_us_listed": 0,
    "polymarket_us_priced": 0
@@ -295,7 +295,7 @@
    "kalshi_venue": 41,
    "polymarket_us": 40,
    "polymarket_us_listed": 271,
-   "polymarket_us_priced": 124
+   "polymarket_us_priced": 128
   },
   "tennis_combo": {
    "combo": 0,
@@ -303,7 +303,7 @@
   },
   "tennis_pmcombo": {
    "combo": 4,
-   "legs": 4
+   "legs": 5
   }
  },
  "feed_status": {},
@@ -311,42 +311,42 @@
   "created": "2026-09-10T04:42:15+00:00",
   "lane_reads": {
    "boxing": "2026-12-31T14:14:44+00:00",
-   "commodities": "2027-01-02T10:23:34+00:00",
-   "commodities_fav": "2027-01-02T10:23:34+00:00",
-   "cricket": "2027-01-02T10:23:34+00:00",
-   "crypto": "2027-01-02T10:23:34+00:00",
-   "crypto_fav": "2027-01-02T10:23:34+00:00",
-   "economics": "2027-01-02T10:23:34+00:00",
-   "finance": "2027-01-02T10:23:34+00:00",
+   "commodities": "2027-01-02T10:34:31+00:00",
+   "commodities_fav": "2027-01-02T10:34:31+00:00",
+   "cricket": "2027-01-02T10:34:31+00:00",
+   "crypto": "2027-01-02T10:34:31+00:00",
+   "crypto_fav": "2027-01-02T10:34:31+00:00",
+   "economics": "2027-01-02T10:34:31+00:00",
+   "finance": "2027-01-02T10:34:31+00:00",
    "mma": "2026-12-20T01:30:18+00:00",
-   "nfl": "2027-01-02T10:23:34+00:00",
-   "nhl_pl": "2027-01-02T10:23:34+00:00",
-   "nhl_rest": "2027-01-02T10:23:34+00:00",
-   "soccer": "2027-01-02T10:23:34+00:00",
-   "soccer_btts": "2027-01-02T10:23:34+00:00",
+   "nfl": "2027-01-02T10:34:31+00:00",
+   "nhl_pl": "2027-01-02T10:34:31+00:00",
+   "nhl_rest": "2027-01-02T10:34:31+00:00",
+   "soccer": "2027-01-02T10:34:31+00:00",
+   "soccer_btts": "2027-01-02T10:34:31+00:00",
    "soccer_btts_cup": "2026-12-31T10:48:17+00:00",
    "soccer_btts_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_corners": "2027-01-02T10:23:34+00:00",
-   "soccer_ftts": "2027-01-02T10:23:34+00:00",
-   "soccer_o15": "2027-01-02T10:23:34+00:00",
+   "soccer_corners": "2027-01-02T10:34:31+00:00",
+   "soccer_ftts": "2027-01-02T10:34:31+00:00",
+   "soccer_o15": "2027-01-02T10:34:31+00:00",
    "soccer_o15_cup": "2026-12-31T10:48:17+00:00",
    "soccer_o15_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_o25": "2027-01-02T10:23:34+00:00",
+   "soccer_o25": "2027-01-02T10:34:31+00:00",
    "soccer_o25_cup": "2026-12-31T10:48:17+00:00",
    "soccer_o25_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_p05": "2027-01-02T10:23:34+00:00",
-   "soccer_p05_cup": "2027-01-02T10:23:34+00:00",
+   "soccer_p05": "2027-01-02T10:34:31+00:00",
+   "soccer_p05_cup": "2027-01-02T10:34:31+00:00",
    "soccer_p05_intl": "2026-12-09T22:59:41+00:00",
-   "soccer_team1": "2027-01-02T10:23:34+00:00",
+   "soccer_team1": "2027-01-02T10:34:31+00:00",
    "soccer_team1_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team1_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_team2": "2027-01-02T10:23:34+00:00",
+   "soccer_team2": "2027-01-02T10:34:31+00:00",
    "soccer_team2_cup": "2026-12-17T19:53:12+00:00",
    "soccer_team2_intl": "2026-11-17T19:33:51+00:00",
-   "soccer_u35": "2027-01-02T10:23:34+00:00",
+   "soccer_u35": "2027-01-02T10:34:31+00:00",
    "soccer_u35_cup": "2026-12-31T10:48:17+00:00",
    "soccer_u35_intl": "2026-12-09T22:59:41+00:00",
-   "tennis": "2027-01-02T10:23:34+00:00",
+   "tennis": "2027-01-02T10:34:31+00:00",
    "tennis_pmcombo": "2026-10-13T22:45:29+00:00"
   },
   "lane_skips": {
@@ -912,7 +912,7 @@
      "start": "2027-01-01T20:00:00+00:00"
     },
     "kalshi:27JAN02BRIMUN": {
-     "at": "2027-01-02T10:23:34.380990+00:00",
+     "at": "2027-01-02T10:34:30.902529+00:00",
      "label": "Brighton & Hove Albion v Manchester United",
      "league": "Premier League",
      "reason": "no clear favourite: 0.54 de-vigged, under 0.55",
@@ -1110,7 +1110,7 @@
      "start": "2026-12-30T19:30:00+00:00"
     },
     "kalshi:27JAN02BRIMUN": {
-     "at": "2027-01-02T10:23:34.381344+00:00",
+     "at": "2027-01-02T10:34:30.902982+00:00",
      "label": "Brighton & Hove Albion v Manchester United",
      "league": "Premier League",
      "reason": "no rung with a No ask of 0.60 or more and a No book 5c or tighter",
@@ -1604,7 +1604,7 @@
    }
   },
   "odds_api": {
-   "at": "2027-01-02T10:23:34+00:00",
+   "at": "2027-01-02T10:34:31+00:00",
    "remaining": 500,
    "used": 0
   },
@@ -1625,7 +1625,7 @@
     "start": "2026-09-28T22:15:10Z"
    }
   ],
-  "runs": 6437,
+  "runs": 6438,
   "tennis_shortlist": {
    "audit": [
     {
@@ -1637,7 +1637,7 @@
    "daily_limit": 3,
    "day": "2026-11-02"
   },
-  "updated": "2027-01-02T10:23:47+00:00"
+  "updated": "2027-01-02T10:34:42+00:00"
  },
  "quotes": [
   {
@@ -323295,8 +323295,8 @@
    "price_b": 0.39,
    "price_draw": null,
    "prob_a": 0.615,
-   "result": null,
-   "settled": null,
+   "result": "a",
+   "settled": "2027-01-02T10:34:38+00:00",
    "side_a": "Jiri Lehecka",
    "side_b": "Stefanos Tsitsipas",
    "source": "polymarket_us",
@@ -323305,7 +323305,7 @@
    "stake": 0.0,
    "start": "2027-01-02T07:40:00+00:00",
    "start_source": null,
-   "status": "open",
+   "status": "graded",
    "tier": "atp",
    "tour": "atp",
    "uncovered": null,
@@ -344388,8 +344388,8 @@
   },
   {
    "bet": true,
-   "close_at": "2027-01-02T10:23:34+00:00",
-   "close_price": 0.43,
+   "close_at": "2027-01-02T10:34:31+00:00",
+   "close_price": 0.42,
    "date": "2027-01-02",
    "edge": null,
    "espn_away": "Manchester United",
@@ -344600,7 +344600,7 @@
   },
   {
    "bet": true,
-   "close_at": "2027-01-02T10:23:34+00:00",
+   "close_at": "2027-01-02T10:34:31+00:00",
    "close_price": 0.37,
    "date": "2027-01-02",
    "edge": null,
@@ -344640,7 +344640,7 @@
   },
   {
    "bet": true,
-   "close_at": "2027-01-02T10:23:34+00:00",
+   "close_at": "2027-01-02T10:34:31+00:00",
    "close_price": 0.37,
    "date": "2027-01-02",
    "edge": null,
@@ -346386,6 +346386,142 @@
    "untraded": false,
    "url": "https://kalshi.com/markets/kxnatgasd",
    "venue": "kalshi_binary",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2027-01-02",
+   "edge": -0.025,
+   "id": "polymarket_us:aec-itfme-nicrobalatri-omaknasydzic-2027-01-02",
+   "label": "Robert - Trifi vs Knani - Zick",
+   "liquidity": null,
+   "logged": "2027-01-02T10:34:30+00:00",
+   "market_id": "aec-itfme-nicrobalatri-omaknasydzic-2027-01-02",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.69,
+   "price_b": 0.36,
+   "price_draw": null,
+   "prob_a": 0.665,
+   "result": null,
+   "settled": null,
+   "side_a": "Robert - Trifi",
+   "side_b": "Knani - Zick",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.05,
+   "stake": 0.0,
+   "start": "2027-01-02T11:00:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "itfme",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/itfme-nicrobalatri-omaknasydzic-2027-01-02",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2027-01-02",
+   "edge": -0.025,
+   "id": "polymarket_us:aec-utr-putann-valell-2027-01-02",
+   "label": "Putilina, Anna vs Valdez, Nadia Elle",
+   "liquidity": null,
+   "logged": "2027-01-02T10:34:30+00:00",
+   "market_id": "aec-utr-putann-valell-2027-01-02",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.51,
+   "price_b": 0.54,
+   "price_draw": null,
+   "prob_a": 0.485,
+   "result": null,
+   "settled": null,
+   "side_a": "Putilina, Anna",
+   "side_b": "Valdez, Nadia Elle",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.05,
+   "stake": 0.0,
+   "start": "2027-01-02T16:10:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "utr",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/utr-putann-valell-2027-01-02",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2027-01-02",
+   "edge": -0.02,
+   "id": "polymarket_us:aec-utr-moekay-zacali-2027-01-02",
+   "label": "Moe, Kaya vs Zack, Alian",
+   "liquidity": null,
+   "logged": "2027-01-02T10:34:30+00:00",
+   "market_id": "aec-utr-moekay-zacali-2027-01-02",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.75,
+   "price_b": 0.29,
+   "price_draw": null,
+   "prob_a": 0.73,
+   "result": null,
+   "settled": null,
+   "side_a": "Moe, Kaya",
+   "side_b": "Zack, Alian",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.04,
+   "stake": 0.0,
+   "start": "2027-01-02T16:10:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "utr",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/utr-moekay-zacali-2027-01-02",
+   "venue": "polymarket_us",
+   "venue_start": null
+  },
+  {
+   "bet": false,
+   "date": "2027-01-02",
+   "edge": -0.01,
+   "id": "polymarket_us:aec-utr-hilsea-grosea-2027-01-02",
+   "label": "Hill, Sean vs Grosman, Sean",
+   "liquidity": null,
+   "logged": "2027-01-02T10:34:30+00:00",
+   "market_id": "aec-utr-hilsea-grosea-2027-01-02",
+   "pick": null,
+   "pnl": 0.0,
+   "price": null,
+   "price_a": 0.87,
+   "price_b": 0.15,
+   "price_draw": null,
+   "prob_a": 0.86,
+   "result": null,
+   "settled": null,
+   "side_a": "Hill, Sean",
+   "side_b": "Grosman, Sean",
+   "source": "polymarket_us",
+   "sport": "tennis",
+   "spread": 0.02,
+   "stake": 0.0,
+   "start": "2027-01-02T16:10:00+00:00",
+   "start_source": null,
+   "status": "open",
+   "tier": "utr",
+   "uncovered": null,
+   "untraded": false,
+   "url": "https://polymarket.us/event/utr-hilsea-grosea-2027-01-02",
+   "venue": "polymarket_us",
    "venue_start": null
   }
  ],
