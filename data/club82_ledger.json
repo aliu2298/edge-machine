@@ -24,13 +24,6 @@
    },
    {
     "median": 1.0,
-    "n": 16,
-    "name": "Frosinone",
-    "rate": 0.6875,
-    "safe": null
-   },
-   {
-    "median": 1.0,
     "n": 6,
     "name": "LASK Linz",
     "rate": 0.6667,
@@ -45,16 +38,16 @@
    },
    {
     "median": 0.5,
-    "n": 22,
+    "n": 23,
     "name": "AS Roma",
-    "rate": 0.7273,
+    "rate": 0.7391,
     "safe": 0.5
    },
    {
     "median": 0.5,
-    "n": 24,
+    "n": 25,
     "name": "Arsenal",
-    "rate": 0.5833,
+    "rate": 0.6,
     "safe": 0.5
    },
    {
@@ -102,6 +95,20 @@
    {
     "median": 0.5,
     "n": 19,
+    "name": "Brentford",
+    "rate": 0.5263,
+    "safe": 0.5
+   },
+   {
+    "median": 0.5,
+    "n": 15,
+    "name": "Brest",
+    "rate": 0.5333,
+    "safe": 0.5
+   },
+   {
+    "median": 0.5,
+    "n": 19,
     "name": "Brighton & Hove Albion",
     "rate": 0.5789,
     "safe": null
@@ -143,6 +150,13 @@
    },
    {
     "median": 0.5,
+    "n": 17,
+    "name": "Frosinone",
+    "rate": 0.6471,
+    "safe": 0.5
+   },
+   {
+    "median": 0.5,
     "n": 16,
     "name": "Juventus",
     "rate": 0.5625,
@@ -157,9 +171,9 @@
    },
    {
     "median": 0.5,
-    "n": 24,
+    "n": 25,
     "name": "Liverpool",
-    "rate": 0.625,
+    "rate": 0.64,
     "safe": null
    },
    {
@@ -171,9 +185,9 @@
    },
    {
     "median": 0.5,
-    "n": 14,
+    "n": 15,
     "name": "Marseille",
-    "rate": 0.7143,
+    "rate": 0.6667,
     "safe": 0.5
    },
    {
@@ -271,20 +285,6 @@
     "median": 0.0,
     "n": 14,
     "name": "AS Monaco",
-    "rate": 0.5,
-    "safe": 0.5
-   },
-   {
-    "median": 0.0,
-    "n": 18,
-    "name": "Brentford",
-    "rate": 0.5,
-    "safe": 0.5
-   },
-   {
-    "median": 0.0,
-    "n": 14,
-    "name": "Brest",
     "rate": 0.5,
     "safe": 0.5
    },
@@ -416,16 +416,16 @@
    },
    {
     "median": -0.5,
-    "n": 18,
+    "n": 19,
     "name": "Coventry City",
-    "rate": 0.2222,
+    "rate": 0.2105,
     "safe": null
    },
    {
     "median": -0.5,
-    "n": 18,
+    "n": 19,
     "name": "Crystal Palace",
-    "rate": 0.4444,
+    "rate": 0.4737,
     "safe": null
    },
    {
@@ -472,9 +472,9 @@
    },
    {
     "median": -0.5,
-    "n": 18,
+    "n": 19,
     "name": "Fulham",
-    "rate": 0.1667,
+    "rate": 0.1579,
     "safe": null
    },
    {
@@ -493,16 +493,16 @@
    },
    {
     "median": -0.5,
-    "n": 18,
+    "n": 19,
     "name": "Hull City",
-    "rate": 0.4444,
+    "rate": 0.4211,
     "safe": null
    },
    {
     "median": -0.5,
-    "n": 18,
+    "n": 19,
     "name": "Ipswich Town",
-    "rate": 0.3889,
+    "rate": 0.3684,
     "safe": null
    },
    {
@@ -542,9 +542,9 @@
    },
    {
     "median": -0.5,
-    "n": 17,
+    "n": 18,
     "name": "Levante",
-    "rate": 0.2941,
+    "rate": 0.2778,
     "safe": null
    },
    {
@@ -591,9 +591,9 @@
    },
    {
     "median": -0.5,
-    "n": 18,
+    "n": 19,
     "name": "Nottingham Forest",
-    "rate": 0.3889,
+    "rate": 0.3684,
     "safe": null
    },
    {
@@ -675,9 +675,9 @@
    },
    {
     "median": -0.5,
-    "n": 18,
+    "n": 19,
     "name": "Sunderland",
-    "rate": 0.2222,
+    "rate": 0.2105,
     "safe": null
    },
    {
@@ -710,9 +710,9 @@
    },
    {
     "median": -0.5,
-    "n": 17,
+    "n": 18,
     "name": "Valencia",
-    "rate": 0.2353,
+    "rate": 0.2222,
     "safe": null
    },
    {
@@ -852,9 +852,9 @@
    },
    {
     "median": 1.5,
-    "n": 18,
+    "n": 19,
     "name": "Fulham",
-    "rate": 0.7778,
+    "rate": 0.7895,
     "safe": 4.5
    },
    {
@@ -866,9 +866,9 @@
    },
    {
     "median": 1.5,
-    "n": 18,
+    "n": 19,
     "name": "Hull City",
-    "rate": 0.7222,
+    "rate": 0.7368,
     "safe": 4.5
    },
    {
@@ -894,9 +894,9 @@
    },
    {
     "median": 1.5,
-    "n": 18,
+    "n": 19,
     "name": "Nottingham Forest",
-    "rate": 0.6667,
+    "rate": 0.6842,
     "safe": 4.5
    },
    {
@@ -922,9 +922,9 @@
    },
    {
     "median": 1.5,
-    "n": 18,
+    "n": 19,
     "name": "Sunderland",
-    "rate": 0.7778,
+    "rate": 0.7895,
     "safe": 4.5
    },
    {
@@ -943,9 +943,9 @@
    },
    {
     "median": 1.5,
-    "n": 17,
+    "n": 18,
     "name": "Valencia",
-    "rate": 0.7059,
+    "rate": 0.7222,
     "safe": 4.5
    },
    {
@@ -995,20 +995,6 @@
     "n": 16,
     "name": "Bologna",
     "rate": 0.75,
-    "safe": 4.5
-   },
-   {
-    "median": 1.0,
-    "n": 18,
-    "name": "Brentford",
-    "rate": 0.6667,
-    "safe": 4.5
-   },
-   {
-    "median": 1.0,
-    "n": 14,
-    "name": "Brest",
-    "rate": 0.7143,
     "safe": 4.5
    },
    {
@@ -1090,9 +1076,9 @@
    },
    {
     "median": 0.5,
-    "n": 24,
+    "n": 25,
     "name": "Arsenal",
-    "rate": 0.75,
+    "rate": 0.76,
     "safe": 4.5
    },
    {
@@ -1125,6 +1111,20 @@
    },
    {
     "median": 0.5,
+    "n": 19,
+    "name": "Brentford",
+    "rate": 0.6316,
+    "safe": 4.5
+   },
+   {
+    "median": 0.5,
+    "n": 15,
+    "name": "Brest",
+    "rate": 0.7333,
+    "safe": 4.5
+   },
+   {
+    "median": 0.5,
     "n": 6,
     "name": "Club Brugge",
     "rate": 0.6667,
@@ -1140,15 +1140,22 @@
    {
     "median": 0.5,
     "n": 17,
+    "name": "Frosinone",
+    "rate": 0.5294,
+    "safe": 6.5
+   },
+   {
+    "median": 0.5,
+    "n": 17,
     "name": "Genoa",
     "rate": 0.8235,
     "safe": 3.5
    },
    {
     "median": 0.5,
-    "n": 18,
+    "n": 19,
     "name": "Ipswich Town",
-    "rate": 0.6111,
+    "rate": 0.6316,
     "safe": 4.5
    },
    {
@@ -1181,16 +1188,16 @@
    },
    {
     "median": 0.5,
-    "n": 17,
+    "n": 18,
     "name": "Levante",
-    "rate": 0.5882,
+    "rate": 0.6111,
     "safe": 6.5
    },
    {
     "median": 0.5,
-    "n": 24,
+    "n": 25,
     "name": "Liverpool",
-    "rate": 0.6667,
+    "rate": 0.68,
     "safe": 4.5
    },
    {
@@ -1209,9 +1216,9 @@
    },
    {
     "median": 0.5,
-    "n": 14,
+    "n": 15,
     "name": "Marseille",
-    "rate": 0.6429,
+    "rate": 0.6667,
     "safe": 5.5
    },
    {
@@ -1363,9 +1370,9 @@
    },
    {
     "median": -0.5,
-    "n": 22,
+    "n": 23,
     "name": "AS Roma",
-    "rate": 0.4545,
+    "rate": 0.4783,
     "safe": 6.5
    },
    {
@@ -1391,16 +1398,16 @@
    },
    {
     "median": -0.5,
-    "n": 18,
+    "n": 19,
     "name": "Coventry City",
-    "rate": 0.4444,
+    "rate": 0.4737,
     "safe": 5.5
    },
    {
     "median": -0.5,
-    "n": 18,
+    "n": 19,
     "name": "Crystal Palace",
-    "rate": 0.4444,
+    "rate": 0.4211,
     "safe": 5.5
    },
    {
@@ -1437,13 +1444,6 @@
     "name": "Fiorentina",
     "rate": 0.4706,
     "safe": 4.5
-   },
-   {
-    "median": -0.5,
-    "n": 16,
-    "name": "Frosinone",
-    "rate": 0.5,
-    "safe": 8.5
    },
    {
     "median": -0.5,
@@ -1561,7 +1561,7 @@
  },
  "error": null,
  "games_through": "2027-01-02",
- "last_run": "2027-01-02T16:45:39.277891+00:00",
+ "last_run": "2027-01-02T19:00:39.936334+00:00",
  "registered": "2026-11-23",
  "rules": {
   "club82_tt15": {
@@ -14920,11 +14920,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-25T13:56:53.544064+00:00",
-   "due": 0,
-   "new": 0
-  },
-  {
    "at": "2026-12-25T19:54:07.772798+00:00",
    "due": 0,
    "new": 0
@@ -15173,11 +15168,14 @@
    "at": "2027-01-02T16:45:39.277891+00:00",
    "due": 2,
    "new": 0
+  },
+  {
+   "at": "2027-01-02T19:00:39.936334+00:00",
+   "due": 6,
+   "new": 0
   }
  ],
  "schedule": [
-  "2027-01-02T17:00Z",
-  "2027-01-02T17:30Z",
   "2027-01-02T19:45Z",
   "2027-01-02T20:00Z",
   "2027-01-03T11:30Z",
@@ -15188,7 +15186,8 @@
   "2027-01-03T16:30Z",
   "2027-01-03T17:00Z",
   "2027-01-03T17:30Z",
-  "2027-01-03T19:45Z"
+  "2027-01-03T19:45Z",
+  "2027-01-03T20:00Z"
  ],
  "skips": {
   "tt15:2026-12-05T14:30Z:RB Leipzig v Mainz:away": {
@@ -15262,10 +15261,10 @@
    },
    {
     "hits": 5,
-    "n": 17,
+    "n": 18,
     "name": "Levante",
     "qualifies": false,
-    "rate": 0.29411764705882354,
+    "rate": 0.2777777777777778,
     "since": null
    },
    {
@@ -15302,10 +15301,10 @@
    },
    {
     "hits": 10,
-    "n": 14,
+    "n": 15,
     "name": "Marseille",
     "qualifies": false,
-    "rate": 0.7142857142857143,
+    "rate": 0.6666666666666666,
     "since": null
    },
    {
@@ -15317,19 +15316,19 @@
     "since": null
    },
    {
-    "hits": 14,
-    "n": 24,
+    "hits": 15,
+    "n": 25,
     "name": "Arsenal",
     "qualifies": false,
-    "rate": 0.5833333333333334,
+    "rate": 0.6,
     "since": null
    },
    {
     "hits": 4,
-    "n": 18,
+    "n": 19,
     "name": "Coventry City",
     "qualifies": false,
-    "rate": 0.2222222222222222,
+    "rate": 0.21052631578947367,
     "since": null
    },
    {
@@ -15350,10 +15349,10 @@
    },
    {
     "hits": 8,
-    "n": 18,
+    "n": 19,
     "name": "Hull City",
     "qualifies": false,
-    "rate": 0.4444444444444444,
+    "rate": 0.42105263157894735,
     "since": null
    },
    {
@@ -15373,35 +15372,35 @@
     "since": null
    },
    {
-    "hits": 8,
-    "n": 18,
+    "hits": 9,
+    "n": 19,
     "name": "Crystal Palace",
     "qualifies": false,
-    "rate": 0.4444444444444444,
+    "rate": 0.47368421052631576,
     "since": null
    },
    {
     "hits": 7,
-    "n": 18,
+    "n": 19,
     "name": "Ipswich Town",
     "qualifies": false,
-    "rate": 0.3888888888888889,
+    "rate": 0.3684210526315789,
     "since": null
    },
    {
     "hits": 4,
-    "n": 18,
+    "n": 19,
     "name": "Sunderland",
     "qualifies": false,
-    "rate": 0.2222222222222222,
+    "rate": 0.21052631578947367,
     "since": null
    },
    {
     "hits": 7,
-    "n": 18,
+    "n": 19,
     "name": "Nottingham Forest",
     "qualifies": false,
-    "rate": 0.3888888888888889,
+    "rate": 0.3684210526315789,
     "since": null
    },
    {
@@ -15437,11 +15436,11 @@
     "since": null
    },
    {
-    "hits": 9,
-    "n": 18,
+    "hits": 10,
+    "n": 19,
     "name": "Brentford",
     "qualifies": false,
-    "rate": 0.5,
+    "rate": 0.5263157894736842,
     "since": null
    },
    {
@@ -15486,10 +15485,10 @@
    },
    {
     "hits": 4,
-    "n": 17,
+    "n": 18,
     "name": "Valencia",
     "qualifies": false,
-    "rate": 0.23529411764705882,
+    "rate": 0.2222222222222222,
     "since": null
    },
    {
@@ -15525,11 +15524,11 @@
     "since": null
    },
    {
-    "hits": 7,
-    "n": 14,
+    "hits": 8,
+    "n": 15,
     "name": "Brest",
     "qualifies": false,
-    "rate": 0.5,
+    "rate": 0.5333333333333333,
     "since": null
    },
    {
@@ -15677,19 +15676,19 @@
     "since": null
    },
    {
-    "hits": 15,
-    "n": 24,
+    "hits": 16,
+    "n": 25,
     "name": "Liverpool",
     "qualifies": false,
-    "rate": 0.625,
+    "rate": 0.64,
     "since": null
    },
    {
     "hits": 11,
-    "n": 16,
+    "n": 17,
     "name": "Frosinone",
     "qualifies": false,
-    "rate": 0.6875,
+    "rate": 0.6470588235294118,
     "since": null
    },
    {
@@ -15797,11 +15796,11 @@
     "since": null
    },
    {
-    "hits": 16,
-    "n": 22,
+    "hits": 17,
+    "n": 23,
     "name": "AS Roma",
     "qualifies": false,
-    "rate": 0.7272727272727273,
+    "rate": 0.7391304347826086,
     "since": null
    },
    {
@@ -15814,10 +15813,10 @@
    },
    {
     "hits": 3,
-    "n": 18,
+    "n": 19,
     "name": "Fulham",
     "qualifies": false,
-    "rate": 0.16666666666666666,
+    "rate": 0.15789473684210525,
     "since": null
    },
    {
@@ -16151,11 +16150,11 @@
     "since": "2026-10-09"
    },
    {
-    "hits": 10,
-    "n": 17,
+    "hits": 11,
+    "n": 18,
     "name": "Levante",
     "qualifies": false,
-    "rate": 0.5882352941176471,
+    "rate": 0.6111111111111112,
     "since": null
    },
    {
@@ -16191,11 +16190,11 @@
     "since": null
    },
    {
-    "hits": 9,
-    "n": 14,
+    "hits": 10,
+    "n": 15,
     "name": "Marseille",
     "qualifies": false,
-    "rate": 0.6428571428571429,
+    "rate": 0.6666666666666666,
     "since": null
    },
    {
@@ -16207,19 +16206,19 @@
     "since": null
    },
    {
-    "hits": 18,
-    "n": 24,
+    "hits": 19,
+    "n": 25,
     "name": "Arsenal",
     "qualifies": false,
-    "rate": 0.75,
+    "rate": 0.76,
     "since": null
    },
    {
-    "hits": 8,
-    "n": 18,
+    "hits": 9,
+    "n": 19,
     "name": "Coventry City",
     "qualifies": false,
-    "rate": 0.4444444444444444,
+    "rate": 0.47368421052631576,
     "since": null
    },
    {
@@ -16239,11 +16238,11 @@
     "since": null
    },
    {
-    "hits": 13,
-    "n": 18,
+    "hits": 14,
+    "n": 19,
     "name": "Hull City",
     "qualifies": false,
-    "rate": 0.7222222222222222,
+    "rate": 0.7368421052631579,
     "since": null
    },
    {
@@ -16264,34 +16263,34 @@
    },
    {
     "hits": 8,
-    "n": 18,
+    "n": 19,
     "name": "Crystal Palace",
     "qualifies": false,
-    "rate": 0.4444444444444444,
-    "since": null
-   },
-   {
-    "hits": 11,
-    "n": 18,
-    "name": "Ipswich Town",
-    "qualifies": false,
-    "rate": 0.6111111111111112,
-    "since": null
-   },
-   {
-    "hits": 14,
-    "n": 18,
-    "name": "Sunderland",
-    "qualifies": false,
-    "rate": 0.7777777777777778,
+    "rate": 0.42105263157894735,
     "since": null
    },
    {
     "hits": 12,
-    "n": 18,
+    "n": 19,
+    "name": "Ipswich Town",
+    "qualifies": false,
+    "rate": 0.631578947368421,
+    "since": null
+   },
+   {
+    "hits": 15,
+    "n": 19,
+    "name": "Sunderland",
+    "qualifies": false,
+    "rate": 0.7894736842105263,
+    "since": null
+   },
+   {
+    "hits": 13,
+    "n": 19,
     "name": "Nottingham Forest",
     "qualifies": false,
-    "rate": 0.6666666666666666,
+    "rate": 0.6842105263157895,
     "since": null
    },
    {
@@ -16328,10 +16327,10 @@
    },
    {
     "hits": 12,
-    "n": 18,
+    "n": 19,
     "name": "Brentford",
     "qualifies": false,
-    "rate": 0.6666666666666666,
+    "rate": 0.631578947368421,
     "since": null
    },
    {
@@ -16375,11 +16374,11 @@
     "since": null
    },
    {
-    "hits": 12,
-    "n": 17,
+    "hits": 13,
+    "n": 18,
     "name": "Valencia",
     "qualifies": false,
-    "rate": 0.7058823529411765,
+    "rate": 0.7222222222222222,
     "since": null
    },
    {
@@ -16415,11 +16414,11 @@
     "since": null
    },
    {
-    "hits": 10,
-    "n": 14,
+    "hits": 11,
+    "n": 15,
     "name": "Brest",
     "qualifies": false,
-    "rate": 0.7142857142857143,
+    "rate": 0.7333333333333333,
     "since": null
    },
    {
@@ -16567,19 +16566,19 @@
     "since": null
    },
    {
-    "hits": 16,
-    "n": 24,
+    "hits": 17,
+    "n": 25,
     "name": "Liverpool",
     "qualifies": false,
-    "rate": 0.6666666666666666,
+    "rate": 0.68,
     "since": null
    },
    {
-    "hits": 8,
-    "n": 16,
+    "hits": 9,
+    "n": 17,
     "name": "Frosinone",
     "qualifies": false,
-    "rate": 0.5,
+    "rate": 0.5294117647058824,
     "since": null
    },
    {
@@ -16687,11 +16686,11 @@
     "since": null
    },
    {
-    "hits": 10,
-    "n": 22,
+    "hits": 11,
+    "n": 23,
     "name": "AS Roma",
     "qualifies": false,
-    "rate": 0.45454545454545453,
+    "rate": 0.4782608695652174,
     "since": null
    },
    {
@@ -16703,11 +16702,11 @@
     "since": null
    },
    {
-    "hits": 14,
-    "n": 18,
+    "hits": 15,
+    "n": 19,
     "name": "Fulham",
     "qualifies": false,
-    "rate": 0.7777777777777778,
+    "rate": 0.7894736842105263,
     "since": null
    },
    {
