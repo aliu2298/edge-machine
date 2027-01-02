@@ -8,9 +8,9 @@
  },
  "error": null,
  "games_through": "2026-12-31",
- "last_live_read": "2027-01-01T21:30:41.670027+00:00",
- "last_run": "2027-01-01T23:00:49.649957+00:00",
- "last_settle": "2027-01-01T23:00:49.649957+00:00",
+ "last_live_read": "2027-01-02T00:01:24.481944+00:00",
+ "last_run": "2027-01-02T00:01:24.481944+00:00",
+ "last_settle": "2027-01-02T00:01:24.481944+00:00",
  "looks": {
   "401909097": {
    "at": "2026-12-25T16:30:41.850592+00:00",
@@ -5625,6 +5625,53 @@
    },
    "game": "SA @ WSH",
    "lead_min": 29.3,
+   "night": "2027-01-01",
+   "priced": 12,
+   "skipped": {}
+  },
+  "401910236": {
+   "at": "2027-01-02T00:01:24.481944+00:00",
+   "entered": {
+    "1H over blind": 1,
+    "1H under blind": 1,
+    "1Q over blind": 1,
+    "1Q under blind": 1,
+    "2H over blind": 1,
+    "2H under blind": 1,
+    "2Q over blind": 1,
+    "2Q under blind": 1,
+    "3Q over blind": 1,
+    "3Q under blind": 1,
+    "4Q over blind": 1,
+    "4Q under": 1,
+    "4Q under blind": 1
+   },
+   "game": "ORL @ DET",
+   "lead_min": 28.6,
+   "night": "2027-01-01",
+   "priced": 12,
+   "skipped": {}
+  },
+  "401910237": {
+   "at": "2027-01-02T00:01:24.481944+00:00",
+   "entered": {
+    "1H over blind": 1,
+    "1H under blind": 1,
+    "1Q over blind": 1,
+    "1Q under blind": 1,
+    "2H over blind": 1,
+    "2H under blind": 1,
+    "2Q over blind": 1,
+    "2Q under": 1,
+    "2Q under blind": 1,
+    "3Q over blind": 1,
+    "3Q under blind": 1,
+    "4Q over blind": 1,
+    "4Q under": 1,
+    "4Q under blind": 1
+   },
+   "game": "LAC @ TOR",
+   "lead_min": 28.6,
    "night": "2027-01-01",
    "priced": 12,
    "skipped": {}
@@ -22878,6 +22925,7 @@
      "bid": 0.71,
      "direction": "over",
      "entered": "2027-01-01T21:30:41.670027+00:00",
+     "fee_in": 0.0142,
      "game": "SA @ WSH",
      "game_id": "401910235",
      "id": "qlines_1H_over_blind:KXNBA1HTOTAL-27JAN01SASWAS-105",
@@ -22886,18 +22934,74 @@
      "night": "2027-01-01",
      "no_ask": 0.29,
      "offset": 0,
+     "payout": 1.0,
      "price": 0.72,
+     "profit": 0.2658,
+     "ret": 0.362,
      "rule": "qlines_1H_over_blind",
      "rung": 104.5,
      "section": "1H",
+     "settled": "2027-01-02T00:01:24.481944+00:00",
      "side": "yes",
      "start": "2027-01-01T22:00:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "SA": "27/37",
       "WSH": "28/34"
      },
      "ticker": "KXNBA1HTOTAL-27JAN01SASWAS-105"
+    },
+    {
+     "ask": 0.63,
+     "bid": 0.61,
+     "direction": "over",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "game": "ORL @ DET",
+     "game_id": "401910236",
+     "id": "qlines_1H_over_blind:KXNBA1HTOTAL-27JAN01ORLDET-106",
+     "lead_min": 28.6,
+     "line": 104.5,
+     "night": "2027-01-01",
+     "no_ask": 0.39,
+     "offset": 1,
+     "price": 0.63,
+     "rule": "qlines_1H_over_blind",
+     "rung": 105.5,
+     "section": "1H",
+     "side": "yes",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "DET": "20/33",
+      "ORL": "22/33"
+     },
+     "ticker": "KXNBA1HTOTAL-27JAN01ORLDET-106"
+    },
+    {
+     "ask": 0.55,
+     "bid": 0.54,
+     "direction": "over",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "game": "LAC @ TOR",
+     "game_id": "401910237",
+     "id": "qlines_1H_over_blind:KXNBA1HTOTAL-27JAN01LACTOR-106",
+     "lead_min": 28.6,
+     "line": 104.5,
+     "night": "2027-01-01",
+     "no_ask": 0.46,
+     "offset": 1,
+     "price": 0.55,
+     "rule": "qlines_1H_over_blind",
+     "rung": 105.5,
+     "section": "1H",
+     "side": "yes",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "LAC": "21/33",
+      "TOR": "22/33"
+     },
+     "ticker": "KXNBA1HTOTAL-27JAN01LACTOR-106"
     }
    ]
   },
@@ -31109,6 +31213,7 @@
      "bid": 0.24,
      "direction": "under",
      "entered": "2027-01-01T21:30:41.670027+00:00",
+     "fee_in": 0.0128,
      "game": "SA @ WSH",
      "game_id": "401910235",
      "id": "qlines_1H_under_blind:KXNBA1HTOTAL-27JAN01SASWAS-119",
@@ -31117,18 +31222,74 @@
      "night": "2027-01-01",
      "no_ask": 0.76,
      "offset": 1,
+     "payout": 1.0,
      "price": 0.76,
+     "profit": 0.2272,
+     "ret": 0.294,
      "rule": "qlines_1H_under_blind",
      "rung": 118.5,
      "section": "1H",
+     "settled": "2027-01-02T00:01:24.481944+00:00",
      "side": "no",
      "start": "2027-01-01T22:00:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "SA": "29/37",
       "WSH": "22/34"
      },
      "ticker": "KXNBA1HTOTAL-27JAN01SASWAS-119"
+    },
+    {
+     "ask": 0.19,
+     "bid": 0.17,
+     "direction": "under",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "game": "ORL @ DET",
+     "game_id": "401910236",
+     "id": "qlines_1H_under_blind:KXNBA1HTOTAL-27JAN01ORLDET-120",
+     "lead_min": 28.6,
+     "line": 119.5,
+     "night": "2027-01-01",
+     "no_ask": 0.83,
+     "offset": 0,
+     "price": 0.83,
+     "rule": "qlines_1H_under_blind",
+     "rung": 119.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "DET": "25/33",
+      "ORL": "26/33"
+     },
+     "ticker": "KXNBA1HTOTAL-27JAN01ORLDET-120"
+    },
+    {
+     "ask": 0.13,
+     "bid": 0.12,
+     "direction": "under",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "game": "LAC @ TOR",
+     "game_id": "401910237",
+     "id": "qlines_1H_under_blind:KXNBA1HTOTAL-27JAN01LACTOR-120",
+     "lead_min": 28.6,
+     "line": 119.5,
+     "night": "2027-01-01",
+     "no_ask": 0.88,
+     "offset": 0,
+     "price": 0.88,
+     "rule": "qlines_1H_under_blind",
+     "rung": 119.5,
+     "section": "1H",
+     "side": "no",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "LAC": "24/33",
+      "TOR": "27/33"
+     },
+     "ticker": "KXNBA1HTOTAL-27JAN01LACTOR-120"
     }
    ]
   },
@@ -39619,6 +39780,7 @@
      "bid": 0.65,
      "direction": "over",
      "entered": "2027-01-01T21:30:41.670027+00:00",
+     "fee_in": 0.0158,
      "game": "SA @ WSH",
      "game_id": "401910235",
      "id": "qlines_1Q_over_blind:KXNBA1QTOTAL-27JAN01SASWAS-53",
@@ -39627,18 +39789,74 @@
      "night": "2027-01-01",
      "no_ask": 0.35,
      "offset": 1,
+     "payout": 1.0,
      "price": 0.66,
+     "profit": 0.3242,
+     "ret": 0.4797,
      "rule": "qlines_1Q_over_blind",
      "rung": 52.5,
      "section": "1Q",
+     "settled": "2027-01-02T00:01:24.481944+00:00",
      "side": "yes",
      "start": "2027-01-01T22:00:00+00:00",
-     "status": "open",
+     "status": "won",
      "teams": {
       "SA": "22/37",
       "WSH": "25/34"
      },
      "ticker": "KXNBA1QTOTAL-27JAN01SASWAS-53"
+    },
+    {
+     "ask": 0.61,
+     "bid": 0.6,
+     "direction": "over",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "game": "ORL @ DET",
+     "game_id": "401910236",
+     "id": "qlines_1Q_over_blind:KXNBA1QTOTAL-27JAN01ORLDET-53",
+     "lead_min": 28.6,
+     "line": 51.5,
+     "night": "2027-01-01",
+     "no_ask": 0.4,
+     "offset": 1,
+     "price": 0.61,
+     "rule": "qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "yes",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "DET": "22/33",
+      "ORL": "18/33"
+     },
+     "ticker": "KXNBA1QTOTAL-27JAN01ORLDET-53"
+    },
+    {
+     "ask": 0.55,
+     "bid": 0.54,
+     "direction": "over",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "game": "LAC @ TOR",
+     "game_id": "401910237",
+     "id": "qlines_1Q_over_blind:KXNBA1QTOTAL-27JAN01LACTOR-53",
+     "lead_min": 28.6,
+     "line": 51.5,
+     "night": "2027-01-01",
+     "no_ask": 0.46,
+     "offset": 1,
+     "price": 0.55,
+     "rule": "qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "yes",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "LAC": "22/33",
+      "TOR": "25/33"
+     },
+     "ticker": "KXNBA1QTOTAL-27JAN01LACTOR-53"
     }
    ]
   },
@@ -47815,6 +48033,7 @@
      "bid": 0.36,
      "direction": "under",
      "entered": "2027-01-01T21:30:41.670027+00:00",
+     "fee_in": 0.0162,
      "game": "SA @ WSH",
      "game_id": "401910235",
      "id": "qlines_1Q_under_blind:KXNBA1QTOTAL-27JAN01SASWAS-59",
@@ -47823,18 +48042,74 @@
      "night": "2027-01-01",
      "no_ask": 0.64,
      "offset": 1,
+     "payout": 0.0,
      "price": 0.64,
+     "profit": -0.6562,
+     "ret": -1.0,
      "rule": "qlines_1Q_under_blind",
      "rung": 58.5,
      "section": "1Q",
+     "settled": "2027-01-02T00:01:24.481944+00:00",
      "side": "no",
      "start": "2027-01-01T22:00:00+00:00",
-     "status": "open",
+     "status": "lost",
      "teams": {
       "SA": "25/37",
       "WSH": "18/34"
      },
      "ticker": "KXNBA1QTOTAL-27JAN01SASWAS-59"
+    },
+    {
+     "ask": 0.32,
+     "bid": 0.31,
+     "direction": "under",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "game": "ORL @ DET",
+     "game_id": "401910236",
+     "id": "qlines_1Q_under_blind:KXNBA1QTOTAL-27JAN01ORLDET-59",
+     "lead_min": 28.6,
+     "line": 59.5,
+     "night": "2027-01-01",
+     "no_ask": 0.69,
+     "offset": 1,
+     "price": 0.69,
+     "rule": "qlines_1Q_under_blind",
+     "rung": 58.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "DET": "23/33",
+      "ORL": "23/33"
+     },
+     "ticker": "KXNBA1QTOTAL-27JAN01ORLDET-59"
+    },
+    {
+     "ask": 0.27,
+     "bid": 0.26,
+     "direction": "under",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "game": "LAC @ TOR",
+     "game_id": "401910237",
+     "id": "qlines_1Q_under_blind:KXNBA1QTOTAL-27JAN01LACTOR-59",
+     "lead_min": 28.6,
+     "line": 59.5,
+     "night": "2027-01-01",
+     "no_ask": 0.74,
+     "offset": 1,
+     "price": 0.74,
+     "rule": "qlines_1Q_under_blind",
+     "rung": 58.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "LAC": "23/33",
+      "TOR": "26/33"
+     },
+     "ticker": "KXNBA1QTOTAL-27JAN01LACTOR-59"
     }
    ]
   },
@@ -54239,6 +54514,58 @@
       "WSH": "26/34"
      },
      "ticker": "KXNBA2HTOTAL-27JAN01SASWAS-102"
+    },
+    {
+     "ask": 0.58,
+     "bid": 0.57,
+     "direction": "over",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "game": "ORL @ DET",
+     "game_id": "401910236",
+     "id": "qlines_2H_over_blind:KXNBA2HTOTAL-27JAN01ORLDET-102",
+     "lead_min": 28.6,
+     "line": 100.5,
+     "night": "2027-01-01",
+     "no_ask": 0.43,
+     "offset": 1,
+     "price": 0.58,
+     "rule": "qlines_2H_over_blind",
+     "rung": 101.5,
+     "section": "2H",
+     "side": "yes",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "DET": "24/33",
+      "ORL": "22/33"
+     },
+     "ticker": "KXNBA2HTOTAL-27JAN01ORLDET-102"
+    },
+    {
+     "ask": 0.83,
+     "bid": 0.79,
+     "direction": "over",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "game": "LAC @ TOR",
+     "game_id": "401910237",
+     "id": "qlines_2H_over_blind:KXNBA2HTOTAL-27JAN01LACTOR-102",
+     "lead_min": 28.6,
+     "line": 100.5,
+     "night": "2027-01-01",
+     "no_ask": 0.21,
+     "offset": 1,
+     "price": 0.83,
+     "rule": "qlines_2H_over_blind",
+     "rung": 101.5,
+     "section": "2H",
+     "side": "yes",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "LAC": "29/33",
+      "TOR": "28/33"
+     },
+     "ticker": "KXNBA2HTOTAL-27JAN01LACTOR-102"
     }
    ]
   },
@@ -60651,6 +60978,58 @@
       "WSH": "22/34"
      },
      "ticker": "KXNBA2HTOTAL-27JAN01SASWAS-116"
+    },
+    {
+     "ask": 0.2,
+     "bid": 0.18,
+     "direction": "under",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "game": "ORL @ DET",
+     "game_id": "401910236",
+     "id": "qlines_2H_under_blind:KXNBA2HTOTAL-27JAN01ORLDET-116",
+     "lead_min": 28.6,
+     "line": 115.5,
+     "night": "2027-01-01",
+     "no_ask": 0.82,
+     "offset": 0,
+     "price": 0.82,
+     "rule": "qlines_2H_under_blind",
+     "rung": 115.5,
+     "section": "2H",
+     "side": "no",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "DET": "26/33",
+      "ORL": "23/33"
+     },
+     "ticker": "KXNBA2HTOTAL-27JAN01ORLDET-116"
+    },
+    {
+     "ask": 0.42,
+     "bid": 0.4,
+     "direction": "under",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "game": "LAC @ TOR",
+     "game_id": "401910237",
+     "id": "qlines_2H_under_blind:KXNBA2HTOTAL-27JAN01LACTOR-116",
+     "lead_min": 28.6,
+     "line": 115.5,
+     "night": "2027-01-01",
+     "no_ask": 0.6,
+     "offset": 0,
+     "price": 0.6,
+     "rule": "qlines_2H_under_blind",
+     "rung": 115.5,
+     "section": "2H",
+     "side": "no",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "LAC": "17/33",
+      "TOR": "22/33"
+     },
+     "ticker": "KXNBA2HTOTAL-27JAN01LACTOR-116"
     }
    ]
   },
@@ -68389,6 +68768,7 @@
      "bid": 0.65,
      "direction": "over",
      "entered": "2027-01-01T21:30:41.670027+00:00",
+     "fee_in": 0.015,
      "game": "SA @ WSH",
      "game_id": "401910235",
      "id": "qlines_2Q_over_blind:KXNBA2QTOTAL-27JAN01SASWAS-52",
@@ -68397,18 +68777,74 @@
      "night": "2027-01-01",
      "no_ask": 0.35,
      "offset": 1,
+     "payout": 0.0,
      "price": 0.69,
+     "profit": -0.705,
+     "ret": -1.0,
      "rule": "qlines_2Q_over_blind",
      "rung": 51.5,
      "section": "2Q",
+     "settled": "2027-01-02T00:01:24.481944+00:00",
      "side": "yes",
      "start": "2027-01-01T22:00:00+00:00",
-     "status": "open",
+     "status": "lost",
      "teams": {
       "SA": "25/37",
       "WSH": "27/34"
      },
      "ticker": "KXNBA2QTOTAL-27JAN01SASWAS-52"
+    },
+    {
+     "ask": 0.63,
+     "bid": 0.62,
+     "direction": "over",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "game": "ORL @ DET",
+     "game_id": "401910236",
+     "id": "qlines_2Q_over_blind:KXNBA2QTOTAL-27JAN01ORLDET-52",
+     "lead_min": 28.6,
+     "line": 50.5,
+     "night": "2027-01-01",
+     "no_ask": 0.38,
+     "offset": 1,
+     "price": 0.63,
+     "rule": "qlines_2Q_over_blind",
+     "rung": 51.5,
+     "section": "2Q",
+     "side": "yes",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "DET": "23/33",
+      "ORL": "27/33"
+     },
+     "ticker": "KXNBA2QTOTAL-27JAN01ORLDET-52"
+    },
+    {
+     "ask": 0.63,
+     "bid": 0.62,
+     "direction": "over",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "game": "LAC @ TOR",
+     "game_id": "401910237",
+     "id": "qlines_2Q_over_blind:KXNBA2QTOTAL-27JAN01LACTOR-51",
+     "lead_min": 28.6,
+     "line": 50.5,
+     "night": "2027-01-01",
+     "no_ask": 0.38,
+     "offset": 0,
+     "price": 0.63,
+     "rule": "qlines_2Q_over_blind",
+     "rung": 50.5,
+     "section": "2Q",
+     "side": "yes",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "LAC": "21/33",
+      "TOR": "22/33"
+     },
+     "ticker": "KXNBA2QTOTAL-27JAN01LACTOR-51"
     }
    ]
   },
@@ -76570,10 +77006,41 @@
      "bid": 0.12,
      "direction": "under",
      "entered": "2027-01-01T21:30:41.670027+00:00",
+     "fee_in": 0.0074,
      "game": "SA @ WSH",
      "game_id": "401910235",
      "id": "qlines_2Q_under_blind:KXNBA2QTOTAL-27JAN01SASWAS-64",
      "lead_min": 29.3,
+     "line": 63.5,
+     "night": "2027-01-01",
+     "no_ask": 0.88,
+     "offset": 0,
+     "payout": 1.0,
+     "price": 0.88,
+     "profit": 0.1126,
+     "ret": 0.1269,
+     "rule": "qlines_2Q_under_blind",
+     "rung": 63.5,
+     "section": "2Q",
+     "settled": "2027-01-02T00:01:24.481944+00:00",
+     "side": "no",
+     "start": "2027-01-01T22:00:00+00:00",
+     "status": "won",
+     "teams": {
+      "SA": "28/37",
+      "WSH": "30/34"
+     },
+     "ticker": "KXNBA2QTOTAL-27JAN01SASWAS-64"
+    },
+    {
+     "ask": 0.13,
+     "bid": 0.12,
+     "direction": "under",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "game": "ORL @ DET",
+     "game_id": "401910236",
+     "id": "qlines_2Q_under_blind:KXNBA2QTOTAL-27JAN01ORLDET-64",
+     "lead_min": 28.6,
      "line": 63.5,
      "night": "2027-01-01",
      "no_ask": 0.88,
@@ -76583,13 +77050,39 @@
      "rung": 63.5,
      "section": "2Q",
      "side": "no",
-     "start": "2027-01-01T22:00:00+00:00",
+     "start": "2027-01-02T00:30:00+00:00",
      "status": "open",
      "teams": {
-      "SA": "28/37",
-      "WSH": "30/34"
+      "DET": "28/33",
+      "ORL": "28/33"
      },
-     "ticker": "KXNBA2QTOTAL-27JAN01SASWAS-64"
+     "ticker": "KXNBA2QTOTAL-27JAN01ORLDET-64"
+    },
+    {
+     "ask": 0.13,
+     "bid": 0.12,
+     "direction": "under",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "game": "LAC @ TOR",
+     "game_id": "401910237",
+     "id": "qlines_2Q_under_blind:KXNBA2QTOTAL-27JAN01LACTOR-63",
+     "lead_min": 28.6,
+     "line": 63.5,
+     "night": "2027-01-01",
+     "no_ask": 0.88,
+     "offset": 1,
+     "price": 0.88,
+     "rule": "qlines_2Q_under_blind",
+     "rung": 62.5,
+     "section": "2Q",
+     "side": "no",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "LAC": "25/33",
+      "TOR": "31/33"
+     },
+     "ticker": "KXNBA2QTOTAL-27JAN01LACTOR-63"
     }
    ]
   },
@@ -84426,6 +84919,58 @@
       "WSH": "20/34"
      },
      "ticker": "KXNBA3QTOTAL-27JAN01SASWAS-54"
+    },
+    {
+     "ask": 0.41,
+     "bid": 0.4,
+     "direction": "over",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "game": "ORL @ DET",
+     "game_id": "401910236",
+     "id": "qlines_3Q_over_blind:KXNBA3QTOTAL-27JAN01ORLDET-55",
+     "lead_min": 28.6,
+     "line": 53.5,
+     "night": "2027-01-01",
+     "no_ask": 0.6,
+     "offset": 1,
+     "price": 0.41,
+     "rule": "qlines_3Q_over_blind",
+     "rung": 54.5,
+     "section": "3Q",
+     "side": "yes",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "DET": "18/33",
+      "ORL": "18/33"
+     },
+     "ticker": "KXNBA3QTOTAL-27JAN01ORLDET-55"
+    },
+    {
+     "ask": 0.64,
+     "bid": 0.62,
+     "direction": "over",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "game": "LAC @ TOR",
+     "game_id": "401910237",
+     "id": "qlines_3Q_over_blind:KXNBA3QTOTAL-27JAN01LACTOR-55",
+     "lead_min": 28.6,
+     "line": 53.5,
+     "night": "2027-01-01",
+     "no_ask": 0.38,
+     "offset": 1,
+     "price": 0.64,
+     "rule": "qlines_3Q_over_blind",
+     "rung": 54.5,
+     "section": "3Q",
+     "side": "yes",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "LAC": "26/33",
+      "TOR": "22/33"
+     },
+     "ticker": "KXNBA3QTOTAL-27JAN01LACTOR-55"
     }
    ]
   },
@@ -92166,6 +92711,58 @@
       "WSH": "31/34"
      },
      "ticker": "KXNBA3QTOTAL-27JAN01SASWAS-64"
+    },
+    {
+     "ask": 0.12,
+     "bid": 0.1,
+     "direction": "under",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "game": "ORL @ DET",
+     "game_id": "401910236",
+     "id": "qlines_3Q_under_blind:KXNBA3QTOTAL-27JAN01ORLDET-63",
+     "lead_min": 28.6,
+     "line": 64.5,
+     "night": "2027-01-01",
+     "no_ask": 0.9,
+     "offset": 2,
+     "price": 0.9,
+     "rule": "qlines_3Q_under_blind",
+     "rung": 62.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "DET": "28/33",
+      "ORL": "28/33"
+     },
+     "ticker": "KXNBA3QTOTAL-27JAN01ORLDET-63"
+    },
+    {
+     "ask": 0.2,
+     "bid": 0.18,
+     "direction": "under",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "game": "LAC @ TOR",
+     "game_id": "401910237",
+     "id": "qlines_3Q_under_blind:KXNBA3QTOTAL-27JAN01LACTOR-65",
+     "lead_min": 28.6,
+     "line": 64.5,
+     "night": "2027-01-01",
+     "no_ask": 0.82,
+     "offset": 0,
+     "price": 0.82,
+     "rule": "qlines_3Q_under_blind",
+     "rung": 64.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "LAC": "26/33",
+      "TOR": "27/33"
+     },
+     "ticker": "KXNBA3QTOTAL-27JAN01LACTOR-65"
     }
    ]
   },
@@ -99598,6 +100195,58 @@
       "WSH": "24/34"
      },
      "ticker": "KXNBA4QTOTAL-27JAN01SASWAS-50"
+    },
+    {
+     "ask": 0.54,
+     "bid": 0.53,
+     "direction": "over",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "game": "ORL @ DET",
+     "game_id": "401910236",
+     "id": "qlines_4Q_over_blind:KXNBA4QTOTAL-27JAN01ORLDET-50",
+     "lead_min": 28.6,
+     "line": 48.5,
+     "night": "2027-01-01",
+     "no_ask": 0.47,
+     "offset": 1,
+     "price": 0.54,
+     "rule": "qlines_4Q_over_blind",
+     "rung": 49.5,
+     "section": "4Q",
+     "side": "yes",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "DET": "22/33",
+      "ORL": "23/33"
+     },
+     "ticker": "KXNBA4QTOTAL-27JAN01ORLDET-50"
+    },
+    {
+     "ask": 0.77,
+     "bid": 0.74,
+     "direction": "over",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "game": "LAC @ TOR",
+     "game_id": "401910237",
+     "id": "qlines_4Q_over_blind:KXNBA4QTOTAL-27JAN01LACTOR-49",
+     "lead_min": 28.6,
+     "line": 48.5,
+     "night": "2027-01-01",
+     "no_ask": 0.26,
+     "offset": 0,
+     "price": 0.77,
+     "rule": "qlines_4Q_over_blind",
+     "rung": 48.5,
+     "section": "4Q",
+     "side": "yes",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "LAC": "28/33",
+      "TOR": "27/33"
+     },
+     "ticker": "KXNBA4QTOTAL-27JAN01LACTOR-49"
     }
    ]
   },
@@ -107611,6 +108260,58 @@
       "WSH": "28/34"
      },
      "ticker": "KXNBA4QTOTAL-27JAN01SASWAS-62"
+    },
+    {
+     "ask": 0.11,
+     "bid": 0.1,
+     "direction": "under",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "game": "ORL @ DET",
+     "game_id": "401910236",
+     "id": "qlines_4Q_under_blind:KXNBA4QTOTAL-27JAN01ORLDET-62",
+     "lead_min": 28.6,
+     "line": 62.5,
+     "night": "2027-01-01",
+     "no_ask": 0.9,
+     "offset": 1,
+     "price": 0.9,
+     "rule": "qlines_4Q_under_blind",
+     "rung": 61.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "DET": "30/33",
+      "ORL": "27/33"
+     },
+     "ticker": "KXNBA4QTOTAL-27JAN01ORLDET-62"
+    },
+    {
+     "ask": 0.18,
+     "bid": 0.17,
+     "direction": "under",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "game": "LAC @ TOR",
+     "game_id": "401910237",
+     "id": "qlines_4Q_under_blind:KXNBA4QTOTAL-27JAN01LACTOR-63",
+     "lead_min": 28.6,
+     "line": 62.5,
+     "night": "2027-01-01",
+     "no_ask": 0.83,
+     "offset": 0,
+     "price": 0.83,
+     "rule": "qlines_4Q_under_blind",
+     "rung": 62.5,
+     "section": "4Q",
+     "side": "no",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "LAC": "27/33",
+      "TOR": "31/33"
+     },
+     "ticker": "KXNBA4QTOTAL-27JAN01LACTOR-63"
     }
    ]
   },
@@ -116958,6 +117659,7 @@
      "direction": "over",
      "entered": "2027-01-01T21:30:41.670027+00:00",
      "faded_from": "qlines_1Q_over_blind",
+     "fee_in": 0.016,
      "game": "SA @ WSH",
      "game_id": "401910235",
      "id": "qlines_fade_qlines_1Q_over_blind:KXNBA1QTOTAL-27JAN01SASWAS-53",
@@ -116966,18 +117668,76 @@
      "night": "2027-01-01",
      "no_ask": 0.35,
      "offset": 1,
+     "payout": 0.0,
      "price": 0.35,
+     "profit": -0.366,
+     "ret": -1.0,
      "rule": "qlines_fade_qlines_1Q_over_blind",
      "rung": 52.5,
      "section": "1Q",
+     "settled": "2027-01-02T00:01:24.481944+00:00",
      "side": "no",
      "start": "2027-01-01T22:00:00+00:00",
-     "status": "open",
+     "status": "lost",
      "teams": {
       "SA": "22/37",
       "WSH": "25/34"
      },
      "ticker": "KXNBA1QTOTAL-27JAN01SASWAS-53"
+    },
+    {
+     "ask": 0.61,
+     "bid": 0.6,
+     "direction": "over",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "faded_from": "qlines_1Q_over_blind",
+     "game": "ORL @ DET",
+     "game_id": "401910236",
+     "id": "qlines_fade_qlines_1Q_over_blind:KXNBA1QTOTAL-27JAN01ORLDET-53",
+     "lead_min": 28.6,
+     "line": 51.5,
+     "night": "2027-01-01",
+     "no_ask": 0.4,
+     "offset": 1,
+     "price": 0.4,
+     "rule": "qlines_fade_qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "DET": "22/33",
+      "ORL": "18/33"
+     },
+     "ticker": "KXNBA1QTOTAL-27JAN01ORLDET-53"
+    },
+    {
+     "ask": 0.55,
+     "bid": 0.54,
+     "direction": "over",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "faded_from": "qlines_1Q_over_blind",
+     "game": "LAC @ TOR",
+     "game_id": "401910237",
+     "id": "qlines_fade_qlines_1Q_over_blind:KXNBA1QTOTAL-27JAN01LACTOR-53",
+     "lead_min": 28.6,
+     "line": 51.5,
+     "night": "2027-01-01",
+     "no_ask": 0.46,
+     "offset": 1,
+     "price": 0.46,
+     "rule": "qlines_fade_qlines_1Q_over_blind",
+     "rung": 52.5,
+     "section": "1Q",
+     "side": "no",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "LAC": "22/33",
+      "TOR": "25/33"
+     },
+     "ticker": "KXNBA1QTOTAL-27JAN01LACTOR-53"
     }
    ]
   },
@@ -123893,6 +124653,60 @@
       "WSH": "20/34"
      },
      "ticker": "KXNBA3QTOTAL-27JAN01SASWAS-54"
+    },
+    {
+     "ask": 0.41,
+     "bid": 0.4,
+     "direction": "over",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "faded_from": "qlines_3Q_over_blind",
+     "game": "ORL @ DET",
+     "game_id": "401910236",
+     "id": "qlines_fade_qlines_3Q_over_blind:KXNBA3QTOTAL-27JAN01ORLDET-55",
+     "lead_min": 28.6,
+     "line": 53.5,
+     "night": "2027-01-01",
+     "no_ask": 0.6,
+     "offset": 1,
+     "price": 0.6,
+     "rule": "qlines_fade_qlines_3Q_over_blind",
+     "rung": 54.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "DET": "18/33",
+      "ORL": "18/33"
+     },
+     "ticker": "KXNBA3QTOTAL-27JAN01ORLDET-55"
+    },
+    {
+     "ask": 0.64,
+     "bid": 0.62,
+     "direction": "over",
+     "entered": "2027-01-02T00:01:24.481944+00:00",
+     "faded_from": "qlines_3Q_over_blind",
+     "game": "LAC @ TOR",
+     "game_id": "401910237",
+     "id": "qlines_fade_qlines_3Q_over_blind:KXNBA3QTOTAL-27JAN01LACTOR-55",
+     "lead_min": 28.6,
+     "line": 53.5,
+     "night": "2027-01-01",
+     "no_ask": 0.38,
+     "offset": 1,
+     "price": 0.38,
+     "rule": "qlines_fade_qlines_3Q_over_blind",
+     "rung": 54.5,
+     "section": "3Q",
+     "side": "no",
+     "start": "2027-01-02T00:30:00+00:00",
+     "status": "open",
+     "teams": {
+      "LAC": "26/33",
+      "TOR": "22/33"
+     },
+     "ticker": "KXNBA3QTOTAL-27JAN01LACTOR-55"
     }
    ]
   },
@@ -125184,12 +125998,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-30T02:30:57.491347+00:00",
-   "due": 2,
-   "games": 1,
-   "new": 29
-  },
-  {
    "at": "2026-12-30T03:00:45.737669+00:00",
    "due": 1,
    "games": 2,
@@ -125488,6 +126296,12 @@
    "due": 0,
    "games": 0,
    "new": 0
+  },
+  {
+   "at": "2027-01-02T00:01:24.481944+00:00",
+   "due": 2,
+   "games": 0,
+   "new": 28
   }
  ],
  "schedule": [
